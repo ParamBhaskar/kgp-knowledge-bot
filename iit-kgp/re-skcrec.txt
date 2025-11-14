@@ -1,0 +1,1385 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Heeralal Gargama
+
+
+
+
+
+Indranil Hazra
+
+
+
+
+
+Monalisa Sarma
+
+
+
+
+
+Neeraj Kumar Goyal
+
+
+
+
+
+Rajiv Nandan Rai
+
+
+
+
+
+Sanjay Kumar Chaturvedi
+
+
+
+
+
+V N Achutha Naikan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sanjay Kumar Chaturvedi
+
+
+
+Professor
+
+Subir Chowdhury School of Quality and Reliability
+
+
++91-3222-283996
+
+
+skcrec@hijli.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Chairman, Rajbhasha Vibhag
+
+
+
+Research Areas
+
+
+
+FMEA/FMECA, Reliability Apportionment
+
+Network Reliability
+
+Reliability based Design
+
+Reliability data Analysis, Maintenance
+
+SystemReliability Modelling and Analysis
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I work in the broad area of Reliability Modelling and Analysis, and worked in the following sub-areas, viz., Network Reliability, FMEA/FMECA, Reliability Apportionment; Reliability based Design, Reliability data analysis and Maintenance Models etc. I have devised algorithms for network reliability assessment, proposed a unified framework to evaluate network reliability measures. Besides, we have contributed in fuzzy arithmetic based FMEA/FMECA, Reliability Apportionment techniques and extended the RBDO based approach in the design of EMI shielding/absorber materials. Our contributions have been published in several journals that include IEEE Transactions on reliability, International journal of reliability and system safety, International journal of Performability engineering, International journal of Quality and Reliability management, Journal of Risk and Reliability etc. whereas the conferences include RAMS symposium conducted by IEEE and ISSAT Conference on Reliability and Quality in Design.
+As a researcher:
+The current need of research in my areas of interest is developing reliability assessment methodologies for system with dynamic topology such as communication networks, multi-phase systems or multi-state systems. Most of the problems in these area fall under NP-hard/complete.  Besides, the basic tools and techniques such as FMEA or Allocations can also be further improved with the availability of new tools and techniques in mathematical sciences. As a researcher, I want to augment my contribution in this area. I would also like to explore the application of deep/machine learning concepts, Bayesian Belief Network, which appears to be very much emerging and promising application tools in my area of interest. I shall continue guiding PhDs, executing research and consultancy projects and disseminating research outcomes in the journals of repute in the areas of my interest. I intend to achieve this goal by working my way up the ladder with determination and grit while gaining the respect of my coworkers and students.
+
+
+All Publications
+
+
+Criticality Assessment Models for Failure Mode Effects and Criticality Analysis
+by
+Heeralal Gargama and S. K. Chaturvedi  IEEE Transactions on Reliability Vol. 60, Issue 1 pp. 102-110 (2011)
+
+Prioritization of Maintenance Tasks on Industrial Equipment for Reliability: a Fuzzy Approach
+by
+Kumar Vijay Edwin and S. K. Chaturvedi  International Journal of Quality & Reliability Management Vol. 28 Issue 1 pp.109 - 126 (2011)
+
+Fuzzy Arithmetic based Reliability Allocation Approach during Early Design and Development
+by
+Venu Sriramdas, S. K. Chaturvedi and Heeralal Gargama  Expert Systems with Applications Vol. 41, No. 7 pp. 3444-3449 (2014)
+
+Earlier Software Defects using Fuzzy Logic
+by
+D. K. Yadav ,S. K. Chaturvedi and R. B. Misra  International Journal of Performability Engineering Vol. 8, No. 4 pp. 399-408 (2012)
+
+Evaluation of Mobile Ad Hoc Network Reliability using Propagation-based Link Reliability Model
+by
+N. Padmavathy and S. K. Chaturvedi  Reliability Engineering and System Safety Vol. 115 pp. 1-9 (2013)
+
+A Cutsets based Unified Framework to Evaluate Network Reliability Measures
+by
+Rajesh Mishra and S. K. Chaturvedi  IEEE Transaction on Reliability Vol. 58, No. 4 pp. 658-666 (2009)
+
+An Efficient Multi-variable Inversion Algorithm for Reliability Evaluation of Complex Systems using Path Sets
+by
+S. K. Chaturvedi and K. B. Misra  International Journal of Reliability, Quality and Safety Engineering Vol. 9, No. 3 pp. 237-259 (2002)
+
+A Hybrid Method to Evaluate Reliability of Complex Networks
+by
+S. K. Chaturvedi and K. B. Misra  International Journal of Quality and Reliability Management Vol. 19, No. 8/9 pp. 1098-1112 (2002)
+
+Design and Optimization of Multilayered Electromagnetic Shield using a Real-Coded Genetic Algorithm
+by
+H. Gargama, S. K. Chaturvedi  and A. K. Thakur  Progress in Electromagnetics Research B Vol. 39 pp. 241-266 (2012)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Reliability Analysis of BPRM CA
+ADRDE, DRDO, Min. of Defence
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+Reliability Analysis of Experimental Sub Sonic Cruise Vehicle
+Aeronautical Development Establishment, DRDO
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Akanksha Chaturvedi
+
+Area of Research:
+Prognostics and health management
+
+
+
+
+
+Giri K
+
+Area of Research:
+Aerospace Reliability and Maintenance
+
+
+
+
+
+Laxminarayan Nayak
+
+Area of Research:
+Quality and Reliability Analysis of Mechanical Systems
+
+
+
+
+
+Manish Pandit
+
+Area of Research:
+Reliability of Repairable Systems
+
+
+
+
+
+P. Muthuganapathy
+
+Area of Research:
+Maintenance and Prognostic Health Monitoring
+
+
+
+
+
+Partha Pratim Adhikari
+
+Area of Research:
+Predictive Maintenance for Aerospace Systems
+
+
+
+
+
+Sufal Chandra Swar
+
+Area of Research:
+UAV Reliability and Risk Modelling for Enhanced Performance and Safety
+
+
+
+
+
+Vikram Kumar Gupta
+
+Area of Research:
+Quality and Reliability in Maintenance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+ICECCT 2017 SVSCE Best paper
+
+ISTE (life Member)
+
+SERSA (Life Member)
+
+IEEE Senior Member
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+Multi-Objective Optimization Of L-PBF Gear Additive Manufacturing Process Parameters Based on Plackett-Burman Design And NSGA-I
+by
+Gupta V., Chaturvedi S.  K., Rai R.  N. The 51st International Conference on Computers and Industrial Engineering (CIE51)  - (Accepted/In-Press)
+
+Comparative Analysis of Maintainability Attributes of an Aero engine
+by
+Giri K., Rai R.  N., Chaturvedi S.  K. International Conference on Safety, Health and Analytics-Driven Governance for Sustainable Development (SHADG 2024)  - (Accepted/In-Press)
+
+Comparative Analysis of Maintainability Attributes of an Aero engine
+by
+G. K., Rai R.  N., Chaturvedi S.  K. SHADG 2024  - (Accepted/In-Press)
+
+Influence of Direction Vectors on Amplitude Factor in Gearbox Vibration Signals under Varying Loading Conditions
+by
+Pandit M., Chaturvedi S.  K., Rai R.  N. International Conference on Safety, Health and Analytics-Driven Governance for Sustainable Development (SHADG 2024)  - (Accepted/In-Press)
+
+Accelerating Uncertainty Quantification in Laser Powder Bed Fusion of Inconel 718 Spur Gears through Surrogate Modelling
+by
+Gupta V., Chaturvedi S.  K., Rai R.  N. The International Conference on Advanced Materials for Sustainable Future (ICAMSF-2025  - (Accepted/In-Press)
+
+Introducing Amplitude Factor for IMF Selection: A Novel Approach for Univariate and Multivariate Vibration Signal Analysis with W-kNN Classification
+by
+Pandit M., Chaturvedi S.  K., Rai R.  N. The International Conference on Advanced Materials for Sustainable Future ICAMSF-20  - (Accepted/In-Press)
+
+Advanced Multidimensional Vibration Signal Processing for Gearbox Pitting Fault Classification using IMPE, STFT, and CNN-Driven Deep Learning Approach
+by
+Pandit M., Chaturvedi S.  K., Rai R.  N. 35th European Safety and Reliability (ESREL) and Society for Risk Analysis Europe (SRA-E)  - (Accepted/In-Press)
+
+Reliability Prediction of Power Converters at Accelerated High Temperature Using Weibull Proportional Hazard Model
+by
+Chaturvedi A., Chaturvedi S.K., Sarma M. International Conference on Electrical, Computer, Communications and Mechatronics Engineering, ICECCME 2024  - (2024)
+
+Friction torque prediction of Precision Ball Bearing unit for Reaction Wheel actuators for Spacecraft applications,
+by
+Chaturvedi S. K., Gargama H. , Muthuganapathy P. SHADG 2024  - (2024)
+
+Impact of Multiple Components Degradation on Power Converter and Anomaly Detection through Statistical Feature Comparison,
+by
+Chaturvedi S. K., Sarma M. SHADG 2024  - (2024)
+
+Hierarchical Reliability Modelling and Analysis of Life Support System of Fighter Aircraft
+by
+Chaturvedi S. K., Tandom A. , Verma V.  B. 1st International Conference on Mathematical Methods and Techniques in Engineering and Sciences (ICMMTES 2022)  - (2022)
+
+Reliability Prediction of Power Converters at Accelerated High Temperature using Weibull Proportional Hazard Model
+by
+Chaturvedi S. K., Sarma M. , Chaturvedi A. 1st International Conference on Mathematical Methods and Techniques in Engineering and Sciences (ICMMTES 2022)  - (2022)
+
+Graphical models for missing data analysis in reliability
+by
+Chaturvedi S. K.,  V. ESREL 2020 PSAM2015  - (2020)
+
+Performance Evaluation of Mobile Ad Hoc Network using Monte Carlo Simulation with Failed Nodes
+by
+Padmavathy  ., Teja  .  R., Chaturvedi S.  K. IEEE International Conference on Electrical, Computer and Communication Technologies (ICECCT 2017)  1-6 (2017)
+
+Reliability Evaluation of Mobile Ad Hoc Networks: With and Without Interference
+by
+Venkateswararao C., Padmavathy N. , Chaturvedi S.  K. 7th IEEE International Advance Computing Conference (IACC-2017)  - (2017)
+
+On Throughput-Reliability Tradeoff Analysis of General Fading Channels
+by
+Rajarajan  ., Chaturvedi S.  K. IEEE International Conference on Microelectronics, Computing and Communication (MicroCom 2016) NIT Durgapur  - (2016)
+
+Electromagnetic Interference Shielding Structures Design: A Reliability-Based Design Optimization Scheme
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K.   91-95 (2014)
+
+Electromagnetic Interference Shielding Design Using Real-Coded Genetic Algorithm and Reliability Evaluation in X-Band
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. International Conference on Soft Computing for Problem Solving (SocProS 2011)  331-342 (2011)
+
+Book Chapter/Section
+
+Power Converter Fault Classification Using Multi-Sensor Fusion and 1D-CNN Approach
+by
+Chaturvedi S. K., Sarma M. , Chaturvedi A. Design and Manufacturing Practices for Performability Engineering  291-316 (2025)
+
+Parametric Estimation Models for Minimal and Imperfect Maintenance
+by
+Rai R. N., Chaturvedi S.  K., Gargama H. Reliability Analysis of Modern Power Systems  139-161 (2024)
+
+A Comprehensive Approach to Part Qualification and Performance Enhancement in Laser Powder Bed Fusion(L-PBF) Additive Manufacturing Process
+by
+Chaturvedi S. K., Rai R.  N., Gupta V.  K. In the Handbook of Advanced Performability Engineering  - (2024)
+
+Algorithm and Artificial Neural Networks in Reliability Based Optimization
+by
+Gargama H., Chaturvedi S.  K., Rai R.  N. Reliability Analysis of Modern Power Systems  121-136 (2024)
+
+An Introduction to the Originator and Researcher of Performability Engineering Concept
+by
+Chaturvedi S. K., Karanki  D. Frontiers of Performability Engineering  661-687 (2024)
+
+Genetic Algorithm and Artificial Neural Networks in Reliability-Based Design Optimization
+by
+Gargama H., Chaturvedi S.  K., Rai R.  N. Reliability Analysis of Modern Power Systems  - (2024)
+
+Gray Wolf Optimizer: A powerful, nature-inspired technique for system reliability optimization
+by
+Khanna G., Chaturvedi S.K., Singh P., Thapliyal A. Developments in Reliability Engineering  827-855 (2024)
+
+Integrated Fuzzy MCDM Frameworks in Risk Prioritization of Failure Modes in Frontiers of Performability Engineering
+by
+Chaturvedi S. K., Boral S. , Liu Y. , Howard I. Frontiers of Performability Engineering  353-400 (2024)
+
+On Modeling and Performability Evaluation of Time Varying Communication Networks
+by
+Chaturvedi S. K., Soh S. , Khanna G. Handbook of Advanced Performability Engineering  - (2021)
+
+Time Varying Communication Networks: Modelling, Reliability Evaluation and Optimization
+by
+Chaturvedi S. K., Khanna G. , Soh S. Advances in Reliability Analysis and its Applications  1-30 (2020)
+
+A Hybrid AI-based Conceptual Decision-Making Model for Sustainable Maintenance Strategy Selection
+by
+Boral S., Chaturvedi S.  K., Naikan V. , Howard I.  M. Advanced Multi-Criteria Decision Making for Addressing Complex Sustainability Issues  - (2019)
+
+Reliability: an Imperative Challenge of Mobile Ad hoc Network
+by
+Chaturvedi S. K., Padmavathy N. Advances in Reliability and System Engineering, Part of the series Management and Industrial Engineering  87-119 (2017)
+
+Performability Engineering
+by
+S.K. Chaturvedi and K. B. Misra MIP: A Versatile Tool Reliability Design of a System  pp. 521-531 (2008)
+
+Book
+
+Modern Design and Manufacturing Practices for Performability Engineering.
+by
+Chaturvedi S. K., Gargama H. , Rai R.  N.   - (2025)
+
+Repairable Systems Reliability Analysis: A Comprehensive Framework
+by
+Rai R. N., Chaturvedi S.  K., Bolia N.   1-369 (2020)
+
+Mobile Ad Hoc Network: Reliability Measures and Evaluation
+by
+Padmavathy N., Chaturvedi S.  K.   1-189 (2016)
+
+Network Reliability: Measures and Evaluation
+by
+Chaturvedi S. K.   1-272 (2016)
+
+Journal
+
+Cascading effects detection and multiple components faults classification in power converters based on multi-sensor fusion approach and 1D-convolutional neural network
+by
+Chaturvedi S. K., Sarma M. , Chaturvedi A. Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability  01-20 (2025)
+
+Friction torque prediction of precision ball bearing unit for reaction wheel actuators for spacecraft applications
+by
+Muthuganapathy P., Chaturvedi S.K., Gargama H., Sasikumar P. International Journal of System Assurance Engineering and Management  - (2025)
+
+A Machine Learning Approach to Predict the k-Coverage Probability of Wireless Multihop Networks Considering Boundary and Shadowing Effects
+by
+Chaturvedi S. K., Nagar J. , Soh S. , Singh A. Expert Systems with Applications 226 120160- (2023)
+
+Performance assessment and RUL prediction of power converters under the multiple components degradation
+by
+Chaturvedi S. K., Sarma M. , Chaturvedi A. Microelectronics Reliability 144 114958- (2023)
+
+On design and performance analysis of improved shuffle exchange gamma interconnection network layouts
+by
+Chaturvedi S. K., Khanna G. , Othman M. The Journal of Supercomputing  - (2022)
+
+An analytical framework with border effects to estimate the connectivity performance of finite multihop networks in shadowing environments
+by
+Nagar J., Chaturvedi S.K., Soh S. Cluster Computing 25 187-202 (2022)
+
+An integrated interval type-2 fuzzy sets and multiplicative half quadratic programming-based MCDM framework for calculating aggregated risk ranking results of failure modes in FMECA
+by
+Chaturvedi S. K., Achutha V.  N., Howard I. , Mckee K. , Boral S. Process Safety and Environmental Protection 150 194-222 (2021)
+
+Wireless Multihop Network Coverage Incorporating Boundary and Shadowing Effects
+by
+Nagar J., Chaturvedi S.K., Soh S. IETE Technical Review (Institution of Electronics and Telecommunication Engineers, India)  - (2021)
+
+A failure interaction model for multicomponent repairable systems
+by
+V., Chaturvedi S.  K., Chandra R. Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability. 234 470-486 (2020)
+
+An Analytical Model to Estimate the Performance Metrics of a Finite Multihop Network Deployed in a Rectangular Region
+by
+Nagar J., Chaturvedi S.  K., Soh S. Journal of Network and Computer Applications 149 - (2020)
+
+Two-Terminal Reliability Analysis for Time-Evolving and Predictable Delay-Tolerant Networks
+by
+Khanna G., Chaturvedi S.  K., Soh S. Recent Advances in Electrical & Electronic Engineering 13 236-250 (2020)
+
+An Integrated Approach for Fuzzy Failure Modes and Effects Analysis using Fuzzy AHP and Fuzzy MAIRCA
+by
+Boral S., Chaturvedi S.  K., Mckee K. , Naikan V.  A. Engineering Failure Analysis 108 104-195 (2020)
+
+An Integrated Approach for Fuzzy Failure Modes and Effects Analysis using Fuzzy AHP and Fuzzy MAIRCA
+by
+Chaturvedi S. K., Boral S. , Howard I. , Mckee  K. , Achutha V.  N. Engineering Failure Analysis 108 - (2020)
+
+A novel hybrid multi-criteria group decision making approach for failure mode and effect analysis: An essential requirement for sustainable manufacturing
+by
+Boral S., Howard I. , Chaturvedi S.  K., Mckee K. , Achutha V.  N. Sustainable Production and Consumption 21 14-32 (2020)
+
+A novel hybrid multi-criteria group decision making approach for failure mode and effect analysis: An essential requirement for sustainable manufacturing
+by
+Boral S., Haward I. , Chaturvedi S.  K., Naikan V.  A. Sustainable Production and Consumption 21 14-32 (2020)
+
+Reliability evaluation of mobile ad hoc networks by considering link expiration time and border time
+by
+Khanna G., Chaturvedi S.  K., Soh S. International Journal of System Assurance Engineering and Management 10 399-415 (2019)
+
+A Case-Based Reasoning system for fault detection and isolation: a case study on complex gearboxes
+by
+Boral S., Chaturvedi S.  K., Achutha V.  N. Journal of Quality in Maintenance Engineering 25 1-23 (2019)
+
+On computing the reliability of opportunistic multihop networks with Mobile relays
+by
+Khanna G., Chaturvedi S.K., Soh S. Quality and Reliability Engineering International 35 870-888 (2019)
+
+A Comprehensive Survey on Multi-hop Wireless Networks: Milestones, Changing Trends and Concomitant Challenges
+by
+Khanna G., Chaturvedi S.K. Wireless Personal Communications 101 677-722 (2018)
+
+Experimental validation of reliability-based design optimization models for designing EMI shielding and absorbing structures
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Journal of Electromagnetic Waves and Applications 32 215-218 (2018)
+
+Experimental Validation of Reliability-Based Design Optimization Models for Designing EMI Shielding and Absorbing Structures
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Journal of Electromagnetic Waves and Applications 32 215-228 (2018)
+
+Reliability Evaluation of Time Evolving Delay Tolerant Networks based on Sum-of-Disjoint Products
+by
+Chaturvedi S. K., Khanna G. , Soh S. Reliability Engineering and System Safety 171 136-151 (2018)
+
+Microwave Characterization of Nickel based Nanocomposites High EMI Shielding and Radar Absorption Capability
+by
+Chaturvedi S. K., Thakur A.  K., Gargama H. Modern Physics Letters B 31/32 - (2017)
+
+Microwave Characterization of Nickel based Nanocomposites High EMI Shielding and Radar Absorption Capability
+by
+Gargama H., Thakur A.  K., Chaturvedi S.  K. Modern Physics Letters B 31 1-8 (2017)
+
+Asymptotic Analysis of 2-Layer D-BLAST with Group Zero Forcing Detection in General Channels
+by
+Sundaramurthi R., Chaturvedi S.  K. IET Communications 11 2282-2288 (2017)
+
+Design of Fault Tolerant Shuffle Exchange Gamma Interconnection Network Layouts
+by
+Khanna G., Mishra R. , Chaturvedi S.  K. Journal of Interconnection Networks (JOIN) 17 1-18 (2017)
+
+Microwave characterization of nickel-based nanocomposites   High EMI shielding and radar absorption capability
+by
+Gargama H., Thakur A.  K., Chaturvedi S.  K. Modern Physics Letters B 31 1-8 (2017)
+
+On Throughput-Reliability Tradeoff of Two-Layer D-BLAST Transmission Scheme
+by
+Sundaramurthi  R., Chaturvedi S.  K. Wireless Personal Communications: An International Journal 90 339-367 (2016)
+
+Enumeration of Minimal Cutsets for Directed Networks with Comparative Reliability Study for Paths and Cuts
+by
+Rajesh Mishra, M. A. Saifi and S.K. Chaturvedi Quality and Reliability Engineering Internationa Vol. 32 pp. 555-565 (2016)
+
+Polyvinylidene fluoride/nanocrystalline iron composite materials for EMI shielding and absorption applications
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Journal of Alloys and Compounds 654 209-215 (2016)
+
+4DGIN-3: A New Design Layout of 4-Disjoint Gamma Interconnection Network
+by
+Khanna G., Mishra R. , Chaturvedi S.  K. Journal of Parallel and Distributed Computing 98 40-47 (2016)
+
+Polyvinylidene Fluoride/Nanocrystalline Iron Composite Materials for EMI Shielding and Absorption Applications
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Journal of Alloys and Compounds 654 209-215 (2016)
+
+A Systematic Approach for Evaluating the Reliability Metrics of MANET in Shadow Fading Environment using Monte Carlo Simulation
+by
+Padmavathy  N., Chaturvedi S.  K. International Journal of Performability Engineering Vol. 12, # pp. 265-282 (2016)
+
+Reliability Assessment of Functionally Graded Material under Thermal Loading
+by
+S. C. Pradhan, Viswanath and S.K. Chaturvedi JAST: Journal of Aerospace Sciences and Technologies, a journal by Aeronautical Society Vol. 65, No. 4 pp. 476-487 (2015)
+
+Reliability Evaluation of Capacitated Mobile Ad Hoc Network using Log-Normal Shadowing Propagation Model
+by
+N. Padmavathy and S.K. Chaturvedi International Journal of Reliability and Safety Vol. 9, No. 3 pp. 70-89 (2015)
+
+Reliability Evaluation of Mobile Adhoc Networks:With and Without Mobility Considerations
+by
+Padmavathy N., Chaturvedi S.  K. Procedia computer science, Elsevier, vol. 46 pp. 1126-1139 (2015)
+
+Polyvinylidene fluoride/nickel composite materials for charge storing, electromagnetic interference absorption, and shielding applications
+by
+Gargama H., Thakur A.  K., Chaturvedi S.  K. Journal of Applied Physics 117 1-9 (2015)
+
+Polyvinylidene Fluoride/Nickel Composite Materials for Charge Storing, Electromagnetic Interference Absorption, and Shielding Applications
+by
+H. Gargama, A. K. Thakur and S.K. Chaturvedi Journal of Applied Physics 117 (22) - (2015)
+
+Multi Phase System Reliability Analysis using Excel
+by
+P. S., Damodar Garg, S. K. Chaturvedi and  Sudhangshu Chakravorty International Journal of Performability Engineering Vol. 10 No. 2 pp.143-154 (2014)
+
+Fuzzy arithmetic based reliability allocation approach during early design and development
+by
+Sriramdas V., Chaturvedi S.  K., Gargama H. Expert Systems with Applications 41 3444-3449 (2014)
+
+Fuzzy Arithmetic based Reliability Allocation Approach during Early Design and Development
+by
+Venu Sriramdas, S. K. Chaturvedi and Heeralal Gargama Expert Systems with Applications Vol. 41, No. 7 pp. 3444-3449 (2014)
+
+Comment on An Efficient Method based on Self-Generating Disjoint Minimal Cut-Sets for Evaluating Reliability Measures of Interconnection Networks
+by
+Suparna Chakroborty, N. K. Goyal and S. K. Chaturvedi International Journal of Performability Engineering Vol. 10, No. 7 pp.  771-774 (2014)
+
+Comments on: An Efficient Method based on Self-Generating Disjoint Minimal Cut-Sets for Evaluating Reliability Measures of Interconnection Networks
+by
+Chakraborty S., Chaturvedi S.  K., Goyal N.  K. International Journal of Performability Engineering 10 771-774 (2014)
+
+Reliability Based Design of Multilayered Composites for Electromagnetic Shielding Applications
+by
+H. Gargama, S.K. Chaturvedi  and A. K. Thakur International Journal of Performability Engineering Vol. 10, No. 3 pp.251-262 (2014)
+
+Reliability Based Design of Multilayered Composites for Electromagnetic Shielding Applications
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. International Journal of Performability Engineering 10 251-262 (2014)
+
+Reliability-based design optimization of electromagnetic shielding structure using neural networks and real-coded genetic algorithm
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Proc IMechE Part C: Journal of Mechanical Engineering Science 228 3471-3481 (2014)
+
+Reliability-based Design Optimization of Electromagnetic Shielding Structure using Neural Networks and Real-coded Genetic Algorithm
+by
+H. Gargama, S.K. Chaturvedi  and A. K. Thakur Proceedings of the Institutions of Mechanical Engineering, Part C: Journal of Mechanical Engineering Science Vol. 228, No. 18 pp.  3471-3481 (2014)
+
+Reliability-based design optimization scheme for designing electromagnetic shielding structures
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Journal of Electromagnetic Waves and Applications 28 765-776 (2014)
+
+Reliability-based Design Optimization Scheme for Designing Electromagnetic Shielding Structures
+by
+H. Gargama, S.K. Chaturvedi  and A. K. Thakur Journal of Electromagnetic Waves and Applications Vol. 28, No.6 pp. 765-776 (2014)
+
+Reliability-based design optimization of broadband microwave absorbers
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Journal of Electromagnetic Waves and Applications 27 1407-1418 (2013)
+
+Reliability-based Design Optimization of Broad-band Microwave Absorbers,Journal of Electromagnetic Waves and Applications
+by
+H. Gargama, S. K. Chaturvedi  and A. K. Thakur Journal of Electromagnetic Waves and Applications Vol. 27, No.11 pp. 1407-1418 (2013)
+
+Multi Phase Reliability Analysis with Variable Phase duration and Variable Phase Sequence
+by
+P. S., DamodarGarg, S. K. Chaturvedi and  Sudhangshu Chakravorty Reliability: Theory and Application Vol. 8 , No. 4 pp. 21-29 (2013)
+
+Influence of Scenario Metrics on Network Reliability of Mobile Ad Hoc Network
+by
+N. Padmavathy and S. K. Chaturvedi International Journal of Performability Engineering Vol. 9, No. 1 pp. 61-74 (2013)
+
+Evaluation of Mobile Ad Hoc Network Reliability using Propagation-based Link Reliability Model
+by
+N. Padmavathy and S. K. Chaturvedi Reliability Engineering and System Safety Vol. 115 pp. 1-9 (2013)
+
+Design and optimization of multilayered electromagnetic shield using a real-coded genetic algorithm
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Progress In Electromagnetics Research B 39 241-266 (2012)
+
+Design and Optimization of Multilayered Electromagnetic Shield using a Real-Coded Genetic Algorithm
+by
+H. Gargama, S. K. Chaturvedi  and A. K. Thakur Progress in Electromagnetics Research B Vol. 39 pp. 241-266 (2012)
+
+Earlier Software Defects using Fuzzy Logic
+by
+D. K. Yadav ,S. K. Chaturvedi and R. B. Misra International Journal of Performability Engineering Vol. 8, No. 4 pp. 399-408 (2012)
+
+Reliability Allocation for Fault Tolerant Software
+by
+Krishna K. Singh and S.K. Chaturvedi IJERT Vol. 1, Issue 5, - (2012)
+
+Reliability Analysis of Generalized Multi-State k-out-of-n Systems
+by
+S. K. Chaturvedi,S. Hussain Basha, Suprasad V. Amari, and Ming J. Zuo Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability 226(3) pp. 327-336 (2012)
+
+On the design and reliability analysis of electromagnetic absorbers using real-coded genetic algorithm and Monte Carlo simulation
+by
+Gargama H., Chaturvedi S.  K., Thakur A.  K. Progress In Electromagnetics Research B 43 169-187 (2012)
+
+On the Design and Reliability Analysisof Electromagnetic Absorbersusing Real-Coded Genetic Algorithm and Monte Carlo Simulation
+by
+H. Gargama, S. K. Chaturvedi  and A. K. Thakur Progress in Electromagnetics Research B Vol. 43 pp. 169-187 (2012)
+
+Criticality Assessment Models for Failure Mode Effects and Criticality Analysis
+by
+Heeralal Gargama and S. K. Chaturvedi IEEE Transactions on Reliability Vol. 60, Issue 1 pp. 102-110 (2011)
+
+Criticality Assessment Models for Failure Mode Effects and Criticality Analysis Using Fuzzy Logic
+by
+Gargama H., Chaturvedi S.  K. IEEE Transactions on Reliability 60 102-110 (2011)
+
+Prioritization of Maintenance Tasks on Industrial Equipment for Reliability: a Fuzzy Approach
+by
+Kumar Vijay Edwin and S. K. Chaturvedi International Journal of Quality & Reliability Management Vol. 28 Issue 1 pp.109 - 126 (2011)
+
+True Degradation Estimation of Industrial Equipment with Fuzzy Sets: A Case Study
+by
+Kumar Vijay Edwin and S. K. Chaturvedi International Journal on Risk and Reliability Vol. 223, No. 2 pp. 167-179 (2009)
+
+A Cutsets based Unified Framework to Evaluate Network Reliability Measures
+by
+Rajesh Mishra and S. K. Chaturvedi IEEE Transaction on Reliability Vol. 58, No. 4 pp. 658-666 (2009)
+
+An Efficient Approach to Enumerate SCG arising in CRNR Evaluation
+by
+Rajesh Mishra and S. K. Chaturvedi Quality Technology and Quantitative Management- An International Journal (Special Issue: Statistical Reliability Modeling and Optimization) Vol. 6 pp. 43-54 (2009)
+
+Global Reliability Evaluation using g-Minimal Cutsets
+by
+Rajesh Mishra and S. K. Chaturvedi International Journal of Performability Engineering Vol. 5, No. 3 pp. 251-258 (2009)
+
+Comments on: An Improved Algorithm for Connectivity Analysis of Distribution Networks
+by
+Rajesh Mishra and S. K. Chaturvedi International Journal of Reliability Engineering and System Safety Vol 94, No. 3 - (2009)
+
+Maintenance of Industrial Equipment-Degree of Certainty with Fuzzy Modelling using Predictive Maintenance
+by
+Kumar Vijay Edwin, S. K. Chaturvedi and A. W. Deshpande International Journal of Quality and Reliability Management Vol. 26, No. 2 pp. 196-211 (2009)
+
+Reliability Estimation of Complex Technical Systems with Dependency Modeling: A Fuzzy Approach
+by
+Kumar Vijay Edwin and S. K. Chaturvedi Journal of Uncertain System Vol. 2, No. 4 pp. 281-289 (2008)
+
+Failure Probability Estimation using Fuzzy Fault Tree Analysis with PDM Data in Process Plants
+by
+Kumar Vijay Edwin, S. K. Chaturvedi and A. W. Deshpande International Journal of Performability Engineering Vol. 4, No. 3 pp. 271-284 (2008)
+
+Irredundant Subset Cut Generation to Compute Capacity Related Reliability
+by
+S. K. Chaturvedi International Journal of Performability Engineering Vol. 3 pp. 243-256 (2007)
+
+SNEM:A New Approach to Evaluate Terminal Pair Reliability of Communication Networks
+by
+S. K. Chaturvedi, N. K. Goyal and R. B. Misra Int. Journal of Quality in Maintenance Engineering Vol. 11, No. 3 pp.239-253 (2005)
+
+An Efficient Algorithm to Evaluate Reliability of General SP-Systems
+by
+S. K. Chaturvedi and K. B. Misra R & D Quality Quest Journal, Defense Research and Development Organization, India.  - (2003)
+
+A Hybrid Method to Evaluate Reliability of Complex Networks
+by
+S. K. Chaturvedi and K. B. Misra International Journal of Quality and Reliability Management Vol. 19, No. 8/9 pp. 1098-1112 (2002)
+
+An Efficient Multi-variable Inversion Algorithm for Reliability Evaluation of Complex Systems using Path Sets
+by
+S. K. Chaturvedi and K. B. Misra International Journal of Reliability, Quality and Safety Engineering Vol. 9, No. 3 pp. 237-259 (2002)
+
+A Multistate Markovian Representation of Degraded Hazard Model
+by
+S. K. Chaturvedi, G. K. Routh and K. B. Misra R & D Quality Quest Journal, Defense Research and Development Organization, India  - (2001)
+
+Others
+
+Publisher Correction: On design and performance analysis of improved shuffle exchange gamma interconnection network layouts (The Journal of Supercomputing, (2022), 10.1007/s11227-022-04735-6)
+by
+Khanna G., Chaturvedi S.K., Othman M. Journal of Supercomputing 79 5829-5830 (2023)
+
+Publisher Correction to: On design and performance analysis of improved shuffle exchange gamma interconnection network layouts (The Journal of Supercomputing, (2022), 10.1007/s11227-022-04735-6)
+by
+Khanna G., Chaturvedi S.K., Othman M. Journal of Supercomputing 79 8150-8151 (2023)
+
+
+Reliability Evaluation of Mobile Ad Hoc Network: With and Without Mobility Considerations
+by
+Padma N and S. K. Chaturvedi International Conference on Information and Communication Technologies (ICICT 2014), Kochi  - (2014)
+
+Electromagnetic Interference Shielding Structures Design: A Reliability-Based Design Optimization Scheme
+by
+H. Gargama, S. K. Chaturvedi  and A. K. Thakur International Proceedings of Economics Development and Research Vol. 75 pp. 91-95 (2014)
+
+Forecasting Time-Between-Failures of Software using Fuzzy Time Series Approach
+by
+D. K. Yadav, S K Chaturvedi and R. B. Misra Fuzzy Information Processing Society (NAFIPS), 2012 Annual Meeting of the North American  pp. 1-8 (2012)
+
+Electromagnetic Interference Shielding Design using Real-Coded Genetic Algorithm and Reliability Evaluation in X-Band
+by
+H. Gargama, S. K. Chaturvedi and A. K. Thakur International Conf. on SocProS 2011 Vol. 131 pp. 317-328 (2011)
+
+Equipment Degradation Monitoring for Sustained Reliability
+by
+S. K. Chaturvedi and Edwin V. Kumar and A. Shyamsunder RAMS 2011, Florida, U. S. A.  - (2011)
+
+Equipment Health Management through Information Fusion for Reliability
+by
+Edwin V. Kumar and S. K. Chaturvedi RAMS 2011 Florida, U. S. A.  - (2011)
+
+Network Reliability: Techniques and Challenges
+by
+S. K. Chaturvedi International Conference on Statistics, Probability, Operations Research, Computer Science and Allied Areas (IISA-ISPA-2010) Visakhapatnam(AP)  - (2010)
+
+Early Software Defects Prediction using Software Engineering Metrics and Fuzzy Logic
+by
+D. K. Yadav, S. K. Chaturvedi and Misra R. B 4th International Conference on Quality, Reliability and Infocom Technology (ICQRIT)  - (2009)
+
+Focus on Reliability of Process Equipment in India
+by
+Edwin V. Kumar and S. K. Chaturvedi National Conference on Condition Monitoring(NCCM), Visakhapatnam (AP), India  - (2009)
+
+Reliability- An Imperative Challenge of Mobile Ad hoc Network
+by
+Padma N and S. K. Chaturvedi International Conference on Sensors and Related Networks, (SENNET-09), Vellore, Tamil Nadu, (India) Vol-II pp. 654-657 (2009)
+
+Reliability Prediction of Multi-Release Software using Information from the Previous Releases
+by
+D. K. Yadav, S. K. Chaturvedi and Misra R. B 4th International Conference on Quality, Reliability and Infocom Technology (ICQRIT), Delhi  pp. 131-132 (2009)
+
+Information Fusion on Reliability of Industrial Equipment using Fuzzy-Stat Modeling and Evidence Measures
+by
+Kumar Vijay Edwin and  S. K. Chaturvedi International Conference on present practices and future trends in Quality and Reliability, INCONQR08 (Jan 08), ISI, Kolkata  - (2008)
+
+Minimal Cutset Enumeration in Directed Networks and Reliability Measures
+by
+Rajesh Mishra and S. K. Chaturvedi 3rd IEEE International Conference on Industrial and Information Systems (ICIIS 2008)  - (2008)
+
+An Integrated Approach for Network Reliability Evaluation
+by
+Rajesh Mishra and S. K. Chaturvedi 40th ORSI Convention, University of Delhi  - (2008)
+
+Optimal Design of Backbone Topology for a Communication Network Layout using Genetic Algorithm
+by
+Rajesh Mishra and S. K. Chaturvedi 4th International Conference on Theoretical, Applied, Computational and Experimental Mechanics, IIT Kharagpur  - (2007)
+
+Optimal Design of Communication Network Layout using Genetic Algorithm
+by
+Rajesh Mishra and S. K. Chaturvedi International Conference on Modeling and Simulation, CIT Coimbatore Vol. II pp. 1228-1233 (2007)
+
+Prioritization of Maintenance Tasks on Industrial equipment for Reliability: A Fuzzy Approach
+by
+Kumar Vijay Edwin and S. K. Chaturvedi INCRESE 2007 (Dec 17-19, 2007) Udaipur  - (2007)
+
+An Efficient Approach to Enumerate SCG arising in CRNR Evaluation
+by
+Rajesh Mishra and S. K. Chaturvedi 2nd Asian International Workshop on Advance Reliability Modelling, Busan (Korea)  pp. 11-23 (2006)
+
+Application of Predictive Maintenance Technology for Failure Rate Modeling of Electric Motors
+by
+Kumar Vijay Edwin and S. K. Chaturvedi 2nd International Conference on Reliability and Safety Engineering (INCRESE), Chennai (India)  pp. 278-288 (2006)
+
+Irredundant Subset Cut Generation to Compute Capacity Related Reliability
+by
+S. K. Chaturvedi 12th ISSAT Conference on Reliability and Quality in Design, Chicago (USA)  pp. 81-86 (2006)
+
+Reliability Estimation of Electric Motor using Predictive Maintenance Technology in Process Plant
+by
+Kumar Edwin Vijay, S. K. Chaturvedi and V. S. rao National Conference on Condition Monitoring organized by Condition Monitoring Society of India, Vishakapatnam, 2006.  - (2006)
+
+Integrated Equipment Health Assessment in Process Industries for Reliability using Predictive Maintenance Technology
+by
+Kumar Edwin Vijay and S. K. Chaturvedi International Conference on Reliability and Safety Engineering (INCRESE), Dec 21-23, Bhubaneswar, 2005  - (2005)
+
+SNEM:A New Approach to Evaluate Terminal Pair Reliability of Communication Networks
+by
+S. K. Chaturvedi, N. K. Goyal, and R. B. Misra Asian International Workshop on Advanced Reliability Modelling (AIWARM2004), Hiroshima, Japan, 2004  - (2004)
+
+An Alternative Implementation of SVI for Obtaining Minimal Terms for System Reliability Expression
+by
+S. K. Chaturvedi and K. B. Misra National Conference on Reliability and Quality in Space Technology, ReQUEST-2003, ADA, Bangalore  - (2003)
+
+Reliability Evaluations of Complex Networks
+by
+S. K. Chaturvedi and K. B. Misra National Conference on Quality Engineering in Aerospace Technologies QUEST 2001,ISRO, Thiruvananthapuram  - (2001)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+RELIABILITY EVALUATION OF COMMUNICATION NETWORKS WITH HETEROGENEOUS LINK-CAPACITY
+RELIABILITY PREDICTION AND FMEA/FMECA OF BREATHING APPARATUS IN UNDER WATER CONDITION
+Reliability Analysis of C G Products
+Reliability Analysis of 02 System & Protective Equipment for Tandem CFF Paratroopers
+Preliminary Risk Analysis of Hypersonic Technology Demonstrator Vehicle
+Reliability work package for project LR-SAM
+Reliability studies on electronic power conditioning (EPC) of microwave power module
+Reliability Studies on Electronics Power Conditioning (EPC) of Microwave Power Module
+Standard Based Reliability, Prediction of Submarine Degaussing System
+Reliability Study of Akash-NG System
+Reliability Growth Study of ASTRA Missile
+FMEA/FMECA and Reliability Prediction/Estimation of Assault Rifle-Ghatak
+Reliability Study of Rustam-II
+Reliability Study of CET 65 E
+Data Collection Framework, FMEA/FMECA and Reliability Estimation of CET 65 E
+FMEA/FMECA of RM-III Fight Vehicle
+QRAMS Modelling and Analysis for Futuristic UAV Systems
+Reliability Analysis of Electronics Power Conditioner (EPC) for Space Application
+Reliability and Structural Analysis of Nuclear, Biological and Chemical (NBC) Filter for Aeronautical Application
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Application of RAMS concepts for HHP (4500HP) Diesel Locomotives
+Developing a Reliability Engineering Framework for Indian Railways Rolling Stock
+Reliability Analysis of 2KW Air Cycle Machine Based Liquid Cooling System for Pod Application
+Reliability Assessment of L40 Stage Assembly and Integration Process
+RELIABILITY MODELING AND ANALYSIS OF TEST RANGE
+RELIABILITY WORK PACKAGE FOR LR-SAM
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Gaurav Khanna (2021)
+
+Area of Research:
+Network Reliability
+
+Thesis Title:
+Modelling and Reliability Evaluation of Time Varying Communication Networks
+
+
+
+
+
+Jaiprakash Nagar (2023)
+
+Area of Research:
+Reliability aspects in WSN
+
+Thesis Title:
+Analytical Modeling and Estimation of Coverage and Connectivity Performance for Wireless Multihop Networks
+
+
+
+
+
+Rajarajan  S (2018)
+
+Area of Research:
+Communicatin System Reliability
+
+Thesis Title:
+Throughput-Reliability Tradeoff Analysis of Multiplexing Oriented Transmission Schemes
+
+
+
+
+
+Soumava Boral (2022)
+
+Area of Research:
+Maintenance and Prognostic Health Monitoring
+
+Thesis Title:
+Integrated Frameworks for Effective Multi-Criteria Decision-Making in Reliability Centred Maintenance of Industrial Machines
+
+
+
+
+
+Vimal  V (2022)
+
+Area of Research:
+Maintenance Engineering
+
+Thesis Title:
+Maintenance Grouping Optimization of Multi-Component Repairable Systems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+2
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

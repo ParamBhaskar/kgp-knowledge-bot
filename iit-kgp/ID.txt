@@ -1,0 +1,852 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+"Large infrastructure projects require strong, interdisciplinary technical and management skills. It has therefore become imperative that Institutes bestowed with solid foundations in engineering, architecture, and management skills should initiate academic programmes to develop trained manpower in this upcoming area of infrastructure design and management. Indian Institute of Technology Kharagpur
+...
+Read More
+
+
+"Large infrastructure projects require strong, interdisciplinary technical and management skills. It has therefore become imperative that Institutes bestowed with solid foundations in engineering, architecture, and management skills should initiate academic programmes to develop trained manpower in this upcoming area of infrastructure design and management. Indian Institute of Technology Kharagpur has a vantage position with regard to its existing faculty and academic programmes in the areas of engineering, architecture and management. The institute, with its numerous academic departments, centers and schools with academic programmes in such wide ranging areas such as law, management, architecture and engineering, is in a uniquely advantageous position to contribute to the nation's goal of building world-class infrastructure."	In the last academic year (2016 - 17), research scholars have authored 7 book chapters, published by Springer Germany and Singapore; New Age Books, New Delhi; Routledge; and Taylor and Francis, UK.  Between March 2016 - 17, 9 front-line peer-reviewed Journal papers have been produced, which are drawing worldwide attention and access on research-gate and other Online surfaces.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/ID?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Arkopal Kishore Goswami
+Chairperson of the School
+
+
+akgoswami@infra.iitkgp.ac.in
+
+
++91-3222-283402									  |
++91-3222-282254, 282253
+
+
+
+
+
+The Ranbir and Chitra Gupta School of Infrastructure Design and Management has been started by IIT Kharagpur in the year 2008 as a result of the joint initiative of the institute and Mr. Ranbir (Ron) Singh Gupta, an alumnus (1970 batch B.Arch, IIT Kharagpur) of this Institute. The School is also focusing on strengthening their partnership with the
+...
+Read More
+
+
+The Ranbir and Chitra Gupta School of Infrastructure Design and Management has been started by IIT Kharagpur in the year 2008 as a result of the joint initiative of the institute and Mr. Ranbir (Ron) Singh Gupta, an alumnus (1970 batch B.Arch, IIT Kharagpur) of this Institute. The School is also focusing on strengthening their partnership with the industry by organizing an Invited Lecture Series, where industry partners will impart valuable field knowledge to the students.
+
+Dr. Arkopal Goswami has been awarded the prestigious Ucchatara Avijyan Project on Innovative Pedestrianization in Project Varanasi (2017 - 20);
+Dr. Swati Maitra has been awarded the Best Paper award and Gold Medal by India Road Congress;
+Dr. Bharath Aithal has been awarded 'The Young scientist's Award' by DST; and
+Dr. Ankhi Banerjee, Prof. Joy Sen (current Head and Joint faculty) and RS Tanima Bhattacharya have been awarded the Best Research paper award in ACE 2017, GSTF Singapore, to mention a few.
+
+
+
+
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Achievements
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+The school has also initiated an innovative venture on Social Infrastructure interfacing MoUD, the govt. of West Bengal and IIT's Center for the Science of Happiness, and has been awarded a major R & D project, with Dr. Arkopal Goswami as PI.
+
+
+
+
+
+The School Has Initiated And Now Developing 3 State-Of-The Art Labs On 
+A) Social Infrastructure (Complementing The Sandhi Or Science And Heritage Initiative); 
+B) Physical And Smart Infrastructure (Under The Future Of Cities Initiative); And 
+C) On Advanced Gis Infrastructure Simulation, Where Till Date 20 Research Scholars Are Working And Enriching Their Research Processes.
+
+
+
+
+
+Climate Change and Climate Modelling
+Concrete and Cementitious materials
+Concrete Pavement Analysis and Design
+Disaster Management & Environmental Resilience
+Geoinformatics, RS&GIS, Survey & GPS Technology
+Housing Affordability
+Pattern Recognition
+Performance Evaluation and Monitoring
+Residential Location Choice
+Retrofitting and Rehabilitation
+Road Safety
+Sustainable Tourism
+Transport and data analytics
+Transport and equity
+Transport, environment and health
+Travel behavior
+Urban Design
+Urban informatics
+Urban Morphology
+Urban Multimodal Transport Planning Mgmt
+Urban Planning: Utilities, Services
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

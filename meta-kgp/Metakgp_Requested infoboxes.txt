@@ -1,0 +1,7 @@
+Template: Infobox companies (CDC oriented) (logo, website, time_of_visit, eligibilty: (CGPA, Department), average_no_placement, average_no_internships, package, reviews(links to talk page))
+Template: Infobox Hall (Photo, Gender, Warden, Assistant Warden, Office Contact, Hall President, SSM, Capacity)
+Template: GC event (Type: (tech, sports, soc-cult), Cup, point, timing)
+Template: Infobox office bearer (Photo, phone_number, current_position_holder, previous_position_holder)
+
+
+

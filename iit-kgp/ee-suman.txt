@@ -1,0 +1,1370 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Suman Maiti
+
+Ph.D., autonomous body
+
+Associate Professor
+
+Electrical Engineering
+
+
++91-3222-203222-283090
+
+
+suman.maiti@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Warden, Atal Bihari Vajpayee Hall of Residence - 1
+
+
+
+Research Areas
+
+
+
+High Performance Industrial Drives
+
+Solar power integration and microgrid
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+My research focuses on "Multilevel Converters & Drives", which includes the following sub-areas.
+- Electric Drives (for Medium Voltage and Electric Vehicles applications)
+- High-Power EV charging station, and
+- Solar power integration at high-power level & Islanded Local Energy Systems (ILES)
+
+
+
+All Publications
+
+
+Chapter-18: Multilevel Converter-based STATCOM with Hybrid Storage System
+by
+Maiti S., Bharadwaj  A. , Maiti S.  Emerging Trends in Energy Storage Systems and Industrial Applications  521-534 (2023)
+
+Model Reference Adaptive controller based rotor resistance and speed estimation techniques for vector controlled induction motor drives utilizing reactive power
+by
+Suman Maiti , Chandan Chakraborty, Yoichi Hori and Minh-C Ta  IEEE Trans on Industrial  Electronics 55 594-601 (2008)
+
+Chapter 10 - E-STATCOM (energy storage + STATCOM): a solution to integrate large-scale wind farms into the grid at medium and high power levels
+by
+Bharadwaj A., Maiti S. , Dhal N. , Chakraborty S. , Pillai S.  K.  Power quality in modern power systems  283-310 (2021)
+
+ANPC-Waveshaper based Medium Voltage STATCOM with Natural Capacitor Voltage Balancing during Negative-Sequence Current Compensation
+by
+Sreekesh K., Maiti S.  IEEE Transactions on Power Electronics  - (2024)
+
+A Soft-switched Multi-port Converter for Distributed PV Application with Energy Storage
+by
+Siva Krishna K., Maiti S.  IEEE Transactions on Power Electronics  - (2024)
+
+A Soft-Switched Multi-Port Converter for PV/Supercapacitors Hybrid Systems Enabling Frequency Response Services
+by
+Karpana S., Batzelis E., Kampitsis G., Maiti S., Chakraborty C.  IEEE Transactions on Industry Applications  1-15 (2024)
+
+Control of a Waveshaper-MMC with Thyristor-based Front-end Converter for Open-end Winding Variable Speed Medium Voltage Induction Motor Drive
+by
+Chakraborty S., Maiti S.  IEEE Transaction on Industry Applications 58 6203-6216 (2022)
+
+Performance Improvement of PV-Fed Hybrid Modular Multilevel Converter under Partial Shading Condition
+by
+Basu T. S., Maiti S. , Chakraborty C.  IEEE Transaction on Industrial Electronics 68 9652-9664 (2021)
+
+Active Power Flow Control Between DC Microgrids
+by
+Vuyyuru U., Maiti S. , Chakraborty C.  IEEE Transactions on Smart Grid 10, no. 5, pp. 5712-5723 5712-5723 (2019)
+
+A Hybrid Modular Multilevel Converter for Solar Power Integration
+by
+Basu T. S., Maiti S.  IEEE Transaction on Industry Applications 55 5166-5177 (2019)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Capacity Building for Sustainable Renewable Energy Management in SC communities of West Bengals Ghoramara in Suderban area and ST Community of Odishas Ranipada village in Keonjhar District
+Department of Science and  Technology (DST)
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Centre of Excellence on Energy Aware Urban Infrastructure
+Science and Engineering Research Board (SERB)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Bikram Kumar Samanta
+
+Area of Research:
+Islanded Local Energy System using PV, wind, BESS
+
+
+
+
+
+Debottam Bhunia
+
+Area of Research:
+Inverters for Solar Power Integration
+
+
+
+
+
+Nirmalya Dhal
+
+Area of Research:
+Energy Storage Integration at High Power Level
+
+
+
+
+
+Sagar Kumar Dash
+
+Area of Research:
+Power Electronics and Drives
+
+
+
+
+
+Saswat Ranjan Panda
+
+Area of Research:
+Electric Drives for Electric Vehicles
+
+
+
+
+
+Sayak Karmakar
+
+Area of Research:
+Groundwater Hydrology
+
+
+
+
+
+Shuvam Chakraborty
+
+Area of Research:
+Modular Multilevel Converter Fed Medium Voltage Induction Motor Drive
+
+
+
+
+
+Sourav Das
+
+Area of Research:
+Applications of Power Electronics in Power Systems
+
+
+
+
+
+Subhojit Das
+
+Area of Research:
+AC/DC Microgrid
+
+
+
+MS
+Students
+
+
+
+Sujoy Jana
+
+Area of Research:
+Renewable Energy Integration and Microgrid
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Faculty Excellence Award 2025 in Associate Professor category
+
+2nd IEEE IAS IDC Transaction Paper Award
+
+Lead-PI and India-side Coordinator of an EU-India project worth Rs. 10.32 Crores
+
+Associate Editor, IEEE Access, Power and Energy section
+
+IEEE-IES Prize Paper Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Renewable energy empowering remote communities through microgrids
+by
+Kotsampopoulos P., Hatziargyriou N. , Maiti S. , Karanki S. , Sørensen C.  N., Vasilakis A. , Giri S. ,  G. , Pal B. , Milionis G. , Keshri R. , Bhola P. IEEE Electrification Magazine  - (2025)
+
+ANPC-Waveshaper based Medium Voltage STATCOM with Natural Capacitor Voltage Balancing during Negative-Sequence Current Compensation
+by
+Sreekesh K., Maiti S. IEEE Transactions on Power Electronics  - (2024)
+
+A Soft-switched Multi-port Converter for Distributed PV Application with Energy Storage
+by
+Siva Krishna K., Maiti S. IEEE Transactions on Power Electronics  - (2024)
+
+A Soft-Switched Multi-Port Converter for PV/Supercapacitors Hybrid Systems Enabling Frequency Response Services
+by
+Karpana S., Batzelis E., Kampitsis G., Maiti S., Chakraborty C. IEEE Transactions on Industry Applications  1-15 (2024)
+
+Control of a Waveshaper-MMC with Thyristor-based Front-end Converter for Open-end Winding Variable Speed Medium Voltage Induction Motor Drive
+by
+Chakraborty S., Maiti S. IEEE Transaction on Industry Applications 58 6203-6216 (2022)
+
+A novel methodology to estimate the state-of-health and remaining-useful-life of a Li-ion battery using discrete Fourier transformation
+by
+Sangiri J. B., Kulshreshtha T. , Ghosh S. , Maiti S. , Chakraborty C. Journal of Energy Storage 46 - (2022)
+
+A Composite Electrochemical-Thermal Model for the Determination of Thermal Profiles of Lithium-ion Cell for Electric Vehicle Application
+by
+Sangiri J. B., Sardar A. , Ghosh S. , Maiti S. , Chakraborty C. Journal of Electrical Engineering 104 3733-3752 (2022)
+
+A Coordination Control between Battery and Supercapacitor Energy Storage Systems to Segregate Power for On-grid Application
+by
+Maiti S., Sangiri J.  B., Bhowmick S. , Chakraborty C. Journal of Power Electronics and Drives (PEAD) 7 227-245 (2022)
+
+PV-Supercapacitor Cascaded Topology for Primary Frequency Responses and Dynamic Inertia Emulation
+by
+Sivakrishna K., Batzelis E. , Maiti S. , Chakraborty C. Energies 14 1-40 (2022)
+
+Universal Active Power Control Converter for DC Microgrids with Common Energy Storage
+by
+Vuyyuru U. R., Maiti S. , Chakraborty C. , Batzelis E.   . IEEE Open Journal of Industry Applications 2 21-35 (2021)
+
+Performance Improvement of PV-Fed Hybrid Modular Multilevel Converter under Partial Shading Condition
+by
+Basu T. S., Maiti S. , Chakraborty C. IEEE Transaction on Industrial Electronics 68 9652-9664 (2021)
+
+Control and state of charge balancing algorithm for modular multilevel STATCOM with distributed ultracapacitor based energy storage system at the DC link
+by
+Ch. A. B., Maiti S. International Transaction of Electrical Energy Systems, Wiley Publisher 30 1-22 (2020)
+
+Field Trial of Coordinated Control of PV and Energy Storage Units and Analysis of Power Quality Measurements
+by
+Nduka O. S., Kunjumuhammed L.   ., Pal B.  C., Majumdar A. , Yu Y. , Maiti S. , Ahmadi A.  R. IEEE Access 8 1962-1974 (2020)
+
+Active Power Flow Control Between DC Microgrids
+by
+Vuyyuru U., Maiti S. , Chakraborty C. IEEE Transactions on Smart Grid 10, no. 5, pp. 5712-5723 5712-5723 (2019)
+
+A Hybrid Modular Multilevel Converter for Solar Power Integration
+by
+Basu T. S., Maiti S. IEEE Transaction on Industry Applications 55 5166-5177 (2019)
+
+Series Voltage Regulator for Radial DC microgrid
+by
+Umamaheswararao V., Maiti S. , Chakraborty C. , Pal B. IEEE Transactions on Sustainable Energy 10 127-136 (2019)
+
+Series Voltage Regulator for Radial DC-microgrid
+by
+Vuyyuru U., Maiti S. , Chakraborty C. , Pal B. IEEE Transactions on Sustainable Energy 10 127-136 (2019)
+
+Analysis and Control of Modular Multilevel Converter Based E-STATCOM to Integrate Large Wind Farms with the Grid
+by
+Maiti S., Chivukula A.  B. IET Generation, Transmission & Distribution 13 4604-4616 (2019)
+
+Control and Sizing of Modular Multilevel Converter based STATCOM with Hybrid Energy Storage System to Integrate Large-scale Wind Farms
+by
+Ch. A. B., Dhal N. , Chakraborty S. , Maiti S. Journal of Electrical Engineering 101 743-757 (2019)
+
+Speed sensorless vector controlled induction motor drive using single current sensor
+by
+Vimlesh Verma, Chandan Chakraborty, Suman Maiti and Yoichi Hori IEEE Transaction on Energy Conversion 28 938-950 (2013)
+
+An Adaptive Speed Sensorless Induction Motor Drive with Artificial Neural Network for Stability Enhancement
+by
+Suman Maiti, Vimlesh Verma, Chandan Chakraborty and Yoichi Hori IEEE Transaction on Industrial Informatics 8 757-766 (2012)
+
+Sensorless Control of Grid-connected Doubly-fed Slip-Ring Induction Motor Drive
+by
+Suman Maiti, Vimlesh Verma, and Chandan Chakraborty Journal of Simulation Modelling Practice and Theory Elsevier 18 984-997 (2012)
+
+An alternative adaptation mechanism for sensorless induction motor drive
+by
+Suman Maiti and Chandan Chakraborty Journal of Electric power Components and Systems, Taylor and Francis 38 710-736 (2010)
+
+A New Instantaneous Reactive Power Based MRAS for Sensorless Induction Motor Drive
+by
+Suman maiti and Chandan Chakraborty Journal of Simulation Modelling Practice and Theory, Elsevier 18 1314-1326 (2010)
+
+A New Model Reference Adaptive Controller for Four Quadrant Vector Controlled Induction Motor Drives
+by
+A. V. Ravi Teja, Chandan Chakraborty, Suman Maiti and Yoichi Hori IEEE Trans on Industrial  Electronics 59 3757-3767 (2010)
+
+Performance of a Reactive Power Based Adaptive Estimation of Inverse Rotor Time Constant for Vector Controlled Induction Motor Drives
+by
+Chandan Chakraborty and Suman Maiti International Journal of Automation and Control, Indurscience Publisher 3 41-55 (2009)
+
+An adaptive stator resistance estimation technique for sensorless permanent magnet synchronous motor drive
+by
+Suman Maiti and Chandan Chakraborty International Journal of Automation and Control, Inderscience Publisher 3 189-201 (2009)
+
+Simulation Studies on MRAC-Based Speed Estimation Technique for the Vector
+by
+Suman Maiti and Chandan Chakraborty and Sabyasachi Sengupta Journal of Simulation Modeling Practice and Theory, Elsevier 16 585-596 (2009)
+
+Model Reference Adaptive controller based rotor resistance and speed estimation techniques for vector controlled induction motor drives utilizing reactive power
+by
+Suman Maiti , Chandan Chakraborty, Yoichi Hori and Minh-C Ta IEEE Trans on Industrial  Electronics 55 594-601 (2008)
+
+Conferences
+
+A New SCR Determination Method using the Grid Frequency Profile
+by
+Bhowmick S., Samanta B.  K., Maiti S. , Chakraborty C. IEEE International Conference on Sustainable Energy and Future Electric Transportation (SEFET 2025)  - (2025)
+
+Investigation of a PV-BESS Fed Islanded Microgrid System using RTDS Supported by Field Results
+by
+Samanta B. K., Bhowmick S. , Maiti S. , Chakraborty C. IEEE International Conference on Power Electronics Converters in Transportation and Energy Application (PECTEA 2025)  - (2025)
+
+A New Pulse Skipping Control for Series Resonant Converter
+by
+Bhowmick S., Chakraborty S. , Maiti S. ONCON  - (2024)
+
+Multilevel Converter based PV-STATCOM with Global Maximum Power Point Tracking at Low Voltage during Partial Shading
+by
+Das S., Maiti S. , Peyada N.  K. PEDES  - (2024)
+
+Performance of Brushless Multiphase Synchronous Generator (BMSG)
+by
+Dash S.K., Maiti S., Chakraborty C. IECON Proceedings (Industrial Electronics Conference)  - (2024)
+
+Performance Optimization of Series Resonant Converter by Combined Frequency and Duty Ratio Control
+by
+Chakraborty S., Bhowmick S. , Maiti S. ONCON  - (2024)
+
+A Comparative Analysis of Different Control Strategies for Three-Level Neutral Point Clamped based Photovoltaic Central Inverter under Unbalanced Grid Operation
+by
+Bhowmick S., Mukherjee D. , Maiti S. , Chakraborty C. IEEE 1st Industrial Electronics Society Annual On-Line Conference (ONCON)  1-6 (2022)
+
+Performance Evaluation of Dual Active Bridge Converter for Energy Storage Integration with STATCOM
+by
+Bhukya S., Bharadwaj A., Murali Krishna T., Babu N.V.P., Maiti S. ICPC2T 2022 - 2nd International Conference on Power, Control and Computing Technologies, Proceedings  - (2022)
+
+PV-Supercapacitor Tri-port Converter for Frequency Response Services
+by
+Karpana S., Batzelis E. , Maiti S. , Chakraborty C. PEDES  1-6 (2022)
+
+EU-India Collaboration for Smarter Microgrids: RE-EMPOWERED project
+by
+Kotsampopoulos  P., Maiti S. , Chakraborty Et Al C. IEEE PES Innovative Smart Grid Technologies Conference Europe (ISGT-Europe)  1-6 (2022)
+
+A Novel Hybrid Global MPPT Technique for Grid connected PV Systems
+by
+Mani A., Sivakrishna K., Maiti S. 2021 National Power Electronics Conference, NPEC 2021  - (2021)
+
+Control of Asymmetrical Multilevel STATCOM with Hybrid Energy System
+by
+Bhukya S., Bharadwaj A., Murali Krishna T., Babu N.V.P., Mallesham G., Maiti S. 2021 National Power Electronics Conference, NPEC 2021  - (2021)
+
+Control of a Waveshaper-MMC with thyristor-based front-end converter for open-end winding variable speed medium voltage induction motor drive
+by
+Chakraborty S., Maiti S. 9th IEEE International Conference on Power Electronics, Drives and Energy Systems, PEDES 2020  1-6 (2020)
+
+Differential power-processing with built-in energy storage for multi-string grid interactive PV system
+by
+Sivakrishna K., Maiti S., Chakraborty C. 9th IEEE International Conference on Power Electronics, Drives and Energy Systems, PEDES 2020  1-6 (2020)
+
+Modeling and analysis of zig-zag boost converter for battery charging applications
+by
+Karpana S., Batzelis E., Maiti S. PIICON 2020 - 9th IEEE Power India International Conference  1-6 (2020)
+
+Modular multilevel converter based STATCOM with hybrid energy storage system considering unbalanced loading condition
+by
+Bharadwaj A.C., Maiti S., Krishna K.S., Dhal N., Chakraborty S., Pillai S.K. PIICON 2020 - 9th IEEE Power India International Conference  1-6 (2020)
+
+A Novel AC/AC Modular Multilevel Converter for Medium Voltage Variable Frequency Vector Controlled Induction Motor Drives
+by
+Chakraborty S., Maiti S., Bharadwaj A. 2020 IEEE International Conference on Power Electronics, Smart Grid and Renewable Energy, PESGRE 2020  - (2020)
+
+Control and State of Charge Balancing Technique of a Modular Multilevel STATCOM Integrated with Battery Energy Storage System
+by
+Ch. A. B., Maiti S. SCES  - (2019)
+
+A Novel Modular Multilevel Converter for Medium Voltage Variable Speed Induction Motor Drives
+by
+Chakraborty S., Maiti S. IECON  - (2019)
+
+Universal Active Power Flow Controller with Common Energy Storage Support for DC Microgrids
+by
+V U. R., Maiti S. , Chakraborty C. IECON  - (2019)
+
+Modular Multilevel Converter based STATCOM with Hybrid Energy Storage System
+by
+Maiti S., Chivukula A.  B. IEEE-I2CT  - (2019)
+
+Modular Multilevel Converter based STATCOM with  Hybrid Energy Storage System for AC Grid Applications
+by
+Ch. A. B., Maiti S. , Dhal N. I2CT  - (2019)
+
+A Single Phase Hybrid Modular Multilevel Converter Based STATCOM with Reduced Lower Order Harmonics for Railway Application
+by
+Pillai S. K., Maiti S. RDCAPE  494-499 (2019)
+
+Modular Multilevel E-STATCOM Using Supercapacitor Based Energy Storage System
+by
+Maiti S., Chivukula A.  B. IEEE-ICEPE,  - (2018)
+
+Modular multilevel converter based hybrid energy storage system
+by
+Bharadwaj Ch. A., Maiti S. APPEEC  - (2017)
+
+Modular Multilevel E-STATCOM Considering Distributed Energy Storage at the DC Link
+by
+Maiti S., Ch. A.  B. PIICON  - (2016)
+
+Modular Multilevel STATCOM with Energy Storage
+by
+Ch. A., Maiti S. ICIIS  - (2016)
+
+Tapping Power from HVDC Link using Modular Multilevel Current Source Converter
+by
+C A., Maiti S. IECON  - (2016)
+
+Hybrid modulation technique for binary asymmetrical cascaded multilevel inverter for PV application, IEEE Conf. Proc
+by
+Jana P., Chattopadhyaya S. , Chakraborty C. , Maiti S. , Bajpai P. PEDES  - (2016)
+
+Power Tapping from a LCC-based HVDC link Using Modular Multilevel Current Source Converter
+by
+C A., Maiti S. PEDES  - (2016)
+
+A Hybrid Modular Multilevel Converter for Solar Power Integration
+by
+Basu T., Maiti S. , Chakraborty C. PIICON  - (2016)
+
+Dynamic Voltage Compensation Using Series Voltage Regulator for DC-microgid
+by
+V U., George J. , Maiti S. , Chakraborty C. IECON  - (2016)
+
+A New Dual Converter Based Solar PV System with  Maximum Power Point Tracking Capability
+by
+Basu T., Maiti S. , Chakraborty C. ISIE  - (2015)
+
+Converter Technologies and Functional Requirements for Reliable and Economical HVDC Grid Design
+by
+Jonson T., Lundberg P. , Maiti S. , Hafner Y. CIGRE  - (2013)
+
+A four quadrant sensorless Induction Motor Drive
+by
+Chakraborty C., Ravi Teja A. , Maiti S. , Hori Y. IPEC  - (2010)
+
+Experimental Validation of Very-Low and Zero Speed Operation of a Flux-Eliminated Adaptive Estimator for Vector Controlled IM Drive
+by
+Maiti S., Chakraborty C. ICIT  - (2009)
+
+MRAS-based Speed estimation Techniques for Vector Controlled Double-Inverter-fed Slip-ring Induction Motor Drive
+by
+Maiti S., Chakraborty C. IECON  - (2008)
+
+Adaptive Estimation of Speed and Rotor Time Constant for the Vector Controlled Induction Motor Drive Using Reactive Power
+by
+Maiti S., Chakraborty C. IECON  - (2007)
+
+Reactive Power Based Speed Sensorless Controller for Permanent Magnet Synchronous Motor Drive
+by
+Maiti S., Chakraborty C. ICIT  - (2006)
+
+A New Rotor Resistance Estimation Technique for Vector Controlled Induction Motor Drive
+by
+Maiti S., Chakraborty C. NPEC  - (2005)
+
+A Reactive Power Based Model Reference Adaptive Controller for Speed Estimation of Induction Motor Drives
+by
+Maiti S., Chakraborty C. , Sengupta S. NPEC  - (2005)
+
+Design fabrication and Running of a Switched Reluctance Motor Drive without Shaft Mounted Position Encoder
+by
+Sengupta M., Maiti S. IICPE  - (2004)
+
+Design Fabrication and Testing of Power Converter and its Associated Circuits for a 4KW SRM Drive
+by
+Maiti S., Sengupta M. , Sengupta S. INDICON  - (2004)
+
+Book Chapter/Section
+
+Chapter-18: Multilevel Converter-based STATCOM with Hybrid Storage System
+by
+Maiti S., Bharadwaj  A. , Maiti S. Emerging Trends in Energy Storage Systems and Industrial Applications  521-534 (2023)
+
+Chapter 10 - E-STATCOM (energy storage + STATCOM): a solution to integrate large-scale wind farms into the grid at medium and high power levels
+by
+Bharadwaj A., Maiti S. , Dhal N. , Chakraborty S. , Pillai S.  K. Power quality in modern power systems  283-310 (2021)
+
+Patent
+
+A Multilevel Converter for Medium Voltage Applications
+by
+Maiti S., K S.   - (2023)
+
+Integration of Hybrid Energy Storage System using Modular Multilevel Converter for High Power Applications
+by
+Maiti S., Ch. A.  B.   - (2019)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Transformerless Solar Power Integration with the Grid at High Power level
+Modular Multilevel Converter Fed Medium Voltage Variable Frequency Induction Motor Drive
+Energy Storage Integration with the Grid at High Power Level
+Renewable Energy Empowering European and Indian Communities (Re-Empowered)
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Design and Development of Oscillatory Aquifer Pumping Tests System at Laboratory Scale with Implication to Field Scale
+Development of a Cost Effective Left Ventricular Assist Device (LVAD) with Centrifugal Mechanical Circulator, Drive System and Associated Control  (Proposal ID - 7781)
+Hybrid Sodium - ion Cell/Super Capacitor Packs for Light Electric Vehicles
+Opened & Intelligent Plug-in Hybrid Electric Vehicle (PHEV) Technologies for Smart Indian Cities  (UAY_I_IITKGP_019)
+Reliable and efficient system for community energy solution - RESCUES
+UK India Clean Energy Research institute (UKICERI)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anil Bharadwaj Chivukula (2022)
+
+Area of Research:
+Modular Multilevel STATCOM - Control, Modulation methods, Harmonic Analysis and Applications (e.g.Railway, wind, etc...)
+
+Thesis Title:
+Modular Multilevel Converter based STATCOM with Energy Storage System (E-STATCOM) for Active and Reactive Power Support
+
+
+
+
+
+Jeemut Bahan Sangiri (2025)
+
+Area of Research:
+Battery management system and integration to power grid
+
+Thesis Title:
+State-of-Health (SoH) Estimation Based Charging/Discharging of Li-ion Batteries for Energy Storage Systems
+
+
+
+
+
+K Sivakrishna (2025)
+
+Area of Research:
+String Inverter Using Wide Band-gap Devices for PV Integration
+
+Thesis Title:
+Converter Topologies and Control for Grid-connected/Standalone PV-systems with Ancillary Services
+
+
+
+
+
+K Sreekesh (2025)
+
+Area of Research:
+Modular Type Multilevel Converter
+
+Thesis Title:
+Waveshaper Based Multilevel Converters for PV Integration along with STATCOM operation
+
+
+
+
+
+Tuhin Subhra Basu (2024)
+
+Area of Research:
+AC/DC Microgrid
+
+Thesis Title:
+Performance and control of Hybrid Modular Multilevel  Converter for Solar Power Integration with AC Grid
+
+
+
+
+
+Umamaheswararao Vuyyuru (2021)
+
+Area of Research:
+AC/DC Microgrid
+
+Thesis Title:
+Series Converters for DC Microgrids: Concept, Design and Implementation
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

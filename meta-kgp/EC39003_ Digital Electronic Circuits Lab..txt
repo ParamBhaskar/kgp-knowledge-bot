@@ -1,0 +1,211 @@
+EC39003Course name
+DIGITAL ELECTRONIC CIRCUITS LAB.Offered by
+Electronics & Electrical Communication EngineeringCredits
+2L-T-P
+0-0-3Previous Year Grade Distribution
+
+
+
+
+
+110
+
+
+
+
+
+
+
+
+
+60
+
+
+
+
+
+
+
+
+
+39
+
+
+
+
+
+
+
+
+
+22
+
+
+
+
+
+
+
+
+
+7
+
+
+
+
+
+
+
+
+
+6
+
+
+
+
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+{{{semester}}}
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+1. Familiarization with 7-segment (common-anode) light-emitting diode (LED)
+display and IC 7447 (BCD-to-7-segment decoder/driver).
+2. Familiarization with
+7493 (mod-16 counter) and 7490 (mod-10 counter).
+3. Familiarization with IC
+74181 (4-bit ALU).
+4. To verify the truth table of the 4-bit adder IC 7483, and
+using quad 2-to-1 Multiplexer IC 74157, display each of the 4-bit inputs and
+the output, one at a time by a 7-segment LED display.
+5. Use IC 74173 (quad DFF)
+and IC 74374 (octal DFF) to build a calculator.
+6. Implementation of a (4 X 4)
+Ã¢ÂÂbit multiplier using registers and a down-counter.
+7. BCD addition (add two
+BCD numbers to produce a valid BCD result) Apparatus: IC 7483, IC 7432, IC
+7408, IC 7447, digital development kit, connecting wires.
+8. Implementing an
+excess 3 to BCD code converter and display the output on 7-segment display.
+9.
+Implement binary to BCD conversion.
+10. Repetitive display of a studentÃ¢ÂÂs
+roll number on 7-segment display.
+11. Measure and plot TTL inverter (IC 7404)
+transfer characteristic. Also, measure the propagation delay of a TTL gate by a
+ring oscillator arrangement.
+12. Simulate a serial communication link. Assume
+RS-232 data format consisting of a low start bit, 4 data bits, a parity bit and
+2 high stop bits. Apparatus: 8-bit PISO register (IC 74165), a JK Flip-Flop, 8bit SIPO register (IC 74164), 4-bit PIPO register, hex keypad, gates, IC 7447
+chip, one 7-segment LED display, breadboard, connecting wires
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+Time Table
+
+
+Day
+8:00-8:55 am
+9:00-9:55 am
+10:00-10:55 am
+11:00-11:55 am
+12:00-12:55 pm
+
+2:00-2:55 pm
+3:00-3:55 pm
+4:00-4:55 pm
+5:00-5:55 pm
+
+
+Monday
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tuesday
+
+
+
+
+
+
+
+
+
+
+
+
+
+Wednesday
+
+
+
+
+
+
+
+In Dept
+In Dept
+In Dept
+In Dept
+
+
+Thursday
+
+
+
+
+
+
+
+
+
+
+
+
+
+Friday
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

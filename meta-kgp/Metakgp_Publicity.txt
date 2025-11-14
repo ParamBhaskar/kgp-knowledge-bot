@@ -1,0 +1,33 @@
+See also: Metakgp:Governance
+This page describes the guidelines and procedures for publicity of the various projects and any events conducted by MetaKGP.
+
+
+Poster Making Guidelines
+Posters are the main source of publicity of metaKGP projects. Hence we follow certain guidlines while making them. Posters can be made by any contributor by collaborating with the maintainers and admins.
+The following must be present on a metaKGP project poster:
+
+metaKGP branding in bold text (with or without logo).
+The name of the project in bold text.
+A URL to the project/readme of the codebase in text.
+A one-liner slogan/description of the project.
+A QR code to the URL of the project (Use this or any other QR code generator that allows inserting the logo and does not redirect elsewhere)
+
+Previous posters as well as logos can be found at https://github.com/metakgp/design.
+
+Posting on Social Media
+List of Platforms
+See: Contact us#Social Media
+
+Publicity Checklist
+Primary
+Instagram Post and Story
+Facebook Post
+Whatsapp Channel Post
+Whatsapp Forwards and Statuses
+Secondary (For big events with wider reach)
+Email via PRC (Public Relations Chairperson), TSG
+Linkedin Post
+Twitter Post
+
+
+

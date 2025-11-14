@@ -1,0 +1,106 @@
+DEBUG-VIEW START 3 APPPATH/Views/vw_rules.php
+
+DEBUG-VIEW START 1 APPPATH/Views/header.php
+
+html
+
+
+
+
+
+
+Technology Co-operative Credit Society Limited, IIT Kharagpur-721302
+
+
+
+
+
+
+
+
+
+Home
+
+Team
+
+About
+
+Rules Regulations
+
+Gallery
+
+Downloads
+
+
+
+
+Night Mode
+
+
+
+
+
+
+DEBUG-VIEW ENDED 1 APPPATH/Views/header.php
+
+
+Rules and Regulation
+
+Member Ship Details and Criteria
+
+
+Permanent Member
+: Those who have joined in the Institute in permanent post and completed probationary period, are treated as Permanent Member of the Society.
+
+Facilities for Permanent Member
+
+
+Long term/Circulation Loan
+
+Emergency / Short term Loan (Rs. 5000/- & Rs.2000/-)
+
+Festival Advance of Rs. 10000/- (Minimum share capital available at Society Rs. 10000/-
+
+Dividend year wise based on Net Profit
+
+
+
+Associate Member
+: Those who have joined in the Institute in permanent post but are on probation for one/two years,  they can apply for the membership of the Society and will treated  as Associate members till the completion of their Probation period. After completion of the Probation period, the associate members have to submit the subsequent documents of confirmation at the Society Office. After this the members will be treated as Permanent members  of the Society.
+
+Facilities for Associate Member
+
+
+Emergency / Short term Loan (Rs. 5000/- & Rs. 2000/-)
+
+Festival Advance of Rs. 10000/- (Minimum share capital available at Society Rs. 10000/-
+
+Dividend year wise based on Net Profit
+
+
+
+
+
+DEBUG-VIEW START 2 APPPATH/Views/footer.php
+
+
+
+Disclaimer
+:  Information on this website is provided for immediate reference only. For accurate and up-to-date details, please verify directly at our office.
+
+© Technology Co-operative Credit Society, IIT Kharagpur
+This website is
+currently
+maintained & administered by
+D Durga Prasad
+, email: ddprasad@gmail.com
+
+
+
+
+
+-------------------------------------------------------------
+
+DEBUG-VIEW ENDED 2 APPPATH/Views/footer.php
+
+DEBUG-VIEW ENDED 3 APPPATH/Views/vw_rules.php

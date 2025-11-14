@@ -1,0 +1,606 @@
+html
+
+
+
+
+Custom CSS
+
+
+HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries
+
+WARNING: Respond.js doesn't work if you view the page via file://
+
+[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+	
+	style="background-image:url(assets/images/banner-img.png);  background-position: center top; background-size: 100% 100%;"
+<![endif]
+
+
+
+==============================================================
+
+Preloader - style you can find in spinners.css
+
+==============================================================
+
+
+
+
+
+
+
+==============================================================
+
+Main wrapper - style you can find in pages.scss
+
+==============================================================
+
+
+==============================================================
+
+Topbar header - style you can find in pages.scss
+
+==============================================================
+
+
+
+
+This is for the sidebar toggle which is visible on mobile only
+
+
+==============================================================
+
+Logo
+
+==============================================================
+
+
+Logo icon
+
+
+
+
+
+
+
+
+==============================================================
+
+End Logo
+
+==============================================================
+
+==============================================================
+
+Toggle which is visible on mobile only
+
+==============================================================
+
+
+
+==============================================================
+
+End Logo
+
+==============================================================
+
+
+==============================================================
+
+toggle and nav items
+
+==============================================================
+
+
+
+High Performance Computing Facility
+
+Indian Institute of Technology Kharagpur
+
+
+
+==============================================================
+
+Right side toggle and nav items
+
+==============================================================
+
+
+
+Forms
+
+
+
+Quick Start Guide
+
+
+
+User Support
+
+
+
+
+
+
+==============================================================
+
+End Topbar header
+
+==============================================================
+
+==============================================================
+
+Left Sidebar - style you can find in sidebar.scss
+
+==============================================================
+
+
+Sidebar scroll
+
+
+Sidebar navigation
+
+
+
+
+Home
+
+
+
+
+System Overview
+
+
+
+Param Shakti
+
+
+System Configuration
+
+
+
+
+
+Usage Charges
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/quickGuide"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Quick Start Guide
+                                </span></a>
+                        </li>
+
+
+Using the System
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/quickGuide" ><span
+                                            class="sidebar-link hide-menu">How to Access
+                                        </span></a>
+                                </li>
+
+Accessing the System
+
+
+Job Scheduling
+
+
+Job Submissions
+
+
+Job Scheduling(old)
+
+
+<li class="sidebar-item" ><a class="sidebar-link has-arrow" href= "javascript:void(0)" aria-expanded="false"  ><span
+                                            class="sidebar-item" "sidebar-link"" hide-menu">Job Submissions
+                                        </span></a>
+                                        <ul aria-expanded="true" class="collapse  second-level base-level-line">
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/jobSubmissions"  ><span   class="sidebar-link hide-menu">General Procedure
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/serial"  ><span   class="sidebar-link hide-menu">Serial
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/openmp"  ><span   class="sidebar-link hide-menu">OpenMP
+                                            </span></a>
+                                           </li>
+                                           <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/mpi"  ><span   class="sidebar-link hide-menu">MPI
+                                            </span></a>
+                                           </li>    
+                                           <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/Hybrid"  ><span   class="sidebar-link hide-menu">OpenMP+MPI(Hybrid)
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/gpu"  ><span   class="sidebar-link hide-menu">GPU+MPI+OpenMP
+                                            </span></a>
+                                           </li>
+                                        </ul>
+   
+                                </li>
+
+Job Control
+
+
+Slurm Account Coordinator
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/budaalocPolicy"  ><span
+                                            class="sidebar-link hide-menu">Charging Policy
+                                        </span></a>
+                                </li>
+
+Software Available
+
+
+File Transfers
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/storage"  ><span
+                                            class="sidebar-link hide-menu">Storage
+                                        </span></a>
+                                </li>
+
+								<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/gpus"  ><span
+                                            class="sidebar-link hide-menu">Using GPUs
+                                        </span></a>
+                                </li>
+								<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/mpiOpenmp"  ><span
+                                            class="sidebar-link hide-menu">Using MPI/OpenMP
+                                        </span></a>
+                                </li>
+
+
+
+
+Tutorials
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/useSLURM"  ><span
+                                            class="sidebar-link hide-menu">Using Slurm
+                                        </span></a>
+                                </li>
+
+Application Script Examples
+
+
+MATLAB
+
+
+
+
+<li class="sidebar-item"> <a class="sidebar-link has-arrow" href="javascript:void(0)"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Usage Policies</span></a>
+                            <ul aria-expanded="true" class="collapse  first-level base-level-line">
+                                    <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/userpol"  ><span
+  class="sidebar-link hide-menu">User Guidelines
+                                        </span></a>
+                                </li>
+                                    <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/pracHPC"  ><span                                          
+  class="sidebar-link hide-menu">Best Practices for HPC
+                                        </span></a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+
+User Guidelines
+
+
+
+Best Practices for HPC
+
+
+
+Publications
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/announcements"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Announcements
+                                </span></a>
+                        </li>
+
+
+HPC Advisory Committee
+
+
+
+
+Virtual Workshop
+
+
+
+BootcampIITKgp
+
+
+
+AppdemoIITKgp
+
+
+WorkshopCDAC
+
+
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/virtualworkshop"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Virtual Workshop
+                                </span></a>
+                        </li>
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/supportContact"
+                                aria-expanded="false"><span
+                                    class="hide-menu">User Support
+                                </span></a>
+                        </li>
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/userforms"
+                                aria-expanded="false"><span
+                                    class="hide-menu">User Forms
+                                </span></a>
+                        </li>
+
+
+FAQs
+
+
+
+
+End Sidebar navigation
+
+
+End Sidebar scroll
+
+
+==============================================================
+
+End Left Sidebar - style you can find in sidebar.scss
+
+==============================================================
+
+==============================================================
+
+Page wrapper
+
+==============================================================
+
+
+==============================================================
+
+Container fluid
+
+==============================================================
+
+
+***************************************************************
+
+row
+
+
+
+
+
+Software Available
+
+
+
+
+
+Installed applications/libraries
+
+Following is the list of applications and libraries installed on Paramshakti. This list is not complete and for knowing latest list, use
+
+module avail
+
+
+command to check the list of available software/libraries on Paramshakti.
+
+
+
+
+
+HPC Applications
+
+
+
+Bio-informatics
+
+
+
+MUMmer, HMMER, MEME, PHYLIP, mpiBLAST, ClustalW,
+
+
+
+
+
+Molecular Dynamics
+
+
+
+NAMD (for CPU and GPU), LAMMPS, GROMACS
+
+
+
+
+
+Material Modeling, Quantum Chemistry
+
+
+
+Quantum-Espresso, Abinit, CP2K, NWChem,
+
+
+
+
+
+CFD
+
+
+
+OpenFOAM, SU2
+
+
+
+
+
+Weather, Ocean, Climate
+
+
+
+WRF-ARW, WPS (WRF), ARWPost (WRF), RegCM, MOM, ROMS
+
+
+
+
+
+Deep Learning Libraries
+
+
+
+cuDNN, TensorFlow, Tensorflow with Intel Python , Tensorflow with GPU, Theano, Caffe , Keras , numpy, Scipy, Scikit-Learn, pytorch.
+
+
+
+
+
+Dependency Libraries
+
+
+
+NetCDF, PNETCDF, Jasper, HDF5, Tcl, Boost, FFTW
+
+
+
+
+
+Compilers
+
+
+
+Cuda, Intel compiler suite, gcc, IntelMPI, OpenMPI, PGI
+
+
+
+
+
+
+
+Software installation requests:
+
+
+Open-source software:
+
+
+
+Not all open-source software/libraries will be installed in the central software repository. If the software/library is being used by at least a few research groups in our institute, then please open a
+ticket
+for requesting installation and provide all necessary information such as a weblink to the download page, installation instructions. PS technical support team may request additional information if required.
+
+
+
+Commercial software:
+
+
+
+If the license agreement permits institutional-wide usage, then open
+a
+
+ticket
+
+for requesting the installation of software/library and provide all necessary information such as weblink to the download page, installation instructions. Please note that it is mandatory to submit the software/library license agreement document when opening the ticket and the same will be verified by the PS technical support team before proceeding with the installation.
+
+
+
+
+
+Please note that
+
+any software/library can be installed by the user in their home directory on PS provided it does not violate software license Agreement. However, if the user requires assistance in installing the software/library in their home directory, the user may contact the PS technical support team (
+ticket
+). But, the support will be provided on a best effort basis.
+
+
+
+
+
+
+
+
+
+
+
+End row
+
+
+==============================================================
+
+End Container fluid
+
+==============================================================
+
+==============================================================
+
+footer
+
+==============================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==============================================================
+
+End footer
+
+==============================================================
+
+
+==============================================================
+
+End Page wrapper
+
+==============================================================
+
+
+==============================================================
+
+End Wrapper
+
+==============================================================
+
+End Wrapper
+
+==============================================================
+
+All Jquery
+
+==============================================================
+
+
+
+
+apps
+
+apps
+
+
+
+
+
+Custom JavaScript
+
+
+This page JavaScript

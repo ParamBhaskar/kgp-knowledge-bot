@@ -1,0 +1,1001 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="http://chemistry.iitkgp.ac.in/assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+
+
+Prof. Manish Bhattacharjee
+
+Professor
+
+
+
+
+
+Profile
+
+Research
+
+Publications
+
+Projects
+
+Awards
+
+Courses
+
+Patents
+
+Research Group
+
+
+
+
+
+
+
+
+
+item
+
+
+
+Profile
+
+
+Personal Website
+mxb@chem.iitkgp.ac.in
+3222282251
+B-42, IIT Campus, Kharagpur   - 721302, West Bengal
+Education
+School: Laban Bangalee Boys' High School, Shillong
+
+B.Sc. (Hons): St. Anthony's College, North Eastern Hill University (NEHU), Shillong; 1982
+
+M.Sc.: NEHU, Shillong; 1984
+
+Ph.D.: NEHU; 1989; Mentor: Prof. Mihir K. Chaudhuri
+
+AVH Fellow; 1997-98; University of Gottingen, Germany; Mentor: Prof. H. W. Roesky
+
+
+
+
+
+/item
+
+
+
+item
+
+
+
+Research Statement
+
+The group members are working on two major aspects of inorganic chemistry. These are 1. Synthesis and structure of multi-metallic multi-nuclear complexes using metalloligands and studies of their properties, like dye adsorption properties and catalytic properties. 2. Synthesis and structure of simple air and moister stable transition metal complexes and their catalytic properties towards regio- and stereo- and enantioselective C - C, C - N, and C - O bond formation reaction and polymerization reaction. Apart from these recently we have also started working on the synthesis of metal-organic gels and studies on their dye adsorption and dye separation properties and their catalytic properties.
+
+
+/item
+
+
+
+item
+
+
+Publications
+
+Journal Publications
+
+C. K. Karan, S. Mallick, C. R. Raj, M. Bhattacharjee,"
+A Self Healing Metal Organic Hydrogel for All Solid Flexible Supercapacitor
+"
+Chem. Eur. J, 2019
+
+C. K. Karan,  M. Bhattacharjee,"
+A Copper Metal–Organic Hydrogel as a Catalyst for SO2 and CO2 Fixation under Ambient Conditions
+"
+Eur. J. Inorg. Chem, 2019
+
+C. K. Karanm M. Bhattacharjee,"
+Two Iron Complexes as Homogeneous and Heterogeneous Catalysts for the Chemical Fixation of Carbon Dioxide
+"
+Inorg. Chem., 2018
+
+M. C. Sau, Y. Rajesh, M. Mandal, Bhattacharjee,"
+Copper Catalyzed Regioselective N-?Alkynylation of Pyrazoles and Evaluation of the Anticancer Activity of Ethynyl-?Pyrazoles
+"
+ChemistrySelect, 2018
+
+Das D., Karan C. K., Bhattacharjee M. ,"
+Heterotrimetallic coordination polymers for dye adsorption and desorption
+"
+Polyhedron 124 51-61 (2017), 2017
+
+Karan C. K., Sau M. C., Bhattacharjee M.,"
+A copper(II) metal- organic hydrogel as a multifunctional precatalyst for CuAAC reactions and chemical fixation of CO2 under solvent free conditions
+"
+Chem. Commun. 53 1526-1529 (2017), 2017
+
+R. K. Jena, Y. Rajesh, M. Mandal, M. Bhattacharjee,"
+[(para-cymene)Ru(dppp)Cl][PF6] Catalyzed Stereospecific Synthesis of ODienyl
+Esters and Evaluation of the Anti-cancer Activity of a Long Chain Fatty
+Acid O-Dienyl Ester
+"
+Eur.J. Org.Chem. 2017(11) 1514-1519, 2017
+
+D. Das, M. Bhattacharjee,"
+Synthesis, Structure and Magnetic Properties of Trimetallic Coordination
+Polymers of Cobalt and Copper
+"
+Euro.J. Inorg.Chem 2017(21) 2828-2836, 2017
+
+Karan C. K., Bhattacharjee M. ,"
+Self- Healing and Moldable Metallogels as the Recyclable Materials for Selective Dye Adsorption and Separation
+"
+ACS Applied Materials & Interfaces 8 5526-5535 (2016), 2016
+
+Jena R. K., Das U. K., Ghorai A. , Bhattacharjee M.,"
+Ruthenium- Catalyzed Addition of Carboxylic Acids to Propargylic Alcohols: An Easy Route to O- Dienyl Esters and Their Tandem Atom- Transfer Radical Polymerization
+"
+Eur. J. Org. Chem. 2016(36) 6015-6021, 2016
+
+Das D., Deb D. , Sadhukhan D. , Bhattacharjee M. ,"
+Induction of chirality from ligand to the supramolecular helical packing in Mo(VI) - Ln(III) heterobimetallic complexes: Synthesis, structure and photoluminescence properties
+"
+Polyhedron 105 222-227 (2016), 2016
+
+Mandal S., Pan S. , Deb D. , Giri S. , Duley S. , Radenkovic S. , Cooper D. L., Bultinck P. , Ayyappan A. , Bhattacharjee M. , Chattaraj P. K.,"
+Three- dimensional networks containing rectangular Sr4 and Ba4 units: Synthesis, structure, bonding, and potential application for Ne gas separation
+"
+Int. J. Quantum Chem. 115 1501-1510 (2015), 2015
+
+Das D., Bhattacharjee M. ,"
+Synthesis and structure of heterobimetallic Mo- M [M = Na, Co, Ni and Zn] compounds and synthesis of nanostructured mixed metal oxides MMoO4 and MoO3 [M = Co, Ni and Zn] from the heterobimetallic complexes
+"
+Polyhedron 99 122-131 (2015), 2015
+
+Jena R. K., Bhattacharjee M.,"
+Ruthenium- Catalyzed Atom- Economical Stereo- and Regioselective Synthesis of Long- Chain Fatty Acid Enol Esters
+"
+Euro. J. Org. Chem - 6734-6738 (2015), 2015
+
+U. K. Das, R. K. Jena, M. Bhattacharjee ,"
+Synthesis, Structure and Catalytic Property of [Ru(dppp)2(CH3CN)Cl][BPh4] and Isolation of Catalytically Active [Ru(dppp)2Cl][BPh4]: Ruthenium Catalysed Alkyne Homocoupling and Tandem Alkyne Azide Cycloaddition
+"
+RSC Advances, 4, 21964 (2014), 2014
+
+Sinha A., Khatua S. , Bhattacharjee M.,"
+Synthesis and structure of [Ru(PPh3) 2(bipy) (MeCN) Cl] [BPh4] and it`s catalytic property towards regioselective and stereoselective allylation of phenols
+"
+J. Organomet. Chem 770 116-120 (2014), 2014
+
+Dasgupta S., Atta S. , Singh N. P., Deb D. , Kassel W. S., Bhattacharjee M.,"
+Synthesis and Structure of [Et3NH][Fe(HL)2] { H3L = L-2-(3, 5 di tert-butyl-2- hydroxybenzylamino)-succinic acid} and its Catalytic Activity Towards Efficient Photodegradation of dyes in presence of H2O2
+"
+Eur. J. Inorg. Chem. 5125-5134 (2014), 2014
+
+U. K. Das, S. Mandal, A. Anoop, M. Bhattacharjee,"
+Structure Selectivity Relationship in Ruthenium Catalyzed Regio- and Stereoselective Addition of Alkynes to Pyrazoles: An Experimental and Theoretical Investigation
+"
+J. Org. Chem. 2014, 79, 9979., 2014
+
+Maity A. K., Bhattacharjee M. , Roy S.,"
+SnCl2 insertion into Ir- Cl and Rh- Cl bonds: Synthesis, characterization and catalytic activity of three- legged piano- stool trichlorostannyl iridium and rhodium complexes
+"
+J. Organomet. Chem. 768 42-49 (2014), 2014
+
+De S. K., Bhattacharjee M. ,"
+Titanium(IV) nonmetallocene complex catalyzed aqueous homopolymerization and copolymerization of styrene and methyl methacrylate: An environment friendly approach to ultrahigh molecular weight polymer nanoparticles
+"
+J. Poly. Sci. A 51 1540-1549 (2013), 2013
+
+U. K. Das, M. Bhattacharjee
+,"
+Synthesis and Structure of [Ru(dppe)2(CH3CN)Cl][BPh4] and its Catalytic
+Application to Anti-Markovnikov Addition of Carboxylic Acids to Terminal
+Alkynes
+"
+J. Organomet. Chem. 2012, 700, 78., 2012
+
+U. K. Das, M. Bhattacharjee
+,"
+A Moisture and Air Stable Cationic Ruthenium Complex as Catalyst for Highly
+Atom - Economical Stereo- and Regioselective Vinylation of Azoles
+"
+Chem. Eur. J. 2012, 18, 5180, 2012
+
+D. Deb, S. Duley, S. Radenkovic, P. Bultinck, P. K. Chattaraj, M. Bhattacharjee
+,"
+Heterotrimetallic Compounds Containing Mo â€“ Li â€“ M [M = K, Rb, and Cs]
+Clusters: Synthesis, Structure, Bonding, Aromaticity and Theoretical
+Investigations of Li2M2 [M = K and Rb] and Cs4 Rings
+"
+Phys. Chem. Chem. Phys. 2012, 14, 15579, 2012
+
+D. Deb, M. Bhattacharjee
+,"
+Synthesis and Structure of Heterobimetallic Helical Polymeric Mo â€“ M(II) (M =
+Mn, Co, Zn, Cd or Ni) Complexes using a Flexidentate Metalloligand
+"
+Inorg. Chim Acta. 2011, 372, 286., 2011
+
+S. K De, M. Bhattacharjee
+,"
+Synthesis of High Molecular Weight Polymer Nanoparticles by [Cp2ZrCl2]
+Catalyzed Emulsion Polymerization
+"
+J. Polymn. Sci. Part A: Polymer Chemistry, 2011, 49, 3920., 2011
+
+P. K. Chattaraj, M. Bhattacharjee,"
+â€œSynthesis and Structure of Aromatic Alkali metal Clusters Supported by
+Molybdenum Metalloligandsâ€ in â€œAromaticity and Metal Clustersâ€ Ed.
+"
+Taylor & Francis/CRC Press, Florida, 2010, pp 333, 2010
+
+D. Deb, S. Giri, P. K. Chattaraj, M. Bhattacharjee
+,"
+Synthesis and Structure of a 3D Porous Network Containing Aromatic 1D Chains
+of Li6 Rings: Experimental and Computational Studies
+"
+J. Phys. Chem. A 2010, 114, 10871., 2010
+
+J. Tripathy, M. Bhattacharjee
+,"
+Control Over C â€“ O and C â€“ C Bond Formation: Ruthenium Catalyzed
+Regiospecific Addition of Carboxylic Acid and Stereoselective Dimerization of
+Alkyne
+"
+Tetrahedron Letters, 2009, 50, 4863., 2009
+
+S. K De, M. Bhattacharjee
+,"
+An Environmentally Benign Room Temperature Aqueous Homo- and
+Copolymerization of Styrene and Methylmethacrylate Catalyzed by
+[Cp2TiCl2]/NaBPh4
+"
+J. Polymn. Sci. Part A: Polymer Chemistry, 2009, 47, 6496., 2009
+
+S. Khatua, D. R. Roy, M. Bhattacharjee, P. K. Chattaraj
+,"
+Aromaticity in Alkali Metal Clusters: Role of the Metalloligand and the Size of
+the Metal Ion
+"
+J. Comp. Meth. Sci. Eng. 2008, 7, 395., 2008
+
+S. Khatua, D. R. Roy, P. Bultinck, M. Bhattacharjee and P. K. Chattaraj
+,"
+Possible Aromaticity in Alkali Cluster Chains
+"
+Phys. Chem. Chem. Phys. 2008, 10, 2421 (Cover Article)., 2008
+
+M. Bhattacharjee, B. N. Patra
+,"
+Early Transition metal Catalyzed Polymerization in Aqueous Medium: A Short
+Account of our Recent Endeavour.
+"
+Synthesis and Reactivity in Inorganic, Metal-Organic, and Nano-Metal Chemistry (Special issue), 2007, 37, 749, 2007
+
+S. Naskar, M. Bhattacharjee
+,"
+Regiospecific Solvent-Free Transfer Hydrogenation of alpha,beta-Unsaturated Carbonyl
+Compounds Catalyzed by a Cationic Ruthenium(II) Compound
+"
+Tetrahedron Letters, 2007, 48, 465., 2007
+
+S. Khatua, D. R. Roy, P. K. Chattaraj, M. Bhattacharjee
+,"
+Synthesis and Structure of 1 D Na6 Cluster Chain with Short Na-Na Distance:
+Organic Like Aromaticity in Inorganic Metal Cluster
+"
+Chem. Commun. 2007, 135., 2007
+
+S. Dasgupta, S. Khatua, V. Bertolasi, M. Bhattacharjee
+,"
+Synthesis and Characterization of Copper(II) Complexes Containing Tridentate
+Modified Amino Acid Ligands, [CuL(H2O)(Pyz)] [L = {(3,5 â€“ Di â€“ tert â€“butyl - 2
+â€“ hydroxybenzyl)amino}acetic acid and S(-)2-(3,5-Di-tert-butyl-2-hydroxybenzylamino)-
+3-methyl-butyric acid; Pyz = Pyrazole] and Their Oxidation to
+Copper(III) Coordinated Phenoxyl Radical
+"
+Polyhedron, 2007, 26, 2574., 2007
+
+S. Naskar, M. Bhattacharjee
+,"
+Selective N-Monoalkylation of Aniline Catalyzed by a Cationic Ruthenium (II)
+Compound
+"
+Tetrahedron Letters, 2007, 48, 3367., 2007
+
+S. Khatua, T. Harada, R. Kuroda, M. Bhattacharjee
+,"
+Solvent Dependent Assembly and Disassembly of a Hydrogen Bonded Helical
+Structure in a Co-Mo Bimetallic Complex
+"
+Chem. Commun. 2007, 3927., 2007
+
+M. Kar, A. Basak, M. Bhattacharjee
+,"
+Synthesis and Reactivity of Cyclam-Based Enediynes
+"
+Tetrahedron Letters, 2006, 47, 117., 2006
+
+B. N. Patra, M. Bhattacharjee
+,"
+Cp2VCl2-Catalyzed Aqueous Polymerization Using Oxygen as a Cocatalyst: The
+Remarkable Effect of Oxygen on the Molecular Weights and Yields of the
+Polymers
+"
+J. Polymn. Sci. Part A: Polymer Chemistry, 2006, 44, 2749., 2006
+
+M. Bhattacharjee, B. N. Patra
+,"
+Metal Catalyzed Organic Transformations in Water: From Bromination to
+Polymerization
+"
+J. Chem. Sci. 2006, 118, 583 (Special Issue)., 2006
+
+S. Khatua, H. Stoeckli-Evans, T. Harada, R. Kuroda, M. Bhattacharjee
+
+,"
+Helicity Induction Through Hydrogen Bonding and Spontaneous Resolution of a
+Bimetallic Nickel Complex Coordinated to an Octahedral Metalloligand
+"
+Inorg. Chem. 2006, 45, 9619., 2006
+
+M. Kar, A. Basak, M. Bhattacharjee
+,"
+Photoisomerization as a trigger for Bergman cyclization: Synthesis and reactivity
+of azoenediynes
+"
+Bioorg. Med. Chem. Lett. 2005, 15, 5392., 2005
+
+B. N. Patra, M. Bhattacharjee
+
+,"
+Synthesis of High Molecular Weight Polystyrene and Poly(Methyl Methacrylate)
+with Low Polydispersity by [Cp2ZrCl2] Catalyzed Aqueous Polymerization
+"
+J. Polymn. Sci. Part A: Polymer Chemistry, 2005, 43, 3797., 2005
+
+B.N. Patra, M. Bhattacharjee
+,"
+Early Transition Metal Catalyzed Aqueous Emulsion Copolymerization:
+Copolymerization of Styrene and Methyl Methacrylate by Cp2TiCl2 in
+Aqueous Medium
+"
+J. Polymn. Sci. Part A: Polymer Chemistry, 2005, 43, 3707., 2005
+
+S. Khatua, S. Dasgupta, K. Biradha, M. Bhattacharjee
+,"
+Self-Assembly of an Alkali Metal Cluster Stabilized by a New Flexidentate
+Metalloligand: Formation and Structure of Heterobimetallic Na-Mo and Cs-Mo
+2D Networks
+"
+Eur. J. Inorg. Chem. 2005, 5005., 2005
+
+S. Naskar, M. Bhattacharjee
+,"
+Ruthenium Cationic Species for Transfer Hydrogenation of Aldehydes: Synthesis
+and Catalytic Properties of [(PPh3)2Ru(CH3CN)3Cl]+[A]- {A = BPh4 or ClO4} and
+Structure of [(PPh3)2Ru(CH3CN)3Cl]+[BPh4]-
+"
+J. Organomet. Chem. 2005, 690, 5006., 2005
+
+M. Bhattacharjee, Braja N. Patra
+,"
+[Cp2TiCl2] as Polymerization Catalyst in Aqueous Medium: Polymerization of
+Styrene in Water
+"
+J. Organomet.Chem. 2004, 689, 1091., 2004
+
+M. Bhattacharjee, B. N. Patra
+,"
+[Cp2TiCl2] Catalyzed Polymerization in Water: Polymerization of
+Methylmethacrylate to a High Molecular Weight Polymer
+"
+Polymer, 2004, 45, 3111., 2004
+
+J. Sinha, S. Layek, G. C. Mandal, M. Bhattacharjee
+,"
+A green Hunsdiecker Reaction: Synthesis of beta - Bromo Styrenes form the
+Reaction of alpha, beta - Unsaturated Aromatic Carboxylic Acids with KBr and H2O2
+Catalysed by Na2MoO4 . 2H2O in Aqueous Medium
+"
+Chem. Commun., 2001, 1916., 2001
+
+D. Chakraborty, V. Chandrasekhar, M. Bhattacharjee, R. Kraetzner, H. W.
+Roesky, M. Noltemeyer, H. D. Schmidt
+,"
+Metal Alkoxide as Versatile Precursors for Group 4 Phosphonates: Synthesis and
+X-ray Structure of a Novel Organosoluble Zirconium Phosphonate
+"
+Inorg. Chem., 2000, 39, 23., 2000
+
+R. Murugavel, M. Bhattacharjee, H. W. Roesky
+
+,"
+Organo Silanetriols: Model Compounds and Potential Precursors for
+MetalContaining Silicate Assemblies. A Review.
+"
+Appl. Organomet. Chem. 1999, 13, 227., 1999
+
+D. Chakraborty, M. Bhattacharjee, R. Kraetzner, H. W. Roesky, I. Uson, H.
+G. Schimdt
+,"
+First Structurally Characterized Organometallic Chloro Oxo-Peroxo Compounds
+of Molybdenum and Tungsten.
+"
+Organometallics, 1999, 18, 106., 1999
+
+H. Hatop, H. W. Roesky, T. Labahn, C. Rupken, G. M. Sheldrick, M.
+Bhattacharjee
+,"
+Formation of Very Weakly Interacting Organometallic Cation-Anion Systems
+Using Pearsonâ€™s HSAB Concept: Synthesis and Structures of [Ag(Toluene)3]+
+[{((SiMe3)3C)2Al2F5}2Li]- and [AlF2(THF)4]+ [{(SiMe3)3C}2Al2F5]-.
+"
+Oragnometallics, 1998, 17, 4326., 1998
+
+M. Bhattacharjee, R. Datta
+,"
+Synthesis, Characterisation, and Copper(II)-Assisted P-N Bond Cleavage of
+Bis(3,5-dimethylpyrazolyl)chlorophosphine Oxide and Isolation and
+Characterisation of 3,5-Dimethylpyrazole Complexes of Copper(II).
+"
+Ind. J. Chem. 1997, 36A, 593., 1997
+
+J. Mukherjee, S. Ganguly, M. Bhattacharjee
+,"
+Synthesis, Characterisation, and Reactivity of Vanadium(V) Complexes
+Containing Coordinated Peroxide and Histidine- A Model for the Active Site of
+the Enzyme Bromoperoxidase.
+"
+Ind. J. Chem. 1996, 35A, 471., 1996
+
+M. Bhattacharjee, R. Datta
+,"
+Synthesis of a New Macrocyclic Ligand With Six Amide Receptor Sites.
+"
+Tetrahedron Letters, 1996, 37, 3579., 1996
+
+Conference Publications
+
+
+/item
+
+
+
+item
+
+
+
+Projects
+
+
+SYNTHESIS OF LOW MOLECULAR WEIGHT GELATORS FOR THE SYNTHESIS OF METAL-ORGANIC GELS AND IMMOBILIZED COMPLEXES AND STUDIES OF THEIR DYE ADSORPTION AND CATALYTIC PROPERTIES
+Client :   SERB
+Consultant :
+Co-Consultant(s) :
+
+SYNTHESIS, STRUCTURE AND CATALYTIC PROPERTIES OF RUTHENIUM (II) AND RUTHENIUM (III) COMPLEXES CONTAINING NITROGEN AND PHOSPHORUS DONOR LIGANDS
+Client :   SERB
+Consultant :
+Co-Consultant(s) :
+
+SETTING UP A RESEARCH & DEVELOPMENT CENTRE FOR DAMODAR VALLEY CORPORATION AT KOLKATA (PHASE-I)
+Client :   DVC
+Consultant :
+Co-Consultant(s) :
+
+SYNTHESIS, STRUCTURE AND REACTIVITY OF BIMETALLIC COMPLEX BY USING METALOLIGANDS
+Client :   CSIR
+Consultant :
+Co-Consultant(s) :
+
+
+/item
+
+
+
+item
+
+
+
+Awards and Recognition
+
+No Awards Added yet!
+
+
+/item
+
+
+
+item
+
+
+
+Courses Taught
+
+
+Chemistry
+(
+CY11001
+)
+
+
+Chemistry Laboratory
+(
+CY19001
+)
+
+
+/item
+
+
+
+item
+
+
+
+Patents
+
+No Patents Added Yet!
+
+
+/item
+
+
+
+item
+
+
+
+Research Area
+
+
+
+1) Synthetic Inorganic Chemistry
+
+Download Research File
+
+We are interested in the synthesis of mononuclear and hetero-multinuclear transition metal complexes and their structure.
+
+
+
+2) Catalysis
+
+Download Research File
+
+We are interested in the synthesis of simple transition metal complexes, their structure and catalytic properties towards C - C, C - N, and C - O bond formation.
+
+
+
+3) Metal-organic gels
+
+Download Research File
+
+We are interested in the synthesis of suitable ligands for the formation of metal - organic gels and exploration of their catalytic properties.
+
+
+
+/item
+
+
+
+
+
+
+Group Members
+
+No Research Group Added Yet!
+
+
+
+
+Group Alumni
+
+No Research Group Added Yet!
+
+
+
+
+
+
+
+
+/
+
+/
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

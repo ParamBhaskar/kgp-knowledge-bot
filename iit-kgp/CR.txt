@@ -1,0 +1,842 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Cryogenic  Engineering
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+Cryogenic Engineering Centre came into being in 1976 on the recommendation of Nayudumma Committee for the advancement of cryogenics and cryogenic engineering. This is a multidisciplinary unit comprising of Physics, Mechanical Engineering, Electrical Engineering and Chemical Engineering. It was established to generate expert manpower in this niche area of science and technology through teachin
+...
+Read More
+
+
+Cryogenic Engineering Centre came into being in 1976 on the recommendation of Nayudumma Committee for the advancement of cryogenics and cryogenic engineering. This is a multidisciplinary unit comprising of Physics, Mechanical Engineering, Electrical Engineering and Chemical Engineering. It was established to generate expert manpower in this niche area of science and technology through teaching and research. The Centre conducts doctoral programs besides offering M. Tech and M.S. courses in Cryogenic Engineering. It offers several electives related to cryogenics at the B. Tech level. The Centre conducts continuing educational programs at the national and international level for industry professional, college teachers and students beyond IIT Kharagpur. Being a center of excellence, sponsored research and consultancy remain at the core of activities in the center. Major research areas pursued at the Centre include Quantum Materials and Applied Superconductivity, Vacuum Technology, Gas Separation and Purification, Refrigeration and Liquefaction of Gases, Cryogenic Food Processing, Natural Gas and Hydrogen Energy, Air Separation Technology, Cryogenic Process Engineering, Cryogenic Instrumentation etc. A distinct indicator of the research activities at the Centre is the good number of publications. Besides these, research facilities and cryogen-production facilities have been substantially modernized through significant bi-nation collaboration under Indo-FRG Cooperation in Cryogenic Engineering. The Centre maintains an uninterrupted production of liquid-nitrogen and caters to the whole institute and its neighborhood.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/CR?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Venimadhav  Adyam
+Head of the Centre
+
+
+head@cryo.iitkgp.ac.in
+
+
++91-3222-282258									  |
++91-3222-282258
+
+
+
+
+
+Role of cryogenics in space technology and superconductivity is well known. Oxygen used in hospitals, steel plants and in welding is produced by cryogenic means. Natural gas that is fed into the automobiles is brought in ships from abroad in cryogenically liquefied form. Similarly, there are many scientific and industrial processes that demand appl
+...
+Read More
+
+
+Role of cryogenics in space technology and superconductivity is well known. Oxygen used in hospitals, steel plants and in welding is produced by cryogenic means. Natural gas that is fed into the automobiles is brought in ships from abroad in cryogenically liquefied form. Similarly, there are many scientific and industrial processes that demand application of cryogenics for their execution or improvement of efficiency. Particle accelerators cannot operate without the magnets being cooled by liquid helium. Whether it is electronics, production technology, dairy engineering or generation and transmission of electrical power, cryogenics has to be applied. However, science and technology of cryogenics have to be learnt through studies and research. It is challenging to learn the technology at temperatures below minus 150 degree Centigrade. Our former students are placed all over India and the World, in industry, teaching and research. We invite young students to take up the challenge of learning and applying cryogenics for the benefit of the nation.
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+
+
+
+
+Fist (High Field Low Temperature Facility)
+Fist (Vacuum Hot Press)
+Liquid Helium Plant
+Ln2 Production And Distribution
+Pg First Year Lab
+Pg Lab Superconductivity
+Quantum Materials; Electrocaloric And Multicaloric Facility
+Vacuum Technology
+Workshop
+
+
+
+
+
+Applied Superconductivity
+Carbon capture, sequestration and use
+Cryogenic energy storage
+Cryogenic Engineering
+Cryogenic equipments
+Cryogenic refrigeration
+Cryogenic rocket propulsion
+Cryogenic turbines and turbopumps.
+Cryosorption Storage of Hydrogen
+Electric Power and Energy Systems
+Heat Exchanges: PlateFin, Minichannel
+Heat Transfer in Metal Foam
+LNG technology
+Multiferroics and Multicaloric effect
+Perforated plate matrix heat exchanger
+Power Systems
+Process Intensification
+Process modelling and simulation
+Quantum Materials and Applications
+Sensors & Actuators
+Simulation of Hydrogen, He liquefiers
+Sodium ion batteries
+Soft Computing and Control
+Solid  Sorption Cooling
+Spintronics and magnetic field sensors
+Storage and transfer of  LH2,  LNG,  LOX
+Thin film rechargeable batteries
+Two phase flow and Bubble Dynamics
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,924 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Aerospace Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Akshay Prakash
+
+
+
+
+
+Amardip Ghosh
+
+
+
+
+
+Anup Ghosh
+
+
+
+
+
+Arnab Roy
+
+
+
+
+
+Bhrigu Nath Singh
+
+
+
+
+
+Chetankumar Sureshbhai Mistry
+
+
+
+
+
+Dipak Kumar Maiti
+
+
+
+
+
+Kalyan Prasad Sinhamahapatra
+
+
+
+
+
+Manoranjan Sinha
+
+
+
+
+
+Mira Mitra
+
+
+
+
+
+Mohammed Rabius Sunny
+
+
+
+
+
+Mrinal Kaushik
+
+
+
+
+
+Naba Kumar Peyada
+
+
+
+
+
+Prasun Jana
+
+
+
+
+
+Ratan Joarder
+
+
+
+
+
+Sandeep Saha
+
+
+
+
+
+Sikha Hota
+
+
+
+
+
+Somnath Ghosh
+
+
+
+
+
+Srinibas Karmakar
+
+
+
+
+
+Sunil Manohar Dash
+
+
+
+
+
+Suresh Chandra Pradhan
+
+
+
+
+
+Susmita Bhattacharyya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sikha Hota
+
+
+
+Associate Professor
+
+Aerospace Engineering
+
+
++91-3222-284500
+
+
+sikhahota@aero.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Missile Guidance
+
+Collision  avoidance
+
+Multi-agent Systems
+
+Optimal Path Planning of UAVs
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Guidance and control of unmanned vehicles.
+
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Sandip Singha
+
+Area of Research:
+Path Planning for Drones in Cluttered Natural Environments
+
+
+
+
+
+Sayantan Pal
+
+Area of Research:
+Waypoint following in Dynamic Environment
+
+
+
+
+
+Soumitra Ray
+
+Area of Research:
+Cooperative path planning and control
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Lyapunov Guidance Vector Field-Based Waypoint Following by Unmanned Aerial Vehicles
+by
+Harinarayana T., Krishnan S.V., Hota S. Journal of Guidance, Control, and Dynamics 48 192-202 (2025)
+
+Vector field guidance for standoff target tracking
+by
+Harinarayana T., Hota S., Kushwaha R. Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering  - (2022)
+
+Time-optimal moving target interception with impact angle constraint
+by
+Singh N. K., Hota S. Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering  - (2022)
+
+FOV constrained guidance law for nonstationary nonmaneuvering target interception with any impact angle
+by
+Singh N.K., Hota S. Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering  - (2021)
+
+Three-dimensional waypoint following for fixed-wing unmanned aerial vehicles in obstacle-filled environments
+by
+Singh N.K., Hota S. Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering 234 640-654 (2020)
+
+Waypoint-Based Trajectory Planning of Fixed-Wing MAVs in 3D Space
+by
+S. Hota and D. Ghose Journal of Intelligent and Robotic Systems doi:10.1007/s10846-016-0415-3 1-19 (2016)
+
+Optimal spatial path planning for an unmanned aerial vehicle
+by
+S. Hota and D. Ghose Journal of Aircraft Vol. 51 681-688 (2014)
+
+Curvature-constrained trajectory generation for waypoint following
+by
+S. Hota and D. Ghose Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering Vol. 228 2066-2082 (2013)
+
+Optimal trajectory generation for convergence to a rectilinear path
+by
+S. Hota and D. Ghose Journal of Intelligent and Robotic Systems Vol. 75 223-242 (2013)
+
+Optimal trajectory planning for path convergence in 3D space
+by
+S. Hota and D. Ghose Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering Vol. 228 766-780 (2013)
+
+Time-optimal convergence to a rectilinear path in the presence of wind
+by
+S. Hota and D. Ghose Journal of Intelligent and Robotic Systems Vol. 74 791-815. (2013)
+
+Conferences
+
+Optimized UAV Path Planning to a Straight Line Using Modified Dubins Path
+by
+Sunil R., Pal S. , Hota S. ICMRACC-2025 conference  - (2025)
+
+Smooth Trajectory Generation for Gap Traversal by UAVs
+by
+Singha S., Pal S. , Hota S. SPACE 2025  - (2025)
+
+Impact Angle Constrained 3D Guidance Law for Stationary Target Interception
+by
+Sahu N. K., Pal S. , Hota S. SPACE2025  - (2025)
+
+Vector Field Guidance with Curvature Constraint for UAVs
+by
+Pal S., Hota S. AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2025  - (2025)
+
+Nonlinear Control Law for Path Following by UAVs
+by
+Pal S., Hota S. 2024 10th Indian Control Conference, ICC 2024 - Proceedings  476-481 (2024)
+
+Look Angle Constrained Guidance Law for Stationary Target Interception in 3D
+by
+Kumar A., Singh N.  K., Hota S. AIAA Scitech 2022  - (2023)
+
+Time-optimal Bezier Curves for Straight-line and Circular Path Convergence 3D Space
+by
+Pal S., Hota S. 2023 9th Indian Control Conference, ICC 2023 - Proceedings  365-370 (2023)
+
+Geometric Collision Avoidance Algorithm for Uncrewed Flight Vehicle
+by
+Ray S., Hota S. 22nd IFAC ACA 2022  - (2022)
+
+Impact Angle Constrained Guidance Law for Intercepting Non-maneuvering Targets Avoiding Obstacles
+by
+Dharmendrabhai P.D., Gholap A., Singh N.K., Hota S. AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2022  - (2022)
+
+Impact Angle Constrained Time-Optimal Guidance Law for Stationary Target Interception in 3D
+by
+Kumar A., Singh N.K., Hota S. AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2022  - (2022)
+
+Collision Avoidance with Optimal Path Replanning for Mobile Robots
+by
+Mohta V., Dimri S., Ravichandran H., Hota S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13054 LNAI 315-325 (2021)
+
+Coordinated Standoff Target Tracking by Multiple UAVs in Obstacle-filled Environments
+by
+Harinarayana T., Hota S. 2021 7th Indian Control Conference, ICC 2021 - Proceedings  111-116 (2021)
+
+Lyapunov Vector Field Based Guidance Algorithm for Standoff Target Tracking by Formation Flight
+by
+Gopalabhatla A., Harinarayana T., Hota S. 2021 International Conference on Unmanned Aircraft Systems, ICUAS 2021  129-136 (2021)
+
+Minimum-Time Path Convergence for UAVs in Wind Using Vector Field Guidance
+by
+Navsalkar A., Hota S. 2021 7th Indian Control Conference, ICC 2021 - Proceedings  33-38 (2021)
+
+A Lyapunov Guidance Vector Field Based Continuous Curvature Path Generation for Waypoint following of UAVs
+by
+Harinarayana T., Krishnan S.V., Hota S., Kushwaha R. 2021 International Conference on Unmanned Aircraft Systems, ICUAS 2021  498-506 (2021)
+
+A Lyapunov Guidance Vector Field Based Continuous Curvature Path Generation for Waypoint Following of UAVs
+by
+Harinarayana T., Krishnan S.  V., Hota S. , Kushwaha R. 2021 INTERNATIONAL CONFERENCE ON UNMANNED AIRCRAFT SYSTEMS  498-506 (2021)
+
+Three Dimensional Optimal Path Generation and Tracking for Quadrotors in Dynamic Environment
+by
+Ravichandran H., Yadla S. , Hota S. 2021 INTERNATIONAL CONFERENCE ON UNMANNED AIRCRAFT SYSTEMS ICUAS 21  120-128 (2021)
+
+Moving target interception guidance law for any impact angle with field-of-view constraint
+by
+Singh N.K., Hota S. AIAA Scitech 2021 Forum  1-14 (2021)
+
+Three Dimensional Optimal Path Generation and Tracking for Quadrotors in Dynamic Environment
+by
+Hariharan R., Yadla S., Hota S. 2021 International Conference on Unmanned Aircraft Systems, ICUAS 2021  120-128 (2021)
+
+Moving target interception guidance law for any impact angle with field-of-view constraint
+by
+Singh N.K., Hota S. AIAA Scitech 2021 Forum  1-14 (2021)
+
+Lyapunov Vector Field Guidance for Convergence to a Straight line Path
+by
+Harinarayana T., Singh N.  K., Hota S. AeSI 2020 on Aviation Technology Current Scenario  - (2020)
+
+Three-Stage Proportional Navigation for Intercepting Stationary Targets with Impact Angle Constraints
+by
+Ranjan A., Hota S., Singh N.K. 2019 6th Indian Control Conference, ICC 2019 - Proceedings  379-384 (2019)
+
+Optimal path generation for simultaneous rendezvous of fixed-wing uavs in 3d dynamic environments
+by
+Mitra B.C., Hota S. AIAA Scitech 2019 Forum  - (2019)
+
+Waypoint following for fixed-wing MAVs in 3D space
+by
+Singh N.K., Hota S. AIAA Guidance, Navigation, and Control Conference, 2018  - (2018)
+
+Coordinated Path Planning and Simultaneous Rendezvous of Unmanned Aerial Vehicles
+by
+Kumar S., Hota S. International Conference on Theoretical, Applied, Computational and Experimental Mechanics  - (2017)
+
+Time-Optimal Convergence of Fixed-Wing UAVs to a Circular Path in Steady UniformWind
+by
+Ranjan A., Hota S. International Conference on Theoretical, Applied, Computational and Experimental Mechanics  - (2017)
+
+Optimal path planning for fixed-wing UAVs in 3D space
+by
+Singh N. K., Hota S. International Conference on Theoretical, Applied, Computational and Experimental Mechanics  - (2017)
+
+Enhanced exploitation of long endurance UAV s electro-optical payload for improved surveillance
+by
+Kumar V., Shukla U. , Dutta P.  K., Hota S. Proceedings of 7th International Conference on Theoretical, Applied, Computational and Experimental Mechanics  - (2017)
+
+Book
+
+Aerospace and Associated Technology
+by
+Sinhamahapatra K. P., Ghosh A. , Joarder R. , Hota S.   - (2022)
+
+Edited Volume
+
+Conference Proceedings
+by
+Ghosh A., Sinhamahapatra K.  P., Joarder R. , Hota S. Proceedings of the Joint Conference of ICTACEM 2021, APCATS 2021, AJSAE 2021 and AeSI 2021  1-400 (2022)
+
+Book of Abstracts
+by
+Ghosh A., Sinhamahapatra K.  P., Joarder R. , Hota S. Joint Conference of ICTACEM 2021, APCATS 2021, AJSAE 2021 and AeSI 2021  1-211 (2021)
+
+Others
+
+Collision avoidance with optimal path replanning of fixed-wing unmanned aerial vehicles
+by
+Ravichandran H., Hota S. Journal of Guidance, Control, and Dynamics 44 2118-2125 (2021)
+
+Book Chapter/Section
+
+Trends in Intelligent Robotics (Eds. P. Vadakkepat and J.-H. Kim), Communications in Computer and Information Science, Springer-Verlag
+by
+S. Hota and D. Ghose Rectilinear path following in 3D space  210-217 (2010)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Path Planning of Autonomous Vehicles
+Cooperative Path Planning of Autonomous Vehicles
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Nikhil Kumar Singh (2022)
+
+Area of Research:
+Path planning of unmanned vehicles
+
+Thesis Title:
+Impact Angle Based Guidance Laws for Unmanned Aerial Vehicles
+
+
+
+
+
+Tammineni Harinarayana (2024)
+
+Area of Research:
+Cooperative path planning of unmanned vehicles
+
+Thesis Title:
+Vector Field Guidance for Autonomous Vehicles
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+9
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,1498 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Sanjib Kumar Patra
+
+
+Terpyridyl appended poly(metaphenylene-alt-fluorene) pi-conjugated fluorescent polymers: Highly selective and sensitive turn off probes for the detection of Cu2+.
+
+Authors :
+Amit Sil, Sk Najmul Islam and Sanjib K. Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Sensors    Actuators: B. Chemical, 2018, 25, 618-628.,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+A Highly Selective, Sensitive and Reusable BODIPY Based `OFF/ON` Fluorescence Chemosensor for the Detection of Hg2+ Ions.
+
+Authors :
+Apurba Maity, Amit Sil, Subhra Nad and Sanjib K. Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Sensors    Actuators: B. Chemical, 2018, 255, 299-308. ,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Ruthenium(II) complexes of 4`-(aryl)-2,2`:6`,2``-terpyridyl ligands as simple catalysts for transfer hydrogenation of ketones.
+
+Authors :
+Apurba Maity, Amit Sil and Sanjib K. Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Inorg. Chem. 2018, In press, DOI: 10.1002/ejic.201800585 ,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, structure, photophysical and electrochemical properties of Ru(II) complexes of arylene-vinylene terpyridyl conjugates.
+
+Authors :
+Amit Sil, Sabyasachi Roy Chowdhury, Sabyashachi Mishra* and Sanjib K. Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Dalton Trans., 2018, 47, 9877-9888.,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Diruthenium(II) capped oligothienylethynyl bridged highly soluble organometallic wires exhibiting long-range electronic coupling.
+
+Authors :
+Sourav Saha Roy, Amit Sil, Dipanjan Giri, Sabyasachi Roy Chowdhury, Sabyashachi Mishra* and Sanjib K. Patra*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Dalton Trans., 2018, In press, DOI: 10.1039/C8DT01818A. ,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, Photophysical and Concentration Dependent Tunable Lasing Behavior of 2,6-Diacetynyl Functionalized BODIPY Dyes.
+
+Authors :
+Apurba Maity, Anirban Sarkar, Amit Sil, Shivakiran Bhaktha B. N.* and Sanjib K. Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New Journal of Chemistry, 2017, 41, 2296-2308.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Achieving Yellow Emission by Varying Donor/Acceptor Units in Rod-shaped Fluorenyl-alkynyl Based pi-Conjugated Oligomers and Their Binuclear Gold(I) Alkynyl Complexes.
+
+Authors :
+Sk Najmul Islam, Amit Sil and Sanjib K. Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Dalton Trans., 2017, 46, 5918-5929.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+A Mild Rhodium Catalyzed Direct Synthesis of Quinolones from Pyridones: Application in the Detection of Nitroaromatics.
+
+Authors :
+Aniruddha. Biswas, Dipanjan Giri, Debapratim. Das, A. Dey, Sanjib. K. Patra* and Rajarshi Samanta*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Organic Chemistry, 2017, 82, 10989-10996.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Arylene-vinylene Terpyridine Conjugates: Highly Sensitive, Reusable and Simple Fluorescent Probes for the Detection of Nitroaromatics.
+
+Authors :
+Amit Sil, Dipanjan Giri and Sanjib K. Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Materials Chemistry C, 2017, 5, 11100-11110.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and characterization of 1,2,3-triazole appended polythiophene based reusable fluorescent probes for the efficient detection of trace nitroaromatics.
+
+Authors :
+Dipanjan Giri, Sk Najmul Islam and Sanjib K. Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer, 2017, 134, 242-253.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+A phenylene-vinylene terpyridine conjugate fluorescent probe for distinguishing Cd2+ from Zn2+ with high sensitivity and selectivity.
+
+Authors :
+Amit Sil, Apurba Maity, Dipanjan Giri and Sanjib K Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Sensors    Actuators: B. Chemical, 2016, 226, 403-411.,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Benzodithieno-imidazole based pi-conjugated fluorescent polymer probe for selective sensing of Cu2+.
+
+Authors :
+Dipanjan Giri and Sanjib K Patra*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 2015, 5, 79011-79021. ,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Dimensional Control of Block Copolymer Nanofibers with a pi-Conjugated Core: Crystallization-Driven Solution Self-Assembly of Amphiphilic Poly(3-hexylthiophene)-b-poly(2-vinylpyridine)
+
+Authors :
+J. Gwyther, J. B. Gilroy, P. Rupar, D. J. Lunn, E. Kynaston, S. K. Patra, G. Whittell, M. A. Winnik*, and I. Manners*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur. J, 2013, 19, 9186-9197.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Tetragonal and Helical Morphologies from Polyferrocenylsilane block Polyelectrolytes via Ionic Self-assembly
+
+Authors :
+R. Ahmed, S. K. Patra, I. W. Hamley, I. Manners*, C. F. J. Faul*.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Am. Chem. Soc., 2013, 135, 2455-2458. ,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

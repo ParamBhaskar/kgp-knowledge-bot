@@ -1,0 +1,1199 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Cryogenic  Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhay Singh Gour
+
+
+
+
+
+Indranil Ghosh
+
+
+
+
+
+Parthasarathi Ghosh
+
+
+
+
+
+Pavitra Sandilya
+
+
+
+
+
+Tapas Kumar Nandi
+
+
+
+
+
+Vaisakh Vadakkumbatt
+
+
+
+
+
+Venimadhav  Adyam
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Abhay Singh Gour
+
+Ph.D., Indian Institute of Science, Bangalore
+
+Assistant Professor Grade-I
+
+Cryogenic  Engineering
+
+
++91-3222-203222-283586
+
+
+abhay@cryo.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Electric Power and Energy Systems
+
+Power Systems
+
+Applied Superconductivity
+
+Soft Computing and Control
+
+Sensors & Actuators
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My main areas of research are Cold Electronics, cryo-instrumentation, cryogenic process control, superconductor cables, Superconducting Magnet Energy Storage (SMES) system, High Temperature Superconductor based extremity – MRI, superconducting motors and Superconducting Fault Current Limiters (SFCL). Currently, I am in-charge of Cold Electronics and Control Laboratory (CEC-Lab) at Cryogenic Engineering Centre. The research details of the lab are as follows:
+Cold Electronics, cryo-instrumentation:
+Research and development of electronic circuits and sensors operational at low temperatures (from 300 K down to 4.2 K) is an on-going laboratory activity and are used for closed loop control of cryogenic processes. Recently, a cost-effective cold electronics based multiplexing electronic boards were developed to interface 128 temperature HTS superconducting devices.
+
+Calibration facility to calibrate cryogenic flow metes using sub-cooled liquid nitrogen is developed. In addition, temperature sensor calibration from room temperature to below 20K is developed and is being currently used for calibrating ISRO’s temperature sensors.
+Cryogenic Process Control
+:
+The facilities to conduct research in the field of cryogenic process control are being established which involves automatic control of cryogenic control valves, cryogenic turbine flow meters, vacuum assisted sub-cooling unit, vacuum insulated transfer lines, cryogenic dewars, Turbomolecular based high vacuum system and NI-DAQ systems are the major devices currently available to realize hardware loop in configuration for cryogenic process control applications.
+HTS Superconductor for Power Applications
+:
+The High Temperature Superconductor Power Applications laboratory is currently developing India’s first superconducting power cable to operate at 1kV, 1kA for the research project sponsored by CPRI, Bengaluru. This extensive research work involves the integration of cryogenic process control, cryo-instrumentation, vacuum technology and superconducting technology to realize any superconducting power application device.
+In addition, Superconducting Magnetic Energy Storages systems are also under development for the project sponsored by BRNS.  The lab is also working on indigenous development of superconducting magnets for extremity MRI.
+
+
+All Publications
+
+
+Energy Storage with Superconducting Magnets: Low-Temperature Applications
+by
+Gour A. S.  Low-Temperature Technologies and Applications  1-20 (2025)
+
+Calibration of a Cryogenic Turbine based Volumetric Flow Meter (CTVFM) using sub-cooled Liquid Nitrogen and solution for its practical issues
+by
+De Souza I., Sarkar A. , Anand A. , Sarkar M. , Kumar J.  S., Gour A.  S., Rao V.  V.  IEEE Sensors 21 12077-12083 (2021)
+
+Optimal R-SFCL Location in Power Grid
+by
+Gour A. S.  Techniques and Innovation in Engineering Research  41-50 (2023)
+
+PATENT PUBLISHED: Multilayer planar Inductor based proximity sensor and associated electronics operating down to liquid Helium temperature
+by
+Sagar P., Gour A.  S., Karunanithi R.    - (2019)
+
+Development of Test Setup for I-V Characterization of High-Temperature Superconductor Under Strain
+by
+Anand A., Wu Z. , Gour A.  S., Kiss T. , Datta T.  S.  Journal of superconductivity and novel magnetism 38 1-10 (2025)
+
+A Numerical Study on Homogeneity and Central Field with Axial Spacing between DP coils of HTS Magnet at 65K
+by
+Chand S. K., Anand A. , Gour A.  S., Datta T.  S., Bhunia U.  Cryogenics  - (2024)
+
+Effect of geometry on shrinkage of cryostats for HTS cables
+by
+De Souza I.,  N. , Gour A.  S., Rao V.  V.  Progress in Superconducvtivity and Cryogenics 23 32-39 (2023)
+
+Influence of water content on the dielectric characteristics of LN2 impregnated PPLP for HTS power cables
+by
+Sarkar M., De Souza I. , Hassan H.  K., Gour A.  S., Rao V.  V.  IEEE Transactions on Dielectrics and Electrical Insulation  - (2023)
+
+Novel-Shape-Based HTS Magnet Coil for SMES Application
+by
+Anand A., Gour A.  S., Datta T.  S., Rao V.  V.  Journal of Superconductivity and Novel Magnetism  01-11 (2023)
+
+Study on HTS SMES Coil for Optimized Dimension
+by
+Datta T. S., Gour A.  S.  IEEE Transactions on Applied Superconductivity 33 - (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+: Design and development of Moving Magnet Type Pressure Wave Generator (PWG) for 4 K Space-worthy Stirling Type Pulse Tube Cryocooler
+KCSTC
+Calibration, testing and  characterization of sensors, devices and materials under cryogenic and vacuum environment.
+Various Users, Participants
+Design and development of Moving Magnet Type Pressure Wave Generator (PWG) for 4 K Space-worthy Stirling Type Pulse Tube Cryocooler
+KCSTC
+Thermal and electrical characterization of dielectric material for HTS cable at 77K and below.
+CENTRAL POWER RESEARCH INSTITUTE
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of Pulsating Solid Sorption Cooler
+Science and Engineering Research Board (SERB)
+Onsite deployable ultrathin dressing by hand-held device for bed sore application.
+Indian Council of Medical Research, Dept. of Health Research, Ministry of Health  and  Family Welfare
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arijeet Roy Chowdhury
+
+Area of Research:
+Design and development of HTS based SFCL
+
+
+
+
+
+Divya Kumar Sharma
+
+Area of Research:
+Design of superconductor based synchronous motor
+
+
+
+
+
+Senthil Kumar J
+
+Area of Research:
+Optimal Location of Superconducting Fault Current Limiter (SFCL) in Power System: The thesis will deal with the limitation of fault currents using superconducting fault current limiters for different types of faults. These devices are required to be situated optimally in the power system for safe guarding switchgears during fault by limiting the fault current. The selection criteria of SFCL based on fault current level will be investigated.
+
+
+
+
+
+Sumit Kumar Chand
+
+Area of Research:
+Electro-thermal characterization of Superconductor Devices
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Excellent Paper Award
+
+Russell B. Scott Memorial Award
+
+Black Belt  (Shodan)
+
+Outstanding Young Researcher Award
+
+Best Poster Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+DESIGN, DEVELOPMENT, TESTING AND ANALYSIS OF A TERMINATION UNIT FOR A 1- , LN2 COOLED COLD DIELECTRIC HTS POWER CABLE RATED AT 11 kV and 1 kA
+by
+De Souza I., Sarkar M. , Sarkar A. , Gour A.  S., Rao V.  V. Power Research -AJournal of CPRI  - (Accepted/In-Press)
+
+DEVELOPMENT AND TESTING OF HTS DOUBLE PANCAKE COIL FOR SMES APPLICATION.
+by
+Anand A., Gour A.  S., Datta T.  S. Power Research- A journal of CPRI  - (Accepted/In-Press)
+
+Development of Test Setup for I-V Characterization of High-Temperature Superconductor Under Strain
+by
+Anand A., Wu Z. , Gour A.  S., Kiss T. , Datta T.  S. Journal of superconductivity and novel magnetism 38 1-10 (2025)
+
+Design and structural analysis of spacers and their effect on hydraulic characteristics of liquid nitrogen cooled HTS cables
+by
+Desouza I., Ninad J. , Saryanan V. , Gour A.  S. {Progress in Superconductivity and Cryogenics 26 17-26 (2024)
+
+A Numerical Study on Homogeneity and Central Field with Axial Spacing between DP coils of HTS Magnet at 65K
+by
+Chand S. K., Anand A. , Gour A.  S., Datta T.  S., Bhunia U. Cryogenics  - (2024)
+
+Novel-Shape-Based HTS Magnet Coil for SMES Application
+by
+Anand A., Gour A.  S., Datta T.  S., Rao V.  V. Journal of Superconductivity and Novel Magnetism  01-11 (2023)
+
+Study on HTS SMES Coil for Optimized Dimension
+by
+Datta T. S., Gour A.  S. IEEE Transactions on Applied Superconductivity 33 - (2023)
+
+Comparative Studyand sensitivity analysis on different coil design approach for 1.0T HTS extremity MRI Magnet
+by
+Datta T. S., Gour A.  S., Chand S.  K. Indian Journal of Cryogenics 47 65-70 (2023)
+
+Effect of geometry on shrinkage of cryostats for HTS cables
+by
+De Souza I.,  N. , Gour A.  S., Rao V.  V. Progress in Superconducvtivity and Cryogenics 23 32-39 (2023)
+
+Cooling plates heat loss estimation for 50 kJ HTS SMES using Coupled magneto-thermal transient analysis with a varying ramp rate
+by
+Anand  A., Gour A.  S., Datta T.  S., Rao V.  V. Indian Journal of Cryogenics 47 14-19 (2023)
+
+Influence of water content on the dielectric characteristics of LN2 impregnated PPLP for HTS power cables
+by
+Sarkar M., De Souza I. , Hassan H.  K., Gour A.  S., Rao V.  V. IEEE Transactions on Dielectrics and Electrical Insulation  - (2023)
+
+Effect of Moisture Content on the Performance of PPLP as a Dielectric for HTS Power Cable
+by
+Sarkar M., Desouza I. , Sarkar A. , Gour A.  S., Rao V.  V. Power Research 18 45-51 (2022)
+
+Development of a Tape Winding Mechanism for HTS Power Cables
+by
+De Souza I., Anand A. , Gour A.  S., Rao V.  V. Power Research 18 149-155 (2022)
+
+Development of Supervisory Control and Data Acquisition System for India s First High Temperature Superconducting Cable Testing
+by
+Desouza I., Sarkar A. , Sarkar M. , Gour A.  S., Rao V.  V. Power Research 18 53-59 (2022)
+
+Fast Recovery Studies on Thermal Window based Dielectric for HTS Cable
+by
+Hassan H. K., Gour A.  S. Power Research 18 77-83 (2022)
+
+Experimental studies on determination of V-I characteristics and insulation resistance of stacked PPLP layers with liquid nitrogen under AC and DC excitations
+by
+Desouza I., Sarkar A. , Sarkar M. , J S.  K., Anand A. , Gour A.  S., Rao V.  V. 2021 IEEE 5th International Conference on Condition Assessment Techniques in Electrical Systems (CATCON)  038-042 (2021)
+
+Calibration of a Cryogenic Turbine based Volumetric Flow Meter (CTVFM) using sub-cooled Liquid Nitrogen and solution for its practical issues
+by
+De Souza I., Sarkar A. , Anand A. , Sarkar M. , Kumar J.  S., Gour A.  S., Rao V.  V. IEEE Sensors 21 12077-12083 (2021)
+
+Optimum Location of R-SFCL in an IEEE Bench-Marked Four Machine, Two Area, Test System
+by
+Gour A. S., J S.  K., Rao V.  V. Indian Journal of Cryogenics 45 149-153 (2020)
+
+Investigation on Temperature Dependent Inductance (TDI) of a Planar Multi-Layer Inductor (MLI) down to 4.2 K
+by
+Karunanithi R., Sagar P. , Hassan H.  K., Lakshmi E. , Akber K. , S G.  P., Gour A.  S. Review Of Scientific Instruments 91 - (2020)
+
+I-V characterization of HTS tape under tensile stress using cryogenic UTM along  with FEM analysis
+by
+Anand A., Nayek S. , Gour A.  S., Rao V.  V. Indian Journal of Cryogenics 45 136-139 (2020)
+
+Selection Criteria of Cooling System for a Cryopump Based on Heat Load Estimation , Srikumar Nayek
+by
+Nayek S., Anand A. , Gour A.  S., Rao V.  V. Indian Journal of Cryogenics 44 150-154 (2019)
+
+Electromagnetic analysis of 0.2 MW High Temperature Superconducting (HTS) synchronous machine for HTS pole coil development
+by
+Bathula V. M., Gour A.  S., Chowdhury U.  K., Rao V.  V. IOP Conf. Series: Materials Science and Engineering  012144- (2019)
+
+A study on high Temperature Superconducting (HTS) Double Pancake Field Coils for HTS Synchronous Machines Applications
+by
+Bathula V. M., Sharma D.  K., Gour A.  S., Chowdhury U.  K., Rao V.  V. Indian Journal of Cryogenics 44 199-204 (2019)
+
+A study on high Temperature Superconducting (HTS) Double Pancake Field Coils for HTS Synchronous Machines Applications
+by
+Bathula V. M., Sharma D.  K., Gour A.  S., Chowdhury U.  K., Rao V.  V. Indian Journal of Cryogenics 44 - (2019)
+
+Optimal Location of Resistive SFCL for Safe Guarding Protection Devices in a Typical Indian Power Grid
+by
+Gour A. S., Rao V.  V. IOP Conf. Series: Materials Science and Engineering 502 012143- (2019)
+
+Cold Electronics based 128 Temperature Sensor Interface with 14 leads for testing of High Tc Superconducting Cable
+by
+Gour A. S., Thadela S. , Rao V.  V. Progress in Superconductivity and Cryogenics Journal(PSAC) 20 15-18 (2018)
+
+Multilayer planar inductor array based angular position sensor for cryogenic application
+by
+Sagar P., Hassan H.  K., Gour A.  S. Cryogenics 96 18-24 (2018)
+
+Simulation and testing of stacked HTS 2G tapes for superconducting cable
+by
+Anand A., Nayek S. , Gour A.  S., Rao V.  V. Power Research 14 132-137 (2018)
+
+HTS based 400 mm level sensor for liquid Nitrogen
+by
+Gour A. S., Sagar P. , H S. , Karunanithi R. , Jacob S. Indian Journal of Cryogenics 43 143-147 (2018)
+
+Design of electrical terminals for high temperature superconducting (HTS) power cable
+by
+Nayek S., Anand A. , Gour A.  S., Rao V.  V. Power Research 14 138-142 (2018)
+
+Capacitance level sensor with integrated cold electronics
+by
+Sagar P., Gour A.  S., H S. , Karunanithi R. Indian Journal of Cryogenics 43 160-163 (2018)
+
+A multilayer planar inductor based proximity sensor operating at 4.2 K
+by
+Gour A. S., Sagar P. Sensors & Actuators A 264 151-156 (2017)
+
+Investigation of cryogenic level sensors for LN2 and LOX
+by
+Gour A. S., Sagar P. , Karunanithi R. Cryogenics 84 76-80 (2017)
+
+Design and development of experimental setup to measure the RRR values of a thin  lm coated superconducting sample
+by
+Sagar P., Krishna V. , Gour A.  S., Gowthaman M. , Sudharshan H. , Srinivasan S. , Karunanithi R. , Jacob S. Indian Journal of Cryogenics 42 152-155 (2017)
+
+Design, development and testing of twin pulse tube cryocooler
+by
+Gour A. S., Sagar P. , Karunanithi R. , Jacob S. Cryogenics 86 87-96 (2017)
+
+Assembly of Magnets Using Flux Diversion Techniques
+by
+Gour A. S., Karunanithi R. , Jacob S. , Das M. Indian Journal Of Cryogenics 40 87-92 (2015)
+
+Comparison of C-Type Flexures with Different Bending Radii
+by
+Gour A. S., Karunanithi R. Indian Journal of Cryogenics  159-163 (2014)
+
+Development Of Moving Magnet Linear Motor Pressure Wave Generator For Pulse Tube Refrigerator
+by
+Jacob S., Ramanarayanan V. , Karunanithi R. , Damu C. , Jagadish G. , Achanur M. , Manjunatha R. , Prabhu R.  S., Kumar J.  K., Gour A.  S., Gaunekar A.  S. Cryocoolers-16  361-369 (2011)
+
+Drive Electronics for Moving Magnet Type Linear Motor Compressor
+by
+Karunanithi R., Jacob S. , Gour A.  S. Cryocoolers-16  681-688 (2011)
+
+Eleven point calibration of capacitance type cryo level sensors of LOX and LH2 systems of cryogenic stage using four wire type discrete array level sensor setup
+by
+Gour A. S., Das M. , Karunanithi R. , Jacob S. , Prasad M.  V., Subramanian D. Indian Journal of Cryogenics 1 164-168 (2011)
+
+Development and testing of linear motor compressor driven miniature pulse tube cooler
+by
+Jacob S., Ramanarayanan V. , Karunanithi R. , Narasimham G.  S., Damu C. , Achanur M. , Jagadish G. , Kranthi K.  J., Gour A.  S., Gaunekar A. , Prabhu S. International Cryogenic Engineering Conference 23 and International Cryogenic Materials conference 2010(ICEC 23-ICMC 2010) Proceedings,  185-190 (2010)
+
+Measurement and control of Process using soft computing
+by
+Nithya S., Gour A.  S., Sivakuamran N. , Radhakrishnan T.  K., Anantharaman N. Instrumentation Science and Technology 36 194-208 (2008)
+
+Monitoring and Control of MIMO System Using LabVIEW
+by
+Gour A. S., Sattibabu N. , Sivakumaran N. , Radhakrishnan T.  K. National Conference by National Instruments (VIMANTRA - 08)  - (2008)
+
+Design of Intelligent controller for nonlinear pro- cesses
+by
+Nithya S., Gour A.  S., Sivakuamaran N. , Radhakrishnan T.  K., Balasubramanian T. , Anantharaman N. Asian Journal of Applied Sciences 1 33-45 (2008)
+
+Model based Controller design of shell and tube Heat exchanger
+by
+Nithya S., Gour A.  S., Sivakuamran N. , Radhakrishnan T.  K., Anantharaman N. Sensors & Transducers Journal 84 1677-1686 (2007)
+
+Book Chapter/Section
+
+Energy Storage with Superconducting Magnets: Low-Temperature Applications
+by
+Gour A. S. Low-Temperature Technologies and Applications  1-20 (2025)
+
+Optimal R-SFCL Location in Power Grid
+by
+Gour A. S. Techniques and Innovation in Engineering Research  41-50 (2023)
+
+Conferences
+
+Design and developoment of GM cryocooler based hydrogen liquefaction system
+by
+Gour A. S., Datta T.  S., Kumar A. , Kumar R. , Sharma V. International Conference on Advances in Aerospace and Energy Systems 2027  - (2024)
+
+Design, development and testing of hydrogen (H2) and oxygen (O2) based microthruster
+by
+Gour A. S., Datta T.  S., Kumar A. , Kumar R. , Sharma V. International Conference on Advances in Aerospace and Energy Systems 2027  - (2024)
+
+Design, development and testing of permanent magnet based Applied Field Magneto Plasma Dynamic Thruster (AF-MPDT)
+by
+Gour A. S., Datta T.  S., Sharma V. , Kumar A. , Kumar R. , Meena L.  K. International Conference on Advances in Aerospace and Energy Systems 2027  - (2024)
+
+Effect of radial air gap on net force for a linear motor based pressure wave generator for pulse tube cryocooler
+by
+Choudhary A., Gour A.  S., Richhariya A. , Raghavan V.  S. International Conference on Advances in Aerospace and Energy Systems 2024  - (2024)
+
+In house development of full range vacuum gauge
+by
+Gour A. S., Datta T.  S., Kumar R. , Kumar A. , Sharma V. International Conference on Advances in Aerospace and Energy Systems 2027  - (2024)
+
+Plug profile's impact on cryogenic control vlave performance
+by
+Chakradhare P., Gour A.  S., Datta T.  S. International Conference on Advances in Aerospace and Energy Systems 2027  - (2024)
+
+Magnetic Signature prediction and its mitigation using High Temperature Superconductor degaussing cable
+by
+Choudhary A., Gour A.  S., Datta T.  S. 11th ACASC/3rd Asian-ICMC  - (2023)
+
+Selection criteria of High Tc superconducting tape for pole coils of 8 MW HTS synchronous motor
+by
+Sharma D. K., B. B.  M., Gour A.  S., Datta T.  S. 2023 ACASC/3rd Asian-ICMC  - (2023)
+
+Development and testing of HTS double pancake coil for SMES
+by
+Anand A., Gour A.  S., Datta T.  S.,  U. , Rao V.  V. 2023 ACASC/3rd Asian-ICMC  - (2023)
+
+Stress Calculation of 50 kJ  High Temperature Magnet Energy Storage using FEM
+by
+Datta T. S., Gour A.  S., Anand A. , Rao V.  V. ICEC28- ICMC 2022  1133-1139 (2023)
+
+Effect of Plug profile on the performance of cryogenic control valve
+by
+Chakradhar P., Gour A.  S., Datta T.  S. 11th ACASC/3rd Asian-ICMC  - (2023)
+
+Experimental Investigation of Valve Driven Transient Effect in Liquid Nitrogen Pipeline
+by
+G B. R., Ghosh P. , Gour A.  S. 23rd Cryogenic Engineering Conference and International Cryogenic Materials Conference-2021  - (2022)
+
+Feasibility study of capacitance based quench detection technique for HTS power transmission cables
+by
+Hassan H. K., Sagar P. , Gour A.  S., Rao V.  V. Cryogenic Engineering Conference and International Cryogenic Materials Conference 1240 012145- (2022)
+
+Numerical Studies on Two-Phase Flow of Liquid Nitrogen to Cool HTS Power Cables
+by
+Desouza I., Hassan H.  K., Anand A. , Chand S.  K., Gour A.  S., Rao V.  V. Cryogenic Engineering Conference and International Cryogenic Materials Conference 1241 012039- (2022)
+
+Comparative study and sensitivity analysis on different coil design approach for 1.0 T HTS extremity MRI magnet
+by
+Chand S. K., Gour A.  S., Datta T.  S. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Comparative study on HTS magnet coil design approach for 1.0 T @ 65 K with 80 mm DSV
+by
+Chand S. K., Gour A.  S., Datta T.  S. Cryogenic Engineering Conference and International Cryogenic Materials Conference  012138- (2022)
+
+50 kJ SMES magnet design optimization using real coded genetic algorithm
+by
+Anand A., Gour A.  S., Datta T.  S., Rao V.  V. Cryogenic Engineering Conference and International Cryogenic Materials Conference 1240 012137- (2022)
+
+Comparison of PPLP wrapping techniques for HTS power cables
+by
+Sarkar M., De Souza  . , Sarkar  . , Gour A.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+50 kJ superconducting magnet energy storage design  using parametric study
+by
+Anand A., Gour A.  S., Datta T.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+A 1.0 T HTS magnet with multi-coil based design for extremity MRI
+by
+Chand S. K., Gour A.  S., Datta T.  S. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Heat loss calculation of cooling plates for 50 kJ HTS SMES  using coupled magnetic thermal transient analysis with a varying ramp rate
+by
+Anand A., Gour A.  S., Datta T.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Thrust estimation for HTS-magnet based Magneto Plasma Dynamic Thrusters (MPDT)
+by
+Meena L. K., Anand A. , Gour A.  S. Cryogenic Engineering Conference and International Cryogenic Materials Conference 1240 012002- (2022)
+
+Design Considerations for High Torque Low Speed High Temperature Superconducting Synchronous Motors
+by
+Sharma D. K., Bathula V.  M., Gour A.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Design of  compensated solenoid based 1.0 T HTS magnet for extremity MRI
+by
+Chand S. K., Pathade Y.  C., Gour A.  S., Datta T.  S. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Development of Arduino Based Power Conditioning Unit for Superconducting Magnetic Energy Storage (SMES) System Used as UPS for Load Leveling during Charging of Electric Vehicles
+by
+Sarkar A., Anand A. , Datta T.  S., Gour A.  S., Rao V.  V. Cryogenic Engineering Conference and International Cryogenic Materials Conference 1241 012036- (2022)
+
+Investigation on Effect of Shape of HTS Pole Coil on Airgap Magnetic Field of HTS Synchronous Motor
+by
+Sharma D. K.,  V.  M., Gour A.  S., Rao V.  V. Cryogenic Engineering Conference and International Cryogenic Materials Conference 1241 012038- (2022)
+
+Jointing techniques for HTS power cables
+by
+De Souza I., Sarkar A. , Sarkar  . , Gour A.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Quench propagation in superconducting coil for SMES applications
+by
+Anand A., Swain B. , Gour A.  S., Datta T.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Magnetic Shield for 8 MW High Temperature Superconducting Synchronous Motors
+by
+Sharma D. K., Bathula V.  M., Gour A.  S. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Effect of magnetic fields due to electric currents in HTS power cable and estimation of stresses
+by
+De Souza I., Anand A. , Gour A.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Estimation of AC transport loss using finite element model for different arrangements of 2G HTS tape for single-phase HTS power cable.
+by
+Sarkar M., Anand A. , De Souza I. , Gour A.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-28)  - (2022)
+
+Experimental Evaluation of Dielectric Losses of PPLP for Single Phase HTS Cable at Subcooled LN2 Temperatures
+by
+Sarkar M., Desouza I. , Sarkar A. , Gour A.  S., Rao V.  V. Cryogenic Engineering Conference and International Cryogenic Materials Conference 1241 012011- (2022)
+
+Experimental Investigation of valve driven transient effect in liquid nitrogen pipeline
+by
+Bhuvana R. G., Gour A.  S., Ghosh P. Cryogenic Engineering Conference and International Cryogenic Materials Conference 1240 012034- (2022)
+
+Experimental studies to determine the net dielectric constant of stacked PPLP layers with liquid nitrogen
+by
+De I., Sarkar A. , Sharma M. , J S.  K., Anand A. , Gour A.  S., Rao V.  V. 5th International Conference on Condition Assessment Techniques in Electrical Systems  (CATCON)  96-100 (2021)
+
+Development of an Experimental Setup of a Cryogenic Packed-bed Thermal Energy Storage System
+by
+Dutta R., Gour A.  S., Sandilya P. National Symposium on Cryogenics and Superconductivity (NSCS-27)  - (2019)
+
+A Review on Development of high Temperature Superconducting Synchronous Machines
+by
+Bathula V. M., Sharma D.  K., Gour A.  S., Chowdhury U.  K., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-27)  - (2019)
+
+Selection Criteria of Cost-effective Cryogenic System for a Cryopump Based on  Heat Load Estimation
+by
+Nayek S., Anand A. , Gour A.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-27)  - (2019)
+
+Impact of position of Superconducting Fault Current Limiter on Fault Mitigation in Power System- A Review
+by
+J S. K., Gour A.  S., Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-27)  - (2019)
+
+Demonstration of India s first cold dielectric based High Tc Superconducting (HTS) cable
+by
+Thadela S., Gour A.  S., Sarkar M. , Rao B.  N., Rao V.  V. 9th Asian Conference on Applied Superconductivity and Cryogenics (ACASC 2017)  - (2017)
+
+Optimum positioning of HTS based resistive fault current limiter in a power grid
+by
+Sarkar M., Gour A.  S., Rao V.  V. European Conference on Applied Superconductivity  - (2017)
+
+Design of 10 kA DC terminal connector for HTS cable
+by
+Gour A. S., Sagar P. , H S. , Karunanithi R. , Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-26), Kolkata  - (2017)
+
+Design of Magnetic shielding for 600 MWh SMES
+by
+Gour A. S., Sagar P. , Hq S. , Karunanithi R. , Rao V.  V. National Symposium on Cryogenics and Superconductivity (NSCS-26), Kolkata  - (2017)
+
+Development of a High Tc Superconducting (HTS) power cable for smart grid applications
+by
+Thadela S., Gour A.  S., Sarkar M. , Rao B.  N., Rao V.  V. 3rd International Conference on Condition Assessment Techniques in Electrical Systems (CATCON 2017)  197-201 (2017)
+
+A Novel Instrumentation Scheme Based on Cold Electronics for Testing of Superconducting Cable
+by
+Gour A. S., Sarkar M. , Thadela S. , Rao V.  V. 3 rd International Conference on Condition Assessment Techniques in Electrical Systems (CATCON 2017)  188-190 (2017)
+
+A Novel Instrumentation Scheme Based on Cold Electronics for Testing of Superconducting Cable
+by
+Gour A. S., Sarkar M. , Thadela S. , Rao V.  V. 3rd International Conference on Condition Assessment Techniques in Electrical Systems (CATCON 2017)  188-190 (2017)
+
+Effect of Temperature variation on Cold Electronics based LC Oscillator
+by
+S P., Gour A.  S., H S. , Karunanithi R. IIR International Conference Dresden, Germany,  502-506 (2017)
+
+Experimental studies on twin PTCs driven by dual piston head linear compressor
+by
+Gour A. S., S P. , Joy J. , A M. , H S. , Karunanithi R. , Jacob S. , International Cryogenic Engineering Conference-26 and International Cryogenic Materials Conference-2016  012075-012084 (2016)
+
+Measurement of thin film superconducting parameters using planar transformers
+by
+S P., Gour A.  S., H S. , Karunanithi R. , Jacob S. 26th Internal Cryogenic Engineering Conference - International  Crfyogenic materials Conference 2016  - (2016)
+
+Calibration of an HTS based LOX 400mm level sensor
+by
+Karunanithi R., Jacob S. , Nadig D.  S., Prasad M.  V., Gour A.  S., Gowthaman N. , S P. , H S. International Cryogenic Engineering Conference 25 and International Cryogenic Materials conference 2014 (ICEC 25 - ICMC 2014)  1169-1174 (2015)
+
+High Tc Superconductor Based Level Sensor For Liquid Nitrogen
+by
+Karunanithi R., Jacob S. , Nadig D.  S., Gour A.  S., Rahan E.  R., Deekshith P. , Gowthaman M. National Symposium on Cryogenics (NSC-24)  - (2014)
+
+Calibration And Linearity Verification Of Capacitance Type Cryo Level Indicators Using Cryogenically Multiplexed Diode Array
+by
+Karunanithi R., Jacob S. , Gour A.  S., Das M. , Nadig D.  S., Prasad M.  V. AIP Conference Proceedings,  499-506 (2012)
+
+Design of Twin Pulse Tube Cooler for 3 W @ 77 K
+by
+Gour A. S., Karunanithi R. , Jacob S. International Cryogenic Engineering Conference 23 and International Cryogenic Materials conference (ICEC 24 - ICMC 2012)  387-390 (2012)
+
+Development of Moving Magnet Type Linear Motor For Dual Piston Compressor For Pulse Tube Cryocooler
+by
+Karunanithi R., Jacob S. , Gour A.  S., Damu C. , Das M. AIP Conference Proceedings  525-531 (2012)
+
+Evaluation Of Mechanical Losses In A Linear Motor Pressure Wave Generators
+by
+Jacob S., Karunanithi R. , Kumar J.  K., Damu C. , Achanur M. , Jagadish G. , Gour A.  S. AIP Conference proceedings  1226-1233 (2012)
+
+Optimal Controller Design Based on Soft Computing
+by
+Gour A. S., Nithya S. , Sivakumaran N. , Anatharaman N. National Conferencone on Frontier Research Areas in Communication, Computer and Control Engineering  - (2008)
+
+Predictive Controller Design of Shell and Tube Heat Exchanger
+by
+Nithya S., Gour A.  S., Sivakumaran N. , Radhakrishnan T.  K., Anantharaman N. International Conference on Intelligent and Advanced Systems (ICIAS)- 2007  1075-1080 (2007)
+
+ANN Based Modeling for the Decolorization of Voilet Dye Using Electro Coagulation
+by
+Gour A. S., Arivazhagan M. International Conference on Modeling and Simulation CITICOMS   2007  - (2007)
+
+Control of Heat Exchanger Using GA Based Controller
+by
+Gour A. S., Nithya S. , Sivakumaran N. , Anantharaman N. International Conference on Modeling and Simulation CITICOMS   2007  - (2007)
+
+Patent
+
+PATENT PUBLISHED: Multilayer planar Inductor based proximity sensor and associated electronics operating down to liquid Helium temperature
+by
+Sagar P., Gour A.  S., Karunanithi R.   - (2019)
+
+Symposium
+
+Cryoelectronics for multiple sensors in space simulation
+by
+Gour A. S., Rao V.  V. National Conference on Cryogenics for Space 2019  - (2019)
+
+Development of a Closed Cycle Cryogenic(30 K) Test Facility for Characterization of High Temperature Superconducting (HTS) Field Coils for HTS Synchronous Machine Applications
+by
+Bathula V. M., Sharma D.  K., Gour A.  S., Chowdhury U.  K., Rao V.  V. National Conference on Cryogenics for Space 2019  - (2019)
+
+A Review on Design Aspects for Development of High Temperature Superconducting (HTS) Synchronous Machines
+by
+Bathula V. M., Sharma D.  K., Gour A.  S., Chowdhury U.  K., Rao V.  V. National Conference on Cryogenics for Space 2019  - (2019)
+
+Intelligent controller implementation in real time for a nonlinear process
+by
+Nithya S., Gour A.  S., Sivakumaran N. , Radhakrishnan T.  K., Balasubramnain T. , Anantharaman N. IEEE International Symposium, Cambridge  2508-2513 (2008)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Design and Development of a 5m Long Single Phase HTS Cable
+Design, Development and Testing of Laboratory Scale SMES using HTS Tapes
+Calibration of RTD PT-500 Sensors with Thermowell from Lowest Possible Temperature (4-30k) to Room Temperature using Liquid Helium and Provide Calibration Certificate
+Integrated research on robust HTS coil development for magnet applications utilizing 2nd generation high temperature superconducting tape
+Feasibility Study on HTS based Magnet at 65K for Superconducting Magnetic Energy Storage Device
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Ankit Anand (2025)
+
+Area of Research:
+Thermal Stability and Quench Protection of Superconducting  Magnets
+
+Thesis Title:
+Optimal Design, Development and Testing of HTS based Superconducting Magnet for Energy Storage Application
+
+
+
+
+
+Desouza Isaac Ivo (2025)
+
+Area of Research:
+Design and development of high temperature superconducting cables
+
+Thesis Title:
+Design, Development and Testing of a 1-$\phi$  LN$_2$ Cooled HTS Power Cable Rated at 11 kV and 1 kA (11 MVA)
+
+
+
+MS
+Students
+
+
+
+Maalika Sarkar (2024)
+
+Area of Research:
+Estimation of Electrical power losses in HTS Cables
+
+Thesis Title:
+Estimation of AC losses for High-Temperature Superconducting (HTS) cables
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+6
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

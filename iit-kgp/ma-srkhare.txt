@@ -1,0 +1,1089 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mathematics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adrijit Goswami
+
+
+
+
+
+Apurba Das
+
+
+
+
+
+Arindam Banerjee
+
+
+
+
+
+Bappaditya Bhowmik
+
+
+
+
+
+Bodhayan Roy
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+
+
+Chandal Nahak
+
+
+
+
+
+Debapriya Biswas
+
+
+
+
+
+Debjani Chakraborty
+
+
+
+
+
+Dipankar Ghosh
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+
+
+Geetanjali Panda
+
+
+
+
+
+Gnaneshwar Nelakanti
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+
+
+Kamalakshya Mahatab
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+
+
+Mithun Bhowmik
+
+
+
+
+
+Mousumi Mandal
+
+
+
+
+
+Naveen Kumar Garg
+
+
+
+
+
+Nitin Gupta
+
+
+
+
+
+P V S N Murthy
+
+
+
+
+
+Pawan Kumar
+
+
+
+
+
+Prateep Chakraborty
+
+
+
+
+
+Pratima Panigrahi
+
+
+
+
+
+Rajni Kant Pandey
+
+
+
+
+
+Ramakrishna Nanduri
+
+
+
+
+
+Ratna Dutta
+
+
+
+
+
+Rupanwita Gayen
+
+
+
+
+
+Somesh Kumar
+
+
+
+
+
+Somnath Bhattacharyya
+
+
+
+
+
+Soumitra Ghara
+
+
+
+
+
+Soumyarup Banerjee
+
+
+
+
+
+Sourav Mukhopadhyay
+
+
+
+
+
+Swanand Ravindra Khare
+
+
+
+
+
+Swarup Kumar Panda
+
+
+
+
+
+T Raja Sekhar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Swanand Ravindra Khare
+
+Ph.D., IIT Bombay
+
+Associate Professor
+
+Mathematics
+
+
++91-3222-282856
+
+
+srkhare@maths.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+NPTEL SWAYAM Course on Applied Linear Algebra in AI and ML from January 2024 to April 2024. Register at https://onlinecourses.nptel.ac.in/noc24_ma11/preview |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Applied Linear Algebra
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Computaional Linear Algebra
+Computational methods in Statistics
+Predictive Maintenance
+
+
+
+All Publications
+
+
+Computation of an exact GCRD of several polynomial matrices: QR decomposition approach
+by
+Beniwal A., Saha T. , Khare S.  R.  Linear Algebra and its Applications 710 471-506 (2025)
+
+An improved algorithm for basis pursuit problem and its applications
+by
+Saha T., Srivastava S., Khare S., StanimiroviÄ  P.S., PetkoviÄ  M.D.  Applied Mathematics and Computation 355 385-398 (2019)
+
+A wrapper feature selection approach using Markov blankets
+by
+Hassan A., Paik J.  H., Khare S.  R.  Pattern Recognition  - (2025)
+
+Linearly structured quadratic model updating using partial incomplete eigendata
+by
+Saha T., Rakshit S., Khare S.R.  Applied Mathematics and Computation 446 - (2023)
+
+Linearly structured quadratic model updating using partial incomplete eigendata
+by
+Saha T., Rakshit S. , Khare S.  R.  Applied Mathematics and Computation 446 127-891 (2023)
+
+Solution of the linearly structured partial polynomial inverse eigenvalue problem
+by
+Rakshit S., Khare S.R.  Journal of Computational and Applied Mathematics 411 - (2022)
+
+Computation of the nearest non-prime polynomial matrix: Structured low-rank approximation approach
+by
+Saha T., Khare S.R.  Linear Algebra and Its Applications 616 84-124 (2021)
+
+Dynamic Forward and Backward Sparse Training (DFBST): Accelerated Deep Learning through Completely Sparse Training Schedule
+by
+Pote T., Ganaie M.  A., Hassan A. , Khare S.  R.  Asian Conference on Machine Learning  848-863 (2023)
+
+Nearest linearly structured polynomial matrix with some prescribed distinct eigenvalues
+by
+Saha T., Rakshit S., Khare S.R.  Linear and Multilinear Algebra  - (2021)
+
+Structured Low-Rank Approximation: Optimization on Matrix Manifold Approach
+by
+Saha T., Khare S.  International Journal of Applied and Computational Mathematics 7 - (2021)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Polynomial Inverse Eigenvalue Problem and Applications
+Science and Engineering Research Board (SERB)
+Polynomial Inverse Eigenvalue Problem and Applications
+Anusandhan National Research Foundation (ANRF)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Anjali Beniwal
+
+Area of Research:
+Applied Linear Algebra
+
+
+
+
+
+Ashraf Haroon Rashid
+
+Area of Research:
+Multilinear Tensor Algebra for Deep Learning and Medical Imaging
+
+
+
+
+
+Atif Hassan
+
+Area of Research:
+Machine learning and Deep learning with applications
+
+
+
+
+
+Debkanta Mondal
+
+Area of Research:
+Applied Linear Algebra
+
+
+
+
+
+Piyush Sunil Dangare
+
+Area of Research:
+Applied linear algebra, optimization and applications in finance
+
+
+
+
+
+R Bharathram
+
+Area of Research:
+Asset Failure Prediction, Predictive Maintenance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Top Teaching Feedback (Maths1)
+
+Excellent Young Teacher Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+NPTEL SWAYAM Course on Applied Linear Algebra in AI and ML from January 2024 to April 2024. Register at https://onlinecourses.nptel.ac.in/noc24_ma11/preview |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Computation of an exact GCRD of several polynomial matrices: QR decomposition approach
+by
+Beniwal A., Saha T. , Khare S.  R. Linear Algebra and its Applications 710 471-506 (2025)
+
+A wrapper feature selection approach using Markov blankets
+by
+Hassan A., Paik J.  H., Khare S.  R. Pattern Recognition  - (2025)
+
+Linearly structured quadratic model updating using partial incomplete eigendata
+by
+Saha T., Rakshit S., Khare S.R. Applied Mathematics and Computation 446 - (2023)
+
+Linearly structured quadratic model updating using partial incomplete eigendata
+by
+Saha T., Rakshit S. , Khare S.  R. Applied Mathematics and Computation 446 127-891 (2023)
+
+Solution of the linearly structured partial polynomial inverse eigenvalue problem
+by
+Rakshit S., Khare S.R. Journal of Computational and Applied Mathematics 411 - (2022)
+
+Computation of the nearest non-prime polynomial matrix: Structured low-rank approximation approach
+by
+Saha T., Khare S.R. Linear Algebra and Its Applications 616 84-124 (2021)
+
+Nearest linearly structured polynomial matrix with some prescribed distinct eigenvalues
+by
+Saha T., Rakshit S., Khare S.R. Linear and Multilinear Algebra  - (2021)
+
+Structured Low-Rank Approximation: Optimization on Matrix Manifold Approach
+by
+Saha T., Khare S. International Journal of Applied and Computational Mathematics 7 - (2021)
+
+Minimum Distance-Based Detection of Incipient Induction Motor Faults Using Rayleigh Quotient Spectrum of Conditioned Vibration Signal
+by
+Samanta A.K., Routray A., Khare S.R., Naha A. IEEE Transactions on Instrumentation and Measurement 70 - (2021)
+
+Direct estimation of multiple time-varying frequencies of non-stationary signals
+by
+Samanta A.K., Routray A., Khare S.R., Naha A. Signal Processing 169 - (2020)
+
+An improved algorithm for basis pursuit problem and its applications
+by
+Saha T., Srivastava S., Khare S., StanimiroviÄ  P.S., PetkoviÄ  M.D. Applied Mathematics and Computation 355 385-398 (2019)
+
+Symmetric band structure preserving finite element model updating with no spillover
+by
+Rakshit S., Khare S.R. Mechanical Systems and Signal Processing 116 415-431 (2019)
+
+Reservoir history matching using constrained ensemble Kalman filtering
+by
+Raghu A., Yang X., Khare S., Prakash J., Huang B., Prasad V. Canadian Journal of Chemical Engineering 96 145-159 (2018)
+
+Symmetric tridiagonal structure preserving finite element model updating problem for the quadratic model
+by
+Rakshit S., Khare S.R., Datta B.N. Mechanical Systems and Signal Processing 107 278-290 (2018)
+
+A switching strategy for adaptive state estimation
+by
+Tulsyan A., Khare S., Huang B., Gopaluni B., Forbes F. Signal Processing 143 371-380 (2018)
+
+Robust online algorithm for adaptive linear regression parameter estimation and prediction
+by
+Sharma S., Khare S.  R., Huang B. Journal of Chemometrics 30 308-323 (2016)
+
+Particle filtering without tears: A primer for beginners
+by
+Tulsyan A., Gopaluni B. , Khare S.  R. Computers & Chemical Engineering 95 130-145 (2016)
+
+High-throughput screening assay for the environmental water samples using cellular response profiles
+by
+Pan T., Li H. , Khare S.  R., Huang B. , Huang D. , Zhang W. , Gabos S. Ecotoxicology and Environmental Safety 114 134-142 (2015)
+
+Analysis of inter-/intra-E-plate repeatability in the real-time cell analyzer
+by
+Chen J., Pan T. , Devendran B. , Xi Z. , Khare S.  R., Huang B. , Zhang W. , Gabos S. , Jin C. Analytical Biochemistry 477 98-104 (2015)
+
+Mode of Action classification of chemicals using multi-concentration time-dependent cellular response profiles
+by
+Z. Xi, S. R. Khare, A. Cheung, B. Huang, T. Pan, W. Zhang, F. Ibrahim, C. Jin, S. Gabos Computational Biology and Chemistry 49 23-35 (2014)
+
+A probabilistic framework for real-time performance assessment of inferential sensors
+by
+Khatibisepehr S., Huang B. , Khare S.  R., Domlan E. , Xu F. , Espejo A. , Kadali R. Control Engineering Practice 26 136-150 (2014)
+
+A Unified Recursive Just-in-time Approach with Industrial Infrared Spectroscopy Application
+by
+M. Chen, S. R. Khare, B. Huang Chemometrics and Intelligent Laboratory Systems 135 133-140 (2014)
+
+Recursive wavelength-selection strategy to update near-infrared spectroscopy model with an industrial application
+by
+Chen M., Khare S.  R., Huang B. , Zhang H. , Lau E. , Feng E. Industrial & Engineering Chemistry Research 52 7886-7895 (2013)
+
+Design of Inferential Sensors in the Process Industry: A Review of Bayesian Methods
+by
+S. Khatibisepehr, B. Huang, S. R. Khare Journal of Process Control 23(10) 1575-1596 (2013)
+
+In vitro cytotoxicity assessment based on KC50 with real-time cell analyzer (RTCA) assay
+by
+Pan T., Khare S.  R., Ackah F. , Huang B. , Zhang W. , Gabos S. , Jin C. , Stampfl M. Computational Biology and Chemistry 47 113-120 (2013)
+
+Computing the Radius of Controllability for the State Space Systems
+by
+S. R. Khare, H. K. Pillai, M. N. Belur Systems & Control Letters 61 (2) 327-333 (2012)
+
+Conferences
+
+Dynamic Forward and Backward Sparse Training (DFBST): Accelerated Deep Learning through Completely Sparse Training Schedule
+by
+Pote T., Ganaie M.  A., Hassan A. , Khare S.  R. Asian Conference on Machine Learning  848-863 (2023)
+
+Design of Positive Position Feedback Controllers for Collocated Systems
+by
+Visalakshi V., Khare S., Moheimani S.O.R., Bhikkaji B. Proceedings of the American Control Conference 2021-May 4791-4796 (2021)
+
+Positive Semidefinite Hankel Structured Low Rank Approximation using Vandermonde Decomposition
+by
+Rakshit S., Khare S.R. 2019 5th Indian Control Conference, ICC 2019 - Proceedings  177-182 (2019)
+
+Structured real radius of controllability for higher order LTI systems
+by
+Saha T., Khare S., Datta S. 27th Mediterranean Conference on Control and Automation, MED 2019 - Proceedings  350-355 (2019)
+
+Symmetric tridiagonal partial quadratic inverse eigenvalue problem (SPQIEP)
+by
+Rakshit S., Khare S.R., Datta B.N. EPSCICON 2018 - 4th International Conference on Power, Signals, Control and Computation  1-6 (2018)
+
+Workshop
+
+Verifiable and Energy Efficient Medical Image Analysis with Quantised Self-attentive Deep Neural Networks
+by
+Sathish R., Khare S.  R., Sheet D. 25th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI) W. Affordable AI and Healthcare for Resource Diverse Global Health (FAIR 2022)  178-189 (2022)
+
+Others
+
+PPFS: Predictive Permutation Feature Selection
+by
+Hassan A., Paik J.  H., Khare S.  R., Hassan S.  A.   1-9 (2021)
+
+
+Generic degree structure of the minimal polynomial nullspace basis: a block Toeplitz matrix approach
+by
+B. Ramasubramanian, S. R. Khare and M. N. Belur Proceedings of Indian Control Conference  - (2015)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Develop Acute Coronary Syndrome Risk Prediction Model Using MACE Sample Data
+Mean Time to Failure and Early Detection of Equipments
+Structured Low Rank Approximation & Applications
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Fault Mapping and Facies Prediction using BIG Data Analytics
+Theory and Numerical Algorithms for Interval Linear System & Interval Eigen-Value Problem
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anik Kumar Samanta (2021)
+
+Area of Research:
+Signal Processing Applications
+
+Thesis Title:
+Frequency Estimation under Stationary and Non-stationary Conditions - A Case Study of Induction Motor Fault Diagnosis
+
+
+
+
+
+Suman Rakshit (2019)
+
+Area of Research:
+Structured Low Rank Approximation and Applications
+
+Thesis Title:
+Structured Polynomial Inverse Eigenvalue Problem and its Applications
+
+
+
+
+
+Tanay Saha (2021)
+
+Area of Research:
+Computational linear algebra
+
+Thesis Title:
+Nearness Problems on Structured Polynomial Matrices: Theory, Computation and Applications
+
+
+
+
+
+Tinku Ganai (2022)
+
+Area of Research:
+Applied Linear Algebra
+
+Thesis Title:
+Preserving Spectral Properties under Structured Perturbations for Structured Matrices and Quadratic Matrix Polynomials
+
+
+
+MS
+Students
+
+
+
+Rakshith Sathish (2024)
+
+Area of Research:
+Explainable Deep Learning
+
+Thesis Title:
+Deep Learning System Design for Medical Image Analysis
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

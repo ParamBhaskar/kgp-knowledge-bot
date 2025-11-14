@@ -1,0 +1,1220 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Books and Edited Chapters
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Rajakumar Ananthakrishnan
+No Publications Added Yet.
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

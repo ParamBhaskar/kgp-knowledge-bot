@@ -1,0 +1,1623 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Materials Science Centre
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Ahin Roy
+
+
+
+
+
+Ayan Roy Chaudhuri
+
+
+
+
+
+Bhanu Bhusan Khatua
+
+
+
+
+
+Chacko Jacob
+
+
+
+
+
+Debabrata Pradhan
+
+
+
+
+
+Hemakesh Mohapatra
+
+
+
+
+
+Pallab Banerji
+
+
+
+
+
+Prasana Kumar Sahoo
+
+
+
+
+
+Rajat Kumar Das
+
+
+
+
+
+Shibayan Roy
+
+
+
+
+
+Subhasish Basu Majumder
+
+
+
+
+
+Susanta Banerjee
+
+
+
+
+
+Vidya Kochat
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Subhasish Basu Majumder
+
+
+
+Professor
+
+Materials Science Centre
+
+
++91-3222-283986
+
+
+subhasish@matsc.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Head, Materials Science Centre
+
+
+
+Research Areas
+
+
+
+Metal oxide/2Dlayered mat. gas sensor
+
+Air quality measurement and modelling
+
+Li, Na ion and Li - Sulphur batteries
+
+Engineered Cementitious Composites
+
+Solid state Li and Na ion batteries
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+We have developed the expertise to synthesize structured oxides in the form of nano-powder (0-d), nano-tube (1-d), thin film (2-d), and composite thin film structures (2-2 and 0-3 type). For nano-structured oxide synthesis our laboratory is equipped with microwave-solvothermal equipment, moisture and oxygen controlled glove box, laminar flow clean bench, spin coating unit and several furnaces with programmable temperature control.
+For dielectric and ferroelectric thin films we have developed the electrical measurement facilities to characterize them in terms of their frequency dispersion of capacitance, ac/dc conductivity, impedance, time dependent dielectric breakdown etc. For instrument control and data acquisition we have interfaced an impedance analyzer and electrometer to a personal computer using LabviewTM software.
+We have developed both dynamic and static flow measurement set up to investigate the gas sensing characteristics of nano-structured ceramics. The dynamic flow set up is equipped with a gas delivery line, gas mixing and humidity control unit, temperature controlled reactor chamber, and resistance transient measurement setup. The system is automated for instrument control and data acquisition using RS232/GPIB interface and LabviewTM software. The sensing unit is also interfaced with a dedicated FFT analyzer and LCR meter for signal analyses and pattern recognition.
+The laboratory for battery research is equipped with a semi-automated temperature controlled tape-casting unit for electrode coating, roll press and disc cutter for electrode preparation, glove box equipped with a crimping tool for CR2032 cell fabrication. An automated 8 channel battery analyzer is used to characterize these cells in terms of their charge discharge characteristics, cycleability and rate capability. Additionally we have also a dedicated potentiostat-galvanostat system for electrochemical analyses.
+The concrete laboratory is equipped with the facilities to characterize the basic characteristics of cement and to characterize the developed concrete in terms of their cold crushing strength and flexural strength characteristics.
+
+
+All Publications
+
+
+High-Performance and Safe Hybrid Li-Ion Batteries Based on Li4Ti5O12-TiO2(A)-TiO2(R)@C Anode and Na3V2O2(PO4)2F-Na3V2(PO4)3@C Cathode
+by
+Akhtar M., Majumder T., Chang J.-K., Majumder S.B.  ACS Sustainable Chemistry and Engineering 10 1390-1397 (2022)
+
+K+ and Mg2+ co-doped bipolar Na3V2(PO4)3: An ultrafast electrode for symmetric sodium ion full cell
+by
+Das A., Basu Majumder S. , Roy Chaudhuri A.  Journal of Power Sources 461 228149- (2020)
+
+High-Power and Long-Life Na3V2O2(PO4)2F-Na3V2(PO4)3@C/AC Bimaterial Electrodes for Hybrid Battery-Capacitor Energy Storage Devices
+by
+Akhtar M., Mitra A., Chang J.-K., Majumder S.B.  ACS Applied Energy Materials 5 4070-4084 (2022)
+
+The generalized solubility limit approach for vanadium based cathode materials for lithium-ion batteries
+by
+Mitra A., Gilankar A., Das S., Jena S., Das D., Majumder S.B., Das S.  Journal of Materials Chemistry A 10 11636-11650 (2022)
+
+Hierarchical Carbon Composites for High-Energy/Power-Density and High-Reliability Supercapacitors with Low Aging Rate
+by
+Chen C.-C., Kirana N., Puspita D.F., Patra J., Hsieh C.-T., Gandomi Y.A., Lai H.-Z., Chang T.-L., Tseng C.-J., Majumder S.B., Wang C.-Y., Chang J.-K.  ChemSusChem  e202200345- (2022)
+
+High-Li+-fraction ether-side-chain pyrrolidinium asymmetric imide ionic liquid electrolyte for high-energy-density Si//Ni-rich layered oxide Li-ion batteries
+by
+Umesh B., Rath P.C., Patra J., Hernandha R.F.H., Majumder S.B., Gao X., Bresser D., Passerini S., Lai H.-Z., Chang T.-L., Chang J.-K.  Chemical Engineering Journal 430 132693- (2022)
+
+Effect of Nickel Doping on the Electrochemical Performances of Carbon-Coated Na3V2(PO4)3Cathodes for Hybrid Lithium-Ion Batteries
+by
+Akhtar M., Majumder S.B.  ACS Applied Energy Materials 4 13538-13549 (2021)
+
+Understanding on the effect of morphology towards the hydrogen and carbon monoxide sensing characteristics of tin oxide sensing elements
+by
+Ambardekar V., Bhowmick T. , Bandyopadhyay P.  P., Majumder S.  B.  International Journal of Hydrogen Energy 46 23113-23123 (2021)
+
+A Lithium   ion rechargeable full cell using the flower   like Na3V2(PO4)3@C cathode and Li4Ti5O12 anode
+by
+Akhtar M., Pradhan S.  K., Chang J.  -., Majumder S.  B.  ACS Sustainable Chemistry & Engineering 8 7523- (2020)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of sensor system to monitor indoor and outdoor air quality
+Ministry of Electronics and Information Technology
+Evaluation of various types of carbon blacks for possible use in lithium ion and lithium - sulphur rechargeable cells.
+HIMADRI SPECIALITY CHEMICAL LIMITED
+Lithium - silver oxide (Li - AgO) recgargeable cells with hybrid electrolytes for underwater system applications
+Naval Research Board
+Nanotechnology for sensors in healthcare, intelligent environmental monitoring and diagnostics (NANO-SHIELD)
+Ministry of Electronics and Information Technology
+Te-Mobix: Safe and Degradation Controlled Batteries with Efficient Charging for Tropical e-Mobility Excellence
+Anusandhan National Research Foundation (ANRF)
+Waste fiber or textile fiber reinforced greener engineered cementitious composites - A replacement of conventional concrete for sustainable infrastructure
+Ministry of Textile, GoI
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+All solid high performance polymer-based separators for Li ion and Li metal batteries
+Science and Engineering Research Board (SERB)
+All solid high performance polymer-based separators for Li ion and Li metal batteries
+Anusandhan National Research Foundation (ANRF)
+Solid Polymer Membranes for Fuel cell, Battery separator, and Water purification Applications
+Scheme for Promotion of Academic and Research Collaboration (SPARC), Apex Committee of SPARC, Ministry of Education
+Thermal Modelling and Cell characterization of Batteries for Electric Vehicles
+MATHWORKS INDIA PRIVATE LIMITED,The MathWorks, Inc.
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Abhijit Haldar
+
+Area of Research:
+Polymer and Composites for Battery application
+
+
+
+
+
+Debayan Chatterjee
+
+Area of Research:
+Rechargeable batteries
+
+
+
+
+
+Pawar Rajwardhan Madhukar Aruna
+
+Area of Research:
+Rechargeable batteries
+
+
+
+
+
+Sambhu Ghorai
+
+Area of Research:
+Li S rechargeable pouch
+
+
+
+
+
+Satyajit Sahoo
+
+Area of Research:
+Hybrid energy storage materials
+
+
+
+
+
+Sharmistha Nayak
+
+Area of Research:
+Nano-networks
+
+
+
+
+
+Soutan Adak
+
+Area of Research:
+Electroceramic materials
+
+
+
+
+
+Subhadip Mondal
+
+Area of Research:
+Electroceramic Materials
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Faculty Excellence Award (Professor)
+
+Fellow, WAST
+
+Fulbright Kalam Climate Fellowship for Academic and Professional Excellence
+
+MRSI Medal
+
+Humboldt Research Fellowship for Experienced Researcher
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+Taguchi type ammonia gas sensor fabricated using electrophoretic deposition
+by
+Majumder S. B., Mondal S. , Das D.   - (2024)
+
+Taguchi type NO2 gas sensor fabricated using electrophoretic deposition
+by
+Majumder S. B., Mondal S. , Das D.   - (2024)
+
+Electrolyte formulation for safe lithium-ion and post lithium-ion batteries, and process for manufacturing the same.
+by
+Das S., Majumder S.  B., Das K. , Mitra A.   - (2024)
+
+NANO-SIZED, AMORPHOUS MIXED POLYANION FRAMEWORK MATERIAL AND A METHOD OF PREPARATION THEREOF
+by
+Das S., Majumder S.  B., Mitra A. , Jena S.   - (2024)
+
+Journal
+
+Binder-dependent electrochemical properties of high entropy oxide anodes for lithium-ion batteries
+by
+Patra J., Nguyen T.X., Panda A., Majumder S.B., Yang C.-C., Wu T.-Y., Su Y.-S., Hsieh C.-T., Ting J.-M., Chang J.-K. Electrochimica Acta 498 - (2024)
+
+LiFe5O8-based gas sensor: A machine learning approach for selective VOCs detection
+by
+Nayak S., Majumder S.B., Thiruppathi K.P., Misra S. Materials Chemistry and Physics 312 128628- (2024)
+
+Smart and Selective Gas Sensor System Empowered with Machine Learning over IoT Platform
+by
+Acharyya S., Ghosh A., Nag S., Majumder S.B., Guha P.K. IEEE Internet of Things Journal 11 4218-4226 (2024)
+
+Electrochemical characteristics of electrophoretically deposited nickel antimony oxide anode for lithium-ion rechargeable cells
+by
+Ray U., Das D., Jena S., Mitra A., Das K., Majumder S.B., Das S. Journal of Power Sources 594 234044- (2024)
+
+Electrochemical performance of electrophoretically deposited zinc antimony oxide carbon black anode for lithium-ion batteries
+by
+Ray U., Das D. , Mitra A. , Majumder S.  B., Das S. Materials Letters 355 135567- (2024)
+
+Electrochemical performance of melt impregnated lithium sulphur rechargeable cell: Effect of crosslinked water soluble polyacrylic acid binder
+by
+Chatterjee D., Das D., Sahoo S., Raihan K.A., Rajavel K., Das S.R., Majumder S.B. Materials Chemistry and Physics 312 128583- (2024)
+
+Electrophoretically deposited nickel titanate/CNT composite as promising anode for lithium/sodium ion batteries
+by
+Majumder T., Das D., Majumder S.B. Materials Letters 374 - (2024)
+
+Electrophoretically fabricated tubular Taguchi type ZnFe2O4-based thick film gas sensor
+by
+Mondal S., Das D., Majumder S.B. Materials Letters 370 - (2024)
+
+Microwave-Assisted Hydrothermal Synthesis of {100} and {111} Faceted LiFeO2 Truncated Octahedra: Investigations on Volatile Organic Compound Sensing Performance
+by
+Thiruppathi K.P., Majumder S.B. Inorganic Chemistry 63 4545-4556 (2024)
+
+Comparative study of pure and mixed phase sulfurized-carbon black in battery cathodes for lithium sulfur batteries
+by
+Sahoo S., Chatterjee D., Majumder S.B., Raihan K.M.A., LaCroix B., Das S.R. Applied Research 3 - (2024)
+
+Electrophoretically Deposited Na3V2(PO4)3 and its Carbonaceous Composites as Promising Cathode for Sodium-ion Batteries
+by
+Mukherjee A., Mondal S. , Das D. , Banerjee S. , Majumder S.  B. Materials Research Bulletin 170 112562- (2023)
+
+Investigations on the lithium-ion and sodium-ion insertion behavior of amorphous sodium iron carbonophosphate using N-propyl-N-methylpyrrolidinium bis(fluorosulfonyl)imide based ionic liquid electrolyte
+by
+Mitra A., Patra J. , Chang J.  -., Majumder S.  B., Das S. Journal of Power Sources 576 233205- (2023)
+
+Lithium-based batteries, history, current status, challenges, and future perspectives
+by
+Wulandari T., Fawcett D. , Majumder S.  B., Poinern G.  J. Battery Energy 20230030 1-53 (2023)
+
+Reduced graphene oxide and carbon nanotube anchored NASICON-type NaTi2(PO4)3 nanocomposite anodes for high-rate performance sodium-ion batteries
+by
+Mukherjee A., Akhtar M. , Chang J.  -., Banerjee S. , Majumder S.  B. Materials Chemistry and Physics 303 127733- (2023)
+
+Improvement of sodium storage performance of N-doped carbon coated NaTi2(PO4)3 derived from polyvinyl pyrrolidone
+by
+Mukherjee A., Banerjee S. , Majumder S.  B. Journal of Materials Science: Materials in Electronics 34 1602- (2023)
+
+Secondary-Phase-Induced Charge Discharge Performance Enhancement of Co-Free High Entropy Spinel Oxide Electrodes for Li-Ion Batteries
+by
+Nguyen T. X., Patra J. , Tsai C.  C., Xuan W.  -., Chen H.  Y., Dyer M.  S., Clemens O. , Li J. , Majumder S.  B., Chang J.  -., Ting J.  -. Advanced Functional Materials 33 2300509- (2023)
+
+Electrophoretic deposition: an attractive approach to fabricate graphite anode for flexible Li-ion rechargeable cells
+by
+Das D., Majumder S.B., Dhar A., Basu S. Journal of Materials Science: Materials in Electronics 33 13110-13123 (2022)
+
+Hierarchical Carbon Composites for High-Energy/Power-Density and High-Reliability Supercapacitors with Low Aging Rate
+by
+Chen C.-C., Kirana N., Puspita D.F., Patra J., Hsieh C.-T., Gandomi Y.A., Lai H.-Z., Chang T.-L., Tseng C.-J., Majumder S.B., Wang C.-Y., Chang J.-K. ChemSusChem  e202200345- (2022)
+
+Ethanol and acetone sensing properties of plasma sprayed copper oxide coating
+by
+Ambardekar V., Bhowmick T., Bandyopadhyay P.P., Majumder S.B. Journal of Physics and Chemistry of Solids 160 110333- (2022)
+
+High-Li+-fraction ether-side-chain pyrrolidinium asymmetric imide ionic liquid electrolyte for high-energy-density Si//Ni-rich layered oxide Li-ion batteries
+by
+Umesh B., Rath P.C., Patra J., Hernandha R.F.H., Majumder S.B., Gao X., Bresser D., Passerini S., Lai H.-Z., Chang T.-L., Chang J.-K. Chemical Engineering Journal 430 132693- (2022)
+
+High-Performance and Safe Hybrid Li-Ion Batteries Based on Li4Ti5O12-TiO2(A)-TiO2(R)@C Anode and Na3V2O2(PO4)2F-Na3V2(PO4)3@C Cathode
+by
+Akhtar M., Majumder T., Chang J.-K., Majumder S.B. ACS Sustainable Chemistry and Engineering 10 1390-1397 (2022)
+
+The generalized solubility limit approach for vanadium based cathode materials for lithium-ion batteries
+by
+Mitra A., Gilankar A., Das S., Jena S., Das D., Majumder S.B., Das S. Journal of Materials Chemistry A 10 11636-11650 (2022)
+
+Potential of copper oxide thin film-based sensor probe for carbon dioxide gas monitoring
+by
+Bhowmick T., Ghosh A., Ambardekar V., Nag S., Majumder S.B. Journal of Materials Science: Materials in Electronics 33 26286-26298 (2022)
+
+High-Power and Long-Life Na3V2O2(PO4)2F-Na3V2(PO4)3@C/AC Bimaterial Electrodes for Hybrid Battery-Capacitor Energy Storage Devices
+by
+Akhtar M., Mitra A., Chang J.-K., Majumder S.B. ACS Applied Energy Materials 5 4070-4084 (2022)
+
+Sensitive and selective CO2 gas sensor based on CuO/ZnO bilayer thin-film architecture
+by
+Bhowmick T., Ghosh A., Nag S., Majumder S.B. Journal of Alloys and Compounds 903 163871- (2022)
+
+The synthesis of novel porous graphene anodes for fast charging and improved electrochemical performance for lithium-ion batteries
+by
+Mypati O., Pawar R.  M., Sengupta I. , Sharma V.  M., Majumder S.  B., Pal S.  K. Energy Sources, Part A: Recovery, Utilization, and Environmental Effects 44 4349-4363 (2022)
+
+A strategy for designing low-cost, environment-friendly, high energy and power density sodium-ion full cells: Effect of extrinsic pseudocapacitance
+by
+Jena S., Mitra A. , Das S. , Das D. , Das K. , Majumder S.  B., Das S. Journal of Alloys and Compounds 854 157238- (2021)
+
+Plasma sprayed copper oxide sensor for selective sensing of carbon monoxide
+by
+Ambardekar V., Bandyopadhyay P.  P., Majumder S.  B. Materials Chemistry and Physics 258 123966- (2021)
+
+Plasma sprayed CuO coatings for gas sensing and catalytic conversion applications
+by
+Ambardekar V., Sahoo S., Srivastava D.K., Majumder S.B., Bandyopadhyay P.P. Sensors and Actuators, B: Chemical 331 129404- (2021)
+
+Plasma sprayed CuO coatings for gas sensing and catalytic conversion applications,
+by
+Ambardekar V., Bandyopadhyay P.  P., Majumder S.  B. Sensors and Actuators B: Chemical 331 129404- (2021)
+
+Nickel Titanate-GO composite as negative electrode for lithium and sodium ion Batteries
+by
+Majumder T., Das D. , Majumder S.  B. Materials Letters 301 130293- (2021)
+
+Understanding on the effect of morphology towards the hydrogen and carbon monoxide sensing characteristics of tin oxide sensing elements
+by
+Ambardekar V., Bhowmick T. , Bandyopadhyay P.  P., Majumder S.  B. International Journal of Hydrogen Energy 46 23113-23123 (2021)
+
+Effect of Nickel Doping on the Electrochemical Performances of Carbon-Coated Na3V2(PO4)3Cathodes for Hybrid Lithium-Ion Batteries
+by
+Akhtar M., Majumder S.B. ACS Applied Energy Materials 4 13538-13549 (2021)
+
+Understanding the ethanol and acetone sensing behaviour of CuO thin films through elements of gas diffusion theory
+by
+Bhowmick T., Nag S. , Majumder S.  B. Materials Chemistry and Physics 262 124286- (2021)
+
+Surface modified sodium titanate as low voltage anode for sodium rechargeable cell with superior electrochemical properties
+by
+Mukherjee A., Mondal S. , Das D. , Banerjee S. , Majumder S.  B. Materials Letters 301 130219- (2021)
+
+Surface modified sodium titanate as low voltage anode for sodium rechargeable cell with superior electrochemical properties
+by
+Mukherjee A., Mondal S., Das D., Banerjee S., Majumder S.B. Materials Letters 301 130219- (2021)
+
+Electrophoretically deposited bismuth iron oxide as dual role anode material for both lithium and sodium-ion batteries
+by
+Dewan M., Majumder T. , Majumder S.  B. Materials Today Communicatios 27 102358- (2021)
+
+Electrophoretically deposited NiSb2O6-carbon black composite film as a potential anode for sodium-ion battery
+by
+Ray U., Das D. , Jena S. , Mitra A. , Das K. , Majumder S.  B., Das S. Surface and Coatings Technology 408 126787- (2021)
+
+Electrophoretic deposition of CuO particulate thick film for ethanol sensing
+by
+Bandyopadhyay A., Mandal K. , Das D. , Majumder S.  B. Journal of Materials Science: Materials in Electronics Published online June 12 1-12 (2021)
+
+Electrophoretic deposition of metal-organic framework derived porous copper oxide anode for lithium and sodium ion rechargeable cells
+by
+Majumder T., Das D. , Das S. , Mitra A. , Das S. , Majumder S.  B. Journal of Alloys and Compounds 879 160462- (2021)
+
+Electrophoretic deposition of nickel ferrite anode for lithium-ion half cell with superior rate performance
+by
+Das S., Das D. , Jena S. , Mitra A. , Bhattacharya A. , Majumder S.  B. Surface and Coatings Technology 421 127365- (2021)
+
+Electrophoretic deposition of nickel ferrite anode for lithium-ion half cell with superior rate performance
+by
+Das S., Das D., Jena S., Mitra A., Bhattacharya A., Majumder S.B. Surface and Coatings Technology 421 - (2021)
+
+Electrophoretic deposition of ZnFe2O4   Carbonaceous composites as promising anode for lithium-ion batteries
+by
+Das S., Das D., Mitra A., Jena S., Bhattacharya A., Majumder S.B. Materials Letters 301 130265- (2021)
+
+Electrophoretic Deposition of ZnFe2O4 Carbonaceous Composites as Promising Anode for Lithium-ion Batteries
+by
+Das S., Da D. , Mitra A. , Jena S. , Bhattacharya A. , Majumder S.  B. Materials Letters 301 130265- (2021)
+
+Cetrimonium bromide assisted formation of antimony alloy nanorods for use as an anode in lithium-ion and sodium-ion full-cells
+by
+Jena S., Mitra A. , Das S. , Das D. , Das K. , Majumder S.  B., Das S. Applied Surface Science 542 148756- (2021)
+
+Investigations on different strategies towards improving the electrochemical properties of Na2VTi(PO4)3 for symmetrical sodium-ion batteries
+by
+Gilankar A., Mitra A. , Singh J. , Das S. , Majumder S.  B. Journal of Alloys and Compounds 851 156813- (2021)
+
+Investigations on Lanthanum Iron Cobalt Oxide Thin Film as Selective Carbon Monoxide Sensor
+by
+Bhowmick T., Nag S. , Majumder S.  B. Journal of Alloys and Compounds 884 161161- (2021)
+
+Investigations on the electrochemical characteristics of electrophoretically deposited NiTiO3 negative electrode for lithium-ion rechargeable cells
+by
+Majumder T., Das D. , Majumder S.  B. Journal of Physics and Chemistry of Solids 158 110239- (2021)
+
+Ethanol and acetone sensing properties of plasma sprayed copper oxide coating
+by
+Ambardekar V., Bhowmick T. , Bandyopadhyay P.  P., Majumder S.  B. Journal of Physics and Chemistry of Solids 160 110333- (2021)
+
+Moderate-concentration fluorinated electrolyte for high-energy-density Si//LiNi0.8Co0.1Mn0.1O2batteries
+by
+Umesh B., Chandra Rath P., Hernandha R.F.H., Lin J.-Y., Majumder S.B., Dong Q.-F., Chang J.-K. ACS Sustainable Chemistry and Engineering 8 16252-16261 (2020)
+
+A Lithium   ion rechargeable full cell using the flower   like Na3V2(PO4)3@C cathode and Li4Ti5O12 anode
+by
+Akhtar M., Pradhan S.  K., Chang J.  -., Majumder S.  B. ACS Sustainable Chemistry & Engineering 8 7523- (2020)
+
+A Lithium-Ion Rechargeable Full Cell Using the Flower-like Na3V2(PO4)3@C Cathode and Li4Ti5O12Anode
+by
+Akhtar M., Pradhan S.K., Chang J.-K., Majumder S.B. ACS Sustainable Chemistry and Engineering 8 7523-7535 (2020)
+
+High Power Na3V2(PO4)3@C/AC Bi-material Cathodes for Hybrid Battery-Capacitor Energy Storage Devices
+by
+Akhtar M., Chang J.-K., Majumder S.B. Journal of the Electrochemical Society 167 - (2020)
+
+High power Na3V2(PO4)3@C/AC bi   materials cathodes for hybrid battery  capacitor energy storage
+by
+Akhtar M., Chang J.  -., Majumder S.  B. Journal of the Electrochemical Society 167 110546- (2020)
+
+Comparison of Mechanical Performance and Life Cycle Cost of Natural and Synthetic Fibre Reinforced Cementitious Composites
+by
+Deb S., Mitra N. , Maitra S. , Majumder S.  B. Journal of Materials in Civil Engineering, ASCE 32 040201501-0402015012 (2020)
+
+K+ and Mg2+ co-doped bipolar Na3V2(PO4)3: An ultrafast electrode for symmetric sodium ion full cell
+by
+Das A., Majumder S.B., Roy Chaudhuri A. Journal of Power Sources 461 - (2020)
+
+K+ and Mg2+ co-doped bipolar Na3V2(PO4)3: An ultrafast electrode for symmetric sodium ion full cell
+by
+Das A., Basu Majumder S. , Roy Chaudhuri A. Journal of Power Sources 461 228149- (2020)
+
+Tuning of Na+ concentration in an ionic liquid electrolyte to optimize solid electrolyte interphase at microplasma   synthesized graphene anode for Na ion batteries
+by
+Luo X. F., Chang W.  H., Su C.  Y., Wu T.  Y., Majumder S.  B., Chang J.  -. ACS Sustainable Chemistry & Engineering 7 16682- (2020)
+
+Supercapacitor like behavior in nano   sized amorphous mixed poly   anion cathode materials for high power density lithium and other alkali   metal ion batteries
+by
+Mitra A., Jena S. , Majumder S.  B., Das S. Electrochimica Acta 338 135899- (2020)
+
+Investigations on the electrochemical characteristics of rechargeable MCMB-LiNi0.5Mn1.5O4 pouch cells
+by
+Sahoo K., Majhi J. , Mitra A. , Kumar A.  S., Majumder S.  B. Journal of the Electrochemical Society 166 342-352 (2019)
+
+Hydrogen sensing characteristics of perovskite based calcium doped BiFeO3 thin films
+by
+Bala A., Majumder S.  B., Dewan M. , Roy Chaudhuri A. International Journal of Hydrogen Energy 44 18648-18656 (2019)
+
+Multiscale estimation of elastic constants of hydrated cement
+by
+Mitra N., Sarkar P., Deb S., Majumder S.B. Journal of Engineering Mechanics 145 - (2019)
+
+Hydrogen sensing performance of atmospheric plasma sprayed tin dioxide coating
+by
+Ambardekar V., Bandyopadhyay P.  P., Majumder S.  B. International Journal of Hydrogen Energy 44 14092-14104 (2019)
+
+Hydrogen sensing performance of atmospheric plasma sprayed tin dioxide coating
+by
+Ambardekar V., Bandyopadhyay P.P., Majumder S.B. International Journal of Hydrogen Energy 44 14092-14104 (2019)
+
+Fabrication and Investigation of MCMBâ  LiNi0.5Mn1.5O4Pouch Cells for High Energy Density Lithium-Ion Batteries: Indigenous Efforts and Challenges for Realization
+by
+Sahoo K., Prasad G.D., Jagdish K., Srinivas Kumar A., Majumder S.B. Transactions of the Indian Institute of Metals 72 2091-2103 (2019)
+
+Catalytic oxidation and selective sensing of carbon monoxide for sense and shoot device using ZnOâ  CuO hybrids
+by
+Ghosh A., Bhowmick T., Labhasetwar N., Majumder S.B. Materialia 5 - (2019)
+
+Catalytic oxidation and selective sensing of carbon monoxide for sense and shoot device using ZnO-CuO hybrids
+by
+Ghosh A., Bhowmick T. , Labhasetwar N. , Majumder S.  B. Materialia 5 100177- (2019)
+
+Understanding on the ethanol sensing mechanism of atmospheric plasma sprayed 25â ¯wt. % WO3-75â ¯wt. % SnO2 coating
+by
+Ambardekar V., Bandyopadhyay P.P., Majumder S.B. Sensors and Actuators, B: Chemical 290 414-425 (2019)
+
+Understanding on the ethanol sensing mechanism of atmospheric plasma sprayed 25 wt. % WO3-75 wt. % SnO2 coating,
+by
+Ambardekar V., Bandyopadhyay P.  P., Majumder S.  B. Sensors and Actuators B: Chemical 290 414-425 (2019)
+
+Electrochemical characteristics of 0.3 Li2MnO3-0.7LiMn1.5Ni0.5O4 composite cathode in pyrrolidinium-based ionic liquid electrolytes
+by
+Dahiya P. P., Patra J. , Chang J.  -., Sahoo K. , Majumder S.  B.,  S.  B. Journal of the Taiwan Institute of Chemical Engineers 95 195-201 (2019)
+
+Electrochemical characteristics of 0.3Li2MnO3â  0.7LiMn1.5Ni0.5O4 composite cathode in pyrrolidinium-based ionic liquid electrolytes
+by
+Dahiya P.P., Patra J., Chang J.-K., Sahoo K., Majumder S.B., Basu S. Journal of the Taiwan Institute of Chemical Engineers 95 195-201 (2019)
+
+Selective carbon monoxide sensing properties of bismuth iron oxide
+by
+Dewan M., Majumder S.  B. Materialia 7 100363-100373 (2019)
+
+Sensing Capability of Air Plasma-Sprayed SnO2 Coating in the Presence of Hydrogen and Carbon Monoxide
+by
+Ambardekar V., Bandyopadhyay P.  P., Majumder S.  B. Journal of Materials Engineering and Performance 28 6728-6735 (2019)
+
+Atmospheric plasma sprayed SnO2 coating for ethanol sensing
+by
+Ambardekar V., Bandyopadhyay P.  P., Majumder S.  B. Journal of Alloys and Compounds 752 440-447 (2019)
+
+Electrophoretically deposited ZnFe2O4-carbon black porous film as a superior negative electrode for Li ion battery
+by
+Das D., Mitra A. , Jena S. , Majumder S.  B., Basu R.  N. ACS Sustainable Chemistry and Engineering, 6 17000-17010 (2018)
+
+Suppression of voltage decay and improvement in electrochemical performance by zirconium doping in Li-rich cathode materials for Li-ion batteries
+by
+Dahiya P. P., Ghanty C. , Sahoo K. ,  S.  B., Majumder S.  B. Journal of the Electrochemical Society, 165 3114-3124 (2018)
+
+Sandwich architecture of SNSNSb alloy nanoparticles and N-doped reduced graphene oxide sheets as a high rate capability anode for lithium ion batteries
+by
+Jena S., Mitra A. , Patra A. , Sengupta S. , Das K. , Majumder S.  B., Das S. Journal of Power Sources 401 165-174 (2018)
+
+Multi-layered zinc oxide-graphene composite thin films for selective nitrogen dioxide sensing
+by
+Ghosh A., Bhowmick T. , Majumder S.  B. Journal of Applied Physics 123 084501- (2018)
+
+Effectiveness of the mild alkali and dilute polymer modification in controlling the durability of jute fiber in alkaline cement medium
+by
+Kundu S. P., Chakraborty S. , Majumder S.  B., Adhikary B. Construction and Building Materials 174 330-342 (2018)
+
+Atmospheric plasma sprayed SnO2 coating for ethanol detection
+by
+Ambardekar V., Bandyopadhyay P.  P., Majumder S.  B. Journal of Alloys and Compounds 752 440-447 (2018)
+
+Effect of potassium doping on the electrochemical properties of 0.5Li2MnO3   0.5LiMn0.375Ni0.375Co0.25O2 cathode
+by
+Dahiya P. P., Ghanty C. , Sahoo K. ,  S.  B., Majumder S.  B. Journal of the Electrochemical Society 165 2536-2548 (2018)
+
+Melt impregnation as a post processing treatment for performance enhancement in high capacity 3D microporous tin-copper-nickel intermetallic anode for Li-ion battery supported by electrodeposited nickel scaffold: A structural study
+by
+Sengupta S., Patra A. , Mitra A. , Jena S. , Das K. , Majumder S.  B., Das S. Applied Surface Science 441 965-977 (2018)
+
+Improvement in tensile and flexural ductility with the addition of different types of polypropylene fibers in cementitious composites
+by
+Deb S., Mitra N. , Majumder S.  B., Maitra S. Construction and Building Materials 180 405-411 (2018)
+
+Improving electrochemical performance of Li-S rechargeable cell by cathode composition modification
+by
+Singh L. K., Majumder S.  B., Chaudhuri A.  R. Materials Letter 227 176-178 (2018)
+
+Modelling the sensing characteristics of chemi-resistive thin film gas sensors
+by
+Ghosh A., Majumder S.  B. Physical Chemistry of Chemical Physics 19 23431- (2017)
+
+Understanding on the selective carbon monoxide sensing characteristics of copper oxide-zinc oxide composite thin films
+by
+Ghosh A., Majumder S.  B. Sensors and Actuators B: Chemical 253 685- (2017)
+
+A Novel Multiphase Sn-Sb-Cu Alloy Electrodeposited on 3D Interconnected Microporous Cu Current Collector as Negative Electrode for Lithium Ion Battery
+by
+Sengupta S., Patra A. , Deo Y. , Das K. , Majumder S.  B., Das S. Metallurgical and Materials Transactions E 4 51-59 (2017)
+
+Investigation on lithium conversion behavior and degradation mechanisms in Tin based ternary component alloy anodes for lithium ion batteries
+by
+Sengupta S., Mitra A. , Dahiya P.  P., Kumar A. ,  M. , Das K. , Majumder S.  B., Das S. Journal of Alloys and Compounds 721 236-248 (2017)
+
+Volatile organic compound sensing using copper oxide thin films: Addressing the cross sensitivity issue
+by
+Majumder S. B., Ghosh A. , Maity A. , Banerjee R. Journal of Alloys and Compounds 692 108-118 (2017)
+
+3D microporous Sn-Sb-Ni alloy impregnated Ni foam as high-performance negative electrode for lithium-ion batteries
+by
+Sengupta S., Patra A. , Akhtar M. , Das K. , Majumder S.  B., Das S. Journal of Alloys and Compounds 705 290-300 (2017)
+
+Electrolyte optimization for enhancing electrochemical performance of antimony sulphide/grapheme anodes for sodium-ion batteries-carbonate based and ionic liquid electrolytes ,
+by
+Li C. Y., Patra J. , Yang C.  H., Tseng C.  M., Majumder S.  B., Dong Q.  F., Chang J.  K. ACS Sustainable Chemistry & Engineering 5 8269- (2017)
+
+Enhanced Charge Carrier Generation by Dielectric Nanomaterials for Quantum Dots Solar Cells Based on CdS-TiO2 Photoanode
+by
+Dey A., Karan P. , Sengupta A. , Moyez S.  A., Sarkar P. , Majumder S.  B., Pradhan D. , Roy S. Solar Energy 158 83-88 (2017)
+
+Addressing the selectivity issue of cobalt dope zinc oxide thin film iso-butane sensors: Conductance transients and principal component analyses
+by
+Ghosh A., Majumder S.  B. Journal of Applied Physics 122 034506- (2017)
+
+High energy density layered-spinel hybrid cathodes for lithium ion rechargeable batteries
+by
+Majumder S. B.,  S.  B., Dahiya P.  P., Akhtar M. , Ray S.  K., Chang J.  K. Materials Science and Engineering B  148-156 (2016)
+
+A review on structure-property relationship in Li-rich cathode materials for lithium rechargeable batteries
+by
+Majumder S. B., Ghanty C. , Dahiya P.  P., Sahoo K. ,  S.  B. Reviews in Advanced Sciences and Engineering 5 65-85 (2016)
+
+Engineered spinel-perovskite composite sensor for selective carbon monoxide gas sensing by
+by
+Majumder S. B., Maity A. , Ghosh A. Sensors and Actuators B 225 128-140 (2016)
+
+Mixed ionic liquid/organic carbonate electrolytes for LiNi0.8Co0.15Al0.05O2 electrodes at various temperatures
+by
+J. Patra, C-H Wang, T-C Lee, N. Wongittharom, Y-C Lin, G. T-K Fey, S.B. Majumder, C-T Hsiech, Jeng-Kuei Chang RSC Advances 5 - (2015)
+
+Hematite iron oxide nano-particles: facile synthesis and their chemi-resistive response towards hydrogen
+by
+Atyam K. K., Ghosh A. , Mukherjee K. , Majumder S.  B. Materials Research Express 2 055901- (2015)
+
+The role of catalytic cobalt-modified lanthanum ferrite nano-crystals in selective sensing of carbon monoxide
+by
+Bhargav K. K., Ram S. , Majumder S.  B. Journal of Materials Science 50 644-651 (2015)
+
+Improvement of the electrochemical characteristics of lithium and manganese rich layered cathode materials: effect of surface coating
+by
+Ghanty C., Dahiya P.  P., Basu R.  N., Chang J.  -., Majumder S.  B. Journal of The Electrochemical Society 162 1957- (2015)
+
+Improvement of the electrochemical characteristics of lithium and manganese rich layered cathode materials: Effect of surface coating
+by
+C. Ghanty, P. Dahiya, R. Basu, J.K. Chang, and S.B. Majumder Journal of the Electrochemical Society 162 - (2015)
+
+NO2 sensing and selectivity characteristics of tungsten oxide thin films
+by
+A. Maity and S.B. Majumder Sensors and Actuators B 206 - (2015)
+
+Electrochemical performance of 0.5Li2MnO3-0.5 Li (Mn0.375Ni0.375Co0.25)O2 composite cathode in pyrrolidinium- based ionic liquid electrolytes
+by
+Jagabandhu Patra, Prem Prakash Dahiya, C-J Tseng, J. Fang, Y-W Lin, S. Basu, S.B. Majumder, Jeng-Kuei Chang Journal of Power Sources 294 - (2015)
+
+Electrospun hollow glassy carbon reduced graphene oxide nanofibers with encapsulated ZnO nanoparticles: a free standing anode for Li-ion batteries
+by
+Basavaraja B. M., Sharma A. , Majumder S.  B. Journal of Materials Chemistry A 3 5344-5351 (2015)
+
+Understanding the anomalous conduction behavior in n type tungsten oxide thin film during hydrogen gas sensing: Kinetic analyses of conductance transients
+by
+A. Maity, A. Ghosh, and S.B. Majumder Sensors and Actuators B 220 - (2015)
+
+Correlation of carbon monoxide sensing and catalytic activity of pure and cation doped lanthanum iron oxide nano-crystals
+by
+K.K. Bhargav, S. Ram, N. Labhsetwar, and S.B. Majumder Sensors and Actuators B 206 - (2015)
+
+Small polaron conduction in lead modified lanthanum ferrite ceramics
+by
+Bhargav K. K., Ram S. , Majumder S.  B. Journal of Alloys and Compounds 638 334-343 (2015)
+
+MOCVD grown ZnO thin film gas sensors: Influence of microstructure
+by
+Pati S., Banerji P. , Majumder S.  B. Sensors and Actuators A: Physical 213 52-58 (2014)
+
+n-to p-type carrier reversal in nanocrystalline indium doped ZnO thin film gas sensors
+by
+Pati S., Banerji P. , Majumder S.  B. International Journal of Hydrogen Energy 39 15134-15141 (2014)
+
+Hydrogen sensing characteristics of nano-crystalline Mg0. 5Zn0. 5Fe2O4 thin film: Effect of film thickness and operating temperature
+by
+Mukherjee K., Majumder S.  B. International Journal of Hydrogen Energy 39 1185-1191 (2014)
+
+Synthesis and electrochemical characteristics of xLi2MnO3 (1  x) Li (Mn0. 375Ni0. 375Co0. 25) O2 (0.0  x  1.0) thin film cathode for lithium rechargeable micro batteries
+by
+Sharma A., Ghanty C. , Majumder S.  B. Solid State Sciences 37 114-120 (2014)
+
+Physics of the multi-functionality of lanthanum ferrite ceramics
+by
+Bhargav K. K., Ram S. , Majumder S.  B. Journal of Applied Physics 115 204109- (2014)
+
+Electrochemical characteristics of xLi2MnO3 -(1-x)Li(Mn0.375Ni0.375Co0.25)O2 (0.0≤ x≤  1.0) composite cathodes: Effect of particle and Li2MnO3 domain size
+by
+C. Ghanty, R.N. Basu, and S.B. Majumder Electrochimica Acta 132 - (2014)
+
+Electrochemical performances of 0.9 Li2MnO3 0.1 Li (Mn0. 375Ni0. 375Co0. 25) O2 cathodes: Role of the cycling induced layered to spinel phase transformation
+by
+Ghanty C., Basu R.  N., Majumder S.  B. Solid State Ionics 256 19-28 (2014)
+
+Investigation on Gas Sensing Characteristics of Textured ZnO Thin Films Grown by Wet Chemical Synthesis
+by
+Pati S., Banerji P. , Majumder S.  B. Advanced Science Letters 20 809-811 (2014)
+
+Acetone and ethanol sensing characteristics of magnesium zinc ferrite nano-particulate chemi-resistive sensor
+by
+Karmakar M., Das P. , Pal M. , Mondal B. , Majumder S.  B., Mukherjee K. Journal of Materials Science 49 5766-5771 (2014)
+
+Qualitative and quantitative discrimination of gases by ZnO thin film gas sensors using pattern recognition analysis
+by
+Pati S., Maity A. , Banerji P. , Majumder S.  B. Analyst 139 1796-1800 (2014)
+
+Low temperature butane sensing using catalytic nano-crystalline lanthanum ferrite sensing element
+by
+Bhargav K. K., Maity A. , Ram S. , Majumder S.  B. Sensors and Actuators B: Chemical 195 303-312 (2014)
+
+Surface grafting of Corchorus olitorius fibre: A green approach for the development of activated bioadsorbent
+by
+Roy A., Chakraborty S. , Kundu S.  P., Majumder S.  B., Adhikari B. Carbohydrate polymers 92 2118-2127 (2013)
+
+Synthesis of embedded and isolated Mg0. 5Zn0. 5Fe2O4 nano-tubes and investigation on their anomalous gas sensing characteristics
+by
+Mukherjee K., Majumder S.  B. Sensors and Actuators B: Chemical 177 55-63 (2013)
+
+Effect of jute as fiber reinforcement controlling the hydration characteristics of cement matrix
+by
+Chakraborty S., Kundu S.  P., Roy A. , Adhikari B. , Majumder S.  B. Industrial & Engineering Chemistry Research 52 1252-1260 (2013)
+
+Temperature dependent donor acceptor transition of ZnO thin film gas sensor during butane detection
+by
+Pati S., Maity A. , Banerji P. , Majumder S.  B. Sensors and Actuators B: Chemical 183 172-178 (2013)
+
+Effect of structural integration on electrochemical properties of 0.5 Li2MnO3-0.5 Li (Mn0. 375Ni0. 375Co0. 25) O2 composite cathodes for lithium rechargeable batteries
+by
+Ghanty C., Chatterjee S. , Basu R.  N., Majumder S.  B. Journal of The Electrochemical Society 160 1406- (2013)
+
+Polymer modified jute fibre as reinforcing agent controlling the physical and mechanical characteristics of cement mortar
+by
+S. Chakraborty, S.P. Kundu, A. Roy, B. Adhikari, and S.B. Majumder Construction and Building Materials 49 - (2013)
+
+Equilibrium, kinetic, and thermodynamic studies of azo dye adsorption from aqueous solution by chemically modified lignocellulosic jute fiber
+by
+Roy A., Adhikari B. , Majumder S.  B. Industrial & Engineering Chemistry Research 52 6502-6512 (2013)
+
+Lignocellulosic jute fiber as a bioadsorbent for the removal of azo dye from its aqueous solution: Batch and column studies
+by
+Roy A., Chakraborty S. , Kundu S.  P., Adhikari B. , Majumder S.  B. Journal of Applied Polymer Science 129 15-27 (2013)
+
+Synthesis process induced improvement on the gas sensing characteristics of nano-crystalline magnesium zinc ferrite particles
+by
+Mukherjee K., Majumder S.  B. Sensors and Actuators B: Chemical 162 229-236 (2012)
+
+Performance of wet chemical synthesized xLi2MnO3-(1-x) Li (Mn0. 375Ni0. 375Co0. 25) O2 (0.0  x  1.0) integrated cathode for lithium rechargeable battery
+by
+Ghanty C., Basu R.  N., Majumder S.  B. Journal of The Electrochemical Society 159 1125- (2012)
+
+Improvement in mechanical properties of jute fibres through mild alkali treatment as demonstrated by utilisation of the Weibull distribution model
+by
+Roy A., Chakraborty S. , Kundu S.  P., Basak R.  K., Majumder S.  B., Adhikari B. Bioresource technology 107 222-228 (2012)
+
+Improvement of the mechanical properties of jute fibre reinforced cement mortar: A statistical approach
+by
+Chakraborty S., Kundu S.  P., Roy A. , Basak R.  K., Adhikari B. , Majumder S.  B. Construction and Building Materials 38 776-784 (2012)
+
+Addressing the cross-sensitivity of magnesium zinc ferrite towards reducing gas sensing using pattern recognition techniques
+by
+Maity A., Mukherjee K. , Majumder S.  B. Sensor Letters 10 916-920 (2012)
+
+Adsorption of anionic-azo dye from aqueous solution by lignocellulose-biomass jute fiber: equilibrium, kinetics, and thermodynamics study
+by
+Roy A., Chakraborty S. , Kundu S.  P., Adhikari B. , Majumder S.  B. Industrial & Engineering Chemistry Research 51 12095-12106 (2012)
+
+Promising methane-sensing characteristics of hydrothermal synthesized magnesium zinc ferrite hollow spheres
+by
+Mukherjee K., Majumder S.  B. Scripta Materialia 67 617-620 (2012)
+
+Investigations on irreversible-and reversible-type gas sensing for ZnO and Mg0. 5Zn0. 5Fe2O4 chemi-resistive sensors
+by
+Mukherjee K., Gaur A.  S., Majumder S.  B. Journal of Physics D: Applied Physics 45 505306- (2012)
+
+Recent advances in multiferroic thin films and composites
+by
+Roy S., Majumder S.  B. Journal of Alloys and Compounds 538 153-159 (2012)
+
+Analyses of the Leakage Current Characteristics of Lead Lanthanum Titanate-Cobalt Iron Oxide Multiferroic Composite Thin Film
+by
+Roy S., Majumder S.  B. ECS Journal of Solid State Science and Technology 1 19- (2012)
+
+Role of oxygen vacancy in optical and gas sensing characteristics of ZnO thin films
+by
+Pati S., Banerji P. , Majumder S.  B. Journal of Alloys and Compounds 541 376-379 (2012)
+
+Nanomagnets La0.8Pb0.2(Fe0.8Co0.2)O3 Assembled with a Bonded Surface Graphene Oxide: Sensitive for Sensing Small Gas Molecules
+by
+Bhargav K. K., Ram S. , Majumder S.  B. Journal of Nanoscience and Nanotechnology 12 2973-2982 (2012)
+
+Chemically modified jute fibre reinforced non-pressure (NP) concrete pipes with improved mechanical properties
+by
+Kundu S. P., Chakraborty S. , Roy A. , Adhikari B. , Majumder S.  B. Construction and Building Materials 37 841-850 (2012)
+
+Optical characteristic of sol-gel synthesized lead lanthanum titanate-cobalt iron oxide multiferroic composite thin film
+by
+Roy S., Majumder S.  B. Journal of Applied Physics 112 043520- (2012)
+
+Book Chapter/Section
+
+Electrophoretic Deposition and Inkjet Printing as Promising Fabrication Routes to Make Flexible Rechargeable Cells and Supercapacitors
+by
+Das D., Majumder S.B., Basu S., Asif Raihan K.M., Krishnamoorthy R., Das S.R. Harnessing Synthetic Nanotechnology-Based Methodologies for Sustainable Green Applications  107-130 (2023)
+
+Electrode Materials for Sodium Ion Rechargeable Batteries
+by
+Majumder T., Mukherjee A. , Das D. , Majumder S.  B. Oxide Electronics  397-422 (2021)
+
+Multilayered and Chemiresistive Thin and Thick Film Gas Sensors for Air Quality Monitoring
+by
+Bhowmick T., Ambardekar V. , Ghosh A. , Dewan M. , Bandyopadhyay P.  P., Nag S. , Majumder S.  B. Multilayer Thin Films - Versatile Applications for Materials Engineering  1-46 (2020)
+
+Atmospheric Plasma Sprayed 25 wt.% WO3-75wt.% SnO2 Composite Coating: Investigations on Ethanol and Acetone Sensing Characteristics
+by
+Ambardekar V., Bandyopadhyay P.  P., Majumder S.  B. Advances in Micro and Nano Manufacturing and Surface Engineering, Lecture Notes on Multidisciplinary Industrial Engineering  711-719 (2019)
+
+Hybrid Supercapacitor-Battery Energy Storage
+by
+Akhtar M., Majumder S.  B. Handbook of Advanced Ceramics and Composites  1-36 (2019)
+
+Composite film processing
+by
+Dorey R., Roy S. , Sharma A. , Ghanty C. , Majumder S.  B. Chemical Solution Deposition of Functional Oxide Thin Films  445-482 (2013)
+
+Conferences
+
+Gas sensing characteristics in ZnO thin film explicated through the analysis of conductance transients and the concept of activation energy
+by
+Bhowmik T., Nag S. , Majumder S.  B. IEEE Sensors 2018  - (2018)
+
+Investigation of mechanical properties of Engineered Cementitious Composites for the Development of Alternatives to Conventional Concrete for Sustainable Infrastructures
+by
+Deb S., Mitra N. , Maitra S. , Majumder S.  B. Structural Engineering Convention (SEC 2016)  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+WET CHEMICAL SYNTHESIS OF NOVEL CATHODE MATERIALS FOR LITHIUM ION RECHARGEABLE BATTERIES
+NOVEL NANO-STRUCTURED CERAMICS FOR GAS SENSING APPLICATIONS
+BULK AND SURFACE MODIFIED LAYERD AND LAYERD Ã?Â?Ã?Â?Ã?Â? SPINEL COMPOSITE CATHODES FOR LITHIUM RECHARGEABLE BATTERIES
+DEVELOPMENT OF A LOW COST CERAMIC GAS SENSOR SYSTEM PROTOTYPE FOR MONITORING THE AIR QUALITY OF AUTOMOTIVE CABIN
+Development of sensing element and alarm circuit module for hydrogen detection from rechargeable batteries
+DEVELOPMENT OF NOVEL PALLADIUM GAS SENSORS
+Industrial scale investigation for the fabrication of wear resistant ceramic tiles using NALCO coal ash
+Development of advanced multifunctional materials for electrochemical energy devices
+Development of high energy density lithium ion rechargeable batteries for Indian Navys application relevance (SGIRG)
+Integrated project on jute ramie blended technical textiles
+Development of Thin Film Li ion Battery by Sequential Electrophoretic Deposition
+Development of Carbon Dioxide Sensing Module for Environmental Monitoring
+Sodium Ion Battery for Energy Storage: Novel Electrode Materials and Battery Management System Development for Integration to Photo-voltaic Modules (ICG_2017)
+Development of Sodium Ion Rechargeable Coin Cell Micro-Batteries for Consumer Electronic Devices
+Capacity Fade and Prognostics of Advanced Li-ion Battery
+Development of High Energy and High Power Density Lithium Ion Battery for Under Water Application (Project No. 5469)
+Air Quality Monitoring Prototype
+Preparation of basic engineering package (BEP) for setting up of pilot/demonstration plant on use of fly/pond ash for production of wear resistant ceramic tiles
+Evaluation of the suitability of Tata Steel provided graphite flake as negative electrode for Li ion rechargeable cells
+Evaluation of Suitability of Nano Iron/Iron Oxide Powders for Energy and Sensor Applications
+Air Quality Monitoring Prototype
+Air Quality Monitoring Prototype
+Development of Ionic Liquid Electrolyte for 5V Lithium Ion Rechargeable Cell
+Usage charges for facilities under INUP i2i and NNetRA projects
+Indian Nanoelectronics Users Program-Idea to Innovation (INUP I2I)
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A BRIDGE PROJECT AIMED AT THE EXPANSION OF LITHIUM LON BATTERY RESEARCH
+DEVELOPMENT & PRODUCTION OF WEAR RESISTANT CERAMIC TILES FROM NALCO FLY ASH: AN ECONOMIC APPROACH
+Development of Cheap and High Energy Density Alkali Metal - Ion Rechargeable Batteries for Renewable Energy Storage (Proposal ID : IITKGP_001)
+Development of high energy density lithium ion prismatic batteries for laptops, solar and electric vehicles
+DEVELOPMENT OF JUTE FIBRE REINFORCED CEMENT CONCRETE
+Development of membrane electrode based portable e-tongue devise for rapid taste characterization of tea
+Development of Nanoparticle Incorporated Polymeric High Flux Hollow Fiber Nanofilteration Prototype for Desalination of Brackish Water
+Development of Nanoparticle Incorporated Polymeric High Flux Hollow Fiber Nanofilteration Prototype for Desalination of Brackish Water
+Development of Nanoparticle Incorporated Polymeric High FluxHollow Fiber Nanofilteration Prototype for Desalination ofBrackish Water
+Engineered cementitious composites - A replacement of conventional concrete for sustainable infrastructure
+Exploratory synthesis of Hard Carbon anode and identified cathode (TMO) and optimize in half-cell and full cells in coin cell, cylindrical and pouch formats for sodium ion batteries
+Hybrid Sodium - ion Cell/Super Capacitor Packs for Light Electric Vehicles
+Nano-electronics Network for Research and Application (NNetRA)- IIT Kharagpur  (MEITY Part)
+Nano-electronics Network for Research and Applications (NNetRA)- IIT Kharagpur (DST Part)
+Nanotelectronics Network for Research and Application (NNetRA) - IIT Kharagpur
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Ghosh (2018)
+
+Area of Research:
+Ceramic Gas Sensors
+
+Thesis Title:
+Gas sensing characteristics of zinc oxide-copper oxide hetero-composite thin films
+
+
+
+
+
+Amalendu Das (2020)
+
+Area of Research:
+Electrode materials for application in sodium ion batteries
+
+Thesis Title:
+Surface and Bulk Modified NASICON-type NA3V2(PO4)3 Electrode for Sodium-ion Batteries
+
+
+
+
+
+Ambardekar Vibhav Shriram Shruti (2021)
+
+Area of Research:
+thermally sprayed coatings with sensory capability.
+
+Thesis Title:
+Atmospheric Plasma Sprayed Metal Oxide Coatings: Understanding on their Sensing and Catalytic Conversion Characteristics of Toxic Gases Relevant to Air Quality Monitoring
+
+
+
+
+
+Anwesa Mukherjee (2022)
+
+Area of Research:
+Rechargeable batteries
+
+Thesis Title:
+Layered and Polyanion Based Electrode Materials for Sodium Rechargeable Cells
+
+
+
+
+
+Arijit Mitra (2024)
+
+Area of Research:
+Energy Materials
+
+Thesis Title:
+Development of Novel Material Systems for Lithium and Sodium-ion Batteries
+
+
+
+
+
+Arnab Maity (2015)
+
+Area of Research:
+Cross sensitivity of ceramic oxide gas sensor
+
+Thesis Title:
+Development of nano-structured ceramic oxide gas sensing system for air quality monitoring
+
+
+
+
+
+Kirtan Sahoo (2019)
+
+Area of Research:
+Lithium rechargeable batteries
+
+Thesis Title:
+Spinel Oxide Based Electrode Materials for High Energy and High Power Density Rechargeable Lithium Ion Cells
+
+
+
+
+
+Mainul Akhtar (2021)
+
+Area of Research:
+Sol-gel derived lithium ion conducting ceramics and their applications
+
+Thesis Title:
+Lithium-Ion Battery and Supercapacitor Hybrid for High Performance Energy Storage Devices
+
+
+
+
+
+Moumita Dewan (2020)
+
+Area of Research:
+Electronic materials and applications
+
+Thesis Title:
+Investigations on the Multifunctional Characteristics of Bismuth Iron Oxide
+
+
+
+
+
+Prem Prakash Dahiya (2019)
+
+Area of Research:
+Lithium rechargeable battery
+
+Thesis Title:
+Engineered Lithium and Manganese Rich Cathode Materials for High Energy Density Lithium Ion Rechargeable Batteries
+
+
+
+
+
+Sambedan Jena (2021)
+
+Area of Research:
+Energy Materials
+
+Thesis Title:
+Tin and Antimony Alloy based Nanocomposites as Anode Materials for Secondary Lithium-Ion and Sodium-Ion Battery
+
+
+
+
+
+Tania Majumder (2022)
+
+Area of Research:
+Nanomaterials
+
+Thesis Title:
+Investigations on the Electrochemical Characteristics of Electrophoretically Deposited Anode Materials for Lithium and Sodium Ion Batteries
+
+
+
+
+
+Tynee Bhowmick (2022)
+
+Area of Research:
+Nanomaterials
+
+Thesis Title:
+Investigations on Thin Film Sensing Elements for Air Quality Monitoring
+
+
+
+
+
+Unmesha Ray (2024)
+
+Area of Research:
+Energy Materials
+
+Thesis Title:
+Electrophoretic Deposition of Tri-rutile Electrode Materials for the Lithium-ion and Sodium-ion Rechargeable Cells
+
+
+
+MS
+Students
+
+
+
+Saptarshi Das (2021)
+
+Area of Research:
+Energy Materials
+
+Thesis Title:
+Electrophoretic Deposition of Transition Metal Oxide based Negative Electrodes for Superior Electrochemical Performance of Lithium Ion Rechargeable Cells
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

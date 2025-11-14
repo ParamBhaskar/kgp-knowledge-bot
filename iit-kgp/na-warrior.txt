@@ -1,0 +1,1002 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Ocean Engg and Naval Architecture
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Anirban Bhattacharyya
+
+
+
+
+
+Arunjyoti Sarkar
+
+
+
+
+
+Hari V Warrior
+
+
+
+
+
+Kiran Vijayan
+
+
+
+
+
+Kondeti Lakshmi Vasudev
+
+
+
+
+
+Mainak Chakraborty
+
+
+
+
+
+Om Prakash Sha
+
+
+
+
+
+Prasad Kumar Bhaskaran
+
+
+
+
+
+Ranadev Datta
+
+
+
+
+
+Ritwik Ghoshal
+
+
+
+
+
+Swapnadip De Chowdhury
+
+
+
+
+
+Trilochan Sahoo
+
+
+
+
+
+Vishwanath Nagarajan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hari V Warrior
+
+
+
+Professor
+
+Ocean Engg and Naval Architecture
+
+
++91-3222-283778
+
+
+warrior@naval.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+AI, ML, Cognitive Science
+
+Physical and Dynamical Oceanography
+
+Turbulence Modeling in Oceanography
+
+Computational Fluid Dynamics
+
+Marine Hydrodynamics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+Professor Warrior holds a Bachelor of Technology degree from the Indian Institute of Technology Madras, a foundation upon which he built his expertise with advanced studies in the United States. His academic journey has been marked by a deep dive into the complexities of fluid dynamics and its application in critical real-world scenarios. His professional focus is sharply defined by his work in swarm dynamics, a field that explores how groups of autonomous underwater vehicles can coordinate to achieve complex objectives. He has significantly contributed to a Ministry of Earth Sciences project, where he applied his knowledge to Autonomous Underwater Vehicles (AUVs).  Beyond his specialization in fluid dynamics, Professor Warrior possesses a strong foundation in oceanography. This interdisciplinary science, which encompasses the study of the ocean's physical, chemical, geological, and biological aspects, provides him with a holistic understanding of the marine environment. He leverages this knowledge in his research, integrating oceanographic principles into his work with AUVs and underwater systems. In addition, Professor Warrior is adept at applying cutting-edge technologies to his research. He skillfully employs artificial neural networks and deep learning methodologies to enhance his data analysis, model development, and the overall effectiveness of his applications. These advanced computational techniques enable him to extract meaningful insights from complex datasets, improve the accuracy of his predictions, and develop innovative solutions to challenging problems.
+Professor Warrior has also contributed to projects for the Defence Research and Development Organisation (DRDO), focusing on the development of innovative methods for underwater submarine detection. This work demonstrates his ability to apply his theoretical knowledge to practical, defense-related challenges. His contributions to DRDO highlight his capacity to bridge the gap between academic research and real-world applications, particularly in the context of national security.
+
+
+
+All Publications
+
+
+Free surface features of submarines moving underwater: Study of Bernoulli Hump
+by
+G S., Ali A., Mitra A., Jaiswal A., Naresh P., Warrior H.V.  Ocean Engineering 249 - (2022)
+
+Comprehending the role of different mechanisms and drivers affecting the sea-surface pCO2 and the air-sea CO2 fluxes in the Bay of Bengal: A modeling study
+by
+Joshi A. P., Warrior H.  V.  Marine Chemistry 243 104120- (2022)
+
+The effects of free stream turbulence on the hydrodynamic characteristics of an AUV hull form
+by
+Mitra A., Panda J. , Warrior H.  V.  Ocean Engineering 174 148-158 (2019)
+
+Study of turbulent flow past a square cylinder using partially-averaged Navier Stokes method in OpenFOAM
+by
+Chakraborty A., Warrior H.V.  Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science 234 2821-2832 (2020)
+
+Wide area surveillance using ship wakes
+by
+Barman J., Kumar A., Warrior H.V., Maheswaran P.A., Kumar H.  Current Science 114 1606-1607 (2018)
+
+Experimental and numerical investigation of the hydrodynamic characteristics of Autonomous Underwater Vehicles over sea-beds with complex topography
+by
+Mitra A., Panda J. , Warrior H.  V.  Ocean Engineering 198 1069-1078 (2020)
+
+Detection of ships moving in a straight line and turning with implications for wide area surveillance
+by
+Jaiswal A. K., G S. , Warrior H.  V.  International Journal of Naval Architecture and Ocean Engineering  100452- (Accepted/In-Press)
+
+Coastal modelling incorporating artificial neural networks for improved velocity prediction
+by
+Sumangala D., Warrior H.  ISH Journal of Hydraulic Engineering  - (2020)
+
+A review on the hydrodynamic characteristics of autonomous underwater vehicles
+by
+Panda J.P., Mitra A., Warrior H.V.  Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment 235 15-29 (2021)
+
+An Improved Model Including Length Scale Anisotropy for the Pressure Strain Correlation of Turbulence
+by
+Panda J. P., Warrior H.  V.  Journal of Fluids Engineering 139 139-143 (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Determination of marine ecosystem health in BoB using physical biogeochemical models and ANN
+ISRO, INDIA
+Determination of marine ecosystem health in BoB using physical-biogeochemical models and ANN
+ISRO, IIT KHARAGPUR CELL
+Foreign travel for attending conference
+Anusandhan National Research Foundation (ANRF)
+Study of the powering of a swarm of Autonomous Underwater Vehicles over variable topographies
+Ministry of Earth Sciences
+vetting of documents
+COASTAL MARINE CONSTRUCTION AND ENGINEERING LTD
+vetting the COMACOE documents
+COASTAL MARINE CONSTRUCTION AND ENGINEERING LTD
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of Bio-Mimetic Autonomous Underwater Vehicles (BAUV) for Maritime Surveillance (Phase I)
+Naval Research Board (NRB)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Abdul Haseeb Khan
+
+Area of Research:
+Computational Fluid Dynamics
+
+
+
+
+
+Aswathy B Asok
+
+Area of Research:
+Oceanography
+
+
+
+
+
+Debashis Mohanty
+
+Area of Research:
+Computational Fluid Dynamics
+
+
+
+
+
+Vinay Kumar
+
+Area of Research:
+ocean modelling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Detection of ships moving in a straight line and turning with implications for wide area surveillance
+by
+Jaiswal A. K., G S. , Warrior H.  V. International Journal of Naval Architecture and Ocean Engineering  100452- (Accepted/In-Press)
+
+Salinity data curation using CMIP6 projections and artificial neural network for the Bay of Bengal
+by
+Warrior H. V., Sumangala D. , Joshi A.  P. ISH Journal of Hydraulic Engineering 30 218-227 (2024)
+
+Study of sea surface salinity due to river fluxes using the CMIP6 models for the Bay of Bengal region
+by
+Warrior H. V., Joshi A.  P., Kumar V. Current Science 6 1290-1299 (2023)
+
+Enhancing turbulence modeling: Machine learning for pressure-strain correlation and uncertainty quantification in the Reynolds stress model
+by
+Warrior H. V., G S. Physics of Fluids 35 - (2023)
+
+Mechanics of drag reduction of an axisymmetric body of revolution with shallow dimples
+by
+Panda J.P., Handique J., Warrior H.V. Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment 237 227-237 (2023)
+
+Free surface features of submarines moving underwater: Study of Bernoulli Hump
+by
+G S., Ali A., Mitra A., Jaiswal A., Naresh P., Warrior H.V. Ocean Engineering 249 - (2022)
+
+Data-Driven Prediction of Complex Flow Field Over an Axisymmetric Body of Revolution Using Machine Learning
+by
+Panda J.P., Warrior H.V. Journal of Offshore Mechanics and Arctic Engineering 144 - (2022)
+
+Modeling the pressure strain correlation in turbulent flows using deep neural networks
+by
+Panda J.P., Warrior H.V. Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science 236 3447-3458 (2022)
+
+Modeling the sea-surface pCO2 of the central Bay of Bengal region using machine learning algorithms
+by
+Joshi A.P., Kumar V., Warrior H.V. Ocean Modelling 178 - (2022)
+
+Modelling freshwater plume in the Bay of Bengal with artificial neural networks
+by
+Sumangala D., Joshi A., Warrior H. Current Science 123 73-80 (2022)
+
+Evaluation of machine learning algorithms for predictive Reynolds stress transport modeling [                   ]
+by
+Panda J.P., Warrior H.V. Acta Mechanica Sinica/Lixue Xuebao 38 - (2022)
+
+Numerical and experimental studies of ship wakes for wide area surveillance
+by
+Kumar A., Sudharsun G., Warrior H.V. Sadhana - Academy Proceedings in Engineering Sciences 47 - (2022)
+
+Comprehending the role of different mechanisms and drivers affecting the sea-surface pCO2 and the air-sea CO2 fluxes in the Bay of Bengal: A modeling study
+by
+Joshi A.P., Warrior H.V. Marine Chemistry 243 - (2022)
+
+Comprehending the role of different mechanisms and drivers affecting the sea-surface pCO2 and the air-sea CO2 fluxes in the Bay of Bengal: A modeling study
+by
+Joshi A. P., Warrior H.  V. Marine Chemistry 243 104120- (2022)
+
+Numerical studies on drag reduction of an axisymmetric body of revolution with antiturbulence surface
+by
+Panda J.P., Warrior H.V. Journal of Offshore Mechanics and Arctic Engineering 143 - (2021)
+
+Influence of the freshwater plume dynamics and the barrier layer thickness on the CO2 source and sink characteristics of the Bay of Bengal
+by
+Joshi A.P., Roy Chowdhury R., Warrior H.V., Kumar V. Marine Chemistry 236 - (2021)
+
+A review on the hydrodynamic characteristics of autonomous underwater vehicles
+by
+Panda J.P., Mitra A., Warrior H.V. Proceedings of the Institution of Mechanical Engineers Part M: Journal of Engineering for the Maritime Environment 235 15-29 (2021)
+
+A Simple Nonlinear Eddy Viscosity Model for Geophysical Turbulent Flows
+by
+Panda J.P., Warrior H.V., Sasmal K., Maity S. Journal of Applied Fluid Mechanics 14 715-722 (2020)
+
+Coastal modelling incorporating artificial neural networks for improved velocity prediction
+by
+Sumangala D., Warrior H. ISH Journal of Hydraulic Engineering  - (2020)
+
+Experimental and numerical investigation of the hydrodynamic characteristics of Autonomous Underwater Vehicles over sea-beds with complex topography
+by
+Mitra A., Panda J. , Warrior H.  V. Ocean Engineering 198 1069-1078 (2020)
+
+Configuration and skill assessment of the coupled biogeochemical model for the carbonate system in the Bay of Bengal
+by
+Joshi A.P., Roy Chowdhury R., Kumar V., Warrior H.V. Marine Chemistry 226 - (2020)
+
+Study of turbulent flow past a square cylinder using partially-averaged Navier Stokes method in OpenFOAM
+by
+Chakraborty A., Warrior H.V. Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science 234 2821-2832 (2020)
+
+STUDY OF TURBULENT FLOW PAST A SQUARE CYLINDER USING PARTIALLY-AVERAGED NAVIER-STOKES (PANS) METHOD IN OpenFOAM
+by
+Chakraborty A., Warrior H.  V. Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science  - (2020)
+
+The effects of free stream turbulence on the hydrodynamic characteristics of an AUV hull form
+by
+Mitra A., Panda J.P., Warrior H.V. Ocean Engineering 174 148-158 (2019)
+
+The effects of free stream turbulence on the hydrodynamic characteristics of an AUV hull form
+by
+Mitra A., Panda J. , Warrior H.  V. Ocean Engineering 174 148-158 (2019)
+
+The effects of free stream turbulence on the hydrodynamic characteristics of an AUV hull form A Mitra, JP Panda, HV Warrior
+by
+Mitra A., Panda J. , Warrior H.  V. Ocean Engineering 174 148-158 (2019)
+
+A Representation Theory-Based Model for the Rapid Pressure Strain Correlation of Turbulence
+by
+Panda J.P., Warrior H.V. Journal of Fluids Engineering, Transactions of the ASME 140 - (2018)
+
+Experimental and numerical analysis of grid generated turbulence with and without mean strain
+by
+Panda J., Mitra A. , Joshi A. , Warrior H.  V. Experimental thermal and fluid science 98 594-603 (2018)
+
+Experimental and numerical analysis of grid generated turbulence with and without mean strain
+by
+Panda J.P., Mitra A., Joshi A.P., Warrior H.V. Experimental Thermal and Fluid Science 98 594-603 (2018)
+
+An Improved Model Including Length Scale Anisotropy for the Pressure Strain Correlation of Turbulence
+by
+Panda J. P., Warrior H.  V. Journal of Fluids Engineering 139 139-143 (2017)
+
+1) A representation theory based model for the rapid pressure strain correlation of turbulence
+by
+Warrior H. V. Journal of Fluids Engineering  - (2017)
+
+Knowledge dissemination in earth system science in India
+by
+Hari Warrior Current science 110 - (2016)
+
+Modeling of turbulent dissipation and its validation in periodically stratified region in the Liverpool Bay and in the North Sea
+by
+Kaushik Sasmal, Subhendu Maity, Hari V. Warrior Ocean Dynamics 2015 - (2015)
+
+Effect of Atmospheric Forcing on Plume Dispersion and Study of Nuclear Effluent Trajectories for the Kalpakkam Coast, India
+by
+Kaushik Sasmal SubbaReddy Bonthu Subhendu Maity and Hari V. Warrior J. Hazard. Toxic Radioact. Waste  - (2015)
+
+An Improved Model for the Return to Isotropy of Homogeneous Turbulence
+by
+Hari Warrior, Sajo Mathews, Subhendu Maity, and Kaushik Sasmal ASME Journal of fluids engineering  - (2014)
+
+On the application of a new formulation of nonlinear eddy viscosity based on anisotropy to numerical ocean models
+by
+Kaushik Sasmal, Subhendu Maity, Hari Warrior Journal of Turbulence 15(8) - (2014)
+
+Reynolds Stress Anisotropy based Turbulent Eddy Viscosity Model Applied to Numerical Ocean Models
+by
+Maity, S. and Warrior, H. V Journal of Fluids Engineering 133 - (2011)
+
+An optical model for heat and salt budget estimation for shallow seas
+by
+Warrior, H*., and K. Carder J. Geophys. Res.  - (2007)
+
+Conferences
+
+Seasonal Variability of Circulation Along the North-East Coast of India Using Princeton Ocean Model
+by
+Krishna S., Warrior H.  V. Proceedings of the Fourth International Conference in Ocean Engineering  - (2019)
+
+Numerical simulation of turbulent flow over a square cylinder using partially average navier-stokes (Pans) method in openfoam
+by
+Chakraborty A., Warrior H.V., Girimaji S. International Conference on Computational Methods for Thermal Problems  145-149 (2018)
+
+Reynolds average navier stokes (RANS) simulation of three dimentional unsteady turbulent channel flow at frictional reynolds number (Re*) of 590 using openfoam software
+by
+Chakraborty A., Warrior H.V., Girimaji S.S. International Conference on Computational Methods for Thermal Problems  150-154 (2018)
+
+Others
+
+Wide area surveillance using ship wakes
+by
+Barman J., Kumar A., Warrior H.V., Maheswaran P.A., Kumar H. Current Science 114 1606-1607 (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DESIGN OF A CANAL ON ARABIAN GULF
+DEVELOPMENT OF BRIDGE OVER HALF MOON BAY
+DEVELOPMENT OF REALTIME ENVIRONMENTAL MODEL OF OCEAN DISPERSION AND IMPACT (REMODI) FOR KALPAKKAM
+Circulation study over DAMMAM BRIDGE after dredging
+Water circulation modelling &  sedimentation study upon the construction of an island at King Fahd causeway, Arabian Gulf
+Dynamics of Surface Wakes Generated by Surface Vessels: Simulation Based on Computational Fluid Dynamics (CFD)
+Sedimentation Studies in RNEL Basin with Construction of Pier
+Resistance of Passenger Ferry
+Numerical Simulation of UW Target Generated Wakes and Waves using CFD
+CFD Studies on RDEL Basin
+Study of Sedimentation in RNEL Basin
+Proof Checking of Documents for BHEL Udangudi Project
+Model Testing for a 25m Crew Ship
+Mooring Analysis using AQWA/WAMIT
+Study of the CO2 Pathways in Indian Ocean
+Detection of Ships and Submarines by its Wake Signature using Computational Fluid Dynamics
+CFD Studies of a Submersible For Research Purposes
+Design of a jettyless LNG transfer system
+stability calculations of an FDD
+Computational Fluid Dynamics studies of an active fin stabilizer
+Resistance Calculation of Bulk Carrier
+Naval Architecture and CFD
+Numerical analysis to identify the ocean surface back scattering generated due to the movement of submarines.
+vetting of COMACOE documents
+Vetting of documents for NIOT
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+DESIGN OF 250 PAX FERRY
+Propeller Shaft Instabilities and Mode Localization in Propeller Blades
+Vulnerability and Risk Assessment due to Various Environmental Drivers in a Climate Change Scenario over Eastern India
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Apurva P Joshi (2023)
+
+Area of Research:
+Turbulence modelling
+
+Thesis Title:
+Seasonal Variabilities in Carbonate Parameters for The Bay of Bengal Basin
+
+
+
+
+
+Arindam  Mitra (2021)
+
+Area of Research:
+Autonomous Underwater Vehicle
+
+Thesis Title:
+Parametric Study of Hydrodynamic Performances on Cylindrical AUV Hull Form in Complex Flow Fields
+
+
+
+
+
+Ashish Kumar (2023)
+
+Area of Research:
+Computational Fluid Dynamics
+
+Thesis Title:
+Detection of Ship Particulars from its Wake using Computational Fluid Dynamics
+
+
+
+
+
+Dhanya S (2024)
+
+Area of Research:
+sediment transport modeling
+
+Thesis Title:
+Application of Artificial Neural Network for Improved Prediction of Ocean Parameters in the Bay of Bengal
+
+
+
+
+
+Jyoti Prakash Panda (2019)
+
+Area of Research:
+Turbulence Modeling
+
+Thesis Title:
+Pressure Strain Correlation Modeling for Turbulent Flows
+
+
+
+
+
+Sudharsun G (2025)
+
+Area of Research:
+Computational Fluid Dynamics
+
+Thesis Title:
+Machine Learning for Reynolds Stress Model
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+8
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

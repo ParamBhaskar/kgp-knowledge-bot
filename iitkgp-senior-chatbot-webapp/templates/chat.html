@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}Chat - IIT KGP Senior Chatbot{% endblock %}
+
+{% block content %}
+<div class="chat-container">
+    <div class="container-fluid h-100">
+        <div class="row h-100">
+            <!-- Sidebar -->
+            <div class="col-md-3 col-lg-2 sidebar bg-light border-end">
+                <div class="sidebar-header p-3 border-bottom">
+                    <h5 class="kgp-blue mb-0">Chat History</h5>
+                </div>
+                <div class="sidebar-content">
+                    <div class="p-2">
+                        <button id="newChatBtn" class="btn btn-primary btn-sm w-100 mb-3">
+                            <i class="fas fa-plus me-1"></i>New Chat
+                        </button>
+                    </div>
+                    <div id="conversationsList" class="conversations-list">
+                        <!-- Conversations will be loaded here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Chat Area -->
+            <div class="col-md-9 col-lg-10 d-flex flex-column">
+                <div class="chat-main flex-grow-1 d-flex flex-column">
+                    <!-- Header - Fixed at top -->
+                    <div class="chat-header text-center p-3 border-bottom bg-white">
+                        <h4 class="kgp-blue mb-0">IIT KGP Senior Chatbot</h4>
+                        <p class="text-muted small mb-0" id="currentConversationTitle">New Conversation</p>
+                    </div>
+
+                    <!-- Messages Area - Scrollable -->
+                    <div class="chat-messages-container flex-grow-1">
+                        <div class="chat-messages card-body" id="chatMessages">
+                            <div class="welcome-message text-center">
+                                <i class="fas fa-robot fa-3x kgp-blue mb-3"></i>
+                                <h5>Hello! I'm your IIT KGP Senior</h5>
+                                <p class="text-muted">I can help you with information about academics, campus life, admissions, and more. What would you like to know?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Input Area - Fixed at bottom -->
+                    <div class="chat-input-container border-top bg-white">
+                        <div class="card-footer border-0">
+                            <div class="input-group">
+                                <input type="text" 
+                                       class="form-control" 
+                                       id="messageInput" 
+                                       placeholder="Type your question about IIT KGP..."
+                                       autocomplete="off">
+                                <button class="btn btn-primary" id="sendButton">
+                                    <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </div>
+                            <div class="mt-2 text-center">
+                                <small class="text-muted">Try asking about: courses, halls, admissions, or campus facilities</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+{% endblock %}

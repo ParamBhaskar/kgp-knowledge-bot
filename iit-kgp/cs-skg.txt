@@ -1,0 +1,2187 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+Professor
+
+Computer Science and Engineering
+
+
++91-3222-282332
+
+
+skg@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Spatial Informatics
+
+Spatial Webservices
+
+Cloud Computing
+
+Spatio-Temporal Data Analysis
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interests are in the areas of
+Spatial Informatics
+and
+Spatial Analytics
+. I lead a Spatial Informatics Group where we work on Geographic Information System, Spatial web services and interoperability, Location based services, Spatial interpolation, Spatial prediction, Human movement analysis using GPS traces, Spatial big data and Geo-spatial cloud. We closely work with Department of Science and Technology, New Delhi, India for developing prototype for Spatial Data Infrastructure, Mobile GIS etc.
+I am looking for talented and motivated post-docs and research scholars willing to work in the area of spatial informatics and spatial analytics.
+
+
+
+All Publications
+
+
+Exploring the association between mobility behaviours and academic performances of students: a context-aware traj-graph (CTG) analysis
+by
+Ghosh S., Ghosh S.  K.  Progress in Artificial Intelligence 7 307-326 (2019)
+
+Modeling of Human Movement Behavioral Knowledge from GPS Traces for Categorizing Mobile Users
+by
+Ghosh S., Ghosh S.  K.  26th International Conference on World Wide Web (WWW-2017)  51-58 (2017)
+
+FB-STEP: a fuzzy Bayesian network based data-driven framework for spatio-temporal prediction of climatological time series data
+by
+Ghosh S. K., Das M.  Expert Systems with Applications 117 211-227 (2019)
+
+PS-Sim: A framework for scalable data simulation and incentivization in participatory sensing-based smart city applications
+by
+Barnwal R. P., Ghosh N. , Ghosh S.  K., Das S.  K.  Pervasive and Mobile Computing 57 64-77 (2019)
+
+Data-driven approaches for meteorological time series prediction: A comparative study of the state-of-the-art computational intelligence techniques
+by
+Das M., Ghosh S.  K.  Pattern Recognition Letters 105 155-164 (2018)
+
+Data mining based analysis to explore the effect of teaching on student performance
+by
+Khan A., Ghosh S.  K.  Education and Information Technologies 23 1677-1697 (2018)
+
+FORWARD: A Model for FOrecasting Reservoir WAteR Dynamics using Spatial Bayesian Network (SpaBN)
+by
+Das M., Ghosh S.  K., Gupta P. , Chowdary V. , Nagaraja R. , Dadhwal V.  IEEE Transactions on Knowledge and Data Engineering 29 842-855 (2017)
+
+iFogSim: A toolkit for modeling and simulation of resource management techniques in the Internet of Things, Edge and Fog computing environments
+by
+Gupta H., Dastjerdi A.  V., Ghosh S.  K., Buyya R.  Software: Practice and Experience 47 1275-1296 (2017)
+
+BESTED: An Exponentially Smoothed Spatial Bayesian Analysis Model for Spatiotemporal Prediction of Daily Precipitation
+by
+Das M., Ghosh S.  K.  25th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL 2017)  1-4 (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+BlockSpatial: A Blockchain-enabled Spatial Cloud Infrastructure for Secured Data Access over NSDI Spatial Cloud and NSDI National Data Registry (NDR)
+Department of Science and  Technology (DST)
+Development of a Large Language Model based GeoTagging and Mapping System
+INDIAN INSTITUTE OF TECHNOLOGY BHUBANESWAR
+Development of a robust carbon estimation model using machine learning and deep learning algorithms
+AZURE SOFTWARE PRIVATE LIMITED
+IT Consultancy for National Insurance Company Limited
+NATIONAL INSURANCE COMPANY LIMITED, Chief Manager, National Insurance Co Ltd
+mmMap: Indoor Multi-user Localization, Navigation and Mapping using Millimeter Wave Sensing
+Department of Science and Technology
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+An Artificial Intelligence-based Real-Time Traffic Management System for Mitigating Congestion in Urban Road Networks
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Assam Skill University (ASU) Management and Operating System Development
+KPMG ADVISORY SERVICES PRIVATE LIMITED
+Development of a cloud-based system for radiotherapy automatic segmentation and radiomic feature extraction
+Tata Medical Centre
+Development of an Artificial Intelligent based Real Time Performance Management System for Smart Concrete Road
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+GENERAL MOTORS ECS CRL FOR EDUCATION
+General Motors Technical Centre India Pvt. Ltd.
+Integrated Telemedicine Solutions
+Softmed Technologies LLP
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Bharat Jayaswal
+
+Area of Research:
+Spatial Data Science
+
+
+
+
+
+Modiboyina Chaitanya
+
+Area of Research:
+Low Power VLSI Design
+
+
+
+
+
+Moumita Mishra
+
+Area of Research:
+Spatial Informatics
+
+
+
+
+
+Soumya Bhattacharya
+
+Area of Research:
+Natural Language Processing
+
+
+
+
+
+Tanushree Garai
+
+Area of Research:
+Transport Management
+
+
+
+MS
+Students
+
+
+
+Koustav Ghosh
+
+Area of Research:
+Image processing and medical informatics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+FRGS (Fellow of Royal Geographical Society)
+
+National Geospatial Chair Professor
+
+University Gold Medal
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+TinyTNAS: Time-Bound, GPU-Independent Hardware-Aware Neural Architecture Search for TinyML Time Series Classification
+by
+Saha B., Samanta R. , Roy R.  B., Ghosh S.  K. IEEE Embedded Systems Letters  - (2025)
+
+Enhancing crowdsourcing through skill and willingness-aligned task assignment with workforce composition balance
+by
+Samanta R., Ghosh S.K., Das S.K. Pervasive and Mobile Computing 107 - (2025)
+
+CSMD: Container state management for deployment in cloud data centers
+by
+Nath S.B., Addya S.K., Chakraborty S., Ghosh S.K. Future Generation Computer Systems 162 - (2025)
+
+SoSTA: Skill-oriented Stable Task Assignment with Bidirectional Preferences in Crowdsourcing
+by
+Samanta R., Ghosh S.K., Das S.K. IEEE Transactions on Emerging Topics in Computing  - (2025)
+
+Personalized Human Activity Recognition: Real-Time On-Device Training and Inference
+by
+Saha B., Samanta R. , Roy R.  B., Chakraborty C. , Ghosh S.  K. IEEE Consumer Electronics Magazine 14 84-89 (2025)
+
+Lightweight Low-Power U-Net Architecture for Semantic Segmentation
+by
+Modiboyina C., Chakrabarti I., Ghosh S.K. Circuits, Systems, and Signal Processing 44 2527-2561 (2025)
+
+ESMA: Towards elevating system happiness in a decentralized serverless edge computing framework
+by
+Datta S., Addya S.K., Ghosh S.K. Journal of Parallel and Distributed Computing 183 - (2024)
+
+Agriculture-Livestock-Forestry Nexus and Household Income Diversification: Experiences from Selected Villages of West Bengal, India
+by
+Mishra P., Das P., Ghosh S.K., Dandapat A., Dasgupta S. Agricultural Systems 217 - (2024)
+
+Modern computing: Vision and challenges
+by
+Gill S.S., Wu H., Patros P., Ottaviani C., Arora P., Pujol V.C., Haunschild D., Parlikad A.K., Cetinkaya O., Lutfiyya H., Stankovski V., Li R., Ding Y., Qadir J., Abraham A., Ghosh S.K., Song H.H., Sakellariou R., Rana O., Rodrigues J.J.P.C., Kanhere S.S., Dustdar S., Uhlig S., Ramamohanarao K., Buyya R. Telematics and Informatics Reports 13 - (2024)
+
+Personalized Human Activity Recognition: Real-time On-device Training and Inference
+by
+Saha B., Samanta R. , Roy R.  B., Chakraborty C. , Ghosh S.  K. IEEE Consumer Electronics Magazine  - (2024)
+
+Predictive maintenance of vehicle fleets through hybrid deep learning-based ensemble methods for industrial IoT datasets
+by
+Chaudhuri A., Ghosh S.K. Logic Journal of the IGPL 32 671-687 (2024)
+
+Design of spatiotemporal variability index for climatic variables
+by
+Gavas R.D., Das M., Ghosh S.K., Pal A. Measurement: Journal of the International Measurement Confederation 231 - (2024)
+
+Spatiotemporal Climatic Signal Denoising Based on Spatiotemporal Variability Index
+by
+Gavas R.D., Ghosh S.K., Pal A. IEEE Signal Processing Letters 31 2480-2484 (2024)
+
+M-DAFTO: Multi-Stage Deferred Acceptance Based Fair Task Offloading in IoT-Fog Systems
+by
+Swain C., Sahoo M.N., Satpathy A., Bakshi S., Ghosh S.K. IEEE Transactions on Services Computing 17 3928-3941 (2024)
+
+Transformative effects of ChatGPT on modern education: Emerging Era of AI Chatbots
+by
+Gill S.S., Xu M., Patros P., Wu H., Kaur R., Kaur K., Fuller S., Singh M., Arora P., Parlikad A.K., Stankovski V., Abraham A., Ghosh S.K., Lutfiyya H., Kanhere S.S., Bahsoon R., Rana O., Dustdar S., Sakellariou R., Uhlig S., Buyya R. Internet of Things and Cyber-Physical Systems 4 19-23 (2024)
+
+Assessing vehicle interdiction strategies on a complex transportation network: A simulation-based study
+by
+Samanta S., Sen G., Uniyal J., Ghosh S.K. Socio-Economic Planning Sciences 95 - (2024)
+
+Mobilytics: Mobility Analytics Framework for Transferring Semantic Knowledge
+by
+Ghosh S., Ghosh S.K., Das S.K., Mitra P. IEEE Transactions on Mobile Computing 23 11588-11603 (2024)
+
+Spatial-SMOTE for handling imbalance in spatial regression tasks
+by
+Gavas R. D., Das M. , Ghosh S.  K., Pal A. Multimedia Tools and Applications  1-22 (2023)
+
+
+FEEL
+:
+FE
+derated L
+E
+arning Framework for E
+L
+derly Healthcare Using Edge-IoMT
+by
+Ghosh S., Ghosh S.K. IEEE Transactions on Computational Social Systems  1-10 (2023)
+
+Geo-distributed Multi-tier Workload Migration over Multi-timescale Electricity Markets
+by
+Addya S. K., Satpathy A. , Ghosh B.  C., Chakraborty S. , Ghosh S.  K., Das S.  K. IEEE Transactions on Services Computing 16 3385-3396 (2023)
+
+Machine assistance for credit approval? Random wheel can recommend and explain
+by
+Khan A., Ghosh S.K. Expert Systems with Applications 215 - (2023)
+
+CoMCLOUD: Virtual Machine Coalition for Multi-Tier Applications over Multi-Cloud Environments
+by
+Addya S. K., Satpathy A. , Ghosh B.  C., Chakraborty S. , Ghosh S.  K., Das S. IEEE Transactions on Cloud Computing 11 956-970 (2023)
+
+Mobi-Sense: mobility-aware sensor-fog paradigm for mission-critical applications using network coding and steganography
+by
+Mukherjee A., Ghosh S. , Ghosh S.  K., Buyya R. The Journal of Supercomputing  1-24 (2023)
+
+Shipping code towards data in an inter-region serverless environment to leverage latency
+by
+Sethi B., Addya S.K., Bhutada J., Ghosh S.K. Journal of Supercomputing  - (2023)
+
+STOPPAGE: Spatio-temporal data driven cloud-fog-edge computing framework for pandemic monitoring and management
+by
+Ghosh S., Mukherjee A., Ghosh S.K., Buyya R. Software - Practice and Experience 52 2700-2726 (2022)
+
+FogiRecruiter: A fog-enabled selection mechanism of crowdsourcing for disaster management
+by
+Samanta R., Ghosh S.K. Concurrency and Computation: Practice and Experience 34 - (2022)
+
+AI for next generation computing: Emerging trends and future directions
+by
+Gill S.S., Xu M., Ottaviani C., Patros P., Bahsoon R., Shaghaghi A., Golec M., Stankovski V., Wu H., Abraham A., Singh M., Mehta H., Ghosh S.K., Baker T., Parlikad A.K., Lutfiyya H., Kanhere S.S., Sakellariou R., Dustdar S., Rana O., Brandic I., Uhlig S. Internet of Things (Netherlands) 19 - (2022)
+
+Automated evaluation of comments to aid software maintenance
+by
+Majumdar S., Bansal A., Das P.P., Clough P.D., Datta K., Ghosh S.K. Journal of Software: Evolution and Process 34 - (2022)
+
+A VNS-based metaheuristic approach for escape interdiction on transportation networks
+by
+Samanta S., Mohandass T., Sen G., Ghosh S.K. Computers and Industrial Engineering 169 - (2022)
+
+RESCUE: Enabling green healthcare services using integrated IoT-edge-fog-cloud computing environments
+by
+Das J., Ghosh S., Mukherjee A., Ghosh S.K., Buyya R. Software - Practice and Experience  - (2022)
+
+A Multi-layered Adaptive Recurrent Incremental Network Model for Heterogeneity-aware Prediction of Derived Remote Sensing Image Time Series
+by
+Das M., Ghosh S.K., Bandyopadhyay S. IEEE Transactions on Geoscience and Remote Sensing  - (2022)
+
+Containerized deployment of micro-services in fog devices: a reinforcement learning-based approach
+by
+Nath S.B., Chattopadhyay S., Karmakar R., Addya S.K., Chakraborty S., Ghosh S.K. Journal of Supercomputing 78 6817-6845 (2022)
+
+MCG: Mobility-Aware Computation Offloading in Edge Using Weighted Majority Game
+by
+Mukherjee A., Ghosh S., De D., Ghosh S.K. IEEE Transactions on Network Science and Engineering 9 4310-4321 (2022)
+
+CONFRONT: Cloud-Fog-Dew based Monitoring Framework for COVID-19 Management
+by
+Poonia A., Ghosh S. , Ghosh A. , Nath S.  B., Ghosh S.  K., Buyya R. Internet of Things 16 - (2021)
+
+A Literature Review on Police Patrolling Problems
+by
+Samanta S., Sen G. , Ghosh S.  K. Annals of Operations Research  1-44 (2021)
+
+ICT-enabled CRM system adoption: a dual Indian qualitative case study and conceptual framework development
+by
+Chatterjee S., Chaudhuri R., Vrontis D., Thrassou A., Ghosh S.K. Journal of Asia Business Studies 15 257-277 (2021)
+
+Student performance analysis and prediction in classroom learning: A review of educational data mining studies
+by
+Khan A., Ghosh S.  K. Education and information technologies 26 205-240 (2021)
+
+LYRIC: Deadline and Budget Aware Spatio-Temporal Query Processing in Cloud
+by
+Das J., Ghosh S., Ghosh S.K., Buyya R. IEEE Transactions on Services Computing  - (2021)
+
+Innovative software systems for managing the impact of the COVID 19 pandemic
+by
+Gill S. S., Vinuesa R. , Balasubramanian  . , Ghosh S.  K. Software: Practice & Experience  - (2021)
+
+Mining user user communities for a weighted bipartite network using spark GraphFrames and Flink Gelly
+by
+Ramalingeswara Rao T., Ghosh S.K., Goswami A. Journal of Supercomputing 77 5984-6035 (2021)
+
+Internet of Health Things (IoHT) for personalized health care using integrated edge-fog-cloud network
+by
+Mukherjee A., Ghosh S., Behere A., Ghosh S.K., Buyya R. Journal of Ambient Intelligence and Humanized Computing 12 943-959 (2021)
+
+Random wheel: An algorithm for early classification of student performance with confidence
+by
+Khan A., Ghosh S.K., Ghosh D., Chattopadhyay S. Engineering Applications of Artificial Intelligence 102 - (2021)
+
+Does Climate Variability Impact COVID-19 Outbreak? An Enhanced Semantics-Driven Theory-Guided Model
+by
+Das M., Ghosh A. , Ghosh S.  K. SN Computer Science 2 1-18 (2021)
+
+Adoption of artificial intelligence-integrated CRM systems in agile organizations in India
+by
+Chatterjee S., Chaudhuri R., Vrontis D., Thrassou A., Ghosh S.K. Technological Forecasting and Social Change 168 - (2021)
+
+CoMCLOUD: Virtual Machine Coalition for Multi-Tier Applications over Multi-Cloud Environments
+by
+Addya S.K., Satpathy A., Ghosh B.C., Chakraborty S., Ghosh S.K., Das S.K. IEEE Transactions on Cloud Computing  - (2021)
+
+Influence modeling of opinion switching by Twitter users in public shaming events
+by
+Basak R., Ghosh S.K., Sural S. Social Network Analysis and Mining 10 - (2020)
+
+Mobi-IoST: Mobility-Aware Cloud-Fog-Edge-IoT Collaborative Framework for Time-Critical Applications
+by
+Ghosh S., Mukherjee A., Ghosh S.K., Buyya R. IEEE Transactions on Network Science and Engineering 7 2271-2285 (2020)
+
+Adoption of AI-integrated CRM system by Indian industry: from security and privacy perspective
+by
+Chatterjee S., Ghosh S.K., Chaudhuri R., Chaudhuri S. Information and Computer Security 29 1-24 (2020)
+
+Adoption of artificial intelligence integrated CRM system: an empirical study of Indian organizations
+by
+Chatterjee S., Nguyen B., Ghosh S.K., Bhattacharjee K.K., Chaudhuri S. Bottom Line 33 359-375 (2020)
+
+Adoption of Ubiquitous Customer Relationship Management (uCRM) in Enterprise: Leadership Support and Technological Competence as Moderators
+by
+Chatterjee S., Ghosh S., Chaudhuri R. Journal of Relationship Marketing 19 75-92 (2020)
+
+Social customer relationship management factors and business benefits
+by
+Chatterjee S., Chaudhuri R. , Vrontis D. , Thrassou A. , Ghosh S.  K., Chaudhuri S. International Journal of Organizational Analysis  1-24 (2020)
+
+A fast scalable distributed kriging algorithm using Spark framework
+by
+Misra C., Bhattacharya S., Ghosh S.K. International Journal of Data Science and Analytics 10 249-264 (2020)
+
+Spatio-Fog: A green and timeliness-oriented fog computing model for geospatial query resolution
+by
+Das J., Mukherjee A., Ghosh S.K., Buyya R. Simulation Modelling Practice and Theory 100 - (2020)
+
+Spatio-temporal prediction of land surface temperature using semantic kriging
+by
+Bhattacharjee S., Chen J., Ghosh S.K. Transactions in GIS 24 189-212 (2020)
+
+Stark: Fast and Scalable Strassen's Matrix Multiplication using Apache Spark
+by
+Misra C., Bhattacharya S. , Ghosh S.  K. IEEE Transactions on Big Data  1-12 (2020)
+
+Knowledge management in improving business process: an interpretative framework for successful implementation of AI CRM KM system in organizations
+by
+Chatterjee S., Ghosh S.K., Chaudhuri R. Business Process Management Journal 26 1261-1281 (2020)
+
+Student performance analysis and prediction in classroom learning: A review of educational data mining studies
+by
+Khan A., Ghosh S.  K. Education and Information Technologies  1-36 (2020)
+
+SARDINE: A Self-Adaptive Recurrent Deep Incremental Network Model for Spatio-Temporal Prediction of Remote Sensing Data
+by
+Das M., Pratama M., Ghosh S.K. ACM Transactions on Spatial Algorithms and Systems 6 - (2020)
+
+Data-Driven Approaches for Spatio-Temporal Analysis: A Survey of the State-of-the-Arts
+by
+Das M., Ghosh S.  K. Journal of Computer Science and Technology 35 665-696 (2020)
+
+FogIoHT: A weighted majority game theory based energy-efficient delay-sensitive fog network for internet of health things
+by
+Mukherjee A., De D. , Ghosh S.  K. Internet of Things 11 1-24 (2020)
+
+MARIO: A spatio-temporal data mining framework on Google Cloud to explore mobility dynamics from taxi trajectories
+by
+Ghosh S., Ghosh S.K., Buyya R. Journal of Network and Computer Applications 164 - (2020)
+
+Reducing Parameter Value Uncertainty in Discrete Bayesian Network Learning: A Semantic Fuzzy Bayesian Approach
+by
+Das M., Ghosh S.  K. IEEE Transactions on Emerging Topics in Computational Intelligence  1-12 (2019)
+
+Holistic resource management for sustainable and reliable cloud computing: An innovative solution to global challenge
+by
+Gill S. S., Garraghan P. , Stankovski V. , Thulasiram R.  K., Ghosh S.  K., Ramamohanarao K. , Buyya R. Journal of Systems and Software 155 104-129 (2019)
+
+Multi-facilities-based road network analysis for flood hazard management
+by
+Ghosh S. K., Mitra P. , Chakraborty O. Journal of Spatial Science  1-29 (2019)
+
+Time frequency masking based supervised speech enhancement framework using fuzzy deep belief network
+by
+Samui S., Chakrabarti I. , Ghosh S.  K. Applied Soft Computing 74 583-602 (2019)
+
+Exploring the association between mobility behaviours and academic performances of students: a context-aware traj-graph (CTG) analysis
+by
+Ghosh S., Ghosh S.  K. Progress in Artificial Intelligence 7 307-326 (2019)
+
+FB-STEP: a fuzzy Bayesian network based data-driven framework for spatio-temporal prediction of climatological time series data
+by
+Ghosh S. K., Das M. Expert Systems with Applications 117 211-227 (2019)
+
+Are CRM systems ready for AI integration? A conceptual framework of organizational readiness for effective AI-CRM integration
+by
+Chatterjee S., Ghosh S.  K., Chaudhuri R. , Nguyen B. The Bottom Line 32 144-157 (2019)
+
+Online Public Shaming on Twitter: Detection, Analysis and Mitigation
+by
+Basak R., Sural S. , Ganguly N. , Ghosh S.  K. IEEE Transactions on Computational Social Systems 6 208-220 (2019)
+
+PS-Sim: A framework for scalable data simulation and incentivization in participatory sensing-based smart city applications
+by
+Barnwal R. P., Ghosh N. , Ghosh S.  K., Das S.  K. Pervasive and Mobile Computing 57 64-77 (2019)
+
+Publish or Drop Traffic Event Alerts? Quality-aware Decision Making in Participatory Sensing-based Vehicular CPS
+by
+Barnwal R. P., Ghosh N. , Ghosh S.  K., Das S.  K. ACM Transactions on Cyber-Physical Systems 4 1-28 (2019)
+
+Mobi-IoST: mobility-aware cloud-fog-edge-iot collaborative framework for time-critical applications
+by
+Ghosh S., Mukherjee A. , Ghosh S.  K., Buyya R. IEEE Transactions on Network Science and Engineering  1-15 (2019)
+
+An energy-aware multi-sensor geo-fog paradigm for mission critical applications
+by
+Mishra M., Roy S.  K., Mukherjee A. , De D. , Ghosh S.  K., Buyya R. Journal of Ambient Intelligence and Humanized Computing  1-19 (2019)
+
+Caucus: An authentication protocol for cloud federation
+by
+Nimkar A., Ghosh S.  K. International Journal of Trust Management in Computing and Communications 4 111-131 (2018)
+
+A multi objective framework for analysis of road network vulnerability for relief facility location during flood hazards: A case study of relief location analysis in Bankura
+by
+Chakraborty O., Das A. , Dasgupta A. , Mitra P. , Ghosh S.  K., Mazumder T.  N. Transactions in GIS 22 1064-1082 (2018)
+
+A multi objective framework for analysis of road network vulnerability for relief facility location during flood hazards: A case study of relief location analysis in Bankura District, India
+by
+Das A., Ghosh S.  K., Mazumder T.  N., Mitra P. Transactions in GIS  1-19 (2018)
+
+Data-driven approaches for meteorological time series prediction: A comparative study of the state-of-the-art computational intelligence techniques
+by
+Das M., Ghosh S.  K. Pattern Recognition Letters 105 155-164 (2018)
+
+Data mining based analysis to explore the effect of teaching on student performance
+by
+Khan A., Ghosh S.  K. Education and Information Technologies 23 1677-1697 (2018)
+
+semBnet: A Semantic Bayesian Network for Multivariate Prediction of Meteorological Time Series Data
+by
+Das M., Ghosh S.  K. Pattern Recognition Letters 93 192-201 (2017)
+
+Speech enhancement based on modulation domain processing using coherent harmonic demodulation technique
+by
+Samui S., Chakrabarti I. , Ghosh S.  K. Electronics Letters 53 1611-1613 (2017)
+
+FORWARD: A Model for FOrecasting Reservoir WAteR Dynamics using Spatial Bayesian Network (SpaBN)
+by
+Das M., Ghosh S.  K., Gupta P. , Chowdary V. , Nagaraja R. , Dadhwal V. IEEE Transactions on Knowledge and Data Engineering 29 842-855 (2017)
+
+FPGA Implementation of a Phase-Aware Single-Channel Speech Enhancement System
+by
+Samui S., Sahu P. , Chakrabarti I. , Ghosh S.  K. Circuits, Systems, and Signal Processing 11 4688-4715 (2017)
+
+A Deep-Learning-Based Forecasting Ensemble to Predict Missing Data for Remote Sensing Analysis
+by
+Das M., Ghosh S.  K. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 10 5228-5236 (2017)
+
+Measuring Moran's I in a Cost-E cient Manner to Describe a Land-Cover Change Pattern in Large-Scale Remote Sensing Imagery
+by
+Das M., Ghosh S.  K. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 10 2631-2639 (2017)
+
+iFogSim: A toolkit for modeling and simulation of resource management techniques in the Internet of Things, Edge and Fog computing environments
+by
+Gupta H., Dastjerdi A.  V., Ghosh S.  K., Buyya R. Software: Practice and Experience 47 1275-1296 (2017)
+
+KITE: an efficient scheme for trust estimation and detection of errant nodes in vehicular cyber-physical systems
+by
+Barnwal R. P., Ghosh S.  K. Security and Communication Networks 9 3271-3281 (2016)
+
+Telemedicine supported chronic wound tissue prediction using classification approaches
+by
+Chakraborty C., Gupta B. , Ghosh S.  K., Das D.  K., Chakraborty C. Journal of medical systems 40 1-12 (2016)
+
+Tele-wound technology network for assessment of chronic wounds
+by
+Chakraborty C., Gupta B. , Ghosh S.  K. International Journal of Telemedicine and Clinical Practices 1 345-359 (2016)
+
+Measuring semantic similarity between land-cover classes for spatial analysis: an ontology hierarchy exploration approach
+by
+Bhattacharjee S., Ghosh S.  K. Innovations in Systems and Software Engineering 12 193-200 (2016)
+
+Securing loosely-coupled collaboration in cloud environment through dynamic detection and removal of access conflicts
+by
+Ghosh N., Chatterjee D. , Ghosh S.  K., Das S.  K. IEEE Transactions on Cloud Computing 4 349-362 (2016)
+
+A probabilistic nonlinear model for forecasting daily water level in reservoir
+by
+Das M., Ghosh S.  K., Chowdary V. , Saikrishnaveni A. , Sharma R. Water Resources Management 30 3107-3122 (2016)
+
+Deep-STEP: A Deep Learning Approach for Spatiotemporal Prediction of Remote Sensing Data
+by
+Das M., Ghosh S.  K. IEEE Geoscience and Remote Sensing Letters 13 1984-1988 (2016)
+
+Improved Single Channel Phase-Aware Speech Enhancement Technique for Low Signal-to-Noise Ratio Signal
+by
+Samui S., Chakrabarti I. , Ghosh S.  K. IET Signal Processing 10 641-650 (2016)
+
+Identification of chronic wound status under tele-wound network through smartphone
+by
+Chakraborty C., Gupta B. , Ghosh S.  K. International Journal of Rough Sets and Data Analysis (IJRSDA) 2 58-77 (2015)
+
+CAT: Consensus-assisted trust estimation of MDS-equipped collaborators in vehicular ad-hoc network
+by
+Krishna T. V., Barnwal R.  P., Ghosh S.  K. Vehicular Communications 2 150-157 (2015)
+
+A multi-objective search strategy to select optimal network hardening measures
+by
+Kundu A., Ghosh S.  K. International Journal of Decision Support Systems 1 130-148 (2015)
+
+SelCSP: A framework to facilitate selection of cloud service providers
+by
+Nirnay Ghosh, Soumya K Ghosh, Sajal K Das IEEE Transactions on Cloud Computing 3 66-79 (2015)
+
+On methodologies to estimate optical-layer power consumption and cost for long-haul WDM networks with optical reach constraint
+by
+Goswami P., Ghosh S.  K., Datta D. Photonic Network Communications 29 12-31 (2015)
+
+Spatio-Temporal Change Modeling of LULC: A Semantic Kriging Approach
+by
+Bhattacharjee S., Ghosh S.  K. ISPRS Annals of Photogrammetry, Remote Sensing & Spatial Information Sciences 2 177-184 (2015)
+
+Performance evaluation of semantic kriging: A euclidean vector analysis approach
+by
+Bhattacharjee S., Ghosh S.  K. IEEE Geoscience and Remote Sensing Letters 12 1185-1189 (2015)
+
+PoliCon: a policy conciliation framework for heterogeneous mobile ad hoc networks
+by
+Maity S., Ghosh S.  K., Al Shaer E. Security and Communication Networks 8 418-430 (2015)
+
+Enhancement of Lifetime using Duty Cycle and Network Coding in Wireless Sensor Networks
+by
+Rashmi Ranjan Rout, Soumya K. Ghosh IEEE Transactions on Wireless Communications 12 656-667 (2013)
+
+An approach for service oriented discovery and retrieval of spatial data
+by
+Manoj Paul, Soumya K Ghosh International workshop on Service-oriented software engineering ACM 88-94 (2006)
+
+Conferences
+
+DyPSS: Dynamic Priority Signalling System for Emergency Vehicles using Fog and YOLOv8
+by
+Kakde A., Nath S.B., Ghosh S.K. International Conference on Communication Systems and Networks, COMSNETS  955-959 (2025)
+
+Efficiency Redefined: Impact of Reducing Data Acquisition Rate for Optimized TinyML in Resource-Constrained IoT Devices
+by
+Saha B., Samanta R., Ghosh S.K., Roy R.B. International Conference on Communication Systems and Networks, COMSNETS  842-846 (2025)
+
+Eyes on You: TinyML-Powered On-Device Face Tracking for Low-Cost, Low-Power, Secure MCU Environments
+by
+Samanta R., Saha B., Ghosh S.K., Roy R.B. International Conference on Communication Systems and Networks, COMSNETS  1368-1370 (2025)
+
+GenCPruneX: Adaptive Channel-wise Pruning for Efficient TinyML Deployment with Genetic Multi-Objective Optimization
+by
+Saha B., Samanta R., Ghosh S.K., Babu Roy R. International Conference on Communication Systems and Networks, COMSNETS  871-875 (2025)
+
+TinyML-Powered Gesture Wizardry: Low-Cost, Low-Power Two-Stage CNN for Static Hand Gesture Classification on MCU in Appliance Control
+by
+Saha B., Samanta R., Ghosh S.K., Roy R.B. Proceedings of 4th International Conference on AI-ML Systems, AIMLSystems 2024  - (2025)
+
+Accelerating U-Net: A Patchwise Memory Optimization Approach for Image Segmentation
+by
+Modiboyina C., Gundumilli S.B., Ghosh S.K., Chakrabarti I. Proceedings of the IEEE International Conference on VLSI Design  97-102 (2025)
+
+Accelerating U-Net: A Patchwise Memory Optimization Approach for Image Segmentation
+by
+Modiboyina C., Gundumilli S.  B., Ghosh S.  K., Chakrabarti I. 38th International Conference on VLSI Design 2025  97-102 (2025)
+
+A Knowledge Discovery Framework for Maritime Intelligence on Dark Vessels
+by
+Jayaswal B., Ghosh S.K. International Conference on Communication Systems and Networks, COMSNETS  969-973 (2025)
+
+LeafSense: A Portable, Low-Cost, Low-Power Plant Disease Diagnostic Device Using TinyML
+by
+Samanta R., Saha B., Ghosh S.K. Proceedings of 4th International Conference on AI-ML Systems, AIMLSystems 2024  - (2025)
+
+A Low-Power Low-cost System for Disaster Locations Detection using ESP32 CAM and TinyML
+by
+Samanta R., Saha B., Ghosh S.K. International Conference on Communication Systems and Networks, COMSNETS  907-910 (2025)
+
+SAUN: Energy-Efficient Hardware Architecture for Systolic Array Implementation of the U-Net Model
+by
+Modiboyina C., Pinni B. , Chakrabarti I. , Ghosh S.  K. 2024 IEEE 21st India Council International Conference (INDICON)  1-5 (2024)
+
+GeoBlocks: Trustless Geospatial Data Sharing with Accountability and Decentralized Access Control
+by
+Agarwal P.K., Chadha A., Ghosh B.C., Ghosh S.K., Chakraborty S. 2024 6th Conference on Blockchain Research and Applications for Innovative Networks and Services, BRAINS 2024  - (2024)
+
+Spatial-SMOTE: An Approach for Handling Class Imbalance in Spatial Time Series Data
+by
+Gavas R.D., Ghosh S.K., Pal A. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13102 LNCS 488-497 (2024)
+
+TinyML-On-The-Fly: Real-Time Low-Power and Low-Cost MCU-Embedded On-Device Computer Vision for Aerial Image Classification
+by
+Samanta R., Saha B., Ghosh S.K. 2024 IEEE Space, Aerospace and Defence Conference, SPACE 2024  194-198 (2024)
+
+Why Did You Go There? Semantic Knowledge Extraction from Trajectory Traces
+by
+Ghosh S., Ghosh S.K. International Geoscience and Remote Sensing Symposium (IGARSS) 2023-July 6013-6016 (2023)
+
+LCS : Alleviating Total Cold Start Latency in Serverless Applications with LRU Warm Container Approach
+by
+Sethi B., Addya S.K., Ghosh S.K. ACM International Conference Proceeding Series  197-206 (2023)
+
+Scalable Skill-oriented Task Allocation in Crowdsourcing within a Serverless Ecosystem
+by
+Sethi B., Samanta R., Ghosh S.K., Das S.K. ACM International Conference Proceeding Series  135-139 (2023)
+
+Spatio-temporal Analysis and Modeling of Coastal areas for Water Salinity Prediction
+by
+Sudhakara B., Priyadarshini R., Bhattacharjee S., Sowmya Kamath S., Pruthviraj U., Gangadharan K.V., Ghosh S.K. 2023 IEEE International Students' Conference on Electrical, Electronics and Computer Science, SCEECS 2023  - (2023)
+
+Spatiotemporal Co-occurrence Index Using Spatiotemporal Variability Signals
+by
+Gavas R.D., Chatterjee D., Ghosh S.K., Pal A. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14301 LNCS 699-707 (2023)
+
+From Wrist to World: Harnessing Wearable IMU Sensors and TinyML to Enable Smart Environment Interactions
+by
+Saha B., Samanta R. , Ghosh S.  K., Roy R.  B. International Conference on AI-ML Systems  - (2023)
+
+TinyML-Driven On-Device Personalized Human Activity Recognition and Auto-Deployment to Smart Bands
+by
+Saha B., Samanta R. , Ghosh S.  K., Roy R.  B. International Conference on AI-ML Systems  - (2023)
+
+BandX : An Intelligent IoT-band for Human Activity Recognition based on TinyML
+by
+Saha B., Samanta R., Ghosh S., Roy R.B. ACM International Conference Proceeding Series  284-285 (2023)
+
+MANTRA: Semantic Mobility Knowledge Analytics Framework for Trajectory Annotation
+by
+Ghosh S., Ghosh S.K. INFOCOM WKSHPS 2022 - IEEE Conference on Computer Communications Workshops  - (2022)
+
+Automating the Selection of Container Orchestrators for Service Deployment
+by
+Chaurasia P., Nath S.B., Addya S.K., Ghosh S.K. 2022 14th International Conference on COMmunication Systems and NETworkS, COMSNETS 2022  739-743 (2022)
+
+Vehicle Interdiction Strategy in Complex Road Networks - A Simulation Based Approach
+by
+Samanta S., Sen G., Ghosh S.K. 2021 IEEE International Conference on Industrial Engineering and Engineering Management, IEEM 2021  1299-1302 (2021)
+
+Optimal Geospatial Query Placement in Cloud
+by
+Das J., Addya S.K., Ghosh S.K., Buyya R. Smart Innovation, Systems and Technologies 194 335-344 (2021)
+
+Vehicle Interdiction Strategy in Complex Road Networks-A Simulation Based Approach
+by
+Samanta S., Sen G. , Ghosh S.  K. 2021 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)  1299-1302 (2021)
+
+SWill-TAC: Skill-oriented Dynamic Task Allocation with Willingness for Complex Job in Crowdsourcing
+by
+Samanta R., Ghosh S.K., Das S.K. 2021 IEEE Global Communications Conference, GLOBECOM 2021 - Proceedings  - (2021)
+
+Analyzing Impact of Climate Variability on COVID-19 Outbreak: A Semantically-enhanced Theory-guided Data-driven Approach
+by
+Das M., Ghosh S.  K. 8th ACM IKDD CODS and 26th COMAD  1-9 (2021)
+
+CLAWER: Context-aware Cloud-Fog based Workflow Management Framework for Health Emergency Services
+by
+Ghosh S., Das J., Ghosh S.K., Buyya R. Proceedings - 20th IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing, CCGRID 2020  810-817 (2020)
+
+Locator: A Cloud-Fog-Enabled Framework for Facilitating Efficient Location based Services
+by
+Ghosh S., Das J., Ghosh S.K. 2020 International Conference on COMmunication Systems and NETworkS, COMSNETS 2020  87-92 (2020)
+
+Measuring domain knowledge for early prediction of student performance: A semantic approach
+by
+Khan A., Ghosh S., Ghosh S.K. Proceedings of 2020 IEEE International Conference on Teaching, Assessment, and Learning for Engineering, TALE 2020  444-451 (2020)
+
+Analyzing Impact of Climate Variability on COVID-19 Outbreak: A Semantically-enhanced Theory-guided Data-driven Approach
+by
+Das M., Ghosh S.K. ACM International Conference Proceeding Series  1-9 (2020)
+
+Exploring Mobility Behaviours of Moving Agents from Trajectory traces in Cloud-Fog-Edge Collaborative Framework
+by
+Ghosh S., Ghosh S.K. Proceedings - 20th IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing, CCGRID 2020  893-897 (2020)
+
+Power-efficient and Latency-aware Offloading in Energy-harvested Cloud-enabled Small cell Network
+by
+Mukherjee A., De D., Ghosh S.K. 2020 33rd General Assembly and Scientific Symposium of the International Union of Radio Science, URSI GASS 2020  - (2020)
+
+Caching Techniques to Improve Latency in Serverless Architectures
+by
+Ghosh B. C., Addya S.  K., Somy N.  B., Nath S. , Chakraborty S. , Ghosh S.  K. 2020 International Conference on COMmunication Systems & NETworkS (COMSNETS)  666-669 (2020)
+
+Green Containerized Service Consolidation in Cloud
+by
+Nath S.B., Addya S.K., Chakraborty S., Ghosh S.K. IEEE International Conference on Communications 2020-June - (2020)
+
+Power and Time Aware VM Migration for Multi-Tier Applications over Geo-Distributed Clouds
+by
+Adday S. K., Satpathy A. , Ghosh B.  C., Chakraborty S. , Ghosh S.  K. IEEE 12th International Conference on Cloud Computing (CLOUD) 2019  339-343 (2019)
+
+Towards a Democratic Federation for Infrastructure Service Provisioning
+by
+Ghosh B. C., Addya S.  K., Satpathy A. , Ghosh S.  K., Chakraborty S. IEEE International Conference on Services Computing (SCC) 2019  162-166 (2019)
+
+PTC: Pick-Test-Choose to Place Containerized Micro-Services in IoT
+by
+Nath S., Chattopadhyay S. , Karmakar R. , Addya S.  K., Chakraborty S. , Ghosh S.  K. 2019 IEEE Global Communications Conference (GLOBECOM)  1-6 (2019)
+
+Traj-cloud: a trajectory cloud for enabling efficient mobility services
+by
+Ghosh S., Ghosh S.  K. 11th International Conference on Communication Systems & Networks (COMSNETS) 2019  765-770 (2019)
+
+TrajSummary: Summarizing Trips of Individuals
+by
+Manasa J., Kolar V. , Bharath K. , Sahu S. , Kokku R. , Ghosh S.  K. 11th International Conference on Communication Systems & Networks (COMSNETS) 2019  613-618 (2019)
+
+MovCloud: A Cloud-Enabled Framework to Analyse Movement Behaviors
+by
+Ghosh S., Ghosh S.  K., Buyya R. 11th IEEE International Conference on Cloud Computing Technology and Science (CloudCom 2019)  239-246 (2019)
+
+Geo-Cloudlet: Time and Power Efficient Geospatial Query Resolution using Cloudlet
+by
+Das J., Mukherjee A. , Ghosh S.  K., Buyya R. ICoAC 2019: 11th International Conference on Advanced Computing  180-187 (2019)
+
+Short-Term Load Forecasting: An Intelligent Approach Based on Recurrent Neural Network
+by
+Patel A., Das M. , Ghosh S.  K. HIS 2019: 19th International Conference on Hybrid Intelligent Systems  52-62 (2019)
+
+SMARTKT: A search framework to assist program comprehension using smart knowledge transfer
+by
+Majumdar S., Papdeja S. , Das P.  P., Ghosh S.  K. IEEE 19th International Conference on Software Quality, Reliability and Security (QRS) 2019  97-108 (2019)
+
+Space-time Prediction of High Resolution Raster Data: An Approach based on Spatio-temporal Bayesian Network (STBN)
+by
+Das M., Ghosh S.  K. The ACM India Joint International Conference on Data Science & Management of Data (CoDS-COMAD 2019)  129-135 (2019)
+
+Optimal VM Coalition for Multi-Tier Applications Over Multi-Cloud Broker Environments
+by
+Addya S. K., Satpathy A. , Chakraborty S. , Ghosh S.  K. 11th International Conference on Communication Systems & Networks (COMSNETS) 2019  141-148 (2019)
+
+Hybrid path planner for efficient navigation in urban road networks through analysis of trajectory traces
+by
+Sinha S., Nirala M.  K., Ghosh S. , Ghosh S.  K. 24th International Conference on Pattern Recognition (ICPR)  3250-3255 (2018)
+
+SPIN: A Fast and Scalable Matrix Inversion Method in Apache Spark
+by
+Misra C., Haldar S. , Bhattacharya S. , Ghosh S.  K. 19th International Conference on Distributed Computing and Networking  1-10 (2018)
+
+PS-Sim: A framework for scalable simulation of participatory sensing data
+by
+Barnwal R. P., Ghosh N. , Ghosh S.  K., Das S.  K. IEEE International Conference on Smart Computing (SMARTCOMP) 2018  195-202 (2018)
+
+A technique for assessing the quality of volunteered geographic information for disaster decision making
+by
+Dasgupta A., Ghosh S.  K., Mitra P. ICCSA 2018: Computational Science and Its Applications  589-597 (2018)
+
+Modeling Individual's Movement Patterns to Infer Next Location from Sparse Trajectory Traces
+by
+Ghosh S., Ghosh S.  K. 2018 IEEE International Conference on Systems, Man, and Cybernetics (SMC)  693-698 (2018)
+
+Activity-based mobility profiling: A purely temporal modeling approach
+by
+Ghosh S., Ghosh S.  K., Das R.  D., Winter S. The Web Conference 2018  409-416 (2018)
+
+Multi-objective Based Road-Link Grading for Health-Care Access During Flood Hazard Management
+by
+Omprakash C., Yeshwanth V. , Mitra P. , Ghosh S.  K. ICCSA 2018: Computational Science and Its Applications  277-293 (2018)
+
+Deep Recurrent Neural Network Based Monaural Speech Separation Using Recurrent Temporal Restricted Boltzmann Machines
+by
+Samui S., Chakrabarti I. , Ghosh S.  K. Interspeech 2017  3622-3626 (2017)
+
+A learning technique for vm allocation to resolve geospatial queries
+by
+Das J., Dasgupta A. , Ghosh S.  K., Buyya R. ICACNI 2017 : 5th International Conference on Advanced Computing, Networking, and Informatics  577-584 (2017)
+
+A Machine Learning Approach to Find the Optimal Routes Through Analysis of GPS Traces of Mobile City Traffic
+by
+Ghosh S., Chowdhury A. , Ghosh S.  K. ICACNI 2017 : 5th International Conference on Advanced Computing, Networking, and Informatics  59-67 (2017)
+
+Performance analysis for NFBN - a new fuzzy Bayesian network learning approach
+by
+Das M., Ghosh S.  K. ICACNI 2017 : 5th International Conference on Advanced Computing, Networking, and Informatics  363-376 (2017)
+
+Improving the Performance of Deep Learn- ing Based Speech Enhancement System Using Fuzzy Restricted Boltzmann Machine
+by
+Samui S., Chakrabarti I. , Ghosh S.  K. International Conference on Pattern Recognition and Machine Intelligence (PReMi 2017)  534-542 (2017)
+
+eDWaaS: A scalable educational data warehouse as a service
+by
+Khan A., Ghosh S. , Ghosh S.  K. 17th International Conference on Intelligent Systems Design and Applications (ISDA 2017)  998-1007 (2017)
+
+BESTED: An Exponentially Smoothed Spatial Bayesian Analysis Model for Spatiotemporal Prediction of Daily Precipitation
+by
+Das M., Ghosh S.  K. 25th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL 2017)  1-4 (2017)
+
+Spatio-temporal autocorrelation analysis for regional land-cover change detection from remote sensing data
+by
+Das M., Ghosh S.  K. CODS 2017: Fourth ACM IKDD Conferences on Data Sciences  1-10 (2017)
+
+Spatio-Temporal Prediction of Meteorological Time Series Data: An Approach Based on Spatial Bayesian Network (SpaBN)
+by
+Das M., Ghosh S.  K. 7th International Conference on Pattern Recognition and Machine Intelligence (PReMI 2017)  615-622 (2017)
+
+Spatio-temporal Prediction under Scarcity of Influencing Variables: A Hybrid Probabilistic Graph-based Approach
+by
+Das M., Ghosh S.  K. 9th International Conference on Advances in Pattern Recognition (ICAPR-2017)  1-6 (2017)
+
+Exploring Human Movement Behaviour Based on Mobility As- sociation Rule Mining of Trajectory Traces
+by
+Ghosh S., Ghosh S.  K. 17th International Conference on Intelligent Systems Design and Applications (ISDA-2017)  451-463 (2017)
+
+Modeling of Human Movement Behavioral Knowledge from GPS Traces for Categorizing Mobile Users
+by
+Ghosh S., Ghosh S.  K. 26th International Conference on World Wide Web (WWW-2017)  51-58 (2017)
+
+Modeling spatio-temporal change pattern using mathematical morphology
+by
+Das M., Ghosh S.  K. CODS 2016: 3rd IKDD Conference on Data Science  1-10 (2016)
+
+Global soft decision based speech enhancement using voiced-unvoiced uncertainty and harmonic phase decomposition technique
+by
+Samui S., Chakrabarti I. , Ghosh S.  K. International Conference on Signal Processing and Communications (SPCOM-2016)  1-5 (2016)
+
+THUMP: Semantic Analysis on Trajectory Traces to Explore Human Movement Pattern
+by
+Ghosh S., Ghosh S.  K. 25th International Conference Companion on World Wide Web (WWW-2016)  35-36 (2016)
+
+Two-Stage Temporal Processing for Single-Channel Speech Enhancement
+by
+Samui S., Chakrabarti I. , Ghosh S.  K. INTERSPEECH 2016  3723-3727 (2016)
+
+Prediction of Meteorological Parameters: An A-posteriori Probabilistic Semantic Kriging Approach
+by
+Bhattacharjee S., Das M. , Ghosh S.  K., Sekhar S. 24th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems  1-10 (2016)
+
+A density-based algorithm for detecting anomalous trajectories
+by
+Barnwal R. P., Baride S. , Majumder S. , Ghosh S.  K. 2016 International Conference on Microelectronics, Computing and Communications (MicroCom)  1-4 (2016)
+
+A geospatial orchestration framework on cloud for processing user queries
+by
+Das J., Dasgupta A. , Ghosh S.  K., Buyya R. 2016 IEEE International Conference on Cloud Computing in Emerging Markets (CCEM)  1-8 (2016)
+
+A geospatial service oriented framework for disaster risk zone identification
+by
+Chakraborty O., Das J. , Dasgupta A. , Mitra P. , Ghosh S.  K. The 16th International Conference on Computational Science and Its Applications (ICCSA 2016)  44-56 (2016)
+
+Realization of Virtual Resource Management Framework in IaaS Cloud Federation
+by
+Nimkar A. V., Ghosh S.  K. International Conference on Communication and Networks (COMNET) 2016  155-164 (2016)
+
+Analysing the impact of poor teaching on student performance
+by
+Khan A., Ghosh S.  K. 2016 IEEE international conference on teaching, assessment, and learning for engineering (TALE)  169-175 (2016)
+
+Look Before You Shame: A Study on Shaming Activities on Twitter (Poster paper)
+by
+Basak R., Ganguly N. , Sural S. , Ghosh S.  K. 25th International World Wide Web Conference (WWW)  11-12 (2016)
+
+Enhancing Reliability of Vehicular Participatory Sensing Network: A Bayesian Approach
+by
+Barnwal R. P., Ghosh N. , Ghosh S.  K., Das S.  K. IEEE International Conference on Smart Computing (SMARTCOMP 2016)  1-8 (2016)
+
+Detection of climate zones using multifractal detrended cross-correlation analysis: A spatio-temporal data mining approach
+by
+Das M., Ghosh S.  K. Eighth International Conference on Advances in Pattern Recognition (ICAPR 2015)  1-6 (2015)
+
+Time-series augmentation of semantic kriging for the prediction of meteorological parameters
+by
+Bhattacharjee S., Ghosh S.  K. IEEE International Geoscience and Remote Sensing Symposium (IGARSS 2015)  4562-4565 (2015)
+
+Exploring spatial dependency of meteorological attributes for multivariate analysis: A granger causality test approach
+by
+Bhattacharjee S., Ghosh S.  K. Eighth International Conference on Advances in Pattern Recognition (ICAPR 2015)  1-6 (2015)
+
+Hierarchical Intuitionistic Fuzzy Possibilistic C Means Kernel Clustering Algorithm for Distributed Networks
+by
+Chaudhuri A., Ghosh S.  K. 2015 Conference of the International Fuzzy Systems Association and the European Society for Fuzzy Logic and Technology (IFSA-EUSFLAT-15)  1060-1067 (2015)
+
+Measurement of semantic similarity: a concept hierarchy based approach
+by
+Bhattacharjee S., Ghosh S.  K. ICACNI 2015 : 3rd International Conference on Advanced Computing, Networking, and Informatics  407-416 (2015)
+
+Netsecuritas: An integrated attack graph-based security assessment tool for enterprise networks
+by
+Ghosh N., Chokshi I. , Sarkar M. , Ghosh S.  K., Kaushik A.  K., Das S.  K. ICDCN 2015 : 16th International Conference on Distributed Computing and Networking  1-10 (2015)
+
+A mobile volunteered geographic information management platform for rural health informatics
+by
+Dasgupta A., Ghosh S.  K., Mitra P. HEALTHCOM 2015 - 17th IEEE International Conference on e-Health Networking, Application & Services  381-384 (2015)
+
+A phase-aware single channel speech enhancement technique using separate bayesian estimators for voiced and unvoiced regions with digital hearing aid application
+by
+Samui S., Chakrabarti I. , Ghosh S.  K. HEALTHCOM 2015 - 17th IEEE International Conference on e-Health Networking, Application & Services (IEEE HEALTHCOM  2015)  336-341 (2015)
+
+QoS prediction for network data traffic using hierarchical modified regularized least squares rough support vector regression
+by
+Chaudhuri A., Maity S. , Ghosh S.  K. ACM SAC 2015: 30th Annual ACM Symposium on Applied Computing / Software Verification and Testing Track  659-661 (2015)
+
+A Statistical Approach to Detect Anomalous User Requests in SaaS Cloud-Centric Collaborations
+by
+Pushkar A., Ghosh N. , Ghosh S.  K. ICISS 2015 : 11th International Conference on Information Systems Security  243-262 (2015)
+
+Router framework for secured network virtualization in data center of iaas cloud
+by
+Nimkar A. V., Ghosh S.  K. ICACNI 2015 : 3rd International Conference on Advanced Computing, Networking, and Informatics  475-483 (2015)
+
+Chronic wound tissue characterization under telemedicine framework
+by
+Chakraborty C., Gupta B. , Ghosh S.  K. HEALTHCOM 2015 - 17th IEEE International Conference on e-Health Networking, Application & Services  569-573 (2015)
+
+A probabilistic approach for weather forecast using spatio-temporal inter-relationships among climate variables
+by
+Das M., Ghosh S.  K. 9th International Conference on Industrial and Information Systems (ICIIS) 2014  1-6 (2014)
+
+Short-term prediction of land surface temperature using multifractal detrended fluctuation analysis
+by
+Das M., Ghosh S.  K. Annual IEEE India Conference (INDICON) 2014  1-6 (2014)
+
+Spatial decision tree for accident data analysis
+by
+Manasa J., Bhattacharjee S. , Ghosh S.  K., Mitra S. 9th International Conference on Industrial and Information Systems (ICIIS) 2014  1-5 (2014)
+
+Energy efficient relaying using network coding for inter-cluster communication in sensor networks
+by
+Rout R. R., Krishna M.  S., Ghosh S.  K. 9th International Conference on Industrial and Information Systems (ICIIS) 2014  1-5 (2014)
+
+Patent
+
+Secure Gesture-Controlled Interactive System for Smart Environments Using Wearable and TinyML
+by
+Saha B., Samanta R. , Ghosh S.  K., Roy R.  B.   - (2024)
+
+Book Chapter/Section
+
+Predictive Maintenance of Vehicle Fleets Using LSTM Autoencoders for Industrial IoT Datasets
+by
+Chaudhuri A., Patil R., Ghosh S.K. Advanced Sciences and Technologies for Security Applications  103-118 (2022)
+
+Artificial Intelligence in Assessment of Students' Performance
+by
+Dhara S., Chatterjee  . , Chaudhuri R. , Goswami A. , Ghosh S.  K. Artificial Intelligence in Higher Education  - (2022)
+
+Geospatial Edge-Fog Computing: A Systematic Review, Taxonomy, and Future Directions
+by
+Das J., Ghosh S.  K., Buyya R. Mobile Edge Computing  47-69 (2021)
+
+Mobility driven Cloud-Fog-Edge Framework for Location-aware Services: A Comprehensive Review
+by
+Ghosh S., Ghosh S.  K. Mobile Edge Computing  229-249 (2021)
+
+Comment-Mine A Semantic Search Approach to Program Comprehension from Code Comments
+by
+Majumdar S., Papdeja S. , Das P.  P., Ghosh S.  K. Advanced Computing and Systems for Security  29-42 (2020)
+
+Mobile telemedicine systems for remote patient's chronic wound monitoring
+by
+Chakraborty C., Gupta B. , Ghosh S.  K. Virtual and mobile healthcare: Breakthroughs in research and practice  977-1003 (2020)
+
+Studies in Computational Intelligence
+by
+Das M., Ghosh S.K. Advanced Bayesian network models with fuzzy extension 858 101-113 (2020)
+
+Studies in Computational Intelligence
+by
+Das M., Ghosh S.K. Spatial Bayesian network 858 53-79 (2020)
+
+Studies in Computational Intelligence
+by
+Das M., Ghosh S.K. Bayesian network with residual correction mechanism 858 23-52 (2020)
+
+Reducing Hierarchical Deep Learning Networks as Game Playing Artefact Using Regret Matching
+by
+Chaudhuri A., Ghosh S.  K. Handbook of Deep Learning Applications  345-362 (2019)
+
+Human Resource Development in Geospatial Data Modeling and Services for Better Realization of National Spatial Data Infrastructure
+by
+Ghosh S. K. Geospatial Infrastructure, Applications and Technologies: India Case Studies  75-89 (2018)
+
+A Large-Scale Data-Oriented Intelligent System for Urban Growth Simulation
+by
+Pal S., Ghosh S.  K. Geospatial Infrastructure, Applications and Technologies: India Case Studies  143-154 (2018)
+
+A Volunteered Geographic Information (VGI) Framework for Disaster Management Based on Mobile Services and SDI
+by
+Dasgupta A., Ghosh S.  K. Geospatial Infrastructure, Applications and Technologies: India Case Studies  121-129 (2018)
+
+Semantic Kriging
+by
+Bhattacharjee S., Ghosh S.  K. Encyclopedia of GIS  1868-1879 (2017)
+
+Fog computing in 5G networks: an application perspective
+by
+Gupta H., Chakraborty S. , Ghosh S.  K., Buyya R. Cloud and Fog Computing in 5G Mobile Networks: Emerging Advances and Applications  23-56 (2017)
+
+Fog computing: Principles, architectures, and applications
+by
+Dastjerdi A. V., Gupta H. , Calheiros R.  N., Ghosh S.  K., Buyya R. Internet of Things: Principles and Paradigms  61-75 (2016)
+
+Edited Volume
+
+Innovative software systems for managing the impact of the COVID-19 pandemic
+by
+Gill S.S., Vinuesa R., Balasubramanian V., Ghosh S.K. Software - Practice and Experience 52 821-823 (2022)
+
+Preface
+by
+Rout R.R., Ghosh S.K., Jana P.K., Tripathy A.K., Sahoo J.P., Li K.-C. Lecture Notes in Networks and Systems 427 xi-xii (2022)
+
+Statistical and Machine Learning Models for Remote Sensing Data Mining Recent Advancements
+by
+Das M., Ghosh S.K., Chowdary V.M., Mitra P., Rijal S. Remote Sensing 14 - (2022)
+
+Mobile Edge Computing
+by
+Mukherjee A., De D. , Ghosh S.  K., Buyya R. Mobile Edge Computing  1-598 (2021)
+
+Monograph
+
+Enhanced Bayesian Network Models for Spatial Time Series Prediction - Recent Research Trend in Data-Driven Predictive Analytics
+by
+Das M., Ghosh S.  K.   1-168 (2019)
+
+Semantic Kriging for Spatio-temporal Prediction
+by
+Bhattacharjee S., Ghosh S.  K., Chen J.   1-144 (2019)
+
+Optical Character Recognition Systems for Different Languages with Soft Computing
+by
+Chaudhuri A., Mandaviya K. , Badelia P. , Ghosh S.  K.   1-248 (2016)
+
+Book
+
+Bankruptcy Prediction through Soft Computing based Deep Learning Technique
+by
+Chaudhuri A., Ghosh S.  K.   1-102 (2017)
+
+Symposium
+
+DCAP: A deep convolution architecture for prediction of urban growth
+by
+Pal S., Chowdhury S. , Ghosh S.  K. IEEE Geoscience and Remote Sensing Symposium (IGARSS-2016)  1812-1815 (2016)
+
+A cost-efficient approach for measuring Moran's index of spatial autocorrelation in geostationary satellite data
+by
+Das M., Ghosh S.  K. IEEE Geoscience and Remote Sensing Symposium (IGARSS-2016)  5913-5916 (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Technical Evaluation of TBM Server Hardware
+Designing and Development of Computer/System  Network for United Bank of India
+A WEB-BASED DISTRIBUTED MULTIMEDIA GEOGRAPHIC INFORMATION SYSTEM FOR ANALYSIS AND VISUALIZATION OF GEO-DATABASES
+Development of Mobile application for tourism industry
+DEVELOPMENT OF AN ENTERPRISE GIS BASED ON OPEN GIS STANDARDS
+DESIGN AND DEVELOPMENT OF MODELS AND TOOLS FOR VULNERABILITY ASSESSMENT OF EMBEDDED SYSTEMS
+DESIGN AND DEVELOPMENT OF AN INTEGRATED SECURITY RISK MANAGEMENT SYSYEM OF AN ENTERPRISE NETWORK
+Development of a Geospatial data infrastructure for mapping and management of information around IIT Kharagpur (SGFSS)
+Development of a GeoSMS framework to facilitate location based services
+Decision support system for infrastructure planning and management in coastal areas of West Bengal
+Decision support system for transportation of hazardous materials/waste in city region of Kolkata
+Design and development of training modules for geospatial data and process standardization
+National Geo-spatial Chair Professorship Award
+Developing a Spatial Data Infrastructure with Application in Urban Transport
+Hands free Gesture Control for Immersive Image Navigation (Phase-II)
+Hands free Gesture Control for Immersive Image Navigation (Phase-II)
+Geo-spatial Analytics for Socio-economic Interventions for Promoting Rural Livelihoods in Post-Pandemic Era: A Study of Paschim Medinipur District of West Bengal
+Spatial Cloud Federation: Orchestration of Multiple Spatial Clouds for Efficient Provisioning of Spatial Services
+DESIGN & DEVELOPMENT OF A PENETRATION TESTING AND SECURITY ASSESSMENT TOOL
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AI driven real time traffic incident prediction and traffic management
+Artificial intelligence for societal needs: knowledge discovery and intelligent decision making for solving problems in Indian context related to energy, climate, water, disaster management and traffic
+Development and Deployment of Telemedicine System in Government Hospitals of West Bengal
+Development of a Remote Healthcare Delivery System
+Development of a systematic method to enhance road safety in Indian cities through improved accident data collection, advanced statistical analysis and innovative design
+Development of SDSS Tools for Addressing Emergency/Disaster Management
+GENERAL MOTORS ECS CRL PROJECTS
+Polarimetric Analysis of SAR Images for Segmentation, Classification and Recognition of Objects
+Research and Analysis of Procedures of Issuing Driving Licence and Technical Audit of Motor Training Schools in West Bengal Under Overall Perspective of Road Safety Codes
+Smart and Integrated Pedestrian System Design  (UAY_I_IITKGP_007)
+SMARTER WATER RESOURCE MANAGEMENT, DISASTER MITIGATION & DIABETIC RETINOPATHY.
+Telemedicine for rural healthcare: Upgrade of Ã?Â?Ã?Â¢Ã?Â?Ã?Â?Ã?Â?Ã?Â?Matri SevaÃ?Â?Ã?Â¢Ã?Â?Ã?Â?Ã?Â?Ã?Â? Telemedicine software of Ramakrishna Mission Home of Services Varanasi
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anant Vitthalrao Nimkar (2016)
+
+Area of Research:
+Cloud Computing
+
+Thesis Title:
+Secured Multi-tenant Network Collocation in Horizontal IaaS Federation
+
+
+
+
+
+Anupam Khan (2022)
+
+Area of Research:
+Data mining
+
+Thesis Title:
+Analysis and Early Prediction of Student Performance using Data Mining Approaches
+
+
+
+
+
+Arindam Dasgupta (2020)
+
+Area of Research:
+Information System
+
+Thesis Title:
+Disaster Management Framework and Techniques based on Citizen Science Platform
+
+
+
+
+
+Bidyut Saha (2025)
+
+Area of Research:
+Spatiotemporal Data Analytics
+
+Thesis Title:
+TinyML Driven Human-Computer Interactions: Personalization, Optimization, and Hardware-Aware Solutions
+
+
+
+
+
+Biswajeet Sethi (2024)
+
+Area of Research:
+Cloud Computing, Data Analytics
+
+Thesis Title:
+Latency-Aware Performance Enhancement in Serverless Computing
+
+
+
+
+
+Chandan Misra (2021)
+
+Area of Research:
+Spatial Datamining, Information Retrieval
+
+Thesis Title:
+Distributed Matrix Computations for Large Scale Spatial Interpolation on Big Data Platform
+
+
+
+
+
+Jaydeep Das (2021)
+
+Area of Research:
+Cloud Computing
+
+Thesis Title:
+Energy and Timeliness-Aware Geospatial Query Processing in Integrated Cloud-Fog-Edge Computing Environments
+
+
+
+
+
+Monidipa Das (2018)
+
+Area of Research:
+Spatial Data Analysis
+
+Thesis Title:
+Spatio-temporal Prediction: Data-driven Models with Intelligent Framework
+
+
+
+
+
+Nirnay Ghosh (2015)
+
+Area of Research:
+Network Security
+
+Thesis Title:
+Securing Loosely-coupled Collaborations in a SaaS Cloud through Risk Estimation and Access Conflict Mediation
+
+
+
+
+
+Parantapa Bhattacharya (2017)
+
+Area of Research:
+Cloud Computing and Online Social Network
+
+Thesis Title:
+Characterizing Twitter Users for Building Social Systems
+
+
+
+
+
+Partha Goswami (2016)
+
+Area of Research:
+Optical Networks
+
+Thesis Title:
+Design Methodologies for Long-Haul Wavelength-Routed Optical Networks  with Awareness of Power Consumption and Cost
+
+
+
+
+
+Rahul Dasharath Gavas (2025)
+
+Area of Research:
+Spatial Data Science
+
+Thesis Title:
+Spatiotemporal Signal Characterization and Enhancement for Climate Data Analysis
+
+
+
+
+
+Rajesh Basak (2022)
+
+Area of Research:
+Cloud Computing, Data Analytics
+
+Thesis Title:
+Detection, Analysis and Mitigation of Online Public Shaming
+
+
+
+
+
+Rajesh Prasad Barnwal (2019)
+
+Area of Research:
+Vehicular Technology
+
+Thesis Title:
+Mitigating Information Falsification in Participatory Vehicular Cyber-Physical Systems: A Data-driven Approach
+
+
+
+
+
+Riya Samanta (2025)
+
+Area of Research:
+Spatial Informatics
+
+Thesis Title:
+Skill-Oriented Task Assignment in Crowdsourcing: Efficiency, Stability, and Sustainability
+
+
+
+
+
+Shreya Ghosh (2021)
+
+Area of Research:
+Spatial Informatics
+
+Thesis Title:
+Semantic Analysis of Trajectory Traces to Explore Human Movement Behaviour
+
+
+
+
+
+Shrutilipi Bhattacharjee (2016)
+
+Area of Research:
+Spatial Database
+
+Thesis Title:
+Semantic Kriging: A Semantically Enhanced Approach for Spatial Interpolation
+
+
+
+
+
+Shubha Brata Nath (2023)
+
+Area of Research:
+Cloud Computing
+
+Thesis Title:
+Methods and Apparatus for Container Resource Management in Fog-Cloud Orchestration
+
+
+
+
+
+Srijoni Majumdar (2022)
+
+Area of Research:
+Software Engineering
+
+Thesis Title:
+SmartKT: A Search Framework to Assist Program Comprehension using Smart Knowledge Transfer
+
+
+
+
+
+Sukanya Samanta (2022)
+
+Area of Research:
+Operations Research
+
+Thesis Title:
+Models and Algorithms for Escape Interdiction Problems
+
+
+
+
+
+Suman Samui (2019)
+
+Area of Research:
+VLSI Design
+
+Thesis Title:
+Phase-Aware Speech Enhancement Methods using Statistical Signal Processing and Deep Learning
+
+
+
+MS
+Students
+
+
+
+Arkadeep Kundu (2014)
+
+Area of Research:
+Network Security
+
+Thesis Title:
+An Integrated Framework for Security Management of Enterprise LANs
+
+
+
+
+
+Manasa J M (2017)
+
+Area of Research:
+Spatial database
+
+Thesis Title:
+Spatio-temporal Mobility Summary using Location Traces
+
+
+
+
+
+Omprakash Chakraborty (2018)
+
+Area of Research:
+Spatial Web Services
+
+Thesis Title:
+Multi-criteria Network Analysis for Flood Disaster Management
+
+
+
+
+
+Saptarshi Pal (2019)
+
+Area of Research:
+Spatial Data Mining
+
+Thesis Title:
+End-to-End Simulation of Urban Growth
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,28 @@
+CS60011Course name
+Logics For Computer ScienceOffered by
+Computer Science & EngineeringCredits
+4L-T-P
+3-1-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Autumn
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Axiomatic Theory: Propositional Calculus, Predicate Calculus, First Order
+Theories, Peano Arithmetic. Decision Procedures in First Order Logic:
+Resolution Theorem Provers: some theoretical issues. Modal Logic, Temporal
+Logic: their applications, Model Checking. Model Theory, Proof Theory. mu
+Calculus, Lambda Calculus, Non-monotonic Reasoning, Intuitionistic First Order
+Logic, Fuzzy Logic.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

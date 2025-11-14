@@ -1,0 +1,249 @@
+html
+
+
+
+
+
+
+
+
+
+
+Toggle navigation
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+Program
+
+
+People
+
+
+Faculty
+
+Student
+
+Staff
+
+Alumni
+
+
+
+Research
+
+
+Facilities
+
+
+Liquid Nitrogen Plant
+
+Cryogen Free Superconducting Magnet (FIST)
+
+Vacuum hot furnace
+
+Vacuum Technology Lab
+
+Workshop
+
+Other Facilities
+
+
+
+Publication
+
+Contact Us
+
+
+
+
+
+
+
+
+
+Workshop
+
+Workshop facility of Cryogenic Engineering Centre
+
+
+
+
+
+
+Home
+
+
+
+Facility
+
+
+Workshop
+
+
+
+
+
+
+
+Welcome To Cryogenic Engineering Center's Workshop
+
+Workshop In-charge: Mr. Dilip Kr. Pal (Technical Superintendent)
+
+Contact No.-
+9474816807
+
+
+
+
+
+
+Lathe Machine-1
+
+
+
+
+
+
+
+
+
+Lathe Machine-2
+
+
+
+
+
+
+
+
+
+Lathe Machine-3
+
+
+
+
+
+
+
+
+
+Buffing Machine
+
+
+
+
+
+
+
+
+
+Power Saw
+
+
+
+
+
+
+
+
+
+Rotary Grinder (small)
+
+
+
+
+
+
+
+
+
+Milling Machine
+
+
+
+
+
+
+
+
+
+Radial Drill Machine
+
+
+
+
+
+
+
+
+
+Shear Saw
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+© 2025
+Cryogenic Engineering Centre
+. All Rights Reserved.
+
+
+
+Home
+
+About Us
+
+Feedback
+
+Contact Us
+
+#gototop
+
+
+
+
+
+/#footer
+
+js
+
+HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries
+
+WARNING: Respond.js doesn't work if you view the page via file://
+
+[if lt IE 9]>
+		<script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+			<![endif]
+
+JavaScript File
+
+
+
+
+
+
+<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.prettyPhoto.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/wow.min.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.bootstrap.newsbox.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.shorten.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/main.js"></script>

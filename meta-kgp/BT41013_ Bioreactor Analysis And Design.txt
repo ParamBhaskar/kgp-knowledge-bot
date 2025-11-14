@@ -1,0 +1,32 @@
+BT41013Course name
+Bioreactor Analysis And DesignOffered by
+BiotechnologyCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Autumn
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Types of reactors : batch, plug flow reactor (PFR), continuous stirred rank
+reactors (CSTR), fluidized bed reactor, bubble column, air life fermenter, etc;
+concept of ideal and non-ideal reactor; residence time distribution; Models of
+non-ideal reactors ? plug flow with axial dispersion, tanks-n-series model;
+Chemostat model with cell growth kinetics; Plug flow reactor for microbial
+processes; optimization of reactor systems; Multiphase bioreactors ? packed bed
+with immobilized enzymes or microbial cells; three ? phase fluidized bed
+trickling bed reactor; Design and analysis of the above reactor systems; Gas
+liquid reactors; Unconventional bioreactors like Hollow fiber reactor, membrane
+reactor, perfusion reactor for animal and plant cell culture.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

@@ -1,0 +1,164 @@
+DEBUG-VIEW START 3 APPPATH/Views/vw_team.php
+
+DEBUG-VIEW START 1 APPPATH/Views/header.php
+
+html
+
+
+
+
+
+
+Technology Co-operative Credit Society Limited, IIT Kharagpur-721302
+
+
+
+
+
+
+
+
+
+Home
+
+Team
+
+About
+
+Rules Regulations
+
+Gallery
+
+Downloads
+
+
+
+
+Night Mode
+
+
+
+
+
+
+DEBUG-VIEW ENDED 1 APPPATH/Views/header.php
+
+
+Team Members
+
+
+
+
+
+Elected Board of Directors
+
+
+
+S.No
+Name
+Designation
+
+1
+Prof Chandal Nahak
+Chairman
+
+2
+Mr Shantanu Das
+Vice Chairman
+
+3
+Mr Prasanta Kr Dey
+General Secretary
+
+4
+Mr Shayamal Hait
+Asst. Secretary
+
+5
+Mr Shayamal Das
+Treasurer
+
+6
+Mr D Durga Prasad
+Asst. Treasurer
+
+7
+Mr Sanjib Nath
+Addl. Treasurer
+
+8
+Prof Sonali Sengupta
+Director
+
+9
+Smt Rita Ghosh
+Director
+
+10
+Mr Siddhartha Barman
+Director
+
+11
+Mr Biplab Biswas
+Director
+
+12
+Mr Amal Saha
+Director
+
+
+
+
+
+Supporting Staff
+
+
+
+S.No
+Name
+Designation
+
+1
+G Mohan Rao
+Office Assistant
+
+2
+Subhajit Chouwdhury
+Office Assistant
+
+3
+Sunita Dutta
+Office Assistant
+
+4
+Nandita Sarkar
+Office Attendent-cum-Poen
+
+
+
+
+
+
+DEBUG-VIEW START 2 APPPATH/Views/footer.php
+
+
+
+Disclaimer
+:  Information on this website is provided for immediate reference only. For accurate and up-to-date details, please verify directly at our office.
+
+© Technology Co-operative Credit Society, IIT Kharagpur
+This website is
+currently
+maintained & administered by
+D Durga Prasad
+, email: ddprasad@gmail.com
+
+
+
+
+
+-------------------------------------------------------------
+
+DEBUG-VIEW ENDED 2 APPPATH/Views/footer.php
+
+DEBUG-VIEW ENDED 3 APPPATH/Views/vw_team.php

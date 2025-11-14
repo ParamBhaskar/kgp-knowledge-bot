@@ -1,0 +1,915 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Budhaditya Mukherjee
+
+
+
+
+
+Debashree Guha Adhya
+
+
+
+
+
+Gayatri Mukherjee
+
+
+
+
+
+Gorachand Dutta
+
+
+
+
+
+Koel Chaudhury
+
+
+
+
+
+Mahitosh Mandal
+
+
+
+
+
+Manjunatha Mahadevappa
+
+
+
+
+
+Nishant Chakravorty
+
+
+
+
+
+Praphulla Chandra Shukla
+
+
+
+
+
+Raj Kumar Manna
+
+
+
+
+
+Santanu Dhara
+
+
+
+
+
+Soumen Das
+
+
+
+
+
+Subhamoy Mandal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Subhamoy Mandal
+
+
+
+Assistant Professor Grade-I
+
+School of Medical Science and Technology
+
+
++91-3222-282302
+
+
+smandal@smst.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+The MITLab@IITKgp has concluded a MOU with GE Healthcare to work jointly in developing ' Patient-specific Precision Surgical Aids' using AI and AR methods. |
+
+The Medical Imaging and Theragnostics Lab (MITLab) is looking for multiple motivated Postdoctoral/Ph.D. Candidates in areas of Biomedical Optics, AI/ML for Medical Imaging, Augmented Reality for Surgical Interventions, and Cancer Therapy. |
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Assistant Warden, Atal Bihari Vajpayee Hall of Residence - 1
+
+
+
+Research Areas
+
+
+
+Optical and Computational Imaging
+
+Machine Learning for Medical Imaging
+
+Medical Imaging
+
+Biomedical Signal Processing
+
+Augmented Reality
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+The Medical Imaging and Theranostics Lab (MITLab@IIT Kharagpur) is involved in a broad spectrum of medical imaging and image processing application from Microscopy to Radiology. We have in-house imaging facilities for Fluorescence microscopy, Stereo microscopy, optical coherence tomography, clinical ultrasound imaging, and integrated cell culture and tissue processing capabilities. The current focus areas in translational medical research are oral and breast cancer, wound healing, cardiac imaging and signal processing, and developing novel point-of-care microscopy and photoacoustic devices. We are working closely with Medical faculty members of Dr. B C Roy Multi Speciality Medical Research Centre and external hospitals (viz. Fortis, Tata Medical Center, LEF Purulia, LVPEI Hyderabad, and SSSIHMS, Whitefield) for clinical CT, MR, and ophthalmology imaging. Our industry partners include GE Healthcare, TCS Research, Erbe Elektromedizin Group, Germany, and Microsoft Research. We are collaborating with national institutes like AIIMS, IISER, ILBS and internationally with universities like TU Munich, ETH Zurich, Postech (South Korea), and the University of Toronto.
+The Lab has an illustrious history of over 15 years, with successful alums in academia and industry worldwide. We are glad to receive the mentorship of our former PIs, Prof. Ajoy K Ray, Padmashree, and Prof. Jyotirmoy Chatterjee, and support from a robust advisory group of academic and industry leaders.
+
+
+
+All Publications
+
+
+Multiscale Color Guided Attention Ensemble Classifier for Age-Related Macular Degeneration Using Concurrent Fundus and Optical Coherence Tomography Images
+by
+Gupta P., Mandal S., Guha D., Chakraborty D.  Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15302 LNCS 304-319 (2025)
+
+Development of Cardiac Prescreening Device for Rural Population Using Ultralow-Power Embedded System
+by
+Mandal S., Basak K. , Mandana K.  M., Ray A.  K., Chatterjee J. , Mahadevappa M.  IEEE Transactions on Biomedical Engineering 58 745-749 (2011)
+
+Transforming Training and Education of Minimally Invasive Surgeries using Augmented Reality enabled Workflow
+by
+Jain P.P., Banerjee P., Mandal S.  2024 IEEE International Conference on Teaching, Assessment and Learning for Engineering, TALE 2024 - Proceedings  - (2024)
+
+AR visualizations in laparoscopy: surgeon preferences and depth assessment of vascular anatomy
+by
+Heiliger C., Heiliger.. T. , Mandal S. , Navab N. , Karcz K.  Minimally Invasive Therapy & Allied Technologies 32 190-198 (2023)
+
+Artificial Intelligence Assisted Multi-modal Photoacoustic-Ultrasound Imaging for Studying Renal Tissue Function and Hemodynamics
+by
+Halder S., Patidar S. , Chaudhury K. , Mandal S.  45th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)  - (2023)
+
+Memory Replay for Continual Medical Image Segmentation through Atypical Sample Selection
+by
+Bera S., Ummadi V. , Sen D. , Mandal S. , Biswas P.  K.  International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)  - (2023)
+
+Noise adaptive beamforming for linear array photoacoustic imaging
+by
+Paul S., Mandal S. , Singh M.  S.  IEEE Transactions on Instrumentation and Measurement 70 1-11 (2021)
+
+Maximum Entropy Based Non-Negative Optoacoustic Tomographic Image Reconstruction
+by
+J., Mandal S. , Razansky D. , Ntziachristos V.  IEEE Transactions on Biomedical Engineering 66 2604-2616 (2019)
+
+Visual Quality Enhancement in Optoacoustic Tomography Using Active Contour Segmentation Priors
+by
+Mandal S., Dean-ben X.  L., Razansky D.  IEEE Transactions on Medical Imaging 35 2209-2217 (2016)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+4D Cardiac Modelling of Pediatric heart
+TATA CONSULTANCY SERVICES LIMITED
+AHEAD: Augmented Intelligence in Healthcare for Enhanced Access and Delivery
+Scheme for Promotion of Academic and Research Collaboration (SPARC), Apex Committee of SPARC, Ministry of Education
+Artificial Intelligence Assisted Ultrasound-guided Surgery of Non-palpable Breast Cancer and Therapy (AASTHA)
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+Artificial Intelligence augmented oocyte retrieval for improved outcome of Assisted Reproductive Technologies (Al4ART)
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Patient-Specific Precision Surgical Aids
+Science and Engineering Research Board (SERB),Wipro GE Healthcare Private Limited
+Portable Intraoral Multispectral Imager for Cancer screening
+Indian Council of Medical Research (ICMR)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Fabrication of a smart lab-on-a-chip to detect salivary biomarkers of oral cancer and malignant transition of oral premalignancy for point-of-care diagnostics and machine learning-based predictive modelling
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+Generative Artificial Intelligence Models for Medical Imaging Software As A Service
+RASHMI MIND TECHNOLOGIES PRIVATE LIMITED
+Integrated transcriptomics, metabolomics and microbiome signatures-based prediction ofCOPD patients at-risk of progressing to lung cancer
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+Multi-modal Fusion of Tear Fern Patterns and
+Fundus Imaging for Detection of Glaucoma in Low-resource Settings
+Indian Council of Medical Research, Dept. of Health Research, Ministry of Health  and  Family Welfare
+Multi-omics integrated machine learning approach for prediction of women at-risk of undergoing recurrent implantation failure (RIF)
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+SMST Facility User Charges
+Various internal users of the Institute
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Anuska Sarkar
+
+Area of Research:
+AI assisted medical interventions
+
+
+
+
+
+Anusuiya
+
+Area of Research:
+Computer-aided medical interventions
+
+
+
+
+
+Dr Nabanita Chatterjee
+
+Area of Research:
+Mapping cancer biomarkers using spectral imaging
+
+
+
+
+
+Madhurima Majumdar
+
+Area of Research:
+Disease-specific biomarkers detection for eye disorder using AL/ML-assisted methods on multimodal data
+
+
+
+
+
+Partha Acharya
+
+Area of Research:
+Microfluidics
+
+
+
+
+
+Sakshi Suryawanshi
+
+Area of Research:
+Point of Care Devices for Disease Screening
+
+
+
+
+
+Soutrik Chakraborty
+
+Area of Research:
+4D Cardiac Modelling and Visualization
+
+
+
+
+
+Sumana Halder
+
+Area of Research:
+Multimodal Imaging for precision dosimetry
+
+
+
+
+
+Vipul Vishal
+
+Area of Research:
+Multiscale Selective Plane Illumination Imaging
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+EU India Under 40 Leaders
+
+DAAD Research Ambassador
+
+IndiaAI & HDFC Bank Parivartan Startup Grants [HealthCare]
+
+xAI in Cancer Medicine Competition (IEEE SSCI 2025)
+
+ESR Rising Star Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+The MITLab@IITKgp has concluded a MOU with GE Healthcare to work jointly in developing ' Patient-specific Precision Surgical Aids' using AI and AR methods. |
+
+The Medical Imaging and Theragnostics Lab (MITLab) is looking for multiple motivated Postdoctoral/Ph.D. Candidates in areas of Biomedical Optics, AI/ML for Medical Imaging, Augmented Reality for Surgical Interventions, and Cancer Therapy. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+Multiscale Color Guided Attention Ensemble Classifier for Age-Related Macular Degeneration Using Concurrent Fundus and Optical Coherence Tomography Images
+by
+Gupta P., Mandal S., Guha D., Chakraborty D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15302 LNCS 304-319 (2025)
+
+Deep Learning based Multi-modal Ultrasound-Photoacoustic Imaging
+by
+Halder S., Patidar S., Chaudhury K., Mandal S. SAUS 2024 - IEEE South Asian Ultrasonics Symposium, Proceedings  - (2024)
+
+Multiscale Color Guided Attention Ensemble Classifier for Age-Related Macular Degeneration Using Concurrent Fundus and Optical Coherence Tomography Images
+by
+Gupta P., Mandal S. , Adhya D.  G., Chakraborty D. International Conference on Pattern Recognition  304-319 (2024)
+
+Speckle Noise Reduction in Ultrasound Images using Denoising Auto-encoder with Skip connection
+by
+Bhute S., Mandal S., Guha D. SAUS 2024 - IEEE South Asian Ultrasonics Symposium, Proceedings  - (2024)
+
+Transforming Training and Education of Minimally Invasive Surgeries using Augmented Reality enabled Workflow
+by
+Jain P.P., Banerjee P., Mandal S. 2024 IEEE International Conference on Teaching, Assessment and Learning for Engineering, TALE 2024 - Proceedings  - (2024)
+
+Contrast enhanced ultrasound imaging using microbubbles for visualization of microvasculature in a tissue mimicking phantom
+by
+Halder S., Chaudhury K. , Mandal S. 26th International Conference on Medical Physics  453-453 (2023)
+
+Memory Replay for Continual Medical Image Segmentation through Atypical Sample Selection
+by
+Bera S., Ummadi V. , Sen D. , Mandal S. , Biswas P.  K. International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)  - (2023)
+
+Deep Learning based Skin-layer Segmentation for Characterizing Cutaneous Wounds from Optical Coherence Tomography Images
+by
+Kumar P., Dhara S. , Gope A. , Chatterjee J. , Mandal S. 45th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)  - (2023)
+
+Study of Different Stages of Wound Healing in Mice Skin by Terahertz Time Domain Spectroscopy
+by
+Kumar R., Gope A. , Mondal S. , Mandal S. , Datta P.  K. ICTP Winter College on Quantum Photonics and Information  - (2023)
+
+Artificial Intelligence Assisted Multi-modal Photoacoustic-Ultrasound Imaging for Studying Renal Tissue Function and Hemodynamics
+by
+Halder S., Patidar S. , Chaudhury K. , Mandal S. 45th Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)  - (2023)
+
+Terahertz Time Domain Spectroscopy (THz TDS) for Biomedical Applications
+by
+Kumar R., Gope A. , Mondal S. , Mandal S. , Datta P.  K. XLV Symposium of the Optical Society of India, Conference on Optics, Photonics & Quantum Optics (COPaQ 2022)  - (2022)
+
+Local Shape Preserving Deformations for Augmented Reality Assisted Laparoscopic Surgery
+by
+Lach A., Navab N. , Karcz K. , Mandal S. 44th International Engineering in Medicine and Biology Conference  - (2022)
+
+Journal
+
+Quantitative differentiation of normal and wound healed mice skin by terahertz time domain spectroscopy
+by
+Kumar R., Gope A., Prodhan S., Mandal S., Datta P.K. Journal of Optics (India)  - (2024)
+
+AR visualizations in laparoscopy: surgeon preferences and depth assessment of vascular anatomy
+by
+Heiliger C., Heiliger.. T. , Mandal S. , Navab N. , Karcz K. Minimally Invasive Therapy & Allied Technologies 32 190-198 (2023)
+
+Phantom study on surgical performance in augmented reality laparoscopy
+by
+Heiliger C., Heiliger T. , Deodati A. , Mandal S. , Navab N. , Karcz K. International Journal of Computer Assisted Radiology and Surgery https://doi.org/10.1007/s11548-022-02809-7 1-10 (2022)
+
+Noise adaptive beamforming for linear array photoacoustic imaging
+by
+Paul S., Mandal S. , Singh M.  S. IEEE Transactions on Instrumentation and Measurement 70 1-11 (2021)
+
+Brilliant cresyl blue enhanced optoacoustic imaging enables non-destructive imaging of mammalian ovarian follicles for artificial reproduction
+by
+Mandal S., Dutta R. , Amy Lin H. , Raz T. , Kind A. , Schnieke A. , Razansky D. Journal of the Royal Society Interface 17 - (2020)
+
+Maximum Entropy Based Non-Negative Optoacoustic Tomographic Image Reconstruction
+by
+J., Mandal S. , Razansky D. , Ntziachristos V. IEEE Transactions on Biomedical Engineering 66 2604-2616 (2019)
+
+Improving Optoacoustic Image Quality via Geometric Pixel Super-Resolution Approach
+by
+H., Mandal S. , Buehler A. , Dean-ben X.  L., Razansky D. , Ntziachristos V. IEEE Transactions on Medical Imaging 35 812-818 (2016)
+
+Visual Quality Enhancement in Optoacoustic Tomography Using Active Contour Segmentation Priors
+by
+Mandal S., Dean-ben X.  L., Razansky D. IEEE Transactions on Medical Imaging 35 2209-2217 (2016)
+
+Development of Cardiac Prescreening Device for Rural Population Using Ultralow-Power Embedded System
+by
+Mandal S., Basak K. , Mandana K.  M., Ray A.  K., Chatterjee J. , Mahadevappa M. IEEE Transactions on Biomedical Engineering 58 745-749 (2011)
+
+Patent
+
+Imaging system, laparoscope and method for imaging an object
+by
+Kalim F., Joshi S. , Mandal S.   - (2023)
+
+Seminars
+
+Segmentation and Mapping of Functional Tissue Parameters In-vivo Using Non-Linear Contrast Ultrasound and Photoacoustic Imaging
+by
+Haldar S., Patidar S. , Chaudhury K. , Mandal S. DAE-BRNS National Laser Symposium (NLS-31)  - (2022)
+
+Symposium
+
+Segmentation of mouse skin layers in optical coherence tomography image data using u-net architecture
+by
+Kumar P., Dhara S. , Gope A. , Chatterjee J. , Mandal S. DAE-BRNS National Laser Symposium (NLS-31)  - (2022)
+
+Book Chapter/Section
+
+Segmentation and Tracking of Tumor Vasculature Using Volumetric Multispectral Optoacoustic Tomography
+by
+Lach A., Mandal S. , Razansky D. Innovations and Developments of Technologies in Medicine, Biology and Healthcare  75-78 (2021)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+"Al aSsisted point-of-caRe device for pre-screening of Glaucoma using predictive modeling of tear fern
+patterns (ASRU)"
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,1177 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mathematics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adrijit Goswami
+
+
+
+
+
+Apurba Das
+
+
+
+
+
+Arindam Banerjee
+
+
+
+
+
+Bappaditya Bhowmik
+
+
+
+
+
+Bodhayan Roy
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+
+
+Chandal Nahak
+
+
+
+
+
+Debapriya Biswas
+
+
+
+
+
+Debjani Chakraborty
+
+
+
+
+
+Dipankar Ghosh
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+
+
+Geetanjali Panda
+
+
+
+
+
+Gnaneshwar Nelakanti
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+
+
+Kamalakshya Mahatab
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+
+
+Mithun Bhowmik
+
+
+
+
+
+Mousumi Mandal
+
+
+
+
+
+Naveen Kumar Garg
+
+
+
+
+
+Nitin Gupta
+
+
+
+
+
+P V S N Murthy
+
+
+
+
+
+Pawan Kumar
+
+
+
+
+
+Prateep Chakraborty
+
+
+
+
+
+Pratima Panigrahi
+
+
+
+
+
+Rajni Kant Pandey
+
+
+
+
+
+Ramakrishna Nanduri
+
+
+
+
+
+Ratna Dutta
+
+
+
+
+
+Rupanwita Gayen
+
+
+
+
+
+Somesh Kumar
+
+
+
+
+
+Somnath Bhattacharyya
+
+
+
+
+
+Soumitra Ghara
+
+
+
+
+
+Soumyarup Banerjee
+
+
+
+
+
+Sourav Mukhopadhyay
+
+
+
+
+
+Swanand Ravindra Khare
+
+
+
+
+
+Swarup Kumar Panda
+
+
+
+
+
+T Raja Sekhar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Geetanjali Panda
+
+
+
+Professor
+
+Mathematics
+
+
++91-3222-283680
+
+
+geetanjali@maths.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Prof-in-Charge, Differently Abled Students
+
+Member, Internal Complaints Committee (ICC)
+
+
+
+Research Areas
+
+
+
+Numerical Optimization
+
+Optimization with uncertainty
+
+Portfolio Optimization
+
+Convex Optimization
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Numerical Optimization :
+In recent years there is a growing interest of developing new  optimization algorithms and  their application in science, engineering , economics and industry.  Our main focus in this area is to develop some new numerical approximation algorithms for continuous optimization problems including single objective and multiobjective cases. Some of these algorithms are Newton like line search methods, where we approximate the hessian using various techniques. Since 2008 there is a demand for developing  multi-objective numerical optimization techniques so that hurestic and scalarization approaches can be avoided and proper convergence property of the iteration process can be established. We use differenet penalty functions and develop some superlinear convergent algorithms for constrained vector optimization problems.
+Optimization with Uncertainty:
+Studying the existence of optimal solution of nonlinear programming problems in complex situations is one of the emerging research areas of both theoretical and applied mathematics. Complexity of the optimization problems increases in an uncertain environment. In fact most of the real life optimization models have uncertain parameters. The researchers, working in this area, usually consider these uncertain parameters as linguistic variables or random variables, for which sometimes, selection of membership function and distribution function becomes burden to the decision maker. Recently some researchers have realized that the uncertain parameters can be considered as intervals to overcome these difficulties . We see that since the set of intervals is not totally ordered so classical optimization techniques fail to address these situations. We are developing some modified optimization techniques for solving different types of complex nonlinear optimization problems with interval parameters.
+Convex Optimization: Convexity  plays an important in optimization theory.   We have studied E-Convex and generalized E-Convex properties of continuous optimization problems with diﬀerentiability assumption.
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Wellness Drive for IIT-KGPs PWD Students
+Tower Research Capital Markets India Pvt. Ltd.
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Bhuvnesh Khatana
+
+Area of Research:
+Numerical linear algebra and applications
+
+
+
+
+
+Dinesh Kumar
+
+Area of Research:
+Numerical Optimization
+
+
+
+
+
+Sudip Bhowmik
+
+Area of Research:
+Optimization
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Edited Volume
+
+Review on Line Search Techniques for Nonlinear Multi-objective Optimization Problems
+by
+Ansary M., Panda G. Convex Optimization Theory, Algorithms and Applications, Springer Proceedings in Mathematics & Statistics 476, https://doi.org/10.1007/978-981-97-8907-8_17  - (2025)
+
+Journal
+
+Bounding the solution set of overdetermined system of system of interval equations interval e
+by
+Singh S., Panda G. Bulletin of Iranian Mathematical Society 51 - (2025)
+
+Eigenvalue bounds and Perron-Frobenius theory for nonnegative or positive interval matrices
+by
+Singh S., Panda G. Applied Mathematics and Computation 495 - (2025)
+
+On the sensitivity of some portfolio optimization models using interval analysis
+by
+Singh S., Panda G. Opsearch 62(1) 77-103 (2025)
+
+SVD enclosure of a class of interval matrices
+by
+Singh S., Panda G. Information Sciences 666 - (2024)
+
+A trust-region scheme for constrained multi-objective optimization problems with superlinear convergence property
+by
+Bisui N., Panda G. Optimization Methods and Software  - (2024)
+
+Gradient-based descent linesearch to solve interval-valued optimization problems under gH-differentiability with application to finance
+by
+Roy P., Panda G. , Qiu D. Journal of Computational and Applied Mathematics 436 - (2024)
+
+Generalized eigenvalue problem for interval matrices
+by
+Singh S., Panda G. Archiv der Mathematik 121 267-278 (2023)
+
+Gradient-based descent linesearch to solve interval-valued optimization problems under gh-differentiability with application to finance
+by
+Panda G., Roy P. ,  D. Journal of Computational and Applied Mathematics 436 1-23 (2023)
+
+Adaptive trust region scheme for multi-objective optimization problem using Ger gorin circle theorem
+by
+Bisui N.K., Panda G. Journal of Applied Mathematics and Computing 68 2151-2172 (2022)
+
+A Globally Convergent SQCQP Method for Multi-objective Optimization Problems
+by
+Panda G., Ansary M. SIAM Journal on Optimization 31 91-113 (2021)
+
+A limited memory q-BFGS algorithm for unconstrained optimization problems
+by
+Panda G., Lai K.  K., Mishra S.  K., Chakraborty  .  K., Samei  .  E., Ram  . Journal of Applied Mathematics and Computing 66 183-202 (2021)
+
+Existence of solution of constrained interval optimization problems with regularity concept.
+by
+Roy P., Panda G. RAIRO - Operations Research 55 1997-2011 (2021)
+
+Modified Projected Newton Scheme for Non-convex Function with Simple Constraints
+by
+Panda G., Chakroborty S.  K. Yugoslav Journal of Operations Research in press - (2021)
+
+A Sequential Quadratic Programming Method for Constrained Multi-objective Optimization Problems
+by
+Anasari M. T., Panda G. Journal of Applied Mathematics and Computing  - (2020)
+
+On q-BFGS algorithm for unconstrained optimization problems
+by
+Panda G., Mishra S.  K., Chakraborty S.  K., Samei M.  E. Advances in Difference Equation  - (2020)
+
+On q-Newton s method for unconstrained multiobjective optimization problems
+by
+Ansary M., Panda G. J. Appl. Math. Comput. 63 391-410 (2020)
+
+On q-Newton s method for unconstrained multiobjective optimization problems
+by
+Mishra S. K., Panda G. , Anasari M.  T., Ram B. Journal of Applied Mathematics and Computing 63 149-160 (2020)
+
+On q-steepest descent method for unconstrained multiobjective optimization problems
+by
+Panda G., Lai K.  K., Mishra  .  K., Ansary M.  T., Ram B. AIMS Mathematics 5 5521-5540 (2020)
+
+Parametric Multi-objective Fractional Programming Problem with Interval Uncertainty
+by
+Bhurjee A. K., Panda G. International Journal of Operations Research 35 132-145 (2019)
+
+Expansion of Function with Uncertain Parameters in Higher Dimension
+by
+Panda G., Roy P. Applied Mathematics and Scientific Computing  - (2019)
+
+Expansion of Generalized Hukuhara Differentiable Interval Valued Function
+by
+Panda G., Roy P. New Mathematics and Natural Computation  29-36 (2019)
+
+Two Phase Quasi Newton Method for Unconstrained Optimization Problem
+by
+Panda G., Chakraborty S. Afrika Mathematca 30 737-746 (2019)
+
+A sequential quadratically constrained quadratic programming technique for a multi-objective optimization problem
+by
+Ansary M., Panda G. Engineering Optimization 51 22-41 (2019)
+
+A Sequential Quadratically Constrained Quadratic Programming Technique for Multi Objective Optimization Problem
+by
+Panda G., Ansary M.  T. Engineering Optimization 51 22-41 (2019)
+
+Chi Optimal Solution of Single Objective Nonlinear Optimization Problem with Uncertain Parameters
+by
+Jana M., Panda G. OPSEARCH 55 165-186 (2018)
+
+Multi-objective Efficient Portfolio Selection with Bounded Parameters
+by
+Panda G., Kumar P. , Gupta U.  C. Arabian Journal for Science and Engineering  1-15 (2018)
+
+Multi-objective Efficient Portfolio Selection with Bounded Parameters
+by
+Kumar P., Panda G. , Gupta U.  C. Arabian Journal for Science and Engineering 43 3311-3325 (2018)
+
+Existence of Chi-efficient Solution of Multi-objective Fractional Programming Problem with Bounded Parameters
+by
+Jana M., Panda G. International Transactions in Operational Research 25 1947-1971 (2018)
+
+A Variant Of SQCQP Descent Scheme For Multi-Objective Optimization Problem, Ansary
+by
+Anasari M. A., Panda G. Journal Of Mathematical Analysis 9 1-15 (2018)
+
+LR Optimal Solution of Nonlinear Optimization Problem with Varying Parameters
+by
+Jana M., Panda G. International Journal of Operational research, International Journal of Operational Research 33(4):431-455, 2018 33 431-455 (2018)
+
+Stochastic Programming Technique for Portfolio Optimization with Minmax Risk and Bounded Parameters,
+by
+Kumar P., Panda G. , Gupta U.  C. SADHANA 43 1-16 (2018)
+
+Solving Nonlinear Interval Optimization Problem using Stochastic Programming Technique
+by
+Panda G., Kumar P. OPSEARCH 54 752-765 (2017)
+
+Compromising Solution of Geometric Programming Problem with Bounded Parameters
+by
+Jana M., Panda G. Journal of Operations Research Society of China 5 377-390 (2017)
+
+Optimal Strategies for two person normalized matrix game with variable payoffs
+by
+Bhurjee A. K., Panda G. Operational Research 17 547-562 (2017)
+
+Optimal Strategies for Two Person Normalized Matrix Game with Variable payoffs
+by
+Bhurjee A. K., Panda G. Operational Research 17 547-562 (2017)
+
+Descent Line Search Scheme using Gersgorin Circle Theorem
+by
+Panda G., Chakraborty S.  K. Operations Research Letters 45 565-569 (2017)
+
+Sufficient Optimality Conditions and Duality Theory for Interval Optimization Problem
+by
+Bhurjee A. K., Panda G. Annals of Operations Research 243 335-348 (2016)
+
+Golden Section  Search Over Hyper-rectangle: A Direct Search Method
+by
+Chakraborty S. K., Panda G. International Journal of Operations Research 8 747-760 (2016)
+
+An Interval Linear Programming Approach for Portfolio Selection Model
+by
+Panda G., Gupta U.  C., Kumar P. International Journal of Operations Research 27 1-12 (2016)
+
+An Interval Linear Programming Approach for Portfolio Selection Model
+by
+Panda G., Gupta U.  C., Kumar P. International Journal of Operations Research 27 1-12 (2016)
+
+Two Phase SQP Method with Higher Order Convergence Property
+by
+Chakraborty S. K., Panda G. Journal of Operations Research Society of China 4 385-396 (2016)
+
+Multi-objective Geometric Programming with Varying Parameters: Application in Wastewater Treatment System
+by
+Jana M., Panda G. Mathematical Modelling and Analysis 20 583-603 (2015)
+
+Multi-objective Interval Fractional Programming Problems : An Approach for Obtaining Efficient Solutions
+by
+Panda G., Bhurjee A.  K. Opsearch 52 156-167 (2015)
+
+New Higher Order Root Finding Algorithm using Interval Analysis
+by
+Ansary M. T., Panda G. Reliable Computing 21 11-24 (2015)
+
+New Higher Order Root Finding Algorithm Using Interval Analysis
+by
+Ansary M., Panda G. Reliable Computing 21, 2015 21 - (2015)
+
+A modified Quasi-Newton method for vector optimization problem
+by
+Ansary M., Panda G. Optimization 64 2289-2306 (2015)
+
+A modified Quasi Newton Method for Vector Optimization Problem
+by
+Panda G., Ansary M.  T. Optimization 64 2289-2306 (2015)
+
+Optimal range of Sharpe ratio of a portfolio model with interval parameters
+by
+Bhurjee A. K., Panda G. , Kumar P. Journal of Information and Optimization Sciences 36 367-384 (2015)
+
+Existence of Chi Optimal Solution of Nonlinear Fractional Programming Problem with Bounded Parameters
+by
+Jana M., Panda G. Journal of Computer Science and Computational Mathematics 5 1-6 (2015)
+
+Portfolio Rebalancing Model with Transaction Costs using Interval Analysis
+by
+Panda G., Gupta U.  C., Kumar P. Opsearch 52 827-860 (2015)
+
+Some Duality Results for Fuzzy Nonlinear Programming Problem
+by
+Jaiswal S., Panda G. Journal of Fuzzy Set Valued Analysis  - (2012)
+
+Generalized Differentiable E-Invex Functions and Their Applications in Optimization
+by
+Jaiswal S., Panda G. Advances in Operations Research  - (2012)
+
+Duality results using higher order generalised E-invex functions
+by
+Jaiswal S., Panda G. International Journal of Computing Science and Mathematics  288-297 (2010)
+
+Article in Periodical
+
+Singular Value Decomposition of Matrices with Uncertain Parameters,doi: 10.1109/INCOFT55651.2022.10094494.
+by
+Singh S., Panda G. International Conference on Futuristic Technologies (INCOFT)  1-5 (2022)
+
+Sufficient Optimality Criteria for Optimization Problem Involving Pseudoconvex Interval Objective Function
+by
+Panda G., Roy P. Advances in Intelligent Systems and Computing (AISC, volume 1412) DOI:10.1007/978-981-16-6890-6_50  689-698 (2022)
+
+Sufficient Optimality Criteria for Optimization Problem Involving Pseudoconvex Interval Objective Function
+by
+Roy P., Panda G. Proceedings of the Seventh International Conference on Mathematics and Computing, AISC  689-698 (2022)
+
+A Modified Coordinate Search Method Based on Axes Rotation
+by
+Panda G., Chakraborty S. Mahematical Analysis and Applications in Modelling  - (2018)
+
+Newton Like Line Search Method using q-Calculus
+by
+Panda G., Chakraborty S.  K. Communications in Computer and Information Science  1-13 (2017)
+
+Efficient Portfolio for Interval Sharpe Ratio Model
+by
+Jana M., Panda G. , Kumar P. Mathematics and Computing 135 59-77 (2015)
+
+Conferences
+
+Singular Value Decomposition of Matrices with Uncertain Parameters
+by
+Panda G., Singh S. International Conference on Futuristic Technologies (INCOFT)  1-5 (2022)
+
+On Critical Point for Functions with Bounded Parameters, doi: 10.1109/ICECCT.2019.8869385.
+by
+Roy P., Panda G. IEEE International Conference on Electrical, Computer and Communication Technologies (ICECCT), Coimbatore  1-5 (2019)
+
+Book Chapter/Section
+
+A Gradient-Free Method for Multi-objective Optimization Problem
+by
+Panda G., Bisui N.  K., Mazumdar S. Optimization, Variational Analysis and Applications  19-34 (2021)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+OPTIMIZATION TECHNIQUE : FUZZY JOINT OPTIMIZATION MODELS
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Studies on the analytical and numerical aspects of queuing models
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Ajay Kumar Bhurjee (2014)
+
+Area of Research:
+Optimization
+
+Thesis Title:
+Efficient Solutions of Nonlinear Optimization Problems with Interval Parameters
+
+
+
+
+
+Md Abu Talhamainuddin Ansary (2018)
+
+Area of Research:
+Numerical Optimization
+
+Thesis Title:
+Some New Line Search Techniques for Nonlinear Multi-objective Optimization Problems
+
+
+
+
+
+Mrinal Jana (2016)
+
+Area of Research:
+Optimization
+
+Thesis Title:
+-Optimal Solution of Nonlinear Programming Problems with Bounded Parameters
+
+
+
+
+
+Nantu Kumar Bisui (2024)
+
+Area of Research:
+Numerical Optimization
+
+Thesis Title:
+Some Gradient Based Trust Region Techniques for Nonlinear Multiobjective Optimization Problems
+
+
+
+
+
+Pankaj Kumar (2016)
+
+Area of Research:
+Optimization
+
+Thesis Title:
+Interval Optimization Methods for Portfolio Selection Problem
+
+
+
+
+
+Priyanka Roy (2022)
+
+Area of Research:
+Numerical Optimization
+
+Thesis Title:
+Solution of Interval Optimization Problems using Generalized Hukuhara Differentiability
+
+
+
+
+
+Sarishti Singh (2025)
+
+Area of Research:
+Numerical Linear Algebra and Applications
+
+Thesis Title:
+Some Properties of Interval Matrices and Applications
+
+
+
+
+
+Suvra Kanti Chakraborty (2019)
+
+Area of Research:
+Numerical Optimization
+
+Thesis Title:
+Some New Line Search Techniques for Nonlinear Optimization Problems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

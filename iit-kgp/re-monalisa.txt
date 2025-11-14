@@ -1,0 +1,1118 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Heeralal Gargama
+
+
+
+
+
+Indranil Hazra
+
+
+
+
+
+Monalisa Sarma
+
+
+
+
+
+Neeraj Kumar Goyal
+
+
+
+
+
+Rajiv Nandan Rai
+
+
+
+
+
+Sanjay Kumar Chaturvedi
+
+
+
+
+
+V N Achutha Naikan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Monalisa Sarma
+
+
+
+Associate Professor
+
+Subir Chowdhury School of Quality and Reliability
+
+
++91-3222-283998
+
+
+monalisa@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Vice-Chairperson, Career Development Centre
+
+
+
+Research Areas
+
+
+
+Software Reliability
+
+Human Reliability
+
+Cloud Security
+
+Big Data Analytics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Human reliability modeling: Now man is heavily dependent on machines providing access to functions and services. However, due to the ever-increasing complexity of systems, there is an issue in such a man-machine interaction. Herein, lays the concept of Human Reliability Analysis (HRA), which reflects an understanding that how a man-machine interaction is error-proof,  and  that  improved  reliability  requires  an  understanding  of  error  problems,  leading  to improved mitigation strategies. Computer-aided HRA would improve the efficiency as well as safety of systems in interactions.
+Big data analytics appraoch to samrt civic society.: India being the nation with world’s second largest population, its civic society is also equally large, complex and compounded with many requirement. To make India’s civic society a smart society, we will propose a system which allow users’ to submit their views on any matter related to the society they belong with their devices at their hands (e.g., cell phones, computer, telephone, etc.) and the way they are comfortable (e.g. speech for language iterates, own mother languages for English illiterate etc.). All such information will be streamed into a central repository. Then each submission would be processed automatically to attend them at the earliest if not instantly. The processing would include several data analytics in order to bind decisions for each submission. The mined information then would be  channelized to the concerned administrative authorities for their perusal. In summary, the proposed system would be developed combining existing ICT  and Cloud technology and Big data analytics for accurate and faster business decision of the concerned authority.
+Cloud security: Of late, Hadoop Distributed File System, provides scalable and fault tolerant storage at a lower cost. However, HDFS does not provide any robust authentication mechanism for principal authentication. This work aims to propose an authentication mechanism suitable for Hadoop framework.
+
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+FAST AND ACCURATE MATCHING IN HIGH VOLUME HIGH DIMENSIONAL BIOMETRIC-BASED CYBER SECURITY SYSTEMS
+Council of Scientific  and  Industrial Research, Extramural Research Division
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Multimodal Secure Access Mechanism for Group Enabled Cyber Systems in Defence Organization
+DRDO-JCBCAT
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Adarsh Kumar Sinha
+
+Area of Research:
+Prognostics and health management
+
+
+
+
+
+Akanksha Chaturvedi
+
+Area of Research:
+Prognostics and health management
+
+
+
+
+
+Deepak Mewada
+
+Area of Research:
+Human Computer Interaction
+
+
+
+
+
+Peddi Santhoshkumar
+
+Area of Research:
+Privacy and Security
+
+
+
+
+
+Pradeep Sadananda Vernekar
+
+Area of Research:
+Software Reliability
+
+
+
+
+
+Prerana
+
+Area of Research:
+Human Reliability
+
+
+
+
+
+Soham Bandyopadhyay
+
+Area of Research:
+Big Data Analysis
+
+
+
+MS
+Students
+
+
+
+Sukanya Das
+
+Area of Research:
+Human Computer Interaction
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+DST Woman Fellowship Award
+
+IBM SUR Award, 2012
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+Low-cost User-friendly and Efficient Hands-free Touch-free Brain-controlled Text Entry System for People with Motor Impairment
+by
+Nama T., Sarma M. , Samanta D.   - (2024)
+
+Journal
+
+Decoding Autism: Uncovering patterns in brain connectivity through sparsity analysis with rs-fMRI data
+by
+Bandyopadhyay S., Peddi S., Sarma M., Samanta D. Journal of Neuroscience Methods 405 - (2024)
+
+Statistical Analysis of Renal Risk Factors and Prediction of Chronic Kidney Disease
+by
+Bandyopadhyay S., Sarma M., Samanta D. SN Computer Science 5 - (2024)
+
+Tri-fuzzy interval arithmetic with deep learning and hybrid statistical approach for analysis and prognosis of cardiovascular disease
+by
+Bandyopadhyay S., Sarma M., Samanta D. International Journal of Information Technology (Singapore)  - (2024)
+
+Detection of alcoholism by combining EEG local activations with brain connectivity features and Graph Neural Network
+by
+Pain S., Roy S., Sarma M., Samanta D. Biomedical Signal Processing and Control 85 - (2023)
+
+Mental workload level assessment based on compounded hysteresis effect
+by
+Samima S., Sarma M. Cognitive Neurodynamics 17 357-372 (2023)
+
+Performance assessment and RUL prediction of power converters under the multiple components degradation
+by
+Chaturvedi A., Sarma M., Chaturvedi S.K., Bernstein J. Microelectronics Reliability 144 - (2023)
+
+Performance assessment and RUL prediction of power converters under the multiple components degradation
+by
+Chaturvedi S. K., Sarma M. , Chaturvedi A. Microelectronics Reliability 144 114958- (2023)
+
+Performance Assessment and RUL Prediction of Power Converters under the Multiple Components Degradation Journal
+by
+Chaturvedi A., Sarma M. Microelectronics Reliability 144 114958- (2023)
+
+Efficient and provably secure intelligent geometrical method of secret key generation for cryptographic applications
+by
+Pandey F., Dash P., Samanta D., Sarma M. Computers and Electrical Engineering 101 - (2022)
+
+Efficient and Provably Secure Intelligent Geometrical Method of Secret Key Generation for Cryptographic Applications
+by
+Pandey F., Dash P. , Samanta D. , Sarma M. Computers and Electrical Engineering  - (2022)
+
+GNN based Embedded Framework for Consumer Affect Recognition using Thermal Facial ROIs
+by
+Nayak S., Routray A., Sarma M., Uttarkabat S. IEEE Consumer Electronics Magazine  - (2022)
+
+SHARE: Designing multiple criteria-based personalized research paper recommendation system
+by
+Chaudhuri A., Sarma M., Samanta D. Information Sciences 617 41-64 (2022)
+
+A Human Computer Interaction framework for emotion recognition through time-series thermal video sequences
+by
+Nayak S., Nagesh B., Routray A., Sarma M. Computers and Electrical Engineering 93 - (2021)
+
+Two-stage approach to feature set optimization for unsupervised dataset with heterogeneous attributes
+by
+Chaudhuri A., Samanta D., Sarma M. Expert Systems with Applications 172 - (2021)
+
+PSPHERE: person specific human error estimation
+by
+Samima S., Sarma M. Journal of Reliable Intelligent Environments  - (2021)
+
+Hidden features identification for designing an efficient research article recommendation system
+by
+Chaudhuri A., Sinhababu N., Sarma M., Samanta D. International Journal on Digital Libraries  - (2021)
+
+ASRA: Automatic singular value decomposition-based robust fingerprint image alignment
+by
+Pandey F., Dash P., Samanta D., Sarma M. Multimedia Tools and Applications  - (2021)
+
+Exploring the effect of dynamic seed activation in social networks
+by
+Yerasani S., Tripathi S., Sarma M., Tiwari M.K. International Journal of Information Management 51 - (2020)
+
+Estimation and maximization of user influence in social networks
+by
+Yerasani S., Appam D., Sarma M., Tiwari M.K. International Journal of Information Management 47 44-51 (2019)
+
+Hash-based space partitioning approach to iris biometric data indexing
+by
+Ahmed T., Sarma M. Expert Systems with Applications 134 1-13 (2019)
+
+Estimation and quantification of vigilance using ERPs and eye blink rate with a fuzzy model-based approach
+by
+Samima S., Sarma M. , Samanta D. , Prasad G. Cognition, Technology & Work  - (2018)
+
+HEAP: An Efficient and Fault-tolerant Authentication and Key Exchange Protocol for Hadoop-assisted Big Data Platform
+by
+Chattaraj D., Sarma M. , Das A.  K., Kumar N. , Rodrigues J.  J., Park Y. IEEE Access  - (2018)
+
+HEAP: An Efficient and Fault-Tolerant Authentication and Key Exchange Protocol for Hadoop-Assisted Big Data Platform
+by
+Chattaraj D., Sarma M., Das A.K., Kumar N., Rodrigues J.J.P.C., Park Y. IEEE Access 6 - (2018)
+
+A new two-server authentication and key agreement protocol for accessing secure cloud services
+by
+Chattaraj D., Sarma M., Das A.K. Computer Networks 131 144-164 (2018)
+
+01. Locality sensitive hashing based space partitioning approach for indexing multidimensional feature vectors of fingerprint image data
+by
+Ahmed T., Sarma M. IET Image Processing  - (2018)
+
+02. A new two-server authentication and key agreement protocol for accessing secure cloud services
+by
+Chattaraj D., Sarma M. Computer networks 131 144-164 (2018)
+
+03. An Efficient Two-Server Authentication and Key Exchange Protocol for Accessing Secure Cloud Services
+by
+Chattaraj D., Sarma M. Jordanian Journal of Computers and Information Technology (JJCIT) 5 34-57 (2018)
+
+04. An advanced fingerprint matching using minutiae-based indirect local features
+by
+Ahmed T., Sarma M. Multimedia Tools and Applications  - (2017)
+
+A UML Model-Based Approach to Detect Infeasible Paths
+by
+Kundu D., Sarma M. , Samanta D. Journal of Systems and Software 107 71-92 (2015)
+
+An Architecture Based Approach to Assess the Reliability and Performance of Naval Platforms
+by
+Karri M. S., Sarma M. , Rao D.  V. International Journal of Battlefield Technology 18 - (2015)
+
+CSLAT: An SLA Template for Cloud Service Management
+by
+Rane D., Sarma M. International Journal of Communication Networks and Distributed Systems 14 - (2015)
+
+Conferences
+
+Impact of Multiple Components Degradation on Power Converter and Anomaly Detection through Statistical Feature Comparison,
+by
+Chaturvedi S. K., Sarma M. SHADG 2024  - (2024)
+
+Unique Identity Generation with Global Features from Multimodal Biometric Data
+by
+Dash P., Samanta D., Sarma M. ACM International Conference Proceeding Series  - (2023)
+
+Cardiac Risk Factors Identification with Hybrid Statistical Approach and Prediction of Cardiovascular Disease with Machine Learning
+by
+Bandyopadhyay S., Sarma M., Samanta D. OCIT 2023 - 21st International Conference on Information Technology, Proceedings  41-46 (2023)
+
+Customization of hra technique for uav scenario
+by
+Boosnur S.B., Sarma M. Proceedings - Annual Reliability and Maintainability Symposium 2023-January - (2023)
+
+ALERT: Atlas-Based Low Estimation Rank Tensor Approach to Detect Autism Spectrum Disorder
+by
+Samanta A., Sarma M., Samanta D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+An Efficient Motor Imagery Classification Framework using Sparse Brain Connectivity and Class-consistent Dictionary Learning from Electroencephalogram Signals
+by
+Pain S., Samanta D., Sarma M. ACM International Conference Proceeding Series  - (2023)
+
+A Novel Brain Connectivity-Powered Graph Signal Processing Approach forÂ Automated Detection ofÂ Schizophrenia fromÂ Electroencephalogram Signals
+by
+Pain S., Vimal N., Samanta D., Sarma M. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14301 LNCS 772-779 (2023)
+
+Improving Autoencoder-Based Recommendation Systems
+by
+Sinhababu N., Sarma M., Samanta D. Lecture Notes in Networks and Systems 662 LNNS 555-567 (2023)
+
+Reliability Prediction of Power Converters at Accelerated High Temperature using Weibull Proportional Hazard Model
+by
+Chaturvedi A., Sarma M. 1st International Conference on Mathematical Methods and Techniques in Engineering and Sciences (ICMMTES 2022)  - (2022)
+
+Reliability Prediction of Power Converters at Accelerated High Temperature using Weibull Proportional Hazard Model
+by
+Chaturvedi S. K., Sarma M. , Chaturvedi A. 1st International Conference on Mathematical Methods and Techniques in Engineering and Sciences (ICMMTES 2022)  - (2022)
+
+Estimation of Depression Anxieties and Stress through Clustering of Sequences of Visual and Thermal Face Images
+by
+Nayak S., Nagesh B., Routray A., Sarma M., Uttarkabat S. Proceedings of the 2021 IEEE 18th India Council International Conference, INDICON 2021  - (2021)
+
+Storage Service Reliability and Availability Predictions of Hadoop Distributed File System
+by
+Chattaraj D., Bhagat S., Sarma M. Lecture Notes in Mechanical Engineering  617-626 (2020)
+
+A Non-contact Framework for Shortness of Breath Recognition and effects on Health Parameters during HCI
+by
+Nayak S., Teja S., Routray A., Sarma M. 2020 11th International Conference on Computing, Communication and Networking Technologies, ICCCNT 2020  - (2020)
+
+Advanced Feature Identification towards Research Article Recommendation: A Machine Learning Based Approach
+by
+Chaudhuri A., Sarma M., Samanta D. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2019-October 7-12 (2019)
+
+Advanced Feature Identification towards Research Article Recommendation: A Machine Learning Based Approach
+by
+Chaudhuri A., Sinhababu N. , Sarma M. , Samanta D. IEEE International Technical Conference of IEEE Region 10, (TENCON-2019)  - (2019)
+
+A Fuzzy-based Two-stage Biometric Sample Quality Evaluation System
+by
+Ahmed T., Sarma M., Samanta D. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings 2019-May 2317-2321 (2019)
+
+A Fuzzy-based Two-stage Biometric Sample Quality Evaluation System.
+by
+Ahmed T., Sarma M. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)  - (2019)
+
+A Fuzzy-Based Two-Stage Biometric Sample Quality Evaluation System
+by
+Ahmad T., Sarma M. , Samanta D. International Conference on Acoustics, Speech and Signal Processing (ICASSP-2019)  - (2019)
+
+Weighted sparse representation for classification of motor imagery EEG signals
+by
+Sreeja S.R., Himanshu, Samanta D., Sarma M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  6180-6183 (2019)
+
+Weighted sparse representation for classification of motor imagery EEG signals
+by
+S. R. S., Samanta D. , Sarma M. 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC'19)  - (2019)
+
+A Versatile Online System for Person-specific Facial Expression Recognition
+by
+Nayak S., Happy S. , Routray A. , Sarma M. IEEE Region 10 Conference (TENCON)  2513-2518 (2019)
+
+EEG based Mental Workload Estimation
+by
+Samima S., Sarma M. 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC'19)  - (2019)
+
+A Versatile Online System for Person-specific Facial Expression Recognition
+by
+Nayak S., Happy S.L., Routray A., Sarma M. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2019-October 2513-2518 (2019)
+
+EEG-Based Mental Workload Estimation
+by
+Samima S., Sarma M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  5605-5608 (2019)
+
+Stochastic petri net based modeling for analyzing dependability of big data storage system
+by
+Chattaraj D., Sarma M., Samanta D. Advances in Intelligent Systems and Computing 813 473-484 (2019)
+
+Storage Service Reliability and Availability Predictions of Hadoop Distributed File System
+by
+Chattaraj D.,  Bhagat S. , Sarma M. International Conference on Reliability, Safety and Hazard  - (2019)
+
+Dependability Quantification of Cloud-Centric Authentication Frameworks
+by
+Chattaraj D., Sarma M. Proceedings of Eleventh International Conference on Cloud Computing (IEEE CLOUD'18), IEEE World Congress on Service Computing  840-844 (2018)
+
+Dependability Quantification of Cloud-Centric Authentication Frameworks
+by
+Chattaraj D., Sarma M. IEEE International Conference on Cloud Computing, CLOUD 2018-July 840-844 (2018)
+
+Mental workload estimation from EEG signals using machine learning algorithms
+by
+Cheema B.S., Samima S., Sarma M., Samanta D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 10906 LNAI 265-284 (2018)
+
+Mental Workload Estimation from EEG Signals Using Machine Learning Algorithms
+by
+Singh C. B., Samima S. , Sarma M. , Samanta D. International Conference on Engineering Psychology and Cognitive Ergonomics  265-284 (2018)
+
+Dynamic Seed Identification And Activation For Influence Maximization,
+by
+Yerasani S., Sarma M. , Tiwari M.  K. 2018 INFORMS Annual Meeting  - (2018)
+
+Correlation of P300 ERPs with visual stimuli and its application to vigilance detection
+by
+Samima S., Sarma M. , Samanta D. 39th Annual International Conference of Engineering in Medicine and Biology Society (EMBC)  - (2017)
+
+Detecting Vigilance in People Performing Continual Monitoring Task
+by
+Samima S., Sarma M. Intelligent Human Computer Interaction (IHCI 2017)  - (2017)
+
+An Efficient Two-Server Authentication and Key Exchange Protocol
+by
+Chattaraj D., Sarma M. , Samanta D. International Conference on New Trends in Computing Sciences (ICTCS)  - (2017)
+
+Privacy preserving two-server Diffie-Hellman key exchange protocol
+by
+Chattaraj D., Sarma M. , Samanta D. Proceedings of the 10th International Conference on Security of Information and Networks  - (2017)
+
+Influence Maximization and Revenue Optimization in Apparel Supply Chain using Social Networking
+by
+Sinjana Y., Sarma M. , Tiwari M.  K. International Conference on Web and Internet Economics 2017  - (2017)
+
+Classification of Motor Imagery Based EEG Signals Using Sparsity Approach
+by
+Sreeja S., Rabha J. , Samanta D. , Mitra P. , Sarma M. Proceedings of the 9th International Conference on Intelligent Human Computer Interaction (IHCI-2017)  - (2017)
+
+Book
+
+Joy with Java
+by
+Samanta D., Sarma M.   - (2023)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Standardization of virtual keyboards in Indic languages
+IBM Shared University Research Award Grant
+Data Analysis and Reliability Assessment of Proof Information System (DARA)
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of a Novel Hands-Free Man-Machine Interaction Technique for Motor Impaired People using Affordable Non-Invasive Electroencephalography Brain Computing Interface Device (IMPRINT-2)
+E Business Center of Excellence
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Arpita Chaudhuri (2022)
+
+Area of Research:
+Big Data Analysis
+
+Thesis Title:
+A Multi-criteria Based Personalized Research Paper Recommendation System Design
+
+
+
+
+
+Durbadal Chattaraj (2020)
+
+Area of Research:
+Cloud data security and reliability
+
+Thesis Title:
+Dependable and Secure Authentication Protocols Design for Accessing Cloud Services
+
+
+
+
+
+Priyabrata Dash (2025)
+
+Area of Research:
+Biometric Security
+
+Thesis Title:
+Privacy Preserving Secret Key Generation from Unimodal and Multimodal Biometric Data
+
+
+
+
+
+Satyajit Nayak (2022)
+
+Area of Research:
+Data Analytics for Quality
+
+Thesis Title:
+Non-contact Monitoring of Body Parameters during Human-machine Interactions for the Assessment of Affective Health
+
+
+
+
+
+Shabnam Samima (2021)
+
+Area of Research:
+Assistive Technology using BCI
+
+Thesis Title:
+Human Reliability Assessment using Vigilance and Mental Workload of a Human
+
+
+
+
+
+Subhrasankar Chatterjee (2025)
+
+Area of Research:
+Brain Computer Interface
+
+Thesis Title:
+Neuro-interpretability of Biological Visual Dynamics using Deep Computational Models
+
+
+
+
+
+Subrata Pain (2025)
+
+Area of Research:
+Brain Computer Interface
+
+Thesis Title:
+Electroencephalogram Signal-Based Brain Connectivity Analyses
+
+
+
+
+
+Tauheed Ahmed (2021)
+
+Area of Research:
+Aadhar Big Data Management
+
+Thesis Title:
+Fast, Accurate and Reliable Indexing of Biometric Data
+
+
+
+
+
+Yerasani Sinjana (2019)
+
+Area of Research:
+E-business & Social Networking
+
+Thesis Title:
+Influence Maximization Through Social Networks and Minimizing the Cost Incurred in the Last Mile Delivery
+
+
+
+MS
+Students
+
+
+
+Fagul Pandey (2021)
+
+Area of Research:
+Biometric Security
+
+Thesis Title:
+Enrollment-free Personalized Unique and Robust Key Generation for Cryptographic Applications
+
+
+
+
+
+Nilanjan Sinhababu (2021)
+
+Area of Research:
+Data Analytics
+
+Thesis Title:
+Design of Expert Health Information System with Artificial Intelligence Approach
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+2
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,601 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Centre of Excellence in Affordable Healthcare
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Ashutosh Tiwari
+
+
+
+
+
+Debanjan Das
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ashutosh Tiwari
+
+
+
+Assistant Professor Grade-II
+
+Centre of Excellence in Affordable Healthcare
+
+
++91-3222-284998
+
+
+ashutosht@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+I am looking for highly motivated PhD and Postdoc candidates who have interest in Wearable instrumentation design, Biomechanics, Rehabilitation engineering, Machine learning. Please reach out to me on ashutosht@iitkgp.ac.in |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Rehabilitation Engineering
+
+Wearable Assistive Technology
+
+Biofeedback Gait Training
+
+Bio-Robotics and Neurorehabilitation
+
+Biomedical instrumentation
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research group focuses on enhancing walking performance in healthy and disabled populations with impaired gait. The core of this work is to develop personalized task-oriented wearable gait training systems that guide the user in modifying their gait biomechanics towards improved walking performance. To personalize these training devices this work aims to develop a method based on a human-in-loop AI data-driven optimization model to optimize the training parameter of the system based on the multi-objective function criterion for each individual separately. In addition, to make training accessible to everyone this work aims to develop wearable robot-assisted and user-guided biofeedback training systems that provide beyond-laboratory gait training solutions for home-based training for the people from remote areas having limited accessibility to the rehabilitation clinics in cities. Overall, this work provides a complete solution to enhance walking performance by maximizing the gait training outcome in terms of its speed, effectiveness, and accessibility. I am also interested in developing wearable gait biomechanical sensing devices using off-the-shelf sensors and signal processing pipelines for gait monitoring/assessment and to quantify the effect of rehabilitation efforts. I am also interested in developing gait assistive devices such as orthosis, exoskeleton, and prosthesis and machine learning methods for gait activity classification for assistive device control applications. I am also interested in understanding human motor adaptation mechanisms during goal-oriented gait training using controlled human subject experiments.
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development and testing of a low-cost passive hip exosuit for improved gait symmetry in stroke patients
+Anusandhan National Research Foundation (ANRF)
+Development of AI-Based Personalized Above Knee Powered Prostheses for Soldiers
+Directorate of Futuristic Technology Management (DFTM), Defence Research  and  Development Organisation, Ministry of Defence
+Development of smart low-cost foot pressure insole for activity monitoring and rehabilitation
+SRIC, IIT KHARAGPUR
+Smart insole system for monitoring and managing diabetic foot health
+EXCELSIOR LEATHERS PRIVATE LIMITED
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Sayantan Hatui
+
+Area of Research:
+Applied gait biomechanics for rehabilitation
+
+
+
+MS
+Students
+
+
+
+Arijit Patra
+
+Area of Research:
+Rehabilitation engineering
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+I am looking for highly motivated PhD and Postdoc candidates who have interest in Wearable instrumentation design, Biomechanics, Rehabilitation engineering, Machine learning. Please reach out to me on ashutosht@iitkgp.ac.in |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+5
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

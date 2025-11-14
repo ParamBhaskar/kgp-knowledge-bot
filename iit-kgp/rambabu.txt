@@ -1,0 +1,698 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="http://www.chemistry.iitkgp.ac.in/assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+
+
+Dr. Rambabu Reddi
+
+Assistant Professor
+
+
+
+
+
+Profile
+
+Research
+
+Publications
+
+Projects
+
+Awards
+
+Courses
+
+Patents
+
+Research Group
+
+
+
+
+
+
+
+
+
+item
+
+
+
+Profile
+
+
+Personal Website
+rambabu@chem.iitkgp.ac.in
+9606623712(office)
+Department of Chemistry, High-pressure building (HP101), IIT Kharagpur, Kharagpur, West Bengal - 721302, India
+Education
+Bachelor of Science: 2004-07, Andhra University, Visakhapatnam, India
+
+Master of Sciecne: 2007-09, Adikavi Nannaya University, Rajahmundry, India
+
+Ph. D: 2010-15 in Organo catalysis and enantioselective total synthesis, CSIR-National Chemical Laboratory, Pune India (PI: Dr. Arumugam Sudalai)
+Experience
+2015-16: Senior Research Assistant, Hong Kong Baptist University, Hong Kong (PI: Prof. Li Min).
+
+2016-17: Post-doctoral research fellow, Nanyang Technological University, Singapore (PI: Prof. Robin Chi)
+
+2017-22: Post-doctoral research fellow, Weizmann Institute of Science, Israel (PI: Prof. Dr. Nir London)
+
+2023-24: Team Lead, Aurigene Pharmaceutical Services Limited, Bengaluru, India.
+
+
+
+/item
+
+
+
+item
+
+
+
+Research Statement
+
+Our lab is dedicated to developing novel methods for drug discovery. We work in organic synthesis and chemical biology. Our key focus areas include:
+
+
+Design and synthesis of novel covalent inhibitors for protein targets in cancer and neurodegenerative diseases.
+
+Design and synthesis of new electrophilic warheads to enhance the potency and selectivity of covalent inhibitors.
+
+Development of novel small molecule degraders, including molecular glues and PROTACs.
+
+Novel chemistry techniques for chemical biology applications, such as proteomics, activity-based protein profiling (ABPP), turn-on fluorescent probes, prodrugs, cellular labelling with small molecule probes, live cell imaging, protein degradation kinetics, high-throughput screening assay development, and covalent docking.
+
+
+
+/item
+
+
+
+item
+
+
+Publications
+
+Journal Publications
+
+,"
+For Full list of publications see
+"
+https://scholar.google.com.hk/citations?user=qBIuCfIAAAAJ&hl=en, 2024
+
+Rambabu N. Reddi*, Adi Rogel, Ronen Gabizon, Dattatraya Gautam Rawale, Battu Harish, Shir Marom, Barr Tivon, Yamit Shorer Arbel, Neta Gurwicz, Roni Oren, Keren David, Jingjing Liu, Shirly Duberstein, Maxim Itkin, Sergey Malitsky, Haim Barr, Ben-Zion Katz, Yair Herishanu, Idit Shachar, Ziv Shulman, and Nir London*,"
+Sulfamate Acetamides as Self-Immolative Electrophiles for Covalent Ligand-Directed Release Chemistry
+"
+J. Am. Chem. Soc., 2023, 145, 6, 3346-3360 (as a first and co-corresponding author). https://doi.org/10.1021/jacs.2c08853, IF = 16.38., 2023
+
+Rambabu N Reddi, Efrat Resnick, Adi Rogel, Boddu Venkateswara Rao, Ronen Gabizon, Kim Goldenberg, Neta Gurwicz, Daniel Zaidman, Alexander Plotnikov, Haim Barr, Ziv Shulman, Nir London,"
+Tunable Methacrylamides for Covalent Ligand Directed Release Chemistry
+"
+J. Am. Chem. Soc., 2021, 143 (13), 4979-4992. DOI: 10.1021/jacs.0c10644. IF = 16.38., 2021
+
+Rambabu N. Reddi, # Adi Rogel,# Efrat Resnick, Ronen Gabizon, Pragati Kishore Prasad, Neta Gurwicz, Haim Barr, Ziv Shulman, Nir London*,,"
+Site-Specific Labelling of Endogenous Proteins Using CoLDR Chemistry
+"
+J. Am. Chem. Soc., 2021, 143, 48, 20095–20108. https://doi.org/10.1021/jacs.1c06167, IF = 16.38, 2021
+
+Conference Publications
+
+
+/item
+
+
+
+item
+
+
+
+Projects
+
+
+
+/item
+
+
+
+item
+
+
+
+Awards and Recognition
+
+
+1) Outstanding Post-doctoral research fellow award-2023
+
+https://www.weizmann.ac.il/feinberg/postdocs/postdoc-fellowships/postdoctoral-prizes-fgs
+
+
+2) Senior post-doctoral research fellowship in Weizmann Institute of Science from 15 July 2020-15 July 2022.
+
+
+3) Rising Tide Fellowship from the Rising Tide Foundation on 1st November 2017 for one year.
+
+
+4) NCL-RF “Agnimitra” Best poster award in CSIR-NCL-Science day on 25th February, 2015.
+
+
+5) NCL-RF NANAI NATU award for best published research in 2016, CSIR-NCL Organic Chemistry Department.
+
+
+6) Junior Research Fellowship (2010-2012) awarded by CSIR-NET (113 Rank) in Chemistry in June 2009 followed by Senior Research Fellowship.
+
+
+7) Qualified Graduate Aptitude Test in Engineering (GATE) in Chemistry in February 2009.
+
+
+/item
+
+
+
+item
+
+
+
+Courses Taught
+
+
+DRUG DESIGN AND SYNTHESIS
+(
+CY61213
+)
+
+
+/item
+
+
+
+item
+
+
+
+Patents
+
+Methacrylamide protein binders and uses thereof. Rambabu N. Reddi, Efrat Resnick, Adi Rogel, Nir London (patent number: WO2022137240A1 and IL279736B) Patent granted and license was sold to “Monte Rosa Therapeutics”. https://www.yedarnd.com/(2021)
+File in US
+
+Sulfamate modulators of pin1 activity and uses thereof(2023)
+File in India
+
+A method for developing cysteine and lysine targeted covalent peptide and protein reagents(2024)
+File in India
+
+One step process for regio selective synthesis of ?-acyloxy carbonyls(2017)
+Accept in India
+
+
+/item
+
+
+
+item
+
+
+
+Research Area
+
+
+
+1) Positions Available
+
+Download Research File
+
+PhD Positions Available in Medicinal Chemistry Research Group
+
+We offer multiple PhD positions in my research group at the Indian Institute of Technology, Kharagpur. Highly motivated individuals with a keen interest in organic synthesis and medicinal chemistry, particularly in covalent inhibitors and PROTACs, are encouraged to apply.
+
+For inquiries, please contact Dr. Rambabu Reddi at
+rambabu@chem.iitkgp.ac.in
+.
+
+Candidates with CSIR-NET, JRF, GATE, or INSPIRE Fellowships are encouraged to apply directly through the online PhD portal:
+IIT-KGP PhD Admissions
+.
+
+Post-doctoral positions
+
+Prospective candidates interested in external post-doctoral fellowships are also welcome to contact Dr. Reddi directly.
+
+Master Project / Thesis:
+
+Highly motivated students from our institute with excellent academic backgrounds are encouraged to approach Dr. Rambabu Reddi to pursue their master's thesis work in our laboratory.
+
+Summer Internship:
+
+Currently we don't have any positions.
+
+
+
+/item
+
+
+
+
+
+
+Group Members
+
+
+
+
+
+Arnab Das
+
+
+Topic:
+Ligand directed drug delivery-Computational study
+
+Email:
+arnabdaschem@kgpian.iitkgp.ac.in
+
+
+
+
+
+
+
+Subhabrat Panda
+
+
+Topic:
+Novel electrophiles for covalent inhibitor design
+
+Email:
+subhabratpanda5g@gmail.com
+
+
+
+
+
+
+Group Alumni
+
+
+
+
+
+
+
+
+/
+
+/
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

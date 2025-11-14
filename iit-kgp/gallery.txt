@@ -1,0 +1,351 @@
+html
+
+
+
+
+
+======= Header =======
+
+
+
+SRIC
+, IIT Kharagpur
+
+Uncomment below if you prefer to use an image logo
+
+<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>
+
+
+
+Home
+
+About
+
+
+Deans Message
+
+Administration
+
+Rules
+
+
+SRIC Rules
+
+Institute Overhead (Amendment) Rules
+
+
+
+Staff
+
+Project: Snapshot
+
+Committees
+
+
+
+News
+
+
+New Outcome
+
+Call for Proposal
+
+
+
+Projects
+
+
+Major Projects
+
+Research Projects
+
+Consultancy Projects
+
+All Projects
+
+
+
+Patent and IP
+
+
+IPR&IR
+
+Register a Patent
+
+
+
+<li><a class="nav-link scrollto" href="https://sric.iitkgp.ac.in/web4/tech">Patent and IP</a></li>
+
+Lab to Market
+
+
+Industry Tech Transfer Details
+
+Research Activities
+
+Available Technology & TRL
+
+
+
+li><a class="nav-link scrollto" href="#team">Downloads</a></li
+
+Career
+
+
+Project Positions
+
+Project Staff
+
+
+
+Contact us
+
+Others
+
+
+Gallery
+
+SRIC Forms
+
+
+
+li><a class="getstarted scrollto" href="#about">Contact</a></li
+
+
+
+
+
+End Header
+
+
+
+
+
+Gallery
+
+
+Image Gallery :
+Happy New Year 2025
+
+Beyond the spreadsheets and deadlines, the office image gallery whispers stories of ambition, collaboration, and the human spirit in motion. --
+Anonymous
+
+
+
+
+
+
+Happy New Year 2025
+Happy New Year 2025
+Institute Ethical Committee (IEC) Meeting - 21st November 2024
+MoU signing With GlballyGi Experiences
+Patent Drive Autumn-24
+DRDO COE RCI
+CII Delegates (07-08-2024)
+Signing Agreement Excelsior Leathers Pvt Ltd (06 August 2024)
+HemOcter - August 2024
+Meeting with Maruti - July 2024
+Institutional Ethical committee Meeting - 11th July 2024
+New Dean Joining
+Website Inauguration on 1st January, 2024
+New Office at Nalanda
+Launch of Lab to Market Cell-SRIC-IIT Kharagpur
+Launch of Lab to Market Cell-SRIC-IIT Kharagpur
+VSRC Hall Day 2020
+New Year 2020 Celebration with Director IIT KGP
+IPR Special Lecture 2019
+IPR Workshop 2019
+Technology Transfer on 03-05-2019
+VSRC Block-II Inauguration - 14th Feb 2019
+1st Project Review Meeting for DHI CEAMT-IIT-KGP held on 02-July-2018
+Domain-specific IPR Workshop held on 03-Feb-2018
+Technology transfer 29-11-2017
+IPR Special Lecture 11-08-2017
+World IP Day Celebration
+Technology transfer 28-10-2016
+National IP Award - 2016
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Modal
+
+
+
+
+<<
+
+>>
+
+Close
+
+
+
+
+Modal
+
+
+
+
+
+
+
+======= Footer =======
+
+
+
+
+
+
+
+SRIC
+
+Indian Institute of Technology
+
+Kharagpur, WB
+721302, INDIA
+
+Phone:
++91 03222 282192
+
+Email:
+sricoffice@sric.iitkgp.ac.in
+
+
+
+
+
+
+a href="#" class="google-plus"><i class="bx bxl-skype"></i></a
+
+
+
+
+
+
+Useful Links
+
+
+
+Home
+
+
+Administration
+
+
+Staff
+
+
+Career
+
+
+Contact Us
+
+
+
+
+Our Services
+
+
+
+Research Projects
+
+
+Consultancy Projects
+
+
+Patent & IP
+
+
+Lab to Market
+
+
+Career
+
+
+
+
+Our Newsletter
+
+Coming Soon!!
+
+
+
+
+
+
+
+
+
+© Copyright
+SRIC, IIT Kharagpur
+. All Rights Reserved
+
+
+All the links in the footer should remain intact.
+
+You can delete the links only if you purchased the pro version.
+
+Licensing information: https://bootstrapmade.com/license/
+
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/multi-responsive-bootstrap-template/
+Designed by
+BootstrapMade
+
+
+
+End Footer
+
+
+
+
+
+
+Vendor JS Files
+
+
+
+
+
+
+
+
+<script type="text/javascript" src='https://sric.iitkgp.ac.in/web4/public/assets/vendor/pretty-photo/js/jquery.prettyPhoto.js' async></script>
+
+Template Main JS File
+
+
+
+
+
+
+
+Include DataTables Buttons library
+
+DataTables CSS
+
+
+
+jQuery and DataTables JS
+
+
+
+DataTables Buttons

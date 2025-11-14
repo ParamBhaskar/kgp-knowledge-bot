@@ -1,0 +1,1260 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Geology and Geophysics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Mukherjee
+
+
+
+
+
+Anil Kumar Gupta
+
+
+
+
+
+Anindya Sarkar
+
+
+
+
+
+Arindam Basu
+
+
+
+
+
+Arun Singh
+
+
+
+
+
+Chandra Prakash Dubey
+
+
+
+
+
+Chandrani Singh
+
+
+
+
+
+Dewashish Upadhyay
+
+
+
+
+
+Dip Kumar Singha
+
+
+
+
+
+Kamal Lochan Pruseth
+
+
+
+
+
+Manish Atmaprakash Mamtani
+
+
+
+
+
+Melinda Kumar Bera
+
+
+
+
+
+Mruganka Kumar Panigrahi
+
+
+
+
+
+Paresh Nath Singha Roy
+
+
+
+
+
+Probal Sengupta
+
+
+
+
+
+Ravikant Vadlamani
+
+
+
+
+
+Sabyasachi Maiti
+
+
+
+
+
+Saibal Gupta
+
+
+
+
+
+Sanghamitra Ray
+
+
+
+
+
+Santanu Kumar Bhowmik
+
+
+
+
+
+Saptarshi Dey
+
+
+
+
+
+Shashi Prakash Sharma
+
+
+
+
+
+Shubhabrata Paul
+
+
+
+
+
+Subhasish Tripathy
+
+
+
+
+
+Sudha Agrahari
+
+
+
+
+
+Sujoy Kanti Ghosh
+
+
+
+
+
+William Kumar Mohanty
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Paresh Nath Singha Roy
+
+
+
+Professor
+
+Geology and Geophysics
+
+
++91-3222-281790
+
+
+pareshsr@gg.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Chairperson, Deysarkar Centre of Excellence in Petroleum Engineering
+
+
+
+Research Areas
+
+
+
+Application of fractals in earth science
+
+Geophysical signal processing
+
+Pattern recognition in  earth sciences
+
+Crustal deformation monitoring with GPS
+
+Earthquake forecasting
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Presently I am working on various Earth Sciences patterns with the motive of making better quantitative characterization for the different earth complex systems. The backbone of the above analysis is completely based on theoretical development supported with data for validation of related physics involved. I have tested for my algorithm for some of the destructive strong earthquake and they are published. I have claimed the robustness to forecast in order to make a better hazard estimation and better planning to mitigate economic and human life loss. Further to give a vortex to such claim we have carried out extensive GPS field work, where more conventionally acceptable GPS field data is collected to make better understanding of large earthquake potential.
+I am carrying out microseismicity fractal pattern study for roof fall prediction for underground mines. Presently I am going to lead a high value project titled “
+Use of Microseismicity as a tool for underground mines hazard monitoring with the motive to enhance safety and production
+“approved by Ministry of Coal for the amount
+Rs199.78Lakhs
+for two years along with CMPDI and ECL.
+Presently I am also guiding to analyze seismic, well log and seismic data for making better automated quantitative heterogeneity analysis of reservoir using Fractals/AI/ML in order to fulfill the challenges of area with insufficient/deficit data or conventional technology.
+
+I am also interested in carrying out microseismicity fractal pattern study for reservoir characterizations
+and also enhance oil recovery using microseismicity
+.
+
+I have completed high value project (Rs1.39crore) approved by MoES for setting up GPS permanent network in Jharkhand and Bihar for understanding the crustal deformation pattern in Eastern Shield.
+
+Fractal Analyzer Software developed and published in the reputed Electronic Column Seismological Research Letter (Seismological Society of America)
+(More than
+1169 downloads by 65 countries globally
+, for details please see
+https://sourceforge.net/projects/fractalanalyzer/
+
+
+
+All Publications
+
+
+Monitoring the strata behavior in the Destressed Zone of a shallow Indian longwall panel with hard sandstone cover using Mine-Microseismicity and Borehole Televiewer data
+by
+Mondal D., Roy P.N.S., Kumar M.  Engineering Geology 271 - (2020)
+
+Rupture model of Mw 7.8 2015 Gorkha, Nepal earthquake: Constraints from GPS measurements of coseismic offsets
+by
+Yadav R., Singha Roy P.  N., Gupta S.  K., Khan P.  K., Catherine J.  K., Prajapati S.  K., Kumar A. , Puviarasan N. , Bhu H. , Devachandra M. , Malik J. , Kundu B. , Debbarma C.  Journal of Asian Earth Sciences 133 56-61 (2017)
+
+Fractal and seismic b-value study during dynamic roof displacements (roof fall and surface blasting) for enhancing safety in the longwall coal mines
+by
+Mondal D., Roy P.N.S.  Engineering Geology 253 184-204 (2019)
+
+Fractal dimension and its translation into a model of gold spatial proxy
+by
+Swain S. K., Singha Roy P.  N., Mukherjee B. , Sawkar R.  H.  Ore Geology Review 110 1-10 (2019)
+
+Prognosticating buried potential mineral deposits in virgin areas of Odisha and adjoining regions, India, using 3D Euler's deconvolution technique on gravity data for detailed exploration in future
+by
+Kumar A., Das L.K., Roy P.N.S., Singh A.K.  Ore Geology Reviews 104 373-383 (2019)
+
+Fractal Dimensions of Blocks Using A Box Counting Technique for the 2001 Bhuj earthquake, Gujarat, India
+by
+Ram A., Singha Roy P.  N.  Pure and Applied Geophysics (PAGEOPH) 162 531-548 (2005)
+
+Multifractal analysis of earthquakes in the southeastern Iran-Bam region
+by
+Singha Roy P. N., Padhi A.  Pure and Applied Geophysics (PAGEOPH) 167 2271-2290 (2007)
+
+Use of Correlation Fractal Dimension signatures for understanding the Overlying Strata Dynamics in Longwall Coal Mines
+by
+Mondal D., Singha Roy P.  N.  International Journal of Rock Mechanics and Mining Sciences 91 210-221 (2017)
+
+Fractal analyzer: A MATLAB application for multifractal seismicity analysis
+by
+Singha Roy P. N., Gupta D.  K.  Seismological Research Letters 86 1-8 (2015)
+
+Low-Velocity Zones and Negative Radial Anisotropy Beneath the Plume Perturbed Northwestern Deccan Volcanic Province
+by
+Sharma J., Kumar M.R., Roy K.S., Pal S.K., Roy P.N.S.  Journal of Geophysical Research: Solid Earth 126 - (2021)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Use of Microseismicity as a tool for underground mines hazard monitoring with the motive to enhance safety and production
+CENTRAL MINE PLANNING AND DESIGN INSTITUTE LIMITED
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Kumar Yadav
+
+Area of Research:
+GNSS Troposphere Applications
+
+
+
+
+
+Arindam Kovur Basak
+
+Area of Research:
+Geophysics
+
+
+
+
+
+Arnab Banerjee
+
+Area of Research:
+Geophysics
+
+
+
+
+
+Ashvini Kumar
+
+Area of Research:
+Geophysics
+
+
+
+
+
+Avinandan Mandal
+
+Area of Research:
+Hydrocarbon Exploration
+
+
+
+
+
+Debjyoti Ghosh
+
+Area of Research:
+Geophysics
+
+
+
+
+
+Gyanasmita Pradhan
+
+Area of Research:
+Seismology
+
+
+
+
+
+Jeevan Jyoti Acharya
+
+Area of Research:
+Hydrocarbon Exploration
+
+
+
+
+
+Krishanu Dutta Choudhury
+
+Area of Research:
+Hydrocarbon Exploration
+
+
+
+
+
+M Quamer Nasim
+
+Area of Research:
+AI application for Hydrocarbon
+
+
+
+
+
+Nitya Prakash
+
+Area of Research:
+Mining Geophysics
+
+
+
+
+
+Patchamatla V M V Prasada Raju
+
+Area of Research:
+Geophysical Signal Processing
+
+
+
+
+
+Prithwiraj Mahato
+
+Area of Research:
+Mining Geophysics
+
+
+
+
+
+Saswati Paul
+
+Area of Research:
+Hydrocarbon Reservoir Simulation
+
+
+
+
+
+Saswati Sil
+
+Area of Research:
+Hydrocarbon reservoir characterization
+
+
+
+
+
+Saurabh Saini
+
+Area of Research:
+Geophysical Signal Processing
+
+
+
+
+
+Shubhamay Maji
+
+Area of Research:
+Extreme Event Modeling in Geosciences
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Junior Associate
+
+Regular Associate of ICTP
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Comprehensive analysis of seismic ambient noise in the Indian subcontinent
+by
+Pradhan G., Reddy R., Roy P.N.S., Mishra O.P., Singh A.P. Journal of Earth System Science 134 - (2025)
+
+Estimation of seismicity parameters in spatial-temporal distribution for the Kumaun Himalaya region
+by
+Pandey A.K., Roy P.N.S. Journal of Earth System Science 134 - (2025)
+
+Decoding self-similar earthquake patterns and static stress: a study on major California earthquakes
+by
+Chandriyan H., Reddy T.R., Roy P.N.S. Natural Hazards 121 2825-2848 (2025)
+
+Fractal dimension and its implication to mineral exploration: a case study from the Jonnagiri and Gadag gold deposits in India
+by
+Swain S. K., Singha Roy P.  N. Geological Society, London, Special Publications 553 2023-2033 (2025)
+
+Automated Detection of Geological Features: Leveraging Deep Learning for Beddings and Fractures Identification in Image Logs
+by
+Nasim M. Q., Maiti T. , Mosavat N. , Grech P.  V., Singh T. , Singha Roy P.  N. SPE Journal 30 1569-1587 (2025)
+
+Surface deformation monitoring of Raniganj coalfield, India, using advanced InSAR and DGPS
+by
+Ghosh D., Kumar A., Yadav A.K., Kannaujiya S., Roy P.N.S. Geomatics, Natural Hazards and Risk 15 - (2024)
+
+Introduction of new attributes: Scaling Exponent and its double derivatives for better land seismic volume interpretation
+by
+Karmanov P., Roy P.N.S., Reddy R. Journal of Applied Geophysics 221 - (2024)
+
+Tectonic Duets: Self-Similar Approach to Investigate Eastern Anatolian Faultâ  s Recent Seismicity, with Special Emphasis on the 6 February 2023 Earthquake Doublet
+by
+Chandriyan H., Roy P.N.S. Seismological Research Letters 95 626-642 (2024)
+
+Efficient self-attention based joint optimization for lithology and petrophysical parameter estimation in the Athabasca Oil Sands
+by
+Nasim M.Q., Roy P.N.S., Mitra A. Journal of Applied Geophysics 230 - (2024)
+
+Characterization of microseism noise sources in Indian Ocean due to ocean atmospheric dynamics
+by
+Pradhan G., Reddy R., Roy P.N.S. Geosystems and Geoenvironment 3 - (2024)
+
+Fractal dimension used as a proxy to understand the spatial distribution for carlin-type gold deposits
+by
+Liu H., Mukherjee B. , Zuo Y. , Singha Roy P.  N., Whu Z. , Sun W. , Zheng L. , Pan C. , Lin J. Ore Geology Reviews 158 1-16 (2023)
+
+Fractal Seismicity and Coulomb Stress Pattern Analysis for 7 January 2020 Mw 6.4 Puerto Rico Earthquake
+by
+Mangalgiri T., Chandriyan H. , Singha P.  N. Seismological Research Letters 94 66-74 (2023)
+
+Roof fall threat analysis using fractal pattern recognition and neural network over mine microseismicity in a Central Indian longwall panel overlain by massive sandstone roof
+by
+Mondal D., Roy P.N.S., Kumar M. Geosystems and Geoenvironment 2 - (2023)
+
+Deformation of the upper crust in the Kumaon Himalaya analyzed from seismic anisotropy and gravity lineament studies
+by
+Hajra S., Hazarika D., Mondal S., Pal S.K., Roy P.N.S. Physics of the Earth and Planetary Interiors 322 - (2022)
+
+Unraveling seismic hazard by estimating prolonged crustal strain buildup in Kumaun-Garhwal, Northwest Himalaya using GPS measurements
+by
+Kannaujiya S., Yadav R.K., Champati ray P.K., Sarkar T., Sharma G., Chauhan P., Pal S.K., Roy P.N.S., Gautam P.K., Taloor A.K., Yadav A. Journal of Asian Earth Sciences 223 - (2022)
+
+New insights on the tectonic framework using EIGEN6C4 gravity data, seismicity, and finite element stress analysis: An attempt to map earthquake vulnerable zones in parts of North-East India and surroundings
+by
+Sarkar P., Mondal S., Pal S.K., Roy P.N.S., Sahoo S.D., Widyadwatmaja A., Gupta S., Gupta A. Physics and Chemistry of the Earth 127 - (2022)
+
+Numerical precursory study on strong earthquakes in southern and Baja California
+by
+Chandriyan H., Reddy R. , Singha Roy P.  N. Geosystems and Geoenvironment 1 1-11 (2022)
+
+Contribution of seasonal hydrological loading in the variation of seismicity and geodetic deformation in Garhwal region of Northwest Himalaya
+by
+Kannaujiya S., Gautam P.K., Champati ray P.K., Chauhan P., Roy P.N.S., Pal S.K., Taloor A.K. Quaternary International 575-576 62-71 (2021)
+
+Low-Velocity Zones and Negative Radial Anisotropy Beneath the Plume Perturbed Northwestern Deccan Volcanic Province
+by
+Sharma J., Kumar M.R., Roy K.S., Pal S.K., Roy P.N.S. Journal of Geophysical Research: Solid Earth 126 - (2021)
+
+Automated seismic horizon recognition from seismic data using correlation exponent and its double derivative: a case study of Parihaka field, Offshore Taranaki Basin, New Zealand
+by
+Karmanov P., Roy P.N.S., Rangarajan S., Kumar S., Chakraborty M., Mukherjee B. Marine Geophysical Research 42 - (2021)
+
+Scale invariance behavior for pre and post-2015 Nepal Gorkha earthquake GPS time series based on fractal analysis
+by
+Gupta S.K., Roy P.N.S., Pal S.K. Chaos, Solitons and Fractals 152 - (2021)
+
+Seismotectonics and stress perspective of the Kumaon Himalaya: A geophysical evidence of a Lesser Himalayan duplex
+by
+Hajra S., Hazarika D., Kumar N., Pal S.K., Roy P.N.S. Tectonophysics 806 - (2021)
+
+Monitoring the strata behavior in the Destressed Zone of a shallow Indian longwall panel with hard sandstone cover using Mine-Microseismicity and Borehole Televiewer data
+by
+Mondal D., Roy P.N.S., Kumar M. Engineering Geology 271 - (2020)
+
+Coda wave seismic structure beneath the Indian Ocean region and its implications to seismotectonics and structural heterogeneity
+by
+Ekka M. S.,  V. , Singha Roy P.  N., Mishra O.  P. Journal of Asian Earth Sciences 18 1-29 (2020)
+
+Rejuvenation of  pop-up  tectonics for Shillong Plateau in NE Himalayan region
+by
+Sarkar P., Singha Roy P.  N., Pal S.  K. Journal of Earth System Sciences 129 1-12 (2020)
+
+Contribution of seasonal hydrological loading in the variation of seismicity and geodetic deformation in Garhwal region of Northwest Himalaya
+by
+Kannujiya S., Gautam P.  K., Champati Ray P.  K., Chauhan P. , Singha Roy P.  N., Pal S.  K., Taloor A. Quaternary International In Press - (2020)
+
+Possible Linkages between Microseisms in the Andaman Nicobar Region and Swells in the South Indian Ocean.
+by
+Reddy T. R., Dewangan P. , Bhaskaran P.  K., Singha Roy P.  N. Seismological Research Letters 92 1052-1068 (2020)
+
+Delineation of hydrocarbon and non-hydrocarbon zones using fractal analysis of well-log data from Bhogpara oil field, NE India
+by
+Mukherjee B., Singha Roy P.  N., Sain K. Carbonates and Evaporites 35 1-24 (2020)
+
+Anomalous transients in GPS measurements due to induced changes in local site conditions
+by
+Gupta S. K., Singha Roy P.  N., Yadav R.  K., Catherine J.  K., Burgman R. , Gahalaut V.  K. Journal of Earth System Sciences 128 1-7 (2019)
+
+Application of digital image analysis for monitoring the behavior of factors that control the rock fragmentation in opencast bench blasting: A case study conducted over four opencast coal mines of the Talcher Coalfields, India
+by
+Singh B.K., Mondal D., Shahid M., Saxena A., Roy P.N.S. Journal of Sustainable Mining 18 247-256 (2019)
+
+Detection and Analysis of Coal Fire in Jharia Coalfield (JCF) Using Landsat Remote Sensing Data
+by
+Mishra R. K., Pandey J.  K., Pandey J. , Kumar S. , Singha Roy P.  N. Journal of the Indian Society of Remote Sensing  - (2019)
+
+Fractal and seismic b-value study during dynamic roof displacements (roof fall and surface blasting) for enhancing safety in the longwall coal mines
+by
+Mondal D., Roy P.N.S. Engineering Geology 253 184-204 (2019)
+
+Fractal dimension and its translation into a model of gold spatial proxy
+by
+Swain S. K., Singha Roy P.  N., Mukherjee B. , Sawkar R.  H. Ore Geology Review 110 1-10 (2019)
+
+Prognosticating buried potential mineral deposits in virgin areas of Odisha and adjoining regions, India, using 3D Euler's deconvolution technique on gravity data for detailed exploration in future
+by
+Kumar A., Das L.K., Roy P.N.S., Singh A.K. Ore Geology Reviews 104 373-383 (2019)
+
+Significance of fractal correlation dimension and seismic b-value variation due to 15th July 2009, New Zealand earthquake of Mw 7.8
+by
+Mondal S. K., Singha Roy P.  N., Catherine J.  K., Pandey A.  K. Annals of Geophysics 62 1-31 (2019)
+
+Recent seismicity rate forecast for North East India: An approach based on rate state friction law
+by
+Pandey A.K., Chingtham P., Prajapati S.K., Roy P.N.S., Gupta A.K. Journal of Asian Earth Sciences 174 167-176 (2019)
+
+Characterization of the hydrocarbon potential and non-potential zones using wavelet-based fractal analysis
+by
+Mukherjee B., Singha Roy P.  N. Fractals 26 1-13 (2018)
+
+Seismic Imprints of Plume-Lithosphere Interaction Beneath the Northwestern Deccan Volcanic Province
+by
+Sharma J., Kumar M.R., Roy K.S., Roy P.N.S. Journal of Geophysical Research: Solid Earth 123 10,831-10,853 (2018)
+
+Estimation of current seismic hazard using Nakamura technique for the Northeast India
+by
+Pandey A. K., Singha Roy P.  N., Baidya P.  R., Gupta A.  K. Natural Hazards 93 1013-1027 (2018)
+
+Detection and delineation of coal mine fire in Jharia coal field, India using geophysical approach: A case study
+by
+Mishra R. K., Singha Roy P.  N., Singh V.  K., Pandey J.  K. Journal of Earth System Sciences 127 1-10 (2018)
+
+Forecasting seismicity rate in the north-west Himalaya using rate and state dependent friction law
+by
+Singh C. P., Prajapati S.  K., Gahalaut V.  K., Chopra S. , Singha Roy P.  N. Geomatics, Natural Hazards and Risk 8 1643-1661 (2017)
+
+Fractal analysis of logs to characterize the hydrocarbon and non-hydrocarbon zones of Bhogpara oil field, Northeast India
+by
+Mukherjee B., Singha Roy P.  N. Arabian Journal of Geosciences 10 - (2017)
+
+Use of Correlation Fractal Dimension signatures for understanding the Overlying Strata Dynamics in Longwall Coal Mines
+by
+Mondal D., Singha Roy P.  N. International Journal of Rock Mechanics and Mining Sciences 91 210-221 (2017)
+
+Ionospheric disturbances triggered by the 25 April, 2015 M7. 8 Gorkha earthquake, Nepal: Constraints from GPS TEC measurements
+by
+Catherine J. K., Maheswari U. , Gahalaut V.  K., Singha Roy P.  N., Khan P.  K., Puviarasan N. Journal of Asian Earth Sciences 133 80-88 (2017)
+
+Homogeneous earthquake catalogue for Northeast region of India using robust statistical approaches
+by
+Pandey A. K., Singh C.  P., Singha Roy P.  N. Geomatics, Natural Hazards and Risk 8 1477-1491 (2017)
+
+Rupture model of Mw 7.8 2015 Gorkha, Nepal earthquake: Constraints from GPS measurements of coseismic offsets
+by
+Yadav R., Singha Roy P.  N., Gupta S.  K., Khan P.  K., Catherine J.  K., Prajapati S.  K., Kumar A. , Puviarasan N. , Bhu H. , Devachandra M. , Malik J. , Kundu B. , Debbarma C. Journal of Asian Earth Sciences 133 56-61 (2017)
+
+GPS, scaling exponent and past seismicity for seismic hazard assessment in Garhwal and Kumaun Himalayan region
+by
+Mondal S. K., Borghi A. , Singha Roy P.  N., Karim A. Natural Hazards 80 1349-1367 (2016)
+
+Temporal multifractal pattern of seismicity in Northwest Himalayan region
+by
+Mondal S. K., Singha Roy P.  N. Journal of Geological Society of India 88 569-575 (2016)
+
+Identification of formation interfaces by using wavelet and Fourier transforms
+by
+Mukherjee B., Singha Roy P.  N. Journal of Applied Geophysics 128 140-149 (2016)
+
+Time-dependent seismicity analysis in the Northwest Himalaya and its adjoining regions
+by
+Singh C. P., Yadav R.  B., Chopra S. , Yadav A.  K., Gupta A.  K., Singha Roy P.  N. Natural Hazards 80 1783-1800 (2016)
+
+Statistical analysis of aftershock sequences related with two major Nepal earthquakes: April 25, 2015, MW 7.8, and May 12, 2015, MW 7.2
+by
+Singh C. P., Sharma B. , Chopra S. , Singha Roy P.  N. Annals of Geophysics 59 1-16 (2016)
+
+Vertical density contrast and mapping of basement, Conrad and Moho morphologies through 2D spectral analysis of gravity data in and around Odisha, India
+by
+Kumar A., Singha Roy P.  N., Das L.  K. Journal of Asian Earth Sciences 124 181-190 (2016)
+
+Himalayan hazard study on the basis of stress and strain state of 1991 Uttarkashi earthquake using Coulomb stress transfer model
+by
+Gupta D., Bhowmik D. , Singha Roy P.  N. Journal of Geomatics, Natural Hazards and Risk 6 131-148 (2015)
+
+Fractal analyzer: A MATLAB application for multifractal seismicity analysis
+by
+Singha Roy P. N., Gupta D.  K. Seismological Research Letters 86 1-8 (2015)
+
+Fractal study of Seismicity in order to characterize the various tectonic block of North East Himalaya
+by
+Singha Roy P. N., Roychoudhury S. , Sarkar P. , Mondal S.  K. Natural Hazards 77 5-15 (2015)
+
+Stress drop and its relation to tectonic and structural elements for the meizoseismal region of great 1905 Kangra earthquake of the NW Himalaya
+by
+Kumar N., Yadav D.  K., Mondal S.  K., Singha Roy P.  N. Natural Hazard 69 2021-2038 (2014)
+
+Identification of active seismicity by fractal analysis for understanding the recent Geodynamics of Central Himalaya
+by
+Singha P. N., Mondal S.  K. Journal of Geological Society of India 79 353-360 (2012)
+
+Seismic Hazards Assessment of Kumaun Himalaya and adjacent region
+by
+Singha Roy P. N., Mondal S.  K., Joshi M. Natural Hazard 64 283-297 (2012)
+
+Fractal and Multifractal study of earthquakes for analysis of stress pattern in Kumaun Himalaya and its surrounding region
+by
+Singha Roy P. N., Mondal S.  K. Journal of Earth System Sciences 121 1033-1047 (2012)
+
+Fractal Approach: Quantification of Seismicity in South Central Tibet
+by
+Paudyal H., Singha Roy P.  N. Bibechena 8 116-126 (2012)
+
+Fractal nature of earthquake occurrence in northwest Himalayan Region
+by
+Singha Roy P. N., Mondal S.  K. The Journal of Indian Geophysical Union 13 63-68 (2009)
+
+Multifractal analysis of earthquakes in the southeastern Iran-Bam region
+by
+Singha Roy P. N., Padhi A. Pure and Applied Geophysics (PAGEOPH) 167 2271-2290 (2007)
+
+Precursory correlation dimensions for three great earthquakes
+by
+Singha Roy P. N., Nath S.  K. Current Science 93 1522-1529 (2007)
+
+A Correlation Integral Approach to Understand the Cause of January 26, 2001 Bhuj earthquake, Gujarat, India
+by
+Singha Roy P. N., Ram A. Journal of Geodynamics 41 385-399 (2006)
+
+Fractal Dimensions of Blocks Using A Box Counting Technique for the 2001 Bhuj earthquake, Gujarat, India
+by
+Ram A., Singha Roy P.  N. Pure and Applied Geophysics (PAGEOPH) 162 531-548 (2005)
+
+Conferences
+
+Self-similar behaviour for the pre and post-strong Nepal earthquake geodetic GNSS time series based on fractal scale-invariance analysis
+by
+Singha Roy P. N., Gupta S.  K. 8th Annual Convention AES 2024, In: Advances in Earthquake Sciences entitled  Natural Hazards and Build Better for risk mitigation  1-1 (2024)
+
+Physics Based Seismicity Rate Computation For Northeast Himalaya, India
+by
+Pandey A. K., Cingtham P. , Singha P.  N. EGU General Assembly 2022  1-1 (2022)
+
+Application of correlation fractal dimension in earthquake precursory study
+by
+Chandriyan H., Singha P.  N. Japan Geoscience Union(JPGU 2022)  1-1 (2022)
+
+AVERAGE CRUSTAL THICKNESS AND POISSON S RATIO BENEATH A BROADBAND SEISMOLOGICAL PROFILE ALONG KALI RIVER VALLEY, KUMAON HIMALAYA
+by
+Hajra S., Hazarika D. , Bankhwal M. , Kumar N. , Pal S.  K., Singha Roy P.  N. American Geophysical Union Fall Meeting 2018  T23B-03- (2018)
+
+AVERAGE CRUSTAL THICKNESS AND POISSON'S RATIO BENEATH A BROADBAND SEISMOLOGICAL PROFILE ALONG THE KALI RIVER VALLEY, KUMAON HIMALAYA
+by
+Hajra S., Hazarika D. , Bankhwal M. , Kumar N. , Pal S.  K., Singha Roy P.  N. AGU 2018 Fall Meeting  - (2018)
+
+Book Chapter/Section
+
+Seismicity pattern during violent roof movements in longwall mines
+by
+Mondal D., Singha P.  N., Kumar M. Recent Developments in using Seismic Waves as a Probe for Subsurface Investigations: Theory and Practices  215-288 (2022)
+
+Unveiling the Evolution Journey from Pangea to Present Himalayan Orogeny with Relation to Seismic Hazard Assessment
+by
+Sarkar T., Yadav A.  K., Kanujiya S. , Singha Roy P.  N., Chaganti C. Earth's Crust and its Evolution - From Pangea to the Present Continents  1-25 (2022)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Seismic Hazard Estimation for Bihar-Jharkhand using GPS Strain and Seismic Study
+Subsidence Hazard Estimation for Raniganj - Asansol Area: Using GPS Strain
+Seismic Hazard Monitoring for North Bihar due to Neighbouring Nepal Himalaya: using GPS Strain and Seismicity
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Haritha C (2024)
+
+Area of Research:
+Geophysics
+
+Thesis Title:
+Insights into Pre-Seismic Pattern Recognition;  An Integrated Approach
+
+
+
+
+
+Pavel Karmanov (2025)
+
+Area of Research:
+Hydrocarbon Exploration
+
+Thesis Title:
+Fractal and AI approach for automated 3D seismic data interpretation
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+5
+5
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

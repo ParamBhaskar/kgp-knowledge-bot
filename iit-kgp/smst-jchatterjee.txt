@@ -1,0 +1,2368 @@
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_URI::$config is deprecated
+
+Filename: core/URI.php
+
+Line Number: 101
+
+Backtrace:
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Router::$uri is deprecated
+
+Filename: core/Router.php
+
+Line Number: 127
+
+Backtrace:
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$log is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$benchmark is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$hooks is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$config is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$utf8 is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$uri is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$exceptions is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$router is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$output is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$security is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$input is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$lang is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$load is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 78
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$db is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 396
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_DB_mysqli_driver::$failover is deprecated
+
+Filename: database/DB_driver.php
+
+Line Number: 371
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$email is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::open($save_path, $name) should either be compatible with SessionHandlerInterface::open(string $path, string $name): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 132
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::close() should either be compatible with SessionHandlerInterface::close(): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 292
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::read($session_id) should either be compatible with SessionHandlerInterface::read(string $id): string|false, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 166
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::write($session_id, $session_data) should either be compatible with SessionHandlerInterface::write(string $id, string $data): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 235
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::destroy($session_id) should either be compatible with SessionHandlerInterface::destroy(string $id): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 315
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::gc($maxlifetime) should either be compatible with SessionHandlerInterface::gc(int $max_lifetime): int|false, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 356
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 282
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 289
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 304
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 314
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 315
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 316
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 317
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 375
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_set_save_handler(): Session save handler cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 110
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_start(): Session cannot be started after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 143
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$session is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$User is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 358
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 15
+Function: model
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$Content is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 358
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 16
+Function: model
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$image_lib is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 20
+Function: library
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$log is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$benchmark is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$hooks is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$config is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$utf8 is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$uri is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$exceptions is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$router is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$output is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$security is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$input is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$lang is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$load is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$db is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$email is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$session is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$User is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$Content is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$image_lib is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+html
+
+
+
+
+
+
+
+
+Theme CSS
+
+
+
+
+
+
+
+
+
+
+=======================
+	header Start
+
+
+
+
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+
+IITKGP & Tata Medical Center to launch Interdisciplinary Medical Research Program Aug 22, 2017
+
+
+
+More
+News
+
+
+
+Honey is good to treat oral cancer reveals our Scientists
+
+
+
+Read All
+Achievements
+
+
+
+
+
+
+
+Logo
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+Menu opener button
+
+
+
+
+
+Main Menu Start
+
+
+
+
+Home
+
+
+
+School
+
+
+
+
+
+About Us
+
+
+
+Mission and Vision
+
+
+
+Desk of the Chairman
+
+
+
+Glimpse of our Journey
+
+
+
+Future Perfect
+
+
+
+About IIT Kharagpur
+
+
+
+Contact Us
+
+
+
+
+
+
+
+Academic
+
+
+
+
+
+Admission
+
+
+
+Academic Programs
+
+
+
+Curriculum
+
+
+
+Laboratories
+
+
+
+Events
+
+
+
+
+
+
+Menu item 2 Blog
+
+
+Research
+
+
+Research Highlights
+
+Research Areas
+
+
+Projects
+
+
+
+Consultancy Projects
+
+
+
+Sponsored Projects
+
+
+
+
+
+Research Facilities
+
+
+
+Laboratories
+
+
+
+
+
+Publications
+
+
+
+Publications in Journal
+
+
+
+Conference Publications
+
+
+
+Books and Edited Chapters
+
+
+
+
+Patents
+
+Students Thesis
+
+
+
+Menu item 3 Pages
+
+
+Students
+
+
+Placement
+
+Achievements
+
+
+Admission
+
+
+
+Activities
+
+
+
+Games and Sports
+
+
+
+Cultural Events
+
+
+
+Research Scholars Day
+
+
+
+
+Prospective Students
+
+
+
+Menu item 3 Pages
+
+
+People
+
+
+Achievements
+
+Chairman of the School
+
+Faculty Members
+
+Research Scholars
+
+Master Students
+
+Staffs
+
+User Login
+
+Why Join SMST ?
+
+
+
+Menu item 2 Blog
+
+
+Facilities
+
+
+Library
+
+Laboratories
+
+
+Central Facilities
+
+
+
+Central Library
+
+
+
+Central Research Facilities
+
+
+
+Hospital
+
+
+
+
+
+
+
+Industry
+
+
+Training & Placement
+
+Collaboration
+
+Sponsored Projects
+
+
+
+
+
+
+
+Logo Nav End
+
+
+=======================
+	header End
+
+=======================
+	Banner innerpage
+
+
+
+
+
+Jyotirmoy Chatterjee
+
+
+
+
+
+=======================
+	Banner innerpage
+
+
+
+
+
+
+
+
+
+Professor
++91-3222-282302
+jchatterjee@smst.iitkgp.ac.in
+
+
+
+
+
+
+
+
+
+About
+
+
+Research Statement
+
+
+‘
+Knowledge the Continuum’
+'
+in understanding ‘
+homeostatic thresholds of life’ in
+the context of  health & disease.
+Life
+is manifested in ‘
+multiple modes and scales’
+to form ‘
+complex patterns’
+.
+Nourishing logically  ‘Knowledge the Continuum’
+with all sorts of available domain knowledge (applied, abstract, intuitive) through path of multi-disciplinary integration.
+Living systems become more complex essentially through the trauma connotation path. Transformation of trauma into intelligence essentially entails the embodiment of evolving systemic consciousness from the interplay of co-occurring cooperation and competition within certain thresholds which are irreversibly impaired in non-healing diseases.
+Systemically evolved consciousness may be comprehended in depth  through more interaction with ‘mathematical abstractions’ and ‘astronomical studies’. This understanding about health and disease can be utilized to explore early diagnostic/ theranostic signatures and in developing effective therapeutic strategy /tools as well as for disease prevention. Overall  this approach cultivates both fundamental and translational dimensions in medical/biomedical research.Enriched with this concept our interdisciplinary research work in the field of early diagnosis of malignant potetiality of pre-cancer/ cancer, healing of  diabetic/non-healing wounds, regenerative medicines, honey as a systemic healer and Yoga-Naturopathy.In the research activity it involves in vitro and in vivo studies through employing multimodal molecular/spectroscopic/ microscopic/sub-surface/ transbody imaging and analysis, regeneratve medicine approaches with special application of honey-biomaterial based constructs/film/gels.
+
+
+
+
+
+
+
+
+
+Research
+
+
+
+1
+Oral Pre-cancer Therapeutic Patch Dev.
+
+2
+Wound Healing & Honey
+
+3
+Stem cells Diffe. & Honey based Matrix
+
+4
+Multi-modal Imaging on Oral cancer Diag
+
+5
+Lung Cancer & Diabetic Retinopathy Diag
+
+
+
+
+
+
+
+
+
+
+Teaching
+
+
+
+
+
+
+
+
+
+
+
+
+Publications
+
+
+
+Nag M. K., Chatterjee S. , Sadhu A. K., Chatterjee J. , Ghosh N.,
+Computer-assisted Delineation of Hematoma from CT Volume using Autoencoder and Chan Vese Model
+, Intl. Journal of Computer Assisted Radiology and Surgery, 2020
+
+Basu S., Chaudhary A. , Chowdhury P. , Karmakar D. , Basu K. , Karmakar D. , Chatterjee J. , Sengupta S.,
+Evaluating the role of hsa-miR-200c in reversing the epithelial to mesenchymal transition in prostate cancer
+, Gene, 730, 2020
+
+Khan T., Das R. S., Arya B. K., Chaudhary A. , Chatterjee J. , Bhattacharya S. D.,
+Impact of pneumococcal conjugate vaccine on the carriage density of Streptococcus pneumoniae and Staphylococcus aureus in children living with HIV: a nested case-control study
+, Human Vaccines & Immunotherapeutics, 2020
+
+Chatterjee R., Chatterjee J.,
+ROS and oncogenesis with special reference to EMT and stemness
+, European Journal of Cell Biology, 99, 2020
+
+Mandal M., Rajput M. , Anura A. , Pathak T. , Chatterjee J.,
+Regulation of epithelial mesenchymal transition under compliant polydimethylsiloxane substrate
+, Biophysical Society 63rd Annual Meeting, 2019
+
+Maity M., Gantait K. , Mukherjee A. , Chatterjee J.,
+Visible Spectrum-based Classification of Malaria Blood Samples on Handheld Spectrometer
+, 2019 IEEE International Instrumentation and Measurement Technology Conference (I2MTC), Auckland, New Zealand, 1-5, 2019
+
+Nawn D., Chatterjee S. , Anura A. , Bag S. , Chakraborty D. , Pal M. , Paul R. R., Chatterjee J.,
+Elucidation of Differential Nano-Textural Attributes for Normal Oral Mucosa and Pre-Cancer
+, Microscopy and Microanalysis, 1-10, 2019
+
+Dey S., Ray A. , Maity, N. C., Banerjee P. , Chatterjee J. , Maity S. P., Roychowdhury A. , Barui A.,
+Precise segmentation & Classification of epithelial rete-pegs signature in assessing lower limb healing progression
+, J of Medical & Biological Engineering, 151-162, 2019
+
+Mandal M., Rajput M. , Anura A. , Pathak T. , Chatterjee J.,
+Regulation of Epithelial Mesenchymal Transition under Compliant Polydimethylsiloxane Substrate
+, Biophysical Journal, 2019
+
+Nag R., Pal M. , Paul R. R., Chatterjee J. , Das R. K.,
+Segmentation and analysis of surface characteristics of oral tissues obtained by scanning electron microscopy to differentiate normal and oral precancerous condition
+, Tissue and Cell, 82-87, 2019
+
+Chaudhary A., Bag S. , Banerjee P. , Chatterjee J.,
+Wound healing efficacy of Jamun honey in diabetic mice model through reepithelialization, collagen deposition and angiogenesis
+, Journal of Traditional and Complementary Medicine, 2019
+
+Muley S., Ghosh B. , Chatterjee J,
+Automated hidden peak extraction in Raman spectra for fibrotic skin tissues
+, IEEE EMBC, 2018
+
+Nag M. K., Vupputuri A. , Chatterjee S. , Sadha A. K., Chatterjee J. , Ghosh N.,
+Delineation of Hemorrhagic mass from CT volume
+, AHFE 2018, 130-138, 2018
+
+Nag R., Raza H. , Kumar S. , Seal R. , Banerjee A. , Paul R. R., Pal M. , Chatterjee J. , Das R. K.,
+Detection and analysis of abnormal nuclear changes in oral cytological smears by Papanicolaou staining
+, Cytopathology, 112-114, 2018
+
+Anura ., Kazi A. , Pal M. , Paul R. R., Sengupta S. , Chatterjee J.,
+Endorsing cellular competitiveness in aberrant epithelium of oral sub-mucous fibrosis progression: neighborhood analysis of immunohistochemical attributes
+, Histochemistry & Cell Biology, 150, 61-75, 2018
+
+Bag S., Dutta D. , Chaudhary A. , Singh B. C., Pal M. , Ray A. K., Banerjee R. , Paul R. R., Basak A. , Das A. K., Chatterjee J,
+Identification of -enolase as a prognostic and diagnostic precancer biomarker in oral submucous fibrosis
+, J. Clin. Path., 228-238, 2018
+
+Sarkar S., Chaudhary A. , Saha . K., Das A. K., Chatterjee J.,
+Modulation of collagen population under honey assisted wound healing in diabetic rat
+, Wound Medicine, 20, 7-17, 2018
+
+Sarkar A., Sadhu A. , Sengupta S. , Basu Thakur S. , Mukherjee A. , Chatterjee J.,
+Fourier transform infra red spectroscopy based spectral biomarker identification: Applications in classifying lung cancer subtypes
+, 253rd ACS National Meeting in San Francisco, 2017
+
+Sarkar A., Sengupta S. , Mukherjee A. , Chatterjee J.,
+Fourier transform infra-red spectroscopic signatures for lung cells' epithelial mesenchymal transition: A preliminary report
+, Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 809-816, 2017
+
+Chaudhary A., Bag S. , Banerjee P. , Chatterjee J.,
+Honey Extracted Polyphenolics Reduces Experimental Hypoxia in Human Keartinocytes Culture
+, Journal of Agricultural and Food Chemistry, 2017
+
+Bag S., Dutta D. , Chaudhary A. , Sing B. C., Pal M. , Ray A. K., Banerjee R. , Paul R. R., Basak A. , Das A. K., Chatterjee J.,
+Identification of -enolase as a prognostic and diagnostic precancer biomarker in oral sub-mucous fibrosis
+, Journal of Clinical Pathology, 2017
+
+Anura A., Das D. , Pal M. , Pal R. R., Das S. , Chatterjee J.,
+Nanomechanical Signatures of Oral Submucous Fibrosis in Sub-epithelial Connective Tissue
+, Journal of the Mechanical Behavior of Biomedical Materials, 65, 705-715, 2017
+
+Sarkar A., Sadhu A. , Basu Thakur S. , Sengupta S. , Mukherjee A. , Chatterjee J.,
+Multimodal characterization of radiologically detectable lung lesions
+, 38th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), 2016
+
+Das K., Guha Roy A. , Ghosh B. , Chatterjee J. , Sheet D.,
+Simulation of B-mode Optical Coherence Tomography from Histology
+, IEEE Int. Symp. on Biomedical Imaging (ISBI), 2016
+
+Anura A., Das D. , Pal M. , Paul R. R., Das S. , Chatterjee J.,
+Unrevealing nanomechanical signatures of epithelial and connective tissue of oral submucous fibrosis
+, Biophysical Society Conference: Mechanobiology of Disease, 2016
+
+Banerjee S., Chatterjee J.,
+Food Engineering Emerging Issues, Modeling, and Applications
+, Phytochemicals, Functional Food, and Nutraceuticals for Oral Cancer Chemoprevention, 165-188, 2016
+
+Banerjee S., A. , Chakraborty D. , Giri A. , Ghosh R. , Chatterjee J.,
+Application of fuzzy consensus for oral pre-cancer and cancer susceptibility assessment
+, Egyptian Informatics Journal, 17, 251-263, 2016
+
+Karri S., Chakraborty D. , Chatterjee J.,
+Learning layer-specific edges for segmenting retinal layers with large deformations
+, Biomedical Optics Express, 2888-2901, 2016
+
+S Banerjee, M Pal, J Chakrabarty, C Petibois, R Rashmi Paul, A Giri, J Chatterjee,
+Fourier-transform-infrared-spectroscopy based spectral-biomarker selection towards optimum diagnostic differentiation of oral leukoplakia and cancer
+, Analytical and bioanalytical chemistry, 7935-7943, 2015
+
+A., Khare R. , Dhara S. , Banerjee P. , Chatterjee J.,
+Ex vivo bio-compatibility of honey-alginate fibrous matrix for HaCaT and 3T3 with prime molecular expressions
+, J Mater Sci Mater Med, 25, 2659-2667, 2014
+
+Das R. K., Pal M. , Barui A. , Paul R. R., Chakraborty C. , Ray A. K., Chatterjee J,
+ApoTome to Visualize p63 and E-Cadherin in Oral Pre-cancer
+, Biotechnology Journal, 7, 602-607, 2012
+
+Dutta P., Dhara S. , Chatterjee J.,
+Hydrogels and electrospun nanofibrous scaffolds of N- methylene phosphonic chitosan as bioinspired osteoconductive materials for bone grafting
+, Carbohydrate Polymers, 87, 1354-1362, 2011
+
+A Barui, P Banerjee, R Patra, RK Das, S Dhara, PK Dutta, J Chatterjee,
+Swept-source optical coherence tomography of lower limb wound healing with histopathological correlation
+, Journal of Biomedical Optics, 2011
+
+Sheet D., Chatterjee J. , Garud H.,
+Feature Usability Index and Optimal Feature Subset Selection
+, Int. J of Computer Applications, 12, 29-36, 2010
+
+Sheet D., Garud H. , Suveer A. , Mahadevappa M. , Chatterjee J.,
+Brightness Preserving Dynamic Fuzzy Histogram Equalization
+, IEEE Transactions on Consumer Electronics, 2475-2480, 2010
+
+
+
+
+
+
+
+
+
+
+Projects
+
+
+
+Investigating the Role of Microtubule Regulations by Fidgetin in Epithelial-Mesenchymal Transition and Cancer Cell Motility
+
+Developing Functional Skin Construct with Embedded Pericytes: Potential for Vascularization
+
+Revealing Structural and Bio-Molecular Basis of Ayurvedic Biology in Diabetic Wound Healing under Characteristics Madhu (Honey) and Ghruta (Cow Ghee)
+
+Stem Cell Conductive Honey-Biomaterial Blended Regenerative Healing Scaffold (ICG_2017)
+
+Multimodal Evaluation of Umbilical Cord Mesenchymal Stem Cells and Their Trans-differentiation into Epithelial Ceils Under Honey Based Bio-matrix
+
+Ultra Low Cost Honey - Silk Fibroin Therapeutic Patches for Control of Oral Cancer Recurrence
+
+Integrated application of multimodal optical coherence tomography and multispectral imaging for spatio-functional characterization of skin towards in vivo histology (SGIRG)
+
+Integrated application of multimodal optical coherence tomography and multispectral imaging for spatio-functional characterization of skin towards in vivo histology
+
+Noninvasive characterization of healing and nonhealing wounds and development of honey-biomaterial and stem cell based wound therapy
+
+Multimodal and multi-scale imaging for early diagnosis and interventional management of oral pre-cancers and cancer
+
+Structural and molecular characterization of cutaneous cell behaviour under varied physico-chemical ambience towards improving skin tissue engineering practices.
+
+DEVELOPMENT OF MEDICAL IMAGE ANALYSER OF CERVICAL CANCER (CERVISCAN)
+
+CHARACTERIZATION OF INDIAN HONEY & ITS INTEGRATION WITH WOUND DRESSING SYSTEM
+
+An Electrochemical Sensor Based Handheld Potentiostat to Measure Urea/Creatinine Ratio in Blood and Urine
+
+Signals & systems for life science
+
+DEVELOPMENT OF BIO-ACTIVE SCAFFOLD FOR BONE GRAFT THROUGH HARD TISSUE ENGINEERING
+
+DEVELOPMENT OF A MEDICAL EXPERT SYSTEM
+
+
+
+
+
+
+
+
+
+
+Awards
+
+
+
+BIRACSRISTI GYTI Appre. Award
+
+Chairman, Ethical Comm. GNIDSR
+
+
+
+
+
+
+
+
+
+
+Patents
+
+
+
+Tea based hydrogel preparation and application thereof
+
+A Novel Function for Attenuation Coefficient Mapping of Swept Source - Optical Coherence Tomograms (SS-OCT) of Skin and Oral Mucosa
+
+Adaptive weighted-local-difference order statistics filters : Granted
+
+
+
+
+
+
+
+
+
+
+Research Group
+
+
+
+
+
+
+
+
+
+Anurup Mukhopadhyay
+
+Ph.D
+
+Research Scholars
+
+Bio-material fabric for healing applications
+
+
+
+
+
+
+
+
+
+
+Ayan Gope
+
+Ph.D
+
+Research Scholars
+
+Cell Bio-matrix Interaction in Healing
+
+
+
+
+
+
+
+
+
+
+Biswajoy Ghosh
+
+Ph.D
+
+Research Scholars
+
+Correlated Multi-modal Imaging and Analysis of Oral Pre-cancer/ Cancer
+
+
+
+
+
+
+
+
+
+
+Debaleena Nawn
+
+Ph.D
+
+Research Scholars
+
+Multimodal Characterization of Wounds
+
+
+
+
+
+
+
+
+
+
+Dhruba Dhar
+
+Ph.D
+
+Research Scholars
+
+Nanomaterial based molecular imaging and microfluidics
+
+
+
+
+
+
+
+
+
+
+Kausik Das
+
+Ph.D
+
+Research Scholars
+
+Computational imaging and machine learning
+
+
+
+
+
+
+
+
+
+
+Maitreya Maity
+
+Ph.D
+
+Research Scholars
+
+Medical Image Analysis & Pattern Recognition
+
+
+
+
+
+
+
+
+
+
+Mousumi Mandal
+
+Ph.D
+
+Research Scholars
+
+Interface between cancer and regeneration
+
+
+
+
+
+
+
+
+
+
+Neha Sharma
+
+Ph.D
+
+Research Scholars
+
+Multi modal characterisation of tissues and cells in wound healing and cancer as well as under interventions
+
+
+
+
+
+
+
+
+
+
+Niladri Garai
+
+Ph.D
+
+Research Scholars
+
+Computational Multimodal Imaging of Tissues in Health and Disease
+
+
+
+
+
+
+
+
+
+
+R. Siva Kumar Raju
+
+Ph.D
+
+Research Scholars
+
+Cancer Diagnostic
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Research
+
+
+
+Teaching
+
+
+
+Publications
+
+
+
+Projects
+
+
+
+Awards
+
+
+
+Patents
+
+
+
+Research Group
+
+
+
+
+
+
+
+
+=======================
+	footer
+﻿
+
+
+
+
+Footer widget 1
+
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+Connect
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer widget 2
+
+
+
+
+School of Medical Science and Technology, Indian Institute of Technology Kharagpur - 721302, West Bengal
+
++91-3222-282221
+
+Fax No. (03222) 255303, 282221
+
+head@smst.iitkgp.ac.in
+
+
+
+
+
+
+Footer widget 3
+
+
+
+Research
+
+
+Research Highlights
+
+Research Projects
+
+Research Facilities
+
+Journal Publications
+
+Conference Publications
+
+
+
+
+Footer widget 4
+
+
+
+Quick LInks
+
+
+About Us
+
+Future Perfect
+
+Desk of the Head
+
+Why join SMST?
+
+IIT Kharagpur
+
+Contact Us
+
+
+
+
+
+Footer widget 4
+
+
+
+
+
+
+
+copyright text
+
+©2019 All Rights Reserved by
+SMST IIT Kharagpur
+
+copyright links
+
+
+
+<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Research Highlights</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Research Projects</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="#">Research Facilities</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Journal Publications</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action pr-0" href="">Conference Publications</a></li>
+
+
+
+
+
+
+
+=======================
+	footer
+
+
+
+
+Global JS
+
+
+
+
+
+Vendors
+
+
+
+
+
+Template Functions

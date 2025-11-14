@@ -1,0 +1,904 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mathematics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adrijit Goswami
+
+
+
+
+
+Apurba Das
+
+
+
+
+
+Arindam Banerjee
+
+
+
+
+
+Bappaditya Bhowmik
+
+
+
+
+
+Bodhayan Roy
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+
+
+Chandal Nahak
+
+
+
+
+
+Debapriya Biswas
+
+
+
+
+
+Debjani Chakraborty
+
+
+
+
+
+Dipankar Ghosh
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+
+
+Geetanjali Panda
+
+
+
+
+
+Gnaneshwar Nelakanti
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+
+
+Kamalakshya Mahatab
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+
+
+Mithun Bhowmik
+
+
+
+
+
+Mousumi Mandal
+
+
+
+
+
+Naveen Kumar Garg
+
+
+
+
+
+Nitin Gupta
+
+
+
+
+
+P V S N Murthy
+
+
+
+
+
+Pawan Kumar
+
+
+
+
+
+Prateep Chakraborty
+
+
+
+
+
+Pratima Panigrahi
+
+
+
+
+
+Rajni Kant Pandey
+
+
+
+
+
+Ramakrishna Nanduri
+
+
+
+
+
+Ratna Dutta
+
+
+
+
+
+Rupanwita Gayen
+
+
+
+
+
+Somesh Kumar
+
+
+
+
+
+Somnath Bhattacharyya
+
+
+
+
+
+Soumitra Ghara
+
+
+
+
+
+Soumyarup Banerjee
+
+
+
+
+
+Sourav Mukhopadhyay
+
+
+
+
+
+Swanand Ravindra Khare
+
+
+
+
+
+Swarup Kumar Panda
+
+
+
+
+
+T Raja Sekhar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+Assistant Professor Grade-I
+
+Mathematics
+
+
++91-3222-284760
+
+
+bbanerjee@maths.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Goodness-of-fit test for survival data
+
+Change point problem
+
+Surrogate Endpoint Analysis in Clinical Trials
+
+Functional data analysis
+
+Statistical Decision Modeling
+
+Applied Probability and Statistics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Areas of Interest:
+1. Surrogate endpoint analysis in clinical trials
+2. Change point problem
+3. Goodness-of-fit test for survival data
+4. Functional data analysis
+
+
+All Publications
+
+
+A more powerful test  identifying the change in  mean of functional data
+by
+Banerjee B., Mazumder S.  Annals of the Institute of Statistical Mathematics 70 691-715 (2018)
+
+Estimating treatment difference for binary responses in the presence of surrogate end-points
+by
+Banerjee, B. and Biswas, A.  Statistics in Medicine 30 186-196 (2011)
+
+Linear increment in efficiency with the inclusion of surrogate endpoint
+by
+Banerjee, B. and Biswas, A.  Statistics and Probability Letters 96 102-108 (2015)
+
+Kolmogorov-Smirnov test for life test data with hybrid censoring
+by
+Banerjee B., Pradhan B.  Communications in Statistics - Theory and Methods 47 2590-2604 (2018)
+
+Odds ratio for 2*2 tables: Mantel-Haenszel estimator, profile likelihood in presence of surrogate responses.
+by
+Banerjee, B. and Biswas, A.  Journal of Biopharmaceutical Statistics 24 649- 659 (2014)
+
+On the closeness of Mantel-Haenszel estimator and profile likelihood based estimator of common odds ratio from multiple 2* 2 tables
+by
+Banerjee, B. and Biswas, A.  Statistics and Probability Letters 82 1990-1993 (2012)
+
+True end point reduction by surrogate end point.
+by
+Banerjee B., Biswas A.  Communications in Statistics - Simulation and Computation 46 6645-6653 (2017)
+
+Optimal sample proportion for a two-treatment clinical trial in presence of surrogate endpoints
+by
+Banerjee, B., Biswas, A, and Mandal, S.  mODa 10-Advances in Model-Oriented Design and Analysis  27-34 (2013)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arjun Lakra
+
+Area of Research:
+Functional Data Analysis
+
+
+
+
+
+Biswanath Halder
+
+Area of Research:
+Machine Learning
+
+
+
+
+
+Daitari Prusty
+
+Area of Research:
+Topological data analysis
+
+
+
+
+
+Surojit Biswas
+
+Area of Research:
+Statistics on Manifold
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Semi-Parametric Least-Area Linear-Circular Regression Through Möbius Transformation
+by
+Biswas S., Banerjee B. Statistical Analysis and Data Mining 18 - (2025)
+
+A data-adaptive method for outlier detection from functional data
+by
+Lakra A., Banerjee B., Laha A.K. Statistics and Computing 34 - (2024)
+
+Data-driven dimension reduction infunctional principal component analysis identifyingthe change-point in functional data
+by
+Banerjee B., Laha A.  K., Lakra A. Statistical Analysis and Data Mining: The ASA Data Science Journal  1-8 (2020)
+
+Cochran Mantel Haenszel test with bivariate binomial model on surrogate marker analysis
+by
+Banerjee B.,  Biswas A. , Ong S.  H., Mandal S. Communications in Statistics: Case Studies, Data Analysis and Applications  - (2019)
+
+Gearing up of Corporate Social Responsibility with Artificial Intelligence: An Indian Forecast
+by
+Ghosh A., Banerjee B. , Malhotra A. , Malpani R. , Fatima S. ANWESH: International Journal of Management & Information Technology 4(2) 56-59 (2019)
+
+Kolmogorov-Smirnov test for life test data with hybrid censoring
+by
+Banerjee B., Pradhan B. Communications in Statistics - Theory and Methods 47 2590-2604 (2018)
+
+A more powerful test  identifying the change in  mean of functional data
+by
+Banerjee B., Mazumder S. Annals of the Institute of Statistical Mathematics 70 691-715 (2018)
+
+True end point reduction by surrogate end point.
+by
+Banerjee B., Biswas A. Communications in Statistics - Simulation and Computation 46 6645-6653 (2017)
+
+Linear increment in efficiency with the inclusion of surrogate endpoint
+by
+Banerjee, B. and Biswas, A. Statistics and Probability Letters 96 102-108 (2015)
+
+Odds ratio for 2*2 tables: Mantel-Haenszel estimator, profile likelihood in presence of surrogate responses.
+by
+Banerjee, B. and Biswas, A. Journal of Biopharmaceutical Statistics 24 649- 659 (2014)
+
+On the closeness of Mantel-Haenszel estimator and profile likelihood based estimator of common odds ratio from multiple 2* 2 tables
+by
+Banerjee, B. and Biswas, A. Statistics and Probability Letters 82 1990-1993 (2012)
+
+Estimating treatment difference for binary responses in the presence of surrogate end-points
+by
+Banerjee, B. and Biswas, A. Statistics in Medicine 30 186-196 (2011)
+
+
+Optimal sample proportion for a two-treatment clinical trial in presence of surrogate endpoints
+by
+Banerjee, B., Biswas, A, and Mandal, S. mODa 10-Advances in Model-Oriented Design and Analysis  27-34 (2013)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Dimension Selection in Functional PCA Identifying Change Point in Functional Data
+Change-point Analysis in Non-Euclidian Spaces
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

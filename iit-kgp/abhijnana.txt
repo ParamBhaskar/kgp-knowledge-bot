@@ -1,0 +1,98 @@
+html
+
+
+
+
+
+
+
+<a class="navbar-brand" href="#">Abhijnana</a> |
+
+
+
+
+
+<ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link btn btn-warning btn-animated" href="/abhijnana/newsletter.pdf" target="_blank">Download Newsletter (.pdf)</a></li>
+                </ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2025 (Jan)
+
+
+
+
+<video  autoplay loop muted poster="/abhijnana/assets/images/202501.png">
+							<source src="/abhijnana/assets/images/202501.mp4" type="video/mp4">
+							Your browser does not support the video tag.
+						</video>
+
+
+
+
+
+2025 (Apr)
+
+
+
+
+
+
+
+
+2025 (July)
+
+
+
+
+
+
+
+
+
+2024
+
+
+
+
+<video  autoplay loop muted poster="/abhijnana/assets/images/202410.jpg">
+							<source src="/abhijnana/assets/images/202410.mp4" type="video/mp4">
+							Your browser does not support the video tag.
+						</video>
+
+
+<a href="http://www.iitkgp.ac.in/abhijnana/202410" target="_blank"><img src="/abhijnana/assets/images/202410.jpg" class="figure-img img-fluid" alt="Image" ></a>
+					<figcaption class="figure-caption text-center">October 2024</figcaption>
+
+
+
+
+
+Content Development :
+Office of Dean Outreach
+Indian Institute of Technology Kharagpur, Kharagpur - 721302 (W.B)
+Email : newsletter@iitkgp.ac.in; Contact Number : 03222 282112 / 282036
+
+
+
+end of container my-4
+
+
+
+© 2024 Abhijnana, IIT Kharagpur - 721302 (India)
+
+
+end of content-wrapper

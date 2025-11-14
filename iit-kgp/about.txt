@@ -1,0 +1,473 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="http://www.chemistry.iitkgp.ac.in/assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+About the Department
+
+
+
+
+
+
+
+
+
+
+
+
+carousel
+
+
+
+New Chemistry Building
+
+
+
+Old Building
+
+
+
+/carousel
+
+/item
+
+
+
+Brief History
+
+The Department of Chemistry at the Indian Institute of Technology Kharagpur (IIT Kharagpur) is a prestigious and renowned institution for higher education and research in the field of Chemistry. Established in 1951, it was the brainchild of Sir J. C. Ghosh, a pioneering chemist and the first director of the institute. Since then, the department has consistently been at the forefront of academic excellence and cutting-edge research in various sub-disciplines of Chemistry. With a dedicated and accomplished faculty, state-of-the-art facilities, and a strong emphasis on interdisciplinary research, the department has been a driving force in shaping the future of chemical sciences in India.
+The department hosts about 32 faculty members engaged in frontier research embracing both basic and applied areas of chemistry. About 170 young research scholars are currently pursuing their doctoral studies in the department. The department offers Integrated MSc (through IIT JEE) and Joint MSc PhD (through JAM) programs. Equipped with state-of-the art experimental and computational facilities, the department is engaged in several national and international collaborations with different academic and research institutions as well as industries. On the occasion of the International year of Chemistry (2011) the department was recognized as one of the six best Chemistry departments of the nation by the Department of Science and Technology, India.
+
+Academics
+
+The Department of Chemistry offers a comprehensive range of academic programs to cater to the diverse interests and aspirations of students. At the undergraduate level, the department offers a 4-year B.S. degree in Chemistry (admitted through IIT JEE), where students are exposed to core chemical principles and applications. This program equips students with a strong foundation in chemistry, making them well-prepared to address real-world challenges in various industries.
+At the postgraduate level, the department offers an Integrated M.Sc. (admitted through IIT JEE) and Joint M.Sc. Ph.D. (admitted through JAM) programs in Chemistry, which covers various sub-disciplines such as Organic Chemistry, Inorganic Chemistry, Physical Chemistry, Analytical Chemistry, and Materials Chemistry. The curriculum is designed to provide students with advanced knowledge and research skills to pursue further studies or embark on careers in academia, industry, or research institutions. Additionally, the department also offers Doctor of Philosophy (Ph.D.) training for those aspiring to contribute significantly to scientific research and innovation.
+
+Research
+
+The Department of Chemistry at IIT Kharagpur is renowned for its groundbreaking research endeavors. Faculty members, along with their research groups, focus on cutting-edge research in diverse areas such as:
+
+1. Organic Synthesis, Catalysis and Soft Materials
+2. Inorganic Chemistry, Materials and Nanotechnology
+3. Physical and Computational Chemistry
+4. Analytical and Environmental Chemistry
+5. Biological and Medicinal Chemistry
+
+The department fosters an atmosphere of collaboration and encourages interdisciplinary research. Faculty members often collaborate with researchers from other departments within IIT Kharagpur and external institutions, both nationally and internationally, to address global challenges and push the boundaries of knowledge in Chemistry.
+
+Infrastructure
+
+The department is equipped with state-of-the-art laboratories, advanced instrumentation facilities, and computational resources to facilitate high-quality research and experiential learning. Students have access to modern analytical instruments, spectroscopy equipment, X-ray diffraction facilities, and computational tools, enabling them to engage in hands-on experiments and simulations.
+
+Faculty
+
+The Department of Chemistry at IIT Kharagpur boasts a team of highly qualified and accomplished faculty members who are recognized for their research contributions and academic excellence. They are dedicated mentors and guides to the students, fostering a conducive learning environment that nurtures creativity and critical thinking. The faculty members of the department have received many laurels and fellowships, such as, J. C. Bose National Fellowship, CRSI silver and bronze medals, FTWAS, FNA, FASc, FNASc, Ramanujan Fellowship, INSPIRE Faculty award, etc.
+
+Student Life
+
+Life at the Department of Chemistry, IIT Kharagpur, is vibrant and enriching. The students actively participate in various seminars, workshops, and conferences, which provide them with exposure to the latest developments in Chemistry. The department also hosts distinguished speakers from academia and industry, offering students valuable insights into the practical applications of their studies. Furthermore, the department encourages participation in co-curricular and extracurricular activities, promoting an all-round development of students' personalities.
+
+The Department of Chemistry at IIT Kharagpur stands as a symbol of academic excellence and research prowess. With a strong emphasis on interdisciplinary collaboration, cutting-edge research, and a commitment to nurturing future leaders in the field of Chemistry, the department continues to play a pivotal role in shaping the landscape of chemical sciences in India and beyond. Its contributions to academia, industry, and society are testimony to its dedication to excellence and innovation.
+
+
+
+
+
+
+
+/
+
+/
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

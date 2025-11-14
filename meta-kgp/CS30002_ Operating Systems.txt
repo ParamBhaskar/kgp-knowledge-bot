@@ -1,0 +1,112 @@
+CS30002Course name
+Operating SystemsOffered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+
+
+
+
+
+22
+
+
+
+
+
+
+
+
+
+23
+
+
+
+
+
+
+
+
+
+26
+
+
+
+
+
+
+
+
+
+15
+
+
+
+
+
+
+
+
+
+12
+
+
+
+
+
+
+
+
+
+8
+
+
+
+
+
+
+
+
+
+3
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Evolution of Operating Systems, Structural overview, Concept of process and
+Process synchronization, Process Management and Scheduling, Hardware
+requirements: protection, context switching, privileged mode; Threads and their
+Management; Tools and Constructs for Concurrency, Detection and Prevention of
+deadlocks, Dynamic Resource Allocation, Design of IO systems, File Management,
+Memory Management: paging, virtual memory management, Distributed and
+Multiprocessor Systems, Case Studies.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+Mid-Sem
+
+
+
+

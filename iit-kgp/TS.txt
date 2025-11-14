@@ -1,0 +1,804 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Centre For Theoretical Studies
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+The Centre for Theoretical Studies (CTS) at the Indian Institute of Technology, Kharagpur was set up in 1998 in a part of the Old Building of IIT Kharagpur. Its primary goal is to generate and nucleate theoretical research on fundamental aspects of basic and engineering sciences. The role of the CTS in the academic framework of IIT Kgp is to bring together people of similar interests under a commo
+...
+Read More
+
+
+The Centre for Theoretical Studies (CTS) at the Indian Institute of Technology, Kharagpur was set up in 1998 in a part of the Old Building of IIT Kharagpur. Its primary goal is to generate and nucleate theoretical research on fundamental aspects of basic and engineering sciences. The role of the CTS in the academic framework of IIT Kgp is to bring together people of similar interests under a common umbrella. The CTS, apart from acting as a facility for research in theoretical science and engineering, also offers courses, trains graduate students and provides opportunities to post doctoral workers, faculty and researchers from outside IIT Kharagpur. Additionally, the CTS has an active visitors programme of both short and long term visitors and organises seminars, workshops on a regular basis on diverse topics. An important component of the CTS workshops and seminars is to motivate young students (both undergraduates from IIT Kharagpur and graduate students from within and outside IIT Kharagpur) to actively pursue theoretical research in front-line areas of science and engineering. Finally, besides promoting research on specialised topics within a given sub field, the CTS hopes to cultivate inter-disciplinary theoretical research as a major goal largely because of the diversity available in the academic population of or Institute.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/TS?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="https://www.iitkgp.ac.in/assets/images/thumbnail_image.png"/>" alt="faculty">
+
+
+
+
+
+
+Prof.
+
+
+sonjoym@phy.iitkgp.ac.in
+
+
++91-3222-281645									  |
++91-3222-283808
+
+
+
+
+
+Over the last seventeen years the Centre for Theoretical Studies has grown into an academic unit which participates in teaching as well as in the research activities of the Institute. Currently 26 faculty members of the Institute are associated with CTS. In the near future, CTS hopes to provide specialised courses for undergraduates and also work t
+...
+Read More
+
+
+Over the last seventeen years the Centre for Theoretical Studies has grown into an academic unit which participates in teaching as well as in the research activities of the Institute. Currently 26 faculty members of the Institute are associated with CTS. In the near future, CTS hopes to provide specialised courses for undergraduates and also work towards facilitating individual, sponsored and interdisciplinary research in currently important areas in science and engineering.
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Laboratories
+
+
+
+
+
+
+
+
+
+
+Computer Lab
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

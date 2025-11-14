@@ -1,0 +1,928 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Announcements
+
+
+
+Dr. Anand Despande has joined the department as a Distinguished Visiting Professor. He will be attached to the department for the next three years.
+
+
+
+
+
+
+
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+The Department of Computer Science & Engineering was established in 1980. Every year, the Department admits about 90 BTech students, 60 Dual Degree students, and 70 MTech students. Currently there are 42 faculty members, 14 staff members and around 100 PhD students and 40 MS students.The department has a thriving research environment with active research groups in the areas of Algorithms, Artifici
+...
+Read More
+
+
+The Department of Computer Science & Engineering was established in 1980. Every year, the Department admits about 90 BTech students, 60 Dual Degree students, and 70 MTech students. Currently there are 42 faculty members, 14 staff members and around 100 PhD students and 40 MS students.The department has a thriving research environment with active research groups in the areas of Algorithms, Artificial Intelligence, Bioinformatics, Complex and Social Networks, Machine Learning, Data and Web Mining, Natural Language Processing, Formal Methods, Cryptography and Network Security, Software Engineering, and Systems and Networking.We have a vibrant body of research students. Our students have been very successful and have won many accolades in the recent past. Many of them have obtained prestigious external fellowships, various best paper and best thesis awards. The Department is engaged in many significant research projects sponsored by the government and industry engaged in high end research and development activities.Graduates from the department at all levels secure excellent placements. A large number of our Alumni have made their mark in different careers. Many of them occupy top positions in both academia and industry all over the world, and quite a number of them have founded successful enterprises.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/CS?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Niloy Ganguly
+Head of the Department
+
+
+head@cse.iitkgp.ac.in
+
+
++91-3222-282256									  |
++91-3222-278985
+
+
+
+
+
+The Department of Computer Science & Engineering welcomes potential students, faculty, collaborators, sponsors and well-wishers to engage with us. We are dedicated to excellence in research and teaching. We focus on doing basic research and solving important problems in the core and emerging areas of computer science and computer engineering, a
+...
+Read More
+
+
+The Department of Computer Science & Engineering welcomes potential students, faculty, collaborators, sponsors and well-wishers to engage with us. We are dedicated to excellence in research and teaching. We focus on doing basic research and solving important problems in the core and emerging areas of computer science and computer engineering, as well as important problems of the world. We provide our students a challenging and well-rounded training, and prepare them to be able to innovate, solve problems, and take on an important role in the career of their choosing.
+We are looking to grow our Department to have high impact by attracting bright minds at all levels.
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Achievements
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+Niloy Ganguly elected as Fellow of National Academy of Science (NASI)
+Animesh Mukherjee elected as Fellow of National Academy of Engineering
+Debdeep Mukhopadhyay becomes IEEE Fellow
+Sudip Misra becomes ACM Fellow
+
+
+
+
+
+Artificial Intelligence Lab
+Bioinformatics Lab
+Cnerg Lab
+Communication Empowerment Lab
+Crypto Research Lab
+Emb System And System Lab
+Formal Verification Lab
+General Research Lab
+Gm Lab
+Hardware Lab
+Microsoft Lab
+Mobile Research Lab
+Network Lab
+Secure Embedded Architectures Laboratory
+Software Lab
+Systems Lab
+Telemedicine Lab
+Testing - Student Lab1
+Thematic Research Lab
+Visual Information Processing Lab
+
+
+
+
+
+AI for Social Good
+AI, ML, Cognitive Science
+Algorithmic Game Theory
+Algorithms
+Algorithms and Theory
+Anomaly detection
+Artificial Intelligence
+Audio, Music and Multimedia
+Big Data Analytics
+Bioinformatics
+Biomedical instrumentation
+Biometric Cryptosystems
+CAD for VLSI & Embedded Systems
+Cloud Computing
+Combinatorics and Graph Theory
+Complex and Social Networks
+Computational Biology
+Computational geometry
+Computational Intelligence
+Computational Social Choice
+Computer Graphics
+Computer Networks
+Computer Systems
+Computer Vision
+Cryptography
+Cryptography and Security
+Data and Application Security
+Data and Web Mining
+Data Science
+Deep Learning
+Design and analysis of algorithms
+Design Verification
+Digital Content Protection
+Digital Image Forensics
+Formal Methods
+Hardware Security
+Health Informatics
+High performance computing
+Human Computer Interaction
+Image and Video Processing
+Information Retrieval
+Information Security
+Internet of Things (IoT)
+Machine learning
+Medical Informatics
+Mobile affective computing
+Molecular simulation
+Natural Language Pocessing
+Network science, Multilayer networks
+Online learning
+Parameterized Complexity
+Pattern Recognition
+Pervasive and Ubiquitous Computing
+Quantum computing
+Quantum machine learning
+Real-time Cyber-Physical Systems
+Reinforcement Learning
+Responsible AI
+Robotics
+Sensor Networks
+Signal Processing
+Social networks, Data science
+Socio-mobile applications, Social-IoT
+Software Engineering
+Spatial Informatics
+Spatial Webservices
+Spatio-Temporal Data Analysis
+Speech Processing
+System Security
+Systems and Networking
+Theoretical Computer Science
+VLSI and Embedded Systems
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

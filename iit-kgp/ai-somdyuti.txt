@@ -1,0 +1,682 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Artificial Intelligence
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adway Mitra
+
+
+
+
+
+Jiaul Hoque Paik
+
+
+
+
+
+Koustav Rudra
+
+
+
+
+
+Mahesh Mohan M R
+
+
+
+
+
+Plaban Kumar Bhowmick
+
+
+
+
+
+Prabhat Kumar Mishra
+
+
+
+
+
+Somdyuti Paul
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Somdyuti Paul
+
+
+
+Assistant Professor Grade-II
+
+Artificial Intelligence
+
+
+
+
+somdyuti@cai.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Image and Video Processing
+
+Computer Vision
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+No Record Found.
+
+
+All Publications
+
+
+Convex Hull Prediction for Adaptive Video Streaming by Recurrent Learning
+by
+Paul S., Norkin A., Bovik A.C.  IEEE Transactions on Image Processing 33 5114-5128 (2024)
+
+Self-Supervised Learning of Perceptually Optimized Block Motion Estimates for Video Compression
+by
+Paul S., Norkin A. , Bovik A.  C.  IEEE Transactions on Image Processing 32 617-630 (2022)
+
+A Subjective and Objective Study of Space-Time Subsampled Video Quality
+by
+Lee D. Y., Paul S. , Bampis C.  G., Ko H. , Kim J. , Jeong S.  Y., Homan B. , Bovik A.  C.  IEEE Transactions on Image Processing 31 934-948 (2021)
+
+Speeding up VP9 Intra Encoder with Hierarchical Deep Learning Based Partition Prediction
+by
+Paul S., Norkin A. , Bovik A.  C.  IEEE Transactions on Image Processing 29 8134-8148 (2020)
+
+Image Statistic Models Characterize Well Log Image Quality
+by
+Paul S., Bovik A.  C.  IEEE Geoscience and Remote Sensing Letters 16 1130-1134 (2019)
+
+Deterministic Policy Gradient Based Robotic Path Planning with Continuous Action Spaces
+by
+Paul S., Vig L.  International Conference on Computer Vision (ICCV)  - (2017)
+
+Selection of Keyframes for Video Colorization using Steerable Filtering
+by
+Paul S., Bhattacharya S. , Gupta S.  Sadhana 42 1685-1692 (2017)
+
+Spatiotemporal Colorization of Video Using 3D Steerable Pyramids
+by
+Paul S., Bhattacharya S. , Gupta S.  IEEE Transactions on Circuits and Systems for Video Technology 27 1605-1619 (2016)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Novel Video Coding Paradigms with AI Based Video Understanding
+MulticoreWare Inc.
+Saliency Aware Quality Assessment and Compression of Visual Data
+SRIC, IIT KHARAGPUR
+Visual Data Compression Using Quality Guided Generative AI
+Anusandhan National Research Foundation (ANRF)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Lovish Kaushik
+
+Area of Research:
+AI/ML for Visual Data Understanding
+
+
+
+
+
+Manem Chandra Sekhar Lokesh
+
+Area of Research:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Convex Hull Prediction for Adaptive Video Streaming by Recurrent Learning
+by
+Paul S., Norkin A., Bovik A.C. IEEE Transactions on Image Processing 33 5114-5128 (2024)
+
+Self-Supervised Learning of Perceptually Optimized Block Motion Estimates for Video Compression
+by
+Paul S., Norkin A. , Bovik A.  C. IEEE Transactions on Image Processing 32 617-630 (2022)
+
+A Subjective and Objective Study of Space-Time Subsampled Video Quality
+by
+Lee D. Y., Paul S. , Bampis C.  G., Ko H. , Kim J. , Jeong S.  Y., Homan B. , Bovik A.  C. IEEE Transactions on Image Processing 31 934-948 (2021)
+
+On Visual Masking Estimation for Adaptive Quantization Using Steerable Filters
+by
+Paul S., Norkin A. , Bovik A.  C. Signal Processing: Image Communicatio n, 96 116290- (2021)
+
+Speeding up VP9 Intra Encoder with Hierarchical Deep Learning Based Partition Prediction
+by
+Paul S., Norkin A. , Bovik A.  C. IEEE Transactions on Image Processing 29 8134-8148 (2020)
+
+Image Statistic Models Characterize Well Log Image Quality
+by
+Paul S., Bovik A.  C. IEEE Geoscience and Remote Sensing Letters 16 1130-1134 (2019)
+
+Selection of Keyframes for Video Colorization using Steerable Filtering
+by
+Paul S., Bhattacharya S. , Gupta S. Sadhana 42 1685-1692 (2017)
+
+Spatiotemporal Colorization of Video Using 3D Steerable Pyramids
+by
+Paul S., Bhattacharya S. , Gupta S. IEEE Transactions on Circuits and Systems for Video Technology 27 1605-1619 (2016)
+
+Workshop
+
+Deterministic Policy Gradient Based Robotic Path Planning with Continuous Action Spaces
+by
+Paul S., Vig L. International Conference on Computer Vision (ICCV)  - (2017)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+2
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

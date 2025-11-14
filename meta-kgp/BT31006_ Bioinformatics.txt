@@ -1,0 +1,110 @@
+Bioinformatics is an undergraduate course offered by Department of Biotechnology typically in spring semester of third year (6th semester). The course is taken by Dr. Ranjit Prasad Bahadur, the head of computational and structural biology lab of the department.BT31006Course name
+BioinformaticsOffered by
+BiotechnologyCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+
+
+
+
+
+4
+
+
+
+
+
+
+
+
+
+8
+
+
+
+
+
+
+
+
+
+7
+
+
+
+
+
+
+
+
+
+10
+
+
+
+
+
+
+
+
+
+14
+
+
+
+
+
+
+
+
+
+3
+
+
+
+
+
+
+
+
+
+1
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Introduction to Bioinformatics; Data banks: Protein and Nucleic acid; Data Banks for different organisms; Sequence analysis; Analysis Tools for Sequence Data Bank; Pairwise and Multiple sequence alignment; Secondary Structure predictions, Fold recognition; Data analysis.
+
+Concepts taught in class
+Student Opinion
+Requires a beginner level exposure to programming. The first year course should be sufficient for implementing programs and concepts taught in class.
+Requires intermediate exposure to basic biology - protein structures, DNA sequence and analysis.
+Slow to moderate pace.
+How to Crack the Paper
+Solve previous year question paper. The questions are almost similar in nature.
+Practice basics of dynamic programming, how to create an alignment matrix
+PDB file format, interpretation of different columns
+Basic concepts  about protein structure, folds, motifs etc.
+Classroom resources
+Additional Resources
+
+
+

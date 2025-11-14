@@ -1,0 +1,1079 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Agricultural and Food Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abir Chakravorty
+
+
+
+
+
+Adinpunya Mitra
+
+
+
+
+
+Amey Pathak
+
+
+
+
+
+Ankit Shekhar
+
+
+
+
+
+Ashok Mishra
+
+
+
+
+
+Bhabani Sankar Das
+
+
+
+
+
+Bhupendra M Ghodki
+
+
+
+
+
+Brajesh Kumar Panda
+
+
+
+
+
+Chandranath Chatterjee
+
+
+
+
+
+Damodhara Rao Mailapalli
+
+
+
+
+
+Dibyendu Kamilya
+
+
+
+
+
+Dillip Kumar Swain
+
+
+
+
+
+Gayatri Mishra
+
+
+
+
+
+Gourav Dhar Bhowmick
+
+
+
+
+
+Hari Niwas Mishra
+
+
+
+
+
+Hifjur Raheman
+
+
+
+
+
+Jayeeta Mitra
+
+
+
+
+
+Jayraj P
+
+
+
+
+
+Joydeep Banerjee
+
+
+
+
+
+Kanishka Bhunia
+
+
+
+
+
+Madan Kumar Jha
+
+
+
+
+
+Mohan Das
+
+
+
+
+
+Narendra Singh Raghuwanshi
+
+
+
+
+
+Nirupama Mallick
+
+
+
+
+
+P Srinivasa Rao
+
+
+
+
+
+Peeyush Soni
+
+
+
+
+
+Poulomi Ganguli
+
+
+
+
+
+Praveen Kumar Sappati
+
+
+
+
+
+Prem Prakash Srivastav
+
+
+
+
+
+Prithwiraj Dey
+
+
+
+
+
+Priyabrata Pradhan
+
+
+
+
+
+Punyadarshini Punam Tripathy
+
+
+
+
+
+Rajendra Machavaram
+
+
+
+
+
+Rajendra Singh
+
+
+
+
+
+Rintu Banerjee
+
+
+
+
+
+Ronit Mandal
+
+
+
+
+
+Somsubhra Chakraborty
+
+
+
+
+
+Sridhar Sahoo
+
+
+
+
+
+Subhadip Dey
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Abir Chakravorty
+
+
+
+Assistant Professor Grade-II
+
+Agricultural and Food Engineering
+
+
+
+
+abir.28kh@agfe.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Assistant Warden, Azad Hall
+
+
+
+Research Areas
+
+
+
+AI/ML in Food safety, QC, & process
+
+Automation & Robotics in Food Processing
+
+Sustainable Microbial protein production
+
+CFD applications in Food process
+
+Membrane processing of liquid foods
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interests are as follows:-
+(1) Cold sterilization of Guava juice using membrane separation process and automated Guava grading system using Computer vision techniques.
+(2) Application of
+Computational Fluid Dynamics
+simulations in food processing, and insilico human digestion study.
+I have the expertise and previous experience in
+fluid flow, two-phase three-component flow, mass transfer, and CFD simulations
+.  For the comprehensive analysis of the flow in the filled regions of an extruder, 3D computational fluid dynamics methods are used. In ideal cases, 3D models are performed using the exact extruder geometry with experimentally determined material data. Continuity, Navier–Stokes, energy equations are used to calculate the flow and temperature field.
+(3)
+Food Process Machinery development using  Robotics and AI/ML
+.
+(4) Design and analysis of silo in Grain storages.
+Silos are cylindrical structures that are used for storing and preserving grains in bulk. They can be made of different materials, such as steel, concrete, wood, or fabric. Numerous kinds of loads and stresses, including self-weight, grain weight, wind, seismic, thermal, buckling, and pressure loads, must be taken into account when designing and analyzing silos.
+(5) Smart Photovoltaic driven Microbial protein formation.
+A process known as photovoltaic-driven microbial protein formation utilizes solar energy to transform water and carbon dioxide from the atmosphere into microbial biomass, which can then be used as a protein-rich food or feed additive. Smart photovoltaic electricity generation, direct air carbon dioxide capture, electrosynthesis of an electron donor and/or carbon source for microbial growth (such as hydrogen, formate, or methanol), microbial cultivation, and processing of biomass and proteins are some of the steps involved in smart photovoltaic driven microbial protein formation.
+(6)
+Actively coordinated with the IIT Kharagpur Alumni Foundation USA for the renovation of Azad Hall of Residence Mess, Kitchen, Music Room, Gym room, 2024.
+
+
+
+All Publications
+
+
+A comprehensive study on hollow fibre ultrafiltration of Psidium guajava L. juice and its physicochemical properties
+by
+Mahebub S. A., Chakravorty A.  Journal of Food Science and Technology  - (2025)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Shelf life extension of Guava juice using membrane separation process and automated Guava grading system using Computer Vision techniques
+SRIC, IIT KHARAGPUR
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Jyotsana Patel
+
+Area of Research:
+Food processing and preservation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Paper number FMFP 2020-261 titled "Fluid mass exchange improvement because of T-intersection altered with an air-damper was selected for the Special Issue by Physics of Fluids on "Frontiers of Fluid Mechanics" for an extended version
+
+Best poster award by 70th Annual Session of Indian Institute of Chemical Engineers, CHEMCON–2017
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Book Chapter/Section
+
+Robotics and Automation in Food Manufacturing. In Food and Industry 5.0: Transforming the Food System for a Sustainable Future (pp. 107-129). Cham: Springer Nature Switzerland, Accepted, Feb 2025; Book Chapter
+by
+Chakravorty A. Transforming the Food System for a Sustainable Future  107-129 (2025)
+
+Biofilm Applications to Revolutionize Food Technology; Springer; Book Chapter; 2025}
+by
+Roy S., Chakravorty A. Biofilm Applications to Revolutionize Food Technology  - (2025)
+
+Piezoelectric Smart Materials and Commercialization
+by
+Saha R., Mishra R. , Dhara A. , Chakravorty A. , Roy S. Diversity and Applications of New Age Nanoparticles  267-294 (2023)
+
+Book
+
+Robotics application in Food Industry
+by
+Chakravorty A.   - (2025)
+
+Communication Between Virus And Virus-Infected Cells
+by
+Chakravorty A.   - (2020)
+
+Patent
+
+Patent application no. 202431032217 titled as "A ROBOT WITH STURDY 6 DEGREES OF FREEDOM ARMS FOR AUTOMATIC FOOD PREPARATION" for "IIT KGP" || [LP00379]
+by
+Chakravorty A.   - (2025)
+
+Patent Application No 202431051940 Titled as  MILLET NUTRITIOUS HALUA POWDER" in the name of "IIT KGP" [LP00413]
+by
+Chakravorty A.   - (2024)
+
+Provisional Patent Application No. 202531031923 dated 31.03.2025 entitled  Brain-Controlled Food-Service Robot with Reinforcement Learning and Carbon Quantum Dot Sensors for Polyphenol Detection in Tea  in the name of INDIAN INSTITUTE OF TECHNOLOGY KHARAGPUR.
+by
+Chakravorty A.   - (2024)
+
+Augmentation in Liquid-Liquid Extraction With The Aid of Pulsatile Flow With Air-Damper; Patent 529266
+by
+Chakravorty A.   - (2024)
+
+Millet nutritious halua powder
+by
+Chakravorty A.   - (2024)
+
+Augmentation in liquid-liquid extraction with the aid of pulsatile flow with air-damper
+by
+Chakravorty A., Bandopadhyay A.   - (2023)
+
+Journal
+
+Reinforcement Learning-Driven Dumpling Balancing Robot
+by
+R., Rajodia A. , Chakravorty A. others  - (2025)
+
+CFD Analysis of Digestion in Human Stomach
+by
+Deo H., Chakravorty A. others  - (2025)
+
+A comprehensive study on hollow fibre ultrafiltration of Psidium guajava L. juice and its physicochemical properties
+by
+Mahebub S. A., Chakravorty A. Journal of Food Science and Technology  - (2025)
+
+Electroproteins: The process of Generating Single Cell Protein from air and Electricity
+by
+Chakravorty A. Current Science; Under Review  - (2025)
+
+Analysis of Physicochemical Changes in Microemulsion-Coated Oranges Using PCA. Advanced stage of review, 2025
+by
+Singh V. V.,  J.  K., Chakravorty A. Journal of Food Science & Technology [Advanced Stage of review]]  - (2025)
+
+Jyotsana Patel, Madhav Kumar, Rakesh Kumar, Abir Chakravorty, Machine learning and image-based detection of Milk Adulteration: Identifying Boric Acid, Hydrogen Peroxide, and Maltodextrin through Colour Analysis
+by
+Patel J., Kumar M. , Kumar R. , Chakravorty A. Journal of Food Science and technology (Under review)  - (2025)
+
+Tea Quality estimation using Carbon Quantum Dot Sensor from spent tea leaves
+by
+Thombre K., Chakravorty A. Under Review  - (2025)
+
+Milk adulteration detection using AI/ML
+by
+M. K.,  R.  K., Chakravorty A. Others  - (2025)
+
+Review paper on Mahua and various Essential Oil Extraction Technology
+by
+Chakravorty A. Communicated to Journal  - (2024)
+
+Investigating Non-Newtonian Fluid Behavior in Hydrocyclones Via Computational Fluid Dynamics
+by
+Shekhar R., Chakravorty A. International Journal of Innovative Science and Research Technology  - (2024)
+
+Investigating Non-Newtonian Fluid Behavior In Hydrocyclones Via Computational Fluid Dynamics
+by
+R. S., Chakravorty A. International Journal of Innovative Science and Research Technology IJISRT24APR2380 - (2024)
+
+Using machine learning to identify diseases and perform sorting in apple fruit
+by
+Patidar A., Chakravorty A. Communicated to Journal  - (2024)
+
+Using Machine Learning to Identify Diseases and Perform Sorting in Apple Fruit
+by
+Patidar A., Chakravorty A. International Journal of Innovative Science and Research Technology  - (2024)
+
+Catalytic activity of Molybdenum oxides
+by
+Chakravorty A. Vietnam Journal of Science and Technology [communicated]  - (2024)
+
+A review of-Photocatalysis, basic principles, processes, and materials
+by
+Chakravorty A. Sustainable Chemistry for Environment  - (2024)
+
+A Review of-Photocatalysis, basic principles, processes, and materials.
+by
+Chakravorty A., Roy S. Sustainable Chemistry for the Environment  - (2024)
+
+A review on Catalytic activity of Molybdenum oxides
+by
+Chakravorty A., Roy S. Vietnam Journal of Science and technology  - (2024)
+
+Advancements in oil extraction technologies: a review of various approaches for Mahua oil extraction
+by
+Chakravorty A., Roy S. Current Science (00113891) 127 - (2024)
+
+Millet-based Nutritious Powder for the Geriatric Population
+by
+Chakravorty A., Patel J. , Patidar A. , Shaikh A. , Shekhar R. International Journal of Innovative Science and Research Technology  - (2024)
+
+Millet Based Nutritious Powder for the Geriatric Population
+by
+Chakravorty A., Patel J. , Patidar A. , Shaikh A. , Shekhar R. International Journal of Innovative Science and Research Technology  - (2024)
+
+Desalination operation under the influence of pulsatile flow and air damper
+by
+Chakravorty A. Proceedings of CUChE Alumni Symposium 2021 on Diverse Applications of Chemical Engineering  29-36 (2021)
+
+Optimization of semi-pulsatile liquid liquid extraction operations in millichannels
+by
+Chakravorty A. The Canadian Journal of Chemical Engineering  2035-2051 (2020)
+
+Behaviour of liquid-liquid two-phase flow pattern and mass transfer with combined incorporation of fully pulsatile flow and variable volume of air suspension
+by
+Chakravorty A. Heat and Mass Transfer, Springer  2619-2633 (2020)
+
+Frequencies 171.160 Hz, 174.989 Hz, and 1185.131 Hz useful in combating COVID-19 (Novel Coronavirus)
+by
+Chakravorty A. OSF preprints and Frenxiv [DOI: 10.31219/osf.io/pagmf]  - (2020)
+
+Liquid-liquid mass transfer enhancement due to T-junction modified with an air-damper
+by
+Chakravorty A. ACS Industrial & Engineering Chemistry Research  18810-18821 (2019)
+
+Process intensification by pulsation and vibration in miscible and immiscible two component systems
+by
+Chakravorty A. Chemical Engineering & Processing: Process Intensification  90-105 (2018)
+
+Conferences
+
+Participated in Krishi Mela, demonstrated food service, cooking robot and millet nutritious powder
+by
+Chakravorty A. Krishi Mela 2024, and 2023  - (2025)
+
+Sustainable Protein Production through Electrophoresis: A Bioreactor Based Approach
+by
+Chakravorty A. Biospectrum 2024, University of Engineering and Management, International Conference on Biotechnology and Biological Sciences, University of Engineering & Management  - (2025)
+
+Robotic Fingertip Chemical Sensors: Moving Toward Autonomous Taste Identification in Food Items
+by
+Chakravorty A. 58th ISAE Annual Convention on "Engineering Innovations for Nextgen Digital Agriculture" and International Symposium on "Agricultural Engineering Education for Aspiring Youth in Transforming Agriculture" jointly organized by the Indian society of Agricultural Engineers, New Delhi and Vasantrao Naik Marathwada Krishi Vidyapeeth, Parbhani, Maharashtra  - (2024)
+
+A CFD investigation at various gravity conditions, Technical Conference zvAtra 2k24 themed "Foods for a Better Life and a Better Future" held on 19th October, 2024
+by
+Chakravorty A. Technical Conference zvAtra 2k24 themed "Foods for a Better Life and a Better Future" held on 19th October, 2024 organized by the Department of Food Technology at Rajalakshmi Engineering College, Chennai.  - (2024)
+
+Krishi Conference
+by
+Chakravorty A. Krishi Conference took the responsibility of transportation of peoples  - (2023)
+
+Protein extraction and purification in a mesoscale column operating with semi pulsatile flow and air damper
+by
+Chakravorty A. The 4th International Conference on Applied Biochemistry and Biotechnology, China (online), Aug 2021  - (2021)
+
+Protein extraction and purification in a mesoscale column operating with semi pulsatile flow and air damper
+by
+Chakravorty A. The 4th International Conference on Applied Biochemistry and Biotechnology, China (online)  - (2021)
+
+Fluid mass exchange improvement because of T-intersection altered with an air-damper, [Paper selected for Physics of fluid publication]
+by
+Chakravorty A. 8th International & 47th National Conference on Fluid Mechanics and Fluid power (FMFP-2020), (online IIT Guwahati) Dec 2020.  - (2020)
+
+Best poster award -Enhancing mass transfer by flow pulsations in milliscale system
+by
+Chakravorty A. 70th Annual Session of Indian Institute of Chemical Engineers (CHEMCON 2017)  - (2017)
+
+Flow pulsation Induced Process Intensification in Liquid-liquid Milli Contactor
+by
+Chakravorty A.   - (2017)
+
+Flow pulsation Induced Process Intensification in Liquid-liquid Milli Contactor
+by
+Chakravorty A. Catalysis and Chemical Engineering, Feb 2017.  - (2017)
+
+Investigating the effects of flow pulsation on liquid- liquid two phase flow through Millimetre size conduits
+by
+Chakravorty A. 6th International & 43rd National Conference on Fluid Mechanics and Fluid power, (held at MNNIT Allahabad), Dec 2016.  - (2016)
+
+Workshop
+
+Participated in the capacity building and training program: Insights and practices for reducing plastic pollution and POPs in India
+by
+Chakravorty A. India-Norway cooperation project on capacity building for reducing plastic and chemical pollution in India (INOPOL), supported by the Norwegian Embassy in New Delhi, 30-September-2024, and 01-October-2024  - (2024)
+
+Training of Sabhapatis
+by
+Chakravorty A. Training of Sabhapatis  - (2024)
+
+Training of more than 350 Sabhapatis of Panchayati Raj at BRAIPRD Kalyani, West Bengal
+by
+Chakravorty A. Workshop  - (2023)
+
+Innovation: Project
+
+Prakriti Annual fest of Agricultural Engineering Society Various Organisations/Users
+by
+Chakravorty A.   - (2023)
+
+Shelf life extension of Guava juice using membrane separation process and automated Guava grading system using Computer Vision techniques
+by
+Chakravorty A.   - (2023)
+
+Symposium
+
+Invitation to judge - Regional Children Science Congress 4-5 Nov 2022, Kendriya Vidyalaya, IIT Kgp
+by
+Chakravorty A. Invitation to judge - Regional Children Science Congress 4-5 Nov 2022, Kendriya Vidyalaya, IIT Kgp  - (2023)
+
+Delivered talk on System of Millet Intensification process, to the farmers of Jhargram
+by
+Chakravorty A. Assisting a West Bengal based farmer organization "Gram Trust" in Technology transfer and cost analysis for employment generation of rural farmers.  - (2023)
+
+Desalination operation under the influence of pulsatile flow and air damper.
+by
+Chakravorty A.   - (2021)
+
+Educational Package
+
+Grain Storage Principles and Structures [AG60129]
+by
+Chakravorty A.   - (2022)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Hydration Kinetics and Physicochemical Characterization of
+Paddy under Varying pH and Temperature: Implications for Milling Yield
+and Grain Breakage
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+9
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

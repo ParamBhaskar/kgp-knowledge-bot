@@ -1,0 +1,35 @@
+CS60062Course name
+MULTIMEDIA SYSTEMSOffered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+{{{semester}}}
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+An overview of multimedia systems and media streams; Source representation and
+compression techniques text, speech and audio, still image and video; Graphics
+and animation; Multi-modal communication; Multimedia communication, video
+conferencing, video-on-demand broadcasting issues, traffic shaping and
+networking support; Transcoding; Multimedia OS and middleware; Synchronization
+and QoS; Multimedia servers, databases and content management; Multimedia
+information system and applications.References1.Ralf Steinmetz and Klara
+Nahrstedt, Multimedia Systems, Springer.2.J. D. Gibson, Multimedia
+Communications: Directions and Innovations, Springer.3.K. Sayood, Introduction
+to Data Compression, Morgan-Kaufmann.4.A. Puri and T. Chen, Multimedia Systems,
+Standards, and Networks, Marcel Dekker.5.Iain E.G. Richardson, H.264 and MPEG-4
+Video Compression, John Wiley.6.Borivoje Furht, Handbook of Multimedia
+Computing, CRC Press.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

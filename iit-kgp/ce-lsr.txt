@@ -1,0 +1,1300 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Civil Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Ghosh Dastider
+
+
+
+
+
+Amit Shaw
+
+
+
+
+
+Anirban Dhar
+
+
+
+
+
+Arghya Deb
+
+
+
+
+
+Aritra Chatterjee
+
+
+
+
+
+Ashok Kumar Gupta
+
+
+
+
+
+Bhargab Maitra
+
+
+
+
+
+Biswanath Banerjee
+
+
+
+
+
+Brajesh Kumar Dubey
+
+
+
+
+
+Damodar Maity
+
+
+
+
+
+Debarghya Chakraborty
+
+
+
+
+
+Debasis Roy
+
+
+
+
+
+Dhrubajyoti Sen
+
+
+
+
+
+Dilip Kumar Baidya
+
+
+
+
+
+Kousik Deb
+
+
+
+
+
+Kranthi Kumar Kuna
+
+
+
+
+
+Kusam Sudhakar Reddy
+
+
+
+
+
+Lingadahally S Ramachandra
+
+
+
+
+
+M Amaranatha Reddy
+
+
+
+
+
+Madhumita Paul
+
+
+
+
+
+Makarand Madhao Ghangrekar
+
+
+
+
+
+Manish Pandey
+
+
+
+
+
+Mohammad Saud Afzal
+
+
+
+
+
+Nirjhar Dhang
+
+
+
+
+
+Paramita Bhattacharya
+
+
+
+
+
+Prashanth Reddy Hanmaiahgari
+
+
+
+
+
+Puneet Kumar Patra
+
+
+
+
+
+Rajib Maity
+
+
+
+
+
+Shaikh Jahangir Hossain
+
+
+
+
+
+Shubha Verma
+
+
+
+
+
+Sudha Goel
+
+
+
+
+
+Sudhir Kumar Barai
+
+
+
+
+
+Sujit Kumar Dash
+
+
+
+
+
+Sushanta Chakraborty
+
+
+
+
+
+Troyee Tanu Dutta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Lingadahally S Ramachandra
+
+
+
+Emeritus Professor
+
+Civil Engineering
+
+
++91-3222-283444
+
+
+lsr@civil.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+My group studies various aspects of static and dynamic instability of isotropic, composite and sandwich plates and shells under mechanical and thermal loadings. For this purpose we use various numerical techniques for solving related boundary value problems. It is well known that imperfections which are inherent in the manufacturing process of shells affect its stability and reduce the load carrying capacity drastically. We measure imperfections and study its effect on static and dynamic instability of cylindrical shells. Damage which is inherent in composite structures affect its response characteristcs. We are trying to model damage evolution in structures under static and dynamic loads. The group is also involved in modelling failure of brittle matrials under high velocity impact. The fatigue damage of concrete pavements are also being studied.
+
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Kanishka Bhattacharya
+
+Area of Research:
+Impact Mechanics
+
+
+
+
+
+Subhankar Pal
+
+Area of Research:
+Impact Mechanics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+A  remedy to mitigate tensile instability in SPH for simulating large deformation and failure of geomaterials
+by
+Jana T. K., Pal S. , Shaw A. , Ramachandra L.  S. Advances in Engineering Software 201 - (2025)
+
+An adaptive approach to remove tensile instability in SPH for weakly compressible fluids, Computers and Fluids
+by
+Bhattacharya K., Jana T. , Shaw A. , Ramachandra L.  S., Mehra V. Computers and Fluids 269 - (2024)
+
+A particle-based computational framework for damage assessment in a concrete dam-reservoir system under seismic loading
+by
+Jana T., Shaw A. , Ramachandra L.  S. Engineering Analysis and Boundary Element Methods 163 531-548 (2024)
+
+Fracture in concrete gravity dams under dynamic loading conditions
+by
+Lahiri S. K., Shaw A. , Ramachandra L.  S., Maity D. Engineering Analysis and Boundary Elements  591-605 (2022)
+
+Dynamic Instability Characteristic of damped laminated composite conical shell panel under periodic axial compression
+by
+Kumar R., Ramachandra L.  S., Banerjee B. Mechanics of advanced materials and structures 28 441-456 (2021)
+
+A stable SPH with adaptive B-spline kernel
+by
+Lahiri S.K., Bhattacharya K., Shaw A., Ramachandra L.S. Journal of Computational Physics 422 - (2020)
+
+Nonlinear dynamic pulse buckling of imperfect laminated composite plate with delamination
+by
+Mondal S., Ramachandra L.S. International Journal of Solids and Structures 198 170-182 (2020)
+
+Effect of Joint and Pavement Related Parameters on Load Transfer Characteristics of Aggregate Interlocked Jointed Concrete Pavement
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. Transportation in Developing Economies 5 1-8 (2019)
+
+On performance of different material models in predicting response of ceramics under high velocity impact
+by
+Lahiri S. K., Shaw A. , Ramachandra L.  S. International Journal Of Solids and structures 176-177 96-107 (2019)
+
+Computation of Worst Geometric Imperfection Profiles of Composite Cylindrical Shell Panels by Minimizing the Non-linear Buckling load
+by
+Dey T., Ramachandra L.  S. Applied Mathematical Modelling 74 483-495 (2019)
+
+Dynamic instability of damped Composite plates with embedded delaminations
+by
+Mondal S., Ramachandra L.  S. Journal of Sound and Vibration 455 221-240 (2019)
+
+Stability and failure analyses of delaminated composite plates subjected to localized heating
+by
+Mondal S., Ramachandra L.  S. Composite Structures 209 258-267 (2019)
+
+Numerical Analysis of Short Paneled Concrete Pavement
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S., Pandey B.  B. Indian Highways 46 11-19 (2018)
+
+Stress Intensity Factor based Damage Prediction Model for Plain Concrete under Cyclic Loading
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. Journal of Materials in Civil Engineering, ASCE 30 1-12 (2018)
+
+Semi-analytical approach for thermal buckling and postbuckling response of rectangular composite plates subjected to localized thermal heating
+by
+Kumar R., Ramachandra L.  S., Banerjee B. Acta Mechanica 228 1-25 (2017)
+
+Non-linear Vibration Analysis of laminated Composite Circular Cylindrical Shells
+by
+Dey T., Ramachandra L.  S. Composite Structures 163 89-100 (2017)
+
+A Computational Framework for Modelling Impact Induced Damage in ceramic and ceramic-metal Composite Structures
+by
+Chakraborty S., Islam M.  I., Shaw A. , Ramachandra L.  S., Reid S.  R. Composite Structures 164 263-276 (2017)
+
+Nonlinear Stability and dynamics of composite skew plates under nonuniform loadings using differential quadrature method
+by
+Kumar R., Banerjee B. , Ramachandra L.  S. Mechanics Research Communications 73 76-90 (2016)
+
+Nonlinear Stability Characteristics of Composite Cylindrical Panel Subjected to Non-uniform In-plane Mechanical and Localized Thermal Loadings
+by
+Kumar R., Ramachandra L.  S., Banerjee B. Proceedings of the Indian National Science Academy 82 271-288 (2016)
+
+Linear and Non-linear Parametric Instability Behaviour of Cylindrical Sandwich Panels Subjected to Various Mechanical Edge Loadings
+by
+Dey T., Ramachandra L.  S. Journal of Advanced Materials and Structures 23 8-21 (2016)
+
+Dynamic Instability of Damped Composite Skew Plates under Non-uniform In-plane Periodic Loading
+by
+Kumar R., Ramachandra L.  S., Banerjee B. International Journal of Mechanical Sciences 103 74-88 (2015)
+
+Dynamic Stability of Simply Supported Composite Cylindrical Shells under Partial Axial Loading
+by
+Dey T., Ramachandra L.  S. Journal of Sound and Vibration 353 272-291 (2015)
+
+A comprehensive Three-Dimensional Finite Element Model for the Analysis of Jointed Concrete Pavement
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. Journal of Indian Roads Congress 75 73-81 (2015)
+
+Estimation of Joint and Interface Parameters for the Finite Element Analysis of Jointed Concrete Pavement using Structural Evaluation Results
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. International Journal on Pavement Engineering and Asphalt technology 16 21-38 (2015)
+
+Post-buckled Vibration Characteristic of Composite Cylindrical Shell Panels under Parabolic In-plane edge Compression
+by
+Panda S. K., Kumar R. , Ramachandra L.  S. International Journal of Applied Mechanics 7 - (2015)
+
+Static and Dynamic Instability analysis of composite cylindrical shell panels subjected to partial edge loading
+by
+Dey T., Ramachandra L.  S. Journal of Non-Linear Mechanics 64 46-56 (2014)
+
+Non-linear stability analysis of laminated composite simply supported circular cylindrical shells subjected to partial axial loading
+by
+Dey T., Ramachandra L.  S. ASCE, Journal of Engineering Mechanics 140 - (2014)
+
+Numerical Investigation of fatigue characteristics of concrete pavement
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. International Journal of Fracture 189 181-193 (2014)
+
+Buckling and Postbuckling response of Sandwich Panels under Non-uniform Mechanical edge Loading.
+by
+Dey T., Ramachandra L.  S. Composites Part B: Engineering 60 537-545 (2014)
+
+Dynamic Instability of Composite Plates Subjected to Non-uniform In-plane Loads
+by
+Ramachandra L. S., Panda S.  K. Journal of Sound and Vibration 331 53-65 (2012)
+
+Parametric Instability of Laminated Composite Cylindrical Panels Subjected to Periodic Non-uniform in-plane Loads
+by
+Panda S. K., Ramachandra L.  S. International Journal of Applied Mechanics 3 845-865 (2011)
+
+Buckling and postbuckling behaviour of cross-ply composite plate subjected to non-uniform in-plane loads
+by
+Panda S. K., Ramachandra L.  S. ASCE, Journal of Engineering Mechanics 137 589-597 (2011)
+
+Postbuckling Analysis of Cross-ply Laminated Cylindrical Shell Panels under Parabolic edge Loading
+by
+Panda S. K., Ramachandra L.  S. Thin Walled Structures 48 660-667 (2010)
+
+Buckling of Rectangular Plates with various Boundary Conditions Loaded by non-uniform in-plane Loads
+by
+Panda S. K., Ramachandra L.  S. International Journal of Mechanical Sciences 52 819-828 (2010)
+
+Load Transfer Characteristics of Aggregate Interlocking in Concrete Pavements
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. Journal of Transportation Engineering 136 190-195 (2010)
+
+Experimental Evaluation of Interface Friction and Study of its Influence on Concrete Pavement Response
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. ASCE, Journal of Transportation Engineering 135 563-571 (2009)
+
+Influence of notch on the elastic-plastic response of clamped beams subjected to low velocity impact
+by
+Harsoor R., Ramachandra L.  S. Int. Journal of Impact Engineering 36 1058-1069 (2009)
+
+Load Transfer Characteristics of Dowel Bar System in Jointed Concrete Pavement
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. ASCE, Journal of Transportation Engineering 135 813-821 (2009)
+
+Stability and Vibration Behavior of Composite Cylindrical Shell Panels under Axial Compression and Secondary Loads
+by
+Jammigumpula G., Ramachandra L.  S. ASME, Journal of Applied Mechanics 75 041001-1 to 041007-11 (2008)
+
+Nonlinear Static Response and Free Vibration Analysis of Doubly Curved Cross-ply Panels
+by
+Jammigumpula G., Ramachandra L.  S. Journal of Aerospace Engineering 20 45-52 (2007)
+
+Thermo-Mechanical Postbuckling Analysis of Cross-Ply Laminated Cylindrical Shell Panels
+by
+J G., Ramachandra L.  S. Journal of Engineering Mechanics 132 133-140 (2006)
+
+Vibration behavior of thermally stressed composite skew plate
+by
+Singha M. K., Ramachandra L.  S., Bandyopadhyay J.  N. Journal of Sound and Vibration 296 1093-1102 (2006)
+
+Nonlinear Response of Laminated Cylindrical Shell Panels Subjected to Thermo-Mechanical Loads
+by
+Singha M. K., Ramachandra L.  S., Bandyopadhyay J.  N. Journal of Engineering Mechanics 132 1088-1095 (2006)
+
+A Multi-Step Linearization Technique for a Class of Boundary Value Problems in Nonlinear-linear Mechanics
+by
+Rajesh K., Ramachandra L.  S., Roy D. Computational Mechanics 39 73-81 (2006)
+
+An elastic-plastic free-free beam under asymmetrical normal and oblique impact
+by
+Ahmed T. U., Ramachandra L.  S., Bhattacharyya S.  K. International Journal of Crashworthiness 11 505-510 (2006)
+
+Thermal postbuckled vibrations of symmetrical of symmetrically laminated composite plates with imperfections
+by
+Girish J., Ramachandra L.  S. Journal of Sound and Vibration 282 1137-1153 (2005)
+
+Thermal Postbuckling and Vibration Analysis of Antisymmetric Angle-ply Composite Plates
+by
+Girish J., Ramachandra L.  S. Journal of Thermal Stresses 28 1145-1159 (2005)
+
+Thermomechanical postbuckling analysis of symmetric and antisymmetric composite plates with imperfections
+by
+Girish J., Ramachandra L.  S. Composite Structures 67 453-460 (2005)
+
+Techniques based on Genetic Algorithms for large deflection analysis of beams
+by
+Rajesh K., Ramachandra L.  S., Roy D. Sadhana 29 589-604 (2004)
+
+Impact Response of Elastic-Plastic Beams
+by
+Ahmed T. U., Ramachandra L.  S., Bhattacharyya S.  K. Jornal of Advances in Vibration in Engineering 3 78-96 (2004)
+
+Thermomechanical postbuckling response of first-ply failure analysis of doubly curved shell panels
+by
+Singha M. K., Ramachandra L.  S., Bandyopadhyay J.  N. AIAA Journal 41 2486-2491 (2003)
+
+The Locally Transversal Linearization (LTL) Method Revisited: A simple Error Analysis
+by
+Ramachandra L. S., Roy D. Journal of Sound and Vibration 256 579-589 (2002)
+
+A generalized Local Linearization Principle for Non-linear Dynamical Systems
+by
+Roy D., Ramachandra L.  S. Journal of Sound and Vibration 241 653-679 (2001)
+
+A New Method for Non-linear Two-point Boundary Value Problems in Solid Mechanics
+by
+Ramachandra L. S., Roy D. Journal of Applied Mechanics 68 776-786 (2001)
+
+A Novel Technique in the Solution of Axisymmetric Large Deflection Analysis of Circular Plates
+by
+Ramachandra L. S., Roy D. Journal Applied Mechanics 68 814-816 (2001)
+
+A Semi-analytical Locally Transversal Linearization Method for Non-linear Dynamical Systems
+by
+Roy D., Ramachandra L.  S. International Journal of Numerical Methods in Engineering 51 203-224 (2001)
+
+Elasto-Plastic Response of a Free-Free Beam subjected to Pulse load at any Cross-section
+by
+Ahmed T. U., Ramachandra L.  S., Bhattacharyya S.  K. International Journal of Crashworthiness 6 83-94 (2001)
+
+Elasto_Plastic Response of Free-Free Beams subjected to impact loads
+by
+Ahmed T. U., Ramachandra L.  S., Bhattacharyya S.  K. International Journal of Impact Engineering 25 661-681 (2001)
+
+Stability and Strength of Composite Skew Plates under Thermo-mechanical Loadings
+by
+Singha M. K., Ramachandra L.  S., Bnadyopadhyay J.  N. AIAA Journal 39 1618-1623 (2001)
+
+Thermal post-buckling of composite plates with temperature dependent properties
+by
+Singha M. K., Ramachandra L.  S., Bandyopadhyay J.  N. Journal of Composite Structures 54 453-458 (2001)
+
+Optimum Dsign of Laminated Composite Plates for Maximum Thermal Buckling Loads
+by
+Singha M. K., Ramachandra L.  S., Bandyopadhyay J.  N. Journal of Composite Materials 34 1982-1997 (2000)
+
+Optimization of Internally Pressurized Torispheres Subject to Shakedown via GAs
+by
+Blachut J., Ramachandra L.  S. Engineering Optimization 29 113-129 (1997)
+
+Transient Response of Sandwich Plates in Contact with Water.
+by
+Ramachandra L. S., Meyer Piening H.  R. Computers and Structures 60 677-681 (1996)
+
+Axisymmetric Nonlinear Dynamic Response of Bimodulus Annular Plates
+by
+Srinivasan R. S., Ramachandra L.  S. Journal of Vibration and Acoustics 112 202-205 (1990)
+
+Axisymmetric Parametric Stability of Composite Annular Plates
+by
+Srinivasan R. S., Muralidharan P. , Ramachandra L.  S. Journal of Sound and Vibration 140 175-180 (1990)
+
+Axisymmetric Buckling and Post-buckling of Bimodulus Annular Plates
+by
+Srinivasan R. S., Ramachandra L.  S. Engineering Structures 11 195-198 (1989)
+
+Large Deflection Analysis of Bimodulus Annular and Circular Plates using Finite Elemnets
+by
+Srinivasan R. S., Ramachandra L.  S. Computers and Structures 31 681-691 (1989)
+
+Bending of Bimodulus Annular Plates
+by
+Srinivasan R. S., Ramachandra L.  S. Computers and Structures 27 305-310 (1987)
+
+Conferences
+
+Simulation of a non-Newtonian drop impact on a rigid surface
+by
+Jana T., Shaw A. , Ramachandra L.  S. ASAGE 2025  - (2025)
+
+A particle-based computational approach for simulating dam break problem
+by
+Jana T., Shaw A. , Ramachandra L.  S. . International Conference, on Complex Analysis and Fluid Computational Dynamics  - (2024)
+
+Material and Size Effect on Fatigue Damage of Concrete for Pavement Application
+by
+Maitra S.R., Reddy K.S., Ramachandra L.S. Transportation Research Procedia 48 3717-3724 (2020)
+
+Material and Size Effect on Fatigue Damage of Concrete for Pavement Application
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. World Conference on Transport Research - WCTR 2019  - (2019)
+
+Stability and Failure analyses of layered compoite cylindrical shell panel subjected to localized thermal loading
+by
+Ramachandra L. S., Mondal S. International Conference on Nonlinear Solid Mechanics  260-260 (2019)
+
+Stability and Failure analyses of layered composite cylindrical shell panel subjected to localized thermal loadings
+by
+Mondal S., Ramachandra L.  S. International Conference on Nonlinear Solid Mechanics  - (2019)
+
+Stability and failure analysis of layered composite cylindrical shell panel subjected to localized thermal loading
+by
+Mondal S., Ramachandra L.  S. International Conference on Nonlinear Solid Mechanics  - (2019)
+
+Nonlinear dynamic pulse buckling of imperfect laminated composite plate
+by
+Mondal S., Ramachandra L.  S. Engineering Mechanics Conference  - (2018)
+
+Effect of Joint and Pavement Parameters on Load Transfer Characteristics of Granular Interlocked Jointed Concrete Pavement
+by
+Maitra S. R., Reddy K.  S., Ramachandra L.  S. 4th Conference of Transportation Research Group of India, CTRG 2017  - (2017)
+
+Layerswise solution for Nonlinear Static and Dynamic Stability of Laminated Composite Plates using B-spline Finite element method
+by
+Mondal S., Ramachandra L.  S. 6th International Congress on Computational Mechanics and Simulation  - (2016)
+
+Post-buckled vibration characteristics of composite skew plates under concentrated in-plane loadings
+by
+Kumar R., Ramachandra L.  S., Banerjee B. International Conference on Vibration Problem  89-89 (2015)
+
+Non-linear Stability analysis of Sandwich panels subjected to in-plane loadings
+by
+Dey T., Ramachandra L.  S. International Conference on Computational and Experimental Engineering and Sciences  - (2014)
+
+Dynamic instability of cylindrical shells and shell panels subjected to dynamic partial loading
+by
+Ramachandra L. S. International Conference on Structural Engineering and Mechanics  - (2013)
+
+Estimation of Critical Stresses in Jointed Concrete pavement
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. 2nd Conference of Transportation Research Group of India  208-217 (2013)
+
+Static stability analysis of cylindrical shells
+by
+Ramachandra L. S., Dey T. National Conference on Recent Advances in Mechanics and Materials  - (2012)
+
+Nonlinear static and dynamic stability of cylindrical shells
+by
+Ramachandra L. S., Dey T. Third Asian Conference on Mechanics of Functional Materials and Structures  - (2012)
+
+Static and Dynamic Stability of Plates and Shells
+by
+Ramachandra L. S. Recent Advances in Civil Engineering  - (2011)
+
+Dynamic Instability of Stiffened Composite Complete Cylindrical Shells
+by
+Dey T., Ramachandra L.  S. 5th International Conference on Theoretical Applied Computational and Experimental Mechanics  - (2010)
+
+Nonlinear Structural Stability of Plates and Shells
+by
+Ramachandra L. S. National Conference on Recent Advances in Fluid and Solid Mechanics  - (2010)
+
+Experimantal Investigation of Notched Mild Steel Beams Subjected to Low Velocity Impact
+by
+Harsoor R., Ramachandra L.  S. 8th International Conference and Vibration Problems  - (2007)
+
+Interface behaviour in Concrete Pavement
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. 2nd International Conference on Mechanics and Simulation  - (2006)
+
+Modelling Load Transfer in Dowel-jointed Concrete Pavement
+by
+Maitra S., Reddy K.  S., Ramachandra L.  S. International Conference on Civil Engineering in the New Millenium: Opportunities and Challenges  - (2006)
+
+Vibration Behaviour of Geometrically Imperfect Panels Subjected to Thermal and Mechanical Loads
+by
+J G., Ramachandra L.  S. SEC 2005  - (2005)
+
+Thermo-mechanical Stability and Vibration Analysis of Composite Shells
+by
+J G., Ramachandra L.  S. 21st International Congress of Theoretical and Applied Mechanics (ICTAM04)  - (2004)
+
+Influence of Membrane Force on the Elasto-plastic Impact Response of Beams
+by
+Ahmed T. U., Ramachandra L.  S., Bhattacharyya S.  K. Eighth International Symposium on Plasticity and Impact Mechanics (IMPLAST 2003)  615-623 (2003)
+
+Postbuckled Vibrations of Quasi-isotropic Composite Plate  with Initial Geometric Imperfections
+by
+J G., Ramachandra L.  S. SEC 2003  358-366 (2003)
+
+Thermal Postbuckled Vibrations of Symmetrically Laminated Composite Plates
+by
+J G., Ramachandra L.  S. Proceedings of second international conference on vibration engineering and technology of machinery  - (2002)
+
+Transient Response of Plates using Multiply Transversal Linearization Technique
+by
+Kumar R., Roy D. , Ramachandra L.  S. VETOMAC-2  - (2002)
+
+Buckling Analysis of Composite Doubly-curved Panels under Thermo-mechanical Loading
+by
+Singha M. K., Ramachandra L.  S., Bandyopadhyay J.  N. Int. Composite Conf.-Technology Convergence in Composite Applications  - (2001)
+
+Elasto-Plastic response of free-free beams subjected to tip loading
+by
+Ahmed T. U., Ramachandra L.  S., Bhattacharyya S.  K. Proc. Int. Conf. SEMC-2001  861-866 (2001)
+
+Elasto-Plastic Response of Free-Free Beams Subjected to Impact Loads
+by
+Ahmed T. U., Ramachandra L.  S., Bhattacharyya S.  K. VETOMAC 1  - (2000)
+
+Plastic and Shakedown Loads for Internally Pressurized Domes made from Strain Hardening Material
+by
+Blachut J., Ramachandra L.  S., A K.  P. 9th Int. Conf. on Pressure Vessel Technology, Sydney Australia  - (2000)
+
+Experimental and Numerical Investigation of Plastic Loads for Internally Pressurized Vessel Heads
+by
+Blachut J., Ramachandra L.  S., Krishnan P.  A. AME Pressure Vessel and Piping Division Conference 360 345-359 (1998)
+
+Book Chapter/Section
+
+Damage Evolution in concrete gravity dam using Smoothed particle hydrodynamics
+by
+Jana T., Shaw A. , Ramachandra L.  S. Lecture Notes in Civil Engineering, vol 549  451-459 (2024)
+
+Stability of Plates and Shell Panels Under Non-Uniform In-plane loading
+by
+Ramachandra L. S., Dey T. , Kumar R. Stability and Failure of high Performance  Composite Structures  - (2023)
+
+Congress
+
+A particle based computational Framework for a Newtonian Drop Impact on a Rigid Surface
+by
+Jana T., Shaw A. , Ramachandra L.  S. 9th World congress in Civil, Structural and Environmental Engineering, London U.K.  - (2024)
+
+Symposium
+
+Inelastic Response and Energy Dissipation in Ceramics using Deshpande and Evans Constitutive Model
+by
+Lahiri S. K., Ramachandra L.  S. The 11th International Symposium on Plasticity and Impact Mechanics  182-189 (2016)
+
+Monograph
+
+Experimental and Numerical Investigation of Plastic Loads for Internally Pressurised Vessel Heads
+by
+Blachut J., Ramachandra L.  S., A K.  P.   345-359 (1998)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+BRIDGE GIRDER DESIGN REVIEW
+THE PROOF CHECKING OD MODIFIED POLUR ROB
+PROOF CHECKING OF ELASTOMERIC & POT/PTFE BEARINGS
+PROOF CHECKING/VETTING OF DESIGN DOCUMENTS OF TWO NOS OF TRUSS GIRDERS ACROSS RIVER DAMODAR
+PROOF CHECKING OF DESIGN BASIS REPORT OF THE PREFAB ROOF FOR PRINTING PLANT
+Rectification of defects in PSC Girder of Bridge No. 557 across river Kuakhai near Cuttack
+Technical vetting of 150 Mtr. Tower Specifications
+Proof checking of design of Conveyor Gallery Structure J3-C3 and J3-C4 in between Trestles TR1 & TR2 and Foot Over Bridge
+Expert advice on structural disorder in the 27 MLD capacity Water Treatment Plant at Kendrapara under Public Health Engineering Organisation, Odisha
+Proof checking of Launching Scheme.
+Request for arranging inspection of hollow box segmental  cantilever pre-stressed bridge over river Kata Khali at Hasnabad.
+Proof checking of structural drawing and design of Bridges for Package-I (Dankuni - Chandannagar section of SH-13)
+Four Laning of Rewa-Katni-Jabalpur Section of NH-7 (From km 242.60 to km. 397.00), in the State of Madhya Pradesh Under NHDP-IV on EPC Mode-Detailed Checking of Structural Designs of Consultancy Services
+An integrated computational and experimental approach to structural design for ballistic impacts and blasts
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+COLLAPSE OF GIRDERS OF RUSHIKULYA BRIDGE
+CONCRETE MIX DESIGN AND QUALITY INVESTIGATION OF MATERIALS
+DESIGN CHECKING OF ROAD OVER BRIDGES
+Proof Checking of Design and Drawings for Minor Bridges Under Four Laning Project on NH-6 from Chichira to Kharagpur (Km 185.150 to 134.400) in the State West Bengal
+Proof Checking of Design and Drawings for Pedestrian Underpasses & Cattle Underpasses i.e. Minor Bridges under the Four Laning Project on NH-6 from Chichira to Kharagpur (km 185.150 to 134.400) in the State West Bengal (Part-II)
+Proof Checking of Design and Drawings for Vehicular Underpasses i.e. Minor Bridges under the Four Laning Project on NH-6 from Chichira to Kharagpur (km 185.150 to 134.400) in the State West Bengal (Part-III)
+Proof Checking of Design and Drawings of PUP at Ch. 1+550, Ch. 2+890 and Ch. 8+940 for 4-Laning of Islampur Bypass
+Proof Checking of Design and Drawings of Vehicular Underpass at Ch. 5+083 and Ch. 7+701 for 4-Laning of Islampur Bypass
+Proof Checking of Structural Drawings & Design of Minor Bridges & Culverts for NH60A, West Bengal, NHIIP-I (Phase - II)
+Proof Checking of Structural Drawings and Design of Minor Bridges and Culverts for Four Laning of Shibpuri to Guna Section of NH-3 from Km 236.00 to Km 332.100 in the State of MP Under NHDP Phase IV on BOT (Toll) on DBFOT Pattern
+Proof checking of structural drawings and design of minor bridges and culverts for NH 60A, West Bengal, NHIIP-I (Phase-I)
+Proof Checking of structural Drawings and Design of Minor Bridges and Culverts for NH-60A, West Bengal, NHIIP-I (Phase-I)
+Proof Checking of Structural Drawings and Design of Minor Bridges and Culverts for NH60A, West Bengal, NHIIP-I (Phase-IV)
+QUALITY IMPROVEMENT OF MATERIALS (TMIL)
+QUALITY INVESTIGATION OF MATERIALS
+QUALITY INVESTIGATION OF MATERIALS
+QUALITY INVESTIGATION OF MATERIALS (QIOM)
+SETTING UP AN ADVANCED FACILITY FOR RESEARCH IN RELIABILITY ENGINEERING
+Structural Health Assessment of HP Housing at Taratola
+Validation of Design of EPC Project - Raipur
+Vetting of Design and Drawings of Bridges 5 nos. Slab Culverts and 15 nos. RCC T Beam Bridges under CCL, Ranchi, Jharkhand
+Vetting of design and drawings of structures of West Bengal N-S Road Corridor
+Vetting of Designs & Drawings for Culverts, Minor and Major Bridges under the Four Laning Project of Barhi-Koderma Section of NH-31 (from km 0.000 to 27.500) in the State of Jharkhand under NHDP Phase-IV
+Vetting of Process and Hydraulics of STP at Adityapur
+Vibration of Gate Complex G.C.Berth Main Gate  at H.D.C., Haldia.
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Rajesh Kumar (2017)
+
+Area of Research:
+Structural health monitoring
+
+Thesis Title:
+Stability of Composite Skew Plates and Shell Panels under Localized In-plane Mechanical and Thermal Loads
+
+
+
+
+
+Saptarshi Kumar Lahiri (2021)
+
+Area of Research:
+impact dynamics
+
+Thesis Title:
+Smoothed Particle Hydrodynamics: Stability and Applications to Structures under Extreme Loading
+
+
+
+
+
+Susmita Mondal (2020)
+
+Area of Research:
+Computational Mechanics
+
+Thesis Title:
+Static and Dynamic Stability of Delaminated Composite Plates using Layerwise Finite Element Method
+
+
+
+
+
+Tanish Dey (2015)
+
+Area of Research:
+Dynamic Buckling of Composite Shells
+
+Thesis Title:
+Non-linear static and dynamic instability analysis of composite cylindrical shells and panels subjected to non-uniform loadings
+
+
+
+
+
+Tapan Jana (2025)
+
+Area of Research:
+Computational Impact Dynamics
+
+Thesis Title:
+A Stable Smoothed Particle Hydrodynamics (SPH) Framework for Dynamic Analysis of Fluids and Solids
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+7
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

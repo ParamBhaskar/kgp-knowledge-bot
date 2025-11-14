@@ -1,0 +1,534 @@
+html
+
+
+
+
+
+======= Header =======
+
+
+
+SRIC
+, IIT Kharagpur
+
+Uncomment below if you prefer to use an image logo
+
+<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>
+
+
+
+Home
+
+About
+
+
+Deans Message
+
+Administration
+
+Rules
+
+
+SRIC Rules
+
+Institute Overhead (Amendment) Rules
+
+
+
+Staff
+
+Project: Snapshot
+
+Committees
+
+
+
+News
+
+
+New Outcome
+
+Call for Proposal
+
+
+
+Projects
+
+
+Major Projects
+
+Research Projects
+
+Consultancy Projects
+
+All Projects
+
+
+
+Patent and IP
+
+
+IPR&IR
+
+Register a Patent
+
+
+
+<li><a class="nav-link scrollto" href="https://sric.iitkgp.ac.in/web4/tech">Patent and IP</a></li>
+
+Lab to Market
+
+
+Industry Tech Transfer Details
+
+Research Activities
+
+Available Technology & TRL
+
+
+
+li><a class="nav-link scrollto" href="#team">Downloads</a></li
+
+Career
+
+
+Project Positions
+
+Project Staff
+
+
+
+Contact us
+
+Others
+
+
+Gallery
+
+SRIC Forms
+
+
+
+li><a class="getstarted scrollto" href="#about">Contact</a></li
+
+
+
+
+
+End Header
+
+Bootstrap Modal
+
+
+
+
+
+Notice
+
+
+
+http://www.sric.iitkgp.ac.in is moved to https://sric.iitkgp.ac.in
+
+This notice will close in
+30
+seconds.
+
+
+
+Close
+
+
+
+
+
+
+======= Hero Section =======
+
+
+
+
+
+Slide 1
+
+
+
+
+Welcome to
+SRIC
+
+The Sponsored Research & Industrial Consultancy (SRIC) Cell of IIT Kharagpur looks after all the sponsored research activities of IIT Kharagpur starting from project submission, project management including accounting, recruitment of research personnel, interactions with the funding agency, protection of IPR and technology transfer. Additionally, SRIC plays a vital role in the initiation of new research initiatives of the Institute and implementation of various national initiatives.
+
+Read More
+
+
+
+
+Slide 2
+
+
+
+
+Office Entrance
+
+The SRIC Office. Located at Nalanda Complex.
+As you step through the office entrance each day, take a moment to appreciate the energy that surrounds you. Feel the pulse of creativity and innovation, and let it inspire you to reach for your own goals and aspirations. Remember, the office entrance is not just a doorway, it's a gateway to a world of possibilities waiting to be explored.
+
+Read More
+
+
+
+
+Slide 3 
+        <div class="carousel-item" style="background-image: url(https://sric.iitkgp.ac.in/web4/public/assets/img/slide/sric-lab2-market.jpg">
+          <div class="carousel-container">
+            <div class="container">
+              <h2 class="animate__animated animate__fadeInDown">Lab to Market</h2>
+              <p class="animate__animated animate__fadeInUp">A focused initiative under the ambit of the Sponsored Research and Industrial Consultancy (SRIC) unit. Primary activities of the UM Cell will include providing financial, legal, promotional, business model development, training and other forms of entrepreneurial support as well as facilitating industrial interface towards bridging the gap between laboratory research and marketable products, processes or services and fostering transfer of novel technology for the benefit of the common people and beyond.</p>
+              <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Read More</a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+
+End Hero
+
+
+======= About Section =======
+
+
+
+
+
+
+About
+
+The Sponsored Research & Industrial Consultancy (SRIC) Cell
+
+
+The Sponsored Research & Industrial Consultancy (SRIC) Cell of IIT Kharagpur looks after all the sponsored research activities of IIT Kharagpur starting from project submission, project management including accounting, recruitment of research personnel, interactionswith the funding agency, protection of IPR and technology transfer. Additionally, SRIC plays a vital role in the initiation of new research initiatives of the Institute and implementation of various national initiatives.
+
+Sponsored Research and Industrial Consultancy, is a vibrant unit of Indian Institute of Technology, Kharagpur that majorly extend the managerial support to sponsored research and consultancy activities of the Institute.
+
+This unit is also actively engaged in protecting the Intellectual Property developed through innovative research by the faculty, researchers and students from 19 Departments, 11 Centres, 10 Schools, 10 Centre of Excellences (CoEs) and 2 Academics established at the Institute.
+
+Home
+
+ul>
+              <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat</li>
+              <li><i class="ri-check-double-line"></i> Duis aute irure dolor in reprehenderit in voluptate velit</li>
+              <li><i class="ri-check-double-line"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat</li>
+            </ul
+
+
+
+
+News
+
+
+IEC Meeting, Dec 23
+Minutes IEC Meeting on 7th Dec 2023
+IEC-MoM-7th-Dec-2023.pdf
+IEC Meeting, Feb 24
+Minutes IEC Meeting on 29th Feb 2024
+IEC-MoM-29th-Feb-2024.pdf
+IC-SCR Meeting, Dec 23
+IC-SCR Minutes of Meeting , 7th Dec 2023
+IC-SCR-7thDec23-MoM.pdf
+IC-SCR Meeting, Feb 24
+IC-SCR Minutes of Meeting, 29th Feb, 2024
+IC-SCR-29thFeb24-MoM.pdf
+
+
+
+
+
+End About Section
+
+
+
+
+
+
+
+4770
+
+Research Projects
+Running:
+890
+
+Completed:
+3880
+
+a href="#">Find out more »</a
+
+
+
+
+
+
+3020
+
+Consultancy Projects
+Running:
+362
+
+Completed:
+2658
+
+a href="#">Find out more »</a
+
+
+
+
+
+
+279
+
+Patents
+granted
+143
+out of
+279
+filed patents.
+
+a href="#">Find out more »</a
+
+
+
+
+
+
+35
+
+Staff Members
+: highly appreciated team for showing relentless effort in serving SRIC
+
+a href="#">Find out more »</a
+
+
+
+
+
+
+
+
+
+Services
+
+Check our Services
+
+
+
+
+
+
+Research Projects
+
+We shall not cease from exploration, and the end of all our exploring will be to arrive where we started and know the place for the first time. -
+T.S. Eliot
+
+
+
+
+
+
+Consultancy Projects
+
+A good consultancy project can be the catalyst for positive change and growth in your organization.
+- Jack Welch
+
+
+
+
+
+
+Lab To Market
+
+The lab is where the future is born, and the market is where it is realized.
+- The Internet
+
+
+
+
+
+
+Administration
+
+Bridging the gap between ideas and their birth, Nurturing creativity and fostering growth.
+
+
+
+
+
+
+Patent & IP
+
+Patents granted
+143
+out of
+279
+filed patents. Inspiring innovation and fueling the fire of thought.
+
+
+
+
+
+
+Career
+
+offerring a unique career path for those who thrive on innovation and collaboration.
+
+
+
+
+
+
+
+======= Footer =======
+
+
+
+
+
+
+
+SRIC
+
+Indian Institute of Technology
+
+Kharagpur, WB
+721302, INDIA
+
+Phone:
++91 03222 282192
+
+Email:
+sricoffice@sric.iitkgp.ac.in
+
+
+
+
+
+
+a href="#" class="google-plus"><i class="bx bxl-skype"></i></a
+
+
+
+
+
+
+Useful Links
+
+
+
+Home
+
+
+Administration
+
+
+Staff
+
+
+Career
+
+
+Contact Us
+
+
+
+
+Our Services
+
+
+
+Research Projects
+
+
+Consultancy Projects
+
+
+Patent & IP
+
+
+Lab to Market
+
+
+Career
+
+
+
+
+Our Newsletter
+
+Coming Soon!!
+
+
+
+
+
+
+
+
+
+© Copyright
+SRIC, IIT Kharagpur
+. All Rights Reserved
+
+
+All the links in the footer should remain intact.
+
+You can delete the links only if you purchased the pro version.
+
+Licensing information: https://bootstrapmade.com/license/
+
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/multi-responsive-bootstrap-template/
+Designed by
+BootstrapMade
+
+
+
+End Footer
+
+
+
+
+
+
+Vendor JS Files
+
+
+
+
+
+
+
+
+<script type="text/javascript" src='https://sric.iitkgp.ac.in/web4/public/assets/vendor/pretty-photo/js/jquery.prettyPhoto.js' async></script>
+
+Template Main JS File
+
+
+
+
+
+
+
+Include DataTables Buttons library
+
+DataTables CSS
+
+
+
+jQuery and DataTables JS
+
+
+
+DataTables Buttons

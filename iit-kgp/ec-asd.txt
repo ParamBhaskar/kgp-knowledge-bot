@@ -1,0 +1,1190 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+Professor
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-283516
+
+
+asd@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Prof-in-Charge, Advanced VLSI Lab
+
+Prof-in-Charge, Telecom Centre
+
+
+
+Research Areas
+
+
+
+VLSI Architecture Design
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research is focussed primarily in the area of designing various high speed parallel and pipelined VLSI architectures. Most of the works are related to the design and development of CORDIC based high throughput digital VLSI architectures for signal processing applications, ranging from those in the image processing, communication, to those in the biomedical domain. CORDIC provides an efficient and economic means of implementing transcendental functions in digital hardware that uses binary arithmetic. The developed architectures are mainly targeted to be deployed in real-time environments. One of the significant contributions is in the reduction of the latency of such pipelined structures. Though mostly the architectures designed are working in the digital domain, another significant research direction is towards the design of sampled analog architectures that can implement any digital signal processing algorithm much economically with unquantized samples using analog techniques, thereby having the best of both the analog and the digital worlds. This technique is capable of providing cost-effective solutions for the signal processing applications where a moderate accuracy of computation is sufficient. In a nutshell, my research area is mostly in the field of the design and development of high speed low latency VLSI architecture for real time signal processing applications.
+
+
+
+All Publications
+
+
+Unfolded Coprime Transformed Nested Arrays for Increased DOF and Negligible Mutual Coupling
+by
+Dhar A. S., Patra R.  K.  Circuits, Systems, and Signal Processing 42 7275-7296 (2023)
+
+A Novel Nested Array for Real-Valued Sources Exploiting Array Motion
+by
+Patra R.K., Dhar A.S.  IEEE Signal Processing Letters 28 1375-1379 (2021)
+
+An Improved CACIS Configuration for DOA Estimation with Enhanced Degrees of Freedom
+by
+Patra R.K., Dhar A.S.  Circuits, Systems, and Signal Processing 42 1860-1872 (2023)
+
+A Novel Translated Coprime Array Configuration for Moving Platform in Direction-of-Arrival Estimation
+by
+Patra R.K., Dhar A.S.  Circuits, Systems, and Signal Processing 42 2494-2505 (2023)
+
+Optimal Coprime Array: Properties, Optimization, and k-times extension
+by
+Patra R.K., Dhar A.S.  Circuits, Systems, and Signal Processing  - (2023)
+
+ACBAM-Accuracy-Configurable Sign Inclusive Broken Array Booth Multiplier Design
+by
+Roy A.S., Agrawal H., Dhar A.S.  IEEE Transactions on Emerging Topics in Computing 10 2072-2078 (2022)
+
+A new fraction phase based low energy frequency calibration architecture along with an ultra low power VCO design
+by
+Ghosh A., Dhar A.S., Halder A.  Analog Integrated Circuits and Signal Processing 111 117-135 (2022)
+
+FPGA fabric conscious architecture design and automation of speed-area efficient Margolus neighborhood based cellular automata with variegated scan path insertion
+by
+Palchaudhuri A., Anand D., Dhar A.S.  Journal of Parallel and Distributed Computing 167 50-63 (2022)
+
+A Novel k-times Extended Coprime Array for DOA Estimation with Increased Degrees of Freedom
+by
+Patra R.K., Dhar A.S.  IEEE Signal Processing Letters 29 1402-1406 (2022)
+
+Novel Moving Coprime Array Configurations for Real-Valued Sources
+by
+Patra R.K., Dhar A.S.  IEEE Signal Processing Letters 29 657-661 (2022)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Diptanshu Bagchi
+
+Area of Research:
+VLSI Testing
+
+
+
+
+
+Kaushik Khatua
+
+Area of Research:
+Machine learning techniques for VLSI design
+
+
+
+
+
+Sahadeb Santra
+
+Area of Research:
+VLSI Architecture Design
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Comments on  Generalized Co-Prime MIMO Radar for DOA Estimation With Enhanced Degrees of Freedom
+by
+Patra R.K., Dhar A.S. IEEE Sensors Journal  - (2025)
+
+An ultra-fast settling and low area bit synchronizer architecture
+by
+Ghosh A., Dhar A.S. Analog Integrated Circuits and Signal Processing 123 - (2025)
+
+A Generalized Rearranged Coprime Array Configuration for Direction-of-Arrival Estimation with Increased Degrees of Freedom
+by
+Patra R.K., Dhar A.S. Circuits, Systems, and Signal Processing 43 6023-6034 (2024)
+
+An Improved CACIS Configuration for DOA Estimation with Enhanced Degrees of Freedom
+by
+Patra R.K., Dhar A.S. Circuits, Systems, and Signal Processing 42 1860-1872 (2023)
+
+Unfolded Coprime Transformed Nested Arrays for Increased DOF and Negligible Mutual Coupling
+by
+Dhar A. S., Patra R.  K. Circuits, Systems, and Signal Processing 42 7275-7296 (2023)
+
+A Novel Translated Coprime Array Configuration for Moving Platform in Direction-of-Arrival Estimation
+by
+Patra R.K., Dhar A.S. Circuits, Systems, and Signal Processing 42 2494-2505 (2023)
+
+Optimal Coprime Array: Properties, Optimization, and k-times extension
+by
+Patra R.K., Dhar A.S. Circuits, Systems, and Signal Processing  - (2023)
+
+FPGA fabric conscious architecture design and automation of speed-area efficient Margolus neighborhood based cellular automata with variegated scan path insertion
+by
+Palchaudhuri A., Anand D., Dhar A.S. Journal of Parallel and Distributed Computing 167 50-63 (2022)
+
+A new fraction phase based low energy frequency calibration architecture along with an ultra low power VCO design
+by
+Ghosh A., Dhar A.S., Halder A. Analog Integrated Circuits and Signal Processing 111 117-135 (2022)
+
+A Novel k-times Extended Coprime Array for DOA Estimation with Increased Degrees of Freedom
+by
+Patra R.K., Dhar A.S. IEEE Signal Processing Letters 29 1402-1406 (2022)
+
+ACBAM-Accuracy-Configurable Sign Inclusive Broken Array Booth Multiplier Design
+by
+Roy A.S., Agrawal H., Dhar A.S. IEEE Transactions on Emerging Topics in Computing 10 2072-2078 (2022)
+
+Novel Moving Coprime Array Configurations for Real-Valued Sources
+by
+Patra R.K., Dhar A.S. IEEE Signal Processing Letters 29 657-661 (2022)
+
+A special coprime array configuration for increased degrees of freedom
+by
+Patra R.K., Dhar A.S. Digital Signal Processing 122 103369- (2022)
+
+Design automation for tree-based nearest neighborhood-aware placement of high-speed cellular automata on FPGA with scan path insertion
+by
+Palchaudhuri A., Sharma S., Dhar A.S. ACM Transactions on Design Automation of Electronic Systems 26 1-34 (2021)
+
+A Novel Nested Array for Real-Valued Sources Exploiting Array Motion
+by
+Patra R.K., Dhar A.S. IEEE Signal Processing Letters 28 1375-1379 (2021)
+
+A Novel Paradigm of CORDIC-Based FFT Architecture Framed on the Optimality of High-Radix Computation
+by
+Banerjee A., Dhar A.S. Circuits, Systems, and Signal Processing 40 311-334 (2021)
+
+Speed-area optimized VLSI architecture of multi-bit cellular automaton cell based random number generator on FPGA with testable logic support
+by
+Palchaudhuri A., Dhar A.S. Journal of Parallel and Distributed Computing 151 13-23 (2021)
+
+SIBAM-sign inclusive broken array multiplier design for error tolerant applications
+by
+Sinha Roy A., Dhar A.S. IEEE Transactions on Circuits and Systems II: Express Briefs 67 2702-2706 (2020)
+
+Testable Architecture Design for Programmable Cellular Automata on FPGA Using Run-Time Dynamically Reconfigurable Look-Up Tables
+by
+Palchaudhuri A., Dhar A.S. Journal of Electronic Testing: Theory and Applications (JETTA) 36 519-536 (2020)
+
+On Fast and Exact Computation of Error Metrics in Approximate LSB Adders
+by
+Sinha Roy A., Biswas R., Dhar A.S. IEEE Transactions on Very Large Scale Integration (VLSI) Systems 28 876-889 (2020)
+
+CORDIC-Based VLSI Architectures of Running DFT with Refreshing Mechanism
+by
+Ray K. C., Dhar A.  S. Journal of Signal Processing Systems 91 539-550 (2019)
+
+Triple transistor based triple modular redundancy with embedded voter circuit
+by
+Mukherjee A., Dhar A.S. Microelectronics Journal 87 101-109 (2019)
+
+Robust Proportionate Adaptive Filter Architectures Under Impulsive Noise
+by
+Mula S., Gogineni V.  C., Dhar A.  S. IEEE TRANSACTIONS ON VERY LARGE SCALE INTEGRATION (VLSI) SYSTEMS 27 1223-1227 (2019)
+
+Design and automation of VLSI architectures for bidirectional scan based fault localization approach in FPGA fabric aware cellular automata topologies
+by
+Palchaudhuri A., Dhar A.  S. Journal of Parallel and Distributed Computing 130 110-125 (2019)
+
+Fault Localization and Testability Approaches for FPGA Fabric Aware Canonic Signed Digit Recoding Implementations
+by
+Palchaudhuri A., Dhar A.  S. Journal of Electronic Testing 35 779-796 (2019)
+
+Improved VLSI architecture for triangular windowed sliding DFT based on CORDIC algorithm
+by
+Kulshreshtha T., Dhar A.  S. IET Circuits, Devices & Systems 13 251-258 (2019)
+
+Algorithm and VLSI Architecture Design of Proportionate-Type LMS Adaptive Filters for Sparse System Identification
+by
+Mula S., Gogineni V.  C., Dhar A.  S. IEEE TRANSACTIONS ON VERY LARGE SCALE INTEGRATION (VLSI) SYSTEMS 26 1750-1762 (2018)
+
+CORDIC-Based High Throughput Sliding DFT Architecture with Reduced Error-Accumulation
+by
+Kulshreshtha T., Dhar A.  S. Circuits, Systems, and Signal Processing 37 5101-5126 (2018)
+
+An Efficient VLSI Architecture for Computation of Discrete Fractional Fourier Transform
+by
+Ray K. C., Prasad M. , Dhar A.  S. Journal of Signal Processing Systems 90 1569-1580 (2018)
+
+Reliable VLSI Architecture Design Using Modulo-Quad-Transistor Redundancy Method
+by
+Mukherjee A., Dhar A.  S. Circuits, Systems, and Signal Processing 37 5595-5615 (2018)
+
+Built-In Fault Localization Circuitry for High Performance FPGA Based Implementations
+by
+Palchaudhuri A., Dhar A.  S. Journal of Electronic Testing 33 529-537 (2017)
+
+Triple transistor based fault tolerance for resource constrained applications
+by
+Mukherjee A., Dhar A.  S. Microelectronics Journal 68 1-6 (2017)
+
+Fraction phase based low energy frequency calibration: analysis and design
+by
+Ghosh A., Dhar A.  S., Halder A. IET Circuits, Devices & Systems 11 241-249 (2017)
+
+CORDIC-based Hann windowed sliding DFT architecture for real-time spectrum analysis with bounded error-accumulation
+by
+Kulshreshtha T., Dhar A.  S. IET Circuits, Devices & Systems 11 487-495 (2017)
+
+Efficient Automated Implementation of Testable Cellular Automata Based Pseudorandom Generator Circuits on FPGAs
+by
+Palchaudhuri A., Amresh A.  A., Dhar A.  S. Journal of Cellular Automata 12 217-247 (2017)
+
+Adaptive Bus Encoding for Transition Reduction on Off-Chip Buses With Dynamically Varying Switching Characteristics
+by
+Sarkar S., Biswas A. , Dhar A.  S., Rao R.  M. IEEE TRANSACTIONS ON VERY LARGE SCALE INTEGRATION (VLSI) SYSTEMS 25 3057-3066 (2017)
+
+High-performance VLSI architectures for M-PSK modems
+by
+Mamidala C., Dhar A.  S. IET Circuits, Devices & Systems 11 166-172 (2017)
+
+Algorithm and Architecture Design of Adaptive Filters With Error Nonlinearities
+by
+Mula S., Gogineni V.  C., Dhar A.  S. IEEE TRANSACTIONS ON VERY LARGE SCALE INTEGRATION (VLSI) SYSTEMS 25 2588-2601 (2017)
+
+Low-Delay Parallel Architecture for Fractal Image Compression
+by
+Panigrahy M., Chakrabarti I. , Dhar A.  S. Circuits, Systems, and Signal Processing 35 897-917 (2016)
+
+Choice of granularity for reliable circuit design using dynamic reconfiguration
+by
+Mukherjee A., Dhar A.  S. Microelectronics Reliability 63 291-303 (2016)
+
+High Performance VLSI Design of Diamond Search Algorithm for Fast Motion Estimation
+by
+Mukherjee R., Mahajan V. , Dhar A.  S., Chakrabarti I. Journal of Circuits, Systems and Computers 25 16501141-165011416 (2016)
+
+A fast VLSI architecture of a hierarchical block matching algorithm for motion estimation
+by
+Ghosh K., Dhar A.  S. Journal of Real-Time Image Processing 11 37-46 (2016)
+
+Real-time fault-tolerance with hot-standby topology for conditional sum adder
+by
+Mukherjee A., Dhar A.  S. Microelectronics Reliability 55 704-712 (2015)
+
+Low-Delay Parallel Architecture for Fractal Image Compression
+by
+Panigrahy M., Chakrabarti I. , Dhar A.  S. Circuits Systems and Signal Processing 35 897-917 (2015)
+
+Conferences
+
+FPGA Specific Speed-Area Optimized Architectures of Arithmetic Cores with Scan Insertion for Carry Chain Based Multi-level Logic Implementation
+by
+Palchaudhuri A., Dhar A.S. Proceedings of the IEEE International Conference on VLSI Design  617-622 (2024)
+
+Space Limited Quadtree Based Fractal Image Encoder
+by
+Panigrahy M., Chakrabarti I., Dhar A.S. 2024 IEEE 4th International Conference on Applied Electromagnetics, Signal Processing, and Communication, AESPC 2024  - (2024)
+
+A Novel Method for Placing the Sensors for Noncircular Sources in DOA Estimation to Reduce the Mutual Coupling
+by
+Patra R.K., Dhar A.S. 3rd International Conference on Range Technology, ICORT 2023  - (2023)
+
+Optimization of augmented coprime array for a specific number of sensors
+by
+Patra R.K., Dhar A.S. 2nd International Conference on Range Technology, ICORT 2021  - (2021)
+
+A review of different Sparse Arrays for DOA estimation using Subspace based algorithm
+by
+Patra R.K., Dhar A.S. 2nd International Conference on Range Technology, ICORT 2021  - (2021)
+
+Primitive Instantiation for Speed-Area Efficient Architecture Design of Cellular Automata based Mageto Logic on FPGA with Built-In Testability
+by
+Palchaudhuri A., Dhar A.S. Proceedings - 28th IEEE International Symposium on Field-Programmable Custom Computing Machines, FCCM 2020  207- (2020)
+
+Defect tolerant majority voter design using triple transistor redundancy
+by
+Mukherjee A., Dhar A.S. Proceedings - 2019 IEEE International Symposium on Smart Electronic Systems, iSES 2019  63-68 (2019)
+
+FPGA Fabric Conscious Design and Implementation of Speed-Area Efficient Signed Digit Add-Subtract Logic through Primitive Instantiation
+by
+Palchaudhuri A., Dhar A.S. Conference Record - Asilomar Conference on Signals, Systems and Computers 2019-November 1555-1559 (2019)
+
+VLSI architectures for Jacobi symbol computation
+by
+Palchaudhuri A., Dhar A.S. Proceedings - 32nd International Conference on VLSI Design, VLSID 2019 - Held concurrently with 18th International Conference on Embedded Systems, ES 2019  335-340 (2019)
+
+A Novel Approach for Fast and Accurate Mean Error Distance Computation in Approximate Adders
+by
+Roy A.S., Dhar A.S. Proceedings - IEEE International Symposium on Circuits and Systems 2018-May - (2018)
+
+Fast carry chain based architectures for twoâ  s complement to CSD recoding on FPGAs
+by
+Palchaudhuri A., Dhar A.S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 10824 LNCS 537-550 (2018)
+
+Redundant arithmetic based high speed carry free hybrid adders with built-in scan chain on FPGAs
+by
+Palchaudhuri A., Dhar A.S. Proceedings - 24th IEEE International Conference on High Performance Computing, HiPC 2017 2017-December 104-113 (2018)
+
+Redundant binary to two's complement converter on FPGAs through fabric aware scan based encoding approach for fault localization support
+by
+Palchaudhuri A., Dhar A.S. Proceedings - 2018 IEEE 32nd International Parallel and Distributed Processing Symposium Workshops, IPDPSW 2018  218-221 (2018)
+
+High Speed FPGA Fabric Aware CSD Recoding with Run-Time Support for Fault Localization
+by
+Palchaudhuri A., Dhar A.S. Proceedings of the IEEE International Conference on VLSI Design 2018-January 186-191 (2018)
+
+Hardware Implementation of Quadtree based Fractal Image Decoder
+by
+Panigrahy M., Chakrabarti I. , Dhar A.  S. 22nd National Conference on Communications (NCC-2016)  13-18 (2016)
+
+Book Chapter/Section
+
+Coupling Transition Reduction on On-Chip Buses Using Adaptive Bus Encoding (ABE)
+by
+Sarkar S., Biswas A., Dhar A.S., Rao R.M. Lecture Notes in Electrical Engineering 1004 217-229 (2023)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Design of fault-tolerant VLSI systems for applications in satellite communication
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AN EMBEDDED LOW COST PORTABLE COLOR DOPPLER ULTRASONOGRAPHY SYSTEM
+DEGRADATION AND BREAKDOWN OF METAL GATE/HIGH - K/ III - V SEMICONDUCTOR STRUCTURES
+DESIGN & DEVELOPMENT OF NON-INVASIVE BLOOD GLUCOSE MEASURING SYSTEM
+DESIGN OF HIGH SPEED AND/OR LOW POWER ADAPTIVE DECISION FEEDBACK EQUALIZERS ? AN ARCHITECTURAL OPTIMIZATION APPROACH
+Implementing a scalable video transcoder based on motion compensated temporal filtering
+INVESTIGATIONS OF CMOS DEVICE TECHNOLOGIES FOR STRAIN ENGINEERED MOSFETS USING TCAD
+Iron disilicide heterojunction solar cells
+Non - Inavasive Blood Glucose Measurement System Prototype Development Evaluation & Testing.
+NON-INVASIVE BLOOD GLUCOSE MEASURING SYSTEM
+SYNTHESIS OF LOW POWER HIGH PERFORMANCE MIXED VLSI CMOS CIRCUITS
+TECHNOLOGY CAD OF NANO-MOSFETS IN HYBRID ORIENTATION TECHNOLOGY
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Amitava Ghosh (2015)
+
+Area of Research:
+Ultra Low Power Transmitter Design in the MICS band for wireless body area networks
+
+Thesis Title:
+Low Power Techniques for Integrated Transceiver Subsystem Design for Wireless Sensor Node Communications
+
+
+
+
+
+Atin Mukherjee (2017)
+
+Area of Research:
+Fault Tolerant VLSI Architectures
+
+Thesis Title:
+Fault-Tolerant VLSI Architecture Design for Real-Time Signal Processing Applications
+
+
+
+
+
+Avishek Sinha Roy (2022)
+
+Area of Research:
+VLSI Design
+
+Thesis Title:
+Error Analysis and Design of Approximate Arithmetic Circuits
+
+
+
+
+
+Ayan Palchaudhuri (2021)
+
+Area of Research:
+VLSI Architecture Design for High Performance Computer Arithmetic
+
+Thesis Title:
+FPGA Fabric Conscious Architecture Design and Inclusion of Testability for High Performance Implementations
+
+
+
+
+
+Mamata Panigrahy (2016)
+
+Area of Research:
+ANALOG AND MIXED SIGNAL VLSI DESIGN
+
+Thesis Title:
+VLSI Architectures for Fractal Image Compression
+
+
+
+
+
+Mula V S Subrahmanyam (2018)
+
+Area of Research:
+VLSI Architectures for Real-time Signal Processing Applications
+
+Thesis Title:
+Robust Adaptive Filtering Algorithms and VLSI Architectures for Sparse System Identification
+
+
+
+
+
+Rajen Kumar Patra (2024)
+
+Area of Research:
+VLSI SIgnal Processing
+
+Thesis Title:
+Sparse Array Configurations for Direction-of-Arrival Estimation in Fixed and Moving Platforms
+
+
+
+
+
+Sumantra Sarkar (2019)
+
+Area of Research:
+Reduction of switching activity in VLSI systems
+
+Thesis Title:
+Adaptive Encoding Techniques for Transition Reduction on Off-chip and On-chip Buses
+
+
+
+
+
+Tanmai Kulshreshtha (2019)
+
+Area of Research:
+Digital and Communication Techniques
+
+Thesis Title:
+CORDIC-based VLSI Architectures for High-Throughput Discrete Fourier Transform for Real-Time Applications
+
+
+
+MS
+Students
+
+
+
+Kousik Das (2024)
+
+Area of Research:
+RF and Mixed Signal Circuits
+
+Thesis Title:
+Design of Baseband Circuits for Multi-Standard Navigation Receiver
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

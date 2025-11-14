@@ -1,0 +1,1027 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+Assistant Professor Grade-I
+
+Electrical Engineering
+
+
+
+
+debranjan@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Solar and Wind Energy Conversion
+
+Electric Transportation
+
+Motor Drive for Electric Vehicle
+
+Power Electronics
+
+Electric Drives
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Research Interests:
+1. Electrical Machines, Power Electronic Converters, and their Control for (a) Electric Transporation and (b) Wind Energy Harvesting Systems
+2. Power Electronic Converters and their Control for Solar PV Systems
+3. Multilevel Converters, Control, and Modulation
+
+
+All Publications
+
+
+A Composite Converter Architecture for Wind Energy Systems Connected to AC Grid
+by
+Mukherjee D., Paximadas J. , Banerjee A.  IEEE Transactions on Power Electronics 40 13584-13602 (2025)
+
+Modulation Depth Maximization for High Phase Count Drives With Emphasis on Variable Pole Operation
+by
+Maheshwari A., Chaubal S. , Libbos E. , Mukherjee D. , Mazumdar D. , Bajaj P. , Banerjee A. , Krein P.  T.  IEEE Transactions on Industry Applications  - (Accepted/In-Press)
+
+DC Grid Interface for the Integrated Generator Rectifier Architecture in Wind Energy Systems
+by
+Mukherjee D., Banerjee A.  IEEE Transactions on Power Electronics 37 14795-14808 (2022)
+
+A Reduced-Switch Hybrid Multilevel Unidirectional Rectifier
+by
+Mukherjee D., Kastha D.  IEEE Transactions on Power Electronics 34 2070-2082 (2019)
+
+Voltage Sensorless Control of VIENNA Rectifier in the Input Current Oriented Reference Frame
+by
+Mukherjee D., Kastha D.  IEEE Transactions on Power Electronics 34 8079-8091 (2019)
+
+A Minimum Switch Five Level Unidirectional Rectifier Without Any Voltage Balancing and Pre-charging Circuitry
+by
+Mukherjee D., Kastha D.  IEEE Transactions on Power Electronics 34 11605-11615 (2019)
+
+Carrier-Based Discontinuous PWM for a Five-Level Unidirectional Rectifier
+by
+Mukherjee D., Kastha D.  IEEE Transactions on Power Electronics 35 5601-5614 (2020)
+
+A Three-Phase Four-Leg Neutral Point Clamped Photovoltaic Inverter With Decoupled Active & Reactive Power Control and DC Link Voltage Ripple Minimization Under Unbalanced Grid Operation
+by
+Bhowmick S., Mukherjee D. , Basu T.  S., Chakraborty C.  IEEE Transactions on Power Electronics 40 7829-7843 (2025)
+
+Optimal Torque Angle for a Switched Brushless Doubly-Fed Reluctance Machine
+by
+Agrawal S., Chouhdry H. , Mukherjee D. , Banerjee A.  IEEE Transactions on Industrial Electronics 72 2274-2284 (2025)
+
+Modeling and Design Optimization of Rotor Flux-Barriers in a Brushless Doubly-Fed Reluctance Machine
+by
+Agrawal S., Chouhdry H. , Mukherjee D. , Banerjee A.  IEEE Transactions on Industry Applications 60 3131-3142 (2024)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Design and Development of a Hybrid Generator Converter Topology for Wind Energy Harvesting Systems
+Anusandhan National Research Foundation (ANRF)
+Design and Development of a Multiphase Electric Drive for Transportation
+SRIC, IIT KHARAGPUR
+Design and Development of a Three-phase Front-End Active Power Factor Correction Rectifier
+National Power Research Laboratory
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AI-Enabled Cloud Platform for Diagnostics, Prognostics, and Health Management of On-Site Industrial Drives
+GAIL (INDIA) LIMITED
+Development of 300W low-noise multi-output isolated high density converter with modular reconfigurable output and fault isolation capability
+ISRO, IIT KHARAGPUR CELL
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Lokenath Chakraborty
+
+Area of Research:
+Power Electronics and Drives
+
+
+
+
+
+Mrinmoy Halder
+
+Area of Research:
+Electric Drives
+
+
+
+
+
+Ujjwal Eman
+
+Area of Research:
+Power Electronic Converters for Renewable Energy Integration
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+Electronic Pole-Changing for Induction Motors
+by
+Libbos E., Banerjee A. , Mukherjee D. , Chaubal S. , Maheshwari A.   - (2025)
+
+Generator-rectifier system and grid interface
+by
+Banerjee A., Mukherjee D.   - (2024)
+
+Journal
+
+Modulation Depth Maximization for High Phase Count Drives With Emphasis on Variable Pole Operation
+by
+Maheshwari A., Chaubal S. , Libbos E. , Mukherjee D. , Mazumdar D. , Bajaj P. , Banerjee A. , Krein P.  T. IEEE Transactions on Industry Applications  - (Accepted/In-Press)
+
+A Composite Converter Architecture for Wind Energy Systems Connected to AC Grid
+by
+Mukherjee D., Paximadas J. , Banerjee A. IEEE Transactions on Power Electronics 40 13584-13602 (2025)
+
+Optimal Torque Angle for a Switched Brushless Doubly-Fed Reluctance Machine
+by
+Agrawal S., Chouhdry H. , Mukherjee D. , Banerjee A. IEEE Transactions on Industrial Electronics 72 2274-2284 (2025)
+
+A Three-Phase Four-Leg Neutral Point Clamped Photovoltaic Inverter With Decoupled Active & Reactive Power Control and DC Link Voltage Ripple Minimization Under Unbalanced Grid Operation
+by
+Bhowmick S., Mukherjee D. , Basu T.  S., Chakraborty C. IEEE Transactions on Power Electronics 40 7829-7843 (2025)
+
+Modeling and Design Optimization of Rotor Flux-Barriers in a Brushless Doubly-Fed Reluctance Machine
+by
+Agrawal S., Chouhdry H. , Mukherjee D. , Banerjee A. IEEE Transactions on Industry Applications 60 3131-3142 (2024)
+
+DC Grid Interface for the Integrated Generator Rectifier Architecture in Wind Energy Systems
+by
+Mukherjee D., Banerjee A. IEEE Transactions on Power Electronics 37 14795-14808 (2022)
+
+Brushless Synchronous Generator-Unidirectional Rectifier for Offshore Wind Energy Conversion System
+by
+Bhattacherjee H., Mukherjee D. , Vuyyuru U. , Chakraborty C. IEEE Transactions on Energy Conversion 37 1060-1074 (2022)
+
+Three-level Vienna Rectifier with a Brushless and Permanent Magnetless Generator for Wind Energy Conversion Systems
+by
+Bhattacherjee H., Mukherjee D. , Chakraborty C. Power Electronics and Drives 7 84-102 (2022)
+
+Grid-Tied Neutral Point Clamped based Centralised Photovoltaic Inverter with Improved DC Link Voltage Balancing and Harmonic Minimisation Control
+by
+Bhowmick S., Mukherjee D. , Maiti S. , Chakraborty C. Power Electronics and Drives 6 185-203 (2021)
+
+Carrier-Based Discontinuous PWM for a Five-Level Unidirectional Rectifier
+by
+Mukherjee D., Kastha D. IEEE Transactions on Power Electronics 35 5601-5614 (2020)
+
+A Reduced-Switch Hybrid Multilevel Unidirectional Rectifier
+by
+Mukherjee D., Kastha D. IEEE Transactions on Power Electronics 34 2070-2082 (2019)
+
+Voltage Sensorless Control of VIENNA Rectifier in the Input Current Oriented Reference Frame
+by
+Mukherjee D., Kastha D. IEEE Transactions on Power Electronics 34 8079-8091 (2019)
+
+A Minimum Switch Five Level Unidirectional Rectifier Without Any Voltage Balancing and Pre-charging Circuitry
+by
+Mukherjee D., Kastha D. IEEE Transactions on Power Electronics 34 11605-11615 (2019)
+
+Voltage sensorless control of the three-level three-switch Vienna rectifier with programmable input power factor
+by
+Mukherjee D., Kastha D. IET Power Electronics 8 - (2015)
+
+Conferences
+
+Enhancing Output Power of Brushless Induction Excited Synchronous Generator with Excitation Machine Operating in Generating Mode
+by
+Chakraborty L., Mukherjee D. , Chakraborty C. SEFET 2025  - (2025)
+
+Continuously-Variable-Pole Induction Machine Drive for Electric Vehicles
+by
+Chaubal S., Libbos E., Mukherjee D., Maheshwari A., Banerjee A., Krein P.T. 2024 IEEE Transportation Electrification Conference and Expo, ITEC 2024  - (2024)
+
+Design Procedure of a Brushless Induction Excited Synchronous Generator
+by
+Chakraborty L., Mondal A.  K., Mukherjee D. , Chakraborty C. 2024 IEEE 3rd Industrial Electronics Society Annual On-Line Conference (ONCON)  1-6 (2024)
+
+Performance of a Doubly Excited Cylindrical Rotor Brushless Synchronous Generator
+by
+Chakraborty L., Mukherjee D., Chakraborty C. INTELEC, International Telecommunications Energy Conference (Proceedings)  - (2024)
+
+Adaptive On-Time Average Current Control Tracking in Critical Conduction Mode Three- Level Boost PFC
+by
+Joseph C., Kapat S., Mukherjee D., Garnayak R. INTELEC, International Telecommunications Energy Conference (Proceedings)  - (2024)
+
+Complex Vector Modeling and Control of Interior Permanent Magnet Synchronous Machines
+by
+Tungare S., Agrawal S. , Mukherjee D. , Banerjee A. IEEE International Electric Machines & Drives Conference (IEMDC)  1-7 (2023)
+
+Future offshore wind farm electrical networks: a comparative framework
+by
+Kervyn M., Mukherjee D. , Nambiar A. , Smailes M. , Banerjee A. , Mckeever P. IET 19th International Conference on AC and DC Power Transmission (ACDC 2023)  297-301 (2023)
+
+A Comparative Analysis of Different Control Strategies for Three-Level Neutral Point Clamped based Photovoltaic Central Inverter under Unbalanced Grid Operation
+by
+Bhowmick S., Mukherjee D. , Maiti S. , Chakraborty C. IEEE 1st Industrial Electronics Society Annual On-Line Conference (ONCON)  1-6 (2022)
+
+AC Voltage Sensorless Predictive Duty Cycle Control of a Five-level Unidirectional Rectifier
+by
+Mukherjee D., Kastha D. IEEE Applied Power Electronics Conference and Exposition (APEC)  619-625 (2021)
+
+Loss comparison of various unidirectional rectifiers for medium voltage applications
+by
+Chatterjee S., Mukherjee D. , Kastha D. 2020 IEEE Calcutta Conference (CALCON)  166-170 (2020)
+
+Fault-tolerant Electric Vehicle during Multi-current sensor failure by achieving IFOC of IM Drive
+by
+Medam V., Panchala A. , Mukherjee D. , Chakraborty C. 2020 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  - (2020)
+
+Multiport soft-switching bidirectional DC-DC converter for hybrid energy storage systems
+by
+Mukherjee S., Mukherjee D. , Kastha D. IEEE Applied Power Electronics Conference and Exposition (APEC)  2103-2109 (2019)
+
+Comparison of carrier based PWM strategies for a five level unidirectional hybrid rectifier
+by
+Mukherjee D., Kastha D. IECON 2018-44th Annual Conference of the IEEE Industrial Electronics Society  1091-1096 (2018)
+
+Experimental investigations on a novel laboratory prototype of axial flux switched reluctance motor
+by
+Sengupta M., Ahmad S.  S., Mukherjee D. 2012 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-5 (2012)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Failure Analysis and Recommendations for Design Improvement of A Multi-Output Switched Mode Power Supply
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

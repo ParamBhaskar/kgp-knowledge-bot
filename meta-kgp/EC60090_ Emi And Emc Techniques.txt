@@ -1,0 +1,32 @@
+EC60090Course name
+Emi And Emc TechniquesOffered by
+Electronics & Electrical Communication EngineeringCredits
+4L-T-P
+3-1-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Pre-requisites: NoneAspects of EMC with examples , Common EMC units, EMC
+requirements for electronic systems , Radiated emissions, Conducted emissions,
+ESD. Application of EMC design , Wires, PCB lands, Component leads, resistors,
+capacitors, inductors, ferrites. Electromechanical devices ,Digital circuit
+devices . Mechanical switches ( as suppression) , Simple emission models for
+wires and PCB lands, Lice impedance stabilisation network (LISN) , Power supply
+filters. Power supplies including SMPS . Three conductor lines and crosstalk,
+Shielded wires , Twisted wires, Multiconductor lines and effects of incident
+fields, Shielding, Origin effects , prevention of ESD event, its harware and
+immunity. System design for EMC , Grounding, System configuration, PCB design.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

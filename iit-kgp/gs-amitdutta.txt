@@ -1,0 +1,1108 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+G.S Sanyal School of Telecommunication
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amit Kumar Dutta
+
+
+
+
+
+Aneek Adhya
+
+
+
+
+
+Debarati Sen
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Saswat Chakrabarti
+
+
+
+
+
+Suvra Sekhar Das
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Amit Kumar Dutta
+
+
+
+Associate Professor
+
+G.S Sanyal School of Telecommunication
+
+
++91-3222-283906
+
+
+amitdutta@gssst.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Physical Layer communication theory
+
+Quantum Signal Processing
+
+THz communication
+
+6G communications
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I would like to explore at various aspects of communication system. My research interests include (but not limited to)
+1. Quantum communication and Quantum Signl processing
+2. Communication theory (Physical layer)
+3. Large MIMO, OFDM system
+4. Relay, Cognitive Radio, RadRCom,
+5. THz communication
+6. Next generation wireless system like 6G, Ultra Wide Band (UWB) etc.
+7. VLSI architecture developments for DSP and Communication system
+
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+A Low-complexity Quantum Simulation Framework for Efficient Spectrum Estimation and Detection in Large Antenna Array Communication System
+MHRD-STARS
+Resource Allocation in a Communication Network using Quantum Laplacian Operator based Graph Signal Optimization
+Science and Engineering Research Board (SERB)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AI based real-time data acquisition, transmission and processing for aerial remote sensing UAV system
+ISRO, IIT KHARAGPUR CELL
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+Prototype Development for XGS-PON OLT and ONU
+Telecom Centres of Excellence
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Nurzaman
+
+Area of Research:
+Quantum Signal Processing  for Network Optimization
+
+
+
+
+
+Saptarshi Mandal
+
+Area of Research:
+Peta Hertz communication
+
+
+
+
+
+Sayan Roy Chaudhuri
+
+Area of Research:
+Next generation Wireless communication
+
+
+
+
+
+Soumita Naskar
+
+Area of Research:
+Wireless communication (PHY layer) and MIMO Radar communication
+
+
+
+
+
+Soumyasree Bera
+
+Area of Research:
+Next Generation Wireless Communication Systems
+
+
+
+
+
+Subhadeep Mondal
+
+Area of Research:
+Quantum Signal Processing
+
+
+
+
+
+Sudipto Dutta
+
+Area of Research:
+Wireless Communications
+
+
+
+
+
+Sunil Pradhan
+
+Area of Research:
+Hardware Architecture for Convolution Neural Network
+
+
+
+
+
+Susmita Saha
+
+Area of Research:
+Quantum Signal Processing and Optimization for Communication Network
+
+
+
+MS
+Students
+
+
+
+Ashutosh Das
+
+Area of Research:
+System development for XGS-PON
+
+
+
+
+
+Gargi Roy
+
+Area of Research:
+LiFi System Design and its implementation on FPGA
+
+
+
+
+
+Ishita Biswas
+
+Area of Research:
+Modem Design
+
+
+
+
+
+Kunal Thakur
+
+Area of Research:
+System development for XGS-PON
+
+
+
+
+
+Sayantika  Bera
+
+Area of Research:
+Modem Design
+
+
+
+
+
+Singh Vivek Surendra Pratap
+
+Area of Research:
+System development for passive optical networks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+RadRCom: A Relay-Assisted Radar Communication System Design Framework
+by
+Naskar S., Dutta A.  K. IEEE Access  1-15 (Accepted/In-Press)
+
+A Bayesian Quantum State Tomography Along with Adaptive Frameworks based on Linear Minimum Mean Square Error Criterion
+by
+Mondal S., Dutta A.  K. New Journal of Physics 2  1-16 (Accepted/In-Press)
+
+Wideband MIMO THz System Design with MB-OFDM Waveform and Hybrid Beamforming
+by
+T.d D., Dutta A.  K. IEEE Journal of Communication  1-17 (Accepted/In-Press)
+
+An MB-OFDM based Wideband THz Communication System with Impairment Aware Precoder and Squint Effect Mitigation
+by
+Lal D., Madhusree A. , Dutta A.  K. IEEE Access  1-26 (Accepted/In-Press)
+
+Performance Analysis of Energy Harvesting IoT Network in THz Communication System with Randomly Located Nodes with Directional Antenna
+by
+Shome A., Ganguly C. , Dutta A.  K. Physical Communication  1-16 (Accepted/In-Press)
+
+A Proposed Quantum Framework for Low-Complexity Quantum Simulation and Spectrum Estimation of Hankel-Patterned Systems
+by
+Laskar M. R., Dutta A.  K. IEEE Transaction on Quantum Engineering  1-15 (Accepted/In-Press)
+
+QRadCom: Quantum-Assisted Source and Symbol Detection Framework in a Radar Communication System with Low-Computational Complexity
+by
+Naskar S., Laskar M.  R., Dutta A.  K. IEEE Transactions on Cognitive Communications and Networking (2025)  1-16 (Accepted/In-Press)
+
+A Complexity Efficient Penta-Diagonal Quantum Smoothing Filter for Bio-Medical Signal Denoising: A Study on ECG
+by
+Laskar M. R., Pratiher S. , Dutta A.  K., Ghosh N. , Patra A. The Nature (SR) 14 1-14 (2024)
+
+MIMO QRadRCom: A New Topology for Quantum-Assisted Radar and Relay-Based MIMO System
+by
+Naskar S., Laskar M.  R., Dutta A.  K. IEEE Communication Letter  1-5 (2024)
+
+A Low Complexity Quantum Simulation Framework for Toeplitz-Structured Matrix and its Application in Signal Processing
+by
+Laskar M. R., Dutta A.  K. IEEE Transaction on Quantum Engineering (Accepted/in-press)  1-17 (2023)
+
+A Modified Least Squares-based Quantum Tomography with Density Matrix Perturbation and Linear Entropy Consideration Along with Performance Analysis
+by
+Mondal S., Dutta A.  K. New Journal of Physics 2 25 1-27 (2023)
+
+Iterative Variational Bayesian Inference Based Channel Estimation for TWR mmWave Systems
+by
+Bera S., Chakraborty S. , Sen D. , Dutta A.  K. IEEE Transactions on Vehicular Technology 72(8) 10330-10344 (2023)
+
+A Complexity-Efficient Quantum Architecture and Simulation for Eigen Spectrum Estimation of Vandermonde System in a Large Antenna Array
+by
+Laskar M. R., Dutta A.  K. IEEE Transaction on Circuit and System 1: Regular Papers (Accepted)  1-14 (2023)
+
+Eigen Spectrum Estimation and Source Detection in a Massive Sensor Array based on Quantum Assisted Hamiltonian Simulation Framework
+by
+Laskar M. R., Mondal S. , Dutta A.  K. IEEE Transaction on Communication (accepted/in-press)  1-11 (2022)
+
+Performance Analysis and Precoder Design for IRS-Assisted MIMO System with Non-Linear Power Amplifiers
+by
+Afaque A., Dutta A.  K., Mukherjee A. Elsevier Physical Communication  - (2022)
+
+Downlink Precoding for Hybrid Fully Connected Linear Subarrays in mmWave with Rainfall Scattering and Hardware Impairments
+by
+Afaque A., Dutta A.  K., Mukherjee A. IEEE Transaction on Vehicular Technology (Accepted)  - (2022)
+
+A Reduced-Complexity Maximum-Likelihood Detection with a sub-optimal BER Requirement
+by
+Bathala S. M., Dutta A.  K. Indian Journal of Data Communication and Networking  - (2022)
+
+BER Performance Analysis of Energy Harvesting Underlay Cooperative Cognitive Radio Network with Randomly Located Primary Users and Secondary Relays
+by
+Shome A., Dutta A.  K., Chakrabarti S. IEEE Transaction on Vehicular Technology (accepted/In-press)  - (2021)
+
+ML Criterion based Signal Detection of a MIMO-OFDM System using Quantum and Semi-Quantum Assisted Modified DHA/BBHT Search Algorithm
+by
+Mondal S., Laskar M.  R., Dutta A.  K. IEEE Transaction on Vehicular Technology (accepted/in-press)  1-11 (2021)
+
+Performance Analysis of Dipole Antenna based Planar Arrays with Mutual Coupling and Antenna Position Error in mmWave Hybrid System
+by
+Azam M., Dutta A.  K., Mukherjee A. IEEE Transaction on Vehicular Technology (accepted/In-press)  1-10 (2021)
+
+Throughput Assessment of Non-linear Energy Harvesting Secondary IoT Network with Randomly Located Licensed Users and Nakagami-m Fading
+by
+Shome A., Dutta A.  K., Chakrabarti S. IEEE Transaction on Vehicular Technology (accepted/in-press)  1-7 (2021)
+
+Performance Analysis and Design of MIMO Power NOMA with Estimated Parameters Error Statistics along with SIC and Hardware Imperfections
+by
+Panchal A., Dutta A.  K. IEEE Transaction on Vehicular Technology (accepted/in-press)  1-14 (2020)
+
+Uplink Channel Estimation with Hardware Imperfections, Antenna Position Error and Channel Correlation for Nested and Linear Array Antennas
+by
+Azam M. A., Dutta A.  K., Mukherjee A. IEEE Transaction on Vehicular Technology  - (2020)
+
+Performance Analysis of Hardware Impairment Aware MMSE Receiver with Channel and CFO Estimation Error Statistics for A Large MIMO-OFDM system
+by
+Dutta A. K. IEEE Transaction on Vehicular Technology 68 11827-11837 (2019)
+
+MBER Criterion Assisted Power NOMA Design and Performance Analysis with Estimated Channel
+by
+Dutta A. K. IEEE Transaction on Vehicular Technology 68 11816-11826 (2019)
+
+Minimum Error Probability MIMO-Aided Relaying: Multi-hop, Parallel and Cognitive Designs
+by
+Dutta A. K., Hari K. , Hanzo L. , Mehta N. , Murthy C. IEEE Transaction on Vehicular Technology 66 5435-5440 (2016)
+
+Minimum-Error-Probability CFO Estimation for Multiuser MIMO-OFDM Systems
+by
+Dutta A. K., Hari K. , Hanzo L. IEEE Transaction on Vehicular Technology 64 2804-2818 (2015)
+
+Channel Estimation Relying on the Minimum Bit Error Ratio Criterion for BPSK and QPSK Signals
+by
+Dutta A. K., Hari K. , Hanzo L. IET Transaction on Communication 8 69-76 (2014)
+
+Linear Transceiver Design for an Amplify-and-Forward Relay Based on the MBER Criterion
+by
+Dutta A. K., Hari K. , Hanzo L. IEEE Transaction on Communication 62 3765-3777 (2014)
+
+Advances in base-and mobile-station aided cooperative wireless communication: An overview
+by
+Zang R., Wang L. , Hari K. , Hanzo L. , Dutta A.  K. IEEE Vehicular Technology Magazine 8 57-69 (2013)
+
+Patent
+
+A SYSTEM OF AN ADAPTIVE DPD OF FRONTEND RGB LEDS FOR AN IEEE-802.15.7 BASED TRANSMITTER
+by
+Roy G., Dutta A.  K.   - (2025)
+
+METHOD AND SYSTEM FOR EFFICIENT LOW-LATENCY AND TRAFFIC AWARE DYNAMIC BANDWIDTH ALLOCATION FOR PASSIVE OPTICAL NETWORKS
+by
+Poyekar S., Samanta A. , Adhya A. , Dutta A.  K.   - (2025)
+
+METHOD FOR TRAINING QUANTUM NEURAL NETWORKS IN MIXED STATE  SCENARIOS
+by
+S. M., Dutta A.  K.   - (2025)
+
+PCM-FM AERONAUTICAL TELEMETRY COMMUNICATION SYSTEM WITH A MOMENTUM BASED CONSTANT MODULUS ADAPTIVE (M-CMA) BLIND EQUALIZATION METHOD
+by
+Kaiser A., Sen D. , Dutta A.  K.   - (2024)
+
+BAYESIAN QUANTUM STATE TOMOGRAPHYSYSTEM WITH ADAPTIVE LINEAR MINIMUMMEAN SQUARE ERROR METHOD
+by
+Mondal S., Dutta A.  K.   - (2024)
+
+COHERENT DIGITAL AUTOMATIC GAIN CONTROL SYSTEM AND METHOD     WITH SLIDING WINDOW MECHANISM
+by
+Kundu S., Dutta A.  K.   - (2024)
+
+DATA DISTRIBUTION AND HYBRID-AUTOMATIC REPEAT-REQUEST MANAGEMENT FOR MULTIHOP-PARALLEL RELAY TOPOLOGY
+by
+Ganguly C., Shome A. , Dutta A.  K.   - (2024)
+
+A Quantum Circuit System For Realizing Hankel Matrix Structure And A Method Thereof
+by
+Laskar M. R., Dutta A.  K.   - (2023)
+
+A Quantum Circuit System For Realizing Vandermonde Matrix and a Method Thereof
+by
+Laskar M. R., Dutta A.  K.   - (2023)
+
+METHOD AND SYSTEM FOR LOW-LATENCY PROACTIVE VIRTUALIZED CLOUD RADIO ACCESS NETWORK (LLP-VCRAN)
+by
+Samanta A., Poyekar S. , Adhya A. , Dutta A.  K.   - (2023)
+
+MULTI- HOP PARALLEL RELAY BASED NETWORKING SYSTEM AND METHOD THEREOF
+by
+Ganguly C., Shome A. , Dutta A.  K.   - (2023)
+
+QUANTUM  SYSTEM TO  IMPLEMENT  GRAPH  LAPLACIAN  OPERATOR FOR  SPECTRUM  ESTIMATION AND  A METHOD  THEREOF
+by
+Laskar M. R., Dutta A.  K.   - (2023)
+
+SPECTRAL PRECODER SYSTEM AND METHOD FOR OFDM BASED COMMUNICATION
+by
+Kundu S., Dutta A.  K.   - (2023)
+
+SYSTEM AND METHOD TO CHARACTERIZE AN UNKNOWN QUANTUM STATE AND OBTAIN PHYSICALLY RELIABLE ESTIMATE OF THE UNKNOWN QUANTUM STATE THEREOF
+by
+Mondal S., Dutta A.  K.   - (2023)
+
+SYSTEM FOR DEPLOYMENT OF THE TWO-WAY RELAY NETWORK INVOLVING ITERATIVE VARIATIONAL BAYESIAN INFERENCE BASED CHANNEL ESTIMATION AND A METHOD THEREOF
+by
+Bera S., Sen D. , Dutta A.  K.   - (2023)
+
+A Composite Quantum Architecture For Quantum Realization of Jordan-Form Based Systems
+by
+Laskar M. R., Dutta A.  K.   - (2022)
+
+Optimizing MRC coefficients for RAKE receiver for increasing SNR.  (US Patent no. 11025295)
+by
+Dutta A. K., Srinivasan R. , Mohammad A.   - (2021)
+
+Low overhead and timing improved architecture for performing error checking and correction for memories and buses in system-on-chips, and other circuits, systems and processes-Part-II. (US patent no. 8438344)
+by
+Dutta A. K., Parekhji R. , Kumar S. , Ravi  S.   - (2010)
+
+Low overhead and timing improved architecture for performing error checking and correction for memories and buses in system-on-chips, and other circuits, systems and processes. Part-I (US patent No. 8671329)
+by
+Dutta A. K., Parekhji R. , Kumar S. , Ravi S.   - (2010)
+
+On-chip seed generation using boolean functions for LFSR re-seeding based logic BIST techniques for low cost field testability. (US Patent no. 8286042.)
+by
+Gangasani S., Alampally S. , Divakaran D. , Parekhji R. , Dutta A.  K., Ravi S.   - (2010)
+
+Conferences
+
+Efficient Allocation of BBU Cards in Software-Enabled CRAN Using Transformer-Based Traffic Prediction
+by
+Samanta A., Poyekar S.  C., Adhya A. , Dutta A.  K. International Telecommunication Network and Application conference  1-6 (2025)
+
+Efficient Low-Latency and Traffic Aware Dynamic Bandwidth Allocation for PON
+by
+Poyekar S., Samanta A. , Adhya A. , Dutta A.  K. IEEE International Conference on Advanced Networks and Telecommunications Systems  1-5 (2024)
+
+Performance Evaluation in presence of Beam Misalignment for Millimeter-Wave Full-Duplex Two-Way Relay Systems
+by
+Bera S., Sen D. , Dutta A.  K. IEEE VTC (Spring)  1-6 (2024)
+
+QRADCOM: Quantum Assisted Framework for Joint Detection and Estimation in Radar Communications
+by
+Naskar S., Laskar M.  R., Dutta A.  K. IEEE Vehicular Technology Conference (VTC'23)  1-6 (2023)
+
+A Proposed Quantum Classification Algorithm for Symbol Detection with Noisy Observation
+by
+Koya S., Laskar M.  R., Dutta A.  K. IEEE Vehicular Technology Conference (VTC'23)  1-6 (2023)
+
+Effect of Gaussian Correlated Channel on Uplink Channel Estimation for Massive MIMO with Nested Array at the Base Station
+by
+Azam M. A., Mukherjee A. , Dutta A.  K. IEEE, National Conference on Communication  1-5 (2020)
+
+Power Domain NOMA Design based on MBER Criterion
+by
+Dutta A. K. IEEE, National Conference on Communication (NCC)  - (2019)
+
+Channel Estimation Using Minimum Bit Error Rate Framework for BPSK Signals
+by
+Dutta A. K., Hari K. IEEE Vehicular technology conference (VTC)  1-5 (2011)
+
+DFT Implementations for Striking the Right Balance between Test Cost and Test Quality for Automotive SOCs
+by
+Dutta A. K., Alampally S. , Viswanath P. , Parekhji R. IEEE International conference on Test (ITC)  1-5 (2008)
+
+A BIST Implementation Framework for Supporting Field Testability and Configurability in an Automotive SOC
+by
+Dutta A. K., Alampally S. , Kumar A. , Parekhji R. IEEE conference on Dependable and Secure Nanocomputing  1-5 (2007)
+
+Enhancements in Deterministic BIST Implementations for Improving Test of Complex SOCs
+by
+Jain S., Abraham J. , Vooka S. , Kale S. , Dutta A.  K., Parekhji R. IEEE Conference on VLSI Test (VTS)  1-5 (2007)
+
+Symposium
+
+Timing aware transition fault pattern generation in SoC design
+by
+Dutta A. K. SNUG  55-60 (2002)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+5G Broadcast Research
+Investigation of Relay, Cognitive- Radio, Multi-User NOMA with Massive MIMO System and Initiation of Test-bed Development for 5G and Beyond
+Channel Estimation and Waveform Design in THz Communication for 6G
+Development of Adaptive Data Rate Burst and Continuous Modem for Airborne System
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Design and Implementation of Blind Equalization for Multipath Mitigation in Telemetry Link
+Testbed Deployment of XG-PON based Fronthaul Network and Transportation of 5G Traffic
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anupam Shome (2023)
+
+Area of Research:
+Signal processing for cognitive radio
+
+Thesis Title:
+Performance Analysis of Underlay Cooperative Cognitive Radio Network in Energy Harvesting Scenario
+
+
+
+
+
+Dheerajlal T D (2025)
+
+Area of Research:
+Wireless communication (PHY layer)
+
+Thesis Title:
+MB-OFDM based Waveform Design for Wideband THz Communication Systems
+
+
+
+
+
+Md Afaque Azam (2022)
+
+Area of Research:
+Convex Optimization in Signal Processing and Machine Learning
+
+Thesis Title:
+Performance Analysis of MIMO System with Beamforming and Impairments for Digital and Hybrid Architecture
+
+
+
+
+
+Mostafizur Rahaman Laskar (2025)
+
+Area of Research:
+Quantum Signal Processing  and Optimization
+
+Thesis Title:
+Quantum Architecture and Algorithms for Structured Hamiltonian Operators with Efficient Gate Complexity and its Application to Signal Processing
+
+
+
+MS
+Students
+
+
+
+Aunullah Qaiser (2024)
+
+Area of Research:
+Design and Implementation of Algorithms for Telemetry
+
+Thesis Title:
+Design and Implementation of Blind Equalization Techniques for Radio Telemetry
+
+
+
+
+
+Avigyan Samanta (2025)
+
+Area of Research:
+Optical Communication and networks
+
+Thesis Title:
+Design of software-enabled 10-gigabit TDM-PON systems and testbed development on FPGA
+
+
+
+
+
+Poyekar Shubham Chandrakant Chitra (2025)
+
+Area of Research:
+Optical Communication and networks
+
+Thesis Title:
+Design of Efficient Dynamic Bandwidth Allocation Scheme for XG-PON and Testbed Development on FPGA
+
+
+
+
+
+Sreeparna Kundu (2024)
+
+Area of Research:
+THz communication
+
+Thesis Title:
+Design and Implementation of a Multi-Band OFDM Based Transceiver on Hardware with System Non-Linearity Compensation
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

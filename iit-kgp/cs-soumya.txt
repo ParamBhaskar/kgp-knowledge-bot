@@ -1,0 +1,1596 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Soumyajit Dey
+
+
+
+Associate Professor
+
+Computer Science and Engineering
+
+
+
+
+soumya@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Head, Centre for Computational and Data Sciences
+
+Chairperson, Kshitij
+
+
+
+Research Areas
+
+
+
+Real-time Cyber-Physical Systems
+
+High performance computing
+
+Formal Methods
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+
+Dr. Soumyajit Dey  joined the department in 2013. He did his B.E. in Electronics and Telecommunication Engg. from Jadavpur University, Kolkata, India. He did his Masters and PhD degree in Computer Science and Engg. from IIT Kharagpur, India.
+He leads the `High Performance Real-time Computing Laboratory (HiPRC) in Computer Science and Engg. Dept, IIT Kharagpur, India. His research interests include 1) Autonomous Trustworthy Cyber Physical Systems (CPS) design, 2) Formal Methods, 3) Real time scheduling, 4) GPGPU optimizations.
+He has served as reviewer in 10 IEEE/ACM transactions and as PC member in DAC, RTSS, DATE, ICCPS, VLSI, VDAT, DSD, SPACE conferences. He has also organized special sessions on CPS in DSD 2020/21/22/23, DATE 2021. He is the winner of best design award in VLSI 2006 and has an honourable mention in VLSI 2019. He was awarded the Faculty Excellence Award in Associate Professor category by IIT Kharagpur in 2024.
+
+For more information, please check
+http://cse.iitkgp.ac.in/~soumya/
+
+
+
+All Publications
+
+
+Multi-rate Sampling for Power-Performance Trade-off in Embedded Control
+by
+Dasgupta P., Dey S. ,  R.  R.,  S.  D.  IEEE Embedded Systems Letters 8 77-80 (2016)
+
+An Approach to Architectural Enhancement for Embedded Speech Applications
+by
+Soumyajit Dey, Susmit Biswas, Arijit Mukhopadhyay Anupam Basu  International Conference on VLSI Design  - (2006)
+
+RELSPEC: A Framework for Reliability Aware Design of Component based Embedded Systems
+by
+Dey S., Chakrabarti P.  P., Ghosh S.  K.,  P.  V., Vadlamudi S.  G.,  A.  H.  Design Automation for Embedded Systems 21 37-87 (2017)
+
+A Tag Machine based Performance Evaluation Method for Job-Shop Schedules
+by
+Soumyajit Dey, Dipankar Sarkar, Anupam Basu  IEEE Transaction CAD 29(7) 1028-1041 (2010)
+
+Architectural Optimizations for Text to Speech Synthesis in Embedded Systems
+by
+Soumyajit Dey, Monu Kedia, Anupam  ASP-DAC  - (2007)
+
+Adaptive Sharing of Sampling Rates among Software Based Controllers
+by
+Rajorshee Raha, Soumyajit Dey, Pallab Dasgupta  IEEE Multi - Conference on System and Control (MSC)  - (2015)
+
+Integrating Formal Methods with Testing for Reliability Estimation of Component Based Systems
+by
+Debasmita Lohar, Soumyajit Dey  International Symposium on Software Reliability Engineering (ISSRE), Industry Track  - (2015)
+
+RELSPEC: A Framework for Early Reliability Refinement of Embedded Applications
+by
+Saurav Kumar Ghosh, Aritra Hazra and Soumyajit Dey  IEEE International Conference on VLSI Design  - (2015)
+
+An Approach to Software Performance Evaluation on Customized Embedded Processors
+by
+Soumyajit Dey, Monu Kedia, Anupam Basu  International Conference on VLSI Design  - (2008)
+
+Embedded Support Vector   Machine: Architectural Enhancements and Evaluation
+by
+Soumyajit Dey, Monu Kedia, Niket Agarwal, Anupam Basu  International Conference on VLSI Design  - (2007)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+An AI-enabled Framework for Responsibility Allocation in Road Accident Scenarios
+IIT Bhilai Innovation and Technology Foundation (IBITF)
+RL based Beamforming for JCAS Safe Causal and Verifiable
+ERICSSON INDIA PRIVATE LIMITED
+Safe Reinforcement Learning for Neural Network Controlled Autonomous CPS
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Synopsys CAD Laboratory Project Phase II
+Synopsys Inc.
+Towards Secure and Resilient Collaborative Autonomous Driving CoAD
+INDIAN INSTITUTE OF TECHNOLOGY JODHPUR,Department of Science and Technology (International Cooperation Division)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of Secured Hardware and Automotive Systems
+IHUB NTIHAC Foundation,Department of Science and Technology (DST)
+Nodal Center in HPC and AI at IIT Kharagpur under National Supercomputing Mission (NSM)
+Centre for Development of Advanced Computing
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Akash Bhattacharya
+
+Area of Research:
+Intelligent Cyber Physical Systems
+
+
+
+
+
+Anik Roy
+
+Area of Research:
+Rsource Allocation in 5G Networks
+
+
+
+
+
+Arkaprava Sain
+
+Area of Research:
+Automotive Security
+
+
+
+
+
+Ashiqur Rahaman Molla
+
+Area of Research:
+
+
+
+
+
+
+Gulabi Mandal
+
+Area of Research:
+Safe and Secure Cyber Physical System Design
+
+
+
+
+
+Ishan Sahu
+
+Area of Research:
+Learning Enabled Cyber Physical Systems
+
+
+
+
+
+Jagriti Singh
+
+Area of Research:
+GPU optimizations for Real time Systems
+
+
+
+
+
+Shreyasee Patra
+
+Area of Research:
+GPU architectures and optimizations
+
+
+
+
+
+Somnath Hazra
+
+Area of Research:
+Artificial Intelligence
+
+
+
+
+
+Soumyadyuti Ghosh
+
+Area of Research:
+CPS Security
+
+
+
+
+
+Suman Maiti
+
+Area of Research:
+Security of Cyber Physical Systems
+
+
+
+
+
+Sunandan Adhikary
+
+Area of Research:
+Formal Methods for Cyber Physical Systems
+
+
+
+MS
+Students
+
+
+
+Anjana B
+
+Area of Research:
+Security of Cyber Physical Systems
+
+
+
+
+
+Debnath Pramanik
+
+Area of Research:
+AI guided HPC Cluster scheduling
+
+
+
+
+
+Suraj Singh
+
+Area of Research:
+Design and Validation of Cyber Physical Systems
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Faculty Excellence Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Harnessing Machine Learning in Dynamic Thermal Management in Embedded CPU-GPU Platforms
+by
+Maity S., Majumdar A. , Roy R. , Hota A.  R., Dey S. ACM Transactions on Design Automation of Electronic Systems 30 19.1-19.32 (2025)
+
+Harnessing Machine Learning in Dynamic Thermal Management in Embedded CPU-GPU Platforms
+by
+Maity S., Majumder A., Roy R., Hota A., Dey S. ACM Transactions on Design Automation of Electronic Systems 30 - (2025)
+
+Revisiting Dynamic Scheduling of Control Tasks: A Performance-Aware Fine-Grained Approach
+by
+Adhikary S., Koley I., Ghosh S.K., Ghosh S., Dey S. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 43 3662-3673 (2024)
+
+Multi-Stream Scheduling of Inference Pipelines on Edge Devices - A DRL Approach
+by
+Pereira D., Ghosh S., Dey S. ACM Transactions on Design Automation of Electronic Systems 29 - (2024)
+
+Co-Designing Perception-Based Autonomous Systems on CPU-GPU Platforms
+by
+Singh S., Molla A.R., Mondal A., Dey S. IEEE Embedded Systems Letters 16 357-360 (2024)
+
+CAD Support for Security and Robustness Analysis of Safety-critical Automotive Software
+by
+Koley I., Dey S., Mukhopadhyay D., Singh S., Lokesh L., Ghotgalkar S.V. ACM Transactions on Cyber-Physical Systems 7 - (2023)
+
+FGFS: Feature Guided Frontier Scheduling for SIMT DAGs
+by
+Ghose A., Dey S. Journal of Supercomputing  - (2022)
+
+Safe and Stable RL (S2RL) Driving Policies Using Control Barrier and Control Lyapunov Functions
+by
+Gangopadhyay B., Dasgupta P., Dey S. IEEE Transactions on Intelligent Vehicles  - (2022)
+
+PySchedCL: Leveraging Concurrency in Heterogeneous Data-Parallel Systems
+by
+Ghose A., Singh S., Kulaharia V., Dokara L., Maity S., Dey S. IEEE Transactions on Computers  - (2021)
+
+SMT-based Verification of Safety-Critical Embedded Control Software
+by
+Adhikary S., Gurung A. , Thakkar J. , Bruto Da Costa A.  A., Dey S. , Hazra A. , Dasgupta P. IEEE Embedded System Letters (ESL) 13 138-141 (2021)
+
+A Programmable Open Architecture Testbed for CPS Education
+by
+Ghosh S., Mondal A., Kindt P.H., Sharma P., Agarwal Y., Dey S., Deb A.K., Chakraborty S. IEEE Design and Test 37 31-38 (2020)
+
+SMT-based Verification of Safety-Critical Embedded Control Software
+by
+Adhikary S., Gurung A., Thakkar J., Da Costa A.B., Dey S., Hazra A., Dasgupta P. IEEE Embedded Systems Letters  - (2020)
+
+A Hierarchical HVAC Control Scheme for Energy-aware Smart Building Automation
+by
+Jana R.L., Dey S., Dasgupta P. ACM Transactions on Design Automation of Electronic Systems 25 - (2020)
+
+Pattern Guided Integrated Scheduling and Routing in Multi-hop Control Networks
+by
+Dey S., Dasgupta P. , Ghosh S. ACM Transactions on Embedded Computing Systems  - (2020)
+
+Performance-Driven Post-Processing of Control Loop Execution Schedules
+by
+Ghosh S., Dey S., Dasgupta P. ACM Transactions on Design Automation of Electronic Systems 26 - (2020)
+
+Reliable and Secure Design-Space-Exploration for Cyber-Physical Systems
+by
+Ghosh S.K., Jaffer Sheriff R.C., Jain V., Dey S. ACM Transactions on Embedded Computing Systems 19 - (2020)
+
+Automated planning for finding alternative bug traces
+by
+Jana R.L., Dey S., Mondal A., Dasgupta P. IET Computers and Digital Techniques 14 322-335 (2020)
+
+Safe is the new Smart: PUF-based Authentication for Load Modification-Resistant Smart Meters
+by
+Harishma B., Matthew P. , Patranabish S. , Chatterjee U. , Agarwal U. , Maheshwary M. , Dey S. , Mukhopadhyay D. IEEE Transactions on Dependable and Secure Computing  - (2020)
+
+Performance, Security Tradeoffs in Secure Control
+by
+Ghosh S.K., Dey S., Mukhopadhyay D. IEEE Embedded Systems Letters 11 102-105 (2019)
+
+Synthesizing Performance-aware (m,k)-firm Control Execution Patterns under Dropped Samples
+by
+Ghosh S., Dey S. , Dasgupta P. IET Computers & Digital Techniques 13 - (2019)
+
+Algorithmic Approaches for optimizing Electronic Control Unit time using Multi-rate Sampling
+by
+Raha R., Dey S. , Dasgupta P. Journal of Control Theory and Technology 16 173-190 (2018)
+
+Co-synthesis of Loop Execution Patterns for Multi-Hop Control Networks
+by
+Dey S., Dasgupta P. , Ghosh S. IEEE Embedded Systems Letters 10 - (2018)
+
+RELSPEC: A Framework for Reliability Aware Design of Component based Embedded Systems
+by
+Dey S., Chakrabarti P.  P., Ghosh S.  K.,  P.  V., Vadlamudi S.  G.,  A.  H. Design Automation for Embedded Systems 21 37-87 (2017)
+
+A Structured Methodology for Pattern based Adaptive Scheduling in Embedded Control
+by
+Dey S., Dasgupta P. , Ghosh S. , Dutta S. ACM Transactions on Embedded Computing Systems (TECS) 16 - (2017)
+
+A Framework for OpenCL Task Scheduling on Heterogeneous Multicore
+by
+Dey S., Mitra P. , Dokara L. , Ghosh A. Parallel Processing Letters  - (2017)
+
+Multi-rate Sampling for Power-Performance Trade-off in Embedded Control
+by
+Dasgupta P., Dey S. ,  R.  R.,  S.  D. IEEE Embedded Systems Letters 8 77-80 (2016)
+
+A Kleene Algebra of Tagged System Actors for Reasoning about Heterogeneous Embedded Systems
+by
+Soumyajit Dey, Dipankar Sarkar, Anupam Basu IEEE Transaction Computers 62(10) 1917-1931 (2013)
+
+Modeling and Analysis of Embedded Multimedia Applications using Colored Petri Nets
+by
+Dey Et. Al.  S. International Journal of Modeling, Simulation, and Scientific Computing 2 - (2011)
+
+A Kleene Algebra of Tagged System Actors
+by
+Dey S. IEEE Embedded Systems Letters 3(1) 28-31 (2011)
+
+A Tag Machine based Performance Evaluation Method for Job-Shop Schedules
+by
+Soumyajit Dey, Dipankar Sarkar, Anupam Basu IEEE Transaction CAD 29(7) 1028-1041 (2010)
+
+Shruti - An Embedded Text to Speech System for Indian Languages
+by
+Dey Et. Al. S. IEE Proceedings on Software Engineering 153 - (2006)
+
+Conferences
+
+â  Hello? Is There Anybody inÂ There?â   Leakage Assessment ofÂ Differential Privacy Mechanisms inÂ Smart Metering Infrastructure
+by
+Ghosh S., Alam M., Dey S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14585 LNCS 163-189 (2024)
+
+MAGNets: Micro-Architectured Group Neural Networks
+by
+Dey S., Gangopadhyay B., Dasgupta P., Dey S. Proceedings of the International Joint Conference on Autonomous Agents and Multiagent Systems, AAMAS 2024-May 2650-2658 (2024)
+
+An Adaptive Interpretable Safe-RL Approach for Addressing Smart Grid Supply-Side Uncertainties
+by
+Dey S., Verma P., Dasgupta P., Dey S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14847 LNAI 116-136 (2024)
+
+DRL-based Multi-Stream Scheduling of Inference Pipelines on Edge Devices
+by
+Pereria D., Ghosh S., Dey S. Proceedings of the IEEE International Conference on VLSI Design  324-329 (2024)
+
+P2BPO: Permeable Penalty Barrier-Based Policy Optimization for Safe RL
+by
+Dey S., Dasgupta P., Dey S. Proceedings of the AAAI Conference on Artificial Intelligence 38 21029-21036 (2024)
+
+Thinking Beyond Bus-off: Targeted Control Falsification in CAN
+by
+Koley I., Adhikary S., Dey S. Proceedings - 15th ACM/IEEE International Conference on Cyber-Physical Systems, ICCPS 2024  33-44 (2024)
+
+Certifying Learning-Enabled Autonomous Cyber Physical Systems - A Deployment Perspective
+by
+Singh S., Hazra S., Dey S., Dey S. Proceedings of the IEEE International Conference on VLSI Design  270-275 (2024)
+
+PruVer: Verification Assisted Pruning forÂ Deep Reinforcement Learning
+by
+Gangopadhyay B., Dasgupta P., Dey S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14325 LNAI 137-149 (2024)
+
+Adaptive Protection of Power Grids against Stealthy Load Alterations
+by
+Balabhaskara A., Adhikary S., Koley I., Dey S., Hota A.R. Proceedings - 15th ACM/IEEE International Conference on Cyber-Physical Systems, ICCPS 2024  285-286 (2024)
+
+Addressing Permutation Challenges in Multi-Agent Reinforcement Learning
+by
+Hazra S., Dasgupta P., Dey S. Proceedings of the International Joint Conference on Autonomous Agents and Multiagent Systems, AAMAS 2024-May 2303-2305 (2024)
+
+Work-in-Progress: Securing Safety-Critical Control Tasks with Attack-aware Multi-Rate Scheduling
+by
+Sain A., Singh S., Adhikary S., Koley I., Dey S. Proceedings of the IEEE Real-Time and Embedded Technology and Applications Symposium, RTAS 2023-May 345-348 (2023)
+
+Safe Reinforcement Learning through Phasic Safety Oriented Policy Optimization
+by
+Dey S., Dasgupta P., Dey S. CEUR Workshop Proceedings 3381 - (2023)
+
+Safety Aware Neural Pruning for Deep Reinforcement Learning
+by
+Gangopadhyay B., Dasgupta P., Dey S. Proceedings of the 37th AAAI Conference on Artificial Intelligence, AAAI 2023 37 16212-16213 (2023)
+
+Counterexample-Guided Policy Refinement in Multi-Agent Reinforcement Learning
+by
+Gangopadhyay B., Dasgupta P., Dey S. Proceedings of the International Joint Conference on Autonomous Agents and Multiagent Systems, AAMAS 2023-May 1606-1614 (2023)
+
+Adaptive CUSUM-Based Residue Analysis for Stealthy Attack Detection in Cyber-Physical Systems
+by
+Bhattacharya A., Adhikary S., Koley I., Majumder A., Dey S. ICCPS 2023 - Proceedings of the 2023 ACM/IEEE 14th International Conference on Cyber-Physical Systems with CPS-IoT Week 2023  270-271 (2023)
+
+Design and Deployment of Resilient Control Execution Patterns: A Prediction, Mitigation Approachâ
+by
+Koley I., Adhikary S., Sain A., Dey S. ICCPS 2023 - Proceedings of the 2023 ACM/IEEE 14th International Conference on Cyber-Physical Systems with CPS-IoT Week 2023  166-176 (2023)
+
+Targeted Attack Synthesis for Smart Grid Vulnerability Analysis
+by
+Maiti S., Balabhaskara A., Adhikary S., Koley I., Dey S. CCS 2023 - Proceedings of the 2023 ACM SIGSAC Conference on Computer and Communications Security  2576-2590 (2023)
+
+Optimizing RSU Placements for Securing Vehicle Platoon Against False Data Injection Attacksâ
+by
+Roy A., Koley I., Adhikary S., Dey S. ICCPS 2023 - Proceedings of the 2023 ACM/IEEE 14th International Conference on Cyber-Physical Systems with CPS-IoT Week 2023  251-252 (2023)
+
+Imperative Action Masking forÂ Safe Exploration inÂ Reinforcement Learning
+by
+Dey S., Bhat S., Dasgupta P., Dey S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14127 LNAI 130-142 (2023)
+
+Future aware Dynamic Thermal Management in CPU-GPU Embedded Platforms
+by
+Maity S., Roy R., Majumder A., Dey S., Hota A.R. Proceedings - Real-Time Systems Symposium 2022-December 396-408 (2022)
+
+Future aware Dynamic Thermal Management in CPU-GPU Embedded Platforms
+by
+Maity S., Roy R. , Majumdar A. , Dey S. , Hota A.  R. 43rd IEEE Real-Time Systems Symposium (RTSS)  - (2022)
+
+Work-in-Progress: Control Skipping Sequence Synthesis to Counter Schedule-based Attacks
+by
+Adhikary S., Koley I., Maity S., Dey S. Proceedings - Real-Time Systems Symposium 2022-December 491-494 (2022)
+
+SMarT: A SMT Based Privacy Preserving Smart Meter Streaming Methodology
+by
+Ghosh S., Dey S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13783 LNCS 267-286 (2022)
+
+Orchestration of Perception Systems for Reliable Performance in Heterogeneous Platforms
+by
+Ghose A., Maity S., Kar A., Dey S. Proceedings -Design, Automation and Test in Europe, DATE 2021-February 1757-1762 (2021)
+
+Work-In-Progress: Cooling by Core-idling: Thermal-aware Thread Scheduling for Mobile Multicore Processors
+by
+Maity S., Ghose A., Dey S., Park S., Chakrabarty S. Proceedings - Real-Time Systems Symposium 2021-December 520-523 (2021)
+
+Proactive feedback for networked CPS
+by
+Ghosh S., Mondal A., Roy D., Kindt P.H., Dey S., Chakraborty S. Proceedings of the ACM Symposium on Applied Computing  164-173 (2021)
+
+Catch Me If You Learn: Real-Time Attack Detection and Mitigation in Learning Enabled CPS
+by
+Koley I., Adhikary S., Dey S. Proceedings - Real-Time Systems Symposium 2021-December 136-148 (2021)
+
+Co-designing Intelligent Control of Building HVACs and Microgrids
+by
+Masburah R., Sinha S., Jana R.L., Dey S., Zhu Q. Proceedings - 2021 24th Euromicro Conference on Digital System Design, DSD 2021  457-464 (2021)
+
+Demand Manipulation Attack Resilient Privacy Aware Smart Grid Using PUFs and Blockchain
+by
+Ghosh S., Chatterjee U., Chatterjee D., Masburah R., Mukhopadhyay D., Dey S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12809 LNCS 252-275 (2021)
+
+Adaptive Learning Based Building Load Prediction for Microgrid Economic Dispatch
+by
+Masburah R., Jana R.L., Khan A., Xu S., Lan S., Dey S., Zhu Q. Proceedings -Design, Automation and Test in Europe, DATE 2021-February 72-75 (2021)
+
+Thermal-aware Adaptive Platform Management for Heterogeneous Embedded Systems
+by
+Maity S., Ghose A., Dey S., Biswas S. ACM Transactions on Embedded Computing Systems 20 - (2021)
+
+Skip to Secure: Securing Cyber-Physical Control Loops with Intentionally Skipped Executions
+by
+Adhikary S., Koley I., Ghosh S.K., Ghosh S., Dey S., Mukhopadhyay D. CPSIOTSEC 2020 - Proceedings of the 2020 Joint Workshop on CPS and IoT Security and Privacy  81-86 (2020)
+
+State Estimation for Attack Detection in Vehicle Platoon using VANET and Controller Model
+by
+Kremer P., Koley I., Dey S., Park S. 2020 IEEE 23rd International Conference on Intelligent Transportation Systems, ITSC 2020  - (2020)
+
+Thermal load-aware adaptive scheduling for heterogeneous platforms
+by
+Maity S., Ghose A., Dey S., Biswas S. Proceedings - 33rd International Conference on VLSI Design, VLSID 2020 - Held concurrently with 19th International Conference on Embedded Systems  125-130 (2020)
+
+Toward Secure Composition of Integrated Circuits and Electronic Systems: On the Role of EDA
+by
+Knechtel J., Kavun E. , Regazzoni F. , Heuser A. , Chattopadhyay A. , Dey S. , Mukhopadhyay D. , Fei Y. , Belenky Y. , Levi I. , Güneysu T. , Schaumont P. , Polian I. DATE  - (2020)
+
+Formal Synthesis of Monitoring and Detection Systems for Secure CPS Implementations
+by
+Koley I., Ghosh S.K., Dey S., Mukhopadhyay D., Kashyap A.K.N., Kumar Singh S., Lokesh L., Purakkal J.N., Sinha N. Proceedings of the 2020 Design, Automation and Test in Europe Conference and Exhibition, DATE 2020  314-317 (2020)
+
+Synthesizing performance-aware m,k-firm control execution patterns under dropped samples
+by
+Ghosh S., Dey S., Dasgupta P. Proceedings - 32nd International Conference on VLSI Design, VLSID 2019 - Held concurrently with 18th International Conference on Embedded Systems, ES 2019  1-6 (2019)
+
+Security-driven Codesign with Weakly-hard Constraints for Real-time Embedded Systems
+by
+Liang H., Wang Z. , Roy D. , Dey S. , Chakraborty S. , Zhu Q. ICCD  - (2019)
+
+Design and validation of fault-tolerant embedded controllers
+by
+Ghosh S.K., Dey S., Goswami D., Mueller-Gritschneder D., Chakraborty S. Proceedings of the 2018 Design, Automation and Test in Europe Conference and Exhibition,  DATE 2018 2018-January 1283-1288 (2018)
+
+Reliability Aware Real Time Scheduling Strategies for Heterogeneous Embedded Systems
+by
+Ghosh S.K., Nanda A., Dey S. Proceedings - Annual Reliability and Maintainability Symposium 2018-January - (2018)
+
+Verifying Stability Guarantees of Control Software Implementations in the Presence of Sensor Level Faults
+by
+Dey S., Lohar D. , Das D. , Ghosh S.  K. EMSOFT  - (2017)
+
+A Structured Methodology for Pattern based Adaptive Scheduling in Embedded Control
+by
+Dey S., Ghosh S. , Dasgupta P. EMSOFT  - (2017)
+
+SERD: A Simulation Framework for Estimation of System Level Reliability Degradation
+by
+Dey S., Ghosh S.  K. DATE  - (2017)
+
+Failure Estimation of Behavioral Specifications
+by
+Dey S., Lohar D. , Dunaboyina A. , Das D. SETTA  - (2016)
+
+Synthesis of Scheduler Automata Guaranteeing Stability and Reliability of Embedded Control Systems
+by
+Ghosh S. K., Mondal A. , Dutta S. , Hazra A. , Dey S. 20th International Symposium on VLSI Design and Testing (VDAT)  - (2016)
+
+Planning Based Guided Reconstruction of Corner Cases in Architectural Validation
+by
+Jana R., Kuchibhotla S. , Dey S. , Dasgupta P. VDAT  - (2016)
+
+Divergence Aware Automated Partitioning of OpenCL Workloads
+by
+Ghose A., Dey S. , Mitra P. , Chaudhury M. ISEC  - (2016)
+
+Scheduling of Controllers' Update-rates for Residual Bandwidth Utilization
+by
+Zamani M., Dey S. , Mohamed S. , Dasgupta P. , Jr. M.  M. FORMATS  - (2016)
+
+Timing Analysis of Safety-Critical Automotive Software: The AUTOSAFE Tool Flow
+by
+Becker M., Mohamad S. , Albers K. , Chakrabarti P.  P., Chakraborty S. , Dasgupta P. , Dey S. , Metta R. ASPSEC 2015  385-392 (2015)
+
+Multi-mode Sampling Period Selection for Embedded Real-Time Control - Work in Progress
+by
+Dey Et. Al.  S. DAC  - (2014)
+
+Synthesis of Sampling Modes for Adaptive Control
+by
+Raha R., Hazra A. , Mondal A. , Dey S. , Chakrabarti P.  P., Dasgupta P. 4th IEEE International Conference on Control System, Computing and Engineering (ICCSCE)  294-299 (2014)
+
+A temporal constraint based planning approach for city tour and travel plan generation
+by
+Dey Et. Al.  S. IHCI  - (2012)
+
+An Iconic and keyboard based Communication Tool for People with Multiple Disabilities
+by
+Dey Et. Al.  S. Techsym  - (2010)
+
+Embedded Sanyog: a Portable Communication Tool for People with Multiple Disabilities
+by
+Dey Et. Al.  S. EISE  - (2009)
+
+Sanyog: An Iconic Communication Aid for Children Suffering from Cerebral Palsy and Motor Neuron Disorders
+by
+Mukhopadhyay A., Dey S. , Saraswat P. , Basu Et. Al.  A. International Conference on VLSI Design 2006 - Student Design Contest  - (2006)
+
+Macro-cell placement and Routing in VLSI using Genetic Algorithms
+by
+Dey S. CODIS  - (2004)
+
+
+Integrating Formal Methods with Testing for Reliability Estimation of Component Based Systems
+by
+Debasmita Lohar, Soumyajit Dey International Symposium on Software Reliability Engineering (ISSRE), Industry Track  - (2015)
+
+Adaptive Sharing of Sampling Rates among Software Based Controllers
+by
+Rajorshee Raha, Soumyajit Dey, Pallab Dasgupta IEEE Multi - Conference on System and Control (MSC)  - (2015)
+
+RELSPEC: A Framework for Early Reliability Refinement of Embedded Applications
+by
+Saurav Kumar Ghosh, Aritra Hazra and Soumyajit Dey IEEE International Conference on VLSI Design  - (2015)
+
+An Approach to Software Performance Evaluation on Customized Embedded Processors
+by
+Soumyajit Dey, Monu Kedia, Anupam Basu International Conference on VLSI Design  - (2008)
+
+Architectural Optimizations for Text to Speech Synthesis in Embedded Systems
+by
+Soumyajit Dey, Monu Kedia, Anupam ASP-DAC  - (2007)
+
+Embedded Support Vector   Machine: Architectural Enhancements and Evaluation
+by
+Soumyajit Dey, Monu Kedia, Niket Agarwal, Anupam Basu International Conference on VLSI Design  - (2007)
+
+An Approach to Architectural Enhancement for Embedded Speech Applications
+by
+Soumyajit Dey, Susmit Biswas, Arijit Mukhopadhyay Anupam Basu International Conference on VLSI Design  - (2006)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Static analysis based partitioning technique for GPGPU programs
+An OpenCL Runtime System for Scheduling Data Parallel Workloads on Heterogeneous Clusters
+Robustness Analysis of Automotive Control Systems
+Architectural and Algorithmic Optimizations for Speech Based Communication Interfaces on Mobile Device
+A Software Tool for the Planning and Design of Smart Micro Power Grids (Proposal ID - 6158)
+Intel embedded innovation lablet
+Exploring Formal Methods for Smart Grid Privacy and Security
+Implementation of Monitors and Secure Manoeuvres for SemiAutonomous Connected Vehicle Platoons
+Intelligent ADAS Task Management on Heterogeneous Automotive Architectures
+Implementation of Monitors and Secure Manoeuvres for Semi-Autonomous Connected Vehicle Platoons
+Implementation of Monitors and Secure Manoeuvres for Semi-Autonomous Connected Vehicle Platoons
+Synthesizing test programs as directed test families for incremental CPU validation
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A Software Tool for the Planning and Design of Smart MicroPower Grids (Proposal ID - 6158)(IIT Gwahati)
+Architecture-aware timing analysis and optimization of safety-critical automotive software (AUTOSAFE)
+Cyber Security Research in CPS
+Development of a Hybrid Continuum to Atomistic Scale Solver for Multiscale Flow Problems
+Development of a Laboratory on Novel Electronics Control and Software for Transport by EV (NECST-EV)
+FMSAFE: A Networked Centre for Formal Methods in Validation and Certification Procededures for Safety - Critical ICT Systems
+FMSAFE: A Networked Centre for Formal Methods in Validation and Certification Procededures for Safety - Critical ICT Systems at IIT Kharagpur
+Opened & Intelligent Plug-in Hybrid Electric Vehicle (PHEV) Technologies for Smart Indian Cities  (UAY_I_IITKGP_019)
+RTOS Validation and Development Support
+Safety Assurance in Automotive Electronics
+Transportation Cyber-Physical Systems (Proposal ID:1330)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anirban Ghose (2023)
+
+Area of Research:
+Compilation and Runtime Techniques for High performance Architectures
+
+Thesis Title:
+Runtime Systems and Mapping Schemes for GPGPU DAG Scheduling
+
+
+
+
+
+Danny Jeron Pereira (2025)
+
+Area of Research:
+High Performance Computing
+
+Thesis Title:
+Efficient Scheduling of Object Detection Pipelines on Embedded GPGPUs
+
+
+
+
+
+Ipsita Koley (2024)
+
+Area of Research:
+HW/SW techniques for Automotive Safety and Security
+
+Thesis Title:
+Building Attack-Resilient Cyber-Physical Systems: Vulnerability Analysis To Resource-Efficient Security Framework Design
+
+
+
+
+
+Rajib Lochan Jana (2021)
+
+Area of Research:
+Formal Fethods for Embedded System Design
+
+Thesis Title:
+Hierarchical Planning and Control in Model-based Design of Systems and Circuits
+
+
+
+
+
+Saurav Kr Ghosh (2020)
+
+Area of Research:
+Formal Analysis of probabilistic programs
+
+Thesis Title:
+Formal Methods and Algorithms for the Reliability Analysis of Component based Cyber-Physical Systems
+
+
+
+
+
+Srijeeta Maity (2024)
+
+Area of Research:
+High Performance Runtime Systems
+
+Thesis Title:
+Thermal Aware Dynamic Resource Management in Heterogeneous Computing Platforms
+
+
+
+
+
+Sudakshina Dutta (2018)
+
+Area of Research:
+Formal Verification of systems
+
+Thesis Title:
+Validation of Optimizing and Parallelizing Transformations using Dependence Graph Abstraction
+
+
+
+
+
+Sumana Ghosh (2019)
+
+Area of Research:
+Formal Verification
+
+Thesis Title:
+A Formal Approach towards Pattern Guided Scheduling in Embedded Control Systems
+
+
+
+
+
+Sumanta Dey (2025)
+
+Area of Research:
+Artificial Intelligence
+
+Thesis Title:
+Methods For Safety Augmentation In Reinforcement Learning
+
+
+
+MS
+Students
+
+
+
+Akash Bhattacharya (2025)
+
+Area of Research:
+Design and Validation of Cyber Physical Systems
+
+Thesis Title:
+Novel Methods for Detecting False Data Injection Attacks in Cyber-Physical Systems
+
+
+
+
+
+Anirban  Ghose (2016)
+
+Area of Research:
+Machine learning assisted formal Analysis of GPGPU programs
+
+Thesis Title:
+A Framework for Partitioning and Scheduling of Data Parallel Workloads on Heterogeneous Architectures
+
+
+
+
+
+Arnab Mondal (2022)
+
+Area of Research:
+Cyber Physical Systems
+
+Thesis Title:
+Hardware-Software Co-design for Reliable Multi-hop Network Control
+
+
+
+
+
+Debasmita Lohar (2017)
+
+Area of Research:
+Verification of Reliable Fault Tolerant systems
+
+Thesis Title:
+Formal Methods for Probabilistic Failure Analysis of Behavioral Specifications
+
+
+
+
+
+Rumia Masburah (2021)
+
+Area of Research:
+CAD tools for Power  Systems
+
+Thesis Title:
+Design Automation and Control Algorithm Development For Residential Microgrids
+
+
+
+
+
+Sunandan Adhikary (2021)
+
+Area of Research:
+Formal Verification
+
+Thesis Title:
+Exploring Platform Aware Formal Methods for Safe and Secure Cyber-Physical Systems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

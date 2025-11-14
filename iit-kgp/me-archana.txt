@@ -1,0 +1,983 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mechanical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Guha
+
+
+
+
+
+Aditya Bandopadhyay
+
+
+
+
+
+Aghna Mukherjee
+
+
+
+
+
+Ajay Muljibhai Sidpara
+
+
+
+
+
+Ambatipudi Mani Kalyani
+
+
+
+
+
+Amiya Ranjan Mohanty
+
+
+
+
+
+Anandaroop Bhattacharya
+
+
+
+
+
+Anirvan Dasgupta
+
+
+
+
+
+Archana Arbind
+
+
+
+
+
+Arun Kumar Samantaray
+
+
+
+
+
+Asimava Roy Choudhury
+
+
+
+
+
+Atul Jain
+
+
+
+
+
+Biswajit Bharat
+
+
+
+
+
+Cheruvu Siva Kumar
+
+
+
+
+
+Chirag Deepak Kalelkar
+
+
+
+
+
+Dhananjay Kumar Srivastava
+
+
+
+
+
+Dilip Kumar Pratihar
+
+
+
+
+
+Goutam Chakraborty
+
+
+
+
+
+Jeevanjyoti Chakraborty
+
+
+
+
+
+Kingshook Bhattacharyya
+
+
+
+
+
+Korak Sarkar
+
+
+
+
+
+Maddali Ramgopal
+
+
+
+
+
+Mahendra Reddy Vanteru
+
+
+
+
+
+Manab Kumar Das
+
+
+
+
+
+Manas Chandra Ray
+
+
+
+
+
+Mihir Sarangi
+
+
+
+
+
+Nilanjan Das Chakladar
+
+
+
+
+
+Pabitra Badhuk
+
+
+
+
+
+Partha Pratim Bandyopadhyay
+
+
+
+
+
+Partha Saha
+
+
+
+
+
+Poonam Sundriyal
+
+
+
+
+
+Prasanta Kumar Das
+
+
+
+
+
+Prashant Kumar
+
+
+
+
+
+Purbarun Dhar
+
+
+
+
+
+Rajaram Lakkaraju
+
+
+
+
+
+Ranjan Bhattacharyya
+
+
+
+
+
+Sandipan Ghosh Moulic
+
+
+
+
+
+Sanjay Gupta
+
+
+
+
+
+Sankha Deb
+
+
+
+
+
+Sati Nath Bhattacharyya
+
+
+
+
+
+Siddharth Tamang
+
+
+
+
+
+Somnath Roy
+
+
+
+
+
+Soumitra Paul
+
+
+
+
+
+Sourav Mitra
+
+
+
+
+
+Subhransu Roy
+
+
+
+
+
+Sukanta Kumar Dash
+
+
+
+
+
+Suman Chakraborty
+
+
+
+
+
+Surjya Kanta Pal
+
+
+
+
+
+Sushanta Kumar Panda
+
+
+
+
+
+Venkata Naga Vamsi Munagala
+
+
+
+
+
+Vikranth Racherla
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Archana Arbind
+
+Ph.D., Texas A&M university
+
+Assistant Professor Grade-I
+
+Mechanical Engineering
+
+
+
+
+archana.arbind@mech.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Vice-Chairperson(Female), Kshitij
+
+Member, SPARC
+
+
+
+Research Areas
+
+
+
+Computational Solid Mechanics
+
+Nonlinear Elasticity
+
+Higher-order Rod and Shell theories
+
+Nonlinear finite element method
+
+Biomechanics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Nonlinear large deformation, mechanics of soft matter, Computational mechanics, Applied continuum mechanics, higher-order theories of shell and rod/tubes, One-dimensional theories, large deformation, computational plasticity, Finite element methods, phase field model of fracture, viscoelasticity, High performance computing, Fracture mechanics, Damage mechanics.
+
+
+All Publications
+
+
+A general higher-order shell theory for isotropic hyperelastic materials using orthonormal moving frame.
+by
+Arbind A., Reddy J. , Srinivasa A.  International Journal for Numerical Methods in Engineering 122 235-269 (2020)
+
+Nonlinear analysis of functionally graded microstructure-dependent beams
+by
+Arbind A., Reddy J.  Composite Structures 98 272-281 (2013)
+
+A nonlinear 1-D finite element analysis of rods/tubes made of incompressible neo-Hookean materials using higher-order theory
+by
+Arbind A., Reddy J. , Srinivasa A.  International Journal of Solids and Structures 166 1-21 (2019)
+
+A higher-order theory for open and closed curved rods and tubes using a novel curvilinear cylindrical coordinate system
+by
+Arbind A., Srinivasa A. , Reddy J.  Journal of Applied Mechanics 85 091006- (2018)
+
+A one-dimensional model of 3-D structure for large deformation: a general higher-order rod theory
+by
+Arbind A., Reddy J.  Acta Mechanica 229 1803-1831 (2018)
+
+A general higher-order one-dimensional model for large deformation analysis of solid bodies
+by
+Arbind A., Reddy J.  Computer Methods in Applied Mechanics and Engineering 328 99-121 (2018)
+
+Nonlinear Analysis of Plates with Rotation Gradient Dependent Potential Energy for Constrained Microrotation
+by
+Arbind A., Reddy J. , Srinivasa A.  Journal of Engineering Mechanics 144 04017180- (2018)
+
+Nonlinear analysis of beams with rotation gradient dependent potential energy for constrained micro-rotation
+by
+Arbind A., Reddy J. , Srinivasa A.  European Journal of Mechanics-A/Solids 65 178-194 (2017)
+
+Transient analysis of Cosserat rod with inextensibility and unshearability constraints using the least-squares finite element model
+by
+Arbind A., Reddy J.  International Journal of Non-Linear Mechanics 79 38-47 (2016)
+
+Modified couple stress-based third-order theory for nonlinear analysis of functionally graded beams
+by
+Arbind A., Reddy J. , Srinivasa A.  Latin American journal of solids and structures 11 459-487 (2014)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+High fidelity structural theories and its finite element model for the large
+deformation and rupture analysis of soft biological shell and tubular structures
+for the applications in vascular solid mechanics.
+SRIC, IIT KHARAGPUR
+High fidelity structural theories and its finite element model for the large deformation and rupture analysis of soft biological shell and tubular structures for the applications in vascular solid mechanics
+Science and Engineering Research Board (SERB)
+High fidelity structural theories and its finite element model for the large deformation and rupture analysis of soft biological shell and tubular structures for the applications in vascular solid mechanics
+Anusandhan National Research Foundation (ANRF)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+4D Cardiac Modelling of Pediatric heart
+TATA CONSULTANCY SERVICES LIMITED
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Dolly Tiwari
+
+Area of Research:
+Computational solid mechanics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Travel award
+
+Travel award
+
+"Aruna and J. N. Reddy Distinguished Fellow" in Computational Mechanics
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+A general higher-order shell theory for isotropic hyperelastic materials using orthonormal moving frame.
+by
+Arbind A., Reddy J. , Srinivasa A. International Journal for Numerical Methods in Engineering 122 235-269 (2020)
+
+A nonlinear 1-D finite element analysis of rods/tubes made of incompressible neo-Hookean materials using higher-order theory
+by
+Arbind A., Reddy J. , Srinivasa A. International Journal of Solids and Structures 166 1-21 (2019)
+
+A one-dimensional model of 3-D structure for large deformation: a general higher-order rod theory
+by
+Arbind A., Reddy J. Acta Mechanica 229 1803-1831 (2018)
+
+A general higher-order one-dimensional model for large deformation analysis of solid bodies
+by
+Arbind A., Reddy J. Computer Methods in Applied Mechanics and Engineering 328 99-121 (2018)
+
+A higher-order theory for open and closed curved rods and tubes using a novel curvilinear cylindrical coordinate system
+by
+Arbind A., Srinivasa A. , Reddy J. Journal of Applied Mechanics 85 091006- (2018)
+
+Nonlinear Analysis of Plates with Rotation Gradient Dependent Potential Energy for Constrained Microrotation
+by
+Arbind A., Reddy J. , Srinivasa A. Journal of Engineering Mechanics 144 04017180- (2018)
+
+Nonlinear analysis of beams with rotation gradient dependent potential energy for constrained micro-rotation
+by
+Arbind A., Reddy J. , Srinivasa A. European Journal of Mechanics-A/Solids 65 178-194 (2017)
+
+Transient analysis of Cosserat rod with inextensibility and unshearability constraints using the least-squares finite element model
+by
+Arbind A., Reddy J. International Journal of Non-Linear Mechanics 79 38-47 (2016)
+
+Modified couple stress-based third-order theory for nonlinear analysis of functionally graded beams
+by
+Arbind A., Reddy J. , Srinivasa A. Latin American journal of solids and structures 11 459-487 (2014)
+
+Nonlinear analysis of functionally graded microstructure-dependent beams
+by
+Arbind A., Reddy J. Composite Structures 98 272-281 (2013)
+
+On gradient elasticity and discrete peridynamics with applications to beams and plates
+by
+Reddy J., Srinivasa A. , Arbind A. , P Khodabakhshi P. Advanced Materials Research 745 145-154 (2013)
+
+Bending relationships between the modified couple stress-based functionally graded Timoshenko beams and homogeneous Bernoulli Euler beams
+by
+Reddy J., Arbind A. Annals of Solid and Structural Mechanics 3 15-26 (2012)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+1
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

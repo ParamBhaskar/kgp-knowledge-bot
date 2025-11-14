@@ -1,0 +1,884 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Centre of Excellence in Affordable Healthcare
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Ashutosh Tiwari
+
+
+
+
+
+Debanjan Das
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Debanjan Das
+
+
+
+Assistant Professor Grade-I
+
+Centre of Excellence in Affordable Healthcare
+
+
++91-3222-284996
+
+
+debanjands@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Sensors & Actuators
+
+Biomedical Signal Processing
+
+Digital Health
+
+Machine learning
+
+Biomedical devices
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research focuses on developing cost-effective, portable, and patient-centric healthcare technologies with a goal of ultimately bringing clinical sensing out of the clinic. The next generation of healthcare needs to leave the confines of labs and solutions to be truly usable by everyone. Toward this goal, I am leveraging the ubiquity of modern computers, such as sensors on smartphones, wearables, and embedded devices, to address problems related to people’s health and well-being. By designing and developing hardware and software-defined AI systems, I focus on a wide range of applied sensing including mobile health sensing, biomedical sensing, and their applications in smart healthcare. I am actively developing new health diagnosis solutions using my expertise in mobile and embedded system development, signal processing, machine learning, and biomedical engineering. My work also spans other topics at the intersection of healthcare and ubiquitous computing, such as biomedical signal processing, Internet of Medical Things (IoMT), novel sensing modalities and devices, as well as on-device machine learning.
+
+
+All Publications
+
+
+DeepVitals: Deep neural and IoT based vitals monitoring in smart teleconsultation system
+by
+Ghosal S., Das D. , Venkanna  U. , Sridhar  S. , Basha S.  M., Wasnik P.  N.  Internet of Things 25 101117- (2024)
+
+Integrating multimodal learning for improved vital health parameter estimation
+by
+Marisetty A., Medi P.R., Nemani P., Udutalapally V., Das D.  Computers in Biology and Medicine 183 - (2024)
+
+FedCare: Federated Learning for Resource-Constrained Devices in IoMT-based Social Healthcare Systems
+by
+Gupta A., Misra S. , Pathak N. , Das D.  IEEE Transactions on Computational Social Systems 10 1587-1596 (2023)
+
+glucam: Smartphone based blood glucose monitoring and diabetic sensing
+by
+Ghosal S., Kumar A. , Udutalapally V. , Das D.  IEEE Sensors Journal 21 24869-24878 (2021)
+
+iScan: Detection of Colorectal Cancer from CT Scan Images Using Deep Learning
+by
+Ghosal S., Das D., Rai J.K., Pandaw A.S., Verma S.  ACM Transactions on Computing for Healthcare 5 1-22 (2024)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of a Non-invasive Anemia and Diabetic Screening Tool Based on Photoplethysmography
+SRIC, IIT KHARAGPUR
+Development of Affordable Non-invasive Machine Learning-based Point-of-Care Device for Anemia Detection Among Children
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+HemOctor-A Smartphone Based Non-invasive Haemoglobin Measurement and Anemia Diagnosis
+Sri Sathya Sai Sanjeevani Research Foundation (SSSSRF)
+How India is Enabling and Leveraging Immunization for Better Health
+Womens Collective Forum
+Learning-Assisted Integrated Sensing, Communication and Security for 6G UAV Networks
+Ministry of Electronics and Information Technology
+Non-invasive Diagnosis of Anemia from Conjunctiva Image
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+Smart insole system for monitoring and managing diabetic foot health
+EXCELSIOR LEATHERS PRIVATE LIMITED
+System Design and Analysis of Molecular Communication based Internet of NanoBio Things for Targeted Drug Delivery
+Telecom Centres of Excellence
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of AI-Based Personalized Above Knee Powered Prostheses for Soldiers
+Directorate of Futuristic Technology Management (DFTM), Defence Research  and  Development Organisation, Ministry of Defence
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Sayantani Banerjee
+
+Area of Research:
+Affordable Healthcare
+
+
+
+MS
+Students
+
+
+
+Aditi Das
+
+Area of Research:
+Non-invasive biomedical sensing
+
+
+
+
+
+Ishan Basu
+
+Area of Research:
+Multimodal Neuroimaging System
+
+
+
+
+
+Snehasis Bhowmick
+
+Area of Research:
+Affordable Healthcare
+
+
+
+
+
+Upasana Saha
+
+Area of Research:
+Wireless sensing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Autoencoder and Mahalanobis distance-based monitoring indicator estimation for early clinkering detection in boiler
+by
+Sinha A., Das D., Kumar Palavalasa S., Singh Bugga J. Measurement Science and Technology 36 - (2025)
+
+iScan: Detection of Colorectal Cancer from CT Scan Images Using Deep Learning
+by
+Ghosal S., Das D., Rai J.K., Pandaw A.S., Verma S. ACM Transactions on Computing for Healthcare 5 1-22 (2024)
+
+DeepVitals: Deep neural and IoT based vitals monitoring in smart teleconsultation system
+by
+Ghosal S., Das D. , Venkanna  U. , Sridhar  S. , Basha S.  M., Wasnik P.  N. Internet of Things 25 101117- (2024)
+
+Integrating multimodal learning for improved vital health parameter estimation
+by
+Marisetty A., Medi P.R., Nemani P., Udutalapally V., Das D. Computers in Biology and Medicine 183 - (2024)
+
+FoodExpert: Portable Intelligent Device for Rapid Screening of Pulse Quality and Adulteration
+by
+Pandey H., Arya S. , Das D. , Udutalapally V. IEEE Transactions on AgriFood Electronics  - (2023)
+
+mSickle: sickle cell identification through gradient evaluation and smartphone microscopy
+by
+Mandal S., Das D. , Udutalapally V. Journal of Ambient Intelligence and Humanized Computing 14 13319-13331 (2023)
+
+nCare: Fault-aware edge intelligence for rendering viable sensor nodes
+by
+Sinha A., Chowdhury D. , Sharma S. , Sherke Y.  R., Das D. Internet of Things 21 100643- (2023)
+
+Detection and ISI mitigation in mobile molecular communication system for targeted drug delivery
+by
+Shrivastava A. K., Das D. , Mahapatra R. Nano Communication Networks 38 100476- (2023)
+
+jScan: Smartphone-Assisted Bilirubin Quantification and Jaundice Screening
+by
+Prajapati J., Das D. , Venkanna U. , Mahapatra R. , Wasnik P.  N. IEEE Sensors Journal 23 26654-26661 (2023)
+
+An Explainable Deep Learning Approach for Detection and Isolation of Sensor and Machine Faults in Predictive Maintenance Paradigm
+by
+Sinha A., Das D. Measurement Science and Technology 35 015122- (2023)
+
+An Intelligent Fault Detection Framework for HVAC Systems with Alert Generation
+by
+Sinha A., Pandaw A.  S., Das D. SN Computer Science 4 616- (2023)
+
+LoRaute: Routing Messages in Backhaul LoRa Networks for Underserved Regions
+by
+Ghosh A., Misra S. , Udutalapally V. , Das D. IEEE Internet of Things Journal 10 19964-19971 (2023)
+
+XAI-LCS: Explainable AI-Based Fault Diagnosis of Low-Cost Sensors
+by
+Sinha A., Das D. IEEE Sensors Letters 7 1-4 (2023)
+
+FedCare: Federated Learning for Resource-Constrained Devices in IoMT-based Social Healthcare Systems
+by
+Gupta A., Misra S. , Pathak N. , Das D. IEEE Transactions on Computational Social Systems 10 1587-1596 (2023)
+
+dClink: A data-driven based clinkering prediction framework with automatic feature selection capability in 500 MW coal-fired boilers
+by
+Sinha A., Das D. , Palavalasa S.  K. Energy 276 127448- (2023)
+
+Skipper: A Federated Siamese Network-Based Group Activity Segregator for IoMT Systems
+by
+Kotiyal V., Gupta A. , Deb P.  K., Misra S.  C., Das D. IEEE Transactions on Computational Social Systems 10 1770-1779 (2023)
+
+SNRepair: Systematically Addressing Sensor Faults and Self-Calibration in IoT Networks
+by
+Sinha A., Das D. IEEE Sensors Journal 23 14915-14922 (2023)
+
+iNAP: A Hybrid Approach for NonInvasive Anemia-Polycythemia Detection in the IoMT
+by
+Ghosal S., Das D. , Udutalapally V. , Wasnik P.  N. ACM Transactions on Computing for Healthcare (HEALTH) 3 1-28 (2022)
+
+CoviLearn: A Machine Learning Integrated Smart X-Ray Device in Healthcare Cyber-Physical System for Automatic Initial Screening of COVID-19
+by
+Das D., Ghosal S. , Mohanty S.  P. SN Computer Science 3 - (2022)
+
+"RiceBioS: Identification of Biotic Stress in Rice Crops Using Edge-as-a-Service
+by
+Joshi P., Das D. , Udutalapally V. , Pradhan M.  K., Misra S. IEEE Sensors Journal 22 4616-4624 (2022)
+
+XAI-3DP: Diagnosis and understanding faults of 3-D printer with explainable ensemble AI
+by
+Chowdhury D., Sinha A. , Das D. IEEE Sensors Letters 7 1-4 (2022)
+
+iThing: Designing next-generation things with battery health self-monitoring capabilities for sustainable IIoT
+by
+Sinha A., Das D. , Udutalapally V. , Mohanty S.  P. IEEE Transactions on Instrumentation and Measurement 71 1-9 (2022)
+
+iFlick: Smartphone-based anemia screening in rural healthcare paradigm
+by
+Prajapati J., Udutalapally V. , Das D. , Mahapatra R. , Misra S.  C., Wasnik P.  N. Smart Health 26 100327- (2022)
+
+glucam: Smartphone based blood glucose monitoring and diabetic sensing
+by
+Ghosal S., Kumar A. , Udutalapally V. , Das D. IEEE Sensors Journal 21 24869-24878 (2021)
+
+Hand-drawn electrode based disposable paper chip for artificial sweat analysis using impedance spectroscopy
+by
+Kare S. P., Das D. , Chaudhury K. , Das S. Biomedical Microdevices 23 - (2021)
+
+Particle-Based Simulation of the Differential Detectors for Mobile Molecular Communication
+by
+Shrivastava A. K., Das D. , Mahapatra R. IEEE Communications Letters 25 3008-3012 (2021)
+
+Performance evaluation of mobile molecular communication system using neural network detector
+by
+Shrivastava A. K., Das D. , Mahapatra R. IEEE Wireless Communications Letters 10 1776-1779 (2021)
+
+sHEMO: Smartphone spectroscopy for blood hemoglobin level monitoring in smart anemia-care
+by
+Ghosal S., Das D. , Udutalapally V. , Talukder A.  K., Misra S. IEEE Sensors Journal 21 8520-8529 (2020)
+
+dMole: a novel transreceiver for mobile molecular communication using robust differential detection techniques
+by
+Shrivastava A. K., Das D. , Mahapatra R. , Mohanty S.  P. IEEE Transactions on NanoBioscience 19 609-620 (2020)
+
+Bioimpedimetric analysis in conjunction with growth dynamics to differentiate aggressiveness of cancer cells
+by
+Parekh A., Das D. , Das S. , Dhara S. , Biswas K. , Mandal M. , Das S. Scientific reports 8 783- (2018)
+
+Metabolomics reveals perturbations in endometrium and serum of minimal and mild endometriosis
+by
+Dutta M., Singh B. , Joshi M. , Das D. , Subramani E. , Maan M. , Jana S.  K., Das S. , Chaudhury K. Scientific Reports 8 6466- (2018)
+
+Nanomechanical signatures of oral submucous fibrosis in sub-epithelial connective tissue
+by
+Anura A., Das D. , Pal M. , Paul R.  R., Das S. , Chatterjee J. Journal of the mechanical behavior of biomedical materials 65 705-715 (2017)
+
+PDMS based multielectrode arrays for superior in-vitro retinal stimulation and recording
+by
+Biswas S., Sikdar D. , Das D. , Mahadevappa M. , Das S. Biomedical Microdevices 19 - (2017)
+
+Buckling assisted and lithographically micropatterned fully flexible sensors for conformal integration applications
+by
+Maji D., Das D. , Wala J. , Das S. Scientific Reports 5 17776- (2015)
+
+Wavelet-based multiscale analysis of bioimpedance data measured by electric cell-substrate impedance sensing for classification of cancerous and normal cells
+by
+Das D., Kumar S. , Biswas K. , Dutta P.  K., Parekh A. , Mandal M. , Das S. Physical Review E 92 062702- (2015)
+
+A microfluidic device for continuous manipulation of biological cells using dielectrophoresis
+by
+Das D., Biswas K. , Das S. Medical engineering & physics 36 726-731 (2014)
+
+Fragmental Frequency Analysis Method to Estimate Electrical Cell Parameters from Bioimpedance Study
+by
+Das D., Kamil F.  A., Agrawal S. , Biswas K. , Das D. IEEE Transactions on Instrumentation and Measurement 63 1991-2000 (2014)
+
+Workshop
+
+qEEG
+by
+Banerjee A., Das D. Clinical neurophysiological techniques:EEG  - (2025)
+
+Copyright
+
+SMARTBP: computer software work smartphone based application related to non invasive the blood pressure measurement
+by
+Das D., Bhandekar A.   - (2024)
+
+HemOctor: on computer application software for Smartphone
+by
+Das D., Udutalapally V. , Prajapati J. , Misra S. , Mahapatra R.   - (2022)
+
+Patent
+
+A Non-Invasive Blood Parameter Estimation and Anemia Classification System Using Eye Conjunctival Imaging
+by
+Das D., Gonthina S.  S.   - (2024)
+
+Device and Method For Livestock Welfare Management
+by
+Udutalapally V., Das D.   - (2024)
+
+Wireless Network Device For Wireless Communication With User Devices In A Wireless Communication Network
+by
+Misra S. C., Das D. , Misra S. , Udutalapally V. , Sengar N. , Ghosh A.   - (2023)
+
+A Continuous Lung Health Monitoring System
+by
+Misra S. C., Das D. , Gupta A. , Misra S. , Udutalapally V.   - (2023)
+
+Self-Sustainable Iot Sensor Node With Self Battery And Sensor Health Monitoring Capability
+by
+Das D., Sinha A. , Udutalapally V.   - (2023)
+
+Blockchain-Enabled Iot System And Method For Securing Real Time Data In A Microcontroller-Based Blockchain Network
+by
+Misra S. C., Das D. , Udutalapally V. , Misra S. , Sengar N. , Ghosh A.   - (2022)
+
+A Secured Automated Power Control And Management System For Legacy IoT Infrastructures
+by
+Misra S., Das D. , Udutalapally V. , Ghosh A. , Dev P.  K.   - (2021)
+
+Molecular Communication-Based System Having Differential Detectors with Inter-Symbol Interference Mitigation for Mobile Molecular Communication
+by
+Das D., Mahapatra R. , Srivastava A.  K.   - (2021)
+
+System and method for automatic assessing and monitoring of a user s activity
+by
+Misra S. C., Das D. , Udutalapally V. , Kotiyal V. , Dev P.   - (2021)
+
+Conferences
+
+Leveraging CSI of WiFi for Breath Estimation: An RNN-Based Rate Computation Using ESP32 Data
+by
+Sharma M., Sinha A. , Das D. , Mahapatra R. 2024 IEEE 21st India Council International Conference (INDICON)  1-6 (2024)
+
+"LSTM-Autoencoder-Based Interpretable Predictive Maintenance Framework for Industrial Systems
+by
+Agrawal A., Sinha A. , Das D. 2024 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)  - (2024)
+
+fAMC: A FPGA Implemented Automatic Modulation Classification via Deep Learning for IoV Applications
+by
+Sar D., Das D. , Mahapatra R. , Udutalapally V. 2024 IEEE 21st India Council International Conference (INDICON)  1-6 (2024)
+
+Graphical User Interface Aided Intelligent Diagnosis of Stator Faults in Induction Motors
+by
+Dewangan J.K., Patel H., Sinha A., Das D. INDISCON 2024 - 5th IEEE India Council International Subsections Conference: Science, Technology and Society  - (2024)
+
+TRFI-Net: Modified TRFI-Based Channel Estimation for Internet of Vehicles
+by
+Sar D., Das D., Mahapatra R., Uduthalapally V. International Symposium on Advanced Networks and Telecommunication Systems, ANTS  - (2024)
+
+Book Chapter/Section
+
+Non-invasive Cellular Characterization Using Bioimpedance Sensing
+by
+Das D., Das S. BioSensing, Theranostics, and Medical Devices: From Laboratory to Point-of-Care Testing  133-164 (2021)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+5
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

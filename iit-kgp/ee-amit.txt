@@ -1,0 +1,1621 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Amit Patra
+
+
+
+Professor
+
+Electrical Engineering
+
+
++91-3222-283070
+
+
+amit@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Currently visiting the Department of Computer Science and Electrical Engineering, University of Maryland, Baltimore County, Maryland, USA |
+
+Listed within the Top 10 Authors in Engineering in India between 2002-14 by a Survey conducted by the Department of Science and Technology. See full details at: http://www.nstmis-dst.org/pdf/elsevier.pdf |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Rechargeable batteries
+
+VLSI and Embedded Systems
+
+Modelling & Diagnostics of Industrial Systems
+
+Control of Power Converter Circuits
+
+Modelling & Diagnostics of Biomedical Systems
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Currently my major research activities are in the area of DC power management circuits including the design and testing of integrated circuits, early detection of coronary artery disease and the development of battery management systems for various applications.
+
+In the area of DC power management circuits, our work involves the design and development of integrated circuits for transforming the DC power from one voltage level to another. The main challenge in this work is to operate silicon-based design at higher voltages like 48 Volts. Another project being carried out by our team is in the area of energy harvesting for IoT applications. We are also developing tools and techniques for detecting faults in analog and mixed signal circuits. Major industry collaborators are Texas Instruments, Synopsys and NXP Semiconductors.
+
+Coronary Artery Disease (CAD) is an indicator for possible future heart attack of a person. If CAD can be detected at an early stage in a non-invasive manner, then further examinations can be carried out and proper management can be done. The research work at IIT Kharagpur involves the use of a model-based technique which is driven by sensor data in various forms to detect CAD. Some part of this work is being funded by Tata Consultancy Services.
+
+Battery management systems (BMS) are needed for effective utilization and ensuring long life of rechargeable batteries. Our work involves the development of BMS hardware and software for hybrid electric vehicles and other applications. This requires models and algorithms for the estimation of the State of Charge and State of Health of Li-ion batteries. Based on these quantities the Remaining Useful Life of a battery is computed. The work is being done in collaboration with Tata Motors and the Defense Research and Development Organization. Ministry of Human Resource Development, Government of India is generously funding this activity.
+
+
+
+
+All Publications
+
+
+A Hybrid Mode Operational Trans-conductance Amplifier for an Adaptively Biased Low Dropout Regulator
+by
+Maity A., Patra A.  IEEE Transactions on Power Electronics 32 1245-1254 (2017)
+
+Research Monograph
+by
+S. Pandit, C. R. Mandal and A. Patra  Nano-scale CMOS Analog Circuits: Models and CAD Techniques for High-Level Design  - (2014)
+
+Hybrid State Space Modelling of an SI Engine for Online Fault Diagnosis
+by
+E.p N., Patra A. , Mukhopadhyay S.  Journal of ASME Part-D Dynamic Systems, Measurement and Control 140 - (2017)
+
+A Single-Stage Low-Dropout Regulator With a Wide Dynamic Range for Generic Applications
+by
+A. Maity and A. Patra  IEEE Transactions on Very Large Scale Integration 24 (6) 2117-2127 (2016)
+
+Unified Digital Modulation Techniques for DC-DC Converters over aWide Operating Range: Implementation, Modeling, and Design Guidelines
+by
+Mandi B. C., Kapat S. , Patra A.  IEEE Trans. Cir. Syst. I 65 1442-1453 (2018)
+
+State of Health Estimation of Lithium-Ion Batteries Using Capacity Fade and Internal Resistance Growth Models
+by
+Guha A., Patra A.  IEEE Transactions on Transportation Electrification 4 135-146 (2018)
+
+Trade-offs Aware Design Procedure for an Adaptively Biased Capacitor-less Low Drop-out Regulator Using Nested Miller Compensation
+by
+Maity A., Patra A.  IEEE Transactions on Power Electronics 31 369-380 (2016)
+
+Online Estimation of the Electrochemical Impedance Spectrum and Remaining Useful Life of Lithium-Ion Batteries
+by
+Guha A., Patra A.  IEEE Transactions on Instrumentation and Measurement 67 1836-1849 (2018)
+
+Modeling of cardiovascular circulation for the early detection of coronary arterial blockage
+by
+Jain K., Srinivasu M. , Patra A.  Mathematical Biosciences 304 79-88 (2018)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+GENERAL MOTORS ECS CRL FOR EDUCATION
+General Motors Technical Centre India Pvt. Ltd.
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Centre of Excellence on Energy Aware Urban Infrastructure
+Science and Engineering Research Board (SERB)
+Design of Integrated Power Management ICs using Synopsys Custom Design Flow
+Synopsys Inc.
+Synopsys CAD Laboratory Project Phase II
+Synopsys Inc.
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Afsal Umar
+
+Area of Research:
+Embedded Controls and Software for Hybrid Electric Vehicles
+
+
+
+
+
+Bikky Routh
+
+Area of Research:
+Diagnostics and Prognostics
+
+
+
+
+
+Dhaladhuli Jahnavi
+
+Area of Research:
+Neurocardiac Signal Analysis and Diagnostics
+
+
+
+
+
+Jyotirmaya Sahoo
+
+Area of Research:
+Battery Management Systems
+
+
+
+
+
+Moduga Vijaya Babu
+
+Area of Research:
+Control with communication constraints
+
+
+
+
+
+Sawon Pratiher
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+Tuhin Maitra
+
+Area of Research:
+Battery Pack Design and Development
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+AvH Fellowship, Germany
+
+IASc Young Associateship
+
+Samsung Innovation Award
+
+AICTE YT Career Award
+
+INAE Young Engineer Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Currently visiting the Department of Computer Science and Electrical Engineering, University of Maryland, Baltimore County, Maryland, USA |
+
+Listed within the Top 10 Authors in Engineering in India between 2002-14 by a Survey conducted by the Department of Science and Technology. See full details at: http://www.nstmis-dst.org/pdf/elsevier.pdf |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Book
+
+Power Management Integrated Circuits - Architecture, Design and Implementation
+by
+Patra A., Baranwal S. , Maity A. , Dam S. , Eqbal S.  A.   - (2024)
+
+Patent
+
+Dynamically Biased Amplifier Circuit and Methods for Improving its Dynamic Range
+by
+Maity A., Patra A.   - (2024)
+
+Transistor-level defect coverage and defect simulation
+by
+Sanyal S., Bhattacharya M. , Patra A. , Dasgupta P.   - (2023)
+
+System for Modeling Baroreflex Mechanism of a Human Subject During Postural Changes
+by
+Patra A., Ghosh N. , Haq S. , Jain K. , Khandelwal S.   - (2023)
+
+AN ADAPTIVELY BIASED, SELF-COMPENSATED, UNCONDITIONALLY STABLE, AREA EFFICIENT LOW DROP OUT(LDO) VOLTAGE REGULATOR
+by
+Maity A., Patra A.   - (2022)
+
+SWITCHING POWER CONVERTER ADAPTED FOR IMPROVED OUTPUT IMPEDANCE AND LOAD REGULATION THROUGH INDUCTOR CURRENT FILTERING
+by
+Kapat S., Patra A.   - (2022)
+
+A SYSTEM FOR IMPROVING LOAD EFFICIENCY OF A SWITCHING POWER CONVERTER
+by
+Kapat S., Patra A.   - (2020)
+
+Journal
+
+A Complexity Efficient Penta-Diagonal Quantum Smoothing Filter for Bio-Medical Signal Denoising: A Study on ECG
+by
+Laskar M. R., Pratiher S. , Dutta A.  K., Ghosh N. , Patra A. The Nature (SR) 14 1-14 (2024)
+
+A deep residual inception network with channel attention modules for multi-label cardiac abnormality detection from reduced-lead ECG
+by
+Srivastava A., Pratiher S., Alam S., Hari A., Banerjee N., Ghosh N., Patra A. Physiological Measurement 43 - (2022)
+
+A Deep Residual Inception Network with Channel Attention Modules for Multi-label Cardiac Abnormality Detection from Reduced-Lead ECG
+by
+Srivastava A., Pratiher S. , Alam S. , Hari A. , Banerjee N. , Ghosh N. , Patra A. Physiological Measurement 43 - (2022)
+
+A valley-sensed emulated peak current controlled buck converter for automotive applications
+by
+Bhattacharya S., Maity A., Patra A. Microelectronics Journal 125 - (2022)
+
+A valley-sensed emulated peak current controlled buck converter for automotive applications
+by
+Bhattacharya S., Maity A. , Patra A. Microelectronics Journal 123 105469-105479 (2022)
+
+A voltage-emulated peak current controlled buck converter for automotive applications with in-built over-current protection
+by
+Deo A., Maity A., Patra A. Microelectronics Journal 123 - (2022)
+
+Non-invasive detection of coronary artery disease from photoplethysmo -graph using lumped parameter modelling
+by
+Dash A., Jain K. , Ghosh N. , Patra A. Biomedical Signal Processing and Control 77 103781- (2022)
+
+An approach to early stage detection of atherosclerosis using arterial blood pressure measurements
+by
+Jain K., Jain S., Guha A., Patra A. Biomedical Signal Processing and Control 68 - (2021)
+
+A Methodology for Identification of Internal Nets for Improving Fault Coverage in Analog and Mixed Signal Circuits
+by
+Sanyal S., Bhattacharya M. , Patra A. , Dasgupta P. Journal of Electronic Testing 36 719-730 (2020)
+
+A Methodology for Identification of Internal Nets for Improving Fault Coverage in Analog and Mixed Signal Circuits
+by
+Sanyal S., Bhattacharyya M. , Patra A. , Dasgupta P. Journal of Electronic Testing 36 719-730 (2020)
+
+A Particle Filter Based Framework for the Prognosis of Atherosclerosis via Lumped Cardiovascular Modeling
+by
+Jain K., Guha A. , Patra A. International Journal of Prognostics and Health Management  - (2019)
+
+Operation of Distribution Network with Optimal Placement and Sizing of Dispatchable DGs and Shunt Capacitors
+by
+Das S., Das D. , Patra A. Renewable and Sustainable Energy Reviews(RSER) 113 1-12 (2019)
+
+Modeling of cardiovascular circulation for the early detection of coronary arterial blockage
+by
+Jain K., Srinivasu M. , Patra A. Mathematical Biosciences 304 79-88 (2018)
+
+Unified Digital Modulation Techniques for DC-DC Converters over aWide Operating Range: Implementation, Modeling, and Design Guidelines
+by
+Mandi B. C., Kapat S. , Patra A. IEEE Trans. Cir. Syst. I 65 1442-1453 (2018)
+
+Hybrid State Space Modeling of a Spark Ignition Engine for Online Fault Diagnosis
+by
+Nadeer E., Patra A. , Mukhopadhyay S. Journal of Dynamic Systems, Measurement and Control 140 - (2018)
+
+Online Estimation of the Electrochemical Impedance Spectrum and Remaining Useful Life of Lithium-Ion Batteries
+by
+Guha A., Patra A. IEEE Transactions on Instrumentation and Measurement 67 1836-1849 (2018)
+
+State of Health Estimation of Lithium-Ion Batteries Using Capacity Fade and Internal Resistance Growth Models
+by
+Guha A., Patra A. IEEE Transactions on Transportation Electrification 4 135-146 (2018)
+
+Reconfiguration of distribution networks with optimal placement of distributed generations in the presence of remote voltage controlled bus
+by
+Das S., Patra A. , Das D. Renewable and Sustainable Energy Reviews  772-781 (2017)
+
+Hybrid State Space Modelling of an SI Engine for Online Fault Diagnosis
+by
+E.p N., Patra A. , Mukhopadhyay S. Journal of ASME Part-D Dynamic Systems, Measurement and Control 140 - (2017)
+
+A Hybrid Mode Operational Trans-conductance Amplifier for an Adaptively Biased Low Dropout Regulator
+by
+Maity A., Patra A. IEEE Transactions on Power Electronics 32 1245-1254 (2017)
+
+Analysis, Design and Performance Evaluation of a Dynamically Slew Enhanced Adaptively Biased Capacitor-less Low Dropout Regulator
+by
+Maity A., Patra A. IEEE Transactions on Power Electronics 31 7016-7028 (2016)
+
+Saturation Generated Oscillations in Voltage Mode Digital Control of DC-DC Converters
+by
+A. Syed and A. Patra IEEE Transactions on Power Electronics 31 (6) 4549-4564 (2016)
+
+A Single-Stage Low-Dropout Regulator With a Wide Dynamic Range for Generic Applications
+by
+A. Maity and A. Patra IEEE Transactions on Very Large Scale Integration 24 (6) 2117-2127 (2016)
+
+Trade-offs Aware Design Procedure for an Adaptively Biased Capacitor-less Low Drop-out Regulator Using Nested Miller Compensation
+by
+Maity A., Patra A. IEEE Transactions on Power Electronics 31 369-380 (2016)
+
+Design and Analysis of an Adaptively Biased Low Drop-out Regulator Using Enhanced Current Mirror Buffer
+by
+A. Maity and A. Patra IEEE Transactions on Power Electronics 31 (3) 2324-2336 (2016)
+
+A Cascade Point of Load DC-DC Converter with a Novel Phase Shifted Switched Capacitor Converter Output Stage
+by
+S. Reddy, D. Kastha and A. Patra IEEE Transactions on Power Electronics 31 (1) 353-368 (2016)
+
+Voltage-mode Digital Pulse Skipping Control of a DC-DC Converter with Stable Periodic Behavior and Improved Light-load Efficiency
+by
+Kapat S., Mandi B. , Patra A. IEEE Transactions on Power Electronics 31 3372-3379 (2016)
+
+Dynamic Slew Enhancement Technique for Improving Transient Response in an Adaptively Biased Low Drop-Out Regulator
+by
+Maity A., Patra A. IEEE Transactions on  Circuits and Systems II: Express Briefs vol.62, no.7, 626-630 (2015)
+
+AGC system after deregulation considering TCPS in series with the tie-line
+by
+Abraham R. J., Das D. , Patra A. International Journal of Emerging Electric Power Systems 16 281-295 (2015)
+
+Control Scheme for Reduced Cross Regulation in Single-Inductor Multiple-Output DC-DC Converters
+by
+P. Patra, J. Ghosh and A. Patra IEEE Transactions on Industrial Electronics 60 (11) 5095-5104 (2013)
+
+Improving Load Regulation in Current Mode Control through Inductor Current Filtering
+by
+Kapat S., Patra A. , Banerjee S. Int. J. Power Electron 4 71-93 (2012)
+
+A Single-Inductor Multiple-Output Switcher with Buck, Boost and Inverted Outputs
+by
+P. Patra, A. Patra and N. Mishra IEEE Transactions on Power Electronics 27 (4) 1936-1951 (2012)
+
+One-dimensional Discontinuous Map Analysis of DC-DC Converters Under Voltage Controlled Pulse Skipping Modulation
+by
+Kapat S., Banerjee S. , Patra A. International Journal of Bifurcation Chaos  - (2012)
+
+Design Principles of a Symmetrically Coupled Inductor Structure for Multiphase Synchronous Buck Converters
+by
+H. N. Nagaraja, D. Kastha and A. Patra IEEE Transactions on Industrial Electronics 58 (3) 988-997 (2011)
+
+Achieving Monotonic Variation of Spectral Composition in DC-DC Converters using Pulse-Skipping Modulation
+by
+S. Kapat, S. Banerjee and A. Patra IEEE Transactions on Circuits ans Systems - I 58 (8) 1958-1966 (2011)
+
+Discontinuous Map Analysis of a DC-DC Converter Governed by Pulse Skipping Modulation
+by
+S. Kapat, S. Banerjee and A. Patra IEEE Transactions on Circuits and Systems - I 57 (7) 1793-1801 (2010)
+
+A Current Controlled Tri-State Boost Converter with Improved Performance through RHP Zero Elimination
+by
+S. Kapat, A. Patra and S. Banerjee IEEE Transactions on Power Electronics 24 (3) 776-786 (2009)
+
+High Gain, Wide Band Error Amplifier Topology for DC-DC Buck Converter Switching at 20MHz
+by
+Maity A., Yamamura N. , Knight J. , Patra A. Electronics Letters vol. 44, no. 11, 655-656 (2008)
+
+Estimation of Tool Wear during CNC Milling using Neural Network based Sensor Fusion
+by
+Ghosh N., Ravi Y. , Patra A. , Mukhopadhyay S. , Paul S. , Mohanty A.  R., Chattopadhyay A.  B. International Journal of Mechanical Systems and Signal Processing 21 466-479 (2007)
+
+Conferences
+
+Accelerating Defect Simulation in Analog and Mixed-Signal Circuits by Parallel Defect Injection
+by
+Sanyal S., Bhattacharya M., Dasgupta P., Patra A. Proceedings of the IEEE International Conference on VLSI Design 2023-January 325-330 (2023)
+
+Current Control Charge Equalization Algorithm for Adjacent Cell-to-Cell Topology Using Buck-Boost and Dual Half-Bridge Converter
+by
+Sahoo J., Ramesh P., Patra A., Mukhopadhyay S. IECON Proceedings (Industrial Electronics Conference)  - (2023)
+
+Fast Balancing Data-Driven Equalization Strategies of Series-Parallel Switched Capacitor Active Balancing Architecture
+by
+Sahoo J., Ramesh P., Patra A., Mukhopadhyay S. 2023 IEEE 3rd International Conference on Sustainable Energy and Future Electric Transportation, SeFet 2023  - (2023)
+
+Detection of Twin Pregnancies using Fetal Phonocardiogram
+by
+Rajeshwari B.S., Sinha A., Sengupta A., Jahnavi D., Ghosh N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Non-invasive Coronary Artery Disease Screening Based on Electrocardiogram Characteristics and Clinical Risk Factors
+by
+Jahnavi D., Dash A., Bs R., Ghosh N., Patra A., Mandana K.M., Khandelwal S. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Non-invasive Coronary Artery Disease Screening Based on Electrocardiogram Characteristics and Clinical Risk Factors
+by
+Dhaladhuli J., Dash A. , S R.  B., Ghosh N. , Patra A. 45th Annual International Conference of the IEEE Engineering in Medicine & Biology Conference  - (2023)
+
+Development of Parallel Charge Transfer Path Using Non-Isolated Active Half-Bridge Charge Balancing Architecture
+by
+Ramesh P., Sahoo J., Patra A., Kastha D. 2023 IEEE International Conference on Power Electronics, Smart Grid, and Renewable Energy: Power Electronics, Smart Grid, and Renewable Energy for Sustainable Development, PESGRE 2023  - (2023)
+
+Parasympathetic-Sympathetic Causal Interactions and Perceived Workload for Varying Difficulty Affective Computing Tasks
+by
+Lavanuru P., Pratiher S., Sahoo K.P., Acharya M., Sreejith S., Ghosh N., Patra A. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings  - (2023)
+
+Automated Myocardial Infarction Screening Using Morphology-Based Electrocardiogram Biomarkers
+by
+Jahnavi D., Dash A., Ghosh N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Automated Myocardial Infarction Screening Using Morphology-Based Electrocardiogram Biomarkers
+by
+Dhaladhuli J., Dash A. , Ghosh N. , Patra A. 45th Annual International Conference of the IEEE Engineering in Medicine & Biology Conference  - (2023)
+
+Multi-granular Analysis and Physiological Interpretations of Heart Rate Variability Metrics During VR-Shooting Difficulty Induced Stress
+by
+Pratiher S., Srivastava A. , Alam S. , Banerjee N. , Ghosh N. , Patra A. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  1094-1097 (2022)
+
+Normal and Abnormal Classification of Electrocardiogram: A Primary Screening Tool Kit
+by
+Kirodiwal A., Jahnavi D., Dash A., Ghosh N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 2001-2004 (2022)
+
+Normal and Abnormal Classification of Electrocardiogram: A Primary Screening Tool Kit
+by
+Kirodiwal A., Dhaladhuli J. , Dash A. , Ghosh N. , Patra A. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  2001-2004 (2022)
+
+Taxonomy Driven Learning Of Semantic Hierarchy Of Classes
+by
+Sadhukhan R., Chatterjee A. , Patra A. , Mukhopadhyay J. 2022 IEEE International Conference on Image Processing (ICIP)  171-175 (2022)
+
+A Dilated Residual Vision Transformer for Atrial Fibrillation Detection from Stacked Time-Frequency ECG Representations
+by
+Pratiher S., Srivastava A., Priyatha Y.B., Ghosh N., Patra A. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings 2022-May 1121-1125 (2022)
+
+A Dilated Residual Vision Transformer for Atrial Fibrillation Detection from Stacked Time-Frequency ECG Representations
+by
+Pratiher S., Srivastava A. , Priyatha Y.  B., Ghosh N. , Patra A. 2022 IEEE International Conference on Acoustics, Speech and Signal Processing  1121-1125 (2022)
+
+A High Voltage Level Shifter for Automotive Buck Converter with a Fast Transient Response
+by
+Deo A., Maity A., Patra A. Proceedings - 2022 35th International Conference on VLSI Design, VLSID 2022 - held concurrently with 2022 21st International Conference on Embedded Systems, ES 2022  257-262 (2022)
+
+A High Voltage Level Shifter for Automotive Buck Converter With a Fast Transient Response
+by
+Deo A., Maity A. , Patra A. 35th International Conference on VLSI Design and 21st International Conference on Embedded Systems (VLSID)  1-6 (2022)
+
+Simulating Stenotic Conditions of the Coronary Artery in a Lumped Parameter Model of the Cardiovascular System
+by
+Sahoo K. P., Dash A. , Patra A. , Ghosh N. , Khandelwal S. , Sinha A. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  3993-3996 (2022)
+
+Simulating Stenotic Conditions of the Coronary Artery in a Lumped Parameter Model of the Cardiovascular System
+by
+Sahoo K.P., Dash A., Ghosh N., Patra A., Sinha A., Khandelwal S. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 3993-3996 (2022)
+
+Morphological Event Based Signal Quality Assessment of Electrocardiogram
+by
+Agrawal A., Dash A., Ghosh N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 2021-2024 (2022)
+
+Morphological Event Based Signal Quality Assessment of Electrocardiogram
+by
+Agrawal A., Dash A. , Ghosh N. , Patra A. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  2021-2024 (2022)
+
+Wavelet Based Event Detection in the Phonocardiogram of Prolapsed Mitral Valve
+by
+Patra M., Rajeshwari B.  S., Sengupta A. , Patra A. , Ghosh N. 43rd Annual International Conference of the IEEE Engineering in Medicine and Biology Society  841-844 (2021)
+
+Particle Filtering framework for Health Monitoring of Lithium-Ion Batteries using Ampere-hour Throughput based Semi-Empirical Model
+by
+Patra A., Mukhopadhyay S. , Routh B. , Guha A. IEEE International Conference on Prognostics and Health Management (ICPHM 2021)  - (2021)
+
+Gaussian Process Regression based State of Health Estimation of Lithium-Ion Batteries using Indirect Battery Health Indicators
+by
+Reddy D. Y., Routh B. , Patra A. , Mukhopadhyay S. IEEE International Conference on Prognostics and Health Management (ICPHM 2021)  - (2021)
+
+Alterations in Multi-Channel EEG Dynamics During a Stressful Shooting Task in Virtual Reality Systems
+by
+Sahoo K. P., Radhakrishnan A. , Pratiher S. , Alam S. , Kerick S. , Ghosh N. , Chhan D. , Banerjee N. , Patra A. 43rd Annual International Conference of the IEEE Engineering in Medicine and Biology Society  6207-6210 (2021)
+
+A Lumped Parameter Model for Cardiac Output Estimation Using Arterial Blood Pressure Waveform
+by
+Sahoo K. P., Patra A. , Ghosh N. 43rd Annual International Conference of the IEEE Engineering in Medicine and Biology Society  5523-5526 (2021)
+
+Interleaved operation of conventional PWM control in a buck-boost active balancing circuit
+by
+Sahoo J., Ramesh P., Patra A. 9th IEEE International Conference on Power Electronics, Drives and Energy Systems, PEDES 2020  - (2020)
+
+A Bio-toolkit for Multi-Cardiac Abnormality Diagnosis Using ECG Signal and Deep Learning
+by
+Kirodiwal A., Srivastava A., Dash A., Saha A., Penaganti G.V., Pratiher S., Alam S., Patra A., Ghosh N., Banerjee N. Computing in Cardiology 2020-September 1-4 (2020)
+
+Estimation of Arterial Blood Pressure Waveform from Photoplethysmogram Signal using Linear Transfer Function Approach
+by
+Dash A., Ghosh N. , Patra A. , Dutta Choudhury A. 42nd Annual International Conferences of the IEEE Engineering in Medicine and Biology Society  2691-2694 (2020)
+
+Extended Kalman filter based estimation of the state of charge of lithium-ion cells using a switched model
+by
+Routh B., Mitra D., Patra A., Mukhopadhyay S. IFAC-PapersOnLine 53 13922-13927 (2020)
+
+A transformer coupled modular multi-active half bridge charge balancing architecture in a lithium-ion battery pack for electric vehicles
+by
+Ramesh P., Patra A., Kastha D. 9th IEEE International Conference on Power Electronics, Drives and Energy Systems, PEDES 2020  - (2020)
+
+Adaptive fractional open circuit voltage method for maximum power point tracking in a photovoltaic panel
+by
+Negi S., Maity A., Patra A., Sharad M. Proceedings - 32nd International Conference on VLSI Design, VLSID 2019 - Held concurrently with 18th International Conference on Embedded Systems, ES 2019  482-487 (2019)
+
+Adaptive Fractional Open Circuit Voltage Method for Maximum Power Point Tracking in a Photovoltaic Panel
+by
+Negi S., Maity A. , Sharad M. , Patra A. 2nd International Conference on VLSI Design and 18th International Conference on Embedded Systems  1-6 (2019)
+
+Fault Classification and Coverage of Analog Circuits using DC Operating Point and Frequency Response Analysis
+by
+Sanyal S., Garapati S. , Patra A. , Dasgupta P. , Bhattacharya M. Great Lakes Symposium on VLSI  - (2019)
+
+Fitness Based Layer Rank Selection Algorithm for Accelerating Cnns by Candecomp/Parafac (CP) Decompositions
+by
+Saha A., Sai Ram K. , Mukhopadhyay J. , Das P.  P., Patra A. International Conference on Image Processing (ICIP)  3402-3406 (2019)
+
+Distribution Network Operation with Dispatchable Distributed Generation considering Load Variations
+by
+Das S., Das D. , Patra A. 2019 8th International Conference on Power Systems (ICPS)  1-6 (2019)
+
+A Structured Approach for Rapid Identification of Fault-Sensitive Nets in Analog Circuits
+by
+Sanyal S., Patra A. , Dasgupta P. , Bhattacharya M. Asian Test Symposium  - (2019)
+
+Operation of Distribution Network with Distributed Generation in Floating Mode
+by
+Das S., Das D., Patra A. 2019 20th International Conference on Intelligent System Application to Power Systems, ISAP 2019  - (2019)
+
+Blood Pressure Estimation Based on Pulse Arrival Time and Heart Rate : A Correlation Analysis for Critically Ill Patients
+by
+Dash A., Jain K. , Ghosh N. , Patra A. , Dutta Choudhury A. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  5046-5050 (2019)
+
+Blood Pressure Estimation Based on Pulse Arrival Time and Heart Rate : A Correlation Analysis for Critically Ill Patientsâ
+by
+Dash A., Jain K., Ghosh N., Patra A., Choudhury A.D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  5046-5050 (2019)
+
+Operation of Distribution Network with Distributed Generation in Floating Mode
+by
+Das S., Das D. , Patra A. 2019 20th International Conference on Intelligent System Application to Power Systems (ISAP)  1-6 (2019)
+
+HSD-CNN: Hierarchically self decomposing CNN architecture using class specific filter sensitivity analysis
+by
+Sairam K., Mukhopadhyay J. , Patra A. , Das P.  P. Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP 2018)  - (2018)
+
+Interleaved Phase-Shift Control of a Single Input Multi Output Cell Balancing Circuit using a Dual Active Bridge Configuration
+by
+Ramesh P., Patra A. IEEE Energy Conversion Congress and Exposition (ECCE)  2726-2733 (2018)
+
+Interleaved Phase-Shift Control of a Single Input Multi Output Cell Balancing Circuit using a Dual Active Bridge Configuration
+by
+Ramesh P., Patra A. 2018 IEEE Energy Conversion Congress and Exposition, ECCE 2018  2726-2733 (2018)
+
+Design and simulation of an on-board integrated charger using cell bypass balancing circuit for electric vehicles
+by
+Ramesh P., Patra A., Kastha D. Proceedings: IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  2032-2037 (2018)
+
+Design and Simulation of an On-Board Integrated Charger using Cell Bypass Balancing Circuit for Electric Vehicles
+by
+Ramesh P., Patra A. , Kastha D. Annual Conference of the IEEE Industrial Electronics Society  2032-2037 (2018)
+
+Particle filtering based estimation of remaining useful life of lithium-ion batteries employing power fading data
+by
+Guha A., Patra A. Prognostics and Health Management (ICPHM), 2017 IEEE International Conference on  193-198 (2017)
+
+Remaining useful life estimation of lithium-ion batteries based on the internal resistance growth model
+by
+Guha A., Patra A. , V V.  K. Indian Control Conference  33-38 (2017)
+
+Fractional Pulse Skipping in Digitally Controlled DC-DC Converters for Improved Light-Load Efficiency and Power Spectrum
+by
+Mandi B. C., Kapat S. , Patra A. Applied Power Electronics Conference and Exposition (APEC)  - (2016)
+
+Distribution network reconfiguration using distributed generation unit considering variations of load
+by
+Das S., Das D. , Patra A. Power Electronics, Intelligent Control and Energy Systems (ICPEICES), IEEE International Conference on  1-5 (2016)
+
+Remaining useful life estimation of lithium-ion batteries based on a new capacity degradation model
+by
+Guha A., V V.  K., Patra A. Transportation Electrification Asia-Pacific (ITEC Asia-Pacific), 2016 IEEE Conference and Expo  555-560 (2016)
+
+A new mode of operation of distribution network with load variations using distributed generations
+by
+Das S., Das D. , Patra A. IEEE 6th International Conference on Power Systems (ICPS)  1-6 (2016)
+
+Symposium
+
+Fault Classification and Coverage of Analog Circuits using DC Operating Point and Frequency Response Analysis
+by
+Sanyal S., Garapati K. , Patra A. , Dasgupta P. , Bhattacharyya M. Proceedings of the 2019 on Great Lakes Symposium on VLSI  123-128 (2019)
+
+A Structured Approach for Rapid Identification of Fault-Sensitive Nets in Analog Circuits
+by
+Sanyal S., Patra A. , Dasgupta P. , Bhattacharyya M. 2019 IEEE 28th Asian Test Symposium (ATS)  1350-1355 (2019)
+
+Modeling of the Human Cardiovascular System for Detection of Atherosclerosis
+by
+Jain K., Patra A. , Srinivasu M. IFAC Symposium on System Identification (SYSID)  545-550 (2018)
+
+Dynamic ADC-quantization for oscillation-free performance of digitally controlled converters
+by
+Syed A., Patra A. Circuits and Systems (ISCAS), 2017 IEEE International Symposium on  - (2017)
+
+Book Chapter/Section
+
+Fault Diagnosis of Hybrid Dynamic and Complex Systems
+by
+Nadeer E.P., Mukhopadhyay S., Patra A. Hybrid system model based fault diagnosis of automotive engines  153-178 (2018)
+
+Hybrid System Model Based Fault Diagnosis of Automotive Engines
+by
+Mukhopadhyay S., Patra A. , Nadeer E. Fault Diagnosis of Hybrid Dynamic and Complex Systems  153-178 (2018)
+
+Monograph
+
+Research Monograph
+by
+S. Pandit, C. R. Mandal and A. Patra Nano-scale CMOS Analog Circuits: Models and CAD Techniques for High-Level Design  - (2014)
+
+Research Monograph
+by
+A. Patra and G. P. Rao General Hybrid Orthogonal Functions and Their Applications to Systems and Control  - (1996)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DEVELOPMENT OF VOLTAGE REGULATOR IC
+DESIGN OF HIGH FREQUENCY BUCK CONVERTER
+20 MHZ, SWITCHES
+DESIGN OF AN LED DRIVER WITH PWM DIMMING (LEDD)
+AGRICULTURE AND DESIGN OF HIGH RESOLUTION DELAY CELLS FOR DIGITAL PWM APPLICATIONS
+Design, development and fabrication of power management integrated circuits
+Minimization of quiescent current of analog controllers for single inductor multiple output DC-DC converters
+Templates & R-Extraction Tools - II
+A Power Management Integrated Circuit for IOT Applications
+Evaluation and Product Design in High Voltage BCD Processes for Power Management Solutions
+Safety Assurance in Automotive Electronics
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Consulting/Technical Advisor for Machines Sense R & D and Product
+DESIGN & FABRICATION OF SOI MEMS CAPACITIVE ACCELEROMETER
+DESIGN OF AN OPTIMAL CONTROL STRATEGY FOR GSLV MK3
+DEVELOPMENT AND ASSESSMENT OF MODERN MULTIVARIABLE FAULT TOLERANT CONTROL DESIGN PARADIGM FOR AEROSPACE APPLICATIONS
+DEVELOPMENT AND TESTING OF REAL TIME ALGORITHMS FOR FAULT TOLERANCE OF AEROSPACE APPLICATIONS
+Development of High Energy and High Power Density Lithium Ion Battery for Under Water Application (Project No. 5469)
+DEVELOPMENT OF INTELLIGENT FDIR SCHEME FOR A COMPLEX ELECTROHYDRAULIC ACTUATION SYSTEM
+DEVELOPMENT OF METHODS IN DESIGN FOR TEST (DFT), BUILT IN SELF TEST (BIST) FOR MIXED SIGNAL VLSI CIRCUITS AND SYSTEMS FOR MISSION CRITICAL APPLICATIONS
+DEVELOPMENT OFMEMS BASED CAPACITIVE ACCELEROMETER
+GENERAL MOTORS ECS CRL PROJECTS
+Generic Object Detection and Recognition Techniques for Embedded Vision System
+HIGH EFFICIENCY, HIGH FREQUENCY HYBRID DC-DC CONVERTER.
+INTEGRATED VEHICLE HEALTH MANAGEMENT (IVHM) FOR AUTOMOTIVE ENGINE APPLICATIONS
+Opened & Intelligent Plug-in Hybrid Electric Vehicle (PHEV) Technologies for Smart Indian Cities  (UAY_I_IITKGP_019)
+SEEKER, RADAR AND INS DATA FUSION AND FILTERING FOR KINETIC STATE ESTIMATION OF WEROSPACE TARGETS
+Sodium Ion Battery for Energy Storage: Novel Electrode Materials and Battery Management System Development for Integration to Photo-voltaic Modules (ICG_2017)
+Synopsys CAD Laboratory Phase III
+Testing of Power Quality Monitoring System on 3-Ph. Induction Motor
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anupama Deo (2023)
+
+Area of Research:
+Embedded Systems on Chip Design
+
+Thesis Title:
+Design and Implementation of a Wide Input Voltage Buck Converter Chip for Automotive Applications
+
+
+
+
+
+Apoorva Srivastava (2025)
+
+Area of Research:
+Biomedical Signal Processing
+
+Thesis Title:
+A Neural Network-based Framework for Secured and Automated Screening of Arrhythmia Using Multichannel Electrocardiogram
+
+
+
+
+
+Arijit Guha (2018)
+
+Area of Research:
+Embedded Control Systems
+
+Thesis Title:
+Fractional Order Equivalent Circuit Modeling and State of Health Estimation of Lithium-ion Batteries
+
+
+
+
+
+Ashis Maity (2016)
+
+Area of Research:
+Power management circuit
+
+Thesis Title:
+Design and Analysis of Self-Compensated Low-dropout Regulators
+
+
+
+
+
+Ashutosh Dash (2024)
+
+Area of Research:
+Cardiovascular System Modeling and Diagnostics
+
+Thesis Title:
+Non-Invasive Cardiovascular Condition Screening using Lumped Parameter Models
+
+
+
+
+
+Bipin Chandra Mandi (2017)
+
+Area of Research:
+Power Management Circuits
+
+Thesis Title:
+Digital Modulation Techniques in DC-DC Converters for Improved Efficiency over a Wide Load Range
+
+
+
+
+
+Jyotirmoy Ghosh (2019)
+
+Area of Research:
+Power Management Modules, On-chip DC-DC Converters
+
+Thesis Title:
+Control Schemes for Single-Inductor Multiple-Output DC-DC Converters with Simultaneous Buck and Boost Outputs
+
+
+
+
+
+Karan Jain (2019)
+
+Area of Research:
+Biomedical Engineering
+
+Thesis Title:
+Diagnostics and Prognostics of Human Cardiovascular Conditions via Lumped Parameter Modeling
+
+
+
+
+
+Karuna Prasad Sahoo (2024)
+
+Area of Research:
+Cardiovascular Systems Modeling and Signal Processing
+
+Thesis Title:
+Modeling and Parameter Estimation of the Human Cardiovascular System and Cardio-Respiratory Interactions
+
+
+
+
+
+Nadeer E P (2017)
+
+Area of Research:
+Fault Tolerant Control Systems
+
+Thesis Title:
+Model based Online Fault Diagnosis of Spark Ignition Engines
+
+
+
+
+
+P Ramesh (2025)
+
+Area of Research:
+DC Power Conversion
+
+Thesis Title:
+Design and Control of Parallel Charge Transfer Active Balancing System for Lithium-ion Battery Applications
+
+
+
+
+
+Sangeeta Das (2017)
+
+Area of Research:
+Electric power distribution systems
+
+Thesis Title:
+Operation of Power Distribution Networks with Distributed Generation
+
+
+
+
+
+Sayandeep Sanyal (2023)
+
+Area of Research:
+Formal Methods for Analog CAD
+
+Thesis Title:
+Design Automation for Functional and Defect Coverage in Mixed-Signal Integrated Circuits
+
+
+
+
+
+Sutej Reddy Challa (2016)
+
+Area of Research:
+Power Electronics
+
+Thesis Title:
+Hybrid Two Stage DC-DC Converter for Point of Load Applications
+
+
+
+
+
+Syed Asif Eqbal (2017)
+
+Area of Research:
+VLSI Design and Implementation of Power Management Circuits for Low Power Systems
+
+Thesis Title:
+Saturation-Generated Oscillation and its Mitigation in Voltage-Mode Digital Control of DC-DC Converters
+
+
+
+MS
+Students
+
+
+
+Shuvoshree Bhattacharya (2023)
+
+Area of Research:
+Power IC Design
+
+Thesis Title:
+A Valley-Sensed Emulated Peak Current Controlled Buck Converter for Automotive Applications
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,1720 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Budhaditya Mukherjee
+
+
+
+
+
+Debashree Guha Adhya
+
+
+
+
+
+Gayatri Mukherjee
+
+
+
+
+
+Gorachand Dutta
+
+
+
+
+
+Koel Chaudhury
+
+
+
+
+
+Mahitosh Mandal
+
+
+
+
+
+Manjunatha Mahadevappa
+
+
+
+
+
+Nishant Chakravorty
+
+
+
+
+
+Praphulla Chandra Shukla
+
+
+
+
+
+Raj Kumar Manna
+
+
+
+
+
+Santanu Dhara
+
+
+
+
+
+Soumen Das
+
+
+
+
+
+Subhamoy Mandal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Manjunatha Mahadevappa
+
+
+
+Professor
+
+School of Medical Science and Technology
+
+
++91-3222-2+91-3222-282300
+
+
+mmaha2@smst.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Biomedical instrumentation
+
+Bio-Robotics and Neurorehabilitation
+
+Neural Engineering & Retinal Prosthesis
+
+Biomedical Signal Processing
+
+Functional Electrical Stimulation
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+To develop advanced medical instrumentation and technologies to study the cortical signals at the whole brain - with the goal of translating the work into practical research and clinical use in stroke, incomplete spinal cord injury, cerebral palsy, and ALS. Our team members include independent and entrepreneurial group of under graduate and post graduate students, and research scholars who base their research on modern microfabrication, electrophysiology, signal processing, image processing and elctronic integrated circuit design technologies. Our collaborations are national clinical research hospital & laboratories to startup entrepreneurs, non-government organizations interested in translating the technology from bench-to-bedside.
+
+
+All Publications
+
+
+A hybrid method for removal of power line interference and baseline wander in ECG signals using EMD and EWT
+by
+Boda S., Mahadevappa M., Dutta P.K.  Biomedical Signal Processing and Control 67 - (2021)
+
+DRG-NET: A graph neural network for computer-aided grading of diabetic retinopathy
+by
+Salam A.A., Mahadevappa M., Das A., Nair M.S.  Signal, Image and Video Processing  - (2022)
+
+Cisplatin based Electrochemotherapy Significantly Downregulates Key Heat Shock Proteins in MDA MB 231 Human Triple Negative Breast Cancer Cells
+by
+Sundararajan R., Giri P. , Madhivanan S. , Ramesh A. , Kishore N.  K., Mahadevappa M. , Camarillo I.  G.  Vol.:(0123456789)Applied Biochemistry and Biotechnology  - (2021)
+
+Design, Development, and Clinical Evaluation of the Electronic Mobility Cane for Vision Rehabilitation
+by
+Shripad Bhatlawande , Manjunatha Mahadevappa , Jayanta Mukherjee , Mukul Biswas, Debabrata Das, and Somedeb Gupta  TRANSACTIONS ON NEURAL SYSTEMS AND REHABILITATION ENGINEERING IEEE Inc., Publisher Vol. 22, No.6 pp1148-59 (2014)
+
+Electronic Bracelet and Vision Enabled Waist-belt for Mobility of Visually Impaired People
+by
+Shripad Bhatlawande, Amar Sunkari, *Manjunatha Mahadevappa, Jayanta Mukhopadhyay, Mukul Biswas, Debabrata Das and Somedeb Gupta  Assistive Technology The Official Journal of RESNA: http://dx.doi.org/10.1080/10400435.2014.915896; Vol. 26, Issue 4 p186-195 (2014)
+
+An electro-oculogram based vision system for grasp assistive devices A proof of concept study
+by
+Roy R., Mahadevappa M., Nazarpour K.  Sensors 21 - (2021)
+
+Lensless in-line holographic microscopy with light source of low spatio-temporal coherence
+by
+Kumar S., Mahadevappa M., Dutta P.K.  IEEE Journal of Selected Topics in Quantum Electronics  - (2020)
+
+Ventricle shape analysis using modified WKS for atrophy detection
+by
+Thirumagal J., Mahadevappa M., Sadhu A., Dutta P.K.  Medical and Biological Engineering and Computing 59 1485-1493 (2021)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+AI-powered, OCT-based, early diagnosis of ophthalmic diseases via a mobile app
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Effectiveness of an Intelligent Robotic Exoskeleton-Augmented Versus Conventional Task-Specific Hand Training Post-Stroke: A Randomized Controlled Trial
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arita Halder
+
+Area of Research:
+AI and Radiomics in Cancer Radiotherapy
+
+
+
+
+
+Chiranjib Bhowmick
+
+Area of Research:
+Biomedical Signal and Image Processing
+
+
+
+
+
+Eashita Chowdhury
+
+Area of Research:
+Biomedical Embedded Systems and Bio-signal Processing
+
+
+
+
+
+Ishita Maiti
+
+Area of Research:
+Medical Image Analysis
+
+
+
+
+
+Madhuparna Das
+
+Area of Research:
+Biomedical Signal and Image Processing
+
+
+
+
+
+Nimmalapalli Gowtham Reddy
+
+Area of Research:
+Multi criteria decision making and its applications in health care
+
+
+
+
+
+Nitish Das Kashyap
+
+Area of Research:
+Biomedical Embedded Systems and Biomedical Signal Processing
+
+
+
+
+
+Pallab Das
+
+Area of Research:
+Biomedical Signal Processing
+
+
+
+
+
+Shatakshi Singh
+
+Area of Research:
+Biomedical Signal and Image Processing
+
+
+
+
+
+Somdatta Giri
+
+Area of Research:
+Biomedical Imaging, Biosignal and Image Processing
+
+
+
+
+
+Uttaran Bhattacharjee
+
+Area of Research:
+Biomedical Embedded Systems and Bio-signal Processing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Royal Society Yusuf Hamied International Exchange Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+System And Process For Real-Time Hand Exoskeleton Contro
+by
+Bakshi K., Chowdhury E. , Mohapatra S. , Kumar R. , Mahadevappa M. , Kumar C.  S., Pandian J.  D., Kate M. , Dawar D.   - (2025)
+
+A Low Powered High Voltage Direct Current (HVDC) Pulse Generator
+by
+Mahadevappa M., Mandal M. , Kishore N.  K.   - (2024)
+
+A System for Prognosis of Retinal Diseases from Optical Coherence Tomography
+by
+Mahadevappa M., Karri  K.   - (2024)
+
+Honeycomb-Patterned Graphene Microelectrodes for Optimized Neural Interfaces and Cutting-Edge Neural Prostheses Development
+by
+Mahadevappa M., Asghar S.  A.   - (2024)
+
+CHARGE BALANCED SELF ADJUSTING ELECTRICAL STIMULATOR FOR CORRECTING FOOT DROP PROBLEM
+by
+(2023)
+
+System and Process For Real-Time  Hand Exoskeleton Control
+by
+Mahadevappa M., Kumar C.  S.   - (2023)
+
+A PORTABLE AND NON-INVASIVE CARDIAC HEALTH MONITORING SYSTEM FOR MONITORING CARDIAC HEMODYNAMIC PARAMETERS
+by
+Ghosh S., Mahadevappa M. , Mukhopadhyay J. , Chattopadhyay B.  P.   - (2018)
+
+A PORTABLE AND NON-INVASIVE CARDIAC HEALTH MONITORING SYSTEM FOR MONITORING CARDIAC HEMODYNAMIC PARAMETERS
+by
+Ghosh S., Mahadevappa M. , Mukhopadhyay J.   - (2017)
+
+A PORTABLE AND NON-INVASIVE CARDIAC HEALTH MONITORING SYSTEM FOR MONITORING CARDIAC HEMODYNAMIC PARAMETERS
+by
+Ghosh S., Mahadevappa M. , Mukhopadhyay J.   - (2017)
+
+CHARGE BALANCED SELF ADJUSTING ELECTRICAL STIMULATOR FOR CORRECTING FOOT DROP PROBLEM : Date of filing 04-11-2013 (filed)
+by
+C. Shendkar, P. K. Lenka, A. Biswas, R. Kumar, and M. Mahadevappa http://www.freepatentsonline.com  - (2013)
+
+Method and apparatus for enhancing representations of microcalcifications in a digital mammogram image : filed on 7 Oct. 2010
+by
+Garud HT, Ajoy Kumar Ray, Manjunatha Mahadevappa, Jyotirmoy Chatterjee http://www.freepatentsonline.com/y2012/0087565.html  - (2012)
+
+VENUCANE: An Electronic Travel Aid for Visually Impaired Blind People : ePCT filed on 15-03-2013; Publication Date: 04.04.2013; International Filing Date: 28.09.2012
+by
+Shripad Bhatlawande , Manjunatha Mahadevappa , Jayanta Mukherjee http://patentscope.wipo.int/search/en/WO2013046234  - (2012)
+
+Digital Microscopy Equipment With Image Acquisition, Image Analysis and Image Communication : filed on 7 Oct. 2010
+by
+Garud HT, Ajoy Kumar Ray, Manjunatha Mahadevappa, Jyotirmoy Chatterjee http://www.freepatentsonline.com  - (2010)
+
+Journal
+
+MulFF-Net: A Domain-Aware Multi-Scale Feature Fusion Network for Breast Ultrasound Image Segmentation with Radiomic Applications
+by
+Mahadevappa M., Halder A. IEEE Transactions on Instrumentation and Measurement ( Early Access ) Early access 1-1 (2025)
+
+Atorvastatin-based nanoparticle-decorated glyceryl monostearate as a targeted drug carrier for inhibition of atherosclerosis lesions
+by
+Yadav S.K., Karthik K., Mahadevappa M., Das S. New Journal of Chemistry 48 13444-13456 (2024)
+
+Atorvastatin-based nanoparticle-decorated glyceryl monostearate as a targeted drug carrier for inhibition of atherosclerosis lesions
+by
+Yadav S. K., Karthik K. , Mahadevappa M. , Das S. New Journal of Chemistry 48 13444-13456 (2024)
+
+Honeycomb-Patterned Graphene Microelectrodes: A Promising Approach for Safe and Effective Retinal Stimulation Based on Electro-Thermo-Mechanical Modeling and Simulation
+by
+Asghar S.A., Mahadevappa M. IEEE Transactions on Nanobioscience 23 262-271 (2024)
+
+Deep learning with adaptive convolutions for classification of retinal diseases via optical coherence tomography
+by
+Karthik K., Mahadevappa M. Image and Vision Computing 146 - (2024)
+
+Identification of hub genes to determine drug-disease correlation in breast carcinomas
+by
+Bhowmick C., Rahaman M., Bhattacharya S., Mukherjee M., Chakravorty N., Dutta P.K., Mahadevappa M. Medical Oncology 41 - (2024)
+
+Prediction of therapy for ischemic heart disease from PPG signals using fuzzy GRU network
+by
+Pal P., Mahadevappa M. Biomedical Signal Processing and Control 87 - (2024)
+
+Design and Evaluation of Graphene-Silicon Heterojunction LEDs for Breast Cancer Detection
+by
+Bhowmick C., Asghar S.A., Dutta P.K., Mahadevappa M. IEEE Transactions on Nanotechnology 23 95-101 (2024)
+
+Classification of epileptic EEG signals with the utilization of Bonferroni mean based fuzzy pattern tree
+by
+N. G.R., Hait S.R., Guha D., Mahadevappa M. Expert Systems with Applications 239 - (2024)
+
+Meta-learning based cardiopathy detection from PPG signals using GAN and 1D CNN
+by
+Mahadevappa M., Pal P. Circuits, Systems, and Signal Processing 44 3182-3198 (2024)
+
+Meta-learning Based Cardiopathy Detection from PPG Signals Using GAN and 1D CNN
+by
+Pal P., Mahadevappa M. Circuits, Systems, and Signal Processing  - (2024)
+
+A design and modeling perspective on photostimulation of the subretinal prosthesis with graphene-based photodiodes
+by
+Asghar S.A., Mahadevappa M. Journal of Computational Electronics  - (2024)
+
+Entropy-based deep neural network training optimization for optical coherence tomography imaging
+by
+Karthik K., Mahadevappa M. Applied Artificial Intelligence 38 - (2024)
+
+An automated patient-specific ECG beat classification using LSTM-based recurrent neural networks
+by
+Boda S., Mahadevappa M., Kumar Dutta P. Biomedical Signal Processing and Control 84 - (2023)
+
+Convolution neural networks for optical coherence tomography (OCT) image classification
+by
+Karthik K., Mahadevappa M. Biomedical Signal Processing and Control 79 - (2023)
+
+Assessment of attention and working memory among young adults using computer games
+by
+Basu S., Saha S., Das S., Guha R., Mukherjee J., Mahadevappa M. Journal of Ambient Intelligence and Humanized Computing 14 2413-2428 (2023)
+
+Multi-feature extraction, analysis, and classification for control and meditators  electroencephalogram
+by
+Tibdewal M.N., Nagbhide D.N., Mahadevappa M., Ray A.K., Dhoke A., Malokar M. Signal, Image and Video Processing 16 2259-2267 (2022)
+
+Non-invasive cuffless blood pressure and heart rate monitoring using impedance cardiography
+by
+Ghosh S., Chattopadhyay B.P., Roy R.M., Mukherjee J., Mahadevappa M. Intelligent Medicine 2 199-208 (2022)
+
+DRG-NET: A graph neural network for computer-aided grading of diabetic retinopathy
+by
+Salam A.A., Mahadevappa M., Das A., Nair M.S. Signal, Image and Video Processing  - (2022)
+
+A hybrid method for removal of power line interference and baseline wander in ECG signals using EMD and EWT
+by
+Boda S., Mahadevappa M., Dutta P.K. Biomedical Signal Processing and Control 67 - (2021)
+
+An electro-oculogram based vision system for grasp assistive devices A proof of concept study
+by
+Roy R., Mahadevappa M., Nazarpour K. Sensors 21 - (2021)
+
+Ventricle shape analysis using modified WKS for atrophy detection
+by
+Thirumagal J., Mahadevappa M., Sadhu A., Dutta P.K. Medical and Biological Engineering and Computing 59 1485-1493 (2021)
+
+Cisplatin based Electrochemotherapy Significantly Downregulates Key Heat Shock Proteins in MDA MB 231 Human Triple Negative Breast Cancer Cells
+by
+Sundararajan R., Giri P. , Madhivanan S. , Ramesh A. , Kishore N.  K., Mahadevappa M. , Camarillo I.  G. Vol.:(0123456789)Applied Biochemistry and Biotechnology  - (2021)
+
+Chaotic behaviour of EEG responses with an identical grasp posture
+by
+Roy R., Sikdar D., Mahadevappa M. Computers in Biology and Medicine 123 - (2020)
+
+Chaotic behaviour of EEG responses with an identical grasp posture
+by
+Roy R., Sikdar D. , Mahadevappa M. Computers in Biology and Medicine 123 103822- (2020)
+
+Modified distance regularized level set evolution for brain ventricles segmentation
+by
+Jayaraman T., Reddy M S., Mahadevappa M., Sadhu A., Dutta P.K. Visual Computing for Industry, Biomedicine, and Art 3 - (2020)
+
+Performance analysis of power and power variance for classification, detection and localization of epileptic multi-channel EEG
+by
+Tibdewal M.N., There A.S., Mahadevappa M., Ray A.K., Malokar M. Microsystem Technologies 26 3129-3142 (2020)
+
+Compressive holography from poisson noise plagued holograms using expectation-maximization
+by
+Mahadevappa M., Dutta P.  K., Kumar S. IEEE Transactions on Computational Imaging, Volume 6, 2020. [2020 Impact factor: 6 857-867 (2020)
+
+Lensless in-line holographic microscopy with light source of low spatio-temporal coherence
+by
+Kumar S., Mahadevappa M., Dutta P.K. IEEE Journal of Selected Topics in Quantum Electronics  - (2020)
+
+Photonic crystal fiber for high resolution lensless in-line holographic microscopy
+by
+Kumar S., Mahadevappa M., Dutta P.K. Optical Fiber Technology 58 - (2020)
+
+Photonic crystal fiber for high resolution lensless in-line holographic microscopy
+by
+Mahadevappa M., Dutta P.  K., Kumar S. Optical Fiber Technology 58 - (2020)
+
+A Novel Technique to Develop Cognitive Models for Ambiguous Image Identification Using Eye Tracker
+by
+Roy A. K., Akhtar M.  N., Mahadevappa M. , Mukhopadhyay J. , Guha R. IEEE Transactions on Affective Computing 11 63-77 (2020)
+
+A Novel Technique to Develop Cognitive Models for Ambiguous Image Identification Using Eye Tracker
+by
+Roy A.K., Akhtar M.N., Mahadevappa M., Guha R., Mukherjee J. IEEE Transactions on Affective Computing 11 63-77 (2020)
+
+A Novel Technique to Develop Cognitive Models for Ambiguous Image Identification Using Eye Tracker
+by
+Guha R., Mukhopadhyay J. , Mahadevappa M. Transactions in Affective Computing  63-77 (2020)
+
+Extended light-source-based lensless microscopy using constrained and regularized reconstruction
+by
+Mahadevappa M., Dutta P.  K., Kumar S. Applied Optics, OSA, 58 509-516 (2019)
+
+Extended light-source-based lensless microscopy using constrained and regularized reconstruction
+by
+Kumar S., Mahadevappa M., Dutta P.K. Applied Optics 58 509-516 (2019)
+
+Estimation of echocardiogram parameters with the aid of impedance cardiography and artificial neural networks
+by
+Ghosh S., Chattopadhyay B.P., Roy R.M., Mukherjee J., Mahadevappa M. Artificial Intelligence in Medicine 96 45-58 (2019)
+
+Estimation of echocardiogram parameters with the aid of impedance cardiography and artificial neural networks
+by
+Ghosh S., Chattopadhyay B.  P., Roy R.  M., Mukhopadhyay J. , Mahadevappa M. Artificial Intelligence in Medicine 96 45-58 (2019)
+
+Epilepsy and seizure characterisation by multifractal analysis of EEG subbands
+by
+Sikdar D., Roy R., Mahadevappa M. Biomedical Signal Processing and Control 41 264-270 (2018)
+
+A fingertip force prediction model for grasp patterns characterised from the chaotic behaviour of EEG
+by
+Roy R., Sikdar D. , Mahadevappa M. , Kumar C.  S. Medical & Biological Engineering & Computing  1-1 (2018)
+
+A fingertip force prediction model for grasp patterns characterised from the chaotic behaviour of EEG
+by
+Roy R., Sikdar D. , Mahadevappa M. , Kumar C.  S. Medical & Biological Engineering & Computing 56 2095-2106 (2018)
+
+Estimation of Continuous and Constraint-Free 3 Degree of Freedom Wrist Movements from Surface Electromyogram Signal using Kernel Recursive Least Square Tracker
+by
+Bakshi K., Mahadevappa M. , Kumar C.  S. Elsevier Biomedical Signal Processing & Control 46 104-115 (2018)
+
+Classification of artifactual EEG signal and detection of multiple eye movement artifact zones using novel Time-amplitude algorithm
+by
+Tibdewal M. N., Fate R.  R., Mahadevappa M. , Ray A.  K., Malokar M. Signal, Image, and Video Processing 11 333-340 (2017)
+
+Classification of Artifactual EEG signal and Detection of Multiple Eye Movement Artifact zones using Novel Time-Amplitude Algorithm
+by
+Mahadevappa M. Journal of Signal, Image, and Video Processing, Springer 11 333-340 (2017)
+
+Multiple Entropies Performance Measure for Detection and Localization of Multi-channel Epileptic EEG
+by
+Tibdewal M. N., Fate R.  R., Mahadevappa M. , Ray A.  K., Malokar M. Biomedical Signal Processing and Control 38 158-167 (2017)
+
+A Novel Technique to develop Cognitive Models for Ambiguous Image Identification using Eye Tracker
+by
+Roy A. K., Mahadevappa M. , Guha R. , Mukhopadhyay J. , Akhtar M.  N. IEEE Transactions on Affective Computing  1-1 (2017)
+
+2. Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cells
+by
+Biswas S., Das S. , Mahadevappa M. IET Science, Measurement & Technology 11 480-488 (2017)
+
+Epilepsy and seizure characterisation by multifractal analysis of EEG subbands
+by
+Sikdar D., Roy R. , Mahadevappa M. Biomedical Signal Processing and Control 41 264-270 (2017)
+
+Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cells
+by
+Biswas S., Das S. , Mahadevappa M. IET Science, Measurement & Technology 11 (4), 480-488 11 480-488 (2017)
+
+Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cells
+by
+Biswas S., Das S. , Mahadevappa M. Science, Measurement & Technology 11 480-488 (2017)
+
+Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cells
+by
+Biswas S., Das S. , Mahadevappa M. IET Science Measurement and Technology  - (2017)
+
+Evaluation of Functional Mobility Outcomes Following Electrical Stimulation in Children With Spastic Cerebral Palsy
+by
+Mukhopadhyay R., Lenka P.  K., Biswas A. , Mahadevappa M. Journal of child neurology 32 issue: 7 650-656 (2017)
+
+PDMS based multielectrode arrays for superior in-vitro retinal stimulation and recording
+by
+Biswas S., Sikdar D. , Das D. , Mahadevappa M. , Das S. Biomedical Microdevices 75 22-29 (2017)
+
+PDMS based multielectrode arrays for superior in-vitro retinal stimulation and recording
+by
+Biswas S., Sikdar D. , Das D. , Mahadevappa M. , Das S. Biomedical microdevices 19 - (2017)
+
+Learning of speckle statistics for in vivo and noninvasive characterization of cutaneous wound regions using laser speckle contrast imaging
+by
+Basak K., Dey G. , Mahadevappa M. , Mandal M. , Sheet D. , Dutta P.  K. Microvascular research 107 6-16 (2016)
+
+Learning of speckle statistics for in vivo and noninvasive characterization of cutaneous wound regions using laser speckle contrast imaging
+by
+Basak K., Dey G. , Mahadevappa M. , Mandal M. , Sheet D. , Dutta P.  K. Microvascular Research 107 6-16 (2016)
+
+Learning of speckle statistics for in vivo and noninvasive characterization of cutaneous wound regions using laser speckle contrast imaging
+by
+Kausik Basak, Goutam Dey, Manjunatha Mahadevappa, Mahitosh Mandal, Debdoot Sheet, Pranab K Dutta. Microvascular Research (Copyright © 2016 Elsevier B.V.), MVR-15-103R2 - (2016)
+
+Design and Development of a low cost biphasic charge-balanced Functional Electrical Stimulator and its Clinical Validation
+by
+C. Shendkar, P. K. Lenka, A. Biswas, R. Kumar, and M. Mahadevappa Healthc. Technol. Lett. (IET-UK) DOI: 10.1049/htl.2015.0001- Online ISSN 2053-3713, Vol.2 (5) p.129-134 (2015)
+
+Design, development, and clinical evaluation of the electronic mobility cane for vision rehabilitation
+by
+Bhatlawande S., Mahadevappa M., Mukherjee J., Biswas M., Das D., Gupta S. IEEE Transactions on Neural Systems and Rehabilitation Engineering 22 1148-1159 (2014)
+
+Design, Development, and Clinical Evaluation of the Electronic Mobility Cane for Vision Rehabilitation
+by
+Shripad Bhatlawande , Manjunatha Mahadevappa , Jayanta Mukherjee , Mukul Biswas, Debabrata Das, and Somedeb Gupta TRANSACTIONS ON NEURAL SYSTEMS AND REHABILITATION ENGINEERING IEEE Inc., Publisher Vol. 22, No.6 pp1148-59 (2014)
+
+Electronic bracelet and vision-enabled waist-belt for mobility of visually impaired people
+by
+Bhatlawande S., Sunkari A., Mahadevappa M., Mukhopadhyay J., Biswas M., Das D., Gupta S. Assistive Technology 26 186-195 (2014)
+
+Electronic Bracelet and Vision Enabled Waist-belt for Mobility of Visually Impaired People
+by
+Shripad Bhatlawande, Amar Sunkari, *Manjunatha Mahadevappa, Jayanta Mukhopadhyay, Mukul Biswas, Debabrata Das and Somedeb Gupta Assistive Technology The Official Journal of RESNA: http://dx.doi.org/10.1080/10400435.2014.915896; Vol. 26, Issue 4 p186-195 (2014)
+
+An embedded system for aiding navigation of visually impaired persons
+by
+Kumar A., Patra R., Mahadevappa M., Mukhopadhyay J., Majumdar A.K. Current Science 104 302-306 (2013)
+
+Functional electrical stimulation for stoke rehabilitation
+by
+Krishna Bhat Subramanya, Ajithanjaya Kumar Mijar Kanakabettu, Manjunatha Mahadevappa Medical Hypotheses (http://dx.doi.org/10.1016/j.mehy.2012.01.027) Elsevier Inc. - (2012)
+
+Development of a cardiac pre-screening device for rural population in emerging economies using ultra-low power embedded system
+by
+Mandal S., Basak K. , Mahadevappa M. , Chatterjee J. , Ray A.  K. IEEE Transactions on Biomedical Engineering 58 745-749 (2011)
+
+Development of Cardiac Prescreening Device for Rural Population Using Ultralow-Power Embedded System
+by
+Mandal S., Basak K. , Mandana K.  M., Ray A.  K., Chatterjee J. , Mahadevappa M. IEEE Transactions on Biomedical Engineering 58 745-749 (2011)
+
+Functional electrical stimulation of dorsiflexor muscle: effects on dorsiflexor strength, plantarflexor spasticity, and motor recovery in stroke patients  , . (2011)
+by
+by Sabut SK, Sikdar C, Kumar R, Mahadevappa M. NeuroRehabilitation 29 (4) pp393-400 (2011)
+
+Brightness Preserving Dynamic Fuzzy Histogram Equalization
+by
+D. Sheet, H. Garud, A. Suveer, J. Chatterjee and M. Mahadevappa IEEE Trans. on Consumer Electronics IEEE Inc., Vol. 56 No. 4 - (2010)
+
+Brightness Preserving Dynamic Fuzzy Histogram Equalization
+by
+Sheet D., Garud H. , Suveer A. , Mahadevappa M. , Chatterjee J. IEEE Transactions on Consumer Electronics 56 2475-2480 (2010)
+
+Conferences
+
+Exploring electro-power dynamics in tissue loads: Towards more efficient electroporation system
+by
+Mahadevappa M., Kashyap N.  D., Bhattacharjee U. , Das S. 2024 IEEE 21st India Council International Conference (INDICON)  1-6 (2024)
+
+Segmenting Optical Coherence Tomography (OCT) scans using multi-scale modified UNet architecture.
+by
+Mahadevappa M., K S. , Karthik K. INDICON 2024  1-6 (2024)
+
+MRMR guided EMG analysis for precise hand gesture classification
+by
+Mahadevappa M., Jain P.  P., Chowdhury E. , Kumar C.  S. Control, Instrumentation, Energy and Communication (CIEC)  1-6 (2024)
+
+MRMR Guided EMG analysis for Precise Hand Gesture Classification
+by
+Jain P.P., Chowdhury E., Mahadevappa M., Kumar C.S. 2024 IEEE 3rd International Conference on Control, Instrumentation, Energy and Communication, CIEC 2024 - Proceedings  372-377 (2024)
+
+Sub-segment image analysis for optical coherence tomography using Vision Transformers
+by
+Mahadevappa M., Dinesh S. , Karthik K. In 2024 IEEE 21st India Council International Conference (INDICON)  1-5 (2024)
+
+Identification of finger movement from ECoG signal using machine learning model
+by
+Mahadevappa M., Kumar C.  S., Chowdhury E. IEEE 9th International Conference for Convergence in Technology (I2CT)  1-6 (2024)
+
+Identification of finger movement from ECoG signal using machine learning model
+by
+Mahadevappa M., Kumar C.  S., Chowdhury E. IEEE 9th International Conference for Convergence in Technology (I2CT)  1-6 (2024)
+
+Identification of Finger Movement from ECoG Signal Using Machine Learning Model
+by
+Krishna Dev R., Chowdhury E., Mahadevappa M., Kumar C.S. 2024 IEEE 9th International Conference for Convergence in Technology, I2CT 2024  - (2024)
+
+EEG Artifact Removal using Stacked Multi-Head Attention Transformer Architecture
+by
+Gowtham Reddy N., Guha D., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2024)
+
+Automated segmentation of infected lungs and lesions in CT images
+by
+Mahadevappa M., Maity I. , Hassan I.  A., K S.  P., Ghosh N. In 2024 IEEE 21st India Council International Conference (INDICON)  1-6 (2024)
+
+Automated Segmentation of Infected Lungs and Lesions in CT Images
+by
+Maiti I., Hasan I.  A., Sarangi P.  K., Mahadevappa M. , Ghosh N. IEEE India Conference (INDICON)  1-6 (2024)
+
+Investigating EMG fatigue markers of biceps muscle: A comparative study through mono fractal and band power analysis
+by
+Mahadevappa M., Chaudhury S. , Das P. , Bhattacharjee U. , Kumar C.  S. 2024 3rd International Conference on Control, Instrumentation, Energy & Communication  1-6 (2024)
+
+Investigating EMG Fatigue Markers of Biceps Muscle: A Comparative Study Through Mono Fractal and Band Power Analysis
+by
+Chaudhari S., Das P., Bhattacharjee U., Kumar C.S., Mahadevappa M. 2024 IEEE 3rd International Conference on Control, Instrumentation, Energy and Communication, CIEC 2024 - Proceedings  424-429 (2024)
+
+Epileptic EEG signals classification based on multi-criteria decision aid classifier ensemble approach
+by
+Mahadevappa M., Adhya D.  G., Reddy G. , Debnath C. The 30th NCC  1-6 (2024)
+
+Epileptic EEG Signals Classification Based on Multi-Criteria Decision Aid Classifier Ensemble Approach
+by
+Gowtham Reddy N., Debnath C., Guha D., Adhya A., Mahadevappa M. 2024 National Conference on Communications, NCC 2024  - (2024)
+
+Epileptic EEG Signals Classification Based on Multi-Criteria Decision Aid Classifier Ensemble Approach
+by
+Reddy N., Debnath C. , Adhya D.  G., Adhya A. , Mahadevappa M. National Conference on Communications (NCC 2024)  1-6 (2024)
+
+Classification of EMG signals between healthy and stroke subjects in upper limb muscle activities
+by
+Mahadevappa M., Kumar C.  S., Das P. , Chowdhury E. , Gedam V.   76-85 (2024)
+
+Integrating Finite Element Method for Multiscale Modeling and Simulation of Retinal Ganglion Cell Stimulation Strategies
+by
+Asghar S.A., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Enhancement and labelling of OCT images
+by
+Karthik K., Mahadevappa M. Current Directions in Biomedical Engineering 9 547-550 (2023)
+
+Enhancing ASD Cognitive Assessment with P300 Classification using EMD-based qEEG Wavelet Features
+by
+Das M., Mahadevappa M. 2023 7th International Conference on Computer Applications in Electrical Engineering-Recent Advances: Sustainable Transportation Systems, CERA 2023  - (2023)
+
+Classification of Epileptic EEG Signals based on Bonferroni mean (BM) Operator
+by
+Reddy Nimmalapalli G., Adhya D.  G., Mahadevappa M. Indo-German Conference on Computational Mathematics, IGCM-2023  - (2023)
+
+Study of Echocardiogram Parameters from PPG Signal Using Self-Organized Operational Map-based Network
+by
+Pal P., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Ordered Weighted Aggregation Operators based Statistical features for Seizure Classification using EEG
+by
+Gowtham Reddy N., Gupta P., Guha D., Mahadevappa M., Chakraborty D. 2023 IEEE 20th India Council International Conference, INDICON 2023  293-298 (2023)
+
+Identification and Analysis of Imaging-Genomic Signatures to Study Recurrence in Breast Cancers
+by
+Halder A., Bhowmick C., Dutta P.K., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Peri- and Intra-Tumoral Radiomic Signatures to Distinguish Benign and Malignant Tumors in Breast Ultrasound Images
+by
+Halder A., Bhowmick C., Dutta P.K., Mahadevappa M. 2023 14th International Conference on Computing Communication and Networking Technologies, ICCCNT 2023  - (2023)
+
+Post-Stroke Resting-State EEG Connectivity: A Longitudinal Neuro-Rehabilitation Study
+by
+Singh S., Dawar D., Pandian J., Sahonta R., Kumar C.S., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Computer-aided Detection of Lesions from Coronary Angiograms Based on Contrast Learning Technique
+by
+Pal P., Dey S., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 2041-2044 (2022)
+
+Wavelet and Region-Specific EEG Signal Analysis for Studying Post-Stroke Rehabilitation
+by
+Singh S., Tiwari B., Dawar D., Kaur M., Pandian J., Sahonta R., Kumar C.S., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  6251-6254 (2021)
+
+Computer aided diabetes diagnosis using textural features of saliva crystallogram images
+by
+Maity S., Mahadevappa M., Dutta G., Chatterjee J. 2021 IEEE 2nd International Conference on Control, Measurement and Instrumentation, CMI 2021 - Proceedings  76-80 (2021)
+
+Computer-Aided Retinal Haemorrhage Detection and Super-Resolution in Diabetic Retinopathy Digital Fundus Images
+by
+Salam A.A., Pal P., Mahadevappa M. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2021-December 209-214 (2021)
+
+Cross-Head Attentive Deep Neural Network for Estimating Left Ventricular Functional Parameters
+by
+Pal P., Salam A.A., Mahadevappa M. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2021-December 231-236 (2021)
+
+Statistical Analysis of Emotional Response through Physiological Signals
+by
+Basu S., Jana N., Krishna V., Mahadevappa M., Mukherjee J., Guha R., Kumar S. Lecture Notes in Networks and Systems 170 LNNS 189-201 (2021)
+
+Computer aided classification of benign and malignant breast lesions using maximum response 8 filter bank and genetic Algorithm
+by
+Bhowmick C., Dutta P.K., Mahadevappa M. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2020-November 43-46 (2020)
+
+Screening of Ischemic Heart Disease based on PPG Signals using Machine Learning Techniques
+by
+Pal P., Ghosh S. , Chatopadhyay B.  P., Saha K.  K., Mahadevappa M. 42nd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)  - (2020)
+
+Screening of Ischemic Heart Disease based on PPG Signals using Machine Learning Techniques
+by
+Pal P., Ghosh S., Chattopadhyay B.P., Kumar Saha K., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2020-July 5980-5983 (2020)
+
+Detection and localization of Coronary Arterial Lesion with the Aid of Impedance Cardiography and Artificial Neural Network
+by
+Ghosh S., Chattopadhyay B.P., Roy R.M., Mukhopadhyay J., Mahadevappa M. Proceedings - IEEE 20th International Conference on Bioinformatics and Bioengineering, BIBE 2020  667-674 (2020)
+
+Wavelet Transform and Texton based Analysis for Detection of Benign and Malignant Masses
+by
+Bhowmick C., Dutta P.K., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2020-July 2178-2181 (2020)
+
+Case Study of Developing an Electromyogram based Exoskeleton Control for Upper Limb Rehabilitation
+by
+Ranjan S., Bakshi K. , Gaur A. , Mahadevappa M. , Kumar C.  S. 10th International Conference on Soft Computing for Problem Solving  1-6 (2020)
+
+Regression between EEG and Speech Signals for Spoken Vowels
+by
+Sikdar D., Roy R., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  221-224 (2019)
+
+Regression between EEG and Speech Signals for Spoken Vowels
+by
+Sikdar D., Rooy R. , Mahadevappa M. The 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC), 2019  - (2019)
+
+Removal of Speckle Noise in Images through a Hybrid Methodology with Application in Optical Coherence Tomography (OCT) Images
+by
+K K., Mahadevappa M. , Patel K. IEEE Region 10 Conference (TENCON)  1746-1751 (2019)
+
+Removal of Speckle Noise in Images through a Hybrid Methodology with Application in Optical Coherence Tomography (OCT) Images
+by
+Karthik K., Mahadevappa M., Patel K. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2019-October 1746-1751 (2019)
+
+Monitoring post-stroke Motor rehabilitation using EEG analysis
+by
+Kumar C. S., Mahadevappa M. , Singh S. , Bakshi K. , Pradhan A. , Pandian J. , Dawar D. Intelligent Human Computer Interaction 2019  - (2019)
+
+Development of Objective evidence in Rorschach Ink Blot Test: An Eye Tracking Study
+by
+Guha R., Mukhopadhyay J. , Mahadevappa M. , Nasreen S. , Roy A. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC),  1391-1394 (2019)
+
+Development of Objective evidence in Rorschach Ink Blot Test: An Eye Tracking Study
+by
+Guha R., Roy A.  K., Nasreen S. , Majumder D. , Mukhopadhyay J. , Mahadevappa M. IEEE Conference of Engineering in Medicine & Biology Society (EMBC)  1391-1394 (2019)
+
+Development of Objective Evidence in Rorschach Ink Blot Test: An Eye Tracking Study
+by
+Roy A.K., Nasreen S., Majumder D., Mahadevappa M., Guha R., Mukhopadhyay J. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  1391-1394 (2019)
+
+Single Image Super-Resolution Technique using Precision learning of Low Resolution Images
+by
+Salam A.A., Mahadevappa M. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2019-October 306-310 (2019)
+
+Single Image Super-Resolution Technique using Precision learning of Low Resolution Images
+by
+Salam A. A., Mahadevappa M. TENCON 2019: doi: 10.1109/TENCON.2019.8929309  306-310 (2019)
+
+EEG-based detection of brisk walking motor imagery using feature transformation techniques
+by
+Sandhya B., Mahadevappa M. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11278 LNCS 78-89 (2018)
+
+Chaos analysis of speech imagery of IPA vowels
+by
+Sikdar D., Roy R., Mahadevappa M. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11278 LNCS 101-110 (2018)
+
+Stroke Volume, Ejection Fraction and Cardiac Health Monitoring using Impedance Cardiography
+by
+Ghosh S., Chattopadhyay B.  P., Roy R.  M., Mukhopadhyay J. , Mahadevappa M. 2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  4229-4232 (2018)
+
+Stroke Volume, Ejection Fraction and Cardiac Health Monitoring using Impedance Cardiography
+by
+Ghosh S., Chattopadhyay B.P., Roy R.M., Mukhopadhyay J., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2018-July 4229-4232 (2018)
+
+Correction of Toe-Walking Gait in Children with Spastic Cerebral Palsy by using Electrical Stimulation Therapy
+by
+Mukhopadhyay R., Mahadevappa M., Lenka P.K., Biswas A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2018-July 3529-3532 (2018)
+
+Deep Learning Based Object Shape Identification from EOG Controlled Vision System
+by
+Roy R., Kumar A., Mahadevappa M., Kumar C.S. Proceedings of IEEE Sensors 2018-October - (2018)
+
+Upper Limb Prosthesis Control: A Hybrid EEG-EMG Scheme for Motion Estimation in Transhumeral Subjects
+by
+Bakshi K., Pramanik R. , Mahadevappa M. , Kumar C.  S. 2018 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  2024-2027 (2018)
+
+Differentiating Color Responses in Retina Through Multielectrode Array Recordings
+by
+Biswas S., Roy R., Sikdar D., Das S., Mahadevappa M. Proceedings of IEEE Sensors 2018-October - (2018)
+
+Adaptive Grasping Using an Interphalangeal Flexion Angle Model and Particle Swarm Optimization
+by
+Roy R., Roy A., Mahadevappa M. Proceedings of the IEEE RAS and EMBS International Conference on Biomedical Robotics and Biomechatronics 2018-August 695-700 (2018)
+
+A Deep Convolutional Neural Network Based Classification of Multi-Class Motor Imagery with Improved Generalization
+by
+Kar A., Bera S., Karri S.P.K., Ghosh S., Mahadevappa M., Sheet D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2018-July 5085-5088 (2018)
+
+Multifractal Analysis of Speech Imagery of IPA Vowels
+by
+Sikdar D., Roy R., Bakshi K., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2018-July 1-4 (2018)
+
+A 2D electrode-skin model for electrical & contact impedance characterization of Bio Impedance
+by
+Ghosh S., Mahadevappa M., Mukhopadhyay J. IEEE Region 10 Annual International Conference, Proceedings/TENCON  2292-2295 (2017)
+
+A comparative study of light and electrically evoked response of retinal ganglion cells
+by
+Biswas S., Sikdar D. , Mahadevappa M. , Kumar C.  S. In Engineering in Medicine and Biology Society (EMBC), 2017, 39th Annual International Conference of the IEEE  1101-1104 (2017)
+
+EEG based motor imagery study of time domain features for classification of power and precision hand grasps
+by
+Mahadevappa M., Kumar C.  S., Roy R. , Sikdar D. In Neural Engineering (NER), 2017 8th International IEEE/EMBS Conference on  440-443 (2017)
+
+Effects of emotion on physiological signals
+by
+Basu S., Bag A., Aftabuddin M., Mahadevappa M., Mukherjee J., Guha R. 2016 IEEE Annual India Conference, INDICON 2016  - (2017)
+
+Electrical impedance plethysmography based device for aortic pulse monitoring
+by
+Ghosh S., Giri S., Kruthika R.S., Chabhra G.S., Mahadevappa M., Mukhopadhyay J. 2016 International Conference on Systems in Medicine and Biology, ICSMB 2016  124-127 (2017)
+
+Estimation of three degrees of freedom of wrist movement from electromyogram using Kernel Ridge Regression
+by
+Bakshi K., Biswas S. , Mahadevappa M. , Kumar C.  S. In Neural Engineering (NER), 2017 8th International IEEE/EMBS Conference on  130-133 (2017)
+
+Characterization of retinal tissue and vitreous humor with Electrical Impedance Spectroscopy
+by
+Biswas S., Das D. , Mahadevappa M. , Das S. In Neural Engineering (NER), 2017 8th International IEEE/EMBS Conference on  190-193 (2017)
+
+Multifractal analysis of electroencephalogram for human speech modalities
+by
+Sikdar D., Roy R. , Mahadevappa M. In Neural Engineering (NER), 2017 8th International IEEE/EMBS Conference on  637-640 (2017)
+
+A 2D electrode-skin model for electrical & contact impedance characterization of Bio Impedance
+by
+Ghosh S., Mahadevappa M. , Mukhopadhyay J. IEEE TENCON  2292-2295 (2016)
+
+Affect detection in normal groups with the help of biological markers
+by
+Basu S., Bag A., Mahadevappa M., Mukherjee J., Guha R. 12th IEEE International Conference Electronics, Energy, Environment, Communication, Computer, Control: (E3-C3), INDICON 2015  - (2016)
+
+Effects of Emotion on Physiological Signals
+by
+Basu S., Bag A. , Aftabuddin M. , Mahadevappa M. , Mukhopadhyay J. , Guha R. INDICON 2016  - (2016)
+
+Emotion recognition based on physiological signals using valence-arousal model
+by
+Basu S., Jana N., Bag A., Mahadevappa M., Mukherjee J., Kumar S., Guha R. Proceedings of 2015 3rd International Conference on Image Information Processing, ICIIP 2015  50-55 (2016)
+
+Way-finding Electronic Bracelet for visually impaired people
+by
+Bhatlawande S., Mahadevappa M., Mukhopadhyay J. IEEE EMBS Special Topic Conference on Point-of-Care (POC) Healthcare Technologies: Synergy Towards Better Global Healthcare, PHT 2013  260-263 (2013)
+
+Ultrasonic spectacles and waist-belt for visually impaired and blind person
+by
+Bhatlawande S.S., Mukhopadhyay J., Mahadevappa M. 2012 National Conference on Communications, NCC 2012  - (2012)
+
+Interference-Aware Channel Switching for Use in WBAN with Human-Sensor Interface
+by
+Mahapatro J., Misra S. , Mahadevappa M. , Islam N. 4th International Conference on Intelligent Human Computer Interaction 2012 (IHCI 2012)  - (2012)
+
+Interference Mitigation Between WBAN Equipped Patients
+by
+Mahapatro J., Misra S. , Mahadevappa M. , Islam N. 9th International Conference on Wireless and Optical Communication Networks (WOCN 2012)  - (2012)
+
+An electronic travel aid for navigation of visually impaired persons
+by
+Kumar A., Patra R., Manjunatha M., Mukhopadhyay J., Majumdar A.K. 2011 3rd International Conference on Communication Systems and Networks, COMSNETS 2011  - (2011)
+
+Book Chapter/Section
+
+Montaj : A Gaming System for Assessing Cognitive Skills in a Mobile Computing Platform. I
+by
+Guha R., Mukhopadhyay J. , Mahadevappa M. Internet of Things Based Smart Healthcare. Smart Computing and Intelligence.  978-981 (2022)
+
+Design and Development of a Bed-Side Cardiac Health Monitoring Device
+by
+Ghosh S., Mukhopadhyay J., Mahadevappa M. BioSensing, Theranostics, and Medical Devices: from Laboratory to Point-of-Care Testing  207-232 (2021)
+
+Intelligent Human Computer Interaction. IHCI 2019. Lecture Notes in Computer Science
+by
+Singh S., Pradhan A. , Bakshi K. , Tiwari B. , Dawar D. , Kate M.  P., Pandian J. , Kumar C.  S., Mahadevappa M. Monitoring Post-stroke Motor Rehabilitation Using EEG Analysis  13-22 (2020)
+
+Edited Volume
+
+Statistical Analysis of Emotional Response through Physiological Signals
+by
+Basu S., Jana N. , Krishna V. , Mahadevappa M. , Mukhopadhyay J. , Guha R. , Kumar S. Lecture Notes in Networks and Systems  189-201 (2021)
+
+Workshop
+
+6. High-magnification Multi-views Based Classification of Breast Fine Needle Aspiration Cytology Cell Samples using Fusion of Decisions from Deep Convolutional Networks
+by
+Garud H., Karri S. , Chatterjee J. , Mahadevappa M. , Ghosh A. , Maity  A.  K. Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition Workshops  76-81 (2017)
+
+Methods and System for Segmented of Isolated Nuclei in Microscopic Images of Breast Fine Needle Aspiration Cytology Images
+by
+Garud H., Karri S.  K., Ghosh A. , Sheet D. , Chatterjee J. , Mahadevappa M. , Ray A.  K. MedImage at 10th Indian Conference on Computer Vision, Graphics and Image Processing  - (2016)
+
+Book
+
+In vivo speckle imaging of microvasculature and tissue perfusion
+by
+Kausik Basak, Pranab Kumar Dutta, Manjunatha Mahadevappa LAP LAMBERT Academic Publishing  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+LASER SPECKLE IMAGING OF BLOOD FLOW IN MICROCIRCULATION
+DESIGN, DEVELOPMENT AND FEASIBILITY STUDY OF A VERSATILE LOW COST FES FOR HEMIPLEGICS
+TO EVALUATE THE CLINICAL EFFICACY OF THE FUCTIONAL ELECTRICAL STIMULATIO (FES) THERAPY IN STROKE SURVIVORS
+Haptic torch for mobility of visually impaired and blind people (SGFSS)
+Research in Humanoid robotics
+Biomedical robotics for neuro - controlled prosthesis
+To Evaluate the Clinical Feasibility and Effect of Neuromuscular Electrical Stimulation (NMES) Therapy of Quadriceps (QF) and Tibialis Anterior (TA) Muscles on Improving GAIT and Functional Outcomes in Children with Spastic Cerebral Palsy (CP)
+Exploring Deep Learning for Screening / Staging of Retinal Diseases Using Fundus and OCT Imaging
+Actuation and Control System Development for Independent Movement of Prosthesis Arm for Respective Degree of Freedom of Joints
+Development of a System for Post Stroke Rehabilitation of Hand Functions Using a Low Cost Robotic Exoskeleton(Project # 8129)
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A PORTABLE AND NON-INVASIVE CARDIAC HEALTH MONITORING SYSTEM FOR
+MONITORING CARDIAC HEMODYNAMIC PARAMETERS
+Centre of Excellence in robotics
+Cuff-less estimation of blood pressure using photoplethysmography for early assessment of hypertension and cardiovascular disease in Rural Population
+Development of AI Platform for Screening and Monitoring of Respiratory Problems based on Respiratory Sounds and Oxygen saturation SpO2 and a Supplementary Project IOT based Respiratory Health Monitoring and Covid Symptom Detection at Home
+Effective, Economical and Highly Selective Continuous Monitoring Type-2 Diabetes Patch using Thin-Film Organic Electronics with Neuromorphic Computing
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Amritha Abdul Salam (2023)
+
+Area of Research:
+Medical Image Processing
+
+Thesis Title:
+Learning Based Computational Algorithms for Digital Fundus Image Segmentation, Detection and Classification
+
+
+
+
+
+Anup Kumar Roy (2023)
+
+Area of Research:
+Medical Embedded Systems
+
+Thesis Title:
+Visual Perception in Ambiguous Images:  An Eye-tracking Study
+
+
+
+
+
+Batala Sandhya (2020)
+
+Area of Research:
+Bio-Signal Processing
+
+Thesis Title:
+Detection and Analysis of Lower Limb Motor Activity based on Electroencephalogram
+
+
+
+
+
+Bhatlawande Shripad Subhashrao (2015)
+
+Area of Research:
+Embedded System for Visually Impaired Person
+
+Thesis Title:
+Design, Development and Clinical Evaluation of Electronic Mobility Aid for Vision Rehabilitation
+
+
+
+
+
+Debdeep Sikdar (2020)
+
+Area of Research:
+BCI in Stroke Rehabilitation
+
+Thesis Title:
+Nonlinear Analysis of Electroencephalogram for Identifying Vowel Imagery
+
+
+
+
+
+Hrushikesh Tukaram Garud (2018)
+
+Area of Research:
+Digital Image Processing and Pattern recognition
+
+Thesis Title:
+METHODS AND SYSTEM FOR BREAST CANCER DIAGNOSIS BY FINE NEEDLE ASPIRATION CYTOLOGY IMAGE ANALYSIS
+
+
+
+
+
+Judhistir Mahapatro (2015)
+
+Area of Research:
+Medical Sensor Networks
+
+Thesis Title:
+Interference Mitigation and QoS Provisioning in Wireless Body Area Network Equipped Patients
+
+
+
+
+
+Karri Karthik (2025)
+
+Area of Research:
+Optical Coherence Tomogram (OCT) image analysis for retinal disease detection/classification
+
+Thesis Title:
+Classification of Retinal Diseases from Enhanced Optical Coherence Tomography Images using Artificial Intelligence
+
+
+
+
+
+Kausik Basak (2015)
+
+Area of Research:
+Biomedical Signal and Image Processing
+
+Thesis Title:
+In vivo Static and Dynamic Imaging of Microvasculature and Tissue Perfusion using Optical Speckle Contrast Techniques
+
+
+
+
+
+Koushik Bakshi (2020)
+
+Area of Research:
+Bio Robotics
+
+Thesis Title:
+Constraint-free Hand Motion Detection and Intuitive Control of Upper Limb Prosthesis using Physiological Signals
+
+
+
+
+
+Manish Narayandas Tibdewal (2017)
+
+Area of Research:
+Medical Imaging
+
+Thesis Title:
+DETECTION AND LOCALIZATION OF EPILEPSY FROM ELECTROENCEPHALOGRAM AS A CLINICAL BIOMARKER
+
+
+
+
+
+Poulomi Pal (2023)
+
+Area of Research:
+Medical Instrumentation and Bio-Signal Processing
+
+Thesis Title:
+Analysis of Cardiovascular Functions using Photoplethysmography and Electrocardiography Signals
+
+
+
+
+
+Rinku Roy (2020)
+
+Area of Research:
+Bio-Robotics
+
+Thesis Title:
+Design and Development of a Control Framework for Grasp Manipulation in Upper Limb Neuroprosthetic Device
+
+
+
+
+
+Rupsha Mukhopadhyay (2021)
+
+Area of Research:
+Functional Electrical Stimulation for Stroke
+
+Thesis Title:
+Therapeutic Effects of Electrical Stimulation Interventional Procedure to Correct Gait Abnormalities in Children with Spastic Cerebral Palsy
+
+
+
+
+
+Saikat Basu (2020)
+
+Area of Research:
+Medical Imaging and Image Processing
+
+Thesis Title:
+Study of Image Induced Emotion and Game Based Attention of Young Adults
+
+
+
+
+
+Sanjeev Kumar (2021)
+
+Area of Research:
+Medical Imaging and Image Processing
+
+Thesis Title:
+Expectation-Maximization based Frameworks for Holographic Microscopy
+
+
+
+
+
+Satarupa Biswas (2019)
+
+Area of Research:
+Bio-Signal Processing and Molecular Communication
+
+Thesis Title:
+In Vitro Stimulation of Isolated Retina with Flexible Multielectrode Array for Epiretinal Prosthesis
+
+
+
+
+
+Sharique Ali Asghar (2025)
+
+Area of Research:
+Energy Management System
+
+Thesis Title:
+Modeling, Design, and Characterization of Honeycomb Patterned Microelectrode Array for Retinal Prosthesis
+
+
+
+
+
+Shendkar Chandrashekhar Vitthalrao (2017)
+
+Area of Research:
+''MEDICAL DEVICE & MEDICAL IMAGE /SIGNAL PROCESSING''
+
+Thesis Title:
+Therapeutic Effect of Functional Electrical Stimulation on Gait Motor Recovery and Motor Cortex in Stroke Rehabilitation
+
+
+
+
+
+Somaraju Boda (2024)
+
+Area of Research:
+Biomedical instrumentation and Signal processing
+
+Thesis Title:
+Electrocardiogram Signal Denoising and Classification for Cardiac Health Monitoring
+
+
+
+
+
+Sudipta Ghosh (2020)
+
+Area of Research:
+Embedded Systems and Medical Instrumentation
+
+Thesis Title:
+Detection and Analysis of Cardiovascular Functions based on Electrical Impedance Technique
+
+
+
+
+
+Thirumagal J (2023)
+
+Area of Research:
+Medical Image Processing
+
+Thesis Title:
+Computer Assisted Diagnosis for Brain Atrophy using CT and MR Images
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+7
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

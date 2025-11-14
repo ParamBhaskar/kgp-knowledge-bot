@@ -1,0 +1,1558 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Partha Pratim Jana
+
+
+Co-crystallization of Keggin Type Polyoxometalates [HL]3 [PW12O40] and [Ln(DMF)8][PW12O40] (Ln = La, Dy, Yb) (L=N-(2-hydroxyphenyl) -3 methoxysalicylidene amine) : Syntheses, Structures and Magnetic Properties
+
+Authors :
+S. Saha, P. P. Jana, C. J. GÃ³mez-GarcÃ­a, K. Harms and H. P. Nayek
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polyhedron, 104, 58-62 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Lanthanide (III) Morpholine 4-Dithiocarbamate Complexes: Pr(III) Derivative Shows First Example of Polymeric Lanthanide(III) Dithiocarbamate
+
+Authors :
+Mamata Mahato, Partha P. Jana, Klaus Harms and Hari Pada Nayek
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Adv., 5, 62167-62172 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Variation in crystalline architectures through supramolecular interactions in copper(II) complexes with tridentate N2O donor Schiff bases
+
+Authors :
+S. Jana, P. P. Jana, S. Chattopadhyay
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Coord. Chem., 68,14, 2520â€“2538 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+A Microporous La-Metal-Organic Framework with Large Surface Area
+
+Authors :
+S. Pal, A. Bhunia, P. P Jana, S. Dey, J. MÃ¶llmer, C. Janiak, H. P. Nayek*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur. J, 21, 2789-2792 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+AuCd4 -a Hume-Rothery Phase with VEC of 1.8 and Icosahedral and Trigonal- Prismatic Clusters as Basic Building Blocks
+
+Authors :
+P. P. Jana,* S. Lidin
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem., 54, 713-721 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+A combined experimental and computational study of supramolecular assemblies in ternary copper(II) complexes with a tetradentate N4 donor Schiff base and halides
+
+Authors :
+A. Bhattacharyya, P. K. Bhaumik, A. BauzÃ¡b, Partha Pratim Jana, A. Fronterab, * M. G. B. Drewd, S. Chattopadhyaya*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Adv., 4, 58643 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Mononuclear complexes and a coordination polymer of the 2-pyridylamino (NH2Py) functionalized P(V) ligand.
+
+Authors :
+S. Pal, P. P. Jana, H. P. Nayak*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Adv., 4, 26902-26906 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Anion mediated diversity in the nuclearity of nickel (II) complexes with a N2O donor Schiff base: Formation of a supra-molecular chain via Brâ€¢â€¢â€¢Br interaction
+
+Authors :
+A. Bhattacharyya, P. K. Bhaumik, P. P. Jana, S. Chattopadhyay*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polyhedron, 78, 40 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Au10Mo4Zn89: A Fully Ordered Complex Intermetallic Compound Analyzed by TOPOS
+
+Authors :
+P. P. Jana, S. Lidin, A. A. Pankova
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem., 52, 11110-1111 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Site Preference and Ordering Induced by Au Substitution in the gamma-Brass Related Complex Auâ€“Crâ€“Zn Phases
+
+Authors :
+P. P. Jana, R. Henderson, B. Harbrecht, S. Lidin
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem., 52, 4812â€“4818 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Trinuclear nickelâ€“lanthanide compounds
+
+Authors :
+A. Bhunia, M. Yadav, Y. Lan,  A. K. Powell, F. Menges, C. Riehn, G. Niedner-Schatteburg, P. P. Jana, R. Riedel, K. Harms, S. Dehnen, Roesky, P.W.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Dalton Trans., 42, 2445-2450 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Structure Determination of gamma-Brass-Related Composite Structures in the Ni-Zn System: A Guided Tour by a (3+1)-Dimensional Space Description
+
+Authors :
+P. P. Jana, S. Lidin
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Inorg. Chem., 2013, 91-98 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Structural Impact of Platinum on the Incommensurably Modulated gamma-Brass Related Composite Structure Pd15Zn54
+
+Authors :
+P. P. Jana, S. Lidin
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem., 51, 9893â€“9901 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Unique example of a T3(2)4(2)3(2)6(2) water tape containing acetateâ€“water hybrid hexamer in a heterometallic schiff base complex host
+
+Authors :
+P. Bhowmik, S. Jana, P. P. Jana, K. Harms, S. Chattopadhyay
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem. Commun., 18, 50-56 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Anion mediated diversity in the H-bonded assembly of a series of heteronuclear copper(II)/sodium(I) compounds
+
+Authors :
+P. Bhowmik, S. Jana, P. P. Jana, K. Harms, S. Chattopadhyaya,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chim. Acta, 390, 53â€“60 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and characterisation of two double EE azido and thiocyanato bridged dimeric Cu(II) complexes with tridentate Schiff bases as blocking ligands
+
+Authors :
+S. Jana, P. Bhowmik, M. Das, P. P. Jana, K. Harms, S. Chattopadhyay
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polyhedron, 37, 21 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Reduction of alpha, beta-unsaturated carbonyl compounds by palladium(II) and nickel(II) complexes having nitrogen-containing ligands
+
+Authors :
+P. P. Jana, R. Sarma, J. B. Baruah,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mol. Catal. A: Chem., 289, 57-60 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

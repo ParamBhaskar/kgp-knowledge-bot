@@ -1,0 +1,912 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+Professor
+
+Computer Science and Engineering
+
+
++91-3222-283488
+
+
+spp@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Design and analysis of algorithms
+
+Computational geometry
+
+Combinatorics and Graph Theory
+
+Quantum computing
+
+Quantum machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My current research encompasses the design and analysis of approximation and online algorithms for combinatorial and geometric problems.
+Euclidean shortest paths, link paths and reflection paths between points inside polygons provide local information
+about the shape of the entire polygonal region. I am working on some problems about the characterizing shapes
+and combinatorial properties of polygonal regions in terms of properties of such paths.
+I am also working on estimating bounds on the sizes of separating and bisecting families for set systems (hypergraphs).
+
+
+All Publications
+
+
+Computing the shortest path tree in a weak visibility polygon
+by
+S. K. Ghosh, A. Maheshwari, S. P. Pal, S. Saluja and C. E. Veni Madhavan  Proceedings of the eleventh conference on Foundations of Software Technology and Theoretical Computer Science, New Delhi, India, Lecture Notes in Computer Science, Springer-Verlag vol. 560, Springer-Verlag 369-389 (1991)
+
+Constant Approximation Algorithms for Guarding Simple Polygons using Vertex Guards
+by
+Bhattacharya P., Ghosh S.  K., Pal S.  P.    - (2018)
+
+Induced-bisecting families of bicolorings for hypergraphs
+by
+Balachandran N., Mathew R. , Mishra T.  K., Pal S.  P.  Discrete Mathematics 341 1732-1739 (2018)
+
+Bisecting and D-secting families for set systems
+by
+Balachandran N., Mathew R. , Mishra T.  K., Pal S.  P.  Discrete Applied Mathematics  - (Accepted/In-Press)
+
+Visibility with multiple reflections
+by
+B. Aronov, A. Davis, T. K. Dey, S. P. Pal and D. Chithra Prasad  Discrete and Computational Geometry vol. 20, Springer-Verlag 61-78 (1988)
+
+Visibility with one reflection
+by
+B. Aronov, A. Davis, T. K. Dey, S. P. Pal and D. Chithra Prasad  Discrete and Computational Geometry vol 19, Springer-Verlag 553-574 (1998)
+
+A combinatorial approach for studying LOCC transformations of multipartite states
+by
+Sudhir Kumar Singh (M. Sc. Mathematics and Computing 1999-2004), S. P. Pal, Somesh Kumar (Dept. of Mathematics, IIT Kharagpur), and R. Srikanth  Journal of Mathematical Physics 46, 122105, AIP - (2005)
+
+Diffuse Reflection Diameter and Radius for Convex-Quadrilateralizable Polygons Elsevier
+by
+Arindam Khan, Sudebkumar Prasant Pal, Mridul Aanjaneya, Arijit Bishnu, Subhas C. Nandy  Discrete Applied Mathematics 161(10-11), Elsevier 1496-1505 (2013)
+
+Maximum weighted independent sets with a budget
+by
+Kalra T., Mathew R. , Pal S.  P., Pandey V.  CALDAM 2017  254-266 (2017)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Rajiv Gandhi Research grant for innovative ideas in science and technology.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Bisecting and D-secting families for set systems
+by
+Balachandran N., Mathew R. , Mishra T.  K., Pal S.  P. Discrete Applied Mathematics  - (Accepted/In-Press)
+
+System of unbiased representatives for a collection of bicolorings
+by
+Balachandran N., Mathew R., Mishra T.K., Pal S.P. Discrete Applied Mathematics 286 116-127 (2020)
+
+Induced-bisecting families of bicolorings for hypergraphs
+by
+Balachandran N., Mathew R. , Mishra T.  K., Pal S.  P. Discrete Mathematics 341 1732-1739 (2018)
+
+Diffuse Reflection Diameter and Radius for Convex-Quadrilateralizable Polygons Elsevier
+by
+Arindam Khan, Sudebkumar Prasant Pal, Mridul Aanjaneya, Arijit Bishnu, Subhas C. Nandy Discrete Applied Mathematics 161(10-11), Elsevier 1496-1505 (2013)
+
+A combinatorial approach for studying LOCC transformations of multipartite states
+by
+Sudhir Kumar Singh (M. Sc. Mathematics and Computing 1999-2004), S. P. Pal, Somesh Kumar (Dept. of Mathematics, IIT Kharagpur), and R. Srikanth Journal of Mathematical Physics 46, 122105, AIP - (2005)
+
+Visibility with one reflection
+by
+B. Aronov, A. Davis, T. K. Dey, S. P. Pal and D. Chithra Prasad Discrete and Computational Geometry vol 19, Springer-Verlag 553-574 (1998)
+
+Characterizing and recognizing weak visibility polygons
+by
+Ghosh S. K., Maheshwari A. , Pal S.  P., Saluja S. , Veni Madhavan C.  E. Computational Geometry:     Theory and Applications 3 213-233 (1993)
+
+Visibility with multiple reflections
+by
+B. Aronov, A. Davis, T. K. Dey, S. P. Pal and D. Chithra Prasad Discrete and Computational Geometry vol. 20, Springer-Verlag 61-78 (1988)
+
+Conferences
+
+Forbidden induced subgraphs in iterative higher order line graphs
+by
+Pal S. P., Bantva D. , Sanghi A. 11th Annual International Conference on Algorithms and Discrete Applied Mathematics CALDAM 2025  358-367 (2025)
+
+Forbidden Induced Subgraphs in Iterative Higher Order Line Graphs
+by
+Sanghi A., Bantva D., Pal S.P. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15536 LNCS 307-318 (2025)
+
+Maximum weighted independent sets with a budget
+by
+Kalra T., Mathew R. , Pal S.  P., Pandey V. CALDAM 2017  254-266 (2017)
+
+Others
+
+System of unbiased representatives for a collection of bicolorings (accepted for publication in Discrete Applied Mathematics journal of Elsevier)
+by
+Balachandran N., Mathew R. , Mishra T.  K., Pal S.  P.   - (2019)
+
+Constant Approximation Algorithms for Guarding Simple Polygons using Vertex Guards
+by
+Bhattacharya P., Ghosh S.  K., Pal S.  P.   - (2018)
+
+
+Computing the shortest path tree in a weak visibility polygon
+by
+S. K. Ghosh, A. Maheshwari, S. P. Pal, S. Saluja and C. E. Veni Madhavan Proceedings of the eleventh conference on Foundations of Software Technology and Theoretical Computer Science, New Delhi, India, Lecture Notes in Computer Science, Springer-Verlag vol. 560, Springer-Verlag 369-389 (1991)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Tapas Kumar Mishra (2017)
+
+Area of Research:
+Algorithms and combinatorics
+
+Thesis Title:
+Bisecting families for set systems and related problems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

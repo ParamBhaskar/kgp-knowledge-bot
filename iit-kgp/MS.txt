@@ -1,0 +1,887 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Materials Science Centre
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+"The Centre was established in 1971 to undertake research activities in the areas of glass and ceramics, polymers, semiconductor, allied materials and composites. The development of know-how and manufacturing technologies of many strategic and advanced materials like Opto-electronic Materials and Devices, Semiconductor Lasers, Polymer Blends etc were taken up by the centre. With state-of-the-art i
+...
+Read More
+
+
+"The Centre was established in 1971 to undertake research activities in the areas of glass and ceramics, polymers, semiconductor, allied materials and composites. The development of know-how and manufacturing technologies of many strategic and advanced materials like Opto-electronic Materials and Devices, Semiconductor Lasers, Polymer Blends etc were taken up by the centre. With state-of-the-art infrastructure the centre conducts major sponsored research projects and has developed a range of products today and applications, including Ferromagnetic insulator cermets for Telecom Equipment, Alumina composites, Drag Resistant Polymers for Sprinkler Irrigation Systems, Ceramic Components by Gel Casting, Synthesis of Nano sized Nonoxide Ceramic Powders."
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/MS?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Subhasish Basu Majumder
+Head of the Centre
+
+
+subhasish@matsc.iitkgp.ac.in
+
+
++91-3222-282274									  |
++91-3222-255303, 282700
+
+
+
+
+
+It is a privilege to lead the Materials Science Centre in this Golden Jubilee year. As one of the first academic programs in the country exclusively set up as an interdisciplinary program in Materials Science back in 1971, we have the responsibility of being torch bearers in this field. While the study of materials is as old as mankind itself, the
+...
+Read More
+
+
+It is a privilege to lead the Materials Science Centre in this Golden Jubilee year. As one of the first academic programs in the country exclusively set up as an interdisciplinary program in Materials Science back in 1971, we have the responsibility of being torch bearers in this field. While the study of materials is as old as mankind itself, the emergence of Materials Science as a distinct discipline globally can be traced back to the 1960s. Thus, the Materials Science Centre at IIT Kharagpur has the distinction of being one of the earliest separate Materials Science programs globally. We are 50 years young and have many more milestones to achieve. With the excellent team of faculty that we have and standing on the shoulders of our senior colleagues, we can achieve these milestones in the years to come. If you would like to know more about our Centre or our activities and academic programs as well as future plans, feel free to get in touch with me.
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+
+
+
+
+Advanced Ceramics Laboratory I
+Advanced Ceramics Laboratory Ii
+Advanced Materials Laboratory Ii
+Advanced Materials Processing Laboratory I
+Ceramics Electrical Measurement Laboratory
+Ceramics Laboratory I
+Ceramics Laboratory Ii
+Ceramics Porcessing I Eqipment Storer# I
+Ceramics Processing Laboratory
+Computer
+Directo Fluorination Laboratory
+Dmta Laboratory
+Electrical Measurement Laboratory R#132
+General M. Tech. Laboratory R # 202
+Genral Laboratory Furnace, Tape Casting Etc R#214
+Internet And Computer
+M Tech Laboratory R#118 Rheometer
+M Tech Laboratory R#118 Thermal
+M Tech. Laboratry R#117 Sem Xrd Mechanical Testing
+M. Tech. Laboratory R#106 Optical
+M. Tech. Laboratory Room #106 Dip Coat Etc
+Mocvd Laboratory
+Polymer Analaysis Laboratory R#!)@
+Polymer Applications Laboratory Ii R#209
+Polymer Applications Laboratory R#208
+Polymer Processing Laboratory I R#107
+Polymer Processing Laboratory Ii R108
+Polymer Synthesis Laboratory R # 216
+Rubber And Plastics Laboratory
+Rubber Mixing Laboratory R#122
+Specialty Polymer Blends And Nanocomposites R#124
+Specialty Polymer Laboratory R#103
+Wide Bandgap Materials Lab I
+Wide Bandgap Semiconductor Lab
+Wide Bangap Materials Lab Ii
+
+
+
+
+
+2D Materials (Graphene and beyond)
+2D Quantum Heterostructures
+2D systems for spintronic devices
+2D Transition Metal Dichalcogenides
+Additive and Laser based Manufacturing
+Air quality measurement and modelling
+Computational nanostructures
+Conductive polymers
+Crystallographic texture and EBSD
+Energy materials
+Engineered Cementitious Composites
+Engineered oxide & semiconductor heterostructures
+Flexible and Wearable Electronics
+Fuel cells
+Functional materials
+Glass and glass-ceramics
+Graphene and Carbon Nanotubes
+Li, Na ion and Li - Sulphur batteries
+Low dimensional semiconductor structures
+Mechanical Properties
+Metal oxide/2Dlayered mat. gas sensor
+MOCVD
+Modelling of metals and ceramics
+Nanoelectronics and Devices
+Nanofabrication
+Nanomaterials synthesis
+Nanotechnology
+Optoelectronics Device Characterizations
+Piezo/Triboelectric Nanogenerator
+Polymer Composite for EMI-SE Application
+Polymer processing and composites
+Polymer synthesis
+Polymer-Graphene/CNT/CNH  Nanocomposites
+polymeric membranes
+Polymeric Supercapacitors Materials
+Quantum Materials and Applications
+Quantum transport in 2D materials
+Self healing elastomers
+Self-healing hydrogels
+Solar Energy
+Solid state Li and Na ion batteries
+Stimuli-responsive polymers
+Thermoelectric materials
+Thin film growth and epitaxy
+Transmission Electron Microscopy (TEM)
+Two Dimensional Ransition Metal Dichalcogenides
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

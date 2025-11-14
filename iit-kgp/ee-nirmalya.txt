@@ -1,0 +1,1361 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+Associate Professor
+
+Electrical Engineering
+
+
++91-3222-283034
+
+
+nirmalya@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Digital Signal Processing
+
+Medical Signal Processing
+
+Technologies for Affordable Healthcare
+
+Image and Video Processing
+
+Computer Vision
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Dr. Ghosh's basic research interest is different practical applications of computer vision and pattern recognition techniques. His post-graduate research was on intelligent sensor fusion for online tool-condition monitoring in a metal-cutting process. In his doctoral research Dr. Ghosh applied video processing and Bayesian learning framework for 3D model building and video activity recognition in uncontrolled and unpredictable video sequences. During his post-doctoral research, he has been involved in developing computational techniques for medical imaging data analysis, multi-modality fusion and informatics. Dr. Ghosh developed a hierarchical region splitting (HRS; patented) method that could detect and quantify ischemic stroke and traumatic brain injury (TBI) in animal and clinical multi-modality magnetic resonance imaging and spectroscopy (MRI, MRS) data. These tools could also delineate injury topology – specifically ischemic core and penumbra in MRI that was further correlated with brain inflammation related cytokine-chemokine and tissue immunohistochemical information. Core-penumbra proportions were studied successfully for applicability in therapeutic monitoring for post-ischemic stem-cell implantation and hypothermia – individually and in combination. Dr. Ghosh has worked with automated anatomical brain parsing for region-specific medical information that leads to multi-modality fusion for on-going research on predictive models for clinical outcomes in stroke and TBI. One of his current research interest is to extend this injury topology concept to other pathologies and bringing in Bayesian and other machine learning techniques for intelligent and robust medical decision support systems. Dr. Ghosh is also contuning his research on video understanding and exploratory pattern recognition for human activity classification, 3D model building and robotic navogation.
+
+
+All Publications
+
+
+Automated Core-Penumbra Quantification in Neonatal Ischemic Brain Injury
+by
+N. Ghosh, X. Yuan, C.I. Turenius, B. Tone, K. Ambadipudi, E.Y. Snyder, A. Obenaus, S. Ashwal  J of Cerebral Blood Flow and Metabolism (JCBFM) Vol. 33(12) 2161-2170 (2012)
+
+Incremental Unsupervised 3-D Vehicle Model Learning from Video
+by
+Ghosh N., Bhanu B.  IEEE Trans. on Intelligent Transportation Systems (TITS) 11 423-440 (2010)
+
+Hypothermia Modulates Cytokine Responses after Neonatal Rat Hypoxic-Ischemic Injury and Reduces Brain Damage
+by
+Ghosh N., Yuan X. , Mcfadden B. , Tone B. , Bellinger D.  L., Obenaus A. , Ashwal S.  ASN Neuro 6 1-15 (2014)
+
+Automated Detection of Brain Abnormalities in Neonatal Hypoxia Ischemic Injury from MR Images
+by
+Ghosh N., Sun Y. , Bhanu B. , Ashwal S. , Obenaus A.  Medical Image Analysis 18 1059-1069 (2014)
+
+Combined Diffusion Tensor and Magnetic Resonance Spectroscopic Imaging Methodology for Automated Regional Brain Analysis: Application in a Normal Pediatric Population
+by
+Ghosh N., Holshouser B. , Oyoyo U. , Barnes S. , Tong K. , Ashwal S.  Developmental Neuroscience 39 413-429 (2017)
+
+A Biomarker for Predicting Responsiveness to Stem Cell Therapy Based on Mechanism-of-Action: Evidence from Cerebral Injury
+by
+Hartman R. E., Nathan N.  H., Ghosh N. , Pernia C.  D., Law J. , Nuryyev R. , Plaia A. , Yusof A. , Tone B. , Dulcich M. , Wakeman D.  R., Dilmac N. , Niles W.  D., Sidman R.  L., Obenaus A. , Snyder E.  Y., Ashwal S.  Cell Reports 31 107622- (2020)
+
+MCA-DN: Multi-path convolution leveraged attention deep network for salvageable tissue detection in ischemic stroke from multi-parametric MRI
+by
+Vupputuri A., Gupta A. , Ghosh N.  Computers in Biology and Medicine 136 104724- (2021)
+
+Detection of Phonocardiogram Event Patterns in Mitral Valve Prolapse: An Automated Clinically Relevant Explainable Diagnostic Framework
+by
+S R. B., Patra M. , Sinha A. , Sengupta A. , Ghosh N.  IEEE Transactions on Instrumentation and Measurement 72 22596671- (2023)
+
+Evolving Bayesian Graph for 3D Vehicle Model Building from Video
+by
+Ghosh N., Bhanu B.  IEEE Trans. on Intelligent Transportation Systems (TITS) 15 563-578 (2014)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Camera Firmware Video Management Stack and Application Development
+RASHMI MIND TECHNOLOGIES PRIVATE LIMITED
+Deep Curvelet-Net- A Generalized CNN architecture for Medical Image Analysis and Restoration using Curvelet Features
+Science and Engineering Research Board (SERB)
+Generative Artificial Intelligence Models for Medical Imaging Software As A Service
+RASHMI MIND TECHNOLOGIES PRIVATE LIMITED
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Virtual Labs (Phase III)
+Ministry of Human Resource Development
+VIRTUAL LABS PROJECT(PHASE-III EXTENDED)
+MHRD, Department of Higher Education, NMEICT, New Delhi
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Abhra Majumder
+
+Area of Research:
+Computer Vision for Advanced Driver Assist Systems
+
+
+
+
+
+Aditya Kameswara Rao Nandula
+
+Area of Research:
+Computer Vision and Pattern Recognition
+
+
+
+
+
+Dhaladhuli Jahnavi
+
+Area of Research:
+Neurocardiac Signal Analysis and Diagnostics
+
+
+
+
+
+Dipdisha Bose
+
+Area of Research:
+Audio Signal Processing
+
+
+
+
+
+G Satya Prasad
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+Ishita Maiti
+
+Area of Research:
+Medical Image Analysis
+
+
+
+
+
+Pritam Chakraborty
+
+Area of Research:
+Transformer Diagnostics with Machine Learning
+
+
+
+
+
+Sawon Pratiher
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+Souvik Datta
+
+Area of Research:
+Biomedical Signal Analysis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+GCAT award, LLUSM, CA, USA
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+CabiNet: A Deep Learning Framework for Multiclass Medical Image Segmentation from Multiple Single Class Datasets
+by
+Soni A., Maiti I. , Ghosh N. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)  1-7 (2025)
+
+RBD Unmasked: LRRK2 and the Prodromal Path to Parkinson s Disease
+by
+Acharya M. K., Ghosh N. , Chakraborty B. , Dutta S. International Congress of Parkinson s Disease & Movement Disorders  - (2024)
+
+MRI Voxel-Based Morphometry to Classify Brain Structural Alterations in Parkinson's Disease
+by
+Datta S., Acharaya M.  K., Chakraborty B. , Ghosh N. IEEE India Conference (INDICON)  1-6 (2024)
+
+Non-Invasive Adverse Cardiac Risk Assessment Based on Electrocardiogram, Photoplethysmogram and Their Coupling Characteristics
+by
+Jahnavi D., Dash A. , Mandana K.  M., Ghosh N. , Patra A. IEEE India Conference (INDICON)  1-6 (2024)
+
+Automated Segmentation of Infected Lungs and Lesions in CT Images
+by
+Maiti I., Hasan I.  A., Sarangi P.  K., Mahadevappa M. , Ghosh N. IEEE India Conference (INDICON)  1-6 (2024)
+
+Traffic Vehicle Tracking and Trajectory Classification Using LSTM
+by
+Konapalli K., Peddapothula Y.  P., Ghosh N. 2024 IEEE 21st India Council International Conference (INDICON)  1-6 (2024)
+
+Interpretable Automated Arrhythmia Detection: An Assistive Framework for Clinicians
+by
+Jahnavi D., Dash A. , Acharya M.  K., Ghosh N. , Patra A. 46th IEEE International Conference of Engineering in Medicine and Biology Society  1-4 (2024)
+
+Classification of Valvular Diseases using Phonocardiogram without Segmentation and Gammatone Filters
+by
+Rajeshwari B.S., Ghosh N. International Conference on Smart Systems for Applications in Electrical Sciences, ICSSES 2023  - (2023)
+
+Detection of Twin Pregnancies using Fetal Phonocardiogram
+by
+Rajeshwari B.S., Sinha A., Sengupta A., Jahnavi D., Ghosh N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Detection of Twin Pregnancies using Fetal Phonocardiogram
+by
+S R. B., Sinha A. , Sengupta A. , Ghosh N. 45th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  - (2023)
+
+Non-invasive Coronary Artery Disease Screening Based on Electrocardiogram Characteristics and Clinical Risk Factors
+by
+Jahnavi D., Dash A., Bs R., Ghosh N., Patra A., Mandana K.M., Khandelwal S. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Non-invasive Coronary Artery Disease Screening Based on Electrocardiogram Characteristics and Clinical Risk Factors
+by
+Dhaladhuli J., Dash A. , S R.  B., Ghosh N. , Patra A. 45th Annual International Conference of the IEEE Engineering in Medicine & Biology Conference  - (2023)
+
+Parasympathetic-Sympathetic Causal Interactions and Perceived Workload for Varying Difficulty Affective Computing Tasks
+by
+Lavanuru P., Pratiher S., Sahoo K.P., Acharya M., Sreejith S., Ghosh N., Patra A. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings  - (2023)
+
+Automated Myocardial Infarction Screening Using Morphology-Based Electrocardiogram Biomarkers
+by
+Dhaladhuli J., Dash A. , Ghosh N. , Patra A. 45th Annual International Conference of the IEEE Engineering in Medicine & Biology Conference  - (2023)
+
+Multi-granular Analysis and Physiological Interpretations of Heart Rate Variability Metrics During VR-Shooting Difficulty Induced Stress
+by
+Pratiher S., Srivastava A., Alam S., Sahoo K.P., Banerjee N., Ghosh N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 1094-1097 (2022)
+
+Multi-granular Analysis and Physiological Interpretations of Heart Rate Variability Metrics During VR-Shooting Difficulty Induced Stress
+by
+Pratiher S., Srivastava A. , Alam S. , Banerjee N. , Ghosh N. , Patra A. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  1094-1097 (2022)
+
+Normal and Abnormal Classification of Electrocardiogram: A Primary Screening Tool Kit
+by
+Kirodiwal A., Jahnavi D., Dash A., Ghosh N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 2001-2004 (2022)
+
+Normal and Abnormal Classification of Electrocardiogram: A Primary Screening Tool Kit
+by
+Kirodiwal A., Dhaladhuli J. , Dash A. , Ghosh N. , Patra A. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  2001-2004 (2022)
+
+Synchrosqueezed Transform based Click Event Segmentation in Phonocardiogram of Mitral Valve Prolapse
+by
+Rajeshwari B.S., Sinha A., Sengupta A., Patra M., Sahoo K.P., Ghosh N. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 1997-2000 (2022)
+
+Synchrosqueezed Transform based Click Event Segmentation in Phonocardiogram of Mitral Valve Prolapse
+by
+Rajeshwari B. S., Sinha A. , Sengupta A. , Patra M. , Ghosh N. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  1997-2000 (2022)
+
+A Dilated Residual Vision Transformer for Atrial Fibrillation Detection from Stacked Time-Frequency ECG Representations
+by
+Pratiher S., Srivastava A. , Priyatha Y.  B., Ghosh N. , Patra A. 2022 IEEE International Conference on Acoustics, Speech and Signal Processing  1121-1125 (2022)
+
+Simulating Stenotic Conditions of the Coronary Artery in a Lumped Parameter Model of the Cardiovascular System
+by
+Sahoo K. P., Dash A. , Patra A. , Ghosh N. , Khandelwal S. , Sinha A. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  3993-3996 (2022)
+
+Simulating Stenotic Conditions of the Coronary Artery in a Lumped Parameter Model of the Cardiovascular System
+by
+Sahoo K.P., Dash A., Ghosh N., Patra A., Sinha A., Khandelwal S. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 3993-3996 (2022)
+
+Morphological Event Based Signal Quality Assessment of Electrocardiogram
+by
+Agrawal A., Dash A., Ghosh N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2022-July 2021-2024 (2022)
+
+Morphological Event Based Signal Quality Assessment of Electrocardiogram
+by
+Agrawal A., Dash A. , Ghosh N. , Patra A. 44th Annual International Conference of the IEEE Engineering in Medicine and Biology Society  2021-2024 (2022)
+
+Wavelet based event detection in the phonocardiogram of prolapsed mitral valve
+by
+Patra M., Bs R., Sengupta A., Patra A., Ghosh N. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  841-844 (2021)
+
+Wavelet Based Event Detection in the Phonocardiogram of Prolapsed Mitral Valve
+by
+Patra M., Rajeshwari B.  S., Sengupta A. , Patra A. , Ghosh N. 43rd Annual International Conference of the IEEE Engineering in Medicine and Biology Society  841-844 (2021)
+
+Channel Self-Attention Deep Learning Framework for Multi-Cardiac Abnormality Diagnosis from Varied-Lead ECG Signals
+by
+Srivastava A., Hari A., Pratiher S., Alam S., Ghosh N., Banerjee N., Patra A. Computing in Cardiology 2021-September - (2021)
+
+Alterations in Multi-channel EEG Dynamics during a Stressful Shooting Task in Virtual Reality Systems
+by
+Sahoo K.P., Radhakrishnan A., Pratiher S., Alam S., Kerick S., Ghosh N., Chhan D., Banerjee N., Patra A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  6207-6210 (2021)
+
+Alterations in Multi-Channel EEG Dynamics During a Stressful Shooting Task in Virtual Reality Systems
+by
+Sahoo K. P., Radhakrishnan A. , Pratiher S. , Alam S. , Kerick S. , Ghosh N. , Chhan D. , Banerjee N. , Patra A. 43rd Annual International Conference of the IEEE Engineering in Medicine and Biology Society  6207-6210 (2021)
+
+A Lumped Parameter Model for Cardiac Output Estimation Using Arterial Blood Pressure Waveform
+by
+Sahoo K.P., Patra A., Ghosh N., Pal A., Sinha A., Khandelwal S. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  5523-5526 (2021)
+
+A Lumped Parameter Model for Cardiac Output Estimation Using Arterial Blood Pressure Waveform
+by
+Sahoo K. P., Patra A. , Ghosh N. 43rd Annual International Conference of the IEEE Engineering in Medicine and Biology Society  5523-5526 (2021)
+
+A Bio-toolkit for Multi-Cardiac Abnormality Diagnosis Using ECG Signal and Deep Learning
+by
+Kirodiwal A., Srivastava A., Dash A., Saha A., Penaganti G.V., Pratiher S., Alam S., Patra A., Ghosh N., Banerjee N. Computing in Cardiology 2020-September 1-4 (2020)
+
+Learning Decision Ensemble using a Graph Neural Network for Comorbidity Aware Chest Radiograph Screening
+by
+Chakravarty A., Sarkar T. , Ghosh N. , Sethuraman R. , Sheet D. 42nd Annual International Conferences of the IEEE Engineering in Medicine and Biology Society  1234-1237 (2020)
+
+Learning Decision Ensemble using a Graph Neural Network for Comorbidity Aware Chest Radiograph Screening
+by
+Chakravarty A., Sarkar T., Ghosh N., Sethuraman R., Sheet D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2020-July 1234-1237 (2020)
+
+Estimation of Arterial Blood Pressure Waveform from Photoplethysmogram Signal using Linear Transfer Function Approach
+by
+Dash A., Ghosh N., Patra A., Choudhury A.D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2020-July 2691-2694 (2020)
+
+Estimation of Arterial Blood Pressure Waveform from Photoplethysmogram Signal using Linear Transfer Function Approach
+by
+Dash A., Ghosh N. , Patra A. , Dutta Choudhury A. 42nd Annual International Conferences of the IEEE Engineering in Medicine and Biology Society  2691-2694 (2020)
+
+A Systematic Search over Deep Convolutional Neural Network Architectures for Screening Chest Radiographs
+by
+Mitra A., Chakravarty A. , Ghosh N. , Sarkar T. , Sethuraman R. , Sheet D. 42nd Annual International Conferences of the IEEE Engineering in Medicine and Biology Society  1225-1228 (2020)
+
+A Systematic Search over Deep Convolutional Neural Network Architectures for Screening Chest Radiographs
+by
+Mitra A., Chakravarty A., Ghosh N., Sarkar T., Sethuraman R., Sheet D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2020-July 1225-1228 (2020)
+
+A Two-Stage Multiple Instance Learning Framework for the Detection of Breast Cancer in Mammograms
+by
+Chandra S. K., Chakravarty A. , Ghosh N. , Sarkar T. , Sethuraman R. , Sheet D. 42nd Annual International Conferences of the IEEE Engineering in Medicine and Biology Society  1128-1131 (2020)
+
+Adversarially Trained Convolutional Neural Networks for Semantic Segmentation of Ischaemic Stroke Lesion using Multisequence Magnetic Resonance Imaging
+by
+Sathish R., Rajan R. , Vupputuri A. , Ghosh N. , Sheet D. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  1010-1013 (2019)
+
+Adversarially Trained Convolutional Neural Networks for Semantic Segmentation of Ischaemic Stroke Lesion using Multisequence Magnetic Resonance Imaging
+by
+Sathish R., Rajan R. , Vupputuri A. , Ghosh N. , Sheet D. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  1010-1013 (2019)
+
+Delineation of hemorrhagic mass from CT volume
+by
+Nag M.K., Vupputuri A., Chatterjee S., Sadhu A.K., Chatterjee J., Ghosh N. Advances in Intelligent Systems and Computing 779 130-138 (2019)
+
+Delineation of Ischemic Core and Penumbra Volumes from MRI using MSNet Architecture
+by
+Gupta A., Vupputuri A., Ghosh N. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  6730-6733 (2019)
+
+Delineation of Ischemic Core and Penumbra Volumes from MRI using MSNet Architecture
+by
+Gupta A., Vupputuri A. , Ghosh N. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  6730-6733 (2019)
+
+Blood Pressure Estimation Based on Pulse Arrival Time and Heart Rate : A Correlation Analysis for Critically Ill Patients
+by
+Dash A., Jain K. , Ghosh N. , Patra A. , Dutta Choudhury A. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  5046-5050 (2019)
+
+A " Biomarker" that Predicts Responsiveness to Stem Cell Therapy Based on Mechanism-of-action: Evidence from Imaging Neonatal Rat Brain Hypoxic-ischemic Injury
+by
+Ashwal S., Hartman R. , Nathan N. , Ghosh N. , Law J. , Nuryyev R. , Plaia A. , Yusof A. , Tone B. , Dulcich M. , Pernia C. , Sidman R. , Obenaus A. , Snyder E. 48th National Meeting of the Child Neurology Society  107-107 (2019)
+
+Blood Pressure Estimation Based on Pulse Arrival Time and Heart Rate : A Correlation Analysis for Critically Ill Patientsâ
+by
+Dash A., Jain K., Ghosh N., Patra A., Choudhury A.D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  5046-5050 (2019)
+
+Symmetry determined superpixels for efficient lesion segmentation of ischemic stroke from MRI
+by
+Vupputuri A., Dighade S., Prasanth P.S., Ghosh N. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2018-July 742-745 (2018)
+
+Symmetry determined superpixels for efficient lesion segmentation of ischemic stroke from MRI
+by
+Vupputuri A., Dughade S. , Prasanth P.  S., Ghosh N. Intl. Conf. of IEEE Engineering in Medicine & Biology Society (EMBC 17)  742-745 (2018)
+
+Delineation of Hemorrhagic mass from CT volume
+by
+Nag M. K., Vupputuri A. , Chatterjee S. , Sadha A.  K., Chatterjee J. , Ghosh N. AHFE 2018  130-138 (2018)
+
+Fully Convolutional Model for Variable Bit Length and Lossy High Density Compression of Mammograms
+by
+Kar A., Karri S.  K., Ghosh N. , Sethuraman R. , Sheet D. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops  2591-2594 (2018)
+
+Automated Ischemic Injury Detection from MRI using Hierarchical Region Splitting in Adult Clinical Stroke
+by
+Vupputuri A., Ashwal S. , Tsao B. , Haddad E. , Ghosh N. The 39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC 17)  - (2017)
+
+Journal
+
+Protocol to optimize the Rice-Vannucci rat pup model of perinatal asphyxia to ensure predictable hypoxic-ischemic cerebral lesions
+by
+Ourednik J., Ourednik V., Ghosh N., Snyder E.Y. STAR Protocols 5 - (2024)
+
+A Complexity Efficient Penta-Diagonal Quantum Smoothing Filter for Bio-Medical Signal Denoising: A Study on ECG
+by
+Laskar M. R., Pratiher S. , Dutta A.  K., Ghosh N. , Patra A. The Nature (SR) 14 1-14 (2024)
+
+Unanticipated evolution of cardio-respiratory interactions with cognitive load during a Go-NoGo shooting task in virtual reality
+by
+Sahoo K.P., Pratiher S., Alam S., Ghosh N., Banerjee N., Patra A. Computers in Biology and Medicine 182 - (2024)
+
+Detection of Phonocardiogram Event Patterns in Mitral Valve Prolapse: An Automated Clinically Relevant Explainable Diagnostic Framework
+by
+S R. B., Patra M. , Sinha A. , Sengupta A. , Ghosh N. IEEE Transactions on Instrumentation and Measurement 72 22596671- (2023)
+
+A Computer-Aided Tool for Automatic Volume Estimation of Hematoma using Non-Contrast Brain CT Scans
+by
+Nag M. K., Koley S. , Sadhu A.  K., Dutta P.  K., Holsouser B. , Ashwal S. , Ghosh N. Biomedical Physics & Engineering Express 9 - (2023)
+
+A Deep Residual Inception Network with Channel Attention Modules for Multi-label Cardiac Abnormality Detection from Reduced-Lead ECG
+by
+Srivastava A., Pratiher S. , Alam S. , Hari A. , Banerjee N. , Ghosh N. , Patra A. Physiological Measurement 43 - (2022)
+
+Non-invasive detection of coronary artery disease from photoplethysmo -graph using lumped parameter modelling
+by
+Dash A., Jain K. , Ghosh N. , Patra A. Biomedical Signal Processing and Control 77 103781- (2022)
+
+Multi-view iterative random walker for automated salvageable tissue delineation in ischemic stroke from multi-sequence MRI
+by
+Vupputuri A., Ghosh N. J Neuroscience Methods 360 109260- (2021)
+
+Evolving white matter injury following pediatric traumatic brain injury
+by
+Bartnik-olson B. L., Holshouser B. , Ghosh N. , Oyoyo U. , Nichols J. , Pivonka-jones J. , Tong K. , Ashwal S. Journal of Neurotrauma 38 111-121 (2021)
+
+MCA-DN: Multi-path convolution leveraged attention deep network for salvageable tissue detection in ischemic stroke from multi-parametric MRI
+by
+Vupputuri A., Gupta A. , Ghosh N. Computers in Biology and Medicine 136 104724- (2021)
+
+Quantitative analysis of brain herniation from non-contrast CT images using deep learning
+by
+Nag M.K., Gupta A., Hariharasudhan A.S., Sadhu A.K., Das A., Ghosh N. Journal of Neuroscience Methods 22 349- (2021)
+
+Ischemic stroke segmentation in multi-sequence MRI by symmetry determined superpixel based hierarchical clustering
+by
+Vupputuri A., Ashwal S. , Tsao B. , Ghosh N. Computers in Biology and Medicine 116 103536- (2020)
+
+A Biomarker for Predicting Responsiveness to Stem Cell Therapy Based on Mechanism-of-Action: Evidence from Cerebral Injury
+by
+Hartman R. E., Nathan N.  H., Ghosh N. , Pernia C.  D., Law J. , Nuryyev R. , Plaia A. , Yusof A. , Tone B. , Dulcich M. , Wakeman D.  R., Dilmac N. , Niles W.  D., Sidman R.  L., Obenaus A. , Snyder E.  Y., Ashwal S. Cell Reports 31 107622- (2020)
+
+Longitudinal Metabolite Changes after Traumatic Brain Injury: A Prospective Pediatric Magnetic Resonance Spectroscopic Imaging Study
+by
+Holshouser B., Pivonka-jones J. , Nichols J.  G., Oyoyo U. , Tong K. , Ghosh N. , Ashwal S. Journal of Neurotrauma 36 1352-1360 (2019)
+
+Computer-assisted Delineation of Hematoma from CT Volume using Autoencoder and Chan Vese Model
+by
+Nag M. K., Chatterjee S. , Sadhu A.  K., Chatterjee J. , Ghosh N. Intl. Journal of Computer Assisted Radiology and Surgery 14 259-269 (2019)
+
+Combined Diffusion Tensor and Magnetic Resonance Spectroscopic Imaging Methodology for Automated Regional Brain Analysis: Application in a Normal Pediatric Population
+by
+Ghosh N., Holshouser B. , Oyoyo U. , Barnes S. , Tong K. , Ashwal S. Developmental Neuroscience 39 413-429 (2017)
+
+Susceptibility-Weighted Imaging Identifies Iron-Oxide-Labeled Human Neural Stem Cells: Automated Computational Detection
+by
+Baghchechi M., Plaia A. , Hamer M. , Ghosh N. , Ashwal S. , Obenaus A. Developmental Neuroscience 38 445-457 (2016)
+
+Evolving Bayesian Graph for 3D Vehicle Model Building from Video
+by
+Ghosh N., Bhanu B. IEEE Trans. on Intelligent Transportation Systems (TITS) 15 563-578 (2014)
+
+Application of Advanced Neuroimaging Modalities in Pediatric Traumatic Brain Injury
+by
+Ashwal S., Tong K.  A., Ghosh N. , Bartnik B. , Holshouser B.  A. J of Child Neurology 29 1704-1717 (2014)
+
+Hypothermia Modulates Cytokine Responses after Neonatal Rat Hypoxic-Ischemic Injury and Reduces Brain Damage
+by
+Ghosh N., Yuan X. , Mcfadden B. , Tone B. , Bellinger D.  L., Obenaus A. , Ashwal S. ASN Neuro 6 1-15 (2014)
+
+Automated Detection of Brain Abnormalities in Neonatal Hypoxia Ischemic Injury from MR Images
+by
+Ghosh N., Sun Y. , Bhanu B. , Ashwal S. , Obenaus A. Medical Image Analysis 18 1059-1069 (2014)
+
+The Late Phase of Post-Stroke Neurorepair in Aged Rats is Reflected by MRI-based Measures
+by
+Titova E. M., Ghosh N. , Valadez Z.  G., Zhang J.  H., Bellinger D.  L., Obenaus A. Neuroscience 283 231-244 (2014)
+
+The Reparative Effects of Neural Stem Cells in Neonatal Hypoxic Ischemic Injury are Not Influenced by Host Gender
+by
+Ashwal S., Ghosh N. , Turenius C.  I., Dulcich M. , Denham C.  M., Tone B. , Hartman R. , Snyder E.  Y., Obenaus A. Pediatric Research 75 603-611 (2014)
+
+Automated Core-Penumbra Quantification in Neonatal Ischemic Brain Injury
+by
+N. Ghosh, X. Yuan, C.I. Turenius, B. Tone, K. Ambadipudi, E.Y. Snyder, A. Obenaus, S. Ashwal J of Cerebral Blood Flow and Metabolism (JCBFM) Vol. 33(12) 2161-2170 (2012)
+
+Automated Ischemic Lesion Detection in a Neonatal Model of Hypoxic Ischemic Injury
+by
+Ghosh N., Recker R. , Shah A. , Bhanu B. , Ashwal S. , Obenaus A. J of Magnetic Resonance Imaging 33 772-781 (2011)
+
+Brain Irradiation Improves Focal Cerebral Ischemia in Aged Rats
+by
+Titova E., Ostrowski R. , Adami A. , Badaut J. , Lalas S. , Ghosh N. , Vlkolinsky R. , Zhang J.  H., Obenaus A. J of Neurological Science 306 143-153 (2011)
+
+Incremental Unsupervised 3-D Vehicle Model Learning from Video
+by
+Ghosh N., Bhanu B. IEEE Trans. on Intelligent Transportation Systems (TITS) 11 423-440 (2010)
+
+Estimation of Tool-Wear during CNC Milling using Neural-network based Sensor Fusion
+by
+Ghosh N., Ravi Y. , Patra A. , Mukhopadhyay S. , Paul S. , Mohanty A.  R., Chattopadhyay A.  B. Intl. J. of Mechanical Systems and Signal Processing 21 466-479 (2007)
+
+Patent
+
+System for Modeling Baroreflex Mechanism of a Human Subject During Postural Changes
+by
+Patra A., Ghosh N. , Haq S. , Jain K. , Khandelwal S.   - (2023)
+
+Book Chapter/Section
+
+Video Bioinformatics (Computational Biology Series)
+by
+Ghosh N., Ashwal S. , Obenaus A. Automated Identification of Injury Dynamics after Neonatal Hypoxia-ischemia  77-97 (2015)
+
+Video Bioinformatics (Computational Biology Series)
+by
+Ghosh N. Video Bioinformatics Methods for Analyzing Cell Dynamics: A Survey  13-56 (2015)
+
+Translational Stroke Research
+by
+N. Ghosh, Y. Sun, C. Turenius, B. Bhanu, A. Obenaus, S. Ashwal Computational Analysis: A Bridge to Translational Stroke Treatment  881-909 (2012)
+
+
+Continuous Evolvable Bayesian Nets for Human Action Analysis in Videos
+by
+N. Ghosh, B. Bhanu, and G. Denina 3rd ACM/IEEE Intl. Conf. Distrib. Smart Cameras (ICDSC)  194-201 (2009)
+
+How Current BNs Fail to Represent Evolvable Pattern Recognition Problems and a Proposed Solution
+by
+N. Ghosh and B. Bhanu IEEE Intl. Conf. on Pattern Recognition (ICPR)  3618-3621 (2008)
+
+Spectral Decomposition of Signaling Networks
+by
+B. Parvin, N. Ghosh, L. Heiser, M. Knapp, C. Talcott, K. Laderoute, J. Gray, and P. Spellman IEEE Symposium on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2007)  76-81 (2007)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Computational Analysis of Injury Topology Using Ultrasound Imaging
+Development of continuous fetal wellbeing monitoring from noninvasive fetal heart sound signals
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+MIRIAD: Many Incarnations of Screening Radiology for High Throughput Disease Screening Via Multiple Instance Reinforcement Learning with Adversarial Deep Neural Networks
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anusha Vupputuri (2021)
+
+Area of Research:
+Medical Image Analysis
+
+Thesis Title:
+Automated Quantification of Ischemic Stroke and its Core-penumbra from Multi-parametric Magnetic Resonance Imaging
+
+
+
+
+
+Ashutosh Dash (2024)
+
+Area of Research:
+Cardiovascular System Modeling and Diagnostics
+
+Thesis Title:
+Non-Invasive Cardiovascular Condition Screening using Lumped Parameter Models
+
+
+
+
+
+Manas Kumar Nag (2021)
+
+Area of Research:
+Medical Image Analysis
+
+Thesis Title:
+Computer-assisted Detection and Analysis of Cerebral Stroke from Neuroimages
+
+
+
+
+
+Rajeshwari B S (2023)
+
+Area of Research:
+Biomedical Signal Analysis
+
+Thesis Title:
+Automated Clinically Explainable Cardiovascular Disease Detection Framework using Phonocardiogram
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

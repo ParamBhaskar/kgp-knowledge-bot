@@ -1,0 +1,1046 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Arun Ghosh
+
+Ph.D., IIT Kharagpur
+
+Associate Professor
+
+Electrical Engineering
+
+
++91-3222-283092
+
+
+arun@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Program Coordinator, NCC
+
+
+
+Research Areas
+
+
+
+Control of MIMO systems
+
+Periodic control
+
+Robust control
+
+Control applications
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My broad area of research is control system and its applications. The following major research works are already reported or being carried out:
+1. Proposed open-loop decoupling based compensation method, which converts a MIMO control design problem into compensation of SISO units. For these SISO units, continuous-time periodic controllers are used for superior compensation of non-minimum phase MIMO plants. The class of MIMO plants for which the above decouple-based LTI control is equivalent to MIMO LTI control from H-infinity performance point of view is under investigation.
+2. Employed decentralized periodic controllers to compensate MIMO systems with unstable decentralized fixed modes, where LTI decentralized controllers cannot be used. Still efforts are being made on this topic to obtain ripple-free responses.
+3. (LQ or H-infinity) optimal continuous-time/discrete-time SISO/MIMO periodic controls are being designed to achieve superior performance of non-minimum phase plants. Attempts are also being made to synthesize periodic controllers for uncertain plants.
+4. Used MIMO or centralized PID controls for MIMO systems. The centralized PID controllers perform much better than commonly used multi-loop or diagonal PID controllers because of having PID gains in the cross terms of the former. Some LMI based design methods of MIMO PID controllers proposed are already reported.
+5. In parallel, applications of the above research works are being carried out. Some are already published. These applications range from laboratory scale benchmark systems such as inverted cart-pendulum, magnetic levitation, twin rotor mimo system, quadruple tank system etc to large scale systems such as missile autopilot, fusion tokamak etc.
+
+
+
+All Publications
+
+
+Open-loop decoupling of MIMO plants
+by
+A. Ghosh, S.K. Das  IEEE Transactions on Automatic Control 54 1977-1981 (2009)
+
+Decoupled periodic compensation for multi-channel output gain margin improvement of continuous-time MIMO plants
+by
+A. Ghosh, S.K. Das  IET Control Theory and Applications 6 1735-1740 (2012)
+
+Periodic compensation of a class of decentralized systems with fixed modes
+by
+A. Ghosh, S.K. Das  Automatica 46 1563-1567 (2010)
+
+Decentralized simultaneous stabilization of a class of two MIMO systems using a continuous-time periodic controller
+by
+A. Ghosh  Automatica 49 1515-1520 (2013)
+
+Multi-input and multi-output proportional-integral-derivative controller design via linear quadratic regulator-linear matrix inequality approach
+by
+J. K. Pradhan, A. Ghosh  IET Control Theory and Applications 9 2140-2145 (2015)
+
+Robust propotional-integral-derivative compensation of an inverted cart-pendulum system: an experimental study
+by
+A. Ghosh, T.R. Krishnan, B. Subudhi  IET Control Theory and Applications 6 1145-1152 (2012)
+
+Design and implementation of decoupled compensation for a twin rotor multiple-input and multiple-output system
+by
+J. K. Pradhan, A. Ghosh  IET Control Theory and Applications 7 282-289 (2013)
+
+Design and implementation of a 2-DOF PID compensation for magnetic levitation systems
+by
+A. Ghosh, T.R. Krishnan, P. Tejaswy, A. Mandal, J.K.Pradhan, S. Ranasingh  ISA Transactions 53 1216-1222 (2014)
+
+Small-signal modeling and multivariable PI control design of VSC-HVDC transmission link
+by
+Pradhan J. K., Ghosh A. , Bhende C.  Electric Power Systems Research 144 115-126 (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Performance improvement of Pitch-Yaw seekers using a 2-DOF control scheme
+Research Centre Imarat (RCI)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Suchetan Salui
+
+Area of Research:
+Distributed multirate control
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Design and Real-Time Implementation of a 2-Rate Control in CPS-Like Environment
+by
+Salui S., Ghosh A. IEEE Transactions on Aerospace and Electronic Systems 61 14374-14383 (2025)
+
+Leader-follower consensus using 2-rate distributed output feedback protocol without controller interaction
+by
+Bhattacharya S., Ghosh A. , Das S.  K. Automatica 169 1-6 (2024)
+
+Direct synthesis of reduced-order controllers with integrating action for a class of norm-bounded uncertain plants
+by
+Gopmandal F., Ghosh A. , Chakraborty R. IEEE Transactions on Aerospace and Electronic Systems 60 7326-7335 (2024)
+
+Centralized performance of a 2-rate decentralized controller for a class of two-channel systems
+by
+Bhattacharya S., Ghosh A. , Das S.  K. Automatica 158 111278-111278 (2023)
+
+H-infinity/LTR-Based Synthesis of Multivariable 2-Rate Dynamic Output Feedback Control With Some Applications
+by
+Bhattacharya S., Ghosh A. , Das S.  K. IEEE Transactions on Automatic Control 68 4474-4481 (2023)
+
+Linear Quadratic Optimal Robust Multivariable Proportional-Integral Control Design for a Boiler-Turbine Unit
+by
+Gopmandal F., Ghosh A. Journal of Dynamic Systems, Measurement, and Control 145 124502-124502 (2023)
+
+Decentralized implementation of a class of centralized LTI controllers for two-channel systems using periodic control
+by
+Deshmukh A., Ghosh A. IEEE Transactions on Automatic Control 67 3180-3187 (2022)
+
+Decentralized periodic control of interconnected systems with fixed modes
+by
+Deshmukh A., Ghosh A. Automatica 138 (110038) 1-5 (2022)
+
+Design and implementation of decoupled periodic control scheme for a laboratory-based quadruple-tank process
+by
+Pradhan J. K., Ghosh A. Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering 236 212-224 (2022)
+
+Multivariable robust proportional-integral-derivative control for linear quadratic compensation of a class of norm-bounded uncertain systems
+by
+Pradhan J. K., Ghosh A. Journal of Dynamic Systems, Measurement, and Control 144 101003-101003 (2022)
+
+Direct synthesis of reduced order H-infinity  controllers for a class of multivariable plants
+by
+Gopmandal F., Ghosh A. International Journal of Robust and Nonlinear Control 32 514-526 (2022)
+
+LQ-optimal 2-rate control of a class of single-input single-output discrete-time plants
+by
+Bhattacharya S., Ghosh A. , Das S.  K. International Journal of Robust and Nonlinear Control 35 8732-8750 (2022)
+
+LQ optimal robust multivariable PID control for dynamic positioning of ships with norm-bounded parametric uncertainties
+by
+Gopmandal F., Ghosh A. , Kumar A. Ocean Engineering 266, 113054 1-13 (2022)
+
+Periodic compensation of continuous-time linear systems with norm-bounded parametric uncertainties
+by
+Deshmukh A., Ghosh A. International Journal of Robust and Nonlinear Control 31 7937-7956 (2021)
+
+A hybrid search based H-infinity synthesis of static output feedback controllers for uncertain systems with application to multivariable PID control
+by
+Gopmandal F., Ghosh A. International Journal of Robust and Nonlinear Control 31 6069-6090 (2021)
+
+Analysis and Design of Continuous-Time Multivariable Periodic Controllers: An H-infinity/LTR Based Approach
+by
+Deshmukh A., Ghosh A. IEEE Transactions on Automatic Control 65 3608-3615 (2020)
+
+Two-degree-of-freedom multi-input multi-output proportional integral derivative control design: Application to quadruple-tank system
+by
+Pradhan J. K., Ghosh A. , Bhende C.  N. Proceedings of the Institution of Mechanical Engineers, Part I: Journal of Systems and Control Engineering 233 303-319 (2019)
+
+Small-signal modeling and multivariable PI control design of VSC-HVDC transmission link
+by
+Pradhan J. K., Ghosh A. , Bhende C. Electric Power Systems Research 144 115-126 (2017)
+
+Multi-input and multi-output proportional-integral-derivative controller design via linear quadratic regulator-linear matrix inequality approach
+by
+J. K. Pradhan, A. Ghosh IET Control Theory and Applications 9 2140-2145 (2015)
+
+Small-signal modelling and control of photovoltaic based water pumping system
+by
+A. Ghosh, S.G. Malla, C.N. Bhende ISA Transactions 57 382-389 (2015)
+
+Design and implementation of a 2-DOF PID compensation for magnetic levitation systems
+by
+A. Ghosh, T.R. Krishnan, P. Tejaswy, A. Mandal, J.K.Pradhan, S. Ranasingh ISA Transactions 53 1216-1222 (2014)
+
+Decentralized simultaneous stabilization of a class of two MIMO systems using a continuous-time periodic controller
+by
+A. Ghosh Automatica 49 1515-1520 (2013)
+
+Design and implementation of decoupled compensation for a twin rotor multiple-input and multiple-output system
+by
+J. K. Pradhan, A. Ghosh IET Control Theory and Applications 7 282-289 (2013)
+
+Decoupled periodic compensation for multi-channel output gain margin improvement of continuous-time MIMO plants
+by
+A. Ghosh, S.K. Das IET Control Theory and Applications 6 1735-1740 (2012)
+
+Robust propotional-integral-derivative compensation of an inverted cart-pendulum system: an experimental study
+by
+A. Ghosh, T.R. Krishnan, B. Subudhi IET Control Theory and Applications 6 1145-1152 (2012)
+
+Periodic compensation of a class of decentralized systems with fixed modes
+by
+A. Ghosh, S.K. Das Automatica 46 1563-1567 (2010)
+
+Open-loop decoupling of MIMO plants
+by
+A. Ghosh, S.K. Das IEEE Transactions on Automatic Control 54 1977-1981 (2009)
+
+Conferences
+
+LQR-based MIMO PID control of a 2-DOF helicopter system with uncertain cross-coupled gain
+by
+Gopmandal F., Ghosh A. IFAC International Symposium on Automatic Control in Aerospace  138-188 (2022)
+
+Gain Scheduled Centralized PI Control Design for a Boiler-Turbine Unit
+by
+Gopmandal F., Jain V., Ghosh A. 2021 7th Indian Control Conference, ICC 2021 - Proceedings  69-74 (2021)
+
+LQ Optimal Multivariable PID Control Design for Skid-to-Turn Missile Autopilot
+by
+Gopmandal F., Ghosh A. 2019 5th Indian Control Conference, ICC 2019 - Proceedings  371-376 (2019)
+
+Direct H-infinity Synthesis of Reduced Order Controllers for a Class of Single-Input Plants
+by
+Ghosh A., Chattopadhyay S. , Meena J. IEEE Conference on Decision and Control  7702-7707 (2019)
+
+MIMO PID compensation for dynamic positioning of a ship
+by
+Soman R.S., Gopmandal F., Ghosh A. 2018 Indian Control Conference, ICC 2018 - Proceedings 2018-January 137-142 (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Robust Multivariable PID Control for High-Angle-of-Attack Missiles
+Two-Rate Dynamic Output Feedback Control in Cyber-Physical Environment
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Deshmukh Ankit Ravindra (2021)
+
+Area of Research:
+MIMO Periodic Control
+
+Thesis Title:
+A State-Space Approach to Continuous-Time Periodic Compensation of Multivariable Plants
+
+
+
+
+
+Falguni Gopmandal (2024)
+
+Area of Research:
+Multivariable control of high angle-of-attack missiles
+
+Thesis Title:
+Reduced-Order Multivariable Control Design for Norm-Bounded Uncertain Systems with Some Applications
+
+
+
+
+
+Sragdhara Bhattacharya (2023)
+
+Area of Research:
+Periodic/multi-rate control of discrete-time MIMO systems
+
+Thesis Title:
+Two-Rate Dynamic Output Feedback Control of Discrete-Time Plants with Some Applications
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

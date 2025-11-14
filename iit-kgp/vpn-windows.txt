@@ -1,0 +1,251 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+Services
+Internet Access
+
+Wi-Fi Authentication
+
+Mail Access
+
+Labs
+
+Software Support
+
+VPN
+
+NTP
+
+
+Software
+SolidWorks
+Solidworks 2015 SP02
+
+Solidworks 2020 SP04
+
+SolidWorks 2022 SP02
+
+
+Antivirus
+
+Abaqus
+Abaqus Campus License
+
+Abaqus21 Command Line Installation Instructions
+
+Abaqus 6.14 Installation Instruction for windows
+
+Abaqus21 Installation Instruction
+
+Abaqus 22 Installation Instructions
+
+Abaqus 25 Installation Instruction
+
+Linking Abaqus with a Fortran compiler
+
+
+Matlab
+Matlab Campus License
+
+Steps to update MATLAB license
+
+Matlab Installation Instructions (Linux)
+
+Matlab 2024a Installation Instructions (Windows)
+
+Matlab2016b Installation Instructions (Windows)
+
+MATLAB Academy
+
+
+Ansys
+Ansys23
+
+Ansys18
+
+
+IBM SPSS 29
+
+Windows Activation
+
+Microsoft Office 2013, 2016 Activation
+
+Microsoft 0ffice-2019/2021 installation and activation process
+
+Installation and activation of MS Office 2021 in MAC
+
+
+Policies
+
+Faqs
+Network
+
+Mail
+
+Labs
+
+Software
+
+Others
+
+
+Team
+
+Internet Access
+Internet Access Authentication
+
+eduroam
+
+
+Forms
+
+Meghamala
+
+Contact Us
+
+
+
+
+
+
+
+
+
+VPN Windows
+
+
+
+
+
+
+VPN Installation Guide for Windows
+
+1. Double Click the downloaded installer and Accept the License agreement
+2. Select Secure remote access
+3. Click Install to start installation. Follow the instruction to finish the installation
+
+VPN CONFIGURATION
+
+1. Open the FortiClient software after Installation is finished. Click on
+Remote Access > Configure VPN
+2. Configure as per below
+
+Select SSL-VPN
+
+Fill-up the Connection Name as you want
+
+Remote Gateway should be vpn.iitkgp.ac.in/iit or as provided by CIC
+
+Click Save
+
+3. Connect VPN
+
+After Configuring the VPN setting click Remote Access again
+
+Select the VPN connection that you have configured from the dropdown menu
+
+Enter your username and password that was provided by CIC
+
+4. After connection the below screen will appear
+5. Minimize the window and start working.
+
+using  proxy 172.16.2.30:8080
+DISCONNECT
+
+To disconnect the VPN click the Disconnect button on the above screen.
+
+For any further assistance mail to helpdesk[at]cc.iitkgp.ac.in
+
+
+
+
+
+
+
+/.block
+
+
+/.region
+
+
+
+/#main
+
+
+
+
+
+Quick Links
+
+
+Institute Website
+
+Webmail for Faculty and Staff
+
+Webmail for Students (2020-21 Autumn onwards)
+
+New
+Webmail access instruction for 2024-2025 students
+
+Manual for accessing online journals and books (Subscribed by Central Library)
+
+ERP
+
+Apna IIT KGP
+
+Internal Notice Board
+
+Paramshakti HPC Facility
+
+CIC Software Repository (Intranet)
+
+My IP
+
+<li><a href="http://10.131.100.100" target="_blank">CIC Helpdesk</a></li>
+<li><a href="http://ztmb.iitkgp.ac.in/forms"  target="_blank">Forms</a></li>
+<li><a href="http://ztmb.iitkgp.ac.in/cic/node/39">Licence Request</a></li>
+
+
+
+/.block
+
+
+Updates
+
+
+<marquee behavior="scroll" scrollamount="5" style="color: #ff0000;" direction="up" onmouseover="this.setAttribute('scrollamount',0);" onmouseout="this.setAttribute('scrollamount',5);">
+◈ The institute email-id creation for the new students joined in 2025-2026 is under process.
+◈ The institute Microsoft Teams account ID will be deleted after the Convocation process.
+◈ The institute email-id will be deleted after one year of the convocation process. After Email-ID deletion, a lifetime alumni mail id will be given with limited space.
+◈ To know your Institute Email id, Password (OTP) and m.s. team account Password (M S Password):  Login to ERP > Academic > Students > Academic information > Biodata/Profile
+
+
+
+/.block
+
+
+/.region
+
+
+
+
+
+
+
+Copyright © 2025,
+COMPUTER & INFORMATICS CENTRE
+
+
+Theme by
+CIC, IITKGP

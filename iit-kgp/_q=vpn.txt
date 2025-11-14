@@ -1,0 +1,317 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+Services
+Internet Access
+
+Wi-Fi Authentication
+
+Mail Access
+
+Labs
+
+Software Support
+
+VPN
+
+NTP
+
+
+Software
+SolidWorks
+Solidworks 2015 SP02
+
+Solidworks 2020 SP04
+
+SolidWorks 2022 SP02
+
+
+Antivirus
+
+Abaqus
+Abaqus Campus License
+
+Abaqus21 Command Line Installation Instructions
+
+Abaqus 6.14 Installation Instruction for windows
+
+Abaqus21 Installation Instruction
+
+Abaqus 22 Installation Instructions
+
+Abaqus 25 Installation Instruction
+
+Linking Abaqus with a Fortran compiler
+
+
+Matlab
+Matlab Campus License
+
+Steps to update MATLAB license
+
+Matlab Installation Instructions (Linux)
+
+Matlab 2024a Installation Instructions (Windows)
+
+Matlab2016b Installation Instructions (Windows)
+
+MATLAB Academy
+
+
+Ansys
+Ansys23
+
+Ansys18
+
+
+IBM SPSS 29
+
+Windows Activation
+
+Microsoft Office 2013, 2016 Activation
+
+Microsoft 0ffice-2019/2021 installation and activation process
+
+Installation and activation of MS Office 2021 in MAC
+
+
+Policies
+
+Faqs
+Network
+
+Mail
+
+Labs
+
+Software
+
+Others
+
+
+Team
+
+Internet Access
+Internet Access Authentication
+
+eduroam
+
+
+Forms
+
+Meghamala
+
+Contact Us
+
+
+
+
+
+
+
+
+
+VPN
+
+
+
+
+
+
+CIC provides VPN services to faculty for special requirements on a case by case basis.
+
+PREREQUISITES
+
+Make sure that INTERNET is working on your system properly.
+
+VPN Client
+
+VPN Username and Password
+Click here to download the FORM (to be submitted to CIC) to access VPN from outside IIT Kharagpur Campus
+
+
+<li>Configure proxy and bypass the URL vpn.iitkgp.ac.in in proxy settings(Must).</li>
+<img src="image/vpn/1.png">
+VPN CLIENT DOWNLOAD
+
+From Fortinet Website
+Click here to download
+OR
+From IITKGP LAN
+Click here to download
+OR
+From IITKGP website (Can only download when you are outside IIT LAN)
+Click here to download
+
+
+Login with your VPN username and Password
+
+Download the FortiClient as per your OS.
+
+Logout
+
+Installation Guide
+
+Click here for Windows
+
+Click here for Macintosh
+
+<p style="text-align:center"><p><strong>Installation Guide</strong></p>
+<p>Before installing the VPN client make sure that INTERNET is working on your system properly<br />
+Download VPN Client software from the following sources</p>
+<ul>
+
+<li><span><font color="black"><b> Windows 10 : Cisco VPN client isn’t supported by Windows 10. The last supported operating system for its VPN client was Windows 7.</li>
+<li><p><a href="http://cic.iitkgp.ernet.in/vpn/package/vpnclient-win-msi-5.0.07.0410-k9.exe"><span><font color="black"><b> Windows 7 (32 bit)</b> </a></li>
+<li><a href="http://cic.iitkgp.ernet.in/vpn/package/vpnclient-winx64-msi-5.0.07.0440-k9.exe"><span><font color="black"><b> Windows 7 (64 bit)</b></li>
+<li><a href="http://cic.iitkgp.ernet.in/vpn/package/vpnclient-linux-x86_64-4.8.02.0030-k9.tar.gz"><span><font color="black"><b> LINUX</b></li>
+<li><a href="http://cic.iitkgp.ernet.in/vpn/package/vpnclient-darwin-4.9.01.0280-universal-k9.dmg.gz"><span><font color="black"><b>MAC</b></li>
+</ul>
+<p>Double click on exe file -> then click "Unzip"<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image001.png"><br />
+It will ask for unzip the software click "unzip".<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image003.png"><br />
+Then click "OK".<br />
+Then it will take some time for system hardware configuration.<br />
+Then following screen will appear.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image005.png"><br />
+click next.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image007.png"><br />
+Then click the option button <i>I accept the license agreement.</i> Then Click Next.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image009.png"><br />
+You can specify the installation path (optional).Then click Next.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image011.png"><br />
+Again click Next.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image013.png"><br />
+It will update the system for software installation, and installation process will be going on.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image015.png"><br />
+Click Finish for complete the installation process.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image017.png"><br />
+It will ask for restarting the system. Click Yes.<br />
+After Rebooting following screen will be appear.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image019.png"><br />
+After installing cisco VPN Client then click to start menu  Then click cisco System VPN Client<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image021.png"><br />
+<a href="http://cic.iitkgp.ernet.in/vpn/package/iitkgpvpn.pcf"><span><font color="black"><b> Download pcf file from here</b> </font></span></a><br />
+Click on Import to import the.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image023.png"><br />
+Specify the location of the .pcf file, then click Open.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image025.png"><br />
+Then click OK.<br />
+After successfully import the .pcf file, please check the internet connectivity of the system, if it is working perfectly, then try to connect VPN.<br />
+Select IIT VPN. Then click Connect tab.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image027.png"><br />
+It will be asking for username and password.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image029.png"><br />
+Give the user name and password as provided. Then Click OK.<br />
+It will take time for authentication, after successfully authenticate the VPN client, window automatically disappear from the screen. And you will find one icon at your task bar.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image031.png"><br />
+Click on that icon. You will find the status of the VPN client.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image033.png"><br />
+If you want to disconnect, then Click Disconnect.<br />
+<b><i>Adding route for internal server and Internet access.</i></b><br />
+Click Start Menu, then go to run and type cmd and press <b><i>Ctrl+Shift+Enter</i></b>. Then click Yes. It will open the command line console with admin privilege.<br />
+<img src="http://cic.iitkgp.ernet.in/vpn/cisco%20vpn%20client%20installation%20guide%20for%20winwin%207_files/image035.png"><br />
+Command prompt will appear on your screen. Then type the following route using the following command.<br />
+C:\Windows\system32>route add -p 10.0.0.0 mask 255.0.0.0 192.168.4.1<br />
+C:\Windows\system32>route add -p 144.16.0.0 mask 255.255.0.0 192.168.4.1<br />
+Then try to access the servers and if you want to access the internet give the following PROXY address. Use Mozilla Firefox for web browsing.<br />
+144.16.192.218 port 8080<br />
+144.16.192.213 port 8080<br />
+<b><i>NOTE: Same process will be applicable for cisco VPN Client installation in Windows 7 64 bit client.</i></b><br />
+<a href="http://ztmb.iitkgp.ac.in/cic/sites/default/files/forms/vpn/VPN-Access.pdf"><b>Click here to download the FORM (to be submitted to CIC) to access VPN from outside IIT Kharagpur Campus</b></a><br />
+<b>For any further assistance please contact Mr. Tanumoy Ghosal, Telephone No: 03222-282388 OR mail to helpdesk[at]cc.iitkgp.ac.in</b>
+
+
+
+
+
+
+
+/.block
+
+
+/.region
+
+
+
+/#main
+
+
+
+
+
+Quick Links
+
+
+Institute Website
+
+Webmail for Faculty and Staff
+
+Webmail for Students (2020-21 Autumn onwards)
+
+New
+Webmail access instruction for 2024-2025 students
+
+Manual for accessing online journals and books (Subscribed by Central Library)
+
+ERP
+
+Apna IIT KGP
+
+Internal Notice Board
+
+Paramshakti HPC Facility
+
+CIC Software Repository (Intranet)
+
+My IP
+
+<li><a href="http://10.131.100.100" target="_blank">CIC Helpdesk</a></li>
+<li><a href="http://ztmb.iitkgp.ac.in/forms"  target="_blank">Forms</a></li>
+<li><a href="http://ztmb.iitkgp.ac.in/cic/node/39">Licence Request</a></li>
+
+
+
+/.block
+
+
+Updates
+
+
+<marquee behavior="scroll" scrollamount="5" style="color: #ff0000;" direction="up" onmouseover="this.setAttribute('scrollamount',0);" onmouseout="this.setAttribute('scrollamount',5);">
+◈ The institute email-id creation for the new students joined in 2025-2026 is under process.
+◈ The institute Microsoft Teams account ID will be deleted after the Convocation process.
+◈ The institute email-id will be deleted after one year of the convocation process. After Email-ID deletion, a lifetime alumni mail id will be given with limited space.
+◈ To know your Institute Email id, Password (OTP) and m.s. team account Password (M S Password):  Login to ERP > Academic > Students > Academic information > Biodata/Profile
+
+
+
+/.block
+
+
+/.region
+
+
+
+
+
+
+
+Copyright © 2025,
+COMPUTER & INFORMATICS CENTRE
+
+
+Theme by
+CIC, IITKGP

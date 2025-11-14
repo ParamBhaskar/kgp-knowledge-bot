@@ -1,0 +1,152 @@
+html
+
+
+
+
+
+
+
+/.col
+
+
+Widget: user widget style 1
+
+
+Add the bg color to the header using any of the bg-* classes
+
+
+
+Institute Internal
+
+Complaints
+
+
+
+
+
+54889
+
+Reg.
+
+
+40062
+
+Compl.
+
+
+14827
+
+Pending
+
+
+Get OTP/Forgot or reset password
+
+
+
+Login with Password/OTP
+
+
+
+
+/.widget-user
+
+
+/.col
+
+/.col
+
+<div class="col-md-6" style="height: 100%; align-items: stretch;">
+                <div class="card card-widget widget-user">
+                    <div class="widget-user-header text-white" style="background: url('https://apna.iitkgp.ac.in/web/assets/images/iitkgp_oldbuilding.jpg') center center;">
+                        <h3 class="widget-user-username text-right" style="color: #263CA9;">Telephone</h3>
+                        <h5 class="widget-user-desc text-right" style="color: #263CA9;">Complaints</h5>
+                    </div>
+                    <div class="card-body">
+                        <a class="btn btn-app">
+                        <span class="badge bg-purple">#</span>
+                        <i class="fas fa-envelope"></i> Reg.
+                        </a>
+                        <a class="btn btn-app">
+                        <span class="badge bg-purple">#</span>
+                        <i class="fas fa-check-circle"></i> Compl.
+                        </a>
+                        <a class="btn btn-app">
+                        <span class="badge bg-purple">#</span>
+                        <i class="fas fa-spinner fa-spin"></i> Pending
+                        </a><hr>
+                        <div class="row">
+                        <a class="btn btn-sm btn-dark" href="http://noticeboard.iitkgp.ac.in/complaints" target="_blank">Proceed to Lodge Complaint</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+/.col
+
+
+first row end
+
+
+
+
+
+
+NOTE: (1) Those who doesn't have the password should get the password by clicking 'Get OTP/Forget Password' button.
+(2) The system generated OTP will remain active till it is reset by clicking 'Get OTP/Forget Password' button.
+(3) Institute Employee may login with either OTP or his/her own password set through his/her login.
+
+
+
+
+This portal is developed and maintained by Institute Information Cell (IIC).
+For any technical dificulties (website related), please contact Phone :
+82186
+; Email :
+contact.iic@iitkgp.ac.in
+
+
+
+
+
+jQuery
+
+
+Bootstrap 4
+
+
+Select2
+
+
+Bootstrap4 Duallistbox
+
+
+InputMask
+
+
+
+date-range-picker
+
+
+bootstrap color picker
+
+
+Tempusdominus Bootstrap 4
+
+
+Bootstrap Switch
+
+<script src="../../plugins/bootstrap-switch/js/bootstrap-switch.min.js"></script>
+
+BS-Stepper
+
+
+dropzonejs
+
+
+AdminLTE App
+
+
+AdminLTE for demo purposes 
+<script src="https://apna.iitkgp.ac.in/web//template/dist/js/demo.js"></script>
+
+Page specific script

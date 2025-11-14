@@ -1,0 +1,1473 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mathematics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adrijit Goswami
+
+
+
+
+
+Apurba Das
+
+
+
+
+
+Arindam Banerjee
+
+
+
+
+
+Bappaditya Bhowmik
+
+
+
+
+
+Bodhayan Roy
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+
+
+Chandal Nahak
+
+
+
+
+
+Debapriya Biswas
+
+
+
+
+
+Debjani Chakraborty
+
+
+
+
+
+Dipankar Ghosh
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+
+
+Geetanjali Panda
+
+
+
+
+
+Gnaneshwar Nelakanti
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+
+
+Kamalakshya Mahatab
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+
+
+Mithun Bhowmik
+
+
+
+
+
+Mousumi Mandal
+
+
+
+
+
+Naveen Kumar Garg
+
+
+
+
+
+Nitin Gupta
+
+
+
+
+
+P V S N Murthy
+
+
+
+
+
+Pawan Kumar
+
+
+
+
+
+Prateep Chakraborty
+
+
+
+
+
+Pratima Panigrahi
+
+
+
+
+
+Rajni Kant Pandey
+
+
+
+
+
+Ramakrishna Nanduri
+
+
+
+
+
+Ratna Dutta
+
+
+
+
+
+Rupanwita Gayen
+
+
+
+
+
+Somesh Kumar
+
+
+
+
+
+Somnath Bhattacharyya
+
+
+
+
+
+Soumitra Ghara
+
+
+
+
+
+Soumyarup Banerjee
+
+
+
+
+
+Sourav Mukhopadhyay
+
+
+
+
+
+Swanand Ravindra Khare
+
+
+
+
+
+Swarup Kumar Panda
+
+
+
+
+
+T Raja Sekhar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+Professor
+
+Mathematics
+
+
++91-3222-283684
+
+
+rajas@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Hydrodynamics of low Reynolds number
+
+Biphasic mixture theory
+
+Boundary integral methods
+
+Transport phenomena of viscous drops
+
+Flow through anisotropic porous media
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+Research interests:
+Existence and uniqueness results for multphase flow models: In a continuum system of a deformable porous media there exist two momentum equations, one for solid displacement and the other for fluid velocity, in coupled form. However, one can approximate the momentum equations and obtain the famous Darcy equation and Brinkman equation for rigid porous media by ignoring the deformation of solid skeleton. We employ mixture theory to model hydrodynamic and nutrient transport inside biological tissues, say, tumor, glycocalyx layers etc. Further, our purpose is to check the well-posedness of these PDEs in generalized sense and try to obtain weak solutions.
+Viscous flows under external gradients, active droplets:   One can find bubbles in various systems like boiling water reactor and drops in spray cooling components, oil industry etc. In most of these applications, one has to understand interaction of drops under external gradients, say, thermal and chemical effects. We study hydrodynamic interactions of bubbles or drops. We study migration of microorganisms and active droplets via mathematical models.
+Viscous flow through anisotropic porous media:  A porous material may consist of a homogeneous isotropic or anisotropic structure. Corresponding permeability takes a scalar or a tensor form respectively. The assumption of anisotropic nature would make the corresponding governing equations less user friendly to treat analytically. Our object is to investigate the hydrodynamic problem using the generalized Brinkman- extended Darcy model which takes into account the effect of the anisotropic parameters of the porous matrix.
+Boundary element methods for viscous flows: The boundary integral equation approaches and their discretization into boundary element methods (BEM) have produced successful solutions to various problems in the field of low-Reynolds number hydrodynamics, biomechanics, acoustics, and free and moving boundary problems. We are going to solve some problems involving viscous flows and flows through porous media using boundary element methods.
+
+
+All Publications
+
+
+A note on general solutions of Stokes equations
+by
+Padmavathi, B. S., Raja Sekhar, G. P., Amaranath, T  Quarterly Journal of Mechanics & Applied Mathematics Oxford Journals 383-388 (1998)
+
+Thermocapillary drift on a spherical drop in a viscous fluid
+by
+Choudhuri, D. and Raja Sekhar, G. P  Physics of Fluids American Institute of Physics 043104_1-14 (2013)
+
+Convection-diffusionreaction inside a spherical porous pellet under oscillatory flow including external mass transfer
+by
+Jai Prakash, Sirshendu De, Raja Sekhar, G. P.  Fluid Dynamics Research IOP Science 015508- 015527 (2011)
+
+Effective medium model for flow through beds of porous cylindrical fibers,
+by
+Raja Sekhar G. P.  Applicable Analysis  833-848 (2010)
+
+Rigorous estimates for the 2D Oseen-Brinkman transmission problem in terms of the Stokes- Brinkman expansion
+by
+Mirela Kohr, Raja Sekhar, G. P., Wolfgang L Wendland  Mathematical Methods in the Applied Sciences Wiley 2225-2239 (2010)
+
+Greens function of the Brinkman equation in a two dimensional anisotropic case
+by
+Mirela Kohr, Raja Sekhar, G. P., John Blake  IMA Journal of Applied Mathematics Oxford University Press 374-392 (2008)
+
+Boundary integral equations for a three - dimensional Stokes - Brinkman cell model
+by
+Mirela Kohr, Raja Sekhar, G. P., Wolfgang L Wendland  Mathematical Models and Methods in Applied Sciences World Scientific 2055- 2085 (2008)
+
+Two - dimensional viscous flow in a granular material with a void of arbitrary shape
+by
+Raja Sekhar, G. P., Sano, Osamu  Physics of Fluids American Institute of Physics 554-567 (2003)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arindam Basak
+
+Area of Research:
+Multiphase flows
+
+
+
+
+
+Rupali Sharma
+
+Area of Research:
+Flow through porous media - multiphase flows
+
+
+
+
+
+Shiba Biswas
+
+Area of Research:
+Hydrodynamics of self-propelled bodies
+
+
+
+
+
+Swarupananda Banerjee
+
+Area of Research:
+Partial Differential Equations, Applied Analysis, Poro-elastic and Poro-visco-elastic problems
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+National Mathematician of the Year
+
+JSPS Fellowship
+
+INSA Young Scientist Award
+
+Fellow
+
+Alexander von Humboldt Fellowship
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Multi-scale analysis of solute transport in hydrodynamic fluid flows through a porous channel with anisotropic permeability and boundary absorption
+by
+Aruna A., Barik S., Karmakar T., Raja Sekhar G.P. Journal of Engineering Mathematics 150 - (2025)
+
+Electromagnetohydrodynamic two-phase flow of immiscible electrolytes through an undulating hydrophobic microchannel
+by
+Rana A., Shit G.C., Reza M., Raja Sekhar G.P. Journal of Engineering Mathematics 151 - (2025)
+
+Dual boundary element analysis for a pair of inverted T-type porous barriers having nonlinear pressure drop
+by
+Nishad C.S., Vijay K.G., Neelamani S., Raja Sekhar G.P. Waves in Random and Complex Media 34 1770-1794 (2024)
+
+Linear stability analysis of a Couette-Poiseuille flow: A fluid layer overlying an anisotropic and inhomogeneous porous layer
+by
+Roy M., Ghosh S., Raja Sekhar G.P. Computers and Mathematics with Applications 173 102-113 (2024)
+
+Non-linear biphasic mixture model: Existence and uniqueness results
+by
+Alam M., Muntean A., Raja Sekhar G.P. European Journal of Applied Mathematics  - (2024)
+
+Multi-scale analysis of concentration distribution in unsteady Couette Poiseuille flows through a porous channel
+by
+Karmakar T., Barik S. , Raja Sekhar G.  P. Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences  - (2023)
+
+Multi-scale analysis of concentration distribution in unsteady Couette-Poiseuille flows through a porous channel
+by
+Karmakar T., Barik S., Raja Sekhar G.P. Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences 479 - (2023)
+
+Hydrodynamics of a slip-stick sphere with a non-axisymmetric patch
+by
+Biswas S., Burada P.  S., Raja G.  P. Phys. Fluids 35 033613- (2023)
+
+Viscous flow around three-dimensional macroscopic cavities in a granular material: asymptotic theory for two sufficiently distant spherical cavities of arbitrary configuration
+by
+Sano O., Karmakar T. , Raja Sekhar G.  P. Journal of Fluid Mechanics 964 1-33 (2023)
+
+Construction of solutions of a two-dimensional Riemann problem for a thin film model of a perfectly soluble antisurfactant solution
+by
+Barthwal R., Sekhar T.  R., Raja Sekhar G.  P. Mathematical Methods in the Applied Sciences 46 7413-7434 (2023)
+
+Wave interactions in pressureless Cargo LeRoux model with flux perturbation
+by
+Sahoo S.M., Raja Sekhar T., Raja Sekhar G.P. Mathematical Methods in the Applied Sciences  - (2023)
+
+Wave interactions in pressureless Cargo LeRoux model with flux perturbation
+by
+Sahoo S. M., Sekhar T.  R., Raja Sekhar G.  P. Mathematical Methods in the Applied Sciences 46 8663-8679 (2023)
+
+Couette-Poiseuille flow in a fluid overlying an anisotropic porous layer
+by
+Karmakar T., Alam M. , Reza M. , Raja Sekhar G.  P. Computers and Mathematics with Applications 151 346-358 (2023)
+
+Thermocapillary dynamics of a surfactant-laden droplet with internal thermal singularity
+by
+Basak A., Lakkaraju R. , Raja Sekhar G.  P. Journal of Fluid Mechanics 973 1-31 (2023)
+
+A homogenization approach to the effect of surfactant concentration and interfacial slip on the flow past viscous drops
+by
+Mahato H., Raja Sekhar G. Applicable Analysis 1 1-25 (2023)
+
+Analysis of Brinkman-Forchheimer extended Darcy's model in fluid saturated anisotropic porous channel
+by
+Karmakar T., Alam M. , Raja Sekhar G.  P. Communications on Pure and Applied Analysis 21 845-865 (2022)
+
+Numerical investigation of spontaneous imbibition in an anisotropic reservoir
+by
+Ghosh T., Gujjala  Y. , Deb D. , Raja G.  P. Geomech. Geophys. Geo-energ. Geo-resour  - (2022)
+
+Transient Stokes flow past a spherical droplet with a stagnant cap due to contaminated surfactant layer
+by
+Sharanya V., Padmavati B.  S., Raja Sekhar G.  P. Theoretical and Computational Fluid Dynamics 35 783-806 (2021)
+
+Effective medium model for a suspension of active swimmers
+by
+Dhar A., Burada P.  S., Raja Sekhar G.  P. Physics of Fluids 33 1-12 (2021)
+
+Existence and uniqueness results on biphasic mixture model for an in-vivo tumor
+by
+Alam M., Byrne H.  M., Raja Sekhar G.  P. Applicable Analysis  1-27 (2021)
+
+Mathematical modeling of elastodynamics and cell growth inside a deformable scaffold fitted to the periphery of a bioreactor
+by
+Kumar P., Raja Sekhar G.  P. Mathematical Methods in the Applied Sciences 44 7304-7332 (2021)
+
+Mathematical modeling of electrokinetic transport through Endothelial-cell glycocalyx
+by
+Dey B., Raja Sekhar G.  P. Physics of Fluids 33 1-23 (2021)
+
+Viscous flow around 3D macroscopic cavities in a granular material
+by
+Osamu S., Timir K. , Raja Sekhar G.  P. Journal of Fluid Mechanics 931 1-27 (2021)
+
+Optimal classification, exact solutions, and wave interactions of Euler system with large friction
+by
+Sahoo S. M., Sekhar T.  R., Raja Sekhar G.  P. Mathematical Methods in the Applied Sciences 43 5744-5757 (2020)
+
+Exact solutions of generalized Riemann problem for nonhomogeneous shallow water equations
+by
+Sahoo S. M., Sekhar T.  R., Raja Sekhar G.  P. Indian Journal of Pure and Applied Mathematics 51 1225-1237 (2020)
+
+Analysis and control of shear flow over a rotating plate in the presence of magnetic field
+by
+Reza M., Raja Sekhar G.  P. ZAMM - Journal of Applied Mathematics and Mechanics 100 1-15 (2020)
+
+Analysis of elastohydrodynamics and nutrient transport through deformable porous scaffold inside a hollow fibre membrane
+by
+Kumar P., Raja Sekhar G.  P. Physics of Fluids 32 1-23 (2020)
+
+Hydrodynamics of active particles confined in a periodically tapered channel
+by
+Dhar A., Burada P.  S., Raja Sekhar G.  P. Physics of Fluids 32 1-12 (2020)
+
+Hydrodynamics of an inertial active droplet
+by
+Dhar A., Burada P.  S., Raja Sekhar G.  P. Journal of Fluid Mechanics 904, A 28 1-21 (2020)
+
+Dynamics of a spherical droplet driven by active slip and stress
+by
+Dhar A., Burada P.  S., Raja Sekhar G.  P. International Journal of Multiphase Flow 127 1-13 (2020)
+
+Non-classical flow modeling of spontaneous imbibition in spatially heterogeneous reservoirs
+by
+Ghosh T., Deb D. , Raja Sekhar G.  P. Computational Geosciences 24 1445-1461 (2020)
+
+A note on Mellin-Fourier integral transform technique to solve Stokes' problem analogue to flow through a composite layer of free flow and porous medium
+by
+Ghosh T., Raja Sekhar G.  P. Journal of Mathematical Analysis and Applications 483 1-12 (2020)
+
+Upscaled equations for two-phase flow in highly heterogeneous porous media: varying permeability and porosity
+by
+Ghosh T., Bringedal  C. , Helmig R. , Raja Sekhar G.  P. Advances in Water Resources 145 (103716) 1-24 (2020)
+
+Elastohydrodynamics of a deformable porous packing in a channel competing under shear and pressure gradient
+by
+Kumar P., Raja Sekhar G.  P. Physics of Fluids 32 1-22 (2020)
+
+Elastohydrodynamics of a deformable porous packing in a channel competing under shear and pressure gradient
+by
+Kumar P., Sekhar G.P.R. Physics of Fluids 32 1-32 (2020)
+
+Stability of solutions to the Riemann problem for a thin film model of a perfectly soluble anti-surfactant solution
+by
+Minhajul M., Sekhar T.  R., Raja Sekhar G.  P. Communications on Pure and Applied Analysis 18 3367-3386 (2019)
+
+Exact solutions of generalized Riemann problem for rate-type material
+by
+Sahoo S. M., Raja Sekhar T. , Raja Sekhar G.  P. International Journal of Non-linear Mechanics 110 16-20 (2019)
+
+Time-dependent analysis of electroosmotic fluid flow in a microchannel
+by
+Narla V. K., Tripathi D. , Raja Sekhar G.  P. Journal of Engineering Mathematics 114 177-196 (2019)
+
+Time-dependent analysis of electroosmotic fluid flow in a microchannel
+by
+Narla V.K., Tripathi D., Sekhar G.P.R. Journal of Engineering Mathematics 114 177-196 (2019)
+
+A non-primitive boundary integral formulation for modeling flow through composite porous channel
+by
+Shekhar Nishad C., Karmakar T. , Chandra A. , Raja Sekhar G.  P. Engineering Analysis with Boundary Elements 109 94-105 (2019)
+
+Surfactant-induced migration of a spherical droplet in non-isothermal Stokes flow
+by
+V S., Raja Sekhar G.  P., Rohde C. Physics of Fluids 31 0121101-01211024 (2019)
+
+Mathematical modeling and analysis of hydroelastodynamics inside a solid tumor containing deformable tissue
+by
+Alam M., Dey B. , Raja Sekhar G.  P. Journal of Applied Mathematics and Mechanics (ZAMM)  1-34 (2019)
+
+Mathematical modeling of co-current spontaneous imbibition in heterogeneous porous medium
+by
+Ghosh T., Raja Sekhar G.  P., Deb D. European Journal of Mechanics - B Fluids 76 81-97 (2019)
+
+Mathematical modeling of co-current spontaneous imbibition in heterogeneous porous medium
+by
+Ghosh T., Raja G.  P., Deb D. European Journal of Mechanics/B Fluids 76 81-97 (2019)
+
+Forced convection in a fluid saturated anisotropic porous channel with isoflux boundaries
+by
+Karmakar T., Reza M. , Raja Sekhar G.  P. Physics of Fluids 31 1-12 (2019)
+
+Self-propulsion of a sticky sphere partially covered with a surface slip velocity
+by
+Dhar A., Burada P.  S., Raja Sekhar G.  P. Physics of Fluids 31 112004-112016 (2019)
+
+Modeling of Co-current Spontaneous Imbibition Oil Recovery from Partially Covered Homogeneous Hydrocarbon Reservoir
+by
+Ghosh T., Raja Sekhar G.  P., Deb D. Transport in Porous Media 130 947-968 (2019)
+
+Effective viscosity of a concentrated suspension of composite porous spherical particles
+by
+Prakash J., Raja Sekhar G.  P. Transport in Porous Media 54 799-813 (2019)
+
+A non-primitive boundary element technique for modeling flow through non-deformable porous medium using Brinkman equation
+by
+Nishad C., Chandra A. , Karmakar T. , Raja Sekhar G.  P. Meccanica  2333-2352 (2018)
+
+Electrophoresis of a soft charged particle in a sparsely packed bed
+by
+Dey B., Raja Sekhar G.  P., Burada P.  S. Chemical Engineering Communications 205 991-1010 (2018)
+
+Collision of characteristic shock with weak discontinuity in non-ideal magnetogasdynamics
+by
+Bira B., Sekhar T.  R., Raja Sekhar G.  P. Computers and Mathematics with Applications  3873-3883 (2018)
+
+In vivo mimicking model for solid tumor towards hydromechanics of tissue deformation and creation of necrosis
+by
+Dey B., Sekhar G.P.R., Mukhopadhyay S.K. Journal of Biological Physics 44 361-400 (2018)
+
+In-vivo Mimicking model for Solid Tumor towards Hydromechanics of Tissue Deformation and Creation of Necrosis
+by
+Dey B., Raja Sekhar G.  P., Mukhopadhyay S. Journal of Biological Physics 44 361-400 (2018)
+
+The low surface Peclet number regime for surfactant-laden viscous droplets: Influence of surfactant concentration, interfacial slip effects and cross migration
+by
+Sharanya V., Raja Sekhar G.  P., Rohde C. International Journal of Multiphase Flow 107 82-103 (2018)
+
+Nutrient transport through deformable cylindrical scaffold inside a bioreactor: An application to tissue engineering
+by
+Kumar P., Dey B. , Raja Sekhar G.  P. International Journal of Engineering Science 127 201-216 (2018)
+
+Mathematical analysis of hydrodynamics and tissue deformation inside an isolated solid tumor
+by
+Alam M., Dey B. , Raja G.  P. Theoretical and Applied Mechanics 45 253-278 (2018)
+
+Squeeze-film flow between a flat impermeable bearing and an anisotropic porous bed
+by
+Karmakar T., Raja Sekhar G.  P. Physics of Fluids  0436041-04360417 (2018)
+
+Slow motion of a porous spherical particle with a rigid core in a spherical fluid cavity
+by
+Jai Prakash .., Raja Sekhar G.  P. Meccanica 52 91-105 (2017)
+
+Effect of anisotropic permeability on convective flow through porous tube with viscous dissipation effect
+by
+Karmakar T., Raja Sekhar G.  P. Journal of Engineering Mathematics  15-37 (2017)
+
+A note on flow reversal in a wavy channel filled with anisotropic porous material
+by
+Karmakar T., Raja Sekhar G.  P. Proceedings of the Royal Society A - Mathematical and Physical Sciences 473 1-18 (2017)
+
+Stokes flow inside topographically patterned microchannel using boundary element method
+by
+Nishad C., Chandra A. , Raja Sekhar G.  P. International Journal of Chemical Reactor Engineering  1-17 (2017)
+
+Flows in slip-patterned micro-channels using boundary element methods
+by
+Chandra Shekhar N., Anirban C. , Raja Sekhar G.  P. Engineering Analysis with Boundary Elements 73 95-102 (2016)
+
+Lifting a large object from an anisotropic porous bed
+by
+Karmakar T., Raja Sekhar G.  P. Physics of Fluids 28 0936011-09360122 (2016)
+
+Effect of anisotropic permeability on fluid flow through composite porous channels
+by
+Karmakar T., Raja Sekhar G.  P. Journal of Engineering Mathematics  33-51 (2016)
+
+Hydrodynamics and convection enhanced macromolecular fluid transport in soft biological tissues:Application to solid tumor
+by
+Dey B., Raja Sekhar G.  P. Journal of Theoretical Biology 395 62-86 (2016)
+
+A theoretical study on the elastic deformation of cellular phase and creation of necrosis due to convection reaction process inside a spherical tumor
+by
+Dey B., Raja Sekhar G.  P. International Journal of Biomathematics  16500951-165009534 (2016)
+
+Bed of polydisperse viscous spherical drops under thermocapillary effects
+by
+Sharanya V., Raja Sekhar G.  P., Rohde C. ZAMP 67 1-17 (2016)
+
+Thermocapillary migration of a spherical drop in an arbitrary transient Stokes flow
+by
+Sharanya V., Raja Sekhar G.  P. Physics of Fluids American Institute of Physics 063104_1-21 (2015)
+
+An analytical study on hydrodynamics of an unsteady flow and mass transfer through a channel asymmetrically lined with deformable porous layer
+by
+Dey B., Raja Sekhar G.  P. European Journal of Mechanics B-Fluids  71-87 (2015)
+
+Mass transfer and species separation due to oscillatory flow in a Brinkman medium
+by
+Dey B., Raja Sekhar G.  P. International Journal of Engineering Science  54-74 (2014)
+
+Effect of axial vibration of boundary on wall shear stress and mass transfer in medium saturated with homogeneous rigid porous materials
+by
+Dey B., Raja Sekhar G.  P. Journal of Engineering Mathematics  51-71 (2014)
+
+A Generalized Symmetric Formulation of Tangential Stiffness for Non-Associative Plasticity
+by
+Deb D., Das K.  C., Raja G.  P. ASCE Journal of Engineering Mechanics 139 105-113 (2013)
+
+Dynamic permeability of an assemblage of soft spherical particles
+by
+Prakash J., Raja Sekhar G.  P. Mathematical Methods in the Applied Sciences  2174-2186 (2013)
+
+Thermocapillary drift on a spherical drop in a viscous fluid
+by
+Choudhuri, D. and Raja Sekhar, G. P Physics of Fluids American Institute of Physics 043104_1-14 (2013)
+
+Estimation of the dynamic permeability of an assembly of permeable spherical porous particles using the cell model
+by
+Prakash J., Raja Sekhar G.  P. Journal of Engineering Mathematics  63-73 (2013)
+
+Convection-diffusion-reaction inside a permeable cylindrical porous pellet under oscillatory flow - the effect of Robin boundary condition
+by
+Prakash J., De S. , Rajasekhar  G.  P. International Journal of Advances in Engineering Sciences and Applied Mathematics 3 60-70 (2012)
+
+Two-dimensional Stokes-Brinkman cell model - a boundary integral formulation
+by
+Kohr M., Raja Sekhar G.  P., Ului E.  M., Wendland W.  L. Applicable Analysis  251-275 (2012)
+
+Arbitrary oscillatory Stokes flow past a porous sphere using Brinkman model
+by
+Prakash J., Raja Sekhar G.  P. Meccanica  1079-1095 (2012)
+
+Faxen's law for arbitrary oscillatory Stokes flow past a porous sphere
+by
+Prakash J., Raja Sekhar G.  P., Kohr M. Archives of Mechanics  41-63 (2012)
+
+Convection-diffusion-reaction inside a permeable cylindrical porous pellet under oscillatory flow - the effect of Robin boundary condition
+by
+Prakash J., Raja Sekhar G.  P., De S. International Journal of Advances in Engineering Sciences and Applied Mathematics  60-70 (2011)
+
+Convection-diffusionreaction inside a spherical porous pellet under oscillatory flow including external mass transfer
+by
+Jai Prakash, Sirshendu De, Raja Sekhar, G. P. Fluid Dynamics Research IOP Science 015508- 015527 (2011)
+
+Stokes flow of an assemblage of porous particles-stress jump condition
+by
+Prakash J., Raja Sekhar G.  P., Kohr M. ZAMP-Journal of Applied Mathematics and Physics  1027-1046 (2011)
+
+Dirichlet problem for convection-diffusion-reaction inside a permeable cylindrical porous pellet
+by
+Prakash J., Raja Sekhar G.  P., De S. International Journal of Engineering Science  606-624 (2011)
+
+Overall bed permeability for flow through beds of permeable porous particles using effective medium model-stress jump condition
+by
+Prakash J., Raja Sekhar G.  P. Chemical Engineering Communications  85-101 (2011)
+
+Potential flow past a slightly deformed porous circular cylinder
+by
+Bhattacharya A., Raja Sekhar G.  P. Transport in Porous Media  367-389 (2010)
+
+Rigorous estimates for the 2D Oseen-Brinkman transmission problem in terms of the Stokes- Brinkman expansion
+by
+Mirela Kohr, Raja Sekhar, G. P., Wolfgang L Wendland Mathematical Methods in the Applied Sciences Wiley 2225-2239 (2010)
+
+Convection-diffusion-reaction inside a spherical porous pellet in the presence of oscillatory flow
+by
+Prakash J., Raja Sekhar G.  P., De S. , Boehm M. European Journal of Mechanics - B:Fluids  483-493 (2010)
+
+A criterion to avoid starvation zones for convection-diffusion-reaction problem inside a porous biological pellet under oscillatory flow
+by
+Prakash J., Raja Sekhar G.  P., De S. , Boehm M. International Journal of Engineering Science  693-707 (2010)
+
+Effective medium model for flow through beds of porous cylindrical fibers,
+by
+Raja Sekhar G. P. Applicable Analysis  833-848 (2010)
+
+Effect of interfacial stress jump on skin friction and Heat transfer in flow through a channel partially filled with porous material
+by
+Bhargavi D., Satyamurty V.  V., Raja Sekhar G.  P. Journal of Porous Media  1065-1082 (2009)
+
+Expansions at small Reynolds numbers for the flow past a porous circular cylinder
+by
+Prakash J., Kohr M. , Raja Sekhar G.  P., Wendland W. Applicable Analysis  1093-1114 (2009)
+
+Boundary integral equations for two-dimensional low Reynolds number flow past a porous body
+by
+Kohr M., Wendland W.  L., Raja Sekhar G.  P. Mathematical Methods in the Applied Sciences  932-962 (2009)
+
+Steady and oscillatory analysis of porous catalysts in fluidized beds
+by
+Raja Sekhar G. P., Prakash J. , Kohr M. Proceedings of Applied Mathematics and Mechanics  10613-10614 (2008)
+
+Greens function of the Brinkman equation in a two dimensional anisotropic case
+by
+Mirela Kohr, Raja Sekhar, G. P., John Blake IMA Journal of Applied Mathematics Oxford University Press 374-392 (2008)
+
+Boundary integral equations for a three - dimensional Stokes - Brinkman cell model
+by
+Mirela Kohr, Raja Sekhar, G. P., Wolfgang L Wendland Mathematical Models and Methods in Applied Sciences World Scientific 2055- 2085 (2008)
+
+Boundary integral method for Stokes flow past a porous body
+by
+Kohr M., Raja Sekhar G.  P., Wendland W.  L. Mathematical Methods in the Applied Sciences  1065-1097 (2008)
+
+Potential flow past a slightly deformed porous circular cylinder embedded in a porous bed
+by
+Raja Sekhar G. P., Bhattacharya A. Journal of Porous Media  193-204 (2008)
+
+Existence and uniqueness result for the problem of viscous flow in a granular material with a void
+by
+Kohr M., Raja Sekhar G.  P. Quarterly of Applied Mathematics  683-704 (2007)
+
+Existence and uniqueness result for two -dimensional porous media flows with porous inclusions based on Brinkman equation
+by
+Kohr M., Raja Sekhar G.  P. Journal of Engineering Analysis with Boundary Element Methods  604-613 (2007)
+
+Viscous flow past a spherical void in porous media - effect of stress jump boundary condition
+by
+Raja Sekhar G. P., Partha M.  K., Murthy P.  V. Journal of Porous Media  745-767 (2006)
+
+Soret and Dufour effects in a non - Darcy porous medium
+by
+Partha M. K., Murthy P.  V., Raja Sekhar G.  P. ASME Transcations - Journal of Heat Transfer  605-610 (2006)
+
+Stokes flow inside a porous spherical shell - stress jump boundary condition
+by
+Bhattacharya A., Raja Sekhar G.  P. ZAMP - Journal of Applied Mathematics and Physics  475-496 (2005)
+
+Viscous flow past a porous spherical shell effect of a stress jump boundary condition
+by
+Partha M. K., Murthy P.  V., Raja Sekhar G.  P. ASCE Transactions- Journal of Engineering Mechanics  1291-1301 (2005)
+
+Effect of viscous  dissipation on the mixed convection heat transfer from an exponentially stretching surface
+by
+Partha M. K., Murthy P.  V., Raja Sekhar G.  P. Heat and Mass Transfer  360-366 (2005)
+
+Mixed convection heat and mass transfer with thermal radiation in a non-Darcy porous medium
+by
+Murthy P. V., Partha M.  K., Raja Sekhar G.  P. Journal of Porous Media  541-549 (2005)
+
+Effect of stress jump condition -viscous flow past a porous sphere with an impermeable core
+by
+Bhattacharya A., Raja Sekhar G.  P. Chemical Engineering Science  4481-4492 (2004)
+
+Two - dimensional viscous flow in a granular material with a void of arbitrary shape
+by
+Raja Sekhar, G. P., Sano, Osamu Physics of Fluids American Institute of Physics 554-567 (2003)
+
+Group structure in circle and sphere theorems
+by
+Padmavathi B. S., Raja Sekhar G.  P., Nigam S.  D., Amaranath T. ZAMM - Journal of Applied  Mathematics \& Mechanics  570-575 (2001)
+
+Group structure in circle theorem
+by
+Padmavathi B. S., Raja Sekhar G.  P., Nigam S.  D., Amaranath T. Studies in  Applied Mathematics  407-417 (2001)
+
+Two-dimensional viscous flow past a slightly deformed circular cavity in porous media
+by
+Raja Sekhar G. P., Sano O. Fluid Dynamics Research  281-293 (2001)
+
+Stokes flow inside a porous spherical shell
+by
+Raja Sekhar G. P., Amaranath T. ZAMP - Journal of Applied Mathematics and Physics  1-10 (2000)
+
+Viscous flow past a circular / spherical void in porous media - an application to the measurement of the groundwater velocity through single boring method
+by
+Raja Sekhar G. P., Sano O. Journal of Physical Society of Japan  2479-2484 (2000)
+
+A note on general solutions of Stokes equations
+by
+Padmavathi, B. S., Raja Sekhar, G. P., Amaranath, T Quarterly Journal of Mechanics & Applied Mathematics Oxford Journals 383-388 (1998)
+
+Complete general solutions of the Brinkman equations
+by
+Raja Sekhar G. P., Padmavathi B.  S., Amaranath T. ZAMM - Journal of Applied  Mathematics \& Mechanics  555-556 (1997)
+
+Dirichlet problem for non-axisymmetric irrotational flows
+by
+Raja Sekhar G. P., Nigam S.  D., Amaranath T. Indian Journal of  Pure and Applied Mathematics  423-427 (1997)
+
+Stokes flow past a porous sphere with an impermeable core
+by
+Raja Sekhar G. P., Amaranath T. Mechanics Research Communications  449-460 (1996)
+
+Two-dimensional Stokes flows with slip-stick boundary conditions
+by
+Raja Sekhar G. P., Tejeswara Rao K. , Padmavati B.  S., Amaranath T. Mechanics Research Communications Mechanics Research Communications 491-501 (1995)
+
+Article in Periodical
+
+Tumor growth-chemo-mechanical modeling and existence theory
+by
+Raja Sekhar G. P. The Mathematics Student  21-28 (2017)
+
+Conferences
+
+Analytical model for fully grouted rock bolts with multiple joints
+by
+Das K. C., Raja G.  P., Deb D. , Narang A. ISRM Congress 2015 Proceedings - Int l Symposium on Rock Mechanics  470- (2015)
+
+Analytical Model for Fully Grouted Rock Bolt Considering Movements of Rock Joints
+by
+Das K. C., Deb D. , Raja G.  P. Proceeding of the 3rd Indian Rock Conference INDOROCK- 2011  187-200 (2011)
+
+Extended Finite Element Method: A novel technique for the Analysis of Joints and Fractures
+by
+Deb D., Raja G.  P., Das K.  C. Proc. of the 53rd Congress of The Indian Society of Theoretical and Applied Mechanics (ISTAM-2008)  - (2008)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+BOUNDARY INTEGRAL WORK BENCH FOR VISCOUS FLOWS THROUGH POROUS MEDIA
+SINGULARITY METHODS FOR STOKES FLOWS IN PRESENCES OF RIGID PLANAR ONTERFACE
+Modeling Pre-lens and Post-lens and Tear Film: Anisotropic Porous Medium Approach
+Locomotion of Microorganisms Under External Gradients
+Mathematical Modeling of Articular Cartilage in Knee Joint and Endothelial Glycocalyx in an Artery using Anisotropic Porous Media
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+DEVELOPMENT AND IMPLEMENTATION OF EXTENDED FINITE ELEMENT METHOD (X-FEM) FOR MODELING COHESIVE DISCONTINUITIES IN ROCK MASS
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abyaya Dhar (2021)
+
+Area of Research:
+Nonequilibrium Statistical Mechanics
+
+Thesis Title:
+Hydrodynamics of Active Swimmers : Modelling and Analysis
+
+
+
+
+
+Bibaswan Dey (2017)
+
+Area of Research:
+Fluid Mechanics
+
+Thesis Title:
+Modeling transport of fluids and macromolecules inside biological tissues using theory of mixtures
+
+
+
+
+
+Chandra Shekhar Nishad (2019)
+
+Area of Research:
+Boundary Integral Methods and Applications
+
+Thesis Title:
+Non-Primitive Boundary Element Method for Stokes and Brinkman Flows through Channels
+
+
+
+
+
+Meraj Alam (2020)
+
+Area of Research:
+Existence and uniqueness results for a class of PDEs
+
+Thesis Title:
+Existence and Uniqueness Results for Biphasic Mixture Models to Tumors
+
+
+
+
+
+Nirupam Ghosh (2019)
+
+Area of Research:
+Geometric Function Theory
+
+Thesis Title:
+Analytic and Geometric Characterizations of Certain Subclasses of Harmonic Functions
+
+
+
+
+
+Prakash Kumar (2020)
+
+Area of Research:
+Mathematical modeling of tissue engineering using biphasic mixture theory
+
+Thesis Title:
+Elastohydrodynamics of Deformable Porous Media for Applications in Tissue Engineering
+
+
+
+
+
+Sueet Millon Sahoo (2021)
+
+Area of Research:
+Wave interactions in hyperbolic system of partial differential equations
+
+Thesis Title:
+Exact Solutions to Certain Hyperbolic System of Partial Differential Equations with Source Terms and their Applications
+
+
+
+
+
+Timir Karmakar (2019)
+
+Area of Research:
+Low Reynolds number hydrodynamics through porous media
+
+Thesis Title:
+Effect of Anisotropic Permeability on Fluid Flow inside Linear and Non-Linear Porous Geometries
+
+
+
+
+
+Tufan Ghosh (2020)
+
+Area of Research:
+Multiphase flows
+
+Thesis Title:
+Mathematical Modeling of Two-phase  Flow through Homogeneous and Heterogeneous Reservoirs
+
+
+
+
+
+V Sharanya (2019)
+
+Area of Research:
+Fluid Mechanics
+
+Thesis Title:
+Migration of Viscous Droplets in Reduced Gravity under Marangoni Effects
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

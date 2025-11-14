@@ -1,0 +1,312 @@
+{% extends "base.html" %}
+
+{% block title %}About - IIT KGP Senior Chatbot{% endblock %}
+
+{% block content %}
+<div class="about-container py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="about-header text-center mb-5">
+                    <h1 class="display-4 fw-bold kgp-blue">About IIT KGP Senior Chatbot</h1>
+                    <p class="lead">An AI-powered assistant built on novel datasets and advanced RAG technology</p>
+                </div>
+
+                <div class="about-content">
+                    <!-- Project Overview -->
+                    <div class="card shadow-lg mb-4">
+                        <div class="card-body p-4">
+                            <h3 class="card-title kgp-blue mb-3">
+                                <i class="fas fa-robot me-2"></i>Project Overview
+                            </h3>
+                            <p class="card-text">
+                                The IIT KGP Senior Chatbot represents a cutting-edge application of Retrieval-Augmented Generation (RAG) 
+                                combined with Direct Preference Optimization (DPO), built on novel datasets specifically curated for 
+                                IIT Kharagpur. It demonstrates how targeted datasets can empower even smaller language models to 
+                                outperform general-purpose assistants for domain-specific tasks.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Technical Architecture -->
+                    <div class="card shadow-lg mb-4">
+                        <div class="card-body p-4">
+                            <h3 class="card-title kgp-blue mb-3">
+                                <i class="fas fa-brain me-2"></i>Technical Architecture
+                            </h3>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="tech-feature">
+                                        <h5><i class="fas fa-database me-2"></i>Two-Stage Pipeline</h5>
+                                        <p><strong>Stage 1:</strong> Alignment Amplification using DPO<br>
+                                           <strong>Stage 2:</strong> Decoding time guided RAG</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="tech-feature">
+                                        <h5><i class="fas fa-graduation-cap me-2"></i>Base Model</h5>
+                                        <p>Qwen2.5-1.5B Instruct model, optimized through DPO training on curated preference data</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="tech-feature">
+                                        <h5><i class="fas fa-search me-2"></i>RAG Technology</h5>
+                                        <p>Retrieval-Augmented Generation with FAISS vector database and sentence-transformers embeddings</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="tech-feature">
+                                        <h5><i class="fas fa-bolt me-2"></i>GPU Accelerated</h5>
+                                        <p>Running on NVIDIA A40 GPUs for fast, responsive performance</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Knowledge Base Statistics -->
+                    <div class="card shadow-lg mb-4">
+                        <div class="card-body p-4">
+                            <h3 class="card-title kgp-blue mb-3">
+                                <i class="fas fa-chart-bar me-2"></i>Knowledge Base Statistics
+                            </h3>
+                            <div class="row text-center">
+                                <div class="col-md-4 mb-3">
+                                    <div class="stat-card">
+                                        <h4 class="stat-number">13,640</h4>
+                                        <p class="stat-label">Total Documents</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="stat-card">
+                                        <h4 class="stat-number">126,713</h4>
+                                        <p class="stat-label">Text Chunks</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 mb-3">
+                                    <div class="stat-card">
+                                        <h4 class="stat-number">384</h4>
+                                        <p class="stat-label">Vector Dimensions</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="row mt-4">
+                                <div class="col-md-6">
+                                    <h6>Document Sources:</h6>
+                                    <ul class="list-group">
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            Official IIT KGP Website (iitkgp.ac.in)
+                                            <span class="badge bg-primary rounded-pill">1,777</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            Metakgp Wiki
+                                            <span class="badge bg-primary rounded-pill">1,410</span>
+                                        </li>
+                                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                                            IITKGP Subreddit
+                                            <span class="badge bg-primary rounded-pill">10,453</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6>Chunking Strategy:</h6>
+                                    <div class="alert alert-light">
+                                        <p><strong>Chunk Size:</strong> 50 words<br>
+                                        <strong>Overlap:</strong> 10 words<br>
+                                        <strong>Embedding Model:</strong> sentence-transformers/all-MiniLM-L6-v2</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dataset Innovation -->
+                    <div class="card shadow-lg mb-4">
+                        <div class="card-body p-4">
+                            <h3 class="card-title kgp-blue mb-3">
+                                <i class="fas fa-database me-2"></i>Novel Dataset Creation
+                            </h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h5>Data Collection & Processing</h5>
+                                    <ul>
+                                        <li><strong>Multi-source Integration:</strong> Official websites, Metakgp wiki, and Reddit discussions</li>
+                                        <li><strong>Data Augmentation:</strong> Used 3 LLMs to paraphrase posts for increased data diversity</li>
+                                        <li><strong>Structured Format:</strong> Posts with selected vs rejected comments for preference learning</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h5>Preference Data for DPO</h5>
+                                    <ul>
+                                        <li><strong>Custom Scoring:</strong> Algorithm to identify high-quality vs low-quality responses</li>
+                                        <li><strong>Triplet Format:</strong> (post, selected_comment, rejected_comment) per row</li>
+                                        <li><strong>Quality Filtering:</strong> Preferred comments have maximum scores within posts</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="mt-3 p-3 bg-light rounded">
+                                <h6><i class="fas fa-lightbulb me-2"></i>Key Innovation:</h6>
+                                <p class="mb-0">Our custom dataset enables effective DPO training that guides even smaller models (1.5B parameters) 
+                                to outperform larger general-purpose models on IIT KGP-specific queries.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Technical Implementation -->
+                    <div class="card shadow-lg mb-4">
+                        <div class="card-body p-4">
+                            <h3 class="card-title kgp-blue mb-3">
+                                <i class="fas fa-cogs me-2"></i>Technical Implementation
+                            </h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h5>RAG Pipeline</h5>
+                                    <ol>
+                                        <li><strong>Document Processing:</strong> Multiple sources → text extraction</li>
+                                        <li><strong>Chunking:</strong> Sliding window with overlap (50/10)</li>
+                                        <li><strong>Embedding:</strong> Sentence transformers → FAISS index</li>
+                                        <li><strong>Retrieval:</strong> Cosine similarity → Top 10 chunks</li>
+                                        <li><strong>Generation:</strong> DPO-tuned LLM with context</li>
+                                    </ol>
+                                </div>
+                                <div class="col-md-6">
+                                    <h5>System Features</h5>
+                                    <ul>
+                                        <li><strong>Continuous Learning:</strong> Update embeddings without retraining</li>
+                                        <li><strong>Multi-modal Knowledge:</strong> Official + community perspectives</li>
+                                        <li><strong>Efficient Scaling:</strong> 126K+ chunks with fast retrieval</li>
+                                        <li><strong>Quality Focus:</strong> DPO ensures helpful, accurate responses</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Performance Highlights -->
+                    <div class="card shadow-lg mb-4">
+                        <div class="card-body p-4">
+                            <h3 class="card-title kgp-blue mb-3">
+                                <i class="fas fa-trophy me-2"></i>Performance Highlights
+                            </h3>
+                            <div class="alert alert-success">
+                                <i class="fas fa-star me-2"></i>
+                                <strong>Proven Effectiveness:</strong> Our 1.5B parameter model, enhanced with custom DPO training 
+                                and RAG, consistently outperforms general-purpose chatbots (including Gemini) on IIT KGP-specific queries.
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h6>Key Advantages:</h6>
+                                    <ul>
+                                        <li>Domain-specific knowledge integration</li>
+                                        <li>Community insights from Reddit discussions</li>
+                                        <li>Official information from IIT KGP sources</li>
+                                        <li>Student perspectives from Metakgp wiki</li>
+                                        <li>Efficient retrieval from 126K+ knowledge chunks</li>
+                                    </ul>
+                                </div>
+                                <div class="col-md-6">
+                                    <h6>Practical Benefits:</h6>
+                                    <ul>
+                                        <li>No continuous fine-tuning required</li>
+                                        <li>Easy knowledge base updates via embeddings</li>
+                                        <li>Fast response times with GPU acceleration</li>
+                                        <li>Balanced official and community perspectives</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Research Contribution -->
+                    <div class="card shadow-lg mb-4">
+                        <div class="card-body p-4">
+                            <h3 class="card-title kgp-blue mb-3">
+                                <i class="fas fa-flask me-2"></i>Research Contribution
+                            </h3>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <h5>Novel Datasets</h5>
+                                    <p>Curated multi-source dataset specifically for educational institution assistance, 
+                                    combining official documentation with community knowledge.</p>
+                                </div>
+                                <div class="col-md-6">
+                                    <h5>Methodology Innovation</h5>
+                                    <p>Demonstrated effectiveness of DPO + RAG pipeline for domain-specific chatbot performance 
+                                    enhancement with smaller models.</p>
+                                </div>
+                            </div>
+                            <div class="mt-3 p-3 bg-info text-white rounded">
+                                <h6><i class="fas fa-bullseye me-2"></i>Core Insight:</h6>
+                                <p class="mb-0">Targeted datasets and alignment techniques can empower smaller, more efficient models 
+                                to excel in specialized domains, challenging the notion that bigger models are always better.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Usage Information -->
+                    <div class="card shadow-lg">
+                        <div class="card-body p-4">
+                            <h3 class="card-title kgp-blue mb-3">
+                                <i class="fas fa-info-circle me-2"></i>Important Information
+                            </h3>
+                            <div class="alert alert-warning">
+                                <i class="fas fa-exclamation-triangle me-2"></i>
+                                <strong>Research Demonstration:</strong> This chatbot serves as a proof-of-concept for our dataset 
+                                and methodology research. While we strive for accuracy, please verify critical information 
+                                with official IIT KGP sources.
+                            </div>
+                            <p class="mb-0">
+                                For official and current information, always refer to the 
+                                <a href="https://www.iitkgp.ac.in" target="_blank" class="kgp-blue">IIT KGP official website</a> 
+                                or contact relevant departments directly.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-5">
+                    <a href="{{ url_for('chat_interface') }}" class="btn btn-primary btn-lg me-3">
+                        <i class="fas fa-comments me-2"></i>Try the Chatbot
+                    </a>
+                    <a href="{{ url_for('home') }}" class="btn btn-outline-primary btn-lg">
+                        <i class="fas fa-home me-2"></i>Back to Home
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.stat-card {
+    padding: 1rem;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin-bottom: 0;
+}
+
+.tech-feature {
+    padding: 1rem;
+    border-left: 4px solid #0d6efd;
+    background-color: #f8f9fa;
+    border-radius: 0 5px 5px 0;
+}
+
+.kgp-blue {
+    color: #0d6efd;
+}
+</style>
+{% endblock %}

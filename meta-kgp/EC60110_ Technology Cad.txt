@@ -1,0 +1,84 @@
+EC60110Course name
+Technology CadOffered by
+Electronics & Electrical Communication EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2
+
+
+
+
+
+
+
+
+
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Pre-requisites: EC21007Introduction and overview; History and structures; The
+role of TCAD for Semiconductor technology development ; TCAD principles; Tool
+integration; Structure editing and mesh generation; Process technology Si,
+SiGe, III-V semiconductors; Process simulation ÃÂ¢ÃÂÃÂ general; Simulation of
+device characteristics; Device level simulation challenges; Introducing new
+device models; Heterojunction device modeling; Simulation of silicon germanium
+HBTs; Simulation of heterostructure FETs; Simulation of AlGaAs/ GaAs devices;
+VWF automation tools; Example of VWF methodology; Extraction of DC and AC SPICE
+model parameters; Small signal AC analysis for CMOS and bipolar transistors;
+Application of mixed-mode simulation; TCAD calibration procedure; Integration
+into the CADENCE design framework.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

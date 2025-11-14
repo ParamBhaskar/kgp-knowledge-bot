@@ -1,0 +1,90 @@
+CS60058Course name
+Fault Tolerant SystemsOffered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+
+
+
+
+
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+
+
+
+
+
+
+
+
+
+1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Fundamental concepts in the theory of reliable computer systems design.
+Introduction to redundancy theory, limit theorems; decision theory in redundant
+systems. Hardware fault tolerance, redundancy techniques, detection of faults,
+replication and compression techniques, self-repairing techniques, concentrated
+and distributed voters, models of fault tolerant computing systems. Case
+studies. Software fault tolerance: fault tolerance versus fault intolerance,
+errors and their management strategies. Implementation techniques: software
+defense, protective redundancy, architectural support. Fault recovery
+techniques. Coding theory: application to fault tolerant system design. Faulttolerance and reliability of multicomputer networks (direct and indirect)
+including fault-tolerant routing and sparing techniques. Yield and reliability
+enhancement techniques for VLSI/WSI array processors.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

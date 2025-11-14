@@ -1,0 +1,606 @@
+html
+
+
+
+
+Custom CSS
+
+
+HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries
+
+WARNING: Respond.js doesn't work if you view the page via file://
+
+[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+	
+	style="background-image:url(assets/images/banner-img.png);  background-position: center top; background-size: 100% 100%;"
+<![endif]
+
+
+
+==============================================================
+
+Preloader - style you can find in spinners.css
+
+==============================================================
+
+
+
+
+
+
+
+==============================================================
+
+Main wrapper - style you can find in pages.scss
+
+==============================================================
+
+
+==============================================================
+
+Topbar header - style you can find in pages.scss
+
+==============================================================
+
+
+
+
+This is for the sidebar toggle which is visible on mobile only
+
+
+==============================================================
+
+Logo
+
+==============================================================
+
+
+Logo icon
+
+
+
+
+
+
+
+
+==============================================================
+
+End Logo
+
+==============================================================
+
+==============================================================
+
+Toggle which is visible on mobile only
+
+==============================================================
+
+
+
+==============================================================
+
+End Logo
+
+==============================================================
+
+
+==============================================================
+
+toggle and nav items
+
+==============================================================
+
+
+
+High Performance Computing Facility
+
+Indian Institute of Technology Kharagpur
+
+
+
+==============================================================
+
+Right side toggle and nav items
+
+==============================================================
+
+
+
+Forms
+
+
+
+Quick Start Guide
+
+
+
+User Support
+
+
+
+
+
+
+==============================================================
+
+End Topbar header
+
+==============================================================
+
+==============================================================
+
+Left Sidebar - style you can find in sidebar.scss
+
+==============================================================
+
+
+Sidebar scroll
+
+
+Sidebar navigation
+
+
+
+
+Home
+
+
+
+
+System Overview
+
+
+
+Param Shakti
+
+
+System Configuration
+
+
+
+
+
+Usage Charges
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/quickGuide"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Quick Start Guide
+                                </span></a>
+                        </li>
+
+
+Using the System
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/quickGuide" ><span
+                                            class="sidebar-link hide-menu">How to Access
+                                        </span></a>
+                                </li>
+
+Accessing the System
+
+
+Job Scheduling
+
+
+Job Submissions
+
+
+Job Scheduling(old)
+
+
+<li class="sidebar-item" ><a class="sidebar-link has-arrow" href= "javascript:void(0)" aria-expanded="false"  ><span
+                                            class="sidebar-item" "sidebar-link"" hide-menu">Job Submissions
+                                        </span></a>
+                                        <ul aria-expanded="true" class="collapse  second-level base-level-line">
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/jobSubmissions"  ><span   class="sidebar-link hide-menu">General Procedure
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/serial"  ><span   class="sidebar-link hide-menu">Serial
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/openmp"  ><span   class="sidebar-link hide-menu">OpenMP
+                                            </span></a>
+                                           </li>
+                                           <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/mpi"  ><span   class="sidebar-link hide-menu">MPI
+                                            </span></a>
+                                           </li>    
+                                           <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/Hybrid"  ><span   class="sidebar-link hide-menu">OpenMP+MPI(Hybrid)
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/gpu"  ><span   class="sidebar-link hide-menu">GPU+MPI+OpenMP
+                                            </span></a>
+                                           </li>
+                                        </ul>
+   
+                                </li>
+
+Job Control
+
+
+Slurm Account Coordinator
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/budaalocPolicy"  ><span
+                                            class="sidebar-link hide-menu">Charging Policy
+                                        </span></a>
+                                </li>
+
+Software Available
+
+
+File Transfers
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/storage"  ><span
+                                            class="sidebar-link hide-menu">Storage
+                                        </span></a>
+                                </li>
+
+								<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/gpus"  ><span
+                                            class="sidebar-link hide-menu">Using GPUs
+                                        </span></a>
+                                </li>
+								<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/mpiOpenmp"  ><span
+                                            class="sidebar-link hide-menu">Using MPI/OpenMP
+                                        </span></a>
+                                </li>
+
+
+
+
+Tutorials
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/useSLURM"  ><span
+                                            class="sidebar-link hide-menu">Using Slurm
+                                        </span></a>
+                                </li>
+
+Application Script Examples
+
+
+MATLAB
+
+
+
+
+<li class="sidebar-item"> <a class="sidebar-link has-arrow" href="javascript:void(0)"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Usage Policies</span></a>
+                            <ul aria-expanded="true" class="collapse  first-level base-level-line">
+                                    <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/userpol"  ><span
+  class="sidebar-link hide-menu">User Guidelines
+                                        </span></a>
+                                </li>
+                                    <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/pracHPC"  ><span                                          
+  class="sidebar-link hide-menu">Best Practices for HPC
+                                        </span></a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+
+User Guidelines
+
+
+
+Best Practices for HPC
+
+
+
+Publications
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/announcements"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Announcements
+                                </span></a>
+                        </li>
+
+
+HPC Advisory Committee
+
+
+
+
+Virtual Workshop
+
+
+
+BootcampIITKgp
+
+
+
+AppdemoIITKgp
+
+
+WorkshopCDAC
+
+
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/virtualworkshop"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Virtual Workshop
+                                </span></a>
+                        </li>
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/supportContact"
+                                aria-expanded="false"><span
+                                    class="hide-menu">User Support
+                                </span></a>
+                        </li>
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/userforms"
+                                aria-expanded="false"><span
+                                    class="hide-menu">User Forms
+                                </span></a>
+                        </li>
+
+
+FAQs
+
+
+
+
+End Sidebar navigation
+
+
+End Sidebar scroll
+
+
+==============================================================
+
+End Left Sidebar - style you can find in sidebar.scss
+
+==============================================================
+
+==============================================================
+
+Page wrapper
+
+==============================================================
+
+
+==============================================================
+
+Container fluid
+
+==============================================================
+
+
+***************************************************************
+
+row
+
+
+
+
+
+JOB Scheduling
+
+
+
+
+
+
+This information is applicable for IITKGP internal users. Other users in NSMapp, NSMext, etc, are requested to contact CDAC for information on storage, charging policy, and partitions/queues.
+
+Scheduler
+
+PARAM Shakti has Slurm-20.11.8 (open source) as a workload manager for HPC facility.
+
+Following partitions/queues have been defined for different requirements.
+
+
+standard: CPU and High memory jobs (*Chargeable)
+
+gpu: CPU and GPU jobs (*Chargeable)
+
+hm: CPU and High memory intensive jobs (*Chargeable)
+
+standard-low: Default Non-chargeable Queue for CPU and High memory jobs (* Less priority )
+
+gpu-low: Non-chargeable CPU and GPU jobs (* Less priority )
+
+
+The "standard" and "standard-low" partitions contain CPU and high memory  nodes. The "gpu" and "gpu-low"  partition contains only gpu nodes. The "standard-low" and "gpu-low" partitions are associated only with IITKGP internal users and should not be used by external users.If the user wants to submit a job only on gpu nodes, he/she can use gpu or gpu-low  partition. If the user wants to submit a job only on high memory, he/she can use hm partition. Resource limits like priority etc., will be determined as per the user requirements by Slurm (for more information, refer to https://slurm.schedmd.com/documentation.html).
+
+Job submission procedure to *Chargeable partition:
+
+By default, only the user account of the Faculty/Project Investigator/Guide has the permission to use the chargeable queues/partitions (standard, gpu, and hm). To allow Project group member to use these partitions, Faculty/PI/Guide need to login to his account and type the command "acct-manage" and follow the self-explanatory menu options.Once Faculty/Project Investigator/Guide confirms that chargeable queues/partitions (standard, gpu, and hm)has been enabled for a project group member then the user should include a line "#SBATCH -q FAC_ACCOUNT" in the Slurm script where replace FAC_ACCOUNT with the faculty username on PS.
+
+Example: If "testfac1" is the test faculty account and "testuser1" is the test group member. Then the user should use following lines in batch script to use high priority chargeable partition:"standard"
+#SBATCH -q testfac1
+#SBATCH -p standard
+
+Following Charges Apply to *Chargeable partition:
+
+
+VIRTUAL CURRENCY will be allocated to each Faculty Adviser group to submit the jobs in the higher priority
+standard, gpu, hm
+queues. It will amount to  Rs.  xxxx . This is equivalent to yyyy core minutes. Each user can check the balance core minutes using
+sbalance
+command.
+
+The charges for the computing time usage would be as follows:
+
+
+CPU : 2 paisa/minute/core
+
+GPU: 20 paisa/minute/GPU
+
+
+
+*The charging policy is subject to change.
+
+
+
+Storage policy
+
+**Users must submit jobs from /scratch/$USER directory.**
+
+
+
+
+
+
+FileSystem
+
+
+
+Quota
+
+
+
+Retention Period*
+
+
+
+
+
+/home
+
+
+
+Soft Limit=40G
+
+Hard Limit=50G
+
+* except for UG students
+
+
+
+Unlimited
+
+
+
+
+
+/scratch
+
+
+
+Soft Limit=2.0T
+
+
+
+60 days
+
+
+
+
+
+*Files older than retention period will be deleted
+
+**User's can check their /home and /scratch quota using "myquota" command
+
+
+
+
+Users need to have the data and application related to their project/research work on PARAM Shakti.
+
+To store the data special directories have been made available to the users with name “scratch and home” the path to this directory is “/scratch” and “/home”. Whereas these directories are common to all the users, a user will get his own directory with their username in /scratch/ as well as /home/ directories where they can store their data.
+
+/home/<username>/: ! This directory is generally used by the user to install applications.
+
+
+
+/scratch/<username>/: ! This directory is user to store the user data related to the project/research.
+
+However, there is limit to the storage provided to the users, the limits have been defined according to quota over these directories, all users will be allotted same quota by default. When a user wishes to transfer data from their local system (laptop/desktop) to HPC system, they can use various methods and tools.
+
+A user using ‘Windows’ operating system will get methods and tools that are native to Microsoft windows and tools that could be installed on your Microsoft windows machine. Linux operating system users do not require any tool. They can just use “scp” command on their terminal, as mentioned in File Transfers section.
+
+Users are advised to keep a copy of their data with themselves, once the project/research work is completed by transferring the data  from PARAM Shakti to their local system (laptop/desktop). The command shown in File Transfers section can be used for effecting file transfers.
+
+
+
+
+
+
+
+
+
+
+
+
+
+End row
+
+
+==============================================================
+
+End Container fluid
+
+==============================================================
+
+==============================================================
+
+footer
+
+==============================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==============================================================
+
+End footer
+
+==============================================================
+
+
+==============================================================
+
+End Page wrapper
+
+==============================================================
+
+
+==============================================================
+
+End Wrapper
+
+==============================================================
+
+End Wrapper
+
+==============================================================
+
+All Jquery
+
+==============================================================
+
+
+
+
+apps
+
+apps
+
+
+
+
+
+Custom JavaScript
+
+
+This page JavaScript

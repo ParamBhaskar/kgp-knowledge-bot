@@ -1,0 +1,1283 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+Professor
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-283564
+
+
+santanu@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+VLSI and Embedded Systems
+
+Network-on-Chip Design and Test
+
+Low Power Digital Design and Testing
+
+Thermal Aware Testing
+
+Logic Encryption
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Research interest of my group spans over Network-on-Chip Design and Test, Power- and Thermal-Aware Testing of Digital Circuits and Systems, Logic Encryption and Design for Security. Network-on-Chip (NoC) is an embedded System-on-Chip (SoC) design paradigm. In this, functional modules within a chip communicate between themselves using an on-chip router network. Routers with very simple architecture are interconnected either in some regular (such as, mesh, tree topologies), or in a customized fashion. Electrical signal exchanges are replaced by message passing through the network, resolving the issue of bandwidth limitation of bus. This leads to the problems of router architecture design, topology design, power minimization, mapping an application onto such a topology, reconfiguration, ensuring timeliness of tasks etc. Our research works address all these issues. Power and thermal aware test techniques are important for digital systems due to the limited battery life, high power consumption and heat generation during test. Compared to the normal mode of operation, in test mode, power consumption can go up by three times, increasing heat dissipation and creation of thermal hot-spots. Test algorithms and techniques have been developed to address these issues. Both circuit- and system-level solutions have been proposed. Design for Security (DfS) attempts to protect the IP of a design manufactured at third-party foundry. Protection is sought to prevent IP piracy, overproduction, etc. Logic encryption incorporates some key gates into the design. The keys are not available to the manufacturer. Once it comes back to the designer, the keys are provided in tamper-proof memory, thus protecting the IP. Extensive research is being carried out in our group to develop efficient techniques for logic encryption. Finally, we are also working on developing machine learning algorithms to solve EDA problems in VLSI design and test. A number of works in this direction has been initiated ranging from NoC application mapping to low power test.
+
+
+
+All Publications
+
+
+Additive Cellular Automata Theory and Applications (Volume I)
+by
+Chaudhuri P. P., Chowdhury D.  R., Nandi S. , Chattopadhyay S.    1-340 (1997)
+
+Compiler Design
+by
+Chattopadhyay S.    1-225 (2006)
+
+System Software
+by
+Chattopadhyay S.    1-195 (2007)
+
+Compiler Design - Chinese Edition
+by
+Chattopadhyay S.    1-196 (2009)
+
+Embedded System Design
+by
+Chattopadhyay S.    1-226 (2013)
+
+Network-on-Chip: The Next Generation System-on-Chip Integration
+by
+Kundu S., Chattopadhyay S.    1-388 (2014)
+
+Thermal-Aware Testing of Digital VLSI Circuits and Systems
+by
+Chattopadhyay S.    1-138 (2018)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Synopsys CAD Laboratory Project Phase II
+Synopsys Inc.
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Kaushik Khatua
+
+Area of Research:
+Machine learning techniques for VLSI design
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Thermal-Aware Detour Routing in 3D NoCs
+by
+Mukherjee P., Chatterjee N. , Chattopadhyay S. Journal of Parallel and Distributed Computing  - (Accepted/In-Press)
+
+A Cellular Automata Guided Finite-State-Machine Watermarking Strategy for IP Protection of Sequential Circuits
+by
+Karmakar R., Jana S. , Chattopadhyay S. IEEE Transactions on Emerging Topics in Computing  - (Accepted/In-Press)
+
+A Cellular Automata Guided Two Level Obfuscation of Finite-State-Machine for IP Protection
+by
+Karmakar R., Jana S.  S., Chattopadhyay S. Integration, the VLSI Journal  - (Accepted/In-Press)
+
+Efficient Key-gate Placement and Dynamic Scan Obfuscation Towards Robust Logic Encryption
+by
+Karmakar R., Kumar H. , Chattopadhyay S. IEEE Transactions on Emerging Topics in Computing  - (Accepted/In-Press)
+
+Task Mapping and Flow Priority Assignment of Real-Time Industrial Applications for Network-On-Chip based Design
+by
+Khare A., Patil C. , Chattopadhyay S. Microprocessors and Microsystems  - (Accepted/In-Press)
+
+Embedding Delay-based Physical Unclonable Function in Networks-on-Chip
+by
+Prasad N., Sehwag V. , Chattopadhyay S. , Chakrabarti I. IET Circuits, Devices and Systems 15 27-41 (2021)
+
+A Scan Obfuscation Guided Design-for-Security Approach For Sequential Circuits
+by
+Karmakar R., Chattopadhyay S. , Kapur R. IEEE Transactions on Circuits and Systems II 67 546-550 (2020)
+
+Thermal-Aware Task Allocation and Scheduling fpr Periodic Real-Time Applications in Mesh based Heterogeneous NoCs
+by
+Mukherjee P., Jain K. , Chattopadhyay S. Real-Time Systems  1-36 (2019)
+
+Thermal-aware test scheduling strategy for network-on-chip based systems
+by
+Manna K., Sagar C. , Chattopadhyay S. , Sengupta I. ACM Journal on Emerging Technologies in Computing (JETC) 15 6.1-6.27 (2019)
+
+Area Constrained Performance Optimized ASNoC Synthesis with Therma-aware White Space Allocation and Redistribution
+by
+Mukherjee P., D S. , Chattopadhyay S. Integration, the VLSI Journal 60 167-189 (2018)
+
+Task Mapping and Scheduling for Network-on-Chip based Multi-core Platform with Transient Faults
+by
+Chatterjee N., Paul S. , Chattopadhyay S. Journal of Systems Architecture 83 34-56 (2018)
+
+Thermal-Aware Application Mapping Strategy for Network-on-Chip Based System Design
+by
+Manna K., Mukherjee P. , Chattopadhyay S. , Sengupta I. IEEE Transactions on Computers 67 528-542 (2018)
+
+An Energy Efficient Network-on-Chip based Reconfigurable Viterbi Decoder Architecture
+by
+Prasad N., Chattopadhyay S. , Chakrabarti I. IEEE Transactions on Circuits and Systems I 65 3543-3554 (2018)
+
+Design and evaluation of ZMesh topology for on-chip interconnection networks
+by
+Prasad N., Mukherjee P. , Chattopadhyay S. , Chakrabarti I. Journal of Parallel and Distributed Computing 113 17-36 (2018)
+
+Reliability-aware application mapping onto mesh based Network-on-Chip
+by
+Chatterjee N., Mukherjee P. , Chattopadhyay S. Integration, the VLSI Journal 62 92-113 (2018)
+
+Fault-tolerant dynamic task mapping and scheduling for network-on-chip-based multicore platform
+by
+Chatterjee N., Paul S. , Chattopadhyay S. ACM Transactions on Embedded Computing Systems 16 108- (2017)
+
+Multi-Application Mapping onto a Switch-Based Reconfigurable Network-on-Chip Architecture
+by
+Soumya J., Babu K.  N., Chattopadhyay S. Journal of Circuits, Systems and Computers 26 1750-1765 (2017)
+
+Low Power Low Latency Floorplan-aware Path Synthesis in Application-Specific Network-on-Chip Design
+by
+Mukherjee P., Chattopadhyay S. Integration, the VLSI Journal 58 167-188 (2017)
+
+Deadline and energy aware dynamic task mapping and scheduling for Network-on-Chip based multi-core platform
+by
+Chatterjee N., Paul S. , Mukherjee P. , Chattopadhyay S. Journal of Systems Architecture 74 61-77 (2017)
+
+Temperature and data size trade-off in dictionary based test data compression
+by
+Karmakar R., Chattopadhyay S. Integration, the VLSI Journal 57 20-33 (2017)
+
+Small Test Set Generation with High Diagnosability
+by
+Bhar A., Chattopadhyay S. , Sengupta I. , Kapur R. Journal of Circuits, Systems and Computers 25 - (2016)
+
+In-field test for permanent faults in FIFO buffers of NoC routers B Ghoshal, K Manna, S Chattopadhyay
+by
+Ghosal B., Manna K. , Chattopadhyay S. , Sengupta I. IEEE Transactions on Very Large Scale Integration 24 393-397 (2016)
+
+Integrated Mapping and Synthesis Techniques for Network-on-Chip Topologies with Express Channels
+by
+D'souza S., Soumya J. , Chattopadhyay S. ACM Transactions on Architecture and Code Optimization 12 40- (2016)
+
+Integrated Through-Silicon Via Placement and Application Mapping for 3D Mesh-Based NoC Design
+by
+Manna K., Swamy S. , Chattopadhyay S. , Sengupta I. ACM Transactions on Embedded Computing Systems 16 24- (2016)
+
+A constructive heuristic for application mapping onto mesh based network-on-chip
+by
+Sahu P. K., Manna K. , Shah T. , Chattopadhyay S. Journal of Circuits, Systems and Computers 24 - (2015)
+
+Thermal-aware multifrequency network-on-chip testing using particle swarm optimisation
+by
+Manna K., Veeramreddy C.  R., Chattopadhyay S. , Sengupta I. International Journal of High Performance Systems Architecture 5 141-152 (2015)
+
+Reconfigurable data parallel constant geometry fast Fourier transform architectures on Network-on-Chip
+by
+Prasad N., Chattopadhyay S. , Chakrabarti I. Microprocessors and Microsystems 39 741-751 (2015)
+
+Integrated core selection and mapping for mesh based Network-on-Chip design with irregular core sizes
+by
+Soumya J., Kumar K.  N., Chattopadhyay S. Journal of Systems Architecture 61 410-422 (2015)
+
+Scan chain masking for diagnosis of multiple chain failures in a space compaction environment
+by
+Kundu S., Chattopadhyay S. , Sengupta I. , Kapur R. IEEE Transactions on Very Large Scale Integration (VLSI) Systems 23 - (2015)
+
+Window-based peak power model and particle swarm optimization guided 3-dimensional bin packing for soc test scheduling
+by
+Karmakar R., Chattopadhyay S. Integration, the VLSI Journal 50 61-73 (2015)
+
+Area-performance trade-off in floorplan generation of Application-Specific Network-on-Chip with soft cores
+by
+Soumya J., Tiwary S. , Chattopadhyay S. Journal of Systems Architecture 61 1-11 (2015)
+
+Extending Kernighan-Lin partitioning heuristic for application mapping onto Network-on-Chip
+by
+Sahu P. K., Manna K. , Shah N. , Chattopadhyay S. Journal of Systems Architecture 60 562-578 (2014)
+
+Multi-application network-on-chip design using global mapping and local reconfiguration
+by
+Soumya J., Sharma A. , Chattopadhyay S. ACM Transactions on Reconfigurable Technology and Systems (TRETS) 7 7- (2014)
+
+Framework for multiple-fault diagnosis based on multiple fault simulation using particle swarm optimization
+by
+Kundu S., Jha A. , Chattopadhyay S. , Sengupta I. IEEE Transactions on Very Large Scale Integration (VLSI) Systems 22 696-700 (2014)
+
+Application mapping onto mesh-based network-on-chip using discrete particle swarm optimization
+by
+Sahu P. K., Shah T. , Manna K. , Chattopadhyay S. IEEE transactions on very large scale integration (VLSI) systems 22 300-312 (2014)
+
+A metric for test set characterization and customization toward fault diagnosis
+by
+Kundu S., Pal S. , Chattopadhyay S. , Sengupta I. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems  - (2013)
+
+Application-Specific Network-on-Chip synthesis with flexible router Placement
+by
+Soumya J., Chattopadhyay S. Journal of Systems Architecture 59 361-371 (2013)
+
+A survey on application mapping strategies for network-on-chip design
+by
+Sahu P. K., Chattopadhyay S. Journal of Systems Architecture 59 60-76 (2013)
+
+Customizing completely specified pattern set targeting dynamic and leakage power reduction during testing
+by
+Kumar S. K., Kundu S. , Chattopadhyay S. Integration, the VLSI Journal 45 211-221 (2012)
+
+Design and evaluation of mesh-of-tree based network-on-chip using virtual channel router
+by
+Kundu S., Soumya J. , Chattopadhyay S. Microprocessors and Microsystems 36 471-488 (2012)
+
+Variable ordering for shared binary decision diagrams targeting node count and path length optimisation using particle swarm technique
+by
+Mitra A., Chattopadhyay S. Chattopadhyay IET Computers & Digital Techniques 6 353-361 (2012)
+
+An efficient routing technique for mesh-of-tree-based NoC and its performance comparison
+by
+Manna K., Chattopadhyay S. , Sengupta I. International Journal of High Performance Systems Architecture 4 25-37 (2012)
+
+Multiplexer-based multi-level circuit synthesis with area-power trade-off
+by
+Pradhan S. N., Chattopadhyay S. Journal of Circuits, Systems, and Computers 21 1250-1265 (2012)
+
+Low power finite state machine synthesis using power-gating
+by
+Pradhan S. N., Kumar M.  T., Chattopadhyay S. Integration, the VLSI Journal 44 175-184 (2011)
+
+AND-OR-XOR Network Synthesis with Area-Power trade-off
+by
+Pradhan S. N., Kumar M.  T., Chattopadhyay S. Journal of Circuits, Systems, and Computers 20 1019-1035 (2011)
+
+Genetic algorithm-based FSM synthesis with area-power trade-offs
+by
+Chaudhury S., Sistla K.  T., Chattopadhyay S. INTEGRATION, the VLSI journal 42 376-384 (2009)
+
+Split variable-length input Huffman code with application to test data compression for embedded cores in SOCs
+by
+Giri C., Rao B.  M., Chattopadhyay S. International Journal of Electronics 96 935-942 (2009)
+
+State Assignment and Polarity Selection for Low Dynamic Power and Testable Finite State Machine Synthesis
+by
+Chaudhury S., Rao J.  S., Chattopadhyay S. Chattopadhyay Journal of Low Power Electronics 5 464-473 (2009)
+
+A genetic algorithm based approach for system-on-chip test scheduling using dual speed TAM with power constraint
+by
+Giri C., Kumar D. , Tipparthi R. , Chattopadhyay S. WSEAS Transactions on circuits and systems 7 416-427 (2008)
+
+Network-on-chip architecture design based on mesh-of-tree deterministic routing topology
+by
+Kundu S., Chattopadhyay S. International Journal of High Performance Systems Architecture 1 163-182 (2008)
+
+Area conscious state assignment with flip-flop and output polarity selection for finite state machine synthesis - a genetic algorithm approach
+by
+Chattopadhyay S. The Computer Journal 48 443-450 (2005)
+
+Finite state machine state assignment targeting low power consumption
+by
+Chattopadhyay S., Reddy P.  N. IEE Proceedings-Computers and Digital Techniques 151 61-70 (2004)
+
+Cellular automata-based recursive pseudoexhaustive test pattern generator
+by
+Dasgupta P., Chattopadhyay S. , Chaudhuri P.  P., Sengupta I. IEEE Transactions on Computers 50 177-185 (2001)
+
+Low power state assignment and flipflop selection for finite state machine synthesis - a genetic algorithmic approach
+by
+Chattopadhyay S. IEE Proceedings-Computers and Digital Techniques 148 147-151 (2001)
+
+Theory and application of non-group cellular automata for message authentication
+by
+Dasgupta P., Chattopadhyay S. , Sengupta I. Journal of Systems Architecture 47 383-404 (2001)
+
+Highly regular, modular, and cascadable design of cellular automata-based pattern classifier
+by
+Chattopadhyay S., Sengupta S. , Adhikari S. , Pal M. IEEE Transactions on Very Large Scale Integration (VLSI) Systems 8 724-735 (2000)
+
+Cellular-automata-array-based diagnosis of board level faults
+by
+Chattopadhyay S., Chowdhury D.  R., Bhattacharjee S. , Chaudhuri P.  P. IEEE transactions on computers 47 817-828 (1998)
+
+KGPMIN: An efficient multilevel multioutput AND-OR-XOR minimizer
+by
+Chattopadhyay S., Roy S. , Chaudhuri P.  P. IEEE transactions on computer-aided design of integrated circuits and systems  - (1997)
+
+CAA decoder for cellular automata based byte error correcting code
+by
+Sasidhar K., Chattopadhyay S. , Chaudhuri P.  P. IEEE transactions on computers 45 1003-1016 (1996)
+
+Synthesis of highly testable fixed-polarity AND-XOR canonical networks-A genetic algorithm-based approach
+by
+Chattopadhyay S., Roy S. , Chaudhuri P.  P. IEEE transactions on computers 45 487-490 (1996)
+
+KGPMAP: library-based technology-mapping technique for antifuse based FPGAs
+by
+Chattopadhyay S., Roy S. , Chaudhuri P.  P. IEE Proceedings-Computers and Digital Techniques 141 361-368 (1994)
+
+Conferences
+
+Energy-Efficient and Secure Network-on-Chip Architectures for DSP Applications
+by
+N. P., Chattopadhyay S. , Chakrabarti I. 32nd International Conference on VLSI Design and 18th International Conference on Embedded Systems (VLSID)  1-6 (2019)
+
+A New Logic Encryption Strategy Ensuring Key Interdependency
+by
+Karmakar R., Prasad N. , Chattopadhyay S. , Kapur R. , Sengupta I. VLSI Design  429-434 (2017)
+
+Runtime mitigation of illegal packet request attacks in Networks-on-Chip
+by
+Prasad N., Karmakar R. , Chattopadhyay S. , Chakrabarti I. ISCAS  1-4 (2017)
+
+A strategy for fault tolerant reconfigurable Network-on-Chip design
+by
+Chatterjee N., Mukherjee P. , Chattopadhyay S. VDAT  1-2 (2016)
+
+Thermal-Aware Design and Test Techniques for Two-and Three-Dimensional Networks-on-Chip
+by
+Manna K., Chattopadhyay S. , Sengupta I. ISVLSI  583-586 (2016)
+
+Thermal-Aware Preemptive Test Scheduling for Network-on-Chip Based 3D ICs
+by
+Manna K., Sagar C.  S., Chattopadhyay S. , Sengupta I. ISVLSI  529-534 (2016)
+
+Thermal-Safe Schedule Generation for System-on-Chip Testing
+by
+Karmakar R., Chattopadhyay S. VLSI Design  475-480 (2016)
+
+Optimization of the IEEE 1687 access network for hybrid access schedules
+by
+Nuthakki S. S., Karmakar R. , Chattopadhyay S. , Chakrabarty K. VTS  1-6 (2016)
+
+Test Infrastructure Development and Test Scheduling of 3D-Stacked ICs under Resource and Power Constraints
+by
+Karmakar R., Agarwal A. , Chattopadhyay S. ATS  73-78 (2015)
+
+Testing of 3D-stacked ICs with hard- and soft-dies - a Particle Swarm Optimization based approach
+by
+Karmakar R., Agarwal A. , Chattopadhyay S. VTS  1-6 (2015)
+
+Test set customization for improved fault diagnosis without sacrificing coverage
+by
+Nuthakki S. S., Chattopadhyay S. , Chakraborty M. ISCAS  1574-1577 (2015)
+
+Thermal-Aware Test Data Compression Using Dictionary Based Coding
+by
+Karmakar R., Chattopadhyay S. VLSI Design  53-58 (2015)
+
+TSV Placement and Core Mapping for 3D Mesh Based Network-on-Chip Design Using Extended Kernighan-Lin Partitioning
+by
+Manna K., Teja V.  S., Chattopadhyay S. , Sengupta I. ISVLSI  392-397 (2015)
+
+Fault tolerant mesh based Network-on-Chip architecture
+by
+Chatterjee N., Chattopadhyay S. ISCAS  417-420 (2015)
+
+GA based diagnostic test pattern generation for transition faults
+by
+Bhar A., Chattopadhyay S. , Sengupta I. , Kapur R. VDAT  1-6 (2015)
+
+A constructive heuristic for application mapping onto an express channel based Network-on-Chip
+by
+De'souza S., Soumya J. , Chattopadhyay S. VDAT  1-6 (2015)
+
+A hardware based low temperature solution for VLSI testing using decompressor side masking
+by
+Dutta A., Kundu S. , Chattopadhyay S. , Das B.  K. ISCAS  637-640 (2015)
+
+Particle swarm optimization approach for low temperature BIST
+by
+Dutta A., Chattopadhyay S. VDAT  1-6 (2015)
+
+An Integrated Approach for Improving Compression and Diagnostic Properties of Test Sets
+by
+Nuthakki S. S., Chattopadhyay S. ATS  151-156 (2015)
+
+Power- and thermal-aware testing of VLSI circuits and systems
+by
+Chattopadhyay S. VDAT  1-1 (2015)
+
+Book
+
+Thermal-Aware Testing of Digital VLSI Circuits and Systems
+by
+Chattopadhyay S.   1-138 (2018)
+
+Network-on-Chip: The Next Generation System-on-Chip Integration
+by
+Kundu S., Chattopadhyay S.   1-388 (2014)
+
+Embedded System Design
+by
+Chattopadhyay S.   1-226 (2013)
+
+Compiler Design - Chinese Edition
+by
+Chattopadhyay S.   1-196 (2009)
+
+System Software
+by
+Chattopadhyay S.   1-195 (2007)
+
+Compiler Design
+by
+Chattopadhyay S.   1-225 (2006)
+
+Additive Cellular Automata Theory and Applications (Volume I)
+by
+Chaudhuri P. P., Chowdhury D.  R., Nandi S. , Chattopadhyay S.   1-340 (1997)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+EFFICIENT TESTING FOR SYSTEM ON-CHIP DESIGN-A NEW VLSI MANUFACTURING PARADIGM
+STRATEGIES FOR REDUCTING POWER CONSUMPTION DURING VLSI CIRCUIT TESTING
+POWER AWARE MESH OF TREE BASED NETWORK ON CHIP DESIGN AND TEST
+Thermal aware Task Scheduling for Single-Processor & Multi Processor Embedded Systems.
+Thermal aware testing of VLSI circuits and systems
+Strategies for thermal aware network on chip design
+Developing Design-for-Security Techniques in Integrated Circuits via Logic Encryption
+Machine Learning Approaches for Test and Diagnosis of Digital VLSI Circuits
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+DEVELOPMENT OF SECURE ENVIRONMENT FOR SENSITIVE INFORMATION TRANSACTION IN MOBILE AD-HOC NETWORKS (MANET)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Ajay Khare (2022)
+
+Area of Research:
+Embedded Systems
+
+Thesis Title:
+Application Mapping and Flow-Priority Assignment Techniques for Real-Time Network-on-Chip Design
+
+
+
+
+
+Kanchan Manna (2016)
+
+Area of Research:
+Network on chip design and testing
+
+Thesis Title:
+Thermal-aware Design and Test Techniques for Two- and Three-dimensional Networks-on-Chip
+
+
+
+
+
+N Prasad (2019)
+
+Area of Research:
+Reconfigurable architecture Design
+
+Thesis Title:
+Energy-Efficient and Secure Network-on-Chip Architectures for Digital Signal Processing Applications
+
+
+
+
+
+Navonil Chatterjee (2018)
+
+Area of Research:
+Network-on-Chip Design
+
+Thesis Title:
+Reliable and Fault Tolerant Network-on-Chip Design
+
+
+
+
+
+Priyajit Mukherjee (2018)
+
+Area of Research:
+Network-on-Chip Design
+
+Thesis Title:
+Strategies for Thermal-Aware Application Specific and Regular Network-on-Chip Design
+
+
+
+
+
+Rajit Karmakar (2021)
+
+Area of Research:
+VLSI testing
+
+Thesis Title:
+Hardware IP Protection Using Logic Encryption and Watermarking
+
+
+
+
+
+Subhadip Kundu (2014)
+
+Area of Research:
+Fault diagnosis in digital systems
+
+Thesis Title:
+Diagnosis Techniques for Identifying Faults in Digital VLSI Circuits
+
+
+
+MS
+Students
+
+
+
+Anupam Bhar (2015)
+
+Area of Research:
+Fault diagnosis
+
+Thesis Title:
+Diagnostic test generation for VLSI circuits
+
+
+
+
+
+Arpita Dutta (2015)
+
+Area of Research:
+Digital VLSI testing
+
+Thesis Title:
+Thermal-Aware Testing Techniques for VLSI Circuits
+
+
+
+
+
+Habibur Rahaman (2022)
+
+Area of Research:
+Fault diagnosis using machine learning techniques
+
+Thesis Title:
+Machine Learning Based Testing of Finite State Machines
+
+
+
+
+
+Rajit Karmakar (2015)
+
+Area of Research:
+Network-on-Chip Design & Test
+
+Thesis Title:
+Power- and Thermal-Aware Testing of System-on-Chip
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

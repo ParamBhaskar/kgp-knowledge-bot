@@ -1,0 +1,258 @@
+html
+
+
+
+
+
+
+
+
+
+
+Toggle navigation
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+Program
+
+
+People
+
+
+Faculty
+
+Student
+
+Staff
+
+Alumni
+
+
+
+Research
+
+
+Facilities
+
+
+Liquid Nitrogen Plant
+
+Cryogen Free Superconducting Magnet (FIST)
+
+Vacuum hot furnace
+
+Vacuum Technology Lab
+
+Workshop
+
+Other Facilities
+
+
+
+Publication
+
+Contact Us
+
+
+
+
+
+
+
+
+
+Faculty
+
+Faculties of Cryogenic Engineering Centre
+
+
+
+
+
+
+Home
+
+
+
+People
+
+
+Faculty
+
+
+
+
+
+
+
+
+
+
+
+Name
+
+Designation
+
+Phone Number
+
+E-mail
+
+
+
+
+
+
+Parthasarathi Ghosh
+
+Associate Professor
+
+-286725 (Office)
+-286726 (Residence)
+
+psghosh @ hijli.iitkgp.ernet.in
+
+
+
+
+
+Venimadhav Adyam
+
+Professor, Head of the Centre
+
+82340 (Office)
+(Residence)
+
+venimadhav @ cryo.iitkgp.ac.in
+
+
+
+
+
+Tapas Kumar Nandi
+
+Assistant Professor
+
+-286729 (Office)
+-286730 (Residence)
+
+tkn_cryo @ hijli.iitkgp.ernet.in
+nandi_tk@rediffmail.com
+
+
+
+
+Pavitra Sandilya
+
+Assistant Professor
+
+-286727 (Office)
+-286728 (Residence)
+-223601 (Private)
+
+pavit @ hijli.iitkgp.ernet.in
+profsandilya@gmail.com
+
+
+
+
+Indranil Ghosh
+
+Assistant Professor
+
+-286719 (Office)
+-286720 (Residence)
+
+indranil @ hijli.iitkgp.ernet.in
+
+
+
+
+
+Abhay Singh Gour
+
+Assistant Professor
+
+-283586 (Office)
+-260380 (Residence)
+-9008200553 (Private)
+
+abhay@cryo.iitkgp.ac.in
+abhay.s.gour@gmail.com
+
+
+
+
+Vaisakh Vadakkumbatt
+
+Assistant Professor
+
+-03222 283590 (Office)
+(Residence)
+
+vaisakh@cryo.iitkgp.ac.in
+
+
+
+
+
+
+
+
+
+
+
+© 2025
+Cryogenic Engineering Centre
+. All Rights Reserved.
+
+
+
+Home
+
+About Us
+
+Feedback
+
+Contact Us
+
+#gototop
+
+
+
+
+
+/#footer
+
+js
+
+HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries
+
+WARNING: Respond.js doesn't work if you view the page via file://
+
+[if lt IE 9]>
+		<script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+			<![endif]
+
+JavaScript File
+
+
+
+
+
+
+<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.prettyPhoto.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/wow.min.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.bootstrap.newsbox.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.shorten.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/main.js"></script>

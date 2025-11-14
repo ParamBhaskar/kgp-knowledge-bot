@@ -1,0 +1,575 @@
+html
+
+
+
+
+
+======= Header =======
+
+
+
+SRIC
+, IIT Kharagpur
+
+Uncomment below if you prefer to use an image logo
+
+<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>
+
+
+
+Home
+
+About
+
+
+Deans Message
+
+Administration
+
+Rules
+
+
+SRIC Rules
+
+Institute Overhead (Amendment) Rules
+
+
+
+Staff
+
+Project: Snapshot
+
+Committees
+
+
+
+News
+
+
+New Outcome
+
+Call for Proposal
+
+
+
+Projects
+
+
+Major Projects
+
+Research Projects
+
+Consultancy Projects
+
+All Projects
+
+
+
+Patent and IP
+
+
+IPR&IR
+
+Register a Patent
+
+
+
+<li><a class="nav-link scrollto" href="https://sric.iitkgp.ac.in/web4/tech">Patent and IP</a></li>
+
+Lab to Market
+
+
+Industry Tech Transfer Details
+
+Research Activities
+
+Available Technology & TRL
+
+
+
+li><a class="nav-link scrollto" href="#team">Downloads</a></li
+
+Career
+
+
+Project Positions
+
+Project Staff
+
+
+
+Contact us
+
+Others
+
+
+Gallery
+
+SRIC Forms
+
+
+
+li><a class="getstarted scrollto" href="#about">Contact</a></li
+
+
+
+
+
+End Header
+
+
+
+
+Office Support
+
+
+The supportive staff members
+
+Coming together is a beginning, keeping together is progress, working together is success. -
+Henry Ford
+
+
+
+
+
+
+Aakash Nagiri
+Junior Project Executive
+Responsibility:
+Opening of Research & Consultancy Projects; Project Extension, Budget Re-appropriation, Closing of projects etc.
+Email: aakash@sric.iitkgp.ac.in
+Phone: 03222-281288
+
+
+
+Anjan Bhaumik
+Jr. Project Assistant
+Responsibility:
+Looks after the activities of the Dean, R&D's office; Processing of FSRG proposal; Maintenance of SRIC web portals; Preparation of various project related reports;
+Email: anjan.bhaumik@eoffice.iitkgp.ac.in, secdeanrnd@adm.iitkgp.ac.in
+Phone: 03222-282192
+
+
+
+Arijit Choudhury
+Accounts Officer
+Responsibility:
+Supervision and monitoring of Project Accounts & Finance
+Email: arijit.choudhury@eoffice.iitkgp.ac.in
+Phone: 03222-282194
+
+
+
+Ashis Panda
+Junior Project Executive
+Responsibility:
+Uploading and opening of tender documents under CPPP and GeM portal
+Email: panda@eoffice.iitkgp.ac.in
+Phone: 03222-282199
+
+
+
+Ashish Dey
+Junior Project Executive
+Responsibility:
+Recruitment of the Project Staff and Establishment Matter of the Project Staff
+Email: ashish@sric.iitkgp.ac.in
+Phone: 03222-282193
+
+
+
+Ashok Kayal
+Junior Executive
+Responsibility:
+Travelling Bills
+Email: ashokkayal@adm.iitkgp.ac.in
+Phone: 69831
+
+
+
+Basudeb Mandal
+Project Officer
+Responsibility:
+Project Fund Management
+Email: basudeb.mandal@eoffice.iitkgp.ac.in
+Phone: 69463
+
+
+
+Debabrata Nag
+Multi-Tasking Project Staff
+Responsibility:
+Support towards meetings & project files
+Email:
+Phone: -
+
+
+
+Dilip Kumar Ghosh
+Junior Project Executive
+Responsibility:
+Clearing of goods and processing of payments to the supplier against Purchase Orders; RTI Reply;
+Email: dilip@eoffice.iitkgp.ac.in
+Phone: 03222-282197
+
+
+
+Gaurav Shrivastava
+Junior Executive
+Responsibility:
+Grant Receipts; Invoice Generation; Institute Overhead Deduction;
+Email: gauravshrivastava@adm.iitkgp.ac.in
+Phone: 69461
+
+
+
+Gautam Kumar Jha
+Junior Accounts Executive
+Responsibility:
+Account Finance, Contingency Bills (other than purchase order)
+Email: gautam@sric.iitkgp.ac.in
+Phone: 03222-282196
+
+
+
+Jayanta Sasmal
+Jr. Project Assistant
+Responsibility:
+Pre-Audit of Bills; Processing of medical bills, Internal lab. testing bills & Technology Guest House bills;
+Email: jayanta.sasmal@eoffice.iitkgp.ac.in
+Phone: 69831
+
+
+
+Jayeeta Chakraborty Dey
+Project Assistant
+Responsibility:
+Processing of all types Fellowship, One year staff payments & Processing of Consultancy fees payment, Honorarium payment
+Email: jayeeta.dey@eoffice.iitkgp.ac.in
+Phone: 03222-282205
+
+
+
+Jyoti Prasad Gharami
+Senior Executive
+Responsibility:
+Recruitment of the Project Staff and Establishment Matter of the Project Staff
+Email: jpgharami@eoffice.iitkgp.ac.in
+Phone: 69472
+
+
+
+Krishna Kanta Hembram
+Junior Assistant
+Responsibility:
+Drawing of Contingency Bills; Payments through PFMS;
+Email: krishna@adm.iitkgp.ac.in
+Phone: 69464
+
+
+
+Kumar Bardhan
+Sr. Multi Tasking Staff Grade -1
+Responsibility:
+Receipts & Dispatch; Technical Support for equipments, Xerox & Scanning
+Email: kumarb@eoffice.iitkgp.ac.in
+Phone: -
+
+
+
+Mani Sankar Chhatri
+Project Assistant
+Responsibility:
+Assist Mr. Deepayan Maity in Generation of Invoice/ demand/ Claim.
+Email: mschhatri@smst.iitkgp.ac.in
+Phone: 69461
+
+
+
+Mrinal Kanti Sarkar
+Sr. Multi Tasking Staff
+Responsibility:
+Support towards project files & meetings
+Email: mrinalkantisarkar70@gmail.com
+Phone: -
+
+
+
+Nandagopal Pal
+Ex-Institute Employee
+Responsibility:
+Endorsement & other certificates
+Email: nandagopalpal233@gmail.com; nandagopalpal@yahoo.co.in
+Phone: 03222-282149
+
+
+
+Nirmal Chowdhury
+Sr. Project Assistant
+Responsibility:
+Processing of Bank Advice for payment
+Email: nirmalsric@gmail.com
+Phone: 69462
+
+
+
+Pappu Das
+Junior Assistant
+Responsibility:
+Support towards preparation of SE & UC; VSRC no demand; Drawing of Bills etc.
+Email: pappudas2000@adm.iitkgp.ac.in
+Phone: 69463
+
+
+
+Paramita Dey
+Senior Assistant
+Responsibility:
+Responsible for the recruitment and management of outsourced manpower & 
+perform duties and assignments as directed by the Dean (R&D) from time to time.
+Email: paramitadey1989@adm.iitkgp.ac.in
+Phone: 03222-282199
+
+
+
+Parikshit Bhattacharya
+Jr. Project Assistant
+Responsibility:
+Processing of bills through Public Financial Management System (PFMS); Purchase order Bills;
+Email: parikshit@eoffice.iitkgp.ac.in
+Phone: 03222-282196
+
+
+
+Prantik Ghosh
+Project Assistant
+Responsibility:
+Preparation of UC & SoE for Projects; Processing of refund for un-utilized grant/interest etc as per request of PI/Sponsor
+Email: uc@sric.iitkgp.ac.in; prantik.ghosh@eoffice.iitkgp.ac.in
+Phone: 03222-282196
+
+
+
+Rajan Prasad Passi
+Project Assistant
+Responsibility:
+Purchase Audit; Foreign payments (Honorarium); Medical bills; Publication Charges etc.
+Email: rajan.prasad@eoffice.iitkgp.ac.in
+Phone: 03222-282199
+
+
+
+Rajib Das
+Sr. Project Attendant
+Responsibility:
+Service contract bills; Medical bill audit; Support towards SRIC meetings;
+Email: rajibsric@gmail.com
+Phone: 03222-282193
+
+
+
+Samiran Bhattacharya
+Project Multi- Tasking Staff
+Responsibility:
+Receipts & Dispatch
+Email: samiranster@gmail.com
+Phone: -
+
+
+
+Sanjoy Pati
+Project Multi- Tasking Staff
+Responsibility:
+Support towards payment of salary, fellowship & bill processing
+Email: patisric@gmail.com
+Phone: -
+
+
+
+Suman Sarkar
+Junior Executive
+Responsibility:
+Account Finance, Contingency Bills (other than purchase order)
+Email: suman.sarkar@adm.iitkgp.ac.in
+Phone: 03222-282194
+
+
+
+Sumit Chatterjee
+Legal Associate
+Responsibility:
+Agreement/MOU/Legal Documents, IP Filing, Billing & Maintenance; Lab to Market Cell
+Email: sumitlegalipr@sric.iitkgp.ac.in
+Phone: 9874981522
+
+
+
+Tapan Mahata
+Jr. Project Assistant
+Responsibility:
+Issue of Purchase Orders (both indigenous and foreign purchase), Insurance matter and payment to the foreign supplier against respective Purchase Order
+Email: tmahata@sric.iitkgp.ac.in
+Phone: 03222-282197
+
+
+
+Tarasankar Chakraborty
+Jr. Project Assistant
+Responsibility:
+Despatch Entry; Assist in processing of travelling bills etc.
+Email: tarachak2015@gmail.com
+Phone: 03222-282205
+
+
+
+Uttam Maity
+Project Multi- Tasking Staff
+Responsibility:
+Support towards project files & bill processing
+Email: umaity34@yahoo.com
+Phone: -
+
+
+
+
+======= Footer =======
+
+
+
+
+
+
+
+SRIC
+
+Indian Institute of Technology
+
+Kharagpur, WB
+721302, INDIA
+
+Phone:
++91 03222 282192
+
+Email:
+sricoffice@sric.iitkgp.ac.in
+
+
+
+
+
+
+a href="#" class="google-plus"><i class="bx bxl-skype"></i></a
+
+
+
+
+
+
+Useful Links
+
+
+
+Home
+
+
+Administration
+
+
+Staff
+
+
+Career
+
+
+Contact Us
+
+
+
+
+Our Services
+
+
+
+Research Projects
+
+
+Consultancy Projects
+
+
+Patent & IP
+
+
+Lab to Market
+
+
+Career
+
+
+
+
+Our Newsletter
+
+Coming Soon!!
+
+
+
+
+
+
+
+
+
+© Copyright
+SRIC, IIT Kharagpur
+. All Rights Reserved
+
+
+All the links in the footer should remain intact.
+
+You can delete the links only if you purchased the pro version.
+
+Licensing information: https://bootstrapmade.com/license/
+
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/multi-responsive-bootstrap-template/
+Designed by
+BootstrapMade
+
+
+
+End Footer
+
+
+
+
+
+
+Vendor JS Files
+
+
+
+
+
+
+
+
+<script type="text/javascript" src='https://sric.iitkgp.ac.in/web4/public/assets/vendor/pretty-photo/js/jquery.prettyPhoto.js' async></script>
+
+Template Main JS File
+
+
+
+
+
+
+
+Include DataTables Buttons library
+
+DataTables CSS
+
+
+
+jQuery and DataTables JS
+
+
+
+DataTables Buttons

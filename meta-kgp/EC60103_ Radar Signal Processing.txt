@@ -1,0 +1,33 @@
+EC60103Course name
+Radar Signal ProcessingOffered by
+Electronics & Electrical Communication EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Pre-requisites: EC21004Analysis of discrete time signal, sampling theorem,
+estimation of frequency content in a signal, discrete Fourier transforms,
+random discrete signal analysis. Review of probability, auto and cross
+correlation, power spectral density, cross spectra. Spectral analysis of random
+signals, sampling autocorrelation function, window function, spectral
+estimates, parametric and non parametric estimates, detection of signals in
+noise, optimum detection algorithms, minimum probability of error, NeymanPearson criteria for radar application to air traffic control, radar sub
+optimum processor, detection of variable amplitude signals, matched filters,
+detection of random signal and estimation of signals in noise, Linear mean
+square estimation, Bayes estimator, maximum likelihood estimation of parameters
+of linear systems.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

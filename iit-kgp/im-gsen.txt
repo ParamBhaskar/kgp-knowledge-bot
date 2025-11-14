@@ -1,0 +1,862 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Industrial and Systems Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Sharma
+
+
+
+
+
+Akhilesh Kumar
+
+
+
+
+
+Anand Jacob Abraham
+
+
+
+
+
+Balagopal G Menon
+
+
+
+
+
+Biswajit Mahanty
+
+
+
+
+
+Goutam Sen
+
+
+
+
+
+Jhareswar Maiti
+
+
+
+
+
+Jitendra Kumar Jha
+
+
+
+
+
+Mamata Jenamani
+
+
+
+
+
+Manoj Kumar Tiwari
+
+
+
+
+
+Sarada Prasad Sarmah
+
+
+
+
+
+Sayak Roychowdhury
+
+
+
+
+
+Sri Krishna Kumar
+
+
+
+
+
+Subhajit Sidhanta
+
+
+
+
+
+V N Achutha Naikan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Goutam Sen
+
+
+
+Assistant Professor Grade-I
+
+Industrial and Systems Engineering
+
+
++91-3222-283738
+
+
+gsen@iem.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Assistant Warden (Welfare), Homi Bhaba Hall
+
+Program Officer, NSS
+
+
+
+Research Areas
+
+
+
+Operations Research (OR)
+
+Public Transportation System
+
+Humanitarian Logistics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Combinatorial optimization problems are frequently encountered in a variety of applications including telecommunications, computer networks, transportation, supply chain and logistics. They are often hard to solve due to the presence of integer variables. Commercial software like CPLEX cannot solve these problems for realistic and large instances unless problem-specific algorithms are developed and integrated to their default functions. 
+
+I consider the design of a content delivery network (CDN) that maintains multiple data hubs for efficient service and reduced delivery cost. Many decision problems (for example, location of hubs, allocation of data to these hubs, user assignment, query routing and network design) appear in this framework and they are inter-dependant. The model and formulation to find the solutions to each of these problems in an integrated manner is a computationally challenging task. Therefore, the focus is on algorithm development for this kind of large scale optimization problem.
+
+
+All Publications
+
+
+Mathematical models and empirical analysis of a simulated annealing approach for two variants of the static data segment allocation problem
+by
+Sen G., Krishnammoorthy M. , Narayanan V. , Rangaraj N.  Networks 68 4-22 (2016)
+
+Exact approaches for static data segment allocation problem in an information network
+by
+G Sen, M Krishnamoorthy, N Rangaraj, V Narayanan  Computers & Operations Research 62 282-295 (2015)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Ayush Sharma
+
+Area of Research:
+Decision Technologies
+
+
+
+
+
+Rima Dolai
+
+Area of Research:
+Supply Chain Optimization
+
+
+
+MS
+Students
+
+
+
+Santanu Banerjee
+
+Area of Research:
+Operations Research
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+Area of Research:
+Decision Support Systems
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+SRG (early career research) award, SERB
+
+Matrics award by SERB
+
+CISCO University Grant
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Constraint satisfaction approach in dynamic aircraft schedule recovery problem with user preferences
+by
+Haider I., Sen G. Computers & Industrial Engineering  - (2025)
+
+An integrated modeling approach for multi-class individual crew scheduling in demand channels
+by
+Kushwaha D. K., Sen G. Computers & Industrial Engineering  111168- (2025)
+
+Decomposition based approach for multi-trip helicopter routing and scheduling problem in last-mile relief distribution and rescue operations
+by
+Kushwaha D. K., Sen G. Operational Research  32- (2025)
+
+Air cargo transportation, loading, and phase-based maintenance service scheduling in demand channel routes
+by
+Kushwaha D. K., Sen G. , Akash A. , Thomas S. Computers & Industrial Engineering  110341- (2024)
+
+Assessing vehicle interdiction strategies on a complex transportation network: A simulation-based study
+by
+Samanta S., Sen G. , Uniyal J. , Ghosh S.  K. Socio-Economic Planning Sciences  102035- (2024)
+
+Subnetwork prediction approach for aircraft schedule recovery
+by
+Haider I., Sen G. , Arsalan  . , Das A.  K. Engineering Applications of Artificial Intelligence  108472- (2024)
+
+A VNS-based metaheuristic approach for escape interdiction on transportation networks
+by
+Samanta S., Mohandass T., Sen G., Ghosh S.K. Computers and Industrial Engineering 169 - (2022)
+
+A VNS-based metaheuristic approach for escape interdiction on transportation networks
+by
+Samanta S., Mohandass T. , Sen G. , Ghosh S.  K. Computers & Industrial Engineering  108253- (2022)
+
+A Literature Review on Police Patrolling Problems
+by
+Samanta S., Sen G. , Ghosh S.  K. Annals of Operations Research  1-44 (2021)
+
+A new variant of the p-hub location problem with a ring backbone network for content placement in VoD services
+by
+Atta S., Sen G. Computers and Industrial Engineering 159 - (2021)
+
+Multiple allocation p-hub location problem for content placement in VoD services: a differential evolution based approach
+by
+Atta S., Sen G. Applied Intelligence 50 1573-1589 (2020)
+
+Discrete particle swarm optimization algorithms for two variants of the static data segment location problem
+by
+Sen G., Krishnamoorthy M. Applied Intelligence 48 771-790 (2018)
+
+Station dispatching problem for a large terminal: A constraint programming approach
+by
+Kumar R., Sen G., Kar S., Tiwari M.K. Interfaces 48 510-528 (2018)
+
+Mathematical models and empirical analysis of a simulated annealing approach for two variants of the static data segment allocation problem
+by
+Sen G., Krishnammoorthy M. , Narayanan V. , Rangaraj N. Networks 68 4-22 (2016)
+
+Facility location models to locate data in information networks: a literature review
+by
+Sen G., Krishnamoorthy M. , Rangaraj N. , Narayanan V. Annals of Operations Research 246 313-348 (2016)
+
+Exact approaches for static data segment allocation problem in an information network
+by
+G Sen, M Krishnamoorthy, N Rangaraj, V Narayanan Computers & Operations Research 62 282-295 (2015)
+
+Conferences
+
+Modeling and Optimizing Aircraft-Cargo Compatibility and Risk Exposure Challenges in 1-M/M-1 Transportation Network
+by
+Kushwaha D. K., Sen G. 2024 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)  1336-1341 (2024)
+
+Combinatorial Search Space Reduction Approach In Aircraft Schedule Recovery Problem
+by
+Punjabi K., Haider I., Sen G. 2023 IEEE International Conference on Industrial Engineering and Engineering Management, IEEM 2023  697-701 (2023)
+
+Single Depot Heterogeneous Capacitated Vehicle Routing Problem with Simultaneous Delivery and PickUp for Disaster Management Systems
+by
+Banerjee S., Atta S., Sen G. 2023 IEEE International Conference on Industrial Engineering and Engineering Management, IEEM 2023  1758-1762 (2023)
+
+Multi-Trip Pickup and Delivery Problem in One to Many and Many to One(1-M/M-1) Transportation Network
+by
+Kushwaha D.K., Sen G. 2023 IEEE International Conference on Industrial Engineering and Engineering Management, IEEM 2023  1588-1592 (2023)
+
+Prediction Model for Infectious Disease Outbreak Tree in Social Contact Networks
+by
+Mukhopadhyay S., Maji R.N., Sen G. 2023 IEEE International Conference on Industrial Engineering and Engineering Management, IEEM 2023  1743-1747 (2023)
+
+Post - Disaster Routing and Scheduling of Helicopters Deployed in HADR Mission
+by
+Kushwaha D. K., Aakash A. , Sen G. XXV Annual International Conference of the Society of Operations Management  - (2022)
+
+Efficient Heuristic for Aircraft Schedule Recovery Problem
+by
+Haider I., Choudhary S.  K., Sen G. POMS India International Conference 2022  199-207 (2022)
+
+Vehicle Interdiction Strategy in Complex Road Networks-A Simulation Based Approach
+by
+Samanta S., Sen G. , Ghosh S.  K. 2021 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)  1299-1302 (2021)
+
+User Aggregation Models for a Video-on-Demand (VoD) System
+by
+Mondal S., Sen G. IEEE International Conference on Industrial Engineering and Engineering Management 2020-December 944-948 (2020)
+
+An optimal scheduling policy for satellite constellation deployment
+by
+Sindhu S., Sen G. IEEE International Conference on Industrial Engineering and Engineering Management 2017-December 100-104 (2018)
+
+A Benders Decomposition Approach for Static Data Segment Location to Servers Connected by a Tree Backbone
+by
+Sen G.,  M. Operations Research Proceedings  109-116 (2017)
+
+Others
+
+Correction to: A literature review on police patrolling problems (Annals of Operations Research, (2021), 10.1007/s10479-021-04167-0)
+by
+Samanta S., Sen G., Ghosh S.K. Annals of Operations Research  - (2021)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of Large Scale Optimization Techniques to Study the Survivable Network Design for Digital Content Supply Chain
+A Decision Support Tool for Covid-19 Outbreak Control on Suburban Train Services Network
+A Network Optimization based Prediction Model for Covid 19 Outbreak Tree
+Development of Approaches for Air Transport Loading and Scheduling
+Vehicle Interdiction Strategy in Complex Road Networks
+Development of SDSS Tools for Addressing Emergency/Disaster Management
+Development of SDSS Tools for Addressing Emergency/Disaster Management
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Deepak Kumar Kushwaha (2025)
+
+Area of Research:
+Operations Research
+
+Thesis Title:
+Model and algorithms for aerial logistics in demand channel transportation
+
+
+
+
+
+Imran Haider (2024)
+
+Area of Research:
+Applied combinatorial optimization
+
+Thesis Title:
+Optimization and AI based approaches for aircraft schedule recovery under static and dynamic disruptions
+
+
+
+
+
+Sukanya Samanta (2022)
+
+Area of Research:
+Operations Research
+
+Thesis Title:
+Models and Algorithms for Escape Interdiction Problems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

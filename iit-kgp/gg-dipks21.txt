@@ -1,0 +1,878 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Geology and Geophysics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Mukherjee
+
+
+
+
+
+Anil Kumar Gupta
+
+
+
+
+
+Anindya Sarkar
+
+
+
+
+
+Arindam Basu
+
+
+
+
+
+Arun Singh
+
+
+
+
+
+Chandra Prakash Dubey
+
+
+
+
+
+Chandrani Singh
+
+
+
+
+
+Dewashish Upadhyay
+
+
+
+
+
+Dip Kumar Singha
+
+
+
+
+
+Kamal Lochan Pruseth
+
+
+
+
+
+Manish Atmaprakash Mamtani
+
+
+
+
+
+Melinda Kumar Bera
+
+
+
+
+
+Mruganka Kumar Panigrahi
+
+
+
+
+
+Paresh Nath Singha Roy
+
+
+
+
+
+Probal Sengupta
+
+
+
+
+
+Ravikant Vadlamani
+
+
+
+
+
+Sabyasachi Maiti
+
+
+
+
+
+Saibal Gupta
+
+
+
+
+
+Sanghamitra Ray
+
+
+
+
+
+Santanu Kumar Bhowmik
+
+
+
+
+
+Saptarshi Dey
+
+
+
+
+
+Shashi Prakash Sharma
+
+
+
+
+
+Shubhabrata Paul
+
+
+
+
+
+Subhasish Tripathy
+
+
+
+
+
+Sudha Agrahari
+
+
+
+
+
+Sujoy Kanti Ghosh
+
+
+
+
+
+William Kumar Mohanty
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dip Kumar Singha
+
+
+
+Associate Professor
+
+Geology and Geophysics
+
+
+
+
+dipks21@gg.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Assistant Warden, B R Ambedkar Hall
+
+
+
+Research Areas
+
+
+
+Petrophysics analysis & modelling
+
+Reservoir geomechanics
+
+Rock physics and seismic attributes
+
+Reservoir Characterization
+
+Lab testing of velocity and petrophysics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Our research field is in hydrocarbon exploration, development, and production. We use various well log data (conventional to advanced), seismic data (2D and 3D), and lab testing measurements. We estimate the number of critical parameters for reservoir estimations, reservoir characterization, and field development, such as wellbore stability, drilling hazards, and stress modelling, which are as follows below:
+Lab measurement:
+
+Reservoir Geophysics lab: lab measurement of P- and S-wave velocity, Poisson's ratio with other rock modulus properties, and Porosity & Permeability of reservoir and non-reservoir rock
+Computational, analysis and modelling:
+a) Petrophysics and Rockphysics: Saturation estimation, Lithofacies modelling, porosity and permeability modelling, relationship of P-wave and S-wave velocity with other properties
+b) Reservoir Geomechanics: Pore pressure modelling and over pressure zones identification, In-situ stress magnitude and stress orientation, and rock modulus properties., and reservoir couple fluid modelling
+c) Seismic attributes and AVO analysis for fluid identifaction and quantification.
+d) Application pf Machine Learning techniques, Deep neural network techniques and other simulations methods for solving complex problem of the reservoir rocks.
+We apply all the above mentioned techniques in the conventional oil/gas reservoirs and as well as in the Gas hydrates reservoir, Coal & CBM exploration & production, Shale gas reservoir, Geothermal and CO2 sequestrations
+
+
+All Publications
+
+
+3D pore pressure modeling and overpressure zone prediction in the upper Assam Shelf, India
+by
+Rai N., Singha D.  K., Chatterjee R.  Acta Geophysica 70 - (2022)
+
+Lithofacies modelling from well-logging data in HPHT Krishna - Godavari Basin using  Machine Learning Algorithms
+by
+Abbas L., Singha D.  K.  Indian Geophysical Union Annual Conference  - (2024)
+
+Anisotropy analysis in shallow marine gas hydrate bearing sediments: A case study from the offshore Mahanadi basin, India
+by
+Shukla P. K., Singha D.  K., Sain K.  Marine Geophysical Research 43 - (2022)
+
+Anisotropy and fracture analysis for coalbed methane reservoir development in Bokaro coalfield, India
+by
+Banerjee A., Chatterjee R. , Singha D.  K.  Geophysical Prospecting  - (2022)
+
+Modeling of in-situ horizontal stresses and orientation of maximum horizhontal stress in the gas hydrate-bearing sediments of the Mahanadi offshore basin, India
+by
+Shukla P. K., Singha D.  K., Sain K.  Geomechanics and Geophysics for Geo-Energy and Geo-Resources 8 - (2022)
+
+Petrophysical analysis and rock physics modelling for estimation of gas hydrate saturation: A case study in the Mahanadi basin
+by
+Shukla P. K., Singha D.  K., Yadav P.  K., Sain K.  Journal of Geological Society of India 98 - (2022)
+
+Rock Physics Modelling for Estimation of Gas Hydrate Saturation Using NGHP-02 Well Data in the Krishna Godavari Basin
+by
+Yadav P. K., Singha D.  K., Sain K.  Pure and Applied Geophysics 180 2999-3018 (2023)
+
+Identification of lithofacies from well log data in the upper Assam basin using machine learning techniques
+by
+Das S., Singha D.  K., Mandal P.  P., Agrahari S.  Acta Geophysica  - (2024)
+
+Integration of Methane Hydrate Critical State Soil Model with estimated in-situ stress fields constrained by lab-measured parameters for depressurization feasibility analysis in NGHP-02 gas hydrate sediments
+by
+Roy R., Singha D.  K., Sain K.  6th South Asian Geosciences Conference & Exhibition  - (2024)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Coupled Reservoir Geomechanical Modelling for gas hydrates reservoir, and oil/gas reservoir in high pressure and high temperature (HPHT) sedimentary basin
+Science and Engineering Research Board (SERB)
+Coupled Reservoir Geomechanical Modelling for gas hydrates reservoir, and oil/gas reservoir in high pressure and high temperature (HPHT) sedimentary basin
+Anusandhan National Research Foundation (ANRF)
+Laboratory Measurement of Petrophysical Parameters of the Reservoir Rocks using Instruments
+SRIC, IIT KHARAGPUR
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Aditi Das
+
+Area of Research:
+Engineering Geology and Rock Mechanics
+
+
+
+
+
+Anusha Sengupta
+
+Area of Research:
+Seismic interpretation and applied geophysics
+
+
+
+
+
+Laraib Abbas
+
+Area of Research:
+Applied Geophysics
+
+
+
+
+
+Rupam Roy
+
+Area of Research:
+Applied Geophysics
+
+
+
+
+
+Shikha
+
+Area of Research:
+Geoelectrical and Electromagnetic techniques for the subsurface exploration
+
+
+
+
+
+Sritama Barman
+
+Area of Research:
+Seismic attributes for hydrocarbon exploration
+
+
+
+
+
+Subrata Parida
+
+Area of Research:
+Reservoir Characterization and Carbon Sequestration
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Identification of lithofacies from well log data in the upper Assam basin using machine learning techniques
+by
+Das S., Singha D.  K., Mandal P.  P., Agrahari S. Acta Geophysica  - (2024)
+
+Rock Physics Modelling for Estimation of Gas Hydrate Saturation Using NGHP-02 Well Data in the Krishna Godavari Basin
+by
+Yadav P. K., Singha D.  K., Sain K. Pure and Applied Geophysics 180 2999-3018 (2023)
+
+Modeling of in-situ horizontal stresses and orientation of maximum horizhontal stress in the gas hydrate-bearing sediments of the Mahanadi offshore basin, India
+by
+Shukla P. K., Singha D.  K., Sain K. Geomechanics and Geophysics for Geo-Energy and Geo-Resources 8 - (2022)
+
+Petrophysical analysis and rock physics modelling for estimation of gas hydrate saturation: A case study in the Mahanadi basin
+by
+Shukla P. K., Singha D.  K., Yadav P.  K., Sain K. Journal of Geological Society of India 98 - (2022)
+
+Anisotropy analysis in shallow marine gas hydrate bearing sediments: A case study from the offshore Mahanadi basin, India
+by
+Shukla P. K., Singha D.  K., Sain K. Marine Geophysical Research 43 - (2022)
+
+Anisotropy and fracture analysis for coalbed methane reservoir development in Bokaro coalfield, India
+by
+Banerjee A., Chatterjee R. , Singha D.  K. Geophysical Prospecting  - (2022)
+
+3D pore pressure modeling and overpressure zone prediction in the upper Assam Shelf, India
+by
+Rai N., Singha D.  K., Chatterjee R. Acta Geophysica 70 - (2022)
+
+Conferences
+
+Lithofacies modelling from well-logging data in HPHT Krishna - Godavari Basin using  Machine Learning Algorithms
+by
+Abbas L., Singha D.  K. Indian Geophysical Union Annual Conference  - (2024)
+
+Rock Physics modeling for the prediction of Tight oil reservoirs and their characterisation in Krishna-Godavari basin, India
+by
+Jaiswal A., Singha D.  K. American Geophysical Union Annual Conference  - (2024)
+
+Integration of Methane Hydrate Critical State Soil Model with estimated in-situ stress fields constrained by lab-measured parameters for depressurization feasibility analysis in NGHP-02 gas hydrate sediments
+by
+Roy R., Singha D.  K., Sain K. 6th South Asian Geosciences Conference & Exhibition  - (2024)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+5
+4
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

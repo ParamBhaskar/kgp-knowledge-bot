@@ -1,0 +1,2335 @@
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_URI::$config is deprecated
+
+Filename: core/URI.php
+
+Line Number: 101
+
+Backtrace:
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Router::$uri is deprecated
+
+Filename: core/Router.php
+
+Line Number: 127
+
+Backtrace:
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$log is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$benchmark is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$hooks is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$config is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$utf8 is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$uri is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$exceptions is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$router is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$output is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$security is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$input is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$lang is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$load is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 78
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$db is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 396
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_DB_mysqli_driver::$failover is deprecated
+
+Filename: database/DB_driver.php
+
+Line Number: 371
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$email is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::open($save_path, $name) should either be compatible with SessionHandlerInterface::open(string $path, string $name): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 132
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::close() should either be compatible with SessionHandlerInterface::close(): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 292
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::read($session_id) should either be compatible with SessionHandlerInterface::read(string $id): string|false, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 166
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::write($session_id, $session_data) should either be compatible with SessionHandlerInterface::write(string $id, string $data): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 235
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::destroy($session_id) should either be compatible with SessionHandlerInterface::destroy(string $id): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 315
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::gc($maxlifetime) should either be compatible with SessionHandlerInterface::gc(int $max_lifetime): int|false, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 356
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 282
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 289
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 304
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 314
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 315
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 316
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 317
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 375
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_set_save_handler(): Session save handler cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 110
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_start(): Session cannot be started after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 143
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$session is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$User is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 358
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 15
+Function: model
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$Content is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 358
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 16
+Function: model
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$image_lib is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 20
+Function: library
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$log is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$benchmark is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$hooks is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$config is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$utf8 is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$uri is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$exceptions is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$router is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$output is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$security is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$input is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$lang is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$load is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$db is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$email is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$session is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$User is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$Content is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$image_lib is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 659
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+html
+
+
+
+
+
+
+
+
+Theme CSS
+
+
+
+
+
+
+
+
+
+
+=======================
+	header Start
+
+
+
+
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+
+IITKGP & Tata Medical Center to launch Interdisciplinary Medical Research Program Aug 22, 2017
+
+
+
+More
+News
+
+
+
+Honey is good to treat oral cancer reveals our Scientists
+
+
+
+Read All
+Achievements
+
+
+
+
+
+
+
+Logo
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+Menu opener button
+
+
+
+
+
+Main Menu Start
+
+
+
+
+Home
+
+
+
+School
+
+
+
+
+
+About Us
+
+
+
+Mission and Vision
+
+
+
+Desk of the Chairman
+
+
+
+Glimpse of our Journey
+
+
+
+Future Perfect
+
+
+
+About IIT Kharagpur
+
+
+
+Contact Us
+
+
+
+
+
+
+
+Academic
+
+
+
+
+
+Admission
+
+
+
+Academic Programs
+
+
+
+Curriculum
+
+
+
+Laboratories
+
+
+
+Events
+
+
+
+
+
+
+Menu item 2 Blog
+
+
+Research
+
+
+Research Highlights
+
+Research Areas
+
+
+Projects
+
+
+
+Consultancy Projects
+
+
+
+Sponsored Projects
+
+
+
+
+
+Research Facilities
+
+
+
+Laboratories
+
+
+
+
+
+Publications
+
+
+
+Publications in Journal
+
+
+
+Conference Publications
+
+
+
+Books and Edited Chapters
+
+
+
+
+Patents
+
+Students Thesis
+
+
+
+Menu item 3 Pages
+
+
+Students
+
+
+Placement
+
+Achievements
+
+
+Admission
+
+
+
+Activities
+
+
+
+Games and Sports
+
+
+
+Cultural Events
+
+
+
+Research Scholars Day
+
+
+
+
+Prospective Students
+
+
+
+Menu item 3 Pages
+
+
+People
+
+
+Achievements
+
+Chairman of the School
+
+Faculty Members
+
+Research Scholars
+
+Master Students
+
+Staffs
+
+User Login
+
+Why Join SMST ?
+
+
+
+Menu item 2 Blog
+
+
+Facilities
+
+
+Library
+
+Laboratories
+
+
+Central Facilities
+
+
+
+Central Library
+
+
+
+Central Research Facilities
+
+
+
+Hospital
+
+
+
+
+
+
+
+Industry
+
+
+Training & Placement
+
+Collaboration
+
+Sponsored Projects
+
+
+
+
+
+
+
+Logo Nav End
+
+
+=======================
+	header End
+
+=======================
+	Banner innerpage
+
+
+
+
+
+Manjunatha Mahadevappa
+
+
+
+
+
+=======================
+	Banner innerpage
+
+
+
+
+
+
+
+
+
+Professor
+91-3222-282300
+mmaha2@smst.iitkgp.ac.in
+Google Scholar
+
+
+
+
+
+
+
+
+
+
+About
+
+
+Research Statement
+
+
+To develop advanced medical instrumentation and technologies to study the cortical signals at the whole brain - with the goal of translating the work into practical research and clinical use in stroke, incomplete spinal cord injury, cerebral palsy, and ALS. Our team members include independent and entrepreneurial group of under graduate and post graduate students, and research scholars who base their research on modern microfabrication, electrophysiology, signal processing, image processing and elctronic integrated circuit design technologies. Our collaborations are national clinical research hospital & laboratories to startup entrepreneurs, non-government organizations interested in translating the technology from bench-to-bedside.
+
+
+
+
+
+
+
+
+
+Research
+
+
+
+1
+Biomedical instrumentation
+
+2
+Bio-Robotics and Neurorehabilitation
+
+3
+Neural Engineering & Retinal Prosthesis
+
+4
+Biomedical Signal Processing
+
+5
+Functional Electrical Stimulation
+
+
+
+
+
+
+
+
+
+
+Teaching
+
+
+
+
+
+
+
+
+
+
+
+
+Publications
+
+
+
+Mahadevappa M.,
+Classification of Artifactual EEG signal and Detection of Multiple Eye Movement Artifact zones using Novel Time-Amplitude Algorithm
+, Journal of Signal, Image, and Video Processing, Springer, 2018
+
+Biswas S., Sikdar D. , Mahadevappa M. , Kumar C. S.,
+A comparative study of light and electrically evoked response of retinal ganglion cells
+, In Engineering in Medicine and Biology Society (EMBC), 2017, 39th Annual International Conference of the IEEE, 1101-1104, 2017
+
+Biswas S., Das D. , Mahadevappa M. , Das S,
+Characterization of retinal tissue and vitreous humor with Electrical Impedance Spectroscopy
+, In Neural Engineering (NER), 2017 8th International IEEE/EMBS Conference, 2017
+
+Bakshi K., Biswas S. , Mahadevappa M. , Kumar C. S.,
+Estimation of three degrees of freedom of wrist movement from electromyogram using Kernel Ridge Regression
+, In Neural Engineering (NER), 2017 8th International IEEE/EMBS Conference, 130-133, 2017
+
+Sikdar D., Roy R. , Mahadevappa M.,
+Multifractal analysis of electroencephalogram for human speech modalities
+, In Neural Engineering (NER), 2017 8th International IEEE/EMBS Conference on, 637-640, 2017
+
+Roy R., Sikdar D. , Mahadevappa M. , Kumar C. S.,
+A fingertip force prediction model for grasp patterns characterised from the chaotic behaviour of EEG
+, Medical & Biological Engineering & Computing, 2017
+
+Biswas S., Das S. , Mahadevappa M.,
+Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cells
+, Science, Measurement & Technology, 11, 480-488, 2017
+
+Biswas S., Das S. , Mahadevappa M,
+Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cells
+, IET Science Measurement and Technology, 2017
+
+Mukhopadhyay R., Lenka P. K., Biswas A. , Mahadevappa M.,
+Evaluation of Functional Mobility Outcomes Following Electrical Stimulation in Children With Spastic Cerebral Palsy
+, Journal of child neurology, 650-656, 2017
+
+Tibdewal M. N., Fate R. R., Mahadevappa M. , Ray A. K., Malokar M.,
+Multiple Entropies Performance Measure for Detection and Localization of Multi-channel Epileptic EEG
+, Biomedical Signal Processing and Control, 38, 158-167, 2017
+
+Biswas S., Sikdar D. , Das D. , Mahadevappa M. , Das S,
+PDMS based multielectrode arrays for superior in-vitro retinal stimulation and recording
+, Biomedical microdevices, 2017
+
+Ghosh S., Mahadevappa M. , Mukhopadhyay J,
+A 2D electrode-skin model for electrical & contact impedance characterization of Bio Impedance
+, IEEE TENCON, 2016
+
+LAP LAMBERT Academic Publishing,
+In vivo speckle imaging of microvasculature and tissue perfusion by Kausik Basak, Pranab Kumar Dutta, Manjunatha Mahadevappa
+, , 2016
+
+Basak K., Dey G. , Mahadevappa M. , Mandal M. , Sheet D. , Dutta P. K.,
+Learning of speckle statistics for in vivo and noninvasive characterization of cutaneous wound regions using laser speckle contrast imaging
+, Microvascular research, 107, 6-16, 2016
+
+Design and Development of a low cost biphasic charge-balanced Functional Electrical Stimulator and its Clinical Validation,
+Design and Development of a low cost biphasic charge-balanced Functional Electrical Stimulator and its Clinical Validation
+, C. Shendkar, P. K. Lenka, A. Biswas, R. Kumar, and M. Mahadevappa, Healthc. Technol. Lett. (IET-UK), 2015
+
+Shripad Bhatlawande , Manjunatha Mahadevappa , Jayanta Mukherjee , Mukul Biswas, Debabrata Das, and Somedeb Gupta,
+Design, Development, and Clinical Evaluation of the Electronic Mobility Cane for Vision Rehabilitation
+, TRANSACTIONS ON NEURAL SYSTEMS AND REHABILITATION ENGINEERING, 2014
+
+Sabut SK, Sikdar C, Kumar R, Mahadevappa M.,
+Functional electrical stimulation of dorsiflexor muscle: effects on dorsiflexor strength, plantarflexor spasticity, and motor recovery in stroke patients
+, NeuroRehabilitation, 2012
+
+D. Sheet, H. Garud, A. Suveer, J. Chatterjee and M. Mahadevappa,
+Brightness Preserving Dynamic Fuzzy Histogram Equalization
+, IEEE Trans. on Consumer Electronics, 2010
+
+
+
+
+
+
+
+
+
+
+Projects
+
+
+
+Actuation and Control System Development for Independent Movement of Prosthesis Arm for Respective Degree of Freedom of Joints
+
+Exploring Deep Learning for Screening / Staging of Retinal Diseases Using Fundus and OCT Imaging
+
+To Evaluate the Clinical Feasibility and Effect of Neuromuscular Electrical Stimulation (NMES) Therapy of Quadriceps (QF) and Tibialis Anterior (TA) Muscles on Improving GAIT and Functional Outcomes in Children with Spastic Cerebral Palsy (CP)
+
+Biomedical robotics for neuro - controlled prosthesis
+
+Research in Humanoid robotics
+
+Haptic torch for mobility of visually impaired and blind people (SGFSS)
+
+Centre of Excellence in robotics
+
+Cuff-less estimation of blood pressure using photoplethysmography for early assessment of hypertension and cardiovascular disease in Rural Population
+
+
+
+
+
+
+
+
+
+
+Awards
+
+
+
+
+
+
+
+
+
+
+
+
+Patents
+
+
+
+CHARGE BALANCED SELF ADJUSTING ELECTRICAL STIMULATOR FOR CORRECTING FOOT DROP PROBLEM
+
+VENUCANE: An Electronic Travel Aid for Visually Impaired Blind People
+
+Digital Microscopy Equipment With Image Acquisition, Image Analysis and Image Communication
+
+Method and apparatus for enhancing representations of microcalcifications in a digital mammogram image
+
+
+
+
+
+
+
+
+
+
+Research Group
+
+
+
+
+
+
+
+
+
+Amritha Abdul Salam
+
+Ph.D
+
+Research Scholars
+
+Medical Image Processing
+
+
+
+
+
+
+
+
+
+
+Anup Kumar Roy
+
+Ph.D
+
+Research Scholars
+
+Medical Embedded Systems
+
+
+
+
+
+
+
+
+
+
+Chiranjib Bhowmick
+
+Ph.D
+
+Research Scholars
+
+Biomedical Signal and Image Processing
+
+
+
+
+
+
+
+
+
+
+Karri Karthik
+
+Ph.D
+
+Research Scholars
+
+Optical Coherence Tomogram (OCT) image analysis for retinal disease detection/classification
+
+
+
+
+
+
+
+
+
+
+Nimmalapalli Gowtham Reddy
+
+Ph.D
+
+Research Scholars
+
+Multi criteria decision making and its applications in health care
+
+
+
+
+
+
+
+
+
+
+Poulomi Pal
+
+Ph.D
+
+Research Scholars
+
+Medical Instrumentation and Bio-Signal Processing
+
+
+
+
+
+
+
+
+
+
+Priti Hazra
+
+Ph.D
+
+Research Scholars
+
+Biomedical Signal Processing
+
+
+
+
+
+
+
+
+
+
+Rupsha Mukhopadhyay
+
+Ph.D
+
+Research Scholars
+
+Functional Electrical Stimulation for Stroke
+
+
+
+
+
+
+
+
+
+
+Sanjeev Kumar
+
+Ph.D
+
+Research Scholars
+
+Medical Imaging and Image Processing
+
+
+
+
+
+
+
+
+
+
+Sharique Ali Asghar
+
+Ph.D
+
+Research Scholars
+
+Energy Management System
+
+
+
+
+
+
+
+
+
+
+Shatakshi Singh
+
+Ph.D
+
+Research Scholars
+
+Biomedical Signal and Image Processing
+
+
+
+
+
+
+
+
+
+
+Somaraju Boda
+
+Ph.D
+
+Research Scholars
+
+Biomedical instrumentation and Signal processing
+
+
+
+
+
+
+
+
+
+
+Srideep Maity
+
+Ph.D
+
+Research Scholars
+
+Medical Image processing
+
+
+
+
+
+
+
+
+
+
+Sudipta Ghosh
+
+Ph.D
+
+Research Scholars
+
+Embedded Systems and Medical Instrumentation
+
+
+
+
+
+
+
+
+
+
+Thirumagal J
+
+Ph.D
+
+Research Scholars
+
+Medical Image Processing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Research
+
+
+
+Teaching
+
+
+
+Publications
+
+
+
+Projects
+
+
+
+Awards
+
+
+
+Patents
+
+
+
+Research Group
+
+
+
+
+
+
+
+
+=======================
+	footer
+﻿
+
+
+
+
+Footer widget 1
+
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+Connect
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer widget 2
+
+
+
+
+School of Medical Science and Technology, Indian Institute of Technology Kharagpur - 721302, West Bengal
+
++91-3222-282221
+
+Fax No. (03222) 255303, 282221
+
+head@smst.iitkgp.ac.in
+
+
+
+
+
+
+Footer widget 3
+
+
+
+Research
+
+
+Research Highlights
+
+Research Projects
+
+Research Facilities
+
+Journal Publications
+
+Conference Publications
+
+
+
+
+Footer widget 4
+
+
+
+Quick LInks
+
+
+About Us
+
+Future Perfect
+
+Desk of the Head
+
+Why join SMST?
+
+IIT Kharagpur
+
+Contact Us
+
+
+
+
+
+Footer widget 4
+
+
+
+
+
+
+
+copyright text
+
+©2019 All Rights Reserved by
+SMST IIT Kharagpur
+
+copyright links
+
+
+
+<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Research Highlights</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Research Projects</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="#">Research Facilities</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Journal Publications</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action pr-0" href="">Conference Publications</a></li>
+
+
+
+
+
+
+
+=======================
+	footer
+
+
+
+
+Global JS
+
+
+
+
+
+Vendors
+
+
+
+
+
+Template Functions

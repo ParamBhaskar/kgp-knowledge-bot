@@ -1,0 +1,734 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Artificial Intelligence
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adway Mitra
+
+
+
+
+
+Jiaul Hoque Paik
+
+
+
+
+
+Koustav Rudra
+
+
+
+
+
+Mahesh Mohan M R
+
+
+
+
+
+Plaban Kumar Bhowmick
+
+
+
+
+
+Prabhat Kumar Mishra
+
+
+
+
+
+Somdyuti Paul
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Koustav Rudra
+
+
+
+Assistant Professor Grade-I
+
+Artificial Intelligence
+
+
+
+
+krudra@cai.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Responsible AI
+
+AI for Social Good
+
+AI and ML in healthcare
+
+Information Retrieval
+
+Natural Language Pocessing
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interest lies in the area of resposible information systems design. The objective is to balance model performance and responsibility components. I am interested in designing core retrieval models and applications of them in heaalthcare, legal domains, etc.
+
+
+All Publications
+
+
+Human vs ChatGPT: Effect of Data Annotation in Interpretable Crisis-Related Microblog Classification
+by
+Nguyen T. H., Rudra K.  WWW '24: Proceedings of the ACM on Web Conference 2024  4534-4543 (2024)
+
+Interpretable Clinical Trial Search using Pubmed Citation Network
+by
+Roy S., Ganguly N. , Sural S. , Rudra K.  2023 IEEE International Conference on Digital Health (ICDH)  328-338 (2023)
+
+Learning Faithful Attention for Interpretable Classification of Crisis-Related Microblogs under Constrained Human Budget
+by
+Nguyen T. H., Rudra K.  WWW '23: Proceedings of the ACM Web Conference 2023  3959-3967 (2023)
+
+LLMs   the Good, the Bad or the Indispensable?: A Use Case on Legal Statute Prediction and Legal Judgment Prediction on Indian Court Cases
+by
+Vats S., Zope A. , De S. , Sharma A. , Bhattacharya U. , Nigam S. , Guha S. , Rudra K. , Ghosh K.  Findings of the Association for Computational Linguistics: EMNLP 2023  12451-12474 (2023)
+
+Efficient Neural Ranking using Forward Indexes
+by
+Leonhardt J., Rudra K. , Khosla M. , Anand A. , Anand A.  WWW '22: Proceedings of the ACM Web Conference 2022  266-276 (2022)
+
+Data augmentation for sample efficient and robust document ranking
+by
+Anand A., Leonhardt J. , Singh J. , Rudra K. , Anand A.  ACM Transactions on Information Systems 42 1-29 (2024)
+
+Extractive Explanations for Interpretable Text Ranking
+by
+Leonhardt J., Rudra K. , Anand A.  ACM Transactions on Information Systems 41 1-31 (2023)
+
+Role of Crisis Information Summarization Through Microblogs in Disaster Management
+by
+Rudra K., Goyal P. , Ganguly N. , Mitra P. , Imran M.  International Handbook of Disaster Research  1-21 (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Developing a Fair and Interpretable Clinical Trial Search System
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Developing Large Language Model Augmented Interpretable Medical Search System
+Sponsored Research and Industrial Consultancy (SRIC)
+Identifying the Differences between the Large Language Model and Human-Generated Texts to Facilitate Responsible AI
+MICROSOFT INDIA (R  and  D) PRIVATE LIMITED
+Search Engine for Legislative Indian Legal Documents
+The West Bengal National University of Juridical Sciences (WBNUJS)
+Towards Interpretable Information Systems Leveraging Efficiency with Interpretability
+Department of Science and Technology (DST)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+IREM: Informative and Robust Explanation Generation of Deep Multi-modal models.
+Scheme for Promotion of Academic and Research Collaboration (SPARC), Apex Committee of SPARC, Ministry of Education
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Anurag Sharma
+
+Area of Research:
+Responsible AI, Information Retrieval
+
+
+
+
+
+Rupali Chandrakant Patole
+
+Area of Research:
+Responsible AI, LLM
+
+
+
+
+
+Srinjoy Chanda
+
+Area of Research:
+Responsible AI, Information Retrieval, AI in Healthcare
+
+
+
+
+
+Subham Kumar
+
+Area of Research:
+LLMs for electronic health record analysis and decision support
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Donald H. Berman Best Student Paper Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+CryptOpiQA: A new Opinion and Question Answering dataset on Cryptocurrency
+by
+Sarkar S., Badwal A., Roy A., Rudra K., Ghosh K. Proceedings - International Conference on Computational Linguistics, COLING Part F206484-1 11107-11120 (2025)
+
+Human vs ChatGPT: Effect of Data Annotation in Interpretable Crisis-Related Microblog Classification
+by
+Nguyen T. H., Rudra K. WWW '24: Proceedings of the ACM on Web Conference 2024  4534-4543 (2024)
+
+Interpretable Clinical Trial Search using Pubmed Citation Network
+by
+Roy S., Ganguly N. , Sural S. , Rudra K. 2023 IEEE International Conference on Digital Health (ICDH)  328-338 (2023)
+
+Learning Faithful Attention for Interpretable Classification of Crisis-Related Microblogs under Constrained Human Budget
+by
+Nguyen T. H., Rudra K. WWW '23: Proceedings of the ACM Web Conference 2023  3959-3967 (2023)
+
+LLMs   the Good, the Bad or the Indispensable?: A Use Case on Legal Statute Prediction and Legal Judgment Prediction on Indian Court Cases
+by
+Vats S., Zope A. , De S. , Sharma A. , Bhattacharya U. , Nigam S. , Guha S. , Rudra K. , Ghosh K. Findings of the Association for Computational Linguistics: EMNLP 2023  12451-12474 (2023)
+
+Efficient Neural Ranking using Forward Indexes
+by
+Leonhardt J., Rudra K. , Khosla M. , Anand A. , Anand A. WWW '22: Proceedings of the ACM Web Conference 2022  266-276 (2022)
+
+Workshop
+
+Disinformation and Misinformation in the Age of Generative AI
+by
+Rudra K., Ganguly N. , Bonnici J.  M., Muller-budack E. , Manuvie R. The 18th ACM International Conference on Web Search and Data Mining  1122-1123 (2025)
+
+Journal
+
+A Trustworthy Approach to Classify and Analyze Epidemic-Related Information from Microblogs
+by
+Nguyen T.H., Fisichella M., Rudra K. IEEE Transactions on Computational Social Systems 11 6229-6241 (2024)
+
+Data augmentation for sample efficient and robust document ranking
+by
+Anand A., Leonhardt J. , Singh J. , Rudra K. , Anand A. ACM Transactions on Information Systems 42 1-29 (2024)
+
+Efficient Neural Ranking Using Forward Indexes and Lightweight Encoders
+by
+Leonhardt J., Müller H., Rudra K., Khosla M., Anand A., Anand A. ACM Transactions on Information Systems 42 1-34 (2024)
+
+An in-depth analysis of passage-level label transfer for contextual document ranking
+by
+Rudra K., Fernando Z.  T., Anand A. Information Retrieval Journal (Discover Computing) 26 1-24 (2023)
+
+Extractive Explanations for Interpretable Text Ranking
+by
+Leonhardt J., Rudra K. , Anand A. ACM Transactions on Information Systems 41 1-31 (2023)
+
+Book Chapter/Section
+
+Role of Crisis Information Summarization Through Microblogs in Disaster Management
+by
+Rudra K., Goyal P. , Ganguly N. , Mitra P. , Imran M. International Handbook of Disaster Research  1-21 (2023)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Utility Driven Approach to Learn Credible Interpretations of Machine Learning Models
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+2
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

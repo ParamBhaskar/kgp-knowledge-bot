@@ -1,0 +1,1694 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mathematics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adrijit Goswami
+
+
+
+
+
+Apurba Das
+
+
+
+
+
+Arindam Banerjee
+
+
+
+
+
+Bappaditya Bhowmik
+
+
+
+
+
+Bodhayan Roy
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+
+
+Chandal Nahak
+
+
+
+
+
+Debapriya Biswas
+
+
+
+
+
+Debjani Chakraborty
+
+
+
+
+
+Dipankar Ghosh
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+
+
+Geetanjali Panda
+
+
+
+
+
+Gnaneshwar Nelakanti
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+
+
+Kamalakshya Mahatab
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+
+
+Mithun Bhowmik
+
+
+
+
+
+Mousumi Mandal
+
+
+
+
+
+Naveen Kumar Garg
+
+
+
+
+
+Nitin Gupta
+
+
+
+
+
+P V S N Murthy
+
+
+
+
+
+Pawan Kumar
+
+
+
+
+
+Prateep Chakraborty
+
+
+
+
+
+Pratima Panigrahi
+
+
+
+
+
+Rajni Kant Pandey
+
+
+
+
+
+Ramakrishna Nanduri
+
+
+
+
+
+Ratna Dutta
+
+
+
+
+
+Rupanwita Gayen
+
+
+
+
+
+Somesh Kumar
+
+
+
+
+
+Somnath Bhattacharyya
+
+
+
+
+
+Soumitra Ghara
+
+
+
+
+
+Soumyarup Banerjee
+
+
+
+
+
+Sourav Mukhopadhyay
+
+
+
+
+
+Swanand Ravindra Khare
+
+
+
+
+
+Swarup Kumar Panda
+
+
+
+
+
+T Raja Sekhar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ratna Dutta
+
+
+
+Professor
+
+Mathematics
+
+
+
+
+ratna@maths.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Program Co-Chairs: Indocrypt 2025, the 26th International Conference on Cryptology in India, Bhubaneswar, Orissa, India, December 14 - 17, 2025. https://www.indocrypt2025.in/ |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Quantum and Post-quantum Cryptography
+
+Functional Encryption & cloud computing
+
+Elliptic curves & isogeny-based crypto
+
+Zero-knowledge proofs
+
+Financial Crypto and Blockchain
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I am interested in both the theoretical and practical aspects of cryptography and its interplay with theoretical computer science. A typical approach to prove a cryptographic scheme secure consists of two major steps: (i) modeling threats: formalizing the threat model through a realistic framework; (ii) security reduction: proving security of the scheme (within that framework) based on a set of mathematical assumptions.
+Currently, I’m actively involved in research on Post-Quantum Cryptography. Constant development in quantum computing technologies poses enormous threats to the security of many highly useful applications (e.g. key-exchange over the internet) relying on public-key cryptography. While the exact timing of availability of a “full-fledged” quantum computer is debatable, we must prepare ourselves for the future and aim to find replacements well ahead of time. Indeed, in the last decade a number of researchers have put significant research effort towards that. As a result many new research areas have emerged. Lattice-based cryptography, code-based cryptography, isogeny-based cryptography, multivariate cryptography and hash-based cryptography are five well-known and commonly cited classes of cryptographic primitives that are believed to remain secure in the presence of a quantum computer. Building on my experience in dealing with lattices, coding theory, isogeny and multivariate system through my works related to fully-homomorphic encryptions, inner product functional encryption, attribute-based encryption, group signature, nominative signature and key encapsulation mechanism, I plan to dive deeper into post-quantum cryptography.
+I am also highly interested in constantly exploring new areas with broader long-term objectives in mind which I feel is an absolute necessity to evolve as a successful independent researcher. Although I am open to exploring any new direction matching my research aptitude, currently I specifically plan to explore the following important area: Cryptographic support in blockchains and cryptocurrencies. I have been actively engaged in understanding the Blockchain technology, zero-knowledge proofs and post-quantum migration.
+
+
+All Publications
+
+
+Forward secure offline assisted group key exchange from isogeny-based blinded key encapsulation mechanism
+by
+Shaw S., Dutta R.  IEEE Transactions on Information Theory  - (2023)
+
+Secure and Efficient Multi-Key FHE Scheme Supporting Multi-bit Messages from LWE Preserving Non-Interactive Decryption
+by
+Biswas C., Dutta R.  Journal of Ambient Intelligence and Humanized Computing  - (2022)
+
+Short attribute-based signatures for arbitrary Turing machines from standard assumptions
+by
+Datta P., Dutta R. , Mukhopadhyay S.  Designs, Codes and Cryptography 91 pages 1845-1872 (2023)
+
+Post-quantum Secure Fully-dynamic Logarithmic-size Deniable Group Signature in Code-based Setting,
+by
+Dey J., Dutta R.  Advances in Mathematics of Communications,  - (2022)
+
+Systematic Review, Challenges and Research Directions.
+by
+Dey J., Dutta R.  ACM Computing Surveys,  - (2022)
+
+Post-quantum Secure Stateful Deterministic Wallet from Code-based Signature featuring Uniquely Rerandomized Keys
+by
+Jana P., Dutta R.  The Proceeding of the 25th International Symposium on Stabilization, Safety, and Security of Distributed Systems (SSS 2023)  - (2023)
+
+Post-quantum secure Id-based identification and identity-based signature achieving forward secrecy
+by
+Shaw S., Dutta R.  Journal of Information Security and Applications  - (2022)
+
+An Efficient Post-Quantum Secure Dynamic EPID Signature Scheme using Lattices
+by
+Biswas C., Dutta R. , Sarkar S.  Multimedia Tools and Applications  - (2023)
+
+Cloud Assisted Semi-static Secure Accountable Authority Identity-based Broadcast Encryption Featuring Public Traceability  without Random Oracles.
+by
+Singh A. K., Acharya K. , Dutta R.  Annals of Telecommunications,  - (2022)
+
+Communication-friendly Threshold Trapdoor Function from Weaker Assumption for Distributed Cryptography.
+by
+Belel A., Dutta R. , Mukhopadhyay S.  Annals of Telecommunications  - (2022)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Towards designing cryptographic primitives to support secure decentralized protocols
+Council of Scientific and Industrial Research, Extramural Research Division
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Amit Dhara
+
+Area of Research:
+Cryptography and Network Security
+
+
+
+
+
+M Maria Leslie
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Nabanita Chakraborty
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Pratima Jana
+
+Area of Research:
+Cryptography and Network Security
+
+
+
+
+
+Sanajit Patra
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Suprava Roy
+
+Area of Research:
+Cryptography
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Program Co-Chairs: Indocrypt 2025, the 26th International Conference on Cryptology in India, Bhubaneswar, Orissa, India, December 14 - 17, 2025. https://www.indocrypt2025.in/ |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Securing Data in the Cloud Using Pairing-free Inner Product Functional Encryption with Unbounded Vector Size
+by
+Dutta S., Dutta R. , Mukhopadhyay S. Theoretical Computer Science (TCS) Journal 1031 - (2025)
+
+Post-quantum secure compact deterministic wallets from isogeny-based signatures with rerandomized keys
+by
+Shaw S., Dutta R. Theoretical Computer Science (TCS) Journal 1035 - (2025)
+
+Key-homomorphic and Revocable Ciphertext-Policy Attribute Based Key Encapsulation Mechanism for Multimedia Applications
+by
+Belel A., Dutta R. , Mukhopadhyay S. Multimedia Tools and Applications  - (2024)
+
+Privacy Enhanced Secure Compact Attribute-Based Signature from MQ Problem for Monotone Span Program
+by
+Dey J., Dutta R. Theoretical Computer Science (TCS) Journal 1020 - (2024)
+
+Reinforcing Privacy in Cloud Computing via Adaptively Secure Non-zero Inner Product Encryption and Anonymous Identity-based Revocation in Unbounded Setting
+by
+Dutta S., Pal T. , Dutta R. Theoretical Computer Science (TCS) Journal 995 - (2024)
+
+Forward secure offline assisted group key exchange from isogeny-based blinded key encapsulation mechanism
+by
+Shaw S., Dutta R. IEEE Transactions on Information Theory  - (2023)
+
+Quantum Resistant Multi-user Signcryption scheme featuring Key Invisibility for Internet of Things
+by
+Shaw S., Dutta R. Journal of Information Security and Applications, Vol 76, 103549, Elsevier, 2023 76 - (2023)
+
+An Efficient Post-Quantum Secure Dynamic EPID Signature Scheme using Lattices
+by
+Biswas C., Dutta R. , Sarkar S. Multimedia Tools and Applications  - (2023)
+
+Short attribute-based signatures for arbitrary Turing machines from standard assumptions
+by
+Datta P., Dutta R. , Mukhopadhyay S. Designs, Codes and Cryptography 91 pages 1845-1872 (2023)
+
+Systematic Review, Challenges and Research Directions.
+by
+Dey J., Dutta R. ACM Computing Surveys,  - (2022)
+
+Secure and Efficient Multi-Key FHE Scheme Supporting Multi-bit Messages from LWE Preserving Non-Interactive Decryption
+by
+Biswas C., Dutta R. Journal of Ambient Intelligence and Humanized Computing  - (2022)
+
+Post-quantum Secure Fully-dynamic Logarithmic-size Deniable Group Signature in Code-based Setting,
+by
+Dey J., Dutta R. Advances in Mathematics of Communications,  - (2022)
+
+Post-quantum secure Id-based identification and identity-based signature achieving forward secrecy
+by
+Shaw S., Dutta R. Journal of Information Security and Applications  - (2022)
+
+Cloud Assisted Semi-static Secure Accountable Authority Identity-based Broadcast Encryption Featuring Public Traceability  without Random Oracles.
+by
+Singh A. K., Acharya K. , Dutta R. Annals of Telecommunications,  - (2022)
+
+Communication-friendly Threshold Trapdoor Function from Weaker Assumption for Distributed Cryptography.
+by
+Belel A., Dutta R. , Mukhopadhyay S. Annals of Telecommunications  - (2022)
+
+Dynamic Multi-Key FHE in Symmetric Key Setting from LWE without using Common Reference Matrix
+by
+Biswas C., Dutta R. Journal of Ambient Intelligence and Humanized Computing 13 1-14 (2021)
+
+Lattice based Nominative Signature using Pseudorandom Function.
+by
+Kansal M., Dutta R. , Mukhopadhyay S. IET Information Security 15 317-332 (2021)
+
+Identity-Based Outsider Anonymous Cloud Data Outsourcing with Simultaneous Individual Transmission for IoT Environment.
+by
+Mandal M., Dutta R. Journal of Information Security and Applications 60 - (2021)
+
+Efficient Multi-Signature Scheme using Lattice.
+by
+Singh A. K., Kansal M. , Dutta R. The Computer Journal, Oxford Academic  - (2021)
+
+Ternary Subset Difference Revocation in Public Key Framework Supporting Outsider Anonymity
+by
+Acharya K., Dutta R. Journal of Ambient Intelligence and Humanized Computing  2183-2260 (2020)
+
+Constructing Provable Secure Broadcast Encryption Scheme with Dealership.
+by
+Acharya K., Dutta R. Journal of Information Security and Applications 12 2183-2206 (2020)
+
+Implementation of Key Predistribution Scheme in WSN based on Binary Goppa Codes and Reed Solomon Codes with Enhanced Connectivity and Resiliency
+by
+Biswas C., Dutta R. Journal of Ambient Intelligence and Humanized Computing  - (2020)
+
+Succinct Predicate and Online-Offline Multi-Input Inner Product Encryptions under Standard Static Assumptions.
+by
+Datta P., Dutta R. , Mukhopadhyay S. Journal of Information Security and Applications 43 - (2019)
+
+Group Signature from Lattices preserving Forward Security in Dynamic setting
+by
+Kansal M., Dutta R. , Mukhopadhyay S. Advances in Mathematics of Communications (AMC), American Institute of Mathematical Sciences (accepted)  535-553 (2019)
+
+Constrained Pseudorandom Functions for Turing Machines Revisited: How to Achieve Verifiability and Key Delegation
+by
+Datta P., Dutta R. , Mukhopadhyay S. Algorithmica, Springer (accepted)  3245-3390 (2019)
+
+Functional Signcryption
+by
+Datta P., Dutta R. , Mukhopadhyay S. Journal of Information Security and Applications, Elsevier Volume 42 118-134 (2018)
+
+Computational Friendly Attribute-Based Encryptions with Short Ciphertext
+by
+Rao Y. S., Dutta R. Theoretical Computer Science 668 1-26 (2017)
+
+Strongly Full-Hiding Inner Product Encryption
+by
+Datta P., Dutta R. Theoretical Computer Science 667 16-50 (2017)
+
+Efficient Attribute-Based Signature and Signcryption Realizing Expressive Access Structures
+by
+Rao Y. S., Dutta R. International Journal of Information Security 15 81-109 (2016)
+
+Efficient Oblivious Transfer with Adaptive Queries in UC Framework
+by
+Guleria V., Dutta R. Security and Communication Networks 9 2592-2611 (2016)
+
+Towards Fair Mutual Private Set Intersection with Linear Complexity
+by
+Debnath S. K., Dutta R. Security and Communication Networks 9 1589-1612 (2016)
+
+Attribute Based Key-Insulated Signature for Boolean Formula
+by
+Rao Y. S., Dutta R. International Journal of Computer Mathematics 93 864-888 (2016)
+
+Bandwidth-Efficient Attribute-Based Key-Insulated Signatures with Message Recovery
+by
+Rao Y. S., Dutta R. Information Sciences 369 648-673 (2016)
+
+Universally Composable Issuer-Free Adaptive Oblivious Transfer with Access Policy
+by
+Guleria  V., Dutta R. Security and Communication Networks 8 3615-3683 (2015)
+
+Fully Secure Anonymous Spatial Encryption Under Affine Space Delegation Functionality Revisited
+by
+Rao Y. S., Dutta R. Journal of Information Security and Applications 24-25 1-12 (2015)
+
+Fully Secure Bandwidth-Efficient Anonymous Ciphertext-Policy Attribute Based Encryption
+by
+Rao Y. S., Dutta R. Security and Communication Networks 8 4157-4176 (2015)
+
+Anti-Collusive Self-Healing Key Distributions for Wireless Networks
+by
+Dutta R. International Journal of Wireless and Mobile Computing  (IJWMC) 7 362-377 (2014)
+
+Key Pre-Distribution in a Non-Uniform Rectangular Grid for Wireless Sensor Networks
+by
+Mitra S., Mukhopadhyay S. , Dutta R. Journal of Applied Mathematics and Computing 45 63-85 (2014)
+
+A deterministic key pre-distribution scheme for WSN using projective planes and their complements
+by
+Mitra S., Mukhopadhyay S. , Dutta R. International Journal of Trust Management in Computing and Communications (IJTMCC) 2 150-184 (2014)
+
+Unconditionally-Secure Key Pre-Distribution for Triangular Grid Based Wireless Sensor Network
+by
+Mitra S., Mukhopadhyay S. , Dutta R. Journal of Applied Mathematics and Computing 44 229-249 (2014)
+
+A Group-Based Deterministic Key Predistribution Scheme for Wireless Sensor Network
+by
+Mitra S., Mukhopadhyay S. , Dutta R. International Journal of Wireless and Mobile Computing  (IJWMC) 7 435-447 (2014)
+
+Collusion Resistant Self-Healing Key Distribution in Mobile Wireless Networks
+by
+Dutta R., Sanyal S. International Journal of Wireless and Mobile Computing  (IJWMC) 5 228-243 (2012)
+
+Provably secure hybrid key agreement protocols in cluster-based wireless ad hoc networks
+by
+Dutta R., Dowling T. International Journal of Ad Hoc Networks 9 767-787 (2011)
+
+Computationally secure self-healing key distribution with revocation in wireless ad hoc networks
+by
+Dutta R., Mukhopadhyay S. ,  Collier M. International Journal of Ad Hoc Networks 8 597-613 (2010)
+
+Secure and Efficient Group Key Agreements for Cluster Based Networks
+by
+Dutta R., Dowling T. Transactions on Computational Science 5430 87-116 (2009)
+
+Provably Secure Constant Round Contributory Group Key Agreement in Dynamic Setting
+by
+Dutta R., Barua R. International Journal of IEEE Transactions on Information Theory (IEEE-IT) 54 2007-2025 (2008)
+
+Converting Group Key Agreement Protocol into Password-Based Setting - Case Study
+by
+Dutta R. Journal of Computers 12 26-33 (2007)
+
+Password-Based Encrypted Group Key Agreement
+by
+Dutta R., Barua R. International Journal of Network Security (IJNS) 3 23-34 (2006)
+
+Workshop
+
+Attribute-Based Inner Product Functional Encryption in Key-Policy Setting from Pairing
+by
+Belel A., Dutta R. The 19th International Workshop on Security (IWSEC 2024)  101-121 (2024)
+
+Conferences
+
+CPAKE: An Identity-binding Password Authenticated Key Exchange from Quasi-Cyclic Codes.
+by
+Jana P., Dutta R. The 25th International Conference on Cryptology in India (Indocrypt 2024)  180-200 (2024)
+
+Quantum Safe Computation-friendly Identity-binding Password Authenticated Key Exchanges
+by
+Jana P., Dutta R. The 18th International Conference on Provable and Practical Security (ProvSec 2024)  298-309 (2024)
+
+Compact Adaptor Signature from Isogenies with Enhanced Security
+by
+Jana P., Shaw S. , Dutta R. The 23th International Conference on Cryptology and Network Security (CANS 2024) 995 - (2024)
+
+Compact Identity-based Signature and Puncturable Signature from SQISign
+by
+Shaw S., Dutta R. In the Proceeding of the 26th Annual International Conference on Information Security and Cryptology (ICISC 2023), LNCS, Springer- Verlag, Seoul, Korea, 2023  - (2023)
+
+Compact Stateful Deterministic Wallet from Isogeny- based Signature featuring Uniquely Rerandomizable Public Keys
+by
+Shaw S., Dutta R. In the Proceeding of the 22nd International Conference on Cryptology and Network Security (CANS 2023), LNCS, October 31st to November 2nd, 2023, in Augusta, Georgia, USA.  - (2023)
+
+Hierarchical Identity-Based Inner Product Functional Encryption for Unbounded Hierarchical Depth
+by
+Belel A., Dutta R. , Mukhopadhyay S. In the Proceeding of the 25th International Symposium on Stabilization, Safety and Security of Distributed Systems (SSS 2023), LNCS, Springer-Verlag, 2-4 October 2023, New Jersey, USA. (accepted)  - (2023)
+
+Code-based Key Encapsulation Mechanism Preserving Short Ciphertext and Secret key
+by
+Dey J., Dutta R. The 19th International Conference on Security and Cryptography, SECRYPT 2022  - (2022)
+
+Constructing Pairing Free Unbounded Inner Product Functional Encryption Schemes with Unbounded Inner Product Policy
+by
+Dutta S., Dutta R. , Mukhopadhyay S. The 15th International Conference on Security for Information Technology and Communications (SECITC 2022)  - (2022)
+
+Hierarchical Identity Based Inner Product Functional Encryption for Privacy Preserving Statistical Analysis without q-type assumption
+by
+Belel A., Dutta R. , Mukhopadhyay S. The Third International Conference on Emerging Information Security and Applications (EISA 2022)  108-125 (2022)
+
+Trapdoor Function from Weaker Assumption in the Standard Model for Decentralized Network
+by
+Belel A., Dutta R. , Mukhopadhyay S. The 8th International Cryptology and Information Security Conference 2022 (CRYPTOLOGY 2022)  - (2022)
+
+Key Encapsulation Mechanism in Ciphertext-Policy Attribute Based Setting Featuring Revocation and Key-homomorphic Property
+by
+Belel A., Dutta R. , Mukhopadhyay S. The 19th International Conference on Security and Cryptography (SECRYPT 2022)  - (2022)
+
+Attribute-Based Access Control for Inner Product Functional Encryption from LWE
+by
+Pal T., Dutta R. Latincrypt 2021, the Seventh International Conference on Cryptology and Information Security in Latin America, LNCS 12912  127-148 (2021)
+
+Fully Secure Unbounded Zero Inner Product Encryption with Short Ciphertexts and Keys
+by
+Dutta S., Dutta R. In the Proceedings of the 15th International Conference on Provable and Practical Security (ProvSec 2021), LNCS 13059  241-258 (2021)
+
+CCA Secure Attribute-Hiding Inner Product Encryption from Minimal Assumption
+by
+Pal T., Dutta R. The 26th Australasian Conference on Information Security and Privacy (ACISP 2021), LNCS 13083  24-45 (2021)
+
+Chosen Ciphertext Secure Functional Encryption from Constrained Witness PRF
+by
+Pal T., Dutta R. The 26th Australasian Conference on Information Security and Privacy (ACISP 2021), LNCS 13083  254-274 (2021)
+
+Identification Scheme and Forward-Secure Signature in Identity-Based Setting from Isogenies.
+by
+Shaw S., Dutta R. In the Proceedings of the 15th International Conference on Provable and Practical Security (ProvSec 2021), LNCS 13059  309-326 (2021)
+
+Key-oblivious encryption from isogenies with application to accountable tracing signature
+by
+Shaw S., Dutta R. In the Proceeding of 22nd International Conference on Cryptology in India (Indocrypt 2021), LNCS 13143  362-386 (2021)
+
+Storage Friendly Provably Secure Multivariate Identity-Based Signature from Isomorphism of Polynomials Problem
+by
+Dutta R., Debnath S.  K., Biswas C. The 18th International Conference on Security and Cryptography (SECRYPT 2021)  595-602 (2021)
+
+Round Optimal Secure Multisignature Schemes from Lattice with Public Key Aggregation and Signature Compression
+by
+Kansal M., Dutta R. The 12th International Conference on Cryptology, AFRICACRYPT 2020, LNCS 12174  281-300 (2020)
+
+Semi-Adaptively Secure Offline Witness Encryption from Puncturable Witness PRF
+by
+Pal T., Dutta R. The 14th International Conference on Provable and Practical Security (Provsec 2020, accepted), LNCS 12505  169-189 (2020)
+
+Chosen-Ciphertext Secure Multi-Identity and Multi-Attribute Pure FHE
+by
+Pal T., Dutta R. The 19th International Conference on Cryptology and Network Security (CANS 2020, accepted), LNCS 12579  387-408 (2020)
+
+Efficient Identity-based Outsider Anonymous Public-Key Trace and Revoke with Constant Ciphertext-Size and Fast Decryption
+by
+Mandal M., Dutta R. The 15th International Conference on Information Security and Cryptology (INSCRYPT 2019), LNCS 12020  365-380 (2019)
+
+Construction for a Nominative Signature Scheme from Lattice with Enhanced Security
+by
+Kansal M., Dutta R. , Mukhopadhyay S. The 3rd International Conference on Codes, Cryptology And Information Security (C2SI 2019), LNCS 11445  72-91 (2019)
+
+Secure Key Encapsulation Mechanism with Compact Ciphertext and Public Key from Generalized Srivastava Code.
+by
+Dey J., Dutta R. The 22th Annual International Conference on Information Security and Cryptology (ICISC 2019). LNCS 11975  175-193 (2019)
+
+Offline Witness Encryption from Witness PRF and Randomized Encoding in CRS model
+by
+Pal T., Dutta R. The 24th Australasian Conference on Information Security and Privacy (ACISP 2019), LNCS 11547  78-96 (2019)
+
+Efficient Adaptively Secure Public-Key Trace and Revoke from Subset Cover Using Deja Q Framework
+by
+Mandal M., Dutta R. The 14th International Conference on Information Security and Cryptology ( Inscrypt 2018), LNCS 11449  468-489 (2018)
+
+Constructions of Secure Multi-Channel Broadcast Encryption Schemes in Public Key Framework
+by
+Acharya K., Dutta R. International Conference on Cryptology And Network Security (CANS 2018), LNCS 11124  495-515 (2018)
+
+Cost-effective Private Linear Key Agreement with Adaptive CCA Security from Prime Order Multilinear Maps and Tracing Traitors
+by
+Mandal M., Dutta R. The 15th International Joint Conference on e-Business and Telecommunications - Volume 1: SECRYPT 2018  356-363 (2018)
+
+Constrained Pseudorandom Functions for Unconstrained Inputs Revisited: Achieving Verifiability and Key Delegation.
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of 20th International Conference on the Theory and Practice of Public-Key Cryptography (PKC 2017), LNCS 10175  463-493 (2017)
+
+Provable Secure Constructions for Broadcast Encryption with Personalized Messages
+by
+Acharya K., Dutta R. The 11th International Conference on Provable Security (ProvSec 2017)  329-348 (2017)
+
+Recipient Revocable Broadcast Encryption SchemesWithout Random Oracles
+by
+Acharya K., Dutta R. The 20th Annual International Conference on Information Security and Cryptology (ICISC 2017)  191-213 (2017)
+
+New Realizations of Efficient and Secure Private Set Intersection Protocols Preserving Fairness
+by
+Debnath S. K., Dutta R. Proceeding of the 19th Annual International Conference on Information Security and Cryptology (ICISC 2016), LNCS 10157  254-284 (2016)
+
+Functional Encryption for Inner Product with Full Function Privacy
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of 19th International Conference on the Theory and Practice of Public-Key Cryptography (PKC 2016), LNCS 9614  164-195 (2016)
+
+How to Meet Big Data When Private Set Intersection Realizes Constant Communication Complexity
+by
+Debnath S. K., Dutta R. Proceeding of the 18th IEEE International Conference on Information and Communications Security (ICICS 2016), LNCS 9977  445-454 (2016)
+
+Adaptively Secure Broadcast Encryption with Dealership
+by
+Acharya K., Dutta R. Proceeding of the 19th Annual International Conference on Information Security and Cryptology (ICISC 2016), LNCS 10157  161-177 (2016)
+
+Adaptively Secure Unrestricted Attribute-Based Encryption with Subset Difference Revocation in Bilinear Groups of Prime Order
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of 8th International Conference on Cryptology, AFRICACRYPT 2016, LNCS 9646,  325-345 (2016)
+
+Provably Secure Fair Mutual Private Set Intersection Cardinality Utilizing Bloom Filter
+by
+Debnath S. K., Dutta R. Proceeding of the 12th International Conference on Information Security and Cryptology (Inscrypt 2016), LNCS 10143  505-525 (2016)
+
+Secure and Efficient Construction of Broadcast Encryption with Dealership
+by
+Acharya K., Dutta R. Proceeding of Tenth International Conference on Provable Security (ProvSec 2016), LNCS 10005  277-295 (2016)
+
+Efficient Private Set Intersection Cardinality in the Presence of Malicious Adversaries
+by
+Debnath S. K., Dutta R. Proceeding of Ninth International Conference on Provable Security (ProvSec 2015) LNCS 9451  326-339 (2015)
+
+Fully Secure Online/Offline Predicate and Attribute-Based Encryption
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of the 11th Information Security Practice and Experience Conference (ISPEC 2015), LNCS 9065  331-345 (2015)
+
+Functional Signcryption: Notion, Construction, and Applications.
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of Ninth International Conference on Provable Security (ProvSec 2015) LNCS 9451  268-288 (2015)
+
+General Circuit Realizing Compact Attribute-Based Encryption and Signcryption from Multilinear Maps.
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of 16th International Conference on Cryptology (Indocrypt 2015), LNCS 9462  3-24 (2015)
+
+General Circuit Realizing Compact Revocable Attribute-Based Encryption from Multilinear Maps
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of the 18th  Information Security Conference (ISC 2015), LNCS, LNCS 9290  336-354 (2015)
+
+Secure and Efficient Private Set Intersection Cardinality using Bloom Filter
+by
+Debnath S. K., Dutta R. Proceeding of the 18th Information Security Conference (ISC 2015), LNCS 9290  209-226 (2015)
+
+Issuer-Free Adaptive Oblivious Transfer with Access Policy
+by
+Guleria V., Dutta R. Proceeding of the 17th Annual International Conference on Information Security and Cryptology (ICISC 2014), LNCS 8949  402-418 (2014)
+
+Lightweight Universally Composable Adaptive Oblivious Transfer
+by
+Guleria V., Dutta R. Proceeding of the 8th International Conference on Network and System Security (NSS 2014), LNCS 8792  285-298 (2014)
+
+Adaptive Oblivious Transfer Realizing Expressive Hidden Access Policy
+by
+Guleria V., Dutta R. Proceeding of the 11th International Joint Conference, ICETE (Selected Papers) 2014, CCIS 554  212-233 (2014)
+
+Adaptive Oblivious Transfer with Hidden Access Policy Realizing Disjunction
+by
+Guleria  V., Dutta R. Proceeding of the 11th International Conference on Security and Cryptography (SECRYPT 2014)  43-54 (2014)
+
+A Fair and Efficient Mutual Private Set Intersection Protocol from a Two-way Oblivious Pseudorandom Function
+by
+Debnath S. K., Dutta R. Proceeding of the 17th Annual International Conference on Information Security and Cryptology (ICISC 2014), LNCS 8949  343-359 (2014)
+
+Attribute Based Key-Insulated Signatures with Message Recovery
+by
+Rao  Y. S., Dutta R. Proceeding of the 16th International Conference on Information and Communications Security (ICICS 2014), LNCS 8958  215-229 (2014)
+
+Universally Composable Efficient Priced Oblivious Transfer from a Flexible Membership Encryption
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of 19th Australasian Conference on Information Security and Privacy (ACISP 2014), LNCS 8544  98-114 (2014)
+
+Universally Composable Efficient Priced Oblivious Transfer from a Flexible Membership Encryption
+by
+Datta P., Dutta R. , Mukhopadhyay S. Proceeding of Information Security, the Seventeenth International Conference (ISC 2014), LNCS 8783  1-18 (2014)
+
+Universally Composable Identity Based Adaptive Oblivious Transfer with Access Control
+by
+Guleria V., Dutta R. Proceeding of the 10th International Conference on Information Security and Cryptology (Inscrypt 2014), LNCS 8957  109-129 (2014)
+
+Dynamic Ciphertext-Policy Attribute-Based Encryption for Expressive Access Policy
+by
+Rao  Y. S., Dutta R. Proceeding of 10th International Conference on Distributed Computing and Internet Technology (ICDCIT 2014) LNCS 8337  275-286 (2014)
+
+Efficient Adaptive Oblivious Transfer in UC Framework
+by
+Guleria V., Dutta R. Proceeding of the 10th Information Security Practice and Experience Conference (ISPEC 2014), LNCS 8434  271-286 (2014)
+
+Efficient Adaptive Oblivious Transfer without q-type Assumptions in UC Framework
+by
+Guleria V., Dutta R. Proceeding of the 16th International Conference on Information and Communications Security (ICICS 2014), LNCS 8958  105-119 (2014)
+
+Expressive Attribute Based Signcryption with Constant-Size Ciphertext
+by
+Rao Y. S., Dutta R. Proceeding of 7th International Conference on the Theory and Applications of Cryptology (Africacrypt 2014), LNCS 8469  394-419 (2014)
+
+Expressive Bandwidth-Efficient Attribute Based Signature and Signcryption
+by
+Rao Y. S., Dutta R. Proceeding of 19th Australasian Conference on Information Security and Privacy (ACISP 2014), LNCS 8544  209-225 (2014)
+
+Computationally Efficient Dual-Policy Attribute Based Encryption with Short Ciphertext
+by
+Rao Y. S., Dutta R. Proceeding of Seventh International Conference on Provable Security (ProvSec 2013) LNCS 8209  288-308 (2013)
+
+Computationally Efficient Expressive Key-Policy Attribute Based Encryption Schemes with Constant-Size Ciphertext
+by
+Rao Y. S., Dutta R. Proceeding of 15th International Conference on Information and Communications Security (ICICS  2013) LNCS 8233  346-362 (2013)
+
+Decentralized Ciphertext-Policy Attribute-Based Encryption Scheme with Fast Decryption
+by
+Rao Y. S., Dutta R. Proceeding of the 14th Joint IFIP TC6 and TC11 Conference on Communications and Multimedia Security (CMS 2013), LNCS 8099  66-81 (2013)
+
+Efficient Attribute Based Access Control Mechanism for Vehicular Ad Hoc Network
+by
+Rao Y. S., Dutta R. Proceeding of 7th International Conference on Network and System Security (NSS 2013), LNCS, LNCS 7873  26-39 (2013)
+
+Flexible Deterministic Approach to Key Pre-Distribution in Grid Based WSN
+by
+Mitra S., Mukhopadhyay S. , Dutta R. Proceeding of ADHOCNETS 2012, LNICST 111  164-179 (2013)
+
+Recipient Anonymous Ciphertext-Policy Attribute Based Encryption
+by
+Rao  Y. S., Dutta R. Proceeding of 9th International Conference on Information Systems Security (ICISS 2013) LNCS 8303  329-344 (2013)
+
+Unconditionally Secure Fully Connected Key Establishment using Deployment Knowledge
+by
+Mitra S., Mukhopadhyay S. , Dutta R. Proceeding of AsiaARES 2013, LNCS 7804  496-501 (2013)
+
+Towards a Deterministic Hierarchical Key Predistribution for WSN Using Complementary Fano Plane
+by
+Mitra S., Dutta R. , Mukhopadhyay S. Proceeding of SecureComm 2011, LNICST 96  373-388 (2012)
+
+Computationally Efficient Secure Access Control for Vehicular Ad Hoc Networks
+by
+Rao  Y. S., Dutta R. Proceeding of eighth International Conference on Information Systems Security (ICISS 2012), LNCS 7671  294-309 (2012)
+
+Vector Space Access Structure and ID based Distributed DRM Key Management
+by
+Dutta R., Mishra D. , Mukhopadhyay S. Proceedings of ID 2011, CCIS 193  223-232 (2011)
+
+Access Policy Based Key Management in Multi-Level Multi-Distributor DRM Architecture
+by
+Dutta R., Mukhopadhyay S. , Mishra D. Proceeding of InfoSecHiComNet 2011,  LNCS 7011  57-71 (2011)
+
+Access Polynomial Based Self-Healing Key Distribution with Improved Security and Performance
+by
+Dutta R. Proceeding of InfoSecHiComNet 2011,  LNCS 7011  72-82 (2011)
+
+A Hierarchical Deterministic Key Predistribution for WSN Using Projective Planes
+by
+Mitra S., Mukhopadhyay S. , Dutta R. Proceeding of ADHOCNETS 2011, LNICST 89  16-31 (2011)
+
+Enhanced Access Polynomial Based Self-Healing Key Distribution
+by
+Dutta R., Mukhopadhyay S. , Dowling T. International Workshop on Security in Emerging Wireless Communication and Networking Systems (SEWCN09). LNICST 42  13-24 (2009)
+
+Generalized Self-Healing Key Distribution in Wireless Ad hoc Networks with Trade-Offs in User s Pre-Arranged Life Cycle and Collusion Resistance
+by
+Dutta R., Mukhopadhyay S. , Dowling T. Proceedings of the 5th ACM International Symposium on QoS and Security for Wireless and Mobile Networks (Q2SWinet 2009)  80-87 (2009)
+
+Key Management in Multi-Distributor based DRM System with Mobile Clients using IBE
+by
+Dutta R., Mukhopadhyay S. , Dowling T. IEEE Conference on the Applications of Digital Information and Web Technologies (ICADIWT 2009)  597-602 (2009)
+
+Trade-Off between Collusion Resistance and User Life Cycle in Self-Healing Key Distributions with t-Revocation
+by
+Dutta R., Mukhopadhyay S. , Dowling T. IEEE Conference on the Applications of Digital Information and Web Technologies (ICADIWT 2009)  603-607 (2009)
+
+Generalized Self-Healing Key Distribution using Vector Space Access Structure
+by
+Dutta R., Mukhopadhyay S. , Emmanuel S. Proceedings of IFIP Networking 2008, LNCS 4982  612-623 (2008)
+
+Low Bandwidth Self-Healing Key Distribution in Wireless Ad Hoc Network
+by
+Dutta R., Mukhopadhyay S. , Emmanuel  . Proceeding of the IEEE Asia International Conference on Modelling and Simulation (AMS 2008)  867-872 (2008)
+
+Overcome Weakness of a Password-Based Group Key Agreement Protocol
+by
+Dutta R. Proceedings of the 12th IEEE Symposium on Computers and Communications (ISCC 2007)  469-474 (2007)
+
+Constant Storage Self-Healing Key Distribution with Revocation in Wireless Sensor Network
+by
+Dutta R., Mukhopadhyay S. Proceeding of the IEEE International Conference on Communications (ICC 2007)  1323-1328 (2007)
+
+Designing Scalable Self-Healing Key Distribution Schemes with Revocation Capability
+by
+Dutta R., Mukhopadhyay S. Proceedings of ISPA 07, LNCS 4742  419-430 (2007)
+
+Efficient Self-Healing Key Distributions with Revocation for Wireless Sensor Network using One Way Key Chains
+by
+Dutta R., Chien C.  E., Mukhopadhyay S. Proceedings of ACNS 2007, LNCS 2007  385-400 (2007)
+
+Improved Self-Healing Key Distribution with Revocation in Wireless Sensor Network
+by
+Dutta R., Mukhopadhyay S. Proceeding of the IEEE Wireless Communications and Networking Conference (WCNC 2007) - Networking  2965-2970 (2007)
+
+Multi-Party Key Agreement in Password-Based Setting
+by
+Dutta R. Proceeding of the IEEE Asia International Conference on Modelling and Simulation (AMS 2007)  133-138 (2007)
+
+Dynamic Group Key Agreement in Tree-Based Setting
+by
+Dutta R., Barua R. Proceedings of ACISP 2005, LNCS 3574  101-112 (2005)
+
+Constant Round Dynamic Group Key Agreement
+by
+Dutta R., Barua R. Proceedings of ISC 2005, LNCS 3650  74-88 (2005)
+
+Provably Secure Authenticated Tree Based Group Key Agreement
+by
+Dutta R., Barua R. , Sarkar P. Proceedings of ICICS 2004, LNCS 3269  92-104 (2004)
+
+Extending Joux's Protocol to Multi Party Key Agreement (Extended Abstract)
+by
+Barua R., Dutta R. ,  Sarkar P. Proceedings of INDOCRYPT 2003, LNCS 2904  205-217 (2003)
+
+Symposium
+
+Post-quantum Secure Stateful Deterministic Wallet from Code-based Signature featuring Uniquely Rerandomized Keys
+by
+Jana P., Dutta R. The Proceeding of the 25th International Symposium on Stabilization, Safety, and Security of Distributed Systems (SSS 2023)  - (2023)
+
+Report
+
+Attribute-Based Access Control for Inner Product Functional Encryption from LWE.
+by
+Pal T., Dutta R.   - (2021)
+
+Chosen Ciphertext Secure Functional Encryption from Constrained Witness PRF.
+by
+Pal T., Dutta R.   - (2021)
+
+Key-Oblivious Encryption from isogenies and its application to Accountable Tracing Signatures
+by
+Shaw S., Dutta R.   - (2021)
+
+Secure and Efficient Multi-Key FHE Scheme Supporting Multi-bit Messages from LWE Preserving Non-Interactive Decryption. IACR
+by
+Biswas C., Dutta R.   - (2021)
+
+Secure Code-Based Key Encapsulation Mechanism with Short Ciphertext and Secret Key.
+by
+Dey J., Dutta R.   - (2021)
+
+Chosen-Ciphertext Secure Attribute-Hiding Non-Zero Inner Product Encryptions and Its Applications
+by
+Pal T., Dutta R.   - (2020)
+
+Chosen-Ciphertext Secure Multi-Identity and Multi-Attribute Pure FHE
+by
+Pal T., Dutta R.   - (2020)
+
+Puncturable Witness Pseudorandom Functions and its Applications on Witness Encryption. IACR Cryptol. ePrint Arch. 2020: 479 (2020)
+by
+Pal T., Dutta R.   - (2020)
+
+Efficient Construction of Nominative Signature Secure under Symmetric Key Primitives and Standard Assumptions on Lattice. IACR Cryptol. ePrint Arch. 2019: 1232 (2019)
+by
+Kansal M., Dutta R. , Mukhopadhyay S.   - (2019)
+
+Non-zero Inner Product Encryptions: Strong Security under Standard Assumptions.  IACR Cryptol. ePrint Arch. 2019: 817 (2019)
+by
+Pal T., Dutta R.   - (2019)
+
+Secure Key Encapsulation Mechanism with Compact Ciphertext and Public Key from Generalized Srivastava code.
+by
+Dey J., Dutta R.   - (2019)
+
+Constructing Witness PRF and Offline Witness Encryption Without Multilinear Maps. IACR Cryptol. ePrint Arch. 2018: 587 (2018)
+by
+Pal T., Dutta R.   - (2018)
+
+Cost-Effective Private Linear Key Agreement With Adaptive CCA Security from Prime Order Multilinear Maps and Tracing Traitors.
+by
+Mandal M., Dutta R.   - (2018)
+
+Adaptively Secure Recipient Revocable Broadcast Encryption with Constant size Ciphertext. IACR Cryptol. ePrint Arch. 2017: 59 (2017)
+by
+Acharya K., Dutta R.   - (2017)
+
+Attribute-Based Signatures for Turing Machines. IACR Cryptol. ePrint Arch. 2017: 801 (2017)
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2017)
+
+Enhanced Outsider-anonymous Broadcast Encryption with Subset Difference Revocation. IACR Cryptol. ePrint Arch. 2017: 265 (2017)
+by
+Acharya K., Dutta R.   - (2017)
+
+Forward Secure Efficient Group Signature in Dynamic Setting using Lattices.  IACR Cryptol. ePrint Arch. 2017: 1128 (2017)
+by
+Kansal M., Dutta R. , Mukhopadhyay S.   - (2017)
+
+UC Secure Issuer-Free Adaptive Oblivious Transfer with Hidden Access Policy.  CoRR abs/1711.10751 (2017)
+by
+Guleria V., Dutta R.   - (2017)
+
+Fair mPSI and mPSI-CA: Efficient Constructions in Prime Order Groups with Security in the Standard Model against Malicious Adversary
+by
+Debnath S. K., Dutta R.   - (2016)
+
+How to Meet Big Data When Private Set Intersection Realizes Constatnt Communication Complexity
+by
+Debnath S. K., Dutta R.   - (2016)
+
+Secure and E fficient Construction of Broadcast Encryption with Dealership. IACR Cryptol. ePrint Arch. 2016: 844 (2016)
+by
+Acharya K., Dutta R.   - (2016)
+
+Succinct Predicate and Online-Offline Multi-Input Inner Product Encryptions under Standard Static Assumptions.
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2016)
+
+Verifiable and Delegatable Constrained Pseudorandom Functions for Unconstrained Inputs
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2016)
+
+Compact Attribute-Based Encryption and Signcryption for General Circuits from Multilinear Maps
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2015)
+
+Fully Secure Unbounded Revocable Attribute-Based Encryption in Prime Order Bilinear Groups via Subset Difference Method.
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2015)
+
+Functional Encryption for Inner Product with Full Function Privacy
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2015)
+
+Functional Signcryption: Notion, Construction, and Applications
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2015)
+
+General Circuit Realizing Compact Revocable Attribute-Based Encryption from Multilinear Maps
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2015)
+
+Fully Secure Self-Updatable Encryption in Prime Order Bilinear Groups
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2014)
+
+Universally Composable Efficient Priced Oblivious Transfer from a Flexible Membership Encryption.
+by
+Datta P., Dutta R. , Mukhopadhyay S.   - (2014)
+
+Collusion resistant self-healing key distribution in mobile wireless networks
+by
+Dutta R., Sanyal S.   - (2012)
+
+Constant Round Dynamic Group Key Agreement
+by
+Dutta R., Barua R.   - (2005)
+
+Dynamic Group Key Agreement in Tree-Based Setting
+by
+Dutta R., Barua R.   - (2005)
+
+Overview of Key Agreement Protocols
+by
+Dutta R., Barua R.   - (2005)
+
+Pairing-Based Cryptographic Protocols : A Survey
+by
+Dutta R., Barua R. , Sarkar P.   - (2004)
+
+Provably Secure Authenticated Tree Based Group Key Agreement Protocol
+by
+Dutta R., Barua R. , Sarkar P.   - (2004)
+
+Extending Joux's Protocol to Multi Party Key Agreement.
+by
+Dutta R., Barua R. , Sarkar P.   - (2003)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Designing ABE Schemes for fine grained access control in DTNs.
+Elliptic curves and pairing based cryptography for wireless communication
+Secure key management in wireless ADHOC network
+Design and Analysis of Cryptographic Primitive Using Multilinear Maps
+Constructing New Central Trapdoors and Multivariate Cryptosystems from Hidden Field Equations
+Construction of Optimal Trace and Revoke System in Broadcast Encryption
+Short proofs to aid anonymous transactions in decentralized electronic currencies
+Development of QVPN
+Quantum Resistant Cryptographic Protocols for Cloud Computing
+Quantum Resistant Cryptographic Protocols for Cloud Computing
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Cryptographic hash algorithm based on quantum paradigm
+Cryptographic support for digital rights management
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Chinmoy Biswas (2022)
+
+Area of Research:
+Cryptography and Network Security
+
+Thesis Title:
+Design and Analysis of Post-Quantum Cryptographic Primitives and Key Predistribution Scheme
+
+
+
+
+
+Jayashree Dey (2024)
+
+Area of Research:
+Cryptography and network security
+
+Thesis Title:
+A Study on Secure Post-Quantum Cryptographic Primitives from Error-Correcting Codes and Multivariate Polynomials
+
+
+
+
+
+Kamalesh Acharya (2018)
+
+Area of Research:
+Cryptology and Network Security
+
+Thesis Title:
+Secure and Efficient Constructions of Broadcast Encryption Procotols
+
+
+
+
+
+Mriganka Mandal (2020)
+
+Area of Research:
+Cryptography and Network Security
+
+Thesis Title:
+Design and Analysis of Secure and Efficient Broadcast Encryption Protocols
+
+
+
+
+
+Sumit Kumar Debnath (2017)
+
+Area of Research:
+Cryptology and Network Security
+
+Thesis Title:
+Design of Privacy Preserving Secure Set Intersection Protocols
+
+
+
+
+
+Surbhi Shaw (2024)
+
+Area of Research:
+Cryptology
+
+Thesis Title:
+Towards Designing Provably Secure Advanced Cryptographic Primitives from Isogenies for Post-quantum Era
+
+
+
+
+
+Tapas Pal (2021)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Designing Provably Secure Advanced Cryptographic Primitives: Witness Encryption, Fully Homomorphic Encryption and Functional Encryption
+
+
+
+
+
+Y Sreenivasa Rao (2015)
+
+Area of Research:
+Cryptography and Network Security
+
+Thesis Title:
+Design and Analysis of Attribute-Based Cryptosystems using Bilinear Pairings
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

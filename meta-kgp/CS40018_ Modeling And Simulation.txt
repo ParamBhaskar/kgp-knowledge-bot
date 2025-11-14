@@ -1,0 +1,36 @@
+CS40018Course name
+Modeling And SimulationOffered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+System models and role of simulation. Entities, Attributes, States and
+Activities. Types of systems: Deterministic, Stochastic, Continuous and
+Discrete systems. Steps in simulation studies. Statistical tools and
+techniques: generation of pseudorandom numbers, random variate generation for
+uniform, Poisson and normal distributions, sampling and estimation, maximum
+likelihood estimation, confidence intervals and hypothesis testing, stochastic
+processes and Markov models. Discrete event simulation languages. Simulation of
+inventory and queuing systems: single and multiserver queues, network of
+queues. Modeling and performance evaluation of computers and computer
+communication networks. Workload characterization. Continuous system simulation
+languages, growth and decay models, system dynamics diagrams. Biological and
+Sociological system simulation. Verification and validation of simulation
+models: input/output validation, sensitivity analysis, performance measures and
+their estimation. Case studies.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

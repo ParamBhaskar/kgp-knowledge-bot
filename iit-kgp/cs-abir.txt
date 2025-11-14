@@ -1,0 +1,1017 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Abir Das
+
+
+
+Assistant Professor Grade-I
+
+Computer Science and Engineering
+
+
++91-3222-24644
+
+
+abir@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Computer Vision
+
+Image and Video Processing
+
+Pattern Recognition
+
+Artificial Intelligence
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+One of the fundamental goals of computer vision is to understand a scene. Towards this goal, we want the system to answer several questions - who, what, when, why, how much, etc. pertaining to the visual scene. As a graduate student my research focused on problems trying to answer simple questions like ‘who’ and ‘how much’. This involved the problems of re-identifying persons over a network of cameras and automatically summarizing large videos. As a postdoctoral researcher, I am working on complex questions like ‘what’ and ‘when’ for a visual scene. A challenging application scenario related to this is detecting activities in untrimmed videos. A step further into this problem is to describe what is going on in a video scene in natural language. Conducting research in these areas allows me to build on my previous experience on image/video analysis and provide opportunities to broaden my exposure to deep, end-to-end systems. Despite their enormous success, current deep neural networks (DNNs) are black boxes that do not expose their decision making process or whether they can be trusted and/or corrected. My future research will focus on the ‘why’ aspect of the DNNs to make them explainable and thus, more compatible with human reasoning.
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Making Unsupervised Domain Adaptation More Efficient
+Google Asia Pacific Pte Ltd.
+Resource efficient Learning for Video Scene Understanding
+Science and Engineering Research Board (SERB)
+Unrestricted Travel Grants
+MICROSOFT RESEARCH LAB. INDIA PVT. LTD., BANGALORE
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arkabrato Chakraborty
+
+Area of Research:
+Machine Learning
+
+
+
+
+
+Indumouli Nandy
+
+Area of Research:
+Machine Learning
+
+
+
+
+
+Owais Iqbal
+
+Area of Research:
+Few shot learning
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Google India Research Awards
+
+Outstanding Reviewer
+
+Outstanding Reviewer
+
+Outstanding Reviewer
+
+Best Paper Honorable Mention
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+SITAR: Semi-supervised Image Transformer for Action Recognition
+by
+Iqbal O., Chakraborty O., Hussain A., Panda R., Das A. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15310 LNCS 114-130 (2025)
+
+Convolutional Prompting meets Language Models for Continual Learning
+by
+Roy A., Moulick R., Verma V.K., Ghosh S., Das A. Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition  23616-23626 (2024)
+
+Goals are Enough: Inducing AdHoc Cooperation among Unseen Multi-Agent Systems in IMFs
+by
+Dey K., Perepu S.K., Das A. Proceedings - IEEE Consumer Communications and Networking Conference, CCNC  425-432 (2024)
+
+DSDF: Coordinated look-ahead strategy in multi-agent reinforcement learning with noisy agents
+by
+Perepu S.K., Dey K., Das A. ACM International Conference Proceeding Series  73-81 (2024)
+
+â  We Must Protect theÂ Transformersâ  : Understanding Efficacy ofÂ Backdoor Attack Mitigation onÂ Transformer Models
+by
+Raj R., Roy B., Das A., Mondal M. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14412 LNCS 242-260 (2024)
+
+Towards Adaptive Networks - Generalized utility functions in Multi-Agent Frameworks
+by
+Dey K., Perepu S.K., Das A., Dasgupta P. 2024 IEEE 10th International Conference on Network Softwarization, NetSoft 2024  336-340 (2024)
+
+Exemplar-Free Continual Transformer with Convolutions
+by
+Roy A., Verma V.K., Voonna S., Ghosh K., Ghosh S., Das A. Proceedings of the IEEE International Conference on Computer Vision  5874-5884 (2023)
+
+Select, Label, and Mix: Learning Discriminative Invariant Feature Representations for Partial Domain Adaptation
+by
+Sahoo A., Panda R. , Feris R. , Saenko K. , Das A. Winter Conference on Applications of Computer Vision  4210-4219 (2023)
+
+Domain Adaptation of Reinforcement Learning Agents based on Network Service Proximity
+by
+Dey K., Perepu S.K., Dasgupta P., Das A. 2023 IEEE 9th International Conference on Network Softwarization: Boosting Future Networks through Advanced Softwarization, NetSoft 2023 - Proceedings  152-160 (2023)
+
+AnyDA: Anytime Domain Adaptation
+by
+Chakraborty O., Sahoo A. , Panda R. , Das A. International Conference on Learning Representations  1-22 (2023)
+
+Contrast and Mix: Temporal Contrastive Video Domain Adaptation with Background Mixing
+by
+Sahoo A., Shah R. , Panda R. , Saenko K. , Das A. Neural Information Processing Systems  23386-23400 (2021)
+
+Semi-Supervised Action Recognition with Temporal Contrastive Learning
+by
+Singh A., Chakraborty O., Varshney A., Panda R., Feris R., Saenko K., Das A. Proceedings of the IEEE Computer Society Conference on Computer Vision and Pattern Recognition  10384-10394 (2021)
+
+Semi-Supervised Action Recognition With Temporal Contrastive Learning
+by
+Singh A., Chakraborty O. , Varshney A. , Panda R. , Feris R. , Saenko K. , Das A. Computer Vision and Pattern Recognition (CVPR)  10389-10399 (2021)
+
+Mitigating Dataset Imbalance via Joint Generation and Classification
+by
+Sahoo A., Singh A., Panda R., Feris R., Das A. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12540 LNCS 177-193 (2020)
+
+RISE: Randomized Input Sampling for Explanation of Black-box Models
+by
+Petsiuk V., Das A. , Saenko K. British Machine Vision Conference  1-13 (2018)
+
+Top-down Visual Saliency Guided by Captions
+by
+Ramanishka V., Das A. , Zhang J. , Saenko K. Computer Vision and Pattern Recognition  7206-7215 (2017)
+
+Weakly Supervised Summarization of Web Videos
+by
+Panda R., Das A. , Wu Z. , Ernst J. , Roy-chowdhury A.  K. International Conference on Computer Vision  3657-3666 (2017)
+
+R-C3D: Region Convolutional 3D Network for Temporal Activity Detection
+by
+Xu H., Das A. , Saenko K. International Conference on Computer Vision  5783-5792 (2017)
+
+Multimodal Video Description
+by
+Ramanishka V., Das A. , Park D.  H., Hendricks L.  A., Rohrbach M. , Saenko K. ACM International Conference on Multimedia  1092-1096 (2016)
+
+Temporal Model Adaptation for Person Re-Identification
+by
+Martinel N., Das A. , Micheloni C. , Roy-chowdhury A.  K. European Conference on Computer Vision  858-877 (2016)
+
+Video Summarization in a Multi-View Camera Net- work
+by
+Panda R., Das A. , Roy-chowdhury A.  K. International Conference on Pattern Recognition  2971-2976 (2016)
+
+Embedded Sparse Coding for Summarizing Multi-view Videos
+by
+Panda R., Das A. , Roy-chowdhury A.  K. International Conference on Image Processing  191-195 (2016)
+
+Active Image Pair Selection for Continuous Person Re-identification
+by
+Das A., Panda R. , Roy-chowdhury A.  K. International Conference on Image Processing  4263-4267 (2015)
+
+Consistent Re-identification in a Camera Net- work
+by
+Das A., Chakraborty A. , Roy-chowdhury A.  K. European Conference on Computer Vision  330-345 (2014)
+
+Journal
+
+XPL: A Cross-Model framework for Semi-Supervised Prompt Learning in Vision-Language Models
+by
+Chakraborty O., Sahoo A., Panda R., Das A. Transactions on Machine Learning Research 2024 - (2024)
+
+Quantitative analysis of brain herniation from non-contrast CT images using deep learning
+by
+Nag M.K., Gupta A., Hariharasudhan A.S., Sadhu A.K., Das A., Ghosh N. Journal of Neuroscience Methods 22 349- (2021)
+
+Reinforcement Learning Based Load Balancing for Hybrid LiFi WiFi Networks
+by
+Ahmad R., Soltani M.  D., Safari M. , Srivastava A. , Das A. Access 8 132273-132284 (2020)
+
+Two-Stream Region Convolutional 3D Network for Temporal Activity Detection
+by
+Xu H., Das A., Saenko K. IEEE Transactions on Pattern Analysis and Machine Intelligence 41 2319-2332 (2019)
+
+Continuous Adaptation of Multi-Camera Person Identification Models through Sparse Non-redundant Representative Selection
+by
+Das A., Panda R. , Roy-chowdhury A.  K. Computer Vision and Image Understanding 156 66-78 (2017)
+
+Network Consistent Data Association
+by
+Chakraborty A., Das A. , Roy-chowdhury A.  K. Transactions on Pattern Analysis and Machine Intelligence 38 1859-1871 (2016)
+
+Re-Identification in the Function Space of Feature Warps
+by
+Martinel N., Das A. , Micheloni C. , Roy-chowdhury A.  K. Transactions on Pattern Analysis and Machine Intelligence 37 1656-1669 (2015)
+
+Workshop
+
+Reinforcement Explanation Learning
+by
+Agarwal S., Iqbal O. , Buridi S.  A., Manjusha M. , Das A. NeurIPS 2021 Workshop eXplainable AI approaches for debugging and diagnosis  1-25 (2021)
+
+Revisiting Few-shot Activity Detection with Class Similarity Control
+by
+Xu H., Sun X. , Tzeng E. , Das A. , Saenko K. , Darrell T. CVPR 2020 workshop on Visual Learning with Limited Labels  1-15 (2020)
+
+Mitigating Dataset Imbalance via Joint Generation and Classification
+by
+Sahoo A., Singh A. , Panda R. , Ferris R. , Das A. ECCV 2020 workshop on Imbalance Problems in Computer Vision  1-30 (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Fair and Explainable Artificial Intelligence
+Exploration and Evaluation of Explainability and  Fairness in Artificial Intelligence
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anurag Roy (2025)
+
+Area of Research:
+Machine Learning and Information Retrieval
+
+Thesis Title:
+Overcoming Data Limitations and Catastrophic Forgetting in Visual  Scene Understanding
+
+
+
+
+
+Kaushik Dey (2025)
+
+Area of Research:
+Reinforcement Learning
+
+Thesis Title:
+Adaptive Multi-Agent Control for Autonomous Communication Networks
+
+
+
+
+
+Omprakash Chakraborty (2024)
+
+Area of Research:
+Explainable AI
+
+Thesis Title:
+Efficient Deep Learning towards Visual Scene Understanding
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

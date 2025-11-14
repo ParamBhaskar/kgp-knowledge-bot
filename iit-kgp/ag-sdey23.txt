@@ -1,0 +1,1110 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Agricultural and Food Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abir Chakravorty
+
+
+
+
+
+Adinpunya Mitra
+
+
+
+
+
+Amey Pathak
+
+
+
+
+
+Ankit Shekhar
+
+
+
+
+
+Ashok Mishra
+
+
+
+
+
+Bhabani Sankar Das
+
+
+
+
+
+Bhupendra M Ghodki
+
+
+
+
+
+Brajesh Kumar Panda
+
+
+
+
+
+Chandranath Chatterjee
+
+
+
+
+
+Damodhara Rao Mailapalli
+
+
+
+
+
+Dibyendu Kamilya
+
+
+
+
+
+Dillip Kumar Swain
+
+
+
+
+
+Gayatri Mishra
+
+
+
+
+
+Gourav Dhar Bhowmick
+
+
+
+
+
+Hari Niwas Mishra
+
+
+
+
+
+Hifjur Raheman
+
+
+
+
+
+Jayeeta Mitra
+
+
+
+
+
+Jayraj P
+
+
+
+
+
+Joydeep Banerjee
+
+
+
+
+
+Kanishka Bhunia
+
+
+
+
+
+Madan Kumar Jha
+
+
+
+
+
+Mohan Das
+
+
+
+
+
+Narendra Singh Raghuwanshi
+
+
+
+
+
+Nirupama Mallick
+
+
+
+
+
+P Srinivasa Rao
+
+
+
+
+
+Peeyush Soni
+
+
+
+
+
+Poulomi Ganguli
+
+
+
+
+
+Praveen Kumar Sappati
+
+
+
+
+
+Prem Prakash Srivastav
+
+
+
+
+
+Prithwiraj Dey
+
+
+
+
+
+Priyabrata Pradhan
+
+
+
+
+
+Punyadarshini Punam Tripathy
+
+
+
+
+
+Rajendra Machavaram
+
+
+
+
+
+Rajendra Singh
+
+
+
+
+
+Rintu Banerjee
+
+
+
+
+
+Ronit Mandal
+
+
+
+
+
+Somsubhra Chakraborty
+
+
+
+
+
+Sridhar Sahoo
+
+
+
+
+
+Subhadip Dey
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Subhadip Dey
+
+
+
+Assistant Professor Grade-I
+
+Agricultural and Food Engineering
+
+
+
+
+sdey23@agfe.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Assistant Warden, Lal Bahadur Shastri Hall
+
+
+
+Research Areas
+
+
+
+Aquacultural engineering solutions
+
+SAR Polarimetry
+
+Microwave Remote Sensing
+
+AI/ML applications in aquaculture
+
+Optical Remote Sensing
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I am associated with Aquacultural Engineering discipline. My group is focused on solving different aquacultural aspects using microwave and optical remote sensing techniques. Cage detection, oil-spill mapping, characterization of ships and Crop mapping from satellite data are difficult due to various environmental limitations. In addition, the physical characteristics of targets and their interactions with different wavelengths interpret remote sensing images very complex in a real scenario. However, the uniqueness of the signatures of diverse targets can separate different target classes to a large extent. Therefore, we are trying to find the existing pattern in the natural and man-made targets and their dynamics using synthetic aperture radar sensors like RADARSAT-2, Sentinel-1 and optical sensors like Landsat and Sentinel-2. We are also involved in wetland monitoring, surface soil moisture retrieval, snow type mapping, built-up area characterization, coastal changes, and determining polarimetric signatures from SAR data. Also, my group has experience in machine learning, such as attention mechanisms, domain adaptation and cloud-based computing, such as Amazon Web Service (AWS) and Google Earth Engine for computation of Big Earth Observation Data.
+
+
+All Publications
+
+
+Retrieval of Surface Soil Moisture at Field Scale Using Sentinel-1 SAR Data
+by
+Roy P. D., Dey S. , Bhogapurapu N. , Chakraborty S.  Sensors 25 - (2025)
+
+Clustering of Marine Oil-spill Extent Using Sentinel-1 Dual Polarimetric Scattering Spectrum
+by
+Paul A., Dey S. , Marino A. , Bhowmick G.  D., Bhattacharya A.  IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 16 8923-8932 (2023)
+
+Target Characterization Using the Polarimetric Scattering Trace Correlation
+by
+Dey S., Marino A. , Bhattacharya A.  IEEE Geoscience and Remote Sensing Letters  1-5 (2023)
+
+Prediction of Sea-Surface Salinity Using MODIS and Sentinel-3 Data
+by
+Patidar P., Gawai D. , Chakraborty S. , Dey S.  Remote Sensing Letters 15 373-383 (2024)
+
+Soil Permittivity Estimation Over Croplands Using Full and Compact Polarimetric SAR Data
+by
+Bhogapurapu N., Dey S. , Bhattacharya A. , Lopez-martinez C. , Hajnsek I. , Rao Y.  S.  IEEE Transactions on Geoscience and Remote Sensing 60 1-17 (2022)
+
+Built-up Area Mapping Using Sentinel-1 SAR Data
+by
+Verma A., Bhattacharya A. , Dey S. , Lopez-mart Nez C. , Gamba P.  ISPRS Journal of Photogrammetry and Remote Sensing 203 55-70 (2023)
+
+A Smartphone-Enabled Imaging Device for Chromotropic Acid-Based Measurement of Nitrate in Soil Samples
+by
+V L., Nayak A. , Roy P.  D., Dasgupta S. , Dey S. , Li B. , Weindorf D.  C., Chakraborty S.  Sensors 23 1-11 (2023)
+
+A smartphone-integrated imaging device for measuring nitrate and phosphate in soil and water samples
+by
+Lavanya V., Nayak A. , Dasgupta S. , Urkude S. , Dey S. , Biswas A. , Li B. , Weindorf D.  C., Chakraborty S.  Microchemical Journal 193 1-11 (2023)
+
+Polarimetric SAR Descriptors for Rice
+by
+Dey S., Mascolo L. , Bhattacharya A. , Lopez-sanchez J.  M.  Spaceborne Synthetic Aperture Radar Remote Sensing: Techniques and Applications  147-168 (2023)
+
+An Alternate Scattering-type Parameter for Target Characterization and Classification
+by
+Bhattacharya A., Verma A. , Dey S. , Frery A.  C.  IEEE Transactions on Geoscience and Remote Sensing 62 1-14 (2024)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Spatiotemporal assessment of eutrophication along the Eastern coast of India and its probable impact on capture fishery
+ISIRD, SRIC
+Vegitameal-Subproject of Moodies-Food and Beverages Innovation Hub (Project code-R/FBI)
+GLOBALLYGI EXPERIENCES PRIVATE LIMITED
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A I BASED e SOIL HEALTH CARD
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+AI-Driven AgriSmart Solutions: Digital Soil Health Card
+IIT KHARAGPUR
+Development of a robust carbon estimation model using machine learning and deep learning algorithms
+AZURE SOFTWARE PRIVATE LIMITED
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Mouli Sarkar
+
+Area of Research:
+PRECISION AGRICULTURE
+
+
+
+
+
+Nejowd Ibrahim
+
+Area of Research:
+Estimation of soil properties in the Sundarbans region
+
+
+
+
+
+Partha Deb Roy
+
+Area of Research:
+Soil Sensing
+
+
+
+
+
+Soumik Das
+
+Area of Research:
+Soil Sensors
+
+
+
+
+
+Vaishnavi Joshi
+
+Area of Research:
+Inland pond mapping and monitoring using remote sensing
+
+
+
+MS
+Students
+
+
+
+Kanu Mohamed
+
+Area of Research:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Young Scientist Award from the Indian Radio Science Society
+
+DLR-DAAD Postdoctoral Fellowship
+
+Naik and Rastogi Award for Excellence in Ph.D. Research
+
+Humboldt fellow
+
+Shastri Lecture Series Grant Award
+
+Shastri Lecture Series Grant Award
+
+Humboldt fellow
+
+Naik and Rastogi Award for Excellence in Ph.D. Research
+
+DLR-DAAD Postdoctoral Fellowship
+
+Young Scientist Award from the Indian Radio Science Society
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+An Unsupervised Clustering Technique for Dual-pol Sentinel-1 SLC and GRD SAR Data
+by
+Verma A., Bhattacharya A. , Marino A. , Dey S. , Gamba P. IEEE Transactions on Geoscience and Remote Sensing  1- (Accepted/In-Press)
+
+Retrieval of Surface Soil Moisture at Field Scale Using Sentinel-1 SAR Data
+by
+Roy P. D., Dey S. , Bhogapurapu N. , Chakraborty S. Sensors 25 - (2025)
+
+Integration of Sentinel-1 and Sentinel-2 for temporal identification of aquacultural ponds
+by
+Joshi V., Haldar D. , Dey S. Results in Earth Sciences 3 1-13 (2025)
+
+Joint use of the Sentinel-1 derived Kennaugh parameters and Sentinel-2 data for temporal landcover dynamics over the Indian Sundarbans region
+by
+Mukherjee S., Dey S. , Kamilya D. , Mondal S. , Homayouni S. , Mahdianpari M. Journal of Applied Remote Sensing 19 1-63 (2025)
+
+An Unsupervised Clustering Technique for Dual-pol Sentinel-1 SLC and GRD SAR Data
+by
+Verma A., Bhattacharya A. , Marino A. , Dey S. , Gamba P. IEEE Transactions on Geoscience and Remote Sensing 63 1-17 (2025)
+
+An Alternate Scattering-type Parameter for Target Characterization and Classification
+by
+Bhattacharya A., Verma A. , Dey S. , Frery A.  C. IEEE Transactions on Geoscience and Remote Sensing 62 1-14 (2024)
+
+Scattering power components from dual-pol Sentinel-1 SLC and GRD SAR data
+by
+Verma A., Bhattacharya A., Dey S., López-Martínez C., Gamba P. ISPRS Journal of Photogrammetry and Remote Sensing 212 289-305 (2024)
+
+Target Characterization and Scattering Power Components From Dual-Pol Sentinel-1 SAR Data
+by
+Verma A., Bhattacharya A. , Dey S. , Marino A. , Gamba P. IEEE Transaction on Geoscience and Remote Sensing  1-18 (2024)
+
+Prediction of Sea-Surface Salinity Using MODIS and Sentinel-3 Data
+by
+Patidar P., Gawai D. , Chakraborty S. , Dey S. Remote Sensing Letters 15 373-383 (2024)
+
+Soil fertility prediction using combined USB-microscope based soil image, auxiliary variables, and portable X-ray fluorescence spectrometry
+by
+Dasgupta S., Pate S. , Rathore D. , Divyanth L.  G., Das A. , Nayak A. , Dey S. , Biswas A. , Weindorf D.  C., Li B. , Silva S.  H., Ribeiro B.  T., Srivastava S. , Chakraborty S. Soil Advances 2 1-15 (2024)
+
+Soil permittivity estimation over vegetative fields using dual polarimetric SAR data
+by
+Dey S., Bhogapurapu N., Hajnsek I., Bhattacharya A., Siqueira P. Remote Sensing Applications: Society and Environment 33 - (2024)
+
+Can the delayed effects of climatic oscillations have a greater influence on global fisheries compared to their immediate effects?
+by
+Mondal S., Ray A., Boas M., Navus S., Lee M.-A., Dey S., Barman K.K. PLoS ONE 19 - (2024)
+
+Built-up Area Mapping Using Sentinel-1 SAR Data
+by
+Verma A., Bhattacharya A. , Dey S. , Lopez-mart Nez C. , Gamba P. ISPRS Journal of Photogrammetry and Remote Sensing 203 55-70 (2023)
+
+Clustering of Marine Oil-spill Extent Using Sentinel-1 Dual Polarimetric Scattering Spectrum
+by
+Paul A., Dey S. , Marino A. , Bhowmick G.  D., Bhattacharya A. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 16 8923-8932 (2023)
+
+Target Characterization Using the Polarimetric Scattering Trace Correlation
+by
+Dey S., Marino A. , Bhattacharya A. IEEE Geoscience and Remote Sensing Letters  1-5 (2023)
+
+A Smartphone-Enabled Imaging Device for Chromotropic Acid-Based Measurement of Nitrate in Soil Samples
+by
+V L., Nayak A. , Roy P.  D., Dasgupta S. , Dey S. , Li B. , Weindorf D.  C., Chakraborty S. Sensors 23 1-11 (2023)
+
+A smartphone-integrated imaging device for measuring nitrate and phosphate in soil and water samples
+by
+Lavanya V., Nayak A. , Dasgupta S. , Urkude S. , Dey S. , Biswas A. , Li B. , Weindorf D.  C., Chakraborty S. Microchemical Journal 193 1-11 (2023)
+
+Dual views of the generalized degree of purity
+by
+Bhattacharya A., Dey S. , Gil J.  J. Journal of the Optical Society of America A 39 2339-2342 (2022)
+
+Soil Permittivity Estimation Over Croplands Using Full and Compact Polarimetric SAR Data
+by
+Bhogapurapu N., Dey S. , Bhattacharya A. , Lopez-martinez C. , Hajnsek I. , Rao Y.  S. IEEE Transactions on Geoscience and Remote Sensing 60 1-17 (2022)
+
+Conferences
+
+An Improved GAN-based Cloud Cover Removal from Satellite-derived Chlorophyll Images
+by
+Singh D., Rakshit S. , Dey S. 2025 IEEE International Geoscience and Remote Sensing Symposium  1-5 (Accepted/In-Press)
+
+Temporal Dynamics of Landcover Classification Over the Indian Sundarbans Using Sentinel-1
+by
+Mukherjee S., Joshi V. , Singh D. , Dey S. 2025 IEEE International Geoscience and Remote Sensing Symposium  1-5 (Accepted/In-Press)
+
+Land-cover Type Classification Over Sundarbans Using the Optical Bands and the Kennaugh Parameters from Sentinel Sensors
+by
+Mukherjee S., Dey S. URSI Regional Conference on Radio Science (RCRS)  1-4 (2024)
+
+Exploring Novel Scattering Information from Polarimetric SAR Data
+by
+Bhattacharya A., Verma A., Dey S., Frery A.C., Marino A. International Geoscience and Remote Sensing Symposium (IGARSS)  2781-2784 (2024)
+
+Rice Crop Monitoring Using Dual-Pol Sentinel-1 SLC and GRD Scattering Power Components
+by
+Verma A., Bhattacharya A., Dey S., López-Martínez C., Gamba P. International Geoscience and Remote Sensing Symposium (IGARSS)  10826-10829 (2024)
+
+Selective Filtering for Enhancing Chlorophyll Retrieval Accuracy from Sentinel-3 Data Using Random Forest Models
+by
+Patidar P., Efremenko D., Dey S., Padilla-Zepeda E. International Geoscience and Remote Sensing Symposium (IGARSS)  5902-5905 (2024)
+
+Dual-POL SLC and GRD Scattering Power Components for Land Cover Characterization
+by
+Verma A., Bhattacharya A., Dey S. 2024 IEEE Mediterranean and Middle-East Geoscience and Remote Sensing Symposium, M2GARSS 2024 - Proceedings  545-548 (2024)
+
+Target Characteristics on Rotation in Euclidean Space Using Full Polarimetric SAR Data
+by
+Dey S., Hajnsek I. URSI Regional Conference on Radio Science (RCRS)  1-4 (2024)
+
+Enhanced Target Characterization with Dual-Pol Sentinel-1 SAR Data
+by
+Verma A., Bhattacharya A., Dey S., Marino A. International Geoscience and Remote Sensing Symposium (IGARSS)  11461-11464 (2024)
+
+Characterization of Marine Aquaculture Structures Using TanDEM-X Dual-Pol SAR Data
+by
+Gawai D., Romero-Puig N., Hajnsek I., Patidar P., Dey S., Bhattacharya A. Proceedings of the European Conference on Synthetic Aperture Radar, EUSAR  427-431 (2024)
+
+Radar surface scattering index from dual-pol Sentinel-1 SLC and GRD SAR data
+by
+Verma A., Bhattacharya A., Dey S., Lopez-Martinez C., Gamba P. 2024 International Conference on Machine Intelligence for GeoAnalytics and Remote Sensing, MIGARS 2024  - (2024)
+
+Evaluation of Different Color Space Models for Estimation of Nitrate and Phosphate in Soil and Water Using a Smartphone-Integrated Imaging Device
+by
+Lavanya V., Dey S., Chakraborty S. 2024 IEEE Mediterranean and Middle-East Geoscience and Remote Sensing Symposium, M2GARSS 2024 - Proceedings  482-486 (2024)
+
+Estimation of Surface Soil Moisture Using Modified Oh Model and Dual-Polarimetric Sentinel-1 SAR Data
+by
+Roy P. D., Dey S. , Bhogapurapu N. , Chakraborty S. India Geoscience and Remote Sensing Symposium (InGARSS)  1-4 (2023)
+
+Scattering Power Components from Dual-Pol SLC and GRD SAR Data
+by
+Verma A., Bhattacharya A. , Dey S. Asia-Pacific Conference on Synthetic Aperture Radar (APSAR)  1-4 (2023)
+
+Exploring Diverse Polarimetric Information Contents from SAR Data
+by
+Bhattacharya A., Verma A. , Dey S. , Frery A.  C. Asia-Pacific Conference on Synthetic Aperture Radar (APSAR)  1-5 (2023)
+
+Global Sentinel-1 GRD descriptors over various forest types
+by
+Bhogapurapu N., Dey S. , Bhattacharya A. , Khati U. , Rao Y.  S. IEEE International Geoscience and Remote Sensing Symposium-IGARSS 2023  1-4 (2023)
+
+A Novel Method for Land Cover Classification Using Full-Polarimetric Scattering Spectrum-based SAR Signatures
+by
+D. G., Dey S. , Bhattacharya A. India Geoscience and Remote Sensing Symposium (InGARSS)  1-4 (2023)
+
+A novel technique to characterize the scattering phenomenon from raft and its detection
+by
+Paul A., Dey S. , Bhowmick G.  D., Bhattacharya A. IEEE International Geoscience and Remote Sensing Symposium-IGARSS 2023  1-4 (2023)
+
+Target description using the full-polarimetric scattering spectrum
+by
+Dey S., Romero-puig N. , Bhattacharya A. , Marino A. IEEE International Geoscience and Remote Sensing Symposium-IGARSS 2023  1-4 (2023)
+
+Eigenvalue-eigenvector based hybrid decomposition of polarimetric SAR data
+by
+Maurya H., Bhattacharya A. , Panigrahi R.  K., Dey S. IEEE International Geoscience and Remote Sensing Symposium-IGARSS 2023  1-4 (2023)
+
+Innovation: Research
+
+Sentinel-1 Processing Python
+by
+Dey S.   - (2024)
+
+Book Chapter/Section
+
+Polarimetric SAR Descriptors for Rice
+by
+Dey S., Mascolo L. , Bhattacharya A. , Lopez-sanchez J.  M. Spaceborne Synthetic Aperture Radar Remote Sensing: Techniques and Applications  147-168 (2023)
+
+Workshop
+
+BURNED AREA MAPPING USING SCATTERING SPECTRUM INFORMATION FROM FULL POLARIMETRIC ALOS-2 SAR DATA
+by
+Dey S., Richardson A. , Bhattacharya A. ESA POLINSAR & BIOMASS 2023  - (2023)
+
+COHERENT TARGET CHARACTERIZATION IN RADAR POLARIMETRY
+by
+Bhattacharya A., Verma A. , Dey S. ESA POLINSAR & BIOMASS 2023  - (2023)
+
+Educational Package
+
+PolSAR tools: A QGIS plugin for generating SAR descriptors
+by
+Bhogapurapu N., Dey S. , Mandal D. , Bhattacharya A. , Rao Y.  S.   1-3 (2021)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Training of Sabhapatis of Panchayat Samiti
+Characterization of Sundarbans Wetland Using SAR, Optical Data and Deep Learning Techniques for Potential Fishing Zone Identification
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+0
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,511 @@
+html
+
+
+
+
+Custom CSS
+
+
+HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries
+
+WARNING: Respond.js doesn't work if you view the page via file://
+
+[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+	
+	style="background-image:url(assets/images/banner-img.png);  background-position: center top; background-size: 100% 100%;"
+<![endif]
+
+
+
+==============================================================
+
+Preloader - style you can find in spinners.css
+
+==============================================================
+
+
+
+
+
+
+
+==============================================================
+
+Main wrapper - style you can find in pages.scss
+
+==============================================================
+
+
+==============================================================
+
+Topbar header - style you can find in pages.scss
+
+==============================================================
+
+
+
+
+This is for the sidebar toggle which is visible on mobile only
+
+
+==============================================================
+
+Logo
+
+==============================================================
+
+
+Logo icon
+
+
+
+
+
+
+
+
+==============================================================
+
+End Logo
+
+==============================================================
+
+==============================================================
+
+Toggle which is visible on mobile only
+
+==============================================================
+
+
+
+==============================================================
+
+End Logo
+
+==============================================================
+
+
+==============================================================
+
+toggle and nav items
+
+==============================================================
+
+
+
+High Performance Computing Facility
+
+Indian Institute of Technology Kharagpur
+
+
+
+==============================================================
+
+Right side toggle and nav items
+
+==============================================================
+
+
+
+Forms
+
+
+
+Quick Start Guide
+
+
+
+User Support
+
+
+
+
+
+
+==============================================================
+
+End Topbar header
+
+==============================================================
+
+==============================================================
+
+Left Sidebar - style you can find in sidebar.scss
+
+==============================================================
+
+
+Sidebar scroll
+
+
+Sidebar navigation
+
+
+
+
+Home
+
+
+
+
+System Overview
+
+
+
+Param Shakti
+
+
+System Configuration
+
+
+
+
+
+Usage Charges
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/quickGuide"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Quick Start Guide
+                                </span></a>
+                        </li>
+
+
+Using the System
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/quickGuide" ><span
+                                            class="sidebar-link hide-menu">How to Access
+                                        </span></a>
+                                </li>
+
+Accessing the System
+
+
+Job Scheduling
+
+
+Job Submissions
+
+
+Job Scheduling(old)
+
+
+<li class="sidebar-item" ><a class="sidebar-link has-arrow" href= "javascript:void(0)" aria-expanded="false"  ><span
+                                            class="sidebar-item" "sidebar-link"" hide-menu">Job Submissions
+                                        </span></a>
+                                        <ul aria-expanded="true" class="collapse  second-level base-level-line">
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/jobSubmissions"  ><span   class="sidebar-link hide-menu">General Procedure
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/serial"  ><span   class="sidebar-link hide-menu">Serial
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/openmp"  ><span   class="sidebar-link hide-menu">OpenMP
+                                            </span></a>
+                                           </li>
+                                           <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/mpi"  ><span   class="sidebar-link hide-menu">MPI
+                                            </span></a>
+                                           </li>    
+                                           <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/Hybrid"  ><span   class="sidebar-link hide-menu">OpenMP+MPI(Hybrid)
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/gpu"  ><span   class="sidebar-link hide-menu">GPU+MPI+OpenMP
+                                            </span></a>
+                                           </li>
+                                        </ul>
+   
+                                </li>
+
+Job Control
+
+
+Slurm Account Coordinator
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/budaalocPolicy"  ><span
+                                            class="sidebar-link hide-menu">Charging Policy
+                                        </span></a>
+                                </li>
+
+Software Available
+
+
+File Transfers
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/storage"  ><span
+                                            class="sidebar-link hide-menu">Storage
+                                        </span></a>
+                                </li>
+
+								<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/gpus"  ><span
+                                            class="sidebar-link hide-menu">Using GPUs
+                                        </span></a>
+                                </li>
+								<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/mpiOpenmp"  ><span
+                                            class="sidebar-link hide-menu">Using MPI/OpenMP
+                                        </span></a>
+                                </li>
+
+
+
+
+Tutorials
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/useSLURM"  ><span
+                                            class="sidebar-link hide-menu">Using Slurm
+                                        </span></a>
+                                </li>
+
+Application Script Examples
+
+
+MATLAB
+
+
+
+
+<li class="sidebar-item"> <a class="sidebar-link has-arrow" href="javascript:void(0)"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Usage Policies</span></a>
+                            <ul aria-expanded="true" class="collapse  first-level base-level-line">
+                                    <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/userpol"  ><span
+  class="sidebar-link hide-menu">User Guidelines
+                                        </span></a>
+                                </li>
+                                    <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/pracHPC"  ><span                                          
+  class="sidebar-link hide-menu">Best Practices for HPC
+                                        </span></a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+
+User Guidelines
+
+
+
+Best Practices for HPC
+
+
+
+Publications
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/announcements"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Announcements
+                                </span></a>
+                        </li>
+
+
+HPC Advisory Committee
+
+
+
+
+Virtual Workshop
+
+
+
+BootcampIITKgp
+
+
+
+AppdemoIITKgp
+
+
+WorkshopCDAC
+
+
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/virtualworkshop"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Virtual Workshop
+                                </span></a>
+                        </li>
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/supportContact"
+                                aria-expanded="false"><span
+                                    class="hide-menu">User Support
+                                </span></a>
+                        </li>
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/userforms"
+                                aria-expanded="false"><span
+                                    class="hide-menu">User Forms
+                                </span></a>
+                        </li>
+
+
+FAQs
+
+
+
+
+End Sidebar navigation
+
+
+End Sidebar scroll
+
+
+==============================================================
+
+End Left Sidebar - style you can find in sidebar.scss
+
+==============================================================
+
+==============================================================
+
+Page wrapper
+
+==============================================================
+
+
+==============================================================
+
+Container fluid
+
+==============================================================
+
+
+***************************************************************
+
+row
+
+
+
+
+
+Best Practices for HPC
+
+
+
+
+
+1. Do
+NOT
+run any job which is longer than few minutes on the login nodes. Login node is for compilation of job. It is best to run the job on computes. (compute nodes)
+
+2. It is recommended to refer the
+quick start
+guide on the Paramshakti website.  This should serve as a good starting point for the new users.
+
+3. It is
+recommended
+to check the slurm sample scripts at
+/home/iitkgp/slurm-scripts
+for job submission.
+
+4. Use the same compiler to compile different parts/modules/library-dependencies of an application. Using different compilers (e.g. pgcc + icc) to compile different parts of application may cause linking or execution issues.
+
+5. Choosing appropriate compiler switches/flags/options (e.g. –O3) may increase the performance of application substantially (accuracy of output must be verified). Please refer to documentation of compilers (online / docs present inside compiler installation path / man pages etc.)
+
+6. Modules/libraries used for execution should be the same as that used for compilations. This can be specified in the Job submission script.
+
+7. Be aware of the amount of disk space utilized by your job(s). Do an estimate before submitting multiple jobs.
+
+8. Please submit jobs only from $SCRATCH. You can back up your results/summaries in your $HOME
+
+9. $SCRATCH is NOT backed up! Please download all your data to your Desktop/ Laptop.
+
+10. Before installing any software in your home, ensure that it is from a reliable and safe source. Ransomware is on the rise!
+
+11. Please do not use spaces while creating the directories and files.
+
+12. Please inform PARAM Shakti support when you notice something strange - e.g. unexpected slowdowns, files missing/corrupted etc.
+
+13. Please do not submit jobs to "gpu" or "gpu-low" partition unless your code strictly needs GPU based computing.
+
+14. Please provide the wall-time parameter judiciously in job submission batch script which sgnificantly affects que waiting time.
+
+
+
+
+
+
+
+
+
+
+
+
+
+End row
+
+
+==============================================================
+
+End Container fluid
+
+==============================================================
+
+==============================================================
+
+footer
+
+==============================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==============================================================
+
+End footer
+
+==============================================================
+
+
+==============================================================
+
+End Page wrapper
+
+==============================================================
+
+
+==============================================================
+
+End Wrapper
+
+==============================================================
+
+End Wrapper
+
+==============================================================
+
+All Jquery
+
+==============================================================
+
+
+
+
+apps
+
+apps
+
+
+
+
+
+Custom JavaScript
+
+
+This page JavaScript

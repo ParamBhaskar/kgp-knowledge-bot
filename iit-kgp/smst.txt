@@ -1,0 +1,2645 @@
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_URI::$config is deprecated
+
+Filename: core/URI.php
+
+Line Number: 101
+
+Backtrace:
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Router::$uri is deprecated
+
+Filename: core/Router.php
+
+Line Number: 127
+
+Backtrace:
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$log is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$benchmark is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$hooks is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$config is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$utf8 is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$uri is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$exceptions is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$router is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$output is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$security is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$input is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$lang is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$load is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 78
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$db is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 396
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_DB_mysqli_driver::$failover is deprecated
+
+Filename: database/DB_driver.php
+
+Line Number: 371
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$email is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::open($save_path, $name) should either be compatible with SessionHandlerInterface::open(string $path, string $name): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 132
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::close() should either be compatible with SessionHandlerInterface::close(): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 292
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::read($session_id) should either be compatible with SessionHandlerInterface::read(string $id): string|false, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 166
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::write($session_id, $session_data) should either be compatible with SessionHandlerInterface::write(string $id, string $data): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 235
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::destroy($session_id) should either be compatible with SessionHandlerInterface::destroy(string $id): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 315
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::gc($maxlifetime) should either be compatible with SessionHandlerInterface::gc(int $max_lifetime): int|false, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 356
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 282
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 289
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 304
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 314
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 315
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 316
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 317
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 375
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_set_save_handler(): Session save handler cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 110
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_start(): Session cannot be started after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 143
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$session is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$User is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 358
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 15
+Function: model
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$Content is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 358
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 16
+Function: model
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$image_lib is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 20
+Function: library
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$log is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$benchmark is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$hooks is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$config is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$utf8 is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$uri is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$exceptions is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$router is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$output is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$security is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$input is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$lang is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$load is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$db is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$email is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$session is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$User is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$Content is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$image_lib is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 76
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+html
+
+
+
+
+
+
+
+
+Theme CSS
+
+
+
+
+
+
+
+
+
+=======================
+	header Start
+
+
+
+
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+
+IITKGP & Tata Medical Center to launch Interdisciplinary Medical Research Program Aug 22, 2017
+
+
+
+More
+News
+
+
+
+Honey is good to treat oral cancer reveals our Scientists
+
+
+
+Read All
+Achievements
+
+
+
+
+
+
+
+Logo
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+Menu opener button
+
+
+
+
+
+Main Menu Start
+
+
+
+
+Home
+
+
+
+School
+
+
+
+
+
+About Us
+
+
+
+Mission and Vision
+
+
+
+Desk of the Chairman
+
+
+
+Glimpse of our Journey
+
+
+
+Future Perfect
+
+
+
+About IIT Kharagpur
+
+
+
+Contact Us
+
+
+
+
+
+
+
+Academic
+
+
+
+
+
+Admission
+
+
+
+Academic Programs
+
+
+
+Curriculum
+
+
+
+Laboratories
+
+
+
+Events
+
+
+
+
+
+
+Menu item 2 Blog
+
+
+Research
+
+
+Research Highlights
+
+Research Areas
+
+
+Projects
+
+
+
+Consultancy Projects
+
+
+
+Sponsored Projects
+
+
+
+
+
+Research Facilities
+
+
+
+Laboratories
+
+
+
+
+
+Publications
+
+
+
+Publications in Journal
+
+
+
+Conference Publications
+
+
+
+Books and Edited Chapters
+
+
+
+
+Patents
+
+Students Thesis
+
+
+
+Menu item 3 Pages
+
+
+Students
+
+
+Placement
+
+Achievements
+
+
+Admission
+
+
+
+Activities
+
+
+
+Games and Sports
+
+
+
+Cultural Events
+
+
+
+Research Scholars Day
+
+
+
+
+Prospective Students
+
+
+
+Menu item 3 Pages
+
+
+People
+
+
+Achievements
+
+Chairman of the School
+
+Faculty Members
+
+Research Scholars
+
+Master Students
+
+Staffs
+
+User Login
+
+Why Join SMST ?
+
+
+
+Menu item 2 Blog
+
+
+Facilities
+
+
+Library
+
+Laboratories
+
+
+Central Facilities
+
+
+
+Central Library
+
+
+
+Central Research Facilities
+
+
+
+Hospital
+
+
+
+
+
+
+
+Industry
+
+
+Training & Placement
+
+Collaboration
+
+Sponsored Projects
+
+
+
+
+
+
+
+Logo Nav End
+
+
+=======================
+	header End
+
+=======================
+	Main Banner
+
+
+
+
+
+
+
+
+
+School of Medical Science and Technology
+Indian Institute of Technology, Kharagpur
+आयुर्विज्ञान एवं प्रौद्योगिकी शिक्षालय
+भारतीय प्रौद्योगिकी संस्थान, खड़गपुर
+
+
+
+
+
+
+
+
+
+
+
+School of Medical Science and Technology
+Indian Institute of Technology, Kharagpur
+आयुर्विज्ञान एवं प्रौद्योगिकी शिक्षालय
+भारतीय प्रौद्योगिकी संस्थान, खड़गपुर
+
+
+
+
+
+
+
+
+
+
+
+School of Medical Science and Technology
+Indian Institute of Technology, Kharagpur
+आयुर्विज्ञान एवं प्रौद्योगिकी शिक्षालय
+भारतीय प्रौद्योगिकी संस्थान, खड़गपुर
+
+
+
+
+
+
+
+
+
+
+
+School of Medical Science and Technology
+Indian Institute of Technology, Kharagpur
+आयुर्विज्ञान एवं प्रौद्योगिकी शिक्षालय
+भारतीय प्रौद्योगिकी संस्थान, खड़गपुर
+
+
+
+
+
+
+
+
+
+
+
+School of Medical Science and Technology
+Indian Institute of Technology, Kharagpur
+आयुर्विज्ञान एवं प्रौद्योगिकी शिक्षालय
+भारतीय प्रौद्योगिकी संस्थान, खड़गपुर
+
+
+
+
+
+
+<div class="swiper-slide bg-overlay-dark-2" style="background-image:url(assets/images/banner/01.jpg); background-position: center center; background-size: cover;">
+					<div class="container h-100">
+						<div class="row d-flex h-100">
+							<div class="col-md-12 justify-content-center align-self-center align-items-start mx-auto">
+                            <div class="slider-content text-center ">
+								<h2 class="animated fadeInUp dealy-500 display-6 display-md-6 display-lg-3 font-weight-bold text-white">Why SMST, IIT Kharagpur</h2>
+								
+								<div class="animated fadeInUp mt-3 dealy-1500"><a href="#" class="btn btn-grad">Click here to View More</a> </div>
+                                </div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="swiper-slide bg-overlay-dark-2" style="background-image:url(assets/images/banner/05.jpg); background-position: center center; background-size: cover;">
+					<div class="container h-100">
+						<div class="row d-flex h-100">
+							<div class="col-md-12 justify-content-center align-self-center align-items-start mx-auto">
+                            <div class="slider-content text-center ">
+								<h2 class="animated fadeInUp dealy-500 display-6 display-md-6 display-lg-3 font-weight-bold text-white">Our Students Activity</h2>
+								
+								<div class="animated fadeInUp mt-3 dealy-1500"><a href="#" class="btn btn-grad">Click here to View More</a> </div>
+                                </div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="swiper-slide bg-overlay-dark-2" style="background-image:url(assets/images/banner/02.jpg); background-position: center top; background-size: cover;">
+					<div class="container h-100">
+						<div class="row d-flex h-100">
+							<div class="col-md-8 justify-content-center align-self-center align-items-start mx-auto">
+								<div class="slider-content text-center ">
+									
+									<h2 class="animated fadeInUp dealy-1000 display-6 display-md-4 display-lg-3 font-weight-bold text-white">Latest News </h2>
+                                  
+									<div class="animated fadeInUp mt-3 dealy-1500"><a href="#" class="btn btn-grad">Click here to View More</a></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="swiper-slide bg-overlay-dark-2" style="background-image:url(assets/images/banner/03.jpg); background-position: center top; background-size: cover;">
+					<div class="container h-100">
+						<div class="row d-flex h-100">
+							<div class="col-md-8 justify-content-center align-self-center align-items-start mx-auto">
+								<div class="slider-content text-center ">
+									
+									<h2 class="animated fadeInUp dealy-1000 display-6 display-md-4 display-lg-3 font-weight-bold text-white">Our Research Activities</h2>
+                                  
+									<div class="animated fadeInUp mt-3 dealy-1500"><a href="#" class="btn btn-grad">Click here to View More</a></div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+
+Slider buttons
+
+
+
+
+
+
+=======================
+	Main banner
+
+=======================
+	about us
+
+=======================
+	about us
+
+why-us
+	=======================
+
+=======================
+	service
+
+
+
+
+
+Academic Courses
+
+
+
+
+
+Doctoral  Degree: Ph.D
+
+Joint MSc-PhD Programs in Medical Physics: MSc-PhD
+
+Joint MSc-PhD Programs in Molecular Medical Microbiology: MSc-PhD
+
+Joint MSc-PhD Programs in Nuclear Medicine: MSc-PhD
+
+Master in Medical Science and Technology: MMST
+
+Master of Science: MS
+
+Medical imaging and Image analysis: M. Tech
+
+
+
+
+
+
+Research
+
+
+
+
+
+Research Highlights
+
+Research Areas
+
+Research Facilities
+
+Research Projects
+
+Journal Publictions
+
+
+
+
+
+
+Chairman's Desk
+
+
+
+
+" During the last few decades, the world has witnessed the advancements in the realm of medical science and technology, primarily because of the amalgamation of medical science and engineering. "
+
+
+View more
+
+
+
+
+
+Alumni Network
+
+
+
+
+Are you
+an Alumnus
+of SMST, IIT Kgp ?
+
+Click here Now
+
+
+
+
+
+
+
+
+
+
+
+
+
+School News
+
+
+
+
+Covid 19 Notification of IIT Kharagpur
+01/10/2020
+
+
+
+
+MMST-2020 Exam was postponed will be held on Thursday, OCT 1, 2020.
+01/09/2020
+
+
+
+
+IITKGP & Tata Medical Center to launch Interdisciplinary Medical Research Program Aug 22, 2017
+22/08/2017
+
+
+
+
+
+Know more
+
+
+
+
+
+
+
+
+
+
+
+<div class="feature-box f-style-2 icon-grad h-100" >
+						
+						<h3 class="feature-box-title" style="color:#a51900">School News</h3>
+						<p class="feature-box-desc"><ul class="list-group list-group-borderless my-3">
+										<li class="list-group-item" ><i class="fa fa-check"></i>IIT-KGP medical college to offer first MBBS course by 2020-21 <span style="background-color:#69C; color:#FFF">30/05/2019</span></li>
+										<li class="list-group-item" ><i class="fa fa-check"></i>Smst annouces Joint MSc-PhD programs in Molecular Medical Microbiology, Medical Physics & Nuclear Medicine in collaboration with Tata Medical Center, Kolkata. <span style="background-color:#69C; color:#FFF">24-04-2018</span></li>
+										<li class="list-group-item" ><i class="fa fa-check"></i>IIT Kharagpur, Tata Medical Center To Launch Inter-Disciplinary Research. <span style="background-color:#69C; color:#FFF">15-07-2015</span></li>
+										<li class="list-group-item" ><i class="fa fa-check"></i>IIT Kharagpur introduces a bouquet of New Academic programs interfacing Medicine, Science and Engineering. <span style="background-color:#69C; color:#FFF">21/05/2019</span></li>
+										<li class="list-group-item" ><i class="fa fa-check"></i>MMST Entrance test date announced. <span style="background-color:#69C; color:#FFF">12/05/2019</span></li>
+									</ul></p>
+						<a class="mt-3" href="#">Know more!</a>
+					</div>
+
+
+
+
+
+Achievements
+
+
+
+
+
+Prof. Mahitosh Mandal elected as Fellow of the National Academy of Sciences, India Oct 18, 2016
+
+
+
+
+
+
+Prof. Ajoy K Ray, Department of E&ECE, awarded Padma Shri. Feb 8, 2017
+
+
+
+
+
+
+Call for ICMR- IIT Kharagpur MedTech Internship Award 2017 Feb 21, 2017
+
+
+
+
+
+
+SMST Student Wins Prestigious Newton Bhaba Award Dec 5, 2017
+
+
+
+
+
+
+Prof. Suman Chakraborty, Professor, Department of Mechanical Engineering, Associate Dean (SRIC) and Head, School of Medical Science and Technology has been conferred with the Fellowship of The Royal Society of Chemistry, United Kingdom.
+
+
+
+
+
+
+Prof. Koel Chaudhury, SMST, wins the Labhsetwar award Jan 29, 2018
+
+
+
+
+
+
+Prof. Mahitosh Mandal, School of Medical Science and Technology inducted as Fellow, Indian National Science Academy.
+
+
+
+
+
+
+Hospital Planning and Beyond Dec 5, 2018
+
+
+
+
+
+
+Prof. Mahitosh Mandal, Professor, School of Medical Science and Technology has been selected for the J. C. Bose Fellowship of Science & Engineering Research Board, Department of Science and Technology, Government of India.
+
+
+
+
+
+
+Prof. Mahitosh Mandal, Professor, School of Medical Science and Technology has been selected for the J. C. Bose Fellowship of Science & Engineering Research Board, Department of Science and Technology, Government of India.
+
+
+
+
+
+
+Know more
+
+
+
+<div class="feature-box f-style-2 icon-grad h-100" >
+						
+						<h3 class="feature-box-title" style="color:#a51900">Achievements<br></h3>
+						<div class="col-md-12">
+							<div class="owl-carousel arrow-dark arrow-hover" data-dots="false" data-items-xl="1" data-items-lg="1" data-items-md="2" data-items-sm="2" data-items-xs="1">
+
+								<div class="item">
+									<div class="post">
+										<div class="post-info">
+											<span class="post-tag bg-grad text-white mb-3 clearfix"><a href="#!">Trend</a></span>
+											<div class="post-author"><a href="#!"> By Allen C</a></div>,
+											<div class="post-time"><a href="#!">2 Hours ago</a></div>
+											<a class="post-title" href="#!">First genomics laboratory facility in India </a>
+											<p class="mb-0">Two assure Edward whence the was. Who worthy yet ten boy denote wonder that!</p>
+										</div>
+									</div>
+								</div>
+								<div class="item">
+									<div class="post">
+										<div class="post-info">
+											<span class="post-tag bg-grad text-white mb-3 clearfix"><a href="#!">Craft</a></span>
+											<div class="post-author"><a href="#!"> By Mark C</a></div>,
+											<div class="post-time"><a href="#!">19 Hours ago</a></div>
+											<a class="post-title" href="#!">Tiny blood pH sensor </a>
+											<p class="mb-0"></p>
+										</div>
+									</div>
+								</div>
+					
+								<div class="item">
+									<div class="post">
+										<div class="post-info">
+											<span class="post-tag bg-grad text-white mb-3 clearfix"><a href="#!">Business</a></span>
+											<div class="post-author"><a href="#!"> By Stephen C</a></div>,
+											<div class="post-time"><a href="#!">1 day ago</a></div>
+											<a class="post-title" href="#!">Honey is good to treat oral cancer </a>
+											<p class="mb-0">Two assure Edward whence the was. Who worthy yet ten boy denote wonder that!</p>
+										</div>
+									</div>
+								</div>
+								
+								<div class="item">
+									<div class="post">
+										<div class="post-info">
+											<span class="post-tag bg-grad text-white mb-3 clearfix"><a href="#!">Creative</a></span>
+											<div class="post-author"><a href="#!"> By Smith C</a></div>,
+											<div class="post-time"><a href="#!">2 Days ago</a></div>
+											<a class="post-title" href="#!">Medicine used for joint pain can cure breast cancer</a>
+											<p class="mb-0">Ample order up in of in ready timed blind had now those ought set often which</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<a class="mt-3" href="#">Know more!</a>
+					</div>
+
+
+
+
+
+School Events
+
+
+
+
+
+Know more
+
+
+
+
+
+
+
+
+
+
+
+<div class="feature-box f-style-2 icon-grad h-100" >
+					
+						<h3 class="feature-box-title" style="color:#a51900">School Events<br></h3>
+						<p class="feature-box-desc"><ul class="list-group list-group-borderless my-3">
+										<li class="list-group-item"  ><a href="<?php// echo base_url(); ?>EVENTS"><i class="fa fa-check"></i>National Conference on Biophysical Controls and Quantitative Interpretation in Medicine <span style="background-color:#69C; color:#FFF">12/05/2019</span></a></li>
+										<li class="list-group-item"  ><i class="fa fa-check"></i>Notice regarding Induction-cum-Orientation Program  <span style="background-color:#69C; color:#FFF">12/05/2019</span></li>
+										<li class="list-group-item"  ><i class="fa fa-check"></i>Induction-cum-Orientation Program <span style="background-color:#69C; color:#FFF">12/05/2019</span></li>
+										<li class="list-group-item" ><i class="fa fa-check"></i>IEEE APS Distinguished Lecture <span style="background-color:#69C; color:#FFF">12/05/2019</span></li>
+										<li class="list-group-item" ><i class="fa fa-check"></i>The 3rd Visveswaraya Memorial Oration of the Institute Lecture Series <span style="background-color:#69C; color:#FFF">12/05/2019</span></li>
+                                 <li class="list-group-item"  ><i class="fa fa-check"></i>IEEE Joint CSS‐IMS Kolkata Chapter and Electrical Engineering Department, IIEST Organize Special Lecture on Electrical and Instrumentation Interface in Control Systems <span style="background-color:#69C; color:#FFF">12/05/2019</span></li>
+                                               
+                                        
+									</ul></p>
+						<a class="mt-3" href="#">Know more!</a>
+					</div>
+
+
+
+
+
+
+
+
+
+Studying at SMST IIT Kharagpur
+
+We can design and develop a website that specifically meets your unique needs, and meets your required standards as well as industry related standards
+
+
+
+Our Courses
+
+
+
+Campus Life
+
+
+
+Why SMST IIT Kgp ?
+
+
+
+Research Facilities
+
+
+
+
+
+
+
+
+
+Doctoral  Degree: Ph.D
+
+The wide variety of disciplines at IIT Kharagpur provides a unique environment that fosters both core and interdisciplinary research in diverse areas of emerging technology such as energy, nanotechnology, medical, bioengineering, and computational sciences.
+The Institute provides facilities for research leading to the Degree. The Ph.D. degree is awarded on the basis of satisfactory performance of a registered candidate in the prescribed course work, comprehensive viva, seminar, the thesis submitted by the candidate, and a final viva voice.
+
+
+To Know more (Click here)
+
+
+
+
+
+
+
+Joint MSc-PhD Programs in Medical Physics: MSc-PhD
+
+Medical intervention in the modern era, involves evidence-based systemic therapy, surgical therapy and radiation therapy. Radiation therapy involves the use of high energy X-Rays, and charged particles to interact with living cells and cause preferential killing of cancer cells. To that end, the Medical Physics course aims to integrate in-depth knowledge of physics, radiobiology, and particle matter interaction to complement the medical knowledge of physicians.
+
+
+
+
+
+
+
+Joint MSc-PhD Programs in Molecular Medical Microbiology: MSc-PhD
+
+This course aims to train candidates specializing in molecular diagnosis of diseases, who can work in hospitals and contribute to the decision-making process along with the core medical practitioners. Additionally, the course aims to train medical doctors in advanced molecular diagnosis of microbes and pathogens.
+
+The molecular age has brought about dramatic changes in medical microbiology, and great leaps in our understanding of the mechanisms of infectious disease. Though the molecular aspect of microbiology has long been recognized, it has greatly expanded in recent years. The molecular study of medical microbiology reveals conceptual insights and technical approaches that have advanced the subject almost beyond recognition. This course aims to train microbiologists in the molecular diagnosis of diseases, who can work in hospitals and contribute to the decision-making process along with the core medical practitioners. Also, they can contribute greatly as scientists in industries and academia. Additionally, the course aims to train medical doctors in the molecular diagnosis of both communicable and noncommunicable diseases
+
+
+
+
+
+
+
+Joint MSc-PhD Programs in Nuclear Medicine: MSc-PhD
+
+Nuclear Medicine is the branch of medical science and technology which utilizes the radioisotopes for diagnosis and treatment of various disorders which are unique to augment conventional management strategies. This course aims to train experts who can act as Nuclear Medicine Technologists in clinical settings and also contribute towards research and development in the field.
+
+
+
+
+
+
+
+Master in Medical Science and Technology: MMST
+
+School of Medical Science and Technology (SMST), Indian Institute of Technology Kharagpur offers a 3 years post graduate program - Masters in Medical Science and Technology (MMST) for MBBS graduates. This programme imparts engineering skills to medical professionals and train them for the state-of-the-art medical research in frontier areas of Medical Imaging, Molecular Imaging and Image Analysis, Biomaterials and Implants, Biophysics, Medical Statistics, Telemedicine, Biomedical Instrumentation, Early Detection of Cancer, Immuno-technology, Recombinant DNA Technology, Biomedical Simulation, Wound research and so on. After the completion of this course the medical professionals become well equipped to fill the void that separates the medical sciences from advanced technology.
+
+
+Course Curriculum (Click here)
+
+
+
+
+
+
+
+Master of Science: MS
+
+The M.S. program is research spanning over a minimum period of two years duration and a maximum of 5 years duration. In this program, the candidates are required to do some prescribed courses followed by a thesis work on a broad specialization of the Department.
+
+
+To Know more (Click here)
+
+
+
+
+
+
+
+Medical imaging and Image analysis: M. Tech
+
+Apart from the existing 3 years interdisciplinary Masters Program in Medical Science and Technology (MMST) for medical doctors and MS and PhD programs in Medical Science and Technology, the school has introduced an M.Tech program in Medical Imaging and Image Analysis (2 years) from 2007.
+
+
+Course Curriculum (Click here)
+
+
+
+
+
+
+
+The spectacular advancements in the realm of medical science & technology that our globe has witnessed in the recent decades have been largely possible because of a marriage between medicine & technology. Millions of people all over the globe have been able to enhance their quality of life, yet billions more are still waiting to enjoy the fruits of this revolution.
+Our mission is to provide a platform of inter disciplinary teaching and research in the field of medical science &technology, which can lead to a better integrated healthcare delivery system.
+Innovations in Technology have led to spectacular advancements in medicine. To meet the challenges posed by medicine in the 21st century, the country needs a new breed of medical professionals who can fuse together medicinal science with technology and can bridge the two disciplines. The School has a number of well-equipped state-of-the-art laboratories and is supported by an excellent faculty, in addition to many other faculty members from different departments of the Institute who have contributed considerably in building up the programs.
+Know more...
+
+Visit website
+
+
+
+
+
+Excellent Accommodations :
+Excellent Halls/Hostels with attached Canteen Facilities are there within the campus. IIT KGP is well known for its extensive residential facilities. Spread over a sprawling 2100 acres, IIT Kharagpur houses almost 10,000 students. There are 21 Halls of Residences (16 for boys, 5 for girls) around campus. Patel Hall of residence built in 1952 is the first IIT Hostel all over India. The LBS and MMM halls completed in 2010 are modern state of the art hostels.
+
+Large Green Campus :
+The IIT Kharagpur campus fits the description of an old Indian ashram with countless trees, green fields, birds, amazing lakes and beautiful gardens. There are several parks. The vast expanse and the pure air provide an ideal setting for the sadhana of knowledge.
+
+Sports and Fitness :
+There are two large grounds - the Tata Sports Complex and the Jnan Ghosh Stadium, both with floodlight facility. Students can also practise when there is no sunlight. Facilities for playing different sports like cricket, football, basket ball, lawn tennis and table tennis exist. There is a large swimming pool.
+
+Students Activity Centre :
+Technology Students' Gymkhana is the hub of the numerous extra-curricular and co-curricular activities in IIT Kharagpur ranging from sports to socio-cultural. From its inception in 1952, the Gymkhana has played a key role in the everyday lives of Kgpians cultivating and nurturing their extra-curricular talents. The moto of Technology Students' Gymkhana is "Yogah Karmasu Kausalam" which in English means "Perfection in action is Yoga".
+Know more...
+
+
+
+
+
+
+
+
+
+
+Bio-Instrumentation
+
+
+
+
+
+
+
+
+
+
+Bio-Mems
+
+
+
+
+
+
+
+
+
+
+Biomaterials And Tissue Engineering
+
+
+
+
+
+
+
+
+
+
+Biostatistics
+
+
+
+
+
+
+
+
+
+
+BMTE Biofabrication Lab
+
+
+
+
+
+
+
+
+
+
+BMTE Bioprinting Lab
+
+
+
+
+
+
+
+
+
+
+BMTE Implants Lab
+
+
+
+
+
+
+
+
+
+
+Cancer Biology Lab
+
+
+
+
+
+
+
+
+
+
+Cardiovascular Research Lab
+
+
+
+
+
+
+
+
+
+
+Clinical Biomarkers  Research Lab 1
+
+
+
+
+
+
+
+
+
+
+Clinical Biomarkers Research  Lab 2
+
+
+
+
+
+
+
+
+
+
+Epidemiology and Public Health
+
+
+
+
+
+
+
+
+
+
+Global Health Lab
+
+
+
+
+
+
+
+
+
+
+Immunology
+
+
+
+
+
+
+
+
+
+
+Immunology And Inflammation Research Lab
+
+
+
+
+
+
+
+
+
+
+Medical Imaging Laboratory
+
+
+
+
+
+
+
+
+
+
+Medical Informatics Lab
+
+
+
+
+
+
+
+
+
+
+Nano-Biosensors And Bio-Devices
+
+
+
+
+
+
+
+
+
+
+Neural Engineering & Rehabilitation Lab
+
+
+
+
+
+
+
+
+
+
+Regenerative Medicine Lab
+
+
+
+
+
+
+
+
+
+
+Telemedicine
+
+
+
+
+
+
+
+
+
+
+
+﻿
+
+
+
+
+Footer widget 1
+
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+Connect
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer widget 2
+
+
+
+
+School of Medical Science and Technology, Indian Institute of Technology Kharagpur - 721302, West Bengal
+
++91-3222-282221
+
+Fax No. (03222) 255303, 282221
+
+head@smst.iitkgp.ac.in
+
+
+
+
+
+
+Footer widget 3
+
+
+
+Research
+
+
+Research Highlights
+
+Research Projects
+
+Research Facilities
+
+Journal Publications
+
+Conference Publications
+
+
+
+
+Footer widget 4
+
+
+
+Quick LInks
+
+
+About Us
+
+Future Perfect
+
+Desk of the Head
+
+Why join SMST?
+
+IIT Kharagpur
+
+Contact Us
+
+
+
+
+
+Footer widget 4
+
+
+
+
+
+
+
+copyright text
+
+©2019 All Rights Reserved by
+SMST IIT Kharagpur
+
+copyright links
+
+
+
+<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Research Highlights</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Research Projects</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="#">Research Facilities</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Journal Publications</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action pr-0" href="">Conference Publications</a></li>
+
+
+
+
+
+
+
+=======================
+	footer
+
+
+
+
+Global JS
+
+
+
+
+
+Vendors
+
+
+
+
+
+Template Functions

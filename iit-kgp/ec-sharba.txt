@@ -1,0 +1,1088 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sharba Bandyopadhyay
+
+Ph.D., Johns Hopkins University, Baltimore, USA
+
+Assistant Professor Grade-I
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+sharba@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Computational Neuroscience
+
+Neuroscience
+
+Physiological & Cognitive Data Analysis
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Our brain enables the processing of various sensory information around us, thus facilitating effortless interaction with our environment. The brain is unparalleled in its computational abilities of processing sensory information in an adaptive manner. Many real life problems to do with pattern recognition and learning in single or multiple sensory space(s) are solved or learned by the brain easily whereas artificial algorithms struggle to successfully perform even simple behaviors. Our objective is to find the underlying principles by which the brain solves such problems. Specifically, in terms of structure of cortical circuits: since precise nature of connectivity between specific types of neurons in a network determines its function - we ask what is the precise connectivity of neurons of different types (example: excitatory and inhibitory) that form local functional sensory micro-circuits or modules in the cortex; and, in terms of adaptation/learning by such circuits: how does the connectivity of such circuits change over time, at rapid or long (developmental) time scales, depending on cognitive demands or experience. Our research will not only enhance artificial computation but also allow us to understand the specific deficits underlying various learning and developmental disorders (like dyslexia and autism spectrum disorder). We use a variety of techniques to answer questions: 1) In vivo electrophysiology (single and multiple electrodes) 2) Neuroanatomical methods using retrograde and anterograde labeling and viral techniques 3) In vivo and in vitro Ca2+ Imaging 4) Mapping micro-circuitry with optical stimulation 5) Computational Modeling of Neural Computation
+
+
+All Publications
+
+
+Predictive Mouse Ultrasonic Vocalization Sequences: Uncovering Behavioral Significance, Auditory Cortex Neuronal Preferences, and Social Experience-Driven Plasticity
+by
+Agarwalla S., De A. , Bandyopadhyay S.  Journal of Neuroscience  - (2023)
+
+Sub-second Temporal Magnetic Field Microscopy Using Quantum Defects in Diamond
+by
+Parashar M., Bathla A. , Shishir D. , Gokhale A. , Bandyopadhyay S. , Saha K.  Scientific Reports 12 1-13 (2022)
+
+Differential encoding of two-tone harmonics in the male and female mouse auditory cortex
+by
+De A., Agawalla S. , Kaushik R. , Mandal D. , Bandyopadhyay S.  Journal of Neuroscience 44 - (2024)
+
+Separate functional subnetworks of excitatory neurons show preference to periodic and random sound structures. (*equal contribution).
+by
+Mehra *., Mukesh *. , Bandyopadhyay S.  Journal of Neuroscience 42 3165-3183 (2022)
+
+Earliest experience of a relatively rare sound but not a frequent sound causes long term changes in the adult auditory cortex
+by
+Mehra M., Mukesh A. , Bandyopadhyay S.  Journal of Neuroscience 42 1454-1476 (2022)
+
+Axon hillock currents enable single-neuron-resolved 3D reconstruction using diamond nitrogen-vacancy magnetometry
+by
+Parashar M., Saha K. , Bandyopadhyay S.  Communications Physics 3 - (2020)
+
+Persistent spiking activity in neuromorphic circuits incorporating post-inhibitory rebound excitation
+by
+Hore A., Bandyopadhyay S. , Chakrabarti S.  Journal of Neural Engineering 21 - (2024)
+
+Nonlinear Classification of Emotion from EEG Signal Based on Maximized Mutual Information
+by
+Ghosh S. M., Bandyopadhyay S. , Mitra D.  Expert Systems with Applications 185 - (2021)
+
+Differential rapid plasticity in auditory and visual responses in the primarily multisensory orbitofrontal cortex
+by
+Sharma S., Bandyopadhyay S.  eNeuro 7 - (2020)
+
+Male-Specific Alterations in Structure of Isolation Call Sequences of Mouse Pups with 16p11.2 Deletion
+by
+Agarwalla S., Arroyo N.  S., Long N.  E., O T.  W., Abel T. , Bandyopadhyay *.  Genes Brain and Behavior  - (2020)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Deciphering the link between altered developmental Spontaneous Neuronal Activity and origin of
+Autism Spectrum Disorders
+WB-DST
+Excitation Inhibition Ratio Changes in Autism Spectrum Disorders -
+Parallels in Human Subjects and Mouse Models- separate role of subtractive and divisive inhibition (1817_ZBSA)
+Department of Science and Technology (DST)
+Excitation Inhibition Ratio Changes in Autism Spectrum Disorders - Parallels in Human Subjects and Mouse Models- separate role of subtractive and divisive inhibition
+Department of Science and Technology (DST)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Nonlinear Associations in Multivariate Data: Adaptations in Geosciences, and Neurosciences
+Scheme for Promotion of Academic and Research Collaboration (SPARC), Apex Committee of SPARC, Ministry of Education
+Spontaneous neuronal activity induced transcriptional regulation mediated by Mef2 in the origin of Autism Spectrum Disorder
+DBT, NEW DELHI
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Amiyangshu De
+
+Area of Research:
+Neurobiology
+
+
+
+
+
+Ankit Singh
+
+Area of Research:
+Neuroscience
+
+
+
+
+
+Ann Soniya M Micheal
+
+Area of Research:
+Auditory Neural Processing
+
+
+
+
+
+Ritwika Purkait
+
+Area of Research:
+Neurophysiology
+
+
+
+
+
+Riya Sharma
+
+Area of Research:
+Cognitive Neuroscience
+
+
+
+
+
+Srishti Jain
+
+Area of Research:
+Neurophysiology
+
+
+
+
+
+Suhita Karmakar
+
+Area of Research:
+Affective Neuroscience
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+NTSE Science Scholarship
+
+JBNSTS Encouragement Award, 95
+
+Ramalingaswamy Fellowship (surrendered)
+
+Ramanujan Fellowship (surrendered)
+
+Wellcome Trust DBT India Alliance Fellowship
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Alterations in the Ultrasonic Vocalization Sequences in pups of an autism spectrum disorder mouse model: A longitudinal study over age and sex
+by
+Agarwalla S., Selvarajan Y.  M., Bandyopadhyay S. Progress in Neuropsychopharmacology & Biological Psychiatry 139 111372- (2025)
+
+Spectral contrast and context preference in the auditory cortex is shaped by specific inhibitory neuron based sub-networks
+by
+Mukesh A., Mehra M. , Bandyopadhyay S. European Journal of Neuroscience 62 70307- (2025)
+
+Kininogen Enhances Seizure Susceptibility Possibly through Bradykinin-induced Modulation of Calcium Transients in Glutamatergic and GABAergic Neurons
+by
+Ghosh A., Huang J. , Wang Q. , Gong Y. , Jain S. , Thakur A. , De A. , Gong M. , Kiyohara Y. , Hu J. , Jin L. , Bandyopadhyay S. , Chen F. , S L. Frontiers in Pharmacology 16 - (2025)
+
+Persistent spiking activity in neuromorphic circuits incorporating post-inhibitory rebound excitation
+by
+Hore A., Bandyopadhyay S. , Chakrabarti S. Journal of Neural Engineering 21 - (2024)
+
+Prenatal exposure of azadiradione leads to developmental disabilities
+by
+Jana S., Das S. , Giri B. , Archak R. , Bandyopadhyay S. , Jana N.  R. Molecular Neurobiology 62 3601-3614 (2024)
+
+Differential encoding of two-tone harmonics in the male and female mouse auditory cortex
+by
+De A., Agawalla S. , Kaushik R. , Mandal D. , Bandyopadhyay S. Journal of Neuroscience 44 - (2024)
+
+Predictive Mouse Ultrasonic Vocalization Sequences: Uncovering Behavioral Significance, Auditory Cortex Neuronal Preferences, and Social Experience-Driven Plasticity
+by
+Agarwalla S., De A. , Bandyopadhyay S. Journal of Neuroscience  - (2023)
+
+Contribution of the ventral pouch in the production of mouse ultrasonic vocalizations
+by
+S A., Agarwalla S. , Bhattacharya A. , Bandyopadhyay S. Physical Review E 107 024412- (2023)
+
+A Judicious Approach of Exploiting Polyurethane-Urea Based Electrospun Nanofibrous Scaffold for Stimulated Bone Tissue Regeneration through Functionally Nobbled Nanohydroxyapatite
+by
+Ghorai S. K., Roy T. , Maji S. , Guha Ray P. , Sarkar K. , Dutta  A. , De A. , Bandyopadhyay S. , Dhara S. , Chattopadhyay S. Chemical Engineering Journal 429 - (2022)
+
+Sub-second Temporal Magnetic Field Microscopy Using Quantum Defects in Diamond
+by
+Parashar M., Bathla A. , Shishir D. , Gokhale A. , Bandyopadhyay S. , Saha K. Scientific Reports 12 1-13 (2022)
+
+Separate functional subnetworks of excitatory neurons show preference to periodic and random sound structures. (*equal contribution).
+by
+Mehra *., Mukesh *. , Bandyopadhyay S. Journal of Neuroscience 42 3165-3183 (2022)
+
+Earliest experience of a relatively rare sound but not a frequent sound causes long term changes in the adult auditory cortex
+by
+Mehra M., Mukesh A. , Bandyopadhyay S. Journal of Neuroscience 42 1454-1476 (2022)
+
+Nonlinear Classification of Emotion from EEG Signal Based on Maximized Mutual Information
+by
+Ghosh S. M., Bandyopadhyay S. , Mitra D. Expert Systems with Applications 185 - (2021)
+
+Differential rapid plasticity in auditory and visual responses in the primarily multisensory orbitofrontal cortex
+by
+Sharma S., Bandyopadhyay S. eNeuro 7 - (2020)
+
+Parallel lemniscal and non-lemniscal sources control auditory responses in the orbitofrontal cortex (OFC)
+by
+Srivastav H. K., Bandyopadhyay S. eNeuro 7 - (2020)
+
+Axon hillock currents enable single-neuron-resolved 3D reconstruction using diamond nitrogen-vacancy magnetometry
+by
+Parashar M., Saha K. , Bandyopadhyay S. Communications Physics 3 - (2020)
+
+Male-Specific Alterations in Structure of Isolation Call Sequences of Mouse Pups with 16p11.2 Deletion
+by
+Agarwalla S., Arroyo N.  S., Long N.  E., O T.  W., Abel T. , Bandyopadhyay *. Genes Brain and Behavior  - (2020)
+
+Converting waste Allium sativum peel to nitrogen and sulphur co-doped photoluminescence carbon dots for solar conversion, cell labeling, and photobleaching diligences: A path from discarded waste to value-added products
+by
+Das P., Ganguly S. , Maity P.  P., Srivastava H.  K., Bose M. , Dhara S. , Bandyopadhyay S. , Das A.  K., Banerjee S. , Das N.  C. Journal of Photochemistry and Photobiology: B Biology 197 - (2019)
+
+One and Two-Photon Uncaging: Carbazole containing inbuilt o-HydroxycinnamatePhotoremovable Protecting Group for Dual (Similar or Different) Release of Alcohols with Real-Time Monitoring
+by
+Datta P. K., Pradeep N.  D., Venkatesh Y. , Srivastava H.  K., Bhattacharya S. , Mehra M. , Bandyopadhyay S. Organic letters 20 2241-2244 (2018)
+
+Ncm, a Photolabile Group for Preparation of Caged Molecules: Synthesis and Biological Application
+by
+Muralidharan S., Dirda N.  D., Katz E.  J., Tang C.  M., Bandyopadhyay S. , Kanold P.  O., Kao J.  P. PLOS One 11(10): e0163937 - (2016)
+
+Frontal cortex activation causes rapid plasticity of auditory cortical processing (*equal contribution)
+by
+Winkowski, D.E.*, Bandyopadhyay, S.*, Shamma, S.A., Kanold, P.O. Journal of Neuroscience 33(46) 18134-18148 (2013)
+
+Nonlinear temporal receptive fields of neurons in the dorsal cochlear nucleus.
+by
+Bandyopadhyay, S. and Young E.D. Journal of Neurophysiology 110 2414-2425 (2013)
+
+Changing microcircuits in the subplate of the neonatal cortex.
+by
+Viswanathan, S., Bandyopadhyay, S., Kao, J.Y., Kanold P.O. Journal of Neuroscience 32(5) 1589-601 (2012)
+
+Dichotomy of functional organization in the mouse auditory cortex
+by
+Bandyopadhyay, S., Shamma, S.A. and Kanold P.O. Nature Neuroscience 13(3) 361-8 (2010)
+
+Evaluation of different mutual information estimation measures in short and noisy time series.
+by
+Khan, S., Bandyopadhyay, S., Ganguly, A.R., Saigal, S., Erickson III, D.J., Protopopescu, V. and Ostrouchov, G. Physical Review E 76 - (2007)
+
+Spectral contrast and nonlinearity in the dorsal cochlear nucleus neurons.
+by
+Reiss, L.A.J., Bandyopadhyay, S. and Young, E.D. Journal of Neurophysiology 98 2133 - 2143 (2007)
+
+A receptive field for dorsal cochlear nucleus neurons at multiple sound levels
+by
+Bandyopadhyay, S., Reiss, L.A.J. and Young, E.D. Journal of Neurophysiology 98 3505 - 3515 (2007)
+
+Nonlinear statistics reveals stronger ties between ENSO and the tropical hydrological cycle
+by
+Khan, S., Ganguly, A.R., Bandyopadhyay, S., Saigal, S., Erickson III, D.J., Protopopescu, V. and Ostrouchov, G. Geophysical Research Letters 33 - (2006)
+
+Discrimination of voiced stop consonants based onuditory nerve discharges
+by
+Bandyopadhyay, S. and Young E.D. Journal of Neuroscience 24(2) 531-541. (2004)
+
+Book Chapter/Section
+
+Hearing, from Sensory Processing to Perception
+by
+Bandyopadhyay, S., Reiss, L.A.J. and Young, E.D. Spectral edges as optimal stimuli for Dorsal Cochlear Nucleus  43-50 (2007)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Connectivity and role of inhibitory neurons in auditory perception
+Audio visual integration and learning - implications for dyslexia
+Understanding Vocalization Development Deficits in Mouse Models of Autism Spectrum Disorders-Role of Subplate Neurons (SGIGC-2015)
+Development of Sensory Inputs to the Frontal Cortex in Mouse Model of Autism Spectrum Disorders
+Processing of Complex Sound Signals including Vocalizations in Mice Models of Autism and Different types of Sensorineural Hearing Loss
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+NIR-Light Responsive Systems: Single and Dual (Simultaneous and Sequential) Release of Anticancer Drugs
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Adarsh Mukesh (2023)
+
+Area of Research:
+Auditory Neurophysiology
+
+Thesis Title:
+Recurrent Micro-scale Sub-networks of Excitatory and Specific Inhibitory Neuron Types in Processing Spectral and Temporal Structures in Sound Streams
+
+
+
+
+
+Archita Hore (2025)
+
+Area of Research:
+Electronic Circuits and Signal Processing
+
+Thesis Title:
+CMOS Circuits of Cortical Neurons and Synapses: Towards Hardware for Mimicking Human Cognition
+
+
+
+
+
+Hemant Kumar Srivastava (2021)
+
+Area of Research:
+Neurobiology
+
+Thesis Title:
+Characterization of Auditory Responses and Pathways Involved in the Mouse Orbitofrontal Cortex
+
+
+
+
+
+Madhur Parashar (2023)
+
+Area of Research:
+Neurobiology
+
+Thesis Title:
+Development of Magnetometry based Functional Single Neuron Resolution Imaging
+
+
+
+
+
+Muneshwar Mehra (2021)
+
+Area of Research:
+Neuro Physiology
+
+Thesis Title:
+Earliest Experience of Relatively Rare but not Frequent Sounds Cause Long Term Changes in the Adult Auditory Cortex
+
+
+
+
+
+Sudha Sharma (2021)
+
+Area of Research:
+Neurophysiology
+
+Thesis Title:
+Investigation of the Multisensory Nature of a Higher and Lower Order Cortical Region of the Mouse Neocortex
+
+
+
+
+
+Swapna Agarwalla (2022)
+
+Area of Research:
+Auditory Neurophysiology
+
+Thesis Title:
+Experience Dependent Encoding of Mouse Vocalization Sequences in the Primary Auditory Cortex
+
+
+
+
+
+Yuvarani M S (2022)
+
+Area of Research:
+Neurobiology
+
+Thesis Title:
+Atypical Motor Cortical Microcircuitry Development Dependent, Altered Context-Specific Vocalization Structure in A Mouse Model of Autism Spectrum Disorders
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,28 @@
+CS60044Course name
+PERF. EVAL.Offered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+{{{semester}}}
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Review of probability and statistics, stochastic processes, Markov Models,
+Parameter estimation and hypothesis testing. Models of information systems,
+introduction to reliability measures. Estimation of MTF and other reliability
+parameters. Software metrics and software reliability models. Queuing network
+models, Workload design, Benchmarks, Estimations of performance metrics, case
+studies.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

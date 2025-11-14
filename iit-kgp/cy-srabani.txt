@@ -1,0 +1,1046 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Chemistry
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+
+
+
+
+Anoop Ayyappan
+
+
+
+
+
+Avik Samanta
+
+
+
+
+
+Biswarup Jash
+
+
+
+
+
+C Retna Raj
+
+
+
+
+
+Debashis Ray
+
+
+
+
+
+Dibakar Dhara
+
+
+
+
+
+Ganesan Mani
+
+
+
+
+
+Ganesh Venkataraman
+
+
+
+
+
+Joykrishna Dey
+
+
+
+
+
+Kiran Ramakant Gore
+
+
+
+
+
+Kumar Biradha
+
+
+
+
+
+Madhab Chandra Das
+
+
+
+
+
+Manish Bhattacharjee
+
+
+
+
+
+Mintu Halder
+
+
+
+
+
+Modhu Sudan Maji
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+
+
+
+
+Nilmoni Sarkar
+
+
+
+
+
+Nirmalya Bag
+
+
+
+
+
+Partha Pratim Jana
+
+
+
+
+
+Piyush Mishra
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+
+
+
+
+Rajarshi Samanta
+
+
+
+
+
+Rambabu Reddi
+
+
+
+
+
+Sabyashachi Mishra
+
+
+
+
+
+Samik Nanda
+
+
+
+
+
+Sanjib Kumar Patra
+
+
+
+
+
+Sanjoy Bandyopadhyay
+
+
+
+
+
+Santanu Panda
+
+
+
+
+
+Shubhendu Palei
+
+
+
+
+
+Srabani Taraphder
+
+
+
+
+
+Sukanta Mandal
+
+
+
+
+
+Suman Kalyan Samanta
+
+
+
+
+
+Swagata Dasgupta
+
+
+
+
+
+Tapas Debsharma
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Srabani Taraphder
+
+
+
+Professor
+
+Chemistry
+
+
++91-3222-283336
+
+
+srabani@chem.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Theoretical chemistry
+
+Molecular simulation
+
+Modelling and Simulation
+
+Computational chemistry
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+The research interest of Prof. Srabani Taraphder centers around computer simulation studies of simple charge transfer reactions in complex environment such as enzymes, their mutational  variants and functionalized carbon nanotubes. The group has developed and used extensive computational methods of studying proton transfer reactions using a wide range of simulation methods including: classical and quantum mechanical-molecular mechanical (QM-MM) molecular dynamics simulations; Monte Carlo sampling of high dimensional protein conformational space; Transition path sampling simulations of rare dynamical events in proteins; Determination of reaction coordinates using  machine learning based methods; Estimation of free energy and rate along the reaction coordinate of conformational transitions;  Multi-dimensional property space analysis for classification of folded and unfolded conformations of proteins; Path search analysis in multi-dimensional property space. Our major aim is to elucidate the structure-function relationship of proteins and nanoscale systems in terms of the overall free energy cost of a reaction catalyzed/supported by these systems.
+
+
+All Publications
+
+
+Molecular Modeling of Glycosylated Catalytic Domain of Human Carbonic Anhydrase IX
+by
+Dey R., Taraphder S.  Journal of Physical Chemistry B 128 11054-11068 (2024)
+
+Structure and Dynamics of the Isozymes II and IX of Human Carbonic Anhydrase
+by
+Rai D., Khatua S., Taraphder S.  ACS Omega 7 31149-31166 (2022)
+
+Structure and non-reactive dynamics of the dimeric catalytic domain of human carbonic anhydrase IX
+by
+Rai D., Taraphder S.  Chemical Physics Impact 8 100625- (2024)
+
+A Case Study on the Use of Binding Free Energies to Screen Inhibitors of Human Carbonic Anhydrase II
+by
+Khatua S., De Bhowmik T., Taraphder S.  ChemPhysChem  e2022007- (2023)
+
+Dynamics of an inhibitor at and away from an out-of-active site binding location in human carbonic anhydrase II
+by
+Taraphder S., Khatua S.  Chemical Physics Impact 7 100329-100329 (2023)
+
+In the Footsteps of an Inhibitor Unbinding from the Active Site of Human Carbonic Anhydrase II
+by
+Khatua S., Taraphder S.  Journal of Biomolecular Structure and. Dynamics 41 3187-3204 (2023)
+
+In silico approaches to biomacromolecules through conformational dynamics and catalysis
+by
+Rai D., Khatua S., Paul T.K., Taraphder S.  In-Silico Approaches to Macromolecular Chemistry  265-312 (2023)
+
+pH-Dependent Structure and Dynamics of the Catalytic Domains of Human Carbonic Anhydrase II and IX
+by
+Rai D., Mondal D. , Taraphder S.  Journal of Physical Chemistry B 127 10279-10294 (2023)
+
+pH-Dependent Structure and Dynamics of the Catalytic Domains of Human Carbonic Anhydrase II and IX
+by
+Taraphder S., Rai D. , Mondal D.  Journal of Physical Chemistry B 127 10279-10294 (2023)
+
+Nonlinear Reaction Coordinate of an Enzyme Catalyzed Proton Transfer Reaction
+by
+Paul T.K., Taraphder S.  Journal of Physical Chemistry B 126 1413-1425 (2022)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Computer Simulation Studies on the pH Dependent Structure and Dynamics of Carbonic Anhydrase IX
+Science and Engineering Research Board (SERB)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Bhrigu Chakraborty
+
+Area of Research:
+Computational Chemistry
+
+
+
+
+
+Dulal Mondal
+
+Area of Research:
+Computer Simulation Studies of Complex Systems
+
+
+
+
+
+Kriti Shukla
+
+Area of Research:
+Computer Simulation Studies of Complex Systems
+
+
+
+
+
+Ritwika Dey
+
+Area of Research:
+Bioorganic Chemistry
+
+
+
+
+
+Sudipti Priyadarsinee
+
+Area of Research:
+Biophysical Chemistry
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Professor A K Chandra Memorial Award
+
+Fellow of West Bengal Academy of Science & Technology
+
+Third Charusita Chakravarty Memorial Lecture Award
+
+INSA Teachers Award
+
+Indo-US Fellowship IUSSTF
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Molecular Modeling of Glycosylated Catalytic Domain of Human Carbonic Anhydrase IX
+by
+Dey R., Taraphder S. Journal of Physical Chemistry B 128 11054-11068 (2024)
+
+Structure and non-reactive dynamics of the dimeric catalytic domain of human carbonic anhydrase IX
+by
+Rai D., Taraphder S. Chemical Physics Impact 8 100625- (2024)
+
+In the Footsteps of an Inhibitor Unbinding from the Active Site of Human Carbonic Anhydrase II
+by
+Khatua S., Taraphder S. Journal of Biomolecular Structure and. Dynamics 41 3187-3204 (2023)
+
+Dynamics of an inhibitor at and away from an out-of-active site binding location in human carbonic anhydrase II
+by
+Taraphder S., Khatua S. Chemical Physics Impact 7 100329-100329 (2023)
+
+A Case Study on the Use of Binding Free Energies to Screen Inhibitors of Human Carbonic Anhydrase II
+by
+Khatua S., De Bhowmik T., Taraphder S. ChemPhysChem  e2022007- (2023)
+
+pH-Dependent Structure and Dynamics of the Catalytic Domains of Human Carbonic Anhydrase II and IX
+by
+Taraphder S., Rai D. , Mondal D. Journal of Physical Chemistry B 127 10279-10294 (2023)
+
+pH-Dependent Structure and Dynamics of the Catalytic Domains of Human Carbonic Anhydrase II and IX
+by
+Rai D., Mondal D. , Taraphder S. Journal of Physical Chemistry B 127 10279-10294 (2023)
+
+Structure and Dynamics of the Isozymes II and IX of Human Carbonic Anhydrase
+by
+Rai D., Khatua S., Taraphder S. ACS Omega 7 31149-31166 (2022)
+
+Nonlinear Reaction Coordinate of an Enzyme Catalyzed Proton Transfer Reaction
+by
+Paul T.K., Taraphder S. Journal of Physical Chemistry B 126 1413-1425 (2022)
+
+Molecular modelling of two coordination states of Zn(II) ion at the active site of human carbonic anhydrase II
+by
+Paul T.K., Taraphder S. Chemical Physics 549 111281- (2021)
+
+Coordination Dynamics of Zinc Triggers the Rate Determining Proton Transfer in Human Carbonic Anhydrase II
+by
+Paul T. K., Taraphder S. ChemPhysChem 21 1455-1473 (2020)
+
+Novel Thiazoline-phenothiazine Based Push-Pull Molecules as Fluorescent Probes for Volatile Acids Detection
+by
+Chaudhury S., Mukherjee M. , Paul T.  K., Taraphder S. , Milton M. J. Photochem. PhotoBiol. A: Chemistry 397 112509- (2020)
+
+Orthogonal order parameters to model the reaction coordinate of an enzyme catalyzed reaction
+by
+Paul S., Paul T.K., Taraphder S. Journal of Molecular Graphics and Modelling 90 18-32 (2019)
+
+Novel Phenothiazine-5-oxide Based Push-Pull Molecules: Synthesis and Fine-Tuning of Electronic, Optical and Thermal Properties
+by
+Taraphder S., Chaudhary S. , Mukherjee M. , Paul T.  K., Bishnoi S. ,  Milton M.  D. ChemistrySelect 3 5073-5081 (2018)
+
+Reaction Coordinate, Free Energy and Rate of Intramolecular Proton Transfer in Human Carbonic Anhydrase II
+by
+Taraphder S., Paul S. , Paul T.  K. Journal of Physical Chemistry B 122 2851-2866 (2018)
+
+Small Nonplanar Phenothiazine-5-oxide-Based Molecules: Structural Characterization, Photophysical, Thermal and Computational Studies
+by
+Bishnoi S., Milton M.  D., Paul T.  K., Pal A.  K., Taraphder S. ChemistrySelect 2 3084-3092 (2017)
+
+Unfolding intermediates of the mutant His-107-Tyr of human carbonic anhydrase II
+by
+Taraphder S., Halder P. , Paul T.  K., Khatua S. Journal of Chemical Sciences (Special Issue on Theoretical Chemistry/Chemical Dynamics) (Invited article) 129 1031-1044 (2017)
+
+Functionalized Single Walled Carbon Nanotubes as Template for Water Storage Device
+by
+Sanjib Paul and Srabani Taraphder Chem. Phys. 479 42-52 (2016)
+
+Identification of Putative Unfolding Intermediates of the Mutant His-107-Tyr of Human Carbonic Anhydrase II in a Multidimensional Property Space
+by
+Puspita Halder and Srabani Taraphder Proteins Structure Function & Bioinformatics 84 726-743 (2016)
+
+Coupling Protein Dynamics with Proton Transport in Human Carbonic Anhydrase II
+by
+Srabani Taraphder, C. Mark Maupin, Jessica M. J. Swanson, and Gregory A. Voth J. Phys. Chem. B 120 8389-8404 (2016)
+
+Determination of the Reaction Coordinate for a Key Conformational Fluctuation in Human Carbonic Anhydrase II
+by
+Sanjib Paul and Srabani Taraphder J. Phys. Chem. B 119 11403-11415 (2015)
+
+Structure and Dynamics of Water inside Endohedrally Functionalized Carbon Nanotubes
+by
+Paul S., Abi T.  G., Taraphder S. J. Chem. Phys. 140 1845111-18451115 (2014)
+
+Modeling the structure and proton transfer pathways of the mutant His-107-Tyr of human carbonic anhydrase II
+by
+Halder P., Taraphder S. Journal of Molecular Modeling 19 289-298 (2013)
+
+Proton affinity of polar amino acid sidechain analogues anchored to the outer wall of single walled carbon nanotubes
+by
+Abi T. G., Karmakar T. , Taraphder S. Computational and Theoretical Chemistry 1010 53-66 (2013)
+
+Understanding proton affinity of tyrosine sidechain in hydrophobic confinement
+by
+Abi T. G., Karmakar T. , Taraphder S. J. Chem. Sci. (Invited Article) 124 59-63 (2012)
+
+Proton transfer reactions in carbon nanotubes endohedrally functionalized with selected polar amino acid sidechains
+by
+Abi T. G., Taraphder S. Chemical Physics 405 107-116 (2012)
+
+Chemical Rescue of Enzymes: Proton Transfer in Mutants of Human Carbonic Anhydrase II
+by
+C. Mark Maupin, Norberto Castillo, Srabani Taraphder, Chingkuang Tu, Robert McKenna, David N. Silverman and Gregory A. Voth J. Am. Chem. Soc. 133 6223-6234 (2011)
+
+Transition Path Sampling Study of the Conformational Fluctuation of His-64 in Human Carbonic Anhydrase II
+by
+Arijit Roy and Srabani Taraphder J. Phys. Chem. B 113 12555-12564 (2009)
+
+Proton Affinities of Some Amino Acid Side Chains in a Restricted Environment
+by
+T.G. Abi, Amit Anand and Srabani Taraphder J. Phys. Chem. B 113 9570-9576 (2009)
+
+A Theoretical Study on the Detection of Proton Transfer Pathways in Some Mutants of Human Carbonic Anhydrase II
+by
+Arijit Roy and Srabani Taraphder J. Phys. Chem. B 112 13597-13607 (2008)
+
+Identification of Proton-Transfer Pathways in Human Carbonic Anhydrase II
+by
+Arijit Roy and Srabani Taraphder J. Phys. Chem. B 111 10563-10576 (2007)
+
+Book Chapter/Section
+
+In silico approaches to biomacromolecules through conformational dynamics and catalysis
+by
+Rai D., Khatua S., Paul T.K., Taraphder S. In-Silico Approaches to Macromolecular Chemistry  265-312 (2023)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+COMPUTER SIMULATION STUDIES OF PROTON TRANSFER REACTIONS IN PROTEINS LIKE CARBONIC ANHYDRASE
+THEORETICAL MODELLING OF THE ROLE OF HYDRATION IN PROTON TRANSFORMER PROCESSES IN PROTEINS
+COMPUTER SIMULATION STUDIES ON THE ROLE OF PROTEIN MOTIONS ON ENZYME CATALYZED PROTON TRANSFER REACTION.
+Inhibition of Enzymes by Small Molecules: Reaction Coordinates, Free Energy and Rates from Computer Simulation Studies
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Divya Rai (2024)
+
+Area of Research:
+Theoretical Physical Chemistry
+
+Thesis Title:
+Computer Simulation Studies on the Structure and Dynamics of the Catalytic Domain of Human Carbonic Anhydrase IX
+
+
+
+
+
+Sanjib Paul (2018)
+
+Area of Research:
+Theoretical Physical Chemistry
+
+Thesis Title:
+Computer Simulation Studies on the Dynamics of Water and Polar Amino Acid Sidechains in Complex Cavities
+
+
+
+
+
+Satyajit Khatua (2023)
+
+Area of Research:
+Computer Simulation Studies of Complex Systems
+
+Thesis Title:
+Effects of Unfolding, Multiple Protonation States and Ligand Unbinding on the Function of Human Carbonic Anhydrase II
+
+
+
+
+
+Tanmoy Kumar Paul (2020)
+
+Area of Research:
+Theoretical Physical Chemistry
+
+Thesis Title:
+Reaction Coordinate, Free Energy and Kinetics of the Rate Determining Proton Transfer Reaction of Human Carbonic Anhydrase II
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

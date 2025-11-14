@@ -1,0 +1,1048 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rajarshi Roy
+
+
+
+Associate Professor
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-283558
+
+
+royr@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Quantum Communications
+
+Telecommunication Systems and Networks
+
+5G/6G Communications
+
+Cyber physical systems
+
+Performance Evaluation
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+A professorial career that involves never ending search for truth, should build strong research. I do work on performance analysis and resource allocation issues in communication networks. I wish to continue publishing on computer networking, network coding, Energy Efficient cooperative communication, and network optimization. We use mathematical methods from related scientific areas of graph theory, dynamic graphs, MDPs, decentralized distributed learning in multi agent systems, mechanism design to ensure targeted desirable emergence, queuing models and optimization. Applications like sensor network to secure intelligent infrastructure, modeling computational trust over an electronic social network, evolution of cooperation in ad hoc networks certainly draws my attention. Cognitive and cooperative Communication, network coding, optimization based stack design incorporating new technologies, self-deployment in mobile sensor networks are some of my current research focuses. Our research area initially emerged as performance analysis and application of optimal control in networks. Thie conceptual gaps as they emerge with advancements of new technologies like cognitive systems, adaptive beam forming, 5G and millimeter wave hardware, nanotechnologies are being addressed now. This process as it unfolds itself defines our ever evolving research agenda.
+
+
+All Publications
+
+
+Performance Analysis of Feedback-Based Network-Coded Systems for Broadcast
+by
+Giri S., Roy R.  IEEE Transactions on Vehicular Technology 70 2544-2560 (2021)
+
+A Semi-Blind Channel Estimation Algorithm for Massive MIMO Systems
+by
+Mawatwal K., Sen D. , Roy R.  IEEE Wireless Commun. Letters 6(1) 70-73 (2017)
+
+A state based resource allocation game for distributed optimization in 5g small-cell networks
+by
+Mawatwal K., Roy R., Sen D.  IEEE Transactions on Vehicular Technology 70 12072-12087 (2021)
+
+Deadline-Aware Scheduling for Maximizing Information Freshness in Industrial Cyber-Physical System
+by
+Sinha D., Roy R.  IEEE Sensors Journal 21 381-393 (2021)
+
+Feedback-Based Network Coding for Broadcast: Queueing Analysis
+by
+Giri S., Roy R.  IEEE Communications Letters 25 3229-3233 (2021)
+
+Optimal scheduling for maximizing information freshness and system performance in industrial cyber physical systems
+by
+Sinha D., Roy R.  Computer Communications 169 33-47 (2021)
+
+A Survey on Energy Efficient Cellular Mobile Communication
+by
+Karmakar P., Rajakumar R.V., Roy R.  Wireless Personal Communications 120 1475-1500 (2021)
+
+On NACK-Based rDWS Algorithm for Network Coded Broadcast
+by
+Giri S., Roy R.  Entropy 21 905-938 (2019)
+
+Scheduling Status Update for Optimizing Age of Information in the context of Industrial Cyber-physical Systems
+by
+Sinha D., Roy R.  IEEE Access 7 95677-95695 (2019)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Shakti Sangram Behera
+
+Area of Research:
+Communication and Control
+
+
+
+
+
+Swati Swayamsiddha
+
+Area of Research:
+Wireless Communication
+
+
+
+
+
+Swetapadma Nayak
+
+Area of Research:
+Wireless Communication
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Senior Member, IEEE
+
+Full Scholarship for PhD study
+
+NTS Scholarship
+
+JBNSTS Scholarship
+
+Ed Board IETE TecRev IETE JRes
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Adaptive Threshold Based Joint AgeSpace Congestion Control for Steady Age Performance with Desirable Information Flow
+by
+Behera S. S., Roy R. IEEE Transactions on Vehicular Technology Early Access 1-16 (2025)
+
+A state based resource allocation game for distributed optimization in 5g small-cell networks
+by
+Mawatwal K., Roy R., Sen D. IEEE Transactions on Vehicular Technology 70 12072-12087 (2021)
+
+A Survey on Energy Efficient Cellular Mobile Communication
+by
+Karmakar P., Rajakumar R.V., Roy R. Wireless Personal Communications 120 1475-1500 (2021)
+
+Deadline-Aware Scheduling for Maximizing Information Freshness in Industrial Cyber-Physical System
+by
+Sinha D., Roy R. IEEE Sensors Journal 21 381-393 (2021)
+
+Feedback-Based Network Coding for Broadcast: Queueing Analysis
+by
+Giri S., Roy R. IEEE Communications Letters 25 3229-3233 (2021)
+
+Optimal scheduling for maximizing information freshness and system performance in industrial cyber physical systems
+by
+Sinha D., Roy R. Computer Communications 169 33-47 (2021)
+
+Performance Analysis of Feedback-Based Network-Coded Systems for Broadcast
+by
+Giri S., Roy R. IEEE Transactions on Vehicular Technology 70 2544-2560 (2021)
+
+Performance analysis of a SAGE-Based semi-blind channel estimator for pilot contaminated MU Massive MIMO Systems
+by
+Mawatwal K., Sen D., Roy R. IEEE Access 8 46682-46700 (2020)
+
+Reviewing Cyber-Physical System as a Part of Smart Factory in Industry 4.0
+by
+Sinha D., Roy R. IEEE Engineering Management Review 48 103-117 (2020)
+
+Scheduling Status Update for Optimizing Age of Information in the context of Industrial Cyber-physical Systems
+by
+Sinha D., Roy R. IEEE Access 7 95677-95695 (2019)
+
+On NACK-Based rDWS Algorithm for Network Coded Broadcast
+by
+Giri S., Roy R. Entropy 21 905-938 (2019)
+
+Reliability benefit of network coding and cooperative communication
+by
+Roy A., Roy R. Physical Communication 29 217-229 (2018)
+
+A Semi-Blind Channel Estimation Algorithm for Massive MIMO Systems
+by
+Mawatwal K., Sen D. , Roy R. IEEE Wireless Commun. Letters 6(1) 70-73 (2017)
+
+Optimal wireless sensor network information coverage using Particle Swarm Optimization method
+by
+Rout M., Roy R. International Journal of Electronics Letters 5 491-499 (2017)
+
+HSSEC strategy for decode-and-forward-relaying systems over Nakagami-m fading channels.
+by
+Swaminathan R., Roy R. IET Communications 10 2621-2635 (2016)
+
+Performance Comparison of Selection Combining With Full CSI and Switch-and-Examine Combining With and Without Post-Selection
+by
+Swaminathan R., Roy R. , Selvaraj M.  D. IEEE Trans. Vehicular Technology 65 3217-3230 (2016)
+
+Self-Deployment of Mobile Sensors to Achieve Target Coverage in the Presence of Obstacles
+by
+Rout M., Roy R. IEEE Sensors Journal 16 5837-5842 (2016)
+
+Self-Deployment of Randomly Scattered Mobile Sensors to Achieve Barrier Coverage
+by
+Rout M., Roy R. IEEE Sensors Journal 16 6829-6830 (2016)
+
+Joint Antenna and Relay Selection Strategies for Decode-and-Forward Relay Networks
+by
+Swaminathan R., Karagiannidis G.  K., Roy R. IEEE Trans. on Vehicular Technology 65 9041-9056 (2016)
+
+Dynamic deployment of randomly deployed mobile sensor nodes in the presence of obstacles
+by
+Rout M., Roy R. Ad Hoc Networks 46 12-22 (2016)
+
+On the Error and Outage Performance of Decode-and-Forward Cooperative Selection Diversity System With Correlated Links
+by
+Swaminathan R., Selvaraj M.  D., Roy R. IEEE Trans. Vehicular Technology 64 3578-3593 (2015)
+
+Parallel Glauber dynamics-based scheduling in static wireless grid networks with polynomially fading interference
+by
+Kataria P., Roy R. IET Electronics Letters 51 1948-1950 (2015)
+
+Exact Error Analysis of MPAM Signaling  for  a Cooperative  Diversity System with Correlated  Links  Using Paired Error Approach
+by
+Swaminathan R., Selvaraj M.  D., Roy R. IEEE Communication Letter 18 273-276 (2014)
+
+Network Coding-aware Lifetime Maximal routing in Multi-hop Static Wireless Ad-hoc Networks
+by
+Salim R., Roy R. JOURNAL OF COMMUNICATIONS SOFTWARE AND SYSTEMS 10 1-13 (2014)
+
+Performance Analysis of Relay-Assisted Cooperative Systems in Correlated Fading Channels
+by
+Datta S. N., Gangopadhyay R. , Chakrabarti S. , Roy R. Wireless Personal Communications 78 1441-1454 (2014)
+
+An evolutionary programming algorithm for survivable routing and wavelength assignment in transparent optical networks.
+by
+Urmila Bhanja, Sudipta Mahapatra, Rajarshi Roy: Information Science Vol. 222, Elsevier 634-647 (2013)
+
+FWM aware Evolutionary Programming Algorithm for Transparent Optical Networks
+by
+Bhanja U., Mahapatra S. , Roy R. Photonic Network Communication 23 285-299 (2012)
+
+Comprehensive Error Analysis of Multi-Antenna Decode-and-Forward Relay in Fading Channels
+by
+Datta S. N., Chakrabarti S. , Roy R. IEEE Communications Letters 16 47-49 (2012)
+
+A comprehensive error performance analysis of distributed selection combining with multi- antenna amplify-and-forward relay over Nakagami-m fading channels
+by
+Datta S., Chakrabarti S. , Roy R. IET Electronics Letter 46 1523-1525 (2010)
+
+Efficient Routing in Ad Hoc Network using Multiple Disjoint Energy Aware Minimum Connected Dominating Sets
+by
+Acharya T., Roy R. Foundations of Computing and Decision Sciences 35 145-170 (2010)
+
+ARQ-based switched antenna diversity in Markov channels
+by
+Chakraborty S. S., Roy R. , De S. IET Electronics Letters, 44 1475-1476 (2008)
+
+Bottom-Up Construction of Bluetooth Topology under a Traffic-Aware Scheduling Scheme.
+by
+Roy R., Kumar M. , Sharma N.  K., Sural S. IEEE Trans. Mob. Comput. 6 72-86 (2007)
+
+Efficient buffer sharing in shared memory ATM systems with space priority traffic.
+by
+Roy R., Panwar S.  S. IEEE Communications Letters 6 162-164 (2002)
+
+Conferences
+
+HLF-D*: An Approximate Greedy Policy for Age-based Information Freshness of Real-time Updates
+by
+Sinha D., Roy R. IEEE International Conference on Communications  - (2021)
+
+Packet dropping and decoding statistics for linear network coded broadcast with feedback
+by
+Giri S., Roy R. Proceedings of the 43rd Annual IEEE Conference on Local Computer Networks, LCN Workshops 2018  70-77 (2019)
+
+An Iterative SAGE Based Semi-Blind Channel Estimation for Massive MIMO
+by
+Mawatwal K., Sen D. , Roy R. IEEE GLOBECOM 16, December 04-08, Washington DC, USA,  1-6 (2016)
+
+Performance analysis of triple correlated selection combining for cooperative diversity systems
+by
+Swaminathan R., Roy R. , Selvaraj M.  D. ICC, 2013  5483-5488 (2013)
+
+Maximum Lifetime Routing in Wireless Sensor networks minimizing various chemical limitations of the sensor battery
+by
+Roy R., Padmanabh K. CCNC  525-529 (2007)
+
+Analysis of TCP congestion control using a fluid model.
+by
+Roy R., Mudumbai R.  C., Panwar S.  S. ICC, 2001  2396-2403 (2001)
+
+Book Chapter/Section
+
+Nature-Inspired-Algorithms-Based Cellular Location Management: Scope and Applications
+by
+Swayamsiddha S., Singhal C. , Roy R. Handbook of Research on Modeling, Analysis, and Application of Nature-Inspired MetaheuristicAlgorithms  346-362 (2017)
+
+Studies in Virtual Communities, Blogs, and Modern Social Networking: Measurements, Analysis, and Investigations (Journal version appeared in  International Journal of Virtual Communities and Social Networking)
+by
+Purnendu Karmakar and Rajarshi Roy Chapter 6: Evolution of Trust and Formation of Preference Clusters in Distributed Networked Structure  62-96 (2013)
+
+
+Multicommodity Flow Based Maximum Lifetime Routing in Wireless Sensor Network
+by
+Kumar Padmanabh, Rajarshi Roy IEEE ICPADS  187-194 (2006)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Energy efficient routing
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+ENERGY EFFICIENT RADIO FOR NEXT GENERATION CELLULAR
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Devarpita Sinha (2022)
+
+Area of Research:
+Communication Networks
+
+Thesis Title:
+Information Centric Control of Wireless Networked Cyber-Physical System for Industry 4.0
+
+
+
+
+
+Khushboo Mawatwal (2021)
+
+Area of Research:
+Large MIMO Networks
+
+Thesis Title:
+Channel Estimation and Resource Allocation in Massive MIMO Small-cell Networks
+
+
+
+
+
+Mrutyunjay Rout (2017)
+
+Area of Research:
+Optimal control and communication problems for energy contrained wireless networks
+
+Thesis Title:
+Efficient Deployment of Multi-agent Mobile wireless Sensing System for Various Coverage Problems
+
+
+
+
+
+Sovanjyoti Giri (2022)
+
+Area of Research:
+Complex Communication Network
+
+Thesis Title:
+Feedback-Based Network Coding for Next-Generation Wireless Broadcast
+
+
+
+
+
+Swaminathan R (2016)
+
+Area of Research:
+WIRELESS COMMUNICATIONS
+
+Thesis Title:
+Cooperative Communication with Decode-and-Forward Relaying
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

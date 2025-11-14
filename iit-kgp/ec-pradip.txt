@@ -1,0 +1,1145 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pradip Mandal
+
+
+
+Professor
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-283562
+
+
+pradip@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+On-chip power management circuits
+
+Circuits in signal acquisition front-end
+
+Design automation of analog VLSI circuit
+
+Analog and Mixed-Signal Circuits
+
+Interface circuits in high-speed link
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+The area of my research work is Analog CMOS VLSI Circuit/System Design. Activities in my research team can be broadly classified in to two categories. The first one involves architecture development and prototype design of analog circuits/systems in three specific topics namely, Interface unit for high speed data link, On-chip DC-DC converter and Signal acquisition front-end. The second category of our work is about developing and prototyping automatable design methodologies for frequently used analog circuits/systems.
+For high speed data link we have proposed a number of power efficient high speed data receivers and transmitters with active terminator. Some of our design also enables simultaneous two-way data transmission over a common link.
+We have proposed a switching scheme for switched-capacitor based DC-DC converter which improves the power efficiency by 5-10%. We have proposed a scheme of dynamically adjusting switching frequency of switched-capacitor based DC-DC converter which helps to maintain high power efficiency across wide range of load current. Both, the switching scheme and switching frequency adjustment are generic enough to be applied for buck and boost converters.
+We have proposed a Geometric Programming (GP) based circuit sizing method for optimum design. The sizing method is very fast and robust. The GP based optimization method has been upgraded to address practical design considerations and issues in sub-micron technologies. Prototype codes have been implemented to design a number of practical circuit meeting competitive specifications. We also have proposed a design methodology for analog system utilizing the GP-based circuit sizing method. A prototype code has been implemented to design Analog-to-Digital Converter (ADC). To design an ADC, normally, an experienced designer takes more than 3 months, which is performed by the prototype code in 6 hours.
+
+
+
+All Publications
+
+
+Self Biasing of High Performance Folded Cascode CMOS Op-Amp
+by
+P. Mandal and V. Visvanathan  International Journal of Electronics Taylor & Francis, No.9, Vol. 87 795- 808 (2000)
+
+A Hybrid, Fully-Integrated, Dual-output DC-DC Converter for Portable Electronics
+by
+Dam S., Mandal P.  Transactions on Power Electronics 38 4360-4370 (2021)
+
+CMOS Op-Amp Sizing Using a Geometric Programming Formulation
+by
+P. Mandal and V. Visvanathan  Transactions on Computer Aided Design of Integrated Circuits and Systems IEEE, No. 1, Vol 20 22-38 (2001)
+
+A new current-mode receiver for high-speed electrical/optical link
+by
+Rao P.  V. S., Mandal P.  International Journal of Electronics and Communication Elsevier, No. 2, Vol. 65, 107-116 (2011)
+
+A High Performance Switched Capacitor Based DC-DC Buck Converter Suitable for Embedded Power Management Applications
+by
+Maiti B., Mandal P.  IEEE Transactions on VLSI 20 1880-1885 (2012)
+
+A Pseudo Cross-Coupled Switch-Capacitor based DCDC Boost Converter for High Efficiency and High Power-Density
+by
+Tamal Das, Sankalan Prasad, Samiran Dam and Pradip Mandal  Transactions on Power Electronics IEEE, No. 11, Vol. 29, 5961-5974 (2014)
+
+Current-mode triline transceiver for coded differential signaling across on-chip global interconnects
+by
+Wary N., Mandal P.  IEEE Transaction of VLSI 25 2575-2587 (2017)
+
+Current-mode full-duplex transceiver for lossy on-chip global interconnects
+by
+Wary N., Mandal P.  IEEE Journal of Solid-State Circuits 52 2026-2037 (2017)
+
+An Integrated DC-DC Boost Converter having Low Output Ripple Suitable for Analog Applications
+by
+Dam S., Mandal P.  IEEE Transactions on Power Electronics 33 5108-5117 (2018)
+
+An efficient method of Pareto-optimal front generation for analog circuits
+by
+Kundu S., Mandal P.  Analog Integrated Circuits and Signal Processing 94 289-319 (2018)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Perumalla Subrahmanyam
+
+Area of Research:
+Analog and Mixed-signal design
+
+
+
+
+
+Suman Biswas
+
+Area of Research:
+Instrumentation System Design
+
+
+
+
+
+Tamal Chowdhury
+
+Area of Research:
+High speed interface circuits in wired link
+
+
+
+MS
+Students
+
+
+
+Kali Pada Bhukta
+
+Area of Research:
+Switched-capacitor based power management system
+
+
+
+
+
+Sohini Ghosh
+
+Area of Research:
+Switched-capacitor based power management system
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+Bidirectional Spiking Neuron Based Dual-Mode Signal Acquisition Front-End System
+by
+Chowdhury T., Mandal P. VLSID 2025  13-18 (2025)
+
+A Neuro Inspired Pulse Density Modulator Sensing Unipolar and Bipolar Current Signals
+by
+Chowdhury T., Mandal P. Proceedings of the IEEE International Conference on VLSI Design  113-118 (2024)
+
+Enhancing Driving Capability of On-Chip Switched Capacitor-Based Converter Using High-Speed NRTI Switching Scheme
+by
+Bhukta K., Ghosh S. , Mandal P. , Patel H. , Patel V. SPACE-2024  - (2024)
+
+Radiation Hardening of Switched-Capacitor Based DC-DC Converter
+by
+Ghosh S., Bhukta K. , Mandal P. , Patel H. , Patel V. SPACE - 2024  - (2024)
+
+Use of current-mode and voltage-mode receivers together for on-chip multipoint-to-multipoint data transmission across global interconnects
+by
+Singh J., Wary N., Mandal P. Proceedings of the IEEE International Conference on VLSI Design  73-78 (2024)
+
+Design of a Wideband Differential LNA Based in CMOS 180 nm Technology
+by
+Joshi K., Mandal M.K., Mandal P. 2021 IEEE MTT-S International Microwave and RF Conference, IMARC 2021  - (2021)
+
+Energy efficient bidirectional equalized transceiver with PVT insensitive active termination
+by
+Chowdhury A.R., Wary N., Mandal P. Proceedings - 32nd International Conference on VLSI Design, VLSID 2019 - Held concurrently with 18th International Conference on Embedded Systems, ES 2019  25-30 (2019)
+
+A Regulated-Cascode Based Current-Integrating TIA RX with 1-tap Speculative Adaptive DFE
+by
+Chowdhury A.R., Wary N., Mandal P. Midwest Symposium on Circuits and Systems 2019-August 790-793 (2019)
+
+Spur suppression in frequency synthesizer using switched capacitor array
+by
+Mandal D., Mandal P. , Bhattacharyya T.  K. IEEE International System-on-Chip (SoC) Design Conference  100-103 (2012)
+
+Patent
+
+Interconnected Switched-Capacitor Based DC-DC Converters to Enhance Input-to-Output Conversion Flexibility and Driving Capability
+by
+Kumar D., Mandal P.   - (2024)
+
+An ultra-low power high gain Transimpedance amplifier
+by
+Perumalla S., Chowdhuri T. , Mandal P.   - (2023)
+
+Differential-to-single-endedcurrent mode Receiver and Differential hybrid mode Clock Distribution Network based on such Receiver
+by
+Singh J., Mandal P. , Perumalla S.   - (2022)
+
+Impedimetric Oscillator Circuit
+by
+Biswas S., Biswas K. , Mandal P.   - (2022)
+
+Low power current comparator
+by
+Perumalla S., Mandal P.   - (2022)
+
+AN INTEGRATED SIGNAL ACQUISITION CUM CONDITIONING SYSTEM
+by
+Basu J., Mandal P.   - (2015)
+
+Symposium
+
+Ultra-Low power current comparator
+by
+Perumalla S., Mandal P. IEEE International Symposium on Circuits and Systems  - (2023)
+
+High Voltage Tolerant Output Buffer Design for Mixed Voltage Interfaces
+by
+Mandal D., Mandal P. IEEE International Symposium on Circuits and Systems (ISCAS)  4277-4280 (2005)
+
+Journal
+
+A Hybrid, Fully-Integrated, Dual-output DC-DC Converter for Portable Electronics
+by
+Dam S., Mandal P. Transactions on Power Electronics 38 4360-4370 (2021)
+
+Hybrid Bidirectional Transceiver for Multipoint-to-Multipoint Signaling Across On-Chip Global Interconnects
+by
+Chowdhury A. R., Wary N. , Mandal P. Circuits, Devices Systems  - (2020)
+
+Hybrid bidirectional transceiver for multipoint-to-multipoint signalling across onchip global interconnects
+by
+Wary N., Chowdhury A.R., Mandal P. IET Circuits, Devices and Systems 14 780-787 (2020)
+
+Switched-Capacitor common-Mode feedback-Based fully di®erential operational ampli¯ers and its usage in implementation of integrators
+by
+Basu J., Mandal P. Journal of Circuits, Systems and Computers 29 - (2020)
+
+Delta-Sigma Modulator based Compact Signal Acquisition Front-end System
+by
+Basu J., Mandal P. Microelectronics Journal 98 - (2020)
+
+Fast locking, startup-circuit free, low area, 32-phase analog DLL
+by
+Mondal S.A., Mandal P., Rahaman H. Integration 66 60-66 (2019)
+
+Modeling and sizing of non-linear CMOS analog circuits used in mixed signal systems
+by
+Kundu S., Sarkar S., Mandal P., Islam A. Analog Integrated Circuits and Signal Processing 99 95-109 (2019)
+
+An efficient method of Pareto-optimal front generation for analog circuits
+by
+Kundu S., Mandal P. Analog Integrated Circuits and Signal Processing 94 289-319 (2018)
+
+An Integrated DC-DC Boost Converter having Low Output Ripple Suitable for Analog Applications
+by
+Dam S., Mandal P. IEEE Transactions on Power Electronics 33 5108-5117 (2018)
+
+Sensitivity improvement of a dual axis thermal accelerometer with modified cavity structure
+by
+Mukherjee R., Mandal P. , Guha P.  K. Microsystem Technologies  1-7 (2017)
+
+A review of micromachined thermal accelerometers
+by
+Mukherjee R., Basu J. , Mandal P. , Guha P.  K. Journal of Micromechanics and Microengineering 27 - (2017)
+
+Current-mode full-duplex transceiver for lossy on-chip global interconnects
+by
+Wary N., Mandal P. IEEE Journal of Solid-State Circuits 52 2026-2037 (2017)
+
+Current-mode triline transceiver for coded differential signaling across on-chip global interconnects
+by
+Wary N., Mandal P. IEEE Transaction of VLSI 25 2575-2587 (2017)
+
+Prediction of reference spur in frequency synthesizers
+by
+Debashis Mandal, Pradip Mandal, and Tarun Kanti Bhattacharyya Circuits, Devices and Systems IET, Vol. 9, No. 2 131-139 (2015)
+
+Prediction of Reference Spur in Frequency Synthesizers
+by
+Mandal D., Mandal P. , Bhattacharyya T.  K. IET Circuits, Devices and Systems 9 131-139 (2015)
+
+High-speed energy-efficient bi-directional transceiver for on-chip global interconnects
+by
+Wary  N., Mandal P. IET Circuits, Devices and Systems 9 319-327 (2015)
+
+Sensitivity improvement using optimized heater design for dual axis thermal accelerometers
+by
+R. Mukherjee, P.K. Guha and P. Mandal Microsystem Technologies Springer, DOI-10.1007/s00542-0 - (2015)
+
+Spur Reduction in Frequency Synthesizer with an Array of Switched Capacitors
+by
+Mandal D., Mandal P. , Bhattacharyya T.  K. Wiley International Journal of Circuit Theory and Applications 43 1815-1831 (2015)
+
+A low impedance receiver for power efficient current mode signaling across on-chip global interconnects
+by
+Nijwm Wary and P. Mandal International Journal of Electronics and Communications Elsevier, Volume 68, No.10 969-975 (2014)
+
+Spur reducing architecture of frequency synthesizer using switched capacitors
+by
+Mandal D., Mandal P. , Bhattacharyya T.  K. IET Circuits, Devices and Systems 8 237-245 (2014)
+
+A Pseudo Cross-Coupled Switch-Capacitor based DCDC Boost Converter for High Efficiency and High Power-Density
+by
+Tamal Das, Sankalan Prasad, Samiran Dam and Pradip Mandal Transactions on Power Electronics IEEE, No. 11, Vol. 29, 5961-5974 (2014)
+
+A Spur Reducing Architecture of Frequency Synthesizer using Switched Capacitors
+by
+Debashis Mandal, Pradip Mandal, and Tarun Kanti Bhattacharyya Circuits, Devices Systems IET, No. 4, Vol. 8, 237-245 (2014)
+
+ISGP: Iterative Sequential Geometric Programming for Precise and Robust Analog Circuit Sizing
+by
+Sudip Kundu, and Pradip Mandal Integration, the VLSI Journal Elsevier, No. 4, Vol. 47, 510-531 (2014)
+
+Modeling and Design of CMOS Analog Circuits through Hierarchical Abstraction
+by
+Samiran Dam and P. Mandal Integration, the VLSI Journal Elsevier, No. 4, Vol. 46, 449-462 (2013)
+
+Design and Implementation of an Area and Power Efficient Switched-Capacitor Based Embedded DC-DC Converter
+by
+Biswajit Maity, Soumya Gangula and P. Mandal Journal of Low Power Electronics American Scientific Publishers, No. 2, Vol. 8, 207-222 (2012)
+
+Improvement of Performance of Dynamically Reconfigurable Switched Capacitor Based Non-Overlap Rotational Time Interleaved Embedded DC-DC Converter
+by
+Kaushik Bhattacharyya and P. Mandal Journal of Low Power Electronics American Scientific Publishers, No. 2, Vol. 8, 223-234 (2012)
+
+Improvement of Power Efficiency and output voltage Ripple of Embedded DC-DC converters with Three Step Down ratios
+by
+Kaushik Bhattacharyya, P. V. Ratna Kumar and P. Mandal Journal of Circuits, Systems, and Computers World Scientific, Vol.21, No. 1 - (2012)
+
+Active Terminated Transmitter and Receiver Circuits for High-Speed Low-Swing Duobinary Signaling
+by
+Vijaya Sankara Rao P. and P. Mandal International Journal of Circuit Theory and Applications Wiley, No. 4, Vol. 40, 355-376 (2012)
+
+A High Performance Switched Capacitor Based DC-DC Buck Converter Suitable for Embedded Power Management Applications
+by
+Maiti B., Mandal P. IEEE Transactions on VLSI 20 1880-1885 (2012)
+
+A Low Power 5Gb/s Current-Mode LVDS Output Driver with Active Termination
+by
+Vijaya Sankara Rao P., Nachiket Desai and P. Mandal Circuits, Systems and Signal Processing Springer, No. 1, Vol. 31, 31-49 (2012)
+
+Current-Mode Full-Duplex (CMFD) Signaling for High Speed Chip-to-Chip Interconnect
+by
+Vijaya Sankara Rao P. and P. Mandal Microelectronics Journal, Elsevier, Vol. 42, No. 7, 957-965 (2011)
+
+Active Terminated Current-Mode Pre-emphasis Transmitter for PCI Express Standard
+by
+Vijaya Sankara Rao P, Debashis Banerjee and P. Mandal International Journal of Electronics and Communication Elsevier, No. 7, Vol. 65, - (2011)
+
+A Dynamically Reconfigurable NRTI Switched-Capacitor based Hybrid DC-DC Converter suitable for Embedded Applications
+by
+Kaushik Bhattacharyya and P. Mandal Microelectronics Journal Elsevier, No. 2, Vol. 42, 422-431 (2011)
+
+A new current-mode receiver for high-speed electrical/optical link
+by
+Rao P.  V. S., Mandal P. International Journal of Electronics and Communication Elsevier, No. 2, Vol. 65, 107-116 (2011)
+
+Half-Rate Duobinary Transmitter Architecture for Chip-to-Chip Interconnect Applications
+by
+Mrigank Sharad, Vijaya Sankara Rao P. and P. Mandal Analog Integrated Circuits and Signal Processing Springer, No. 3, Vol. 68, 361-377 (2011)
+
+Current-Mode Analog Interface for High-Speed Low-Current Differential Signaling
+by
+Vijaya Sankara Rao P. and P. Mandal International Journal of Electronics Taylor & Francis, No.9, Vol. 97. 1007-1020 (2010)
+
+Switched-Capacitor Based Buck Converter Design Using Current Limiter
+by
+Tamal Das and P. Mandal Journal of Low Power Electronics American Scientific Publisher, No. 3, Vol. 5 - (2009)
+
+Design of a low power voltage regulator for high dynamic range of load current
+by
+Ashis Maiti, R. Raghavendra and P. Mandal International Journal of Electronics Taylor & Francis, No.8, Vol. 94 743-757 (2007)
+
+CMOS Op-Amp Sizing Using a Geometric Programming Formulation
+by
+P. Mandal and V. Visvanathan Transactions on Computer Aided Design of Integrated Circuits and Systems IEEE, No. 1, Vol 20 22-38 (2001)
+
+Self Biasing of High Performance Folded Cascode CMOS Op-Amp
+by
+P. Mandal and V. Visvanathan International Journal of Electronics Taylor & Francis, No.9, Vol. 87 795- 808 (2000)
+
+Active Biasing of Multi Stage CMOS Op-Amps
+by
+P. Mandal and V. Visvanathan International Journal of Electronics Taylor & Francis, No.8, Vol. 86 933-946 (1999)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Equalizer for Lite Link
+DESIGN OF METHODOLOGY FOR ROBUST ANALOGUE BUILDING BLOCKS
+DESIGN AUTOMATION OF ANALOG VLSI
+I/O Buffer design review
+Design of Switch Capacitor based Embedded DC-DC Buck Converter
+Design Methodology for Analogue VLSI Circuits
+Design & Implementation of a 250 MSPS, 8 bit ADC in Sub-Micron Technology for Space Application
+Design and Implementation of an Efficient Power Management IC in Sub-micron Technology for Space Application
+Design and Implementation of an Efficient Power Management IC in Sub-micron Technology for Space Application
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development and Demonstration of Integrated Instrumentation
+System for Quantitative Detection of Water Contaminants with
+Information Database for Surveillance of Waterborne Diseases
+Development and Demonstration of Integrated Instrumentation System for Quantitative Detection of Water Contaminants with Information Database for Surveillance of Waterborne Diseases
+Development and Demonstration of Integrated Instrumentation System for Quantitative Detection of Water Contaminants with Information Database for Surveillance of Waterborne Diseases
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Joydeep Basu (2019)
+
+Area of Research:
+Signal Acquisition Front-end
+
+Thesis Title:
+Compact Signal Acquisition Front-end
+
+
+
+
+
+Nijwm Wary (2018)
+
+Area of Research:
+Interface Circuits for High Speed Data Link
+
+Thesis Title:
+Design and Implementation of High Speed Energy Efficient Transceivers for On-Chip Interconnects
+
+
+
+
+
+Rahul Mukherjee (2018)
+
+Area of Research:
+MEMS BASED SENSOR AND SIGNAL PRE-CONDITIONING CIRCUIT
+
+Thesis Title:
+Design of CMOS Bulk Micromachined Thermal Accelerometer for  Higher Sensitivity
+
+
+
+
+
+Samiran Dam (2018)
+
+Area of Research:
+On-Chip Power Management
+
+Thesis Title:
+Design and implementation of integrated hybrid DC-DC converters with improved ripple and power density
+
+
+
+
+
+Sudip Kundu (2015)
+
+Area of Research:
+ANALOG DESIGN AUTOMATION
+
+Thesis Title:
+Design Automation of Analog and Mixed Signal System / Sub-system using Hierarchical Abstraction
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

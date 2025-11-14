@@ -1,0 +1,215 @@
+This page includes all the finances related to MetaKGP.
+
+Server
+We currently use Digital Ocean to host our server. We are using a $10 (USD) per month droplet and we also have saved a previous droplet which amounts for $1.17 (USD) per month. Digital Ocean also charges $1.68 as Service tax so our total server expense is $12.85 per month. 
+Being an open source organization we rely completely on donations. Till now following contributions have been made towards the server prices.
+
+
+
+Name
+Slack Handle
+Amount contributed
+
+
+Naresh Ramesh
+Ghostwriternr
+18$
+
+
+Ayush Goyal
+DefCon
+60$
+
+
+Soumyadeep Mukherjee
+Dementor
+24.54$
+
+
+Vikrant Varma
+Amrav
+89.52$
+
+
+Vivek Aithal
+Nuwanda
+50$
+
+Demo Day
+Vikrant and Vivek Aithal came up with the idea of the demo day. The idea is to hold a Demo Day once every two weeks, and award a ₹ 1000 prize to a winner randomly chosen from one of the participants, paid by Vikrant and Anonymous. 
+Below is the list of contributors for the demo day. 
+
+
+
+Name
+Slack Handle
+Amount contributed
+
+
+Himanshu Mishra
+Orkohunter
+Rs. 1000
+
+
+Below are the monthly invoices of the server.
+
+
+
+Year
+Month
+Invoice Link
+
+
+2016
+June
+https://drive.google.com/open?id=0B9VL20IzhCr7N2NmcWMtclNoSjg
+
+
+2016
+July
+https://drive.google.com/open?id=0B9VL20IzhCr7eWZJYm41QzMxSlU
+
+
+2016
+August
+https://drive.google.com/open?id=0B9VL20IzhCr7cGo2WXhRRkYwR28
+
+
+2016
+September
+https://drive.google.com/open?id=0B9VL20IzhCr7T0NUcS12UExvS00
+
+
+2016
+October
+https://drive.google.com/open?id=0B9VL20IzhCr7SEt3OUpIQTNydGs
+
+
+2016
+November
+https://drive.google.com/open?id=0B9VL20IzhCr7NDNCblhFTU5zeGc and https://drive.google.com/open?id=0B9VL20IzhCr7NENXQTdiTDNtNUE
+
+
+2016
+December
+https://drive.google.com/open?id=0B9VL20IzhCr7LWVqQWw1YzF1MEU
+
+
+2017
+January
+https://drive.google.com/open?id=0B9VL20IzhCr7MFRHVDhna3pDVkk
+
+
+2017
+February
+https://drive.google.com/open?id=0B9VL20IzhCr7YWotZUxpbk5Od1k
+
+
+2017
+March
+https://drive.google.com/open?id=0B9VL20IzhCr7enMwb3BfcEtRRWc
+
+
+2017
+April
+https://drive.google.com/open?id=0B9VL20IzhCr7aGc5VTM1bHljZ2c
+
+
+2017
+May
+https://drive.google.com/open?id=0B9VL20IzhCr7d01BMXFKLS1Wbm8
+
+
+2017
+June
+https://drive.google.com/open?id=0B9VL20IzhCr7UFRNSGxyS3pZZXM
+
+
+2017
+July
+https://drive.google.com/open?id=0B9VL20IzhCr7SkEwaWxNdlJWV2M
+
+
+2017
+August
+https://drive.google.com/open?id=0B9VL20IzhCr7OV8yT21BZnI0cHc
+
+
+2017
+Septemper
+https://drive.google.com/open?id=1YxZhXw5XN1dvEiy4cEqpJPn3ReRk2U-m
+
+
+2017
+October
+https://drive.google.com/open?id=1ZWM9QwLBelxLCJDWg6ZuahB9e-q5BbA6
+
+
+2017
+November
+https://drive.google.com/open?id=1xlj768MG6hIicM2aEge3Pa1eGNHENe9r
+
+
+2017
+December
+https://drive.google.com/open?id=1crv-FlduTlMIgd_cJdcnCRQGcrbt12pg
+
+
+2018
+January
+https://drive.google.com/open?id=13Fe6QmSF5LiMDGmZgt4Wqax2KrDXeojR
+
+
+2018
+February
+https://drive.google.com/open?id=1exJcnYMiv0qaoU1kR22TU2OdysuOtWJu
+
+
+2018
+March
+https://drive.google.com/open?id=1_ueiNhT_wOVQVSoXJ8qubsfN3MDrNsAK
+
+
+2018
+April
+https://drive.google.com/open?id=1q_s_v3P_y9Vk9UKBNcJYGYqm4ajAbr3z
+
+
+2018
+May
+https://drive.google.com/open?id=1kM7_4Sv-TKPhOYjo6-A37XQ8cjGwCiiz
+
+Tees/Hoodies
+Kharagpur Open Source Society conducted Kharagpur Winter of Code in the month of December and it was decided that the top three contributors in the metakgp repository will be awarded a metakgp hoodie each. 
+
+
+
+Item
+Quantity
+Cost
+Donor
+
+
+Hoodie
+3
+INR 3744
+Soumyadeep(@dementor) and Vivek (@nuwanda)
+
+Currently there are 4 extra metakgp tshirts which will be used as prize in later hackdays or events. 
+
+
+
+Item
+Quantity
+Cost
+Donor
+
+
+T-shirt
+4
+-
+Athitya Kumar, Ayush Goyal, Pranit Bauva, Harsh Gupta, Arun patro, Vivek Rai
+
+
+
+

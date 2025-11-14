@@ -1,0 +1,1079 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Saurav Pramanik
+
+
+
+Assistant Professor Grade-I
+
+Electrical Engineering
+
+
+
+
+saurav.pramanik@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Insulation Coordination for Renewable-Integrated Power Systems
+
+FRA Diagnostics of Power Transformer
+
+Electromagnetic Field Computation
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+Our research broadly focuses on
+i)
+
+monitoring and diagnostics of high-voltage power apparatus
+,
+ii)
+
+insulation coordination in grid-integrated solar and wind farms
+, and
+iii)
+
+FEM-based simulation for the design and analysis of high-voltage equipment
+.
+Monitoring and Diagnostics of High-Voltage Power Apparatus:
+The research aims to develop innovative methods to extract and interpret information embedded in the frequency- and time-domain responses of transformer windings, facilitating advanced diagnostic applications and improved condition assessment techniques of high voltage power transformer.
+Insulation Coordination in Grid-Integrated Solar and Wind Farms:
+This research investigates surge and transient phenomena in renewable energy systems, focusing on the effects of switching and lightning interactions and their propagation along transmission lines with multiple reflections. The studies aim to understand the resulting overvoltage and overcurrent stresses on transformers, generators, and power electronic systems, and to develop effective mitigation strategies to ensure reliable and resilient system operation.
+FEM-Based Simulation for Design and Analysis of High-Voltage Equipment:
+This work involves finite element method (FEM)-based modeling and simulation for the design, analysis, and performance optimization of high-voltage high-frequency transformers, high voltage reactors, and high-voltage polymeric insulators.
+
+
+
+All Publications
+
+
+Cooling Enhancement Through DC Ionic Wind Under Natural Convection Sensitivity To Electrode Spacing And Orientation
+by
+Venkatesh S., Kumar A. , Pramanik S. , Vijayaraghavan S. , Saha K. , Bhattacharya A.  Heat Transfer Research 56 1-14 (2025)
+
+A Critical Review of the Definition of FRA Resonance Frequency of Transformers as per IEEE Std C57.149-2012
+by
+Saurav Pramanik and L. Satish  Electric Power Systems Research, Elsevier Vol. 121 pp. 52-57 (2015)
+
+On Analytical Estimation of Inductances in Equivalent Ladder Network Model of a Homogeneous Transformer Winding Using FRA Data
+by
+Rao T. M., Pramanik S.  IEEE Trans. on Power Delivery  1-12 (2025)
+
+Parametric Evaluation for Comprehensive Fault Analysis in an Isolated HV-LV Winding Assembly Using Composite Frequency Response
+by
+Mitra S., Pramanik S.  IEEE Transactions on Power Delivery 40 353-364 (2025)
+
+A novel estimation methodology for multi-resonance equivalent inductance of transformer winding for inter-turn short-circuit fault detection
+by
+Rao T. M., Mitra S. , Pramanik S.  Electric Power Systems Research 231 1-13 (2024)
+
+Parametric Evaluation to Determine Type and Severity of Mechanical Fault in Transformer Winding Using Frequency Response Measurement
+by
+Mitra S., Pramanik S.  IEEE Transactions on Instrumentation and Measurement 73 1-13 (2024)
+
+"Double-End Excitation of A Single Isolated transformer Winding: An Improved Frequency Response Analysis for Fault Detection"
+by
+Pramanik S., Ganesh A. , Duvvury V.  IEEE Transactions on Power Delivery  1-8 (2021)
+
+An Attempt to Identify the Faulty Winding in a Three-Phase Transformer Using an Advanced FRA Measurement Technique
+by
+Duvvury V., Pramanik S.  IEEE Transactions on Power Delivery  1-10 (2020)
+
+Tank Current Measurement of Three-Phase Transformer: Its Resonance Behavior and Sensitivity to Detect Mechanical Faults
+by
+Pramanik S., Duvvury V. , Sahoo S.  IEEE Trans. on Power Delivery  - (2019)
+
+An Experimental study of the Electrohydrodynamic characteristics of Sedimenting Drops under Uniform Alternating Electric Fields
+by
+Paul R., Guttapalli N. , Mandal S. , Kishore N.  K., Pramanik S. , Chakraborty S.  IEEE Trans. on Industry Appllications  - (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+FPGA-Based Controllers for Frequency Converters of Multiple Topologies, Design and Simulation Tools for Applications related to Induction Heating, AC/DC Reactors, Power and High Frequency Transformers.
+MEGATHERM INDUCTION LIMITED
+Prototype Development of a Portable DC Hipot Tester Emphasizing Precision High-Voltage DC Generation (40kV-80kV)
+MEGGER INSTRUMENTS INDIA PRIVATE LIMITED
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Pritam Chakraborty
+
+Area of Research:
+Transformer Diagnostics with Machine Learning
+
+
+
+
+
+Raj Kamal Yadav
+
+Area of Research:
+Insulation Coordination in Power System with Renewable Energy Integration
+
+
+
+
+
+Soumyajit Sen
+
+Area of Research:
+Microgrid and Energy Storage Sysrem
+
+
+
+
+
+Sourav Mitra
+
+Area of Research:
+Transformer Diagnostics using Frequency Response Analysis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Prof. D J Badkas Medal IISc
+
+POSOCO Power System Award 2014
+
+Young Researcher Award ISH
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+ADVANCEDMETHOD FORMULTI-WINDINGFAULT DETECTIONWITH DISK-SPACEVARIATION ANDINTER-TURNSHORTING IN YNyn TRANSFORMER USING COMPOSITE FREQUENCY RESPONSE
+by
+Mitra S., Pramanik S.   - (2025)
+
+ADVANCING REFERENCE-FREE FAULT DETECTION IN THREE-PHASE TRANSFORMER USING INNOVATIVE LINE AND TANK CURRENT MEASUREMENTS
+by
+Rao T. M., Duvvury V. , Mitra S. , Pramanik S.   - (2024)
+
+Journal
+
+On Analytical Estimation of Inductances in Equivalent Ladder Network Model of a Homogeneous Transformer Winding Using FRA Data
+by
+Rao T. M., Pramanik S. IEEE Trans. on Power Delivery  1-12 (2025)
+
+Cooling Enhancement Through DC Ionic Wind Under Natural Convection Sensitivity To Electrode Spacing And Orientation
+by
+Venkatesh S., Kumar A. , Pramanik S. , Vijayaraghavan S. , Saha K. , Bhattacharya A. Heat Transfer Research 56 1-14 (2025)
+
+Parametric Evaluation for Comprehensive Fault Analysis in an Isolated HV-LV Winding Assembly Using Composite Frequency Response
+by
+Mitra S., Pramanik S. IEEE Transactions on Power Delivery 40 353-364 (2025)
+
+Parametric Evaluation to Determine Type and Severity of Mechanical Fault in Transformer Winding Using Frequency Response Measurement
+by
+Mitra S., Pramanik S. IEEE Transactions on Instrumentation and Measurement 73 1-13 (2024)
+
+A novel estimation methodology for multi-resonance equivalent inductance of transformer winding for inter-turn short-circuit fault detection
+by
+Rao T. M., Mitra S. , Pramanik S. Electric Power Systems Research 231 1-13 (2024)
+
+Ionic Wind Review-2020: Advancement and Application in Thermal Management
+by
+Venkatesh S., Kumar A. , Pramanik S. , Bhattacharya A. Sadhana 46 - (2021)
+
+"Double-End Excitation of A Single Isolated transformer Winding: An Improved Frequency Response Analysis for Fault Detection"
+by
+Pramanik S., Ganesh A. , Duvvury V. IEEE Transactions on Power Delivery  1-8 (2021)
+
+An Attempt to Identify the Faulty Winding in a Three-Phase Transformer Using an Advanced FRA Measurement Technique
+by
+Duvvury V., Pramanik S. IEEE Transactions on Power Delivery  1-10 (2020)
+
+Tank Current Measurement of Three-Phase Transformer: Its Resonance Behavior and Sensitivity to Detect Mechanical Faults
+by
+Pramanik S., Duvvury V. , Sahoo S. IEEE Trans. on Power Delivery  - (2019)
+
+An Experimental study of the Electrohydrodynamic characteristics of Sedimenting Drops under Uniform Alternating Electric Fields
+by
+Paul R., Guttapalli N. , Mandal S. , Kishore N.  K., Pramanik S. , Chakraborty S. IEEE Trans. on Industry Appllications  - (2017)
+
+A Critical Review of the Definition of FRA Resonance Frequency of Transformers as per IEEE Std C57.149-2012
+by
+Saurav Pramanik and L. Satish Electric Power Systems Research, Elsevier Vol. 121 pp. 52-57 (2015)
+
+Resonance Behavior and Sensitivity to detect Mechanical Change in Transformer Winding: Shunt Current versus Neutral Current
+by
+Saurav Pramanik IEEE Trans on Power Delivery Vol. 30, No. 5 pp. 2276-2283 (2015)
+
+Time-Domain Approach to estimate series capacitance of an Isolated Phase Winding of a Transformer
+by
+Saurav Pramanik and L. Satish IEEE Trans on Power Delivery Vol. 29, No. 4 pp. 1939-1945 (2014)
+
+Interleaved Winding and Suppression of Natural Frequencies
+by
+Saurav Pramanik, Sana Anees and L. Satish IET Electric Power Applications Vol. 7, Issue 4 pp. 237-244 (2013)
+
+Estimation of Series Capacitance for a Three-Phase Transformer Winding From Its Measured Frequency Response
+by
+Saurav Pramanik and L. Satish IEEE Trans on Power Delivery Vol. 28, No. 4 pp. 2437-2444 (2013)
+
+Localization of Discrete Change in a Transformer Winding: A Network-Function-Loci Approach
+by
+Saurav Pramanik and L. Satish IET Electric Power Applications Vol. 5, Issue 6 pp. 540-548 (2011)
+
+Estimation of Series Capacitance of a Transformer Winding Based on Frequency-Response Data: An Indirect Measurement Approach
+by
+Saurav Pramanik and L. Satish IEEE Trans on Power Delivery Vol. 26, No. 4 pp. 2870-2878 (2011)
+
+Conferences
+
+Multi-Winding Inductive-Fault Detection in Star-Connected Transformer Windings Using Frequency Response Analysis
+by
+Mitra S., Pramanik S. 24th International Symposium on High Voltage Engineering (ISH 2025)  1-6 (2025)
+
+A Novel Frequency Response Analysis for Faulty Phase Identification in Star-Connected HV Windings: An Experimental Study
+by
+Rao T.M., Pramanik S. Proceedings of 2024 IEEE 7th International Conference on Condition Assessment Techniques in Electrical Systems, CATCON 2024  181-186 (2024)
+
+An Improved Method for Identification of Mechanical Damage in an Isolated Transformer Winding Using FRA
+by
+Rao T. M., Mitra S. , Pramanik S. 2022 IEEE 6th International Conference on Condition Assessment Techniques in Electrical Systems (CATCON)  268-272 (2022)
+
+"Tank Current Measurement of Three-Phase Transformer: Its Resonance Behavior and Sensitivity to Detect Mechanical Faults"
+by
+Pramanik S., Duvvury V. , Sahoo S. IEEE PES GENERAL MEETING 2020  1-1 (2020)
+
+Terminal Configuration and Sensitivity Analysis of Tank Current Measurement for FRA Diagnostics of Three-Phase Transformer Winding Model.
+by
+Duvvury V., Pramanik S. ISH 2019 Conference  724-737 (2019)
+
+Double-End Excitation of Transformer Winding Model for Improved Frequency Response Analysis
+by
+Pramanik S., Ganesh A. ISH 2019 Conference  594-605 (2019)
+
+Experimental Investigation on the Electrodynamic Motion and Shape Deformation of a Sedimenting Drop under Uniform Alternating Electric Field
+by
+Paul R., Kumar G.  N., Mandal S. , Kishore N.  K., Pramanik S. , Chakraborty S. Proc. 2016 Electrostatics Joint Conference  1-9 (2016)
+
+
+Enhancing Physical Resolution of Constructed Ladder Network for an Interleaved winding
+by
+Saurav Pramanik and L. Satish IEEE 1st International Conference on Condition Assessment Techniques in Electrical Systems, IEEE CATCON 2013, Kolkata, India  pp. 60-65 (2013)
+
+Estimating Series Capacitance from Measured FRA- Single Isolated and 3-Ф Transformer Winding results
+by
+Saurav Pramanik and L. Satish 18th International Symposium on High Voltage Engineering 2013, Seoul, Korea  pp. 1782-1787 (2013)
+
+Physical Representation of a Transformer Winding by a Coupled Ladder Network Constructed From its Measured Frequency Response
+by
+Saurav Pramanik and L. Satish 18th International Symposium on High Voltage Engineering 2013, Seoul, Korea  pp. 2130-2135 (2013)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Dielectric Strength Assessment of Loom State Woven Polyester Tape
+Comprehensive Investigation of Neighbour Winding Influence on the FRA Measurement of Power Transformer
+Testing of Concepts for Detecting Insulation Faults in Vehicle
+Advanced Frequency Response Analysis Method for Identifying Winding Damage or Deformation in Transformer
+Lightning Impulse Test on Three-Phase Transformer
+Development of design and simulation tools for applications related to induction heating, AC/DC reactors, and high frequency transformers.
+Technical Endorsement and Confirmation on Differentiation of 11kV VCB Panels
+Improved Frequency Response Analysis to Identify the Faulty Phase in Actual Three-Phase Transformer: An Innovative FRA Test Technique
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Electrohydrodynamics for Avionics Cooling
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Tirlingi Madhava Rao (2025)
+
+Area of Research:
+Transformer Diagnostics using Frequency Response Analysis
+
+Thesis Title:
+Enhanced Reference-Free Fault Detection, Modeling, and Fault Analysis of Transformer Winding Using FRA
+
+
+
+
+
+V S B Chaitanya Duvvury (2022)
+
+Area of Research:
+Frequency Response Analysis of Transformer Winding
+
+Thesis Title:
+Improved Fault Detection Approach and Identifying the Faulty Phase in Three-Phase Transformer using Advanced Frequency Response Measurement Techniques
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

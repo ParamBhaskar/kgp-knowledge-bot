@@ -1,0 +1,2981 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+Professor
+
+Computer Science and Engineering
+
+
++91-3222-282352
+
+
+debdeep@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Associate Dean, Research & Development
+
+
+
+Research Areas
+
+
+
+Cryptography
+
+Information Security
+
+System Security
+
+CAD for VLSI & Embedded Systems
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+At IIT Kharagpur, under the theme of Secured Embedded Architecture Laboratory (SEAL), we have been working for around last 8 years on several aspects on Hardware Security. The laboratory has produced several PhD students on the topics of Hardware Design of Complex Cryptographic hardware on FPGAs (Elliptic Curves and Pairings), Side Channel Attacks (Power, Faults, and Cache analysis on ciphers), Boolean Functions for Cryptography to resist side channel analysis (like Power and Fault Analysis). There are also large number of graduated Master of Science students, who have worked in the area of Elliptic Curve Hardware for FPGAs. At present there are registered around 12 students working for their PhD students and Master of Science working on several topics of Hardware security, encompassing light weight cryptography, power attacks, fault and micro-architectural attacks, design of Physically Uncloneable functions (PUFs), design and protection against Hardware Trojans. The laboratory also has one Post-Doctoral researcher who is a PhD from NTU-Singapore, and is collaborating on the topics of Hardware Security.
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+AI Assisted Autonomous Verification Technologies for SoCs
+INTEL TECHNOLOGY INDIA PRIVATE LIMITED
+Centre on Hardware Security Hardware-Security Entrepreneurship Research & Development
+Ministry of Electronics and Information Technology
+Centre on Hardware Security Hardware-Security Entrepreneurship Research & Development (HERD)
+Ministry of Electronics and Information Technology
+Design, Implementation and Evaluation of Encryption Decryption
+HINDUSTAN AERONAUTICS LIMITED
+Designing Robust Homomorphic Encryption based
+Privacy Preserving LLMs
+MICROSOFT RESEARCH LAB INDIA PRIVATE LIMITED
+Development of Secured Hardware and Automotive Systems
+IHUB NTIHAC Foundation,Department of Science and Technology (DST)
+Development of Tamper proof SCA FI resistant TLS Chip
+Department of Science and  Technology (DST)
+Development of Tamper proof SCA FI resistant TLS Chip
+Department of Science and Technology (DST)
+Encrypted Lookup-Table Based Privacy Preserving
+Computation Framework For  Machine Learning Architectures
+Qualcomm Technologies, INC.
+IBM OSCP Award for Research in Quantum Safe MultiKey Homomorphic Encryption
+IBM International Business Machines Corporation
+Information Security Education and Awareness (ISEA) Project Phase III
+Ministry of Electronics and Information Technology
+Intel PhD fellowship for Privacy, trust, and verifiability guarantees of Intel Trusted Architectures in the world of Microarchitectural attacks
+INTEL TECHNOLOGY INDIA PRIVATE LIMITED
+Leakage	Resilient High-Speed Library for Class Group	Crypto its Applications to Distributed Protocols
+Supra Labs, Inc.
+Secure Implementation of Post-Quantum Cryptosystems (SECPQC)
+Department of Science and Technology (International Cooperation Division)
+Security Exploration of Intel Server Platforms
+INTEL TECHNOLOGY INDIA PRIVATE LIMITED
+SISHA: Secured Instruction Set Architecture and Hardware Security and Automotive Module
+INDIAN INSTITUTE OF TECHNOLOGY BOMBAY
+Temper: Trusted Execution using Machine Learning Assisted PUF Enabled Random-number-generators
+Qualcomm India Pvt. Ltd.,Qualcomm Technologies, INC.
+Workshop under ISEA Phase-III
+Ministry of Electronics and Information Technology
+Workshop under ISEA Virtual Presentation Conclave (IVPC)
+Ministry of Electronics and Information Technology
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Synopsys CAD Laboratory Project Phase II
+Synopsys Inc.
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Animesh Singh
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Arunava Chaudhuri
+
+Area of Research:
+Side-channel attacks
+
+
+
+
+
+Bhuvnesh Chaturvedi
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Chandan Kumar
+
+Area of Research:
+Cryptography and Embedded Security
+
+
+
+
+
+Debadrita Talapatra
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Kuheli Pratihar
+
+Area of Research:
+Hardware Security
+
+
+
+
+
+Nimish Mishra
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Sayani Sinha
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Shiva Agarwal
+
+Area of Research:
+Secure Machine Learning
+
+
+
+
+
+Shubhi Shukla
+
+Area of Research:
+Security in High Performance Computing
+
+
+
+
+
+Siddhartha Chowdhury
+
+Area of Research:
+Hardware Security
+
+
+
+
+
+Smita Das
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Soumi Chatterjee
+
+Area of Research:
+Hardware Security
+
+
+
+
+
+Soumik Sinha
+
+Area of Research:
+Anomaly detection in large scale system
+
+
+
+
+
+Soumyadyuti Ghosh
+
+Area of Research:
+CPS Security
+
+
+
+
+
+Subhadeep Dalui
+
+Area of Research:
+Machine Learning and Cryptography
+
+
+
+
+
+Subrangshu Kumar Das
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Suparnakanti Das
+
+Area of Research:
+Artificial Intelligence and Security
+
+
+
+
+
+Tishya Sarma Sarkar
+
+Area of Research:
+Hardware Security
+
+
+
+
+
+Upasana Mandal
+
+Area of Research:
+Micro-architectural Security
+
+
+
+
+
+Venkata Satyanarayana Vanukuru
+
+Area of Research:
+Encrypted Databases
+
+
+
+
+
+Y Raghu Vamshi
+
+Area of Research:
+Cyber Security
+
+
+
+MS
+Students
+
+
+
+Atri Choudhury
+
+Area of Research:
+Side-channel attacks
+
+
+
+
+
+Siddharth Jha
+
+Area of Research:
+Side-channel attacks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+DST Swarnajayanti Fellowship
+
+IAS Young Associate
+
+Fellow of the Asia-Pacific Artificial Intelligence Association (AAIA) for contributions to Information Security.
+
+Shanti Swarup Bhatnagar
+
+INSA Young Scientist
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+High Speed Implementation of ECC Scalar Multiplication in GF(p) for Generic Montgomery Curves
+by
+Basu Roy D., Mukhopadhyay D. IEEE TVLSI  - (Accepted/In-Press)
+
+3PAA: A Private PUF Protocol for Anonymous Authentication
+by
+Chatterjee U., Mukhopadhyay D. , Chakraborty R.  S. IEEE Transactions on Information Forensics and Security  - (Accepted/In-Press)
+
+Identity Based Key Aggregate Cryptosystems from Multilinear Maps
+by
+Patranabis S., Mukhopadhyay D. Advances in Mathematics of Communications  - (Accepted/In-Press)
+
+Neural Network-based Inherently Fault-Tolerant Hardware Cryptographic Primitives without Explicit Redundancy Checks
+by
+Alam M., Bag A. , Roy D.  B., Jap D. , Breier J. , Bhasin S. , Mukhopadhyay D. ACM Journal on Emerging Technologies in Computing Systems (JETC)  - (Accepted/In-Press)
+
+Improving Accuracy of HPC-based Malware Classification for Embedded Platforms using Gradient Descent Optimization
+by
+Alam M., Mukhopadhyay D. , Kadiyala S.  P., Lam S. , Srikanthan T. Springer Journal of Cryptographic Engineering (JCEN)  - (Accepted/In-Press)
+
+LAMBDA: Lightweight Assessment of Malware for emBeddeD Architectures
+by
+Kadiyala S., Alam M. , Shrivastava Y. , Patranabis S. , Bin Abbas M. , Biswas A.  K., Mukhopadhyay D. , Srikanthan T. ACM Trans. Embedded Comput. Syst.  - (Accepted/In-Press)
+
+FlexiPair: An Automated Programmable Framework for Pairing Cryptosystems
+by
+Bag A., Roy D.  B., Patranabis S. , Mukhopadhyay D. IEEE Transactions on Computers  14- (Accepted/In-Press)
+
+PARLE-G : Provable Automated Representation and Analysis Framework for Learnability Evaluation of Generic PUF Compositions
+by
+Chatterjee D., Hazra A. , Mukhopadhyay D. IEEE Transactions on Computers (TC) 74 820-834 (2025)
+
+Differentially Private Real Time Pricing Control for Smart grids
+by
+Ghosh S., Maiti S. , Mukhopadhyay D. , Dey S. ACM TCPS 9 - (2025)
+
+Systematically Quantifying Cryptanalytic Nonlinearities in Strong PUFs
+by
+Chatterjee D., Pratihar K., Hazra A., Ruhrmair U., Mukhopadhyay D. IEEE Transactions on Information Forensics and Security 19 1126-1141 (2024)
+
+VALIANT: An EDA Flow for Side-Channel Leakage Evaluation and Tailored Protection
+by
+Sadhukhan R., Saha S., Paria S., Bhunia S., Mukhopadhyay D. IEEE Transactions on Computers 73 436-450 (2024)
+
+Latent RAGE: Randomness Assessment Using Generative Entropy Models
+by
+Pratihar K., Subhra Chakraborty R., Mukhopadhyay D. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 43 3503-3514 (2024)
+
+Decision Guided Robust DL Classification of Adversarial Images Combining Weaker Defenses
+by
+Datta S., Alam M. , Mondal A. , Mukhopadhyay D. IEEE J. Emerg. Sel. Topics Circuits Syst. 14 752-772 (2024)
+
+Decision Guided Robust DL Classification of Adversarial Images Combining Weaker Defenses
+by
+Datta S., Alam M., Mondal A., Mukhopadhyay D., Pratim Chakrabarti P. IEEE Journal on Emerging and Selected Topics in Circuits and Systems 14 758-772 (2024)
+
+Carry Your Fault: A Fault Propagation Attack on Side-Channel Protected LWE-based KEM
+by
+Kundu S., Chowdhury S., Saha S., Karmakar A., Mukhopadhyay D., Verbauwhede I. IACR Transactions on Cryptographic Hardware and Embedded Systems 2024 844-869 (2024)
+
+Stealing the Invisible: Unveiling Pre-Trained CNN Models Through Adversarial Examples and Timing Side-Channels
+by
+Shukla S., Alam M., Mitra P., Mukhopadhyay D. IEEE Journal on Emerging and Selected Topics in Circuits and Systems 14 634-646 (2024)
+
+On the Instability of Softmax Attention-Based Deep Learning Models in Side-Channel Analysis
+by
+Hajra S., Alam M., Saha S., Picek S., Mukhopadhyay D. IEEE Transactions on Information Forensics and Security 19 514-528 (2024)
+
+Compact Key Function Secret Sharing with Non-linear Decoder
+by
+Kumar C., Patranabis S. , Mukhopadhyay D. IACR Commun. Cryptol. 1 8- (2024)
+
+Enhancing SRAM-Based PUF Reliability Through Machine Learning-Aided Calibration Techniques
+by
+Pratihar K., Chatterjee S., Subhra Chakraborty R., Mukhopadhyay D. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 43 3491-3502 (2024)
+
+Birds of the Same Feather Flock Together: A Dual-Mode Circuit Candidate for Strong PUF-TRNG Functionalities
+by
+Pratihar K., Chatterjee U. , Alam M. , Chakraborty R.  S., Mukhopadhyay D. IEEE Transactions on Computers 72 1636-1651 (2023)
+
+CAD Support for Security and Robustness Analysis of Safety-critical Automotive Software
+by
+Koley I., Dey S., Mukhopadhyay D., Singh S., Lokesh L., Ghotgalkar S.V. ACM Transactions on Cyber-Physical Systems 7 - (2023)
+
+Commitments via Physically Related Functions
+by
+Boyapally H., Patranabis S., Mukhopadhyay D. IEEE Transactions on Information Forensics and Security 18 1497-1508 (2023)
+
+Systematically Quantifying Cryptanalytic Nonlinearities in Strong PUFs
+by
+Chatterjee D., Pratihar K. , Hazra A. , Ruehrmair U. , Mukhopadhyay D. IEEE Transactions on Information Forensics and Security (TIFS) 19 1126-1141 (2023)
+
+Whispering MLaaS  Exploiting Timing Channels to Compromise User Privacy in Deep Neural Networks
+by
+Shukla S., Alam M., Bhattacharya S., Mitra P., Mukhopadhyay D. IACR Transactions on Cryptographic Hardware and Embedded Systems 2023 587-613 (2023)
+
+FlexiPair: An Automated Programmable Framework for Pairing Cryptosystems
+by
+Bag A., Roy D.  B., Patranabis S. , Mukhopadhyay D. IEEE Transactions on Computers  506-519 (2022)
+
+Physically Related Functions: Exploiting Related Inputs of PUFs for Authenticated-Key Exchange
+by
+Chatterjee D., Boyapally H., Patranabis S., Chatterjee U., Hazra A., Mukhopadhyay D. IEEE Transactions on Information Forensics and Security 17 3847-3862 (2022)
+
+NN-Lock: A Lightweight Authorization to Prevent IP Threats of Deep Learning Models
+by
+Alam M., Saha S., Mukhopadhyay D., Kundu S. ACM Journal on Emerging Technologies in Computing Systems 18 - (2022)
+
+Exploring Bitslicing Architectures for Enabling FHE-Assisted Machine Learning
+by
+Sinha S., Saha S., Alam M., Agarwal V., Chatterjee A., Mishra A., Khazanchi D., Mukhopadhyay D. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 41 4004-4015 (2022)
+
+A survey on adversarial attacks and defences
+by
+Chakraborty A., Alam M., Dey V., Chattopadhyay A., Mukhopadhyay D. CAAI Transactions on Intelligence Technology 6 25-45 (2021)
+
+FlexiPair: An Automated Programmable Framework for Pairing Cryptosystems
+by
+Bag A., Basu Roy D., Patranabis S., Mukhopadhyay D. IEEE Transactions on Computers  - (2021)
+
+Victims Can Be Saviors: A Machine Learning based Detection for Micro-Architectural Side-Channel Attacks
+by
+Alam M., Bhattacharya S., Mukhopadhyay D. ACM Journal on Emerging Technologies in Computing Systems 17 - (2021)
+
+3PAA: A Private PUF Protocol for Anonymous Authentication
+by
+Chaterjee U., Mukhopadhyay D., Chakraborty R.S. IEEE Transactions on Information Forensics and Security 16 756-769 (2021)
+
+ORACALL: An Oracle-Based Attack on Cellular Automata Guided Logic Locking
+by
+Saha A., Banerjee H., Chakraborty R.S., Mukhopadhyay D. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 40 2445-2454 (2021)
+
+Rassle: Return address stack based side-channel leakage
+by
+Chakraborty A., Bhattacharya S., Alam M., Patranabis S., Mukhopadhyay D. IACR Transactions on Cryptographic Hardware and Embedded Systems 2021 275-303 (2021)
+
+RASSLE: Return Address Stack based Side-channel LEakage
+by
+Chakraborty A., Bhattacharya S. , Alam M. , Patranabis S. , Mukhopadhyay D. IACR Transactions on CHES 2021-2 29- (2021)
+
+Introducing Recurrence in Strong PUFs for Enhanced Machine Learning Attack Resistance
+by
+Shah N., Chatterjee D., Sapui B., Mukhopadhyay D., Basu A. IEEE Journal on Emerging and Selected Topics in Circuits and Systems  - (2021)
+
+A Formal Analysis of Prefetching in Profiled Cache-Timing Attacks on Block Ciphers
+by
+Rebeiro C., Mukhopadhyay D. Journal of Cryptology, 34(3): 21 (2021). 34 39- (2021)
+
+A Formal Analysis of Prefetching in Profiled Cache-Timing Attacks on Block Ciphers
+by
+Rebeiro C., Mukhopadhyay D. Journal of Cryptology 34 - (2021)
+
+A Framework to Counter Statistical Ineffective Fault Analysis of Block Ciphers Using Domain Transformation and Error Correction
+by
+Saha S., Jap D., Roy D.B., Chakraborty A., Bhasin S., Mukhopadhyay D. IEEE Transactions on Information Forensics and Security 15 1905-1919 (2020)
+
+Neural Network-based Inherently Fault-tolerant Hardware Cryptographic Primitives without Explicit Redundancy Checks
+by
+Alam M., Bag A., Roy D.B., Jap D., Breier J., Bhasin S., Mukhopadhyay D. ACM Journal on Emerging Technologies in Computing Systems 17 - (2020)
+
+LAMBDA: Lightweight Assessment of Malware for emBeddeD Architectures
+by
+Kadiyala S.P., Alam M., Shrivastava Y., Patranabis S., Abbas M.F.B., Biswas A.K., Mukhopadhyay D., Srikanthan T. ACM Transactions on Embedded Computing Systems 19 - (2020)
+
+Machine Learning Assisted PUF Calibration for Trustworthy Proof of Sensor Data in IoT
+by
+Chatterjee U., Chatterjee S., Mukhopadhyay D., Chakraborty R.S. ACM Transactions on Design Automation of Electronic Systems 25 1-32 (2020)
+
+Machine-Learning Assisted PUF Calibration for Trustworthy Proof of Sensor Data in IoT
+by
+Chatterjee U., Chatterjee S. , Mukhopadhyay D. , Chakraborty R.  S. ACM Transactions on Design Automation of Electronic Systems 25 1-32 (2020)
+
+Safe is the new Smart: PUF-based Authentication for Load Modification-Resistant Smart Meters
+by
+Boyapally H., Mathew P., Patranabis S., Chatterjee U., Agarwal U., Maheshwari M., Dey S., Mukhopadhyay D. IEEE Transactions on Dependable and Secure Computing  - (2020)
+
+Improving accuracy of HPC-based malware classification for embedded platforms using gradient descent optimization
+by
+Alam M., Mukhopadhyay D., Kadiyala S.P., Lam S.-K., Srikanthan T. Journal of Cryptographic Engineering 10 289-303 (2020)
+
+Branch Prediction Attack on Blinded Scalar Multiplication
+by
+Bhattacharya S., Maurice C., Bhasin S., Mukhopadhyay D. IEEE Transactions on Computers 69 633-648 (2020)
+
+Automatic generation of HCCA-resistant scalar multiplication algorithm by proper sequencing of field multiplier operands
+by
+Das P., Roy D.B., Mukhopadhyay D. Journal of Cryptographic Engineering 9 263-275 (2019)
+
+IPA: an Instruction Profiling-Based Micro-architectural Side-Channel Attack on Block Ciphers
+by
+Alam M., Bhattacharya S. , Sinha S. , Rebeiro C. , Mukhopadhyay D. Hardware and Systems Security 3 - (2019)
+
+High-Speed Implementation of ECC Scalar Multiplication in GF(p) for Generic Montgomery Curves
+by
+Basu Roy D., Mukhopadhyay D. IEEE Transactions on Very Large Scale Integration (VLSI) Systems 27 1587-1600 (2019)
+
+Count Your Toggles: a New Leakage Model for Pre-Silicon Power Analysis of Crypto Designs
+by
+Sadhukhan R., Mathew P. , Roy D.  B., Mukhopadhyay D. J. Electronic Testing 35 605-619 (2019)
+
+Performance, Security trade-offs in Secure control
+by
+Dey S., Mukhopadhyay D. , Ghosh S.  K. IEEE Embedded Systems Letters 11 - (2019)
+
+Performance, Security Tradeoffs in Secure Control
+by
+Ghosh S.K., Dey S., Mukhopadhyay D. IEEE Embedded Systems Letters 11 102-105 (2019)
+
+Lightweight and Side Channel Secure 4x4 S-Boxes from Cellular Automata Rules
+by
+Ghoshal A., Sadhukhan R. , Patranabis S. , Datta N. , Picek S. , Mukhopadhyay D. IACR Transactions on Symmetric Cryptology  311-334 (2019)
+
+Lightweight Design-for-Security Strategies for Combined Countermeasures Against Side Channel and Fault Analysis in IoT Applications
+by
+Patranabis S., Basu Roy D. , Chakraborty A. , Nagar N. , Singh A. , Mukhopadhyay D. Journalof Hardware and System Security 3 1-29 (2019)
+
+Identity-based key aggregate cryptosystem from multilinear maps
+by
+Patranabis S., Mukhopadhyay D. Advances in Mathematics of Communications 13 759-778 (2019)
+
+Building PUF Based Authentication and Key Exchange Protocol for IoT Without Explicit CRPs in Verifier Database
+by
+Chatterjee U., Govindan V., Sadhukhan R., Mukhopadhyay D., Chakraborty R.S., Mahata D., Prabhu M.M. IEEE Transactions on Dependable and Secure Computing 16 424-437 (2019)
+
+SCADFA: Combined SCA+DFA Attacks on Block Ciphers with Practical Validations
+by
+Patranabis S., Datta N. , Jap D. , Brier J. , Bhasin S. , Mukhopadhyay D. IEEE Transactions on Computers 68 1498-1510 (2019)
+
+Power Efficiency of S-Boxes: From a Machine-Learning-Based Tool to a Deterministic Model
+by
+Sadhukhan R., Datta N., Mukhopadhyay D. IEEE Transactions on Very Large Scale Integration (VLSI) Systems 27 2829-2841 (2019)
+
+Power Efficiency of S-Boxes: From a Machine-Learning-Based Tool to a Deterministic Model
+by
+Sadhukhan R., Datta N. , Mukhopadhyay D. IEEE Trans. VLSI Syst. 27 2829-2829-284 (2019)
+
+CC Meets FIPS: A Hybrid Test Methodology for First Order Side Channel Analysis
+by
+Roy D.B., Bhasin S., Guilley S., Heuser A., Patranabis S., Mukhopadhyay D. IEEE Transactions on Computers 68 347-361 (2019)
+
+Combining PUF with RLUTs: A Two-party pay-per-device IP licensing scheme on FPGAs
+by
+Roy D.B., Bhasin S., Nikolic I., Mukhopadhyay D. ACM Transactions on Embedded Computing Systems 18 - (2019)
+
+Combining PUF with RLUTs: A Two Party Pay Per-device IP Licensing Scheme on FPGAs
+by
+Basu Roy D., Bhasin S. , Nikolic I. , Mukhopadhyay D. ACM Transaction on Embedded Systems 18 - (2019)
+
+An automated framework for exploitable fault identification in block ciphers
+by
+Saha S., Kumar U., Mukhopadhyay D., Dasgupta P. Journal of Cryptographic Engineering 9 203-219 (2019)
+
+Utilizing performance counters for compromising public key ciphers
+by
+Bhattacharya S., Mukhopadhyay D. ACM Transactions on Privacy and Security 21 - (2018)
+
+Lightweight and side-channel secure 4 Ã  4 S-boxes from cellular automata rules
+by
+Ghoshal A., Sadhukhan R., Patranabis S., Datta N., Picek S., Mukhopadhyay D. IACR Transactions on Symmetric Cryptology 2018 311-334 (2018)
+
+A Multiplexer-Based Arbiter PUF Composition with Enhanced Reliability and Security
+by
+Sahoo D.P., Mukhopadhyay D., Chakraborty R.S., Nguyen P.H. IEEE Transactions on Computers 67 403-417 (2018)
+
+Automatic Characterization of Exploitable Faults: A Machine Learning Approach
+by
+Saha S., Jap D. , Patranabis S. , Mukhopadhyay D. , Bhasin S. , Dasgupta P. IEEE Transactions on Information Forensics and Security 14 954-968 (2018)
+
+ExpFault: An Automated Framework for Exploitable Fault Characterization in Block Ciphers
+by
+Saha S., Mukhopadhyay D. , Dasgupta P. IACR Transactions on Cryptographic Hardware and Embedded Systems 2018 242-276 (2018)
+
+Customized Instructions for Protection Against Memory Integrity Attacks
+by
+Basu Roy D., Alam M., Bhattacharya S., Govindan V., Regazzoni F., Chakraborty R.S., Mukhopadhyay D. IEEE Embedded Systems Letters 10 91-94 (2018)
+
+An Automated Framework for Exploitable Fault Characterization in Block Ciphers
+by
+Saha S., Mukhopadhyay D. , Dasgupta P. IACR Transactions on Cryptographic Hardware and Embedded Systems (CHES'18)  - (2018)
+
+An Evaluation of Lightweight Block Ciphers for Resource-Constrained Applications: Area, Performance, and Security
+by
+Sadhukhan R., Patranabis S. , Ghoshal A. , Mukhopadhyay D. , Saraswat V. , Ghosh S. Journal of Hardware and System Security (HASS) 1 - (2017)
+
+Fault Space Transformation: A Generic Approach to Counter Differential Fault Analysis and Differential Fault Intensity Analysis on AES-Like Block Ciphers
+by
+Patranabis S., Chakraborty A. , Mukhopadhyay D. , Chakrabarti P.  P. IEEE Trans. Information Forensics and Security 12 1092-1102 (2017)
+
+Fault Tolerant Infective Countermeasure for AES
+by
+Patranabis S., Chakraborty A. , Mukhopadhyay D. Journal of Hardware and System Security (HASS) 1 - (2017)
+
+An Improved DCM-based Tunable True Random Number Generator for Xilinx FPGA
+by
+Johnson A. P., Chakraborty R.  S., Mukhopadhyay D. IEEE Transactions on Circuits and Systems-II 64 452-456 (2017)
+
+Two Efficient Fault-Based Attacks on CLOC and SILC
+by
+Basu Roy D., Chakraborti A. , Chang D. , S. V.  D. , Mukhopadhyay D. , Nandi M. Journal of Hardware and System Security (HASS) 1 - (2017)
+
+Provably Secure Key-Aggregate Cryptosystems with Broadcast Aggregate Keys for Online Data Sharing on the Cloud
+by
+Patranabis S.,  Shrivastava Y. , Mukhopadhyay D. IEEE Trans. Computers 66 891-904 (2017)
+
+Formal fault analysis of branch predictors: attacking countermeasures of asymmetric key ciphers
+by
+Bhattacharya S., Mukhopadhyay D. J. Cryptographic Engineering 7 299-310 (2017)
+
+A PUF based Secure Communication Protocol for IoT
+by
+Chatterjee U., Chakraborty R.  S., Mukhopadhyay D. ACM Transactions on Embedded Computing Systems 16 1-25 (2017)
+
+Redefining the Transparency Order
+by
+Chakraborty K., Sarkar S. , Maitra S. , Mazumdar B. , Mukhopadhyay D. , Prouff E. Design Codes Cryptography 82 95-115 (2017)
+
+A Combined Power and Fault Analysis Attack on Protected Grain Family of Stream Ciphers
+by
+Chakraborty A., Mazumdar B. , Mukhopadhyay D. IEEE Trans. on CAD of Integrated Circuits and Systems 36 1968-1977 (2017)
+
+Remote Dynamic Partial Reconfiguration: A Threat to Internet-of-Things and Embedded Security Applications
+by
+Johnson A. P., Patranabis S. , Chakraborty R.  S., Mukhopadhyay D. Microprocessors and Microsystems 52 131-144 (2017)
+
+Security Analysis of Arbiter PUF and its Lightweight Compositions under Predictability Tests
+by
+Nguyen P. H., Sahoo D.  P., Chakraborty R.  S., Mukhopadhyay D. ACM Transactions on Design Automation of Electronic Systems 22 1-28 (2017)
+
+Template Attack on SPA and FA Resistant Implementation of Montgomery Ladder
+by
+Chakraborty A., Bhattacharya S. , Dixit T. , Rebeiro C. , Mukhopadhyay D. IET Information Security 10 245-251 (2016)
+
+Theory and Application of Delay Constraints in Arbiter PUF
+by
+Chatterjee U., Chakraborty R.  S., Mukhopadhyay D. ACM Transactions on Embedded Computing Systems 15 10:1-10:20 (2016)
+
+Power Consumption versus Hardware Security: Feasibility Study of Differential Power Attack on Linear Feedback Shift Register Based Stream Ciphers and Its Countermeasures
+by
+Burman S.,  Potluri S. , Mukhopadhyay D. , Veezhinathan K. J. Low Power Electronics 12 99-106 (2016)
+
+PUFs as Promising Tools for Security in Internet of Things
+by
+Mukhopadhyay D. Invited Article, IEEE Design & Test 33 103-115 (2016)
+
+Micro-Architectural Analysis of Time-Driven CacheAttacks: Quest for the Ideal Implementation
+by
+Rebeiro C., Mukhopadhyay D. IEEE Trans. Computers 64 778-790 (2015)
+
+A Case of Lightweight PUF Constructions: Cryptanalysis and Machine Learning Attacks
+by
+Sahoo D. P., Nguyen P.  H., Mukhopadhyay D. , Chakraborty R.  S. IEEE Transactions on Computer-aided Design of Integrated Circuits and Systems 34 1334-1343 (2015)
+
+Reaching the Limit of Nonprofiling DPA
+by
+Hajra S., Mukhopadhyay D. IEEE Trans. on CAD of Integrated Circuits and Systems 34 915-927 (2015)
+
+Construction of RSBFs with improved cryptographic properties to resist differential fault attack on grain family of stream ciphers
+by
+Mazumdar B., Mukhopadhyay D. , Sengupta I. Cryptography and Communications 7 35-69 (2015)
+
+Construction of RSBFs with improved cryptographic properties to resist differential fault attack on grain family of stream ciphers
+by
+Mazumdar B., Mukhopadhyay D. , Sengupta I. Cryptography and Communications 7 35-69 (2015)
+
+A PUF-enabled Secure Architecture for FPGA-based IoT Applications
+by
+Johnson A. P., Chakraborty R.  S., Mukhopadhyay D. IEEE Transactions on Multi-scale Computing Systems 1 110-122 (2015)
+
+Constrained Search for a Class of Good Bijective S-Boxes With Improved DPA Resistivity
+by
+Mazumdar B., Mukhopadhyay D. , Sengupta I. IEEE Transactions on Information Forensics and Security 8 2154-2163 (2013)
+
+Formalizing the Effect of Feistel Cipher Structures on Differential Cache Attacks
+by
+Rebeiro C., Nguyen P. , Mukhopadhyay D. , Poschmann A. IEEE Transactions on Information Forensics and Security 8 1274-1279 (2013)
+
+Secure Dual-Core Cryptoprocessor for Pairings Over Barreto-Naehrig Curves on FPGA Platform
+by
+Ghosh S., Mukhopadhyay D. , Chowdhury D.  R. IEEE Transactions on VLSI Systems 21 434-442 (2013)
+
+A Fault Analysis Perspective for Testing of Secured SoC Cores
+by
+Ali S., Mazumdar B. , Mukhopadhyay D. IEEE Design & Test 30 63-73 (2013)
+
+Differential fault analysis of AES: towards reaching its limits
+by
+Ali S., Mukhopadhyay D. , Tunstall M. Journal of Cryptographic Engineering issn: 2190-8508 3 73-97 (2013)
+
+Partial Bitstream Protection for Low-cost FPGAs with PUFs, Obfuscation & DPSR-LD
+by
+Goren S., Ozkurt O. , Ugurdag H.  F., Chakraborty R.  S., Mukhopadhyay D. Computers and Electrical Engineering 39 386-397 (2013)
+
+Partial Bitstream Protection for Low-cost FPGAs with PUFs, Obfuscation & DPSR-LD,
+by
+Goren S.,  Ozkurt O. , Yildiz A. ,  Ugurdag H. , Chakraborty R.  S., Mukhopadhyay D. Journal Computers and Electrical Engineering 39 386-397 (2013)
+
+Theoretical Modeling of Elliptic Curve Scalar Multiplier on LUT Based FPGAs for Area & Speed
+by
+Sinha Roy S., Rebeiro C. , Mukhopadhyay D. IEEE Trans. VLSI Syst 21 901-909 (2013)
+
+Boosting Profiled Cache Timing Attacks With Apriori Analysis
+by
+Rebeiro C., Mukhopadhyay D. IEEE TIFS 7 1900-1905 (2012)
+
+CAvium - Strengthening Trivium Stream Cipher Using Cellular Automata,
+by
+Karmakar S., Mukhopadhyay D. , Chowdhury D.  R. Journal of Cellular Automata 7 179-197 (2012)
+
+Generalized High Speed Itoh-Tsujii Multiplicative Inversion Architecture for FPGAs
+by
+Roy S. S., Rebeiro C. , Mukhopadhyay D. Integration, VLSI Journal, 45 317-315 (2012)
+
+Revisiting the Itoh-Tsujii Inversion Algorithm for FPGA Platforms
+by
+Rebeiro C.,  Roy S.  S., Reddy S. , Mukhopadhyay D. IEEE Transactions on VLSI Systems (IEEE TVLSI) 19 1508-1512 (2011)
+
+A Parallel Efficient Architecture for Large Cryptographically Robust n×k (k > n/2) Mappings
+by
+Mukhopadhyay D., Chowdhury D.  R. IEEE Transactions on Computers (IEEE TC) 60 375-385 (2011)
+
+Petrel: Power and Timing Attack Resistant Elliptic Curve Scalar Multiplier Based on Programmable GF(p) Arithmetic Unit
+by
+Ghosh S., Mukhopadhyay D. , Chowdhury D.  R. IEEE Transactions on Circuits and Systems-I (IEEE TCAS-I) 58 1798-1812 (2011)
+
+Effect of glitches against masked AES S-box implementation and countermeasure
+by
+Alam M., Ghosh S. , M.j. Mohan M. , Mukhopadhyay D. , Chowdhury D.  R., Sengupta I. IET Information Security 3 34-44 (2009)
+
+Journal of Cellular Automata
+by
+Mukhopadhyay D. Journal of Cellular Automata (JCA) 5 139-155 (2009)
+
+Secured Flipped Scan Chain Model for Crypto-architecture
+by
+Sengar G., Mukhopadhyay D. , Chowdhury D.  R. IEEE Transactions on CAD 26 2080-2084 (2007)
+
+Hierarchical Verification of Galois Field Circuits
+by
+Mukhopadhyay D., Sengar G. , Chowdhury D.  R. IEEE Transactions on CAD 26 1893-1898 (2007)
+
+Theory of a Class of Complemented Group Cellular Automata and its Application to Cryptography
+by
+Mukhopadhyay D., Chowdhury D.  R. Journal of Cellular Automata 2 243-271 (2007)
+
+A DFT Solution for Mixed Signal SOCs
+by
+Banerjee B., Mukhopadhyay D. , Chowdhury D.  R. IEEE Transactions on CAD 25 1368-1377 (2006)
+
+Conferences
+
+A Minimalistic Perspective on  Koblitz Curve Scalar Multiplication for FPGA Platforms
+by
+Chowdhury S., Roy D.  B., Mukhopadhyay D. 28th IFIP/IEEE Int.l Conference on Very Large Scale Integration (VLSI-SoC 2020)  - (Accepted/In-Press)
+
+Faultless to a Fault? The Case of Threshold Implementations of Crypto-systems vs Fault Template Attacks
+by
+Mukhopadhyay D. ICCAD  - (Accepted/In-Press)
+
+How Secure are Deep Learning Algorithms from Side-channel Based Reverse Engineering?
+by
+Alam M., Mukhopadhyay D. Design Automation Conference (DAC)  - (Accepted/In-Press)
+
+An Efficient Circuit Synthesis Framework for TFHE via Convex Sub-graph Optimization
+by
+Singh A., Chatterjee  A. , Chattopadhyay A. , Mukhopadhyay D. ACM AsiaCCS  - (2025)
+
+NETLAM: An Automated LLM Framework to Generate and Evaluate Stealthy Hardware Trojans
+by
+Sarkar T. S., Arya K. , Chowdhury S. , Mandal U. , Shukla S. , Bhattacharya S. , Mukhopadhyay D. ACNS 2025  - (2025)
+
+On the Security of Privacy-Preserving Machine Learning Against Model Stealing Attacks
+by
+Chaturvedi B., Chakraborty A., Chatterjee A., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14906 LNCS 96-117 (2025)
+
+Pay What You Spend! Privacy-Aware Real-Time Pricing with High Precision IEEE 754 Floating Point Division
+by
+Ghosh S., Harishma B. , Suresh A. , Patra A. , Dey S. , Mukhopadhyay D. ACM ASIACCS  - (2025)
+
+Secured and Privacy-Preserving GPU-Based Machine Learning Inference in Trusted Execution Environment: A Comprehensive Survey
+by
+Chaudhuri A., Shukla S., Bhattacharya S., Mukhopadhyay D. International Conference on Communication Systems and Networks, COMSNETS  207-216 (2025)
+
+There s Always Another Counter : Detecting Micro-Architectural Attacks in a Probabilistically Interleaved Malicious/Benign Setting
+by
+Mandal U., Kalundia R., Mishra N., Shukla S., Bhattacharya S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15351 LNCS 201-220 (2025)
+
+Guardian of the Ensembles: Introducing Pairwise Adversarially Robust Loss for Resisting Adversarial Attacks in DNN Ensembles
+by
+Shukla S., Dalui S. , Alam M. , Datta S. , Mondal A. , Mukhopadhyay D. , Chakrabarti P.  P. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)  7205-7214 (2025)
+
+IND-CPA: A New Security Notion for Conditional Decryption in Fully Homomorphic Encryption
+by
+Chaturvedi B., Chakraborty A. , Mishra N. , Chatterjee A. , Mukhopadhyay D. PQCrypto  351-383 (2025)
+
+â  Hello? Is There Anybody inÂ There?â   Leakage Assessment ofÂ Differential Privacy Mechanisms inÂ Smart Metering Infrastructure
+by
+Ghosh S., Alam M., Dey S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14585 LNCS 163-189 (2024)
+
+X-Factor: Deep Learning-based PCB Counterfeit Detection using X-Ray CT Techniques for Hardware Assurance
+by
+Sarkar T.S., Maitra S., Chakraborty A., Saha A., Chowdhury J., Mukhopadhyay D. Proceedings of the 21st ACM International Conference on Computing Frontiers 2024 Workshops and Special Sessions, CF 2024 Companion  25-34 (2024)
+
+Microstructural Investigation and Serial Section Tomography on ASIC Chips for Assurance Through Reverse Engineering Applications
+by
+Maitra S., Chakraborty  A. , Mukhopadhyay D. 2023 IEEE Physical Assurance and Inspection of Electronics (PAINE)  1-8 (2024)
+
+FHEDA: Efficient Circuit Synthesis with Reduced Bootstrapping for Torus FHE
+by
+Singh A., Das S., Chakraborty A., Sadhukhan R., Chatterjee A., Mukhopadhyay D. Proceedings - 9th IEEE European Symposium on Security and Privacy, Euro S and P 2024  841-859 (2024)
+
+FHEDGE: Encrypted Inference on Lightweight Edge Devices
+by
+Sinha S., Saha S., Chatterjee A., Mukhopadhyay D. APCCAS and PrimeAsia 2024 - 2024 IEEE 20th Asia Pacific Conference on Circuits and Systems and IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics Electronics, Proceeding  452-456 (2024)
+
+Shesha: Multi-head Microarchitectural Leakage Discovery in new-generation Intel Processors
+by
+Chakraborty A., Mishra N., Mukhopadhyay D. Proceedings of the 33rd USENIX Security Symposium  595-612 (2024)
+
+Ask and Thou Shall Receive : Reaction-Based Full Key Recovery Attacks on FHE
+by
+Chaturvedi B., Chakraborty A., Chatterjee A., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14985 LNCS 457-477 (2024)
+
+Efficient Quantum-Safe Distributed PRF andÂ Applications: Playing DiSE inÂ aÂ Quantum World
+by
+Sinha S., Patranabis S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14584 LNCS 47-78 (2024)
+
+Tokenised Multi-client Provisioning for Dynamic Searchable Encryption with Forward and Backward Privacy
+by
+Bag A., Patranabis S., Mukhopadhyay D. ACM AsiaCCS 2024 - Proceedings of the 19th ACM Asia Conference on Computer and Communications Security  1691-1707 (2024)
+
+Too Hot to Handle: Novel Thermal Side-Channel in Power Attack-Protected Intel Processors
+by
+Mishra N., Dutta T.L., Shukla S., Chakraborty A., Mukhopadhyay D. Proceedings of the 2024 IEEE International Symposium on Hardware Oriented Security and Trust, HOST 2024  378-382 (2024)
+
+Breaching the Gap: Modelling SRAM-PUFs via Side-Channel Signatures
+by
+Pratihar K., Chatterjee S., Chakraborty R.S., Mukhopadhyay D. Proceedings of the ACM Great Lakes Symposium on VLSI, GLSVLSI  574-578 (2024)
+
+Cache Wars: A Comparative Study of UMWAIT, UMONITOR, and Prime-Probe Attacks
+by
+Mandal U., Bhattacharya S., Mukhopadhyay D. Proceedings of the 2024 IEEE International Symposium on Hardware Oriented Security and Trust, HOST 2024  86-89 (2024)
+
+Physical Layout Extraction via Ion Milling based IC Delayering for Reverse Engineering Applications
+by
+Maitra S., Sarkar T.  S., Chakraborty A. , Mukhopadhyay D. 2024 IEEE Physical Assurance and Inspection of Electronics (PAINE)  1-9 (2024)
+
+Physically Unclonable Fingerprints for Authentication
+by
+Baban N.S., Zhou J., Bhattacharya S., Chatterjee U., Bhattacharjee S., Vijayavenkataraman S., Song Y.-A., Mukhopadhyay D., Chakrabarty K., Karri R. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14587 LNCS 235-239 (2024)
+
+Plug Your Volt: Protecting Intel Processors against Dynamic Voltage Frequency Scaling based Fault Attacks
+by
+Mishra N., Mool R.A., Chakraborty A., Mukhopadhyay D. Proceedings - Design Automation Conference  - (2024)
+
+Invited Paper: Oblivious Transfer Protocol without Physical Transfer of Hardware Root-of-Trust
+by
+Boyapally H., Chaudhary C.K., Mukhopadhyay D. Proceedings of the 5th Workshop on Advanced Tools, programming Languages, and PLatforms for Implementing and Evaluating Algorithms for Distributed Systems, ApPLIED 2023  - (2023)
+
+Conjunctive Searchable Symmetric Encryption from Hard Lattices
+by
+Talapatra D., Patranabis S., Mukhopadhyay D. Proceedings - 8th IEEE European Symposium on Security and Privacy, Euro S and P 2023  958-978 (2023)
+
+ExploreFault: Identifying Exploitable Fault Models in Block Ciphers with Reinforcement Learning
+by
+Guo H., Saha S., Gohil V., Patnaik S., Mukhopadhyay D., Rajendran J.J.V. Proceedings - Design Automation Conference 2023-July - (2023)
+
+Microstructural Investigation and Serial Section Tomography on ASIC Chips for Assurance Through Reverse Engineering Applications
+by
+Maitra S., Chakraborty A., Mukhopadhyay D. 2023 IEEE Physical Assurance and Inspection of Electronics, PAINE 2023  - (2023)
+
+Netlist Whisperer: AI and NLP Fight Circuit Leakage!
+by
+Nair M., Sadhukhan R., Pearce H., Mukhopadhyay D., Karri R. ASHES 2023 - Proceedings of the 2023 Workshop on Attacks and Solutions in Hardware Security  83-92 (2023)
+
+Are Randomized Caches Truly Random? Formal Analysis of Randomized-Partitioned Caches
+by
+Chakraborty A., Bhattacharya S., Saha S., Mukhopadhyay D. Proceedings - International Symposium on High-Performance Computer Architecture 2023-February 233-246 (2023)
+
+How Hardened is Your Hardware? Guiding ChatGPT toÂ Generate Secure Hardware Resistant toÂ CWEs
+by
+Nair M., Sadhukhan R., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13914 LNCS 320-336 (2023)
+
+Time s a Thief of Memory: Breaking Multi-tenant Isolation in TrustZones Through Timing Based Bidirectional Covert Channels
+by
+Mishra N., Chakraborty A., Chatterjee U., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13820 LNCS 3-24 (2023)
+
+Strong PUF Security Metrics: Response Sensitivity to Small Challenge Perturbations
+by
+Kappelhoff F., Rasche R., Mukhopadhyay D., Ruhrmair U. Proceedings - International Symposium on Quality Electronic Design, ISQED 2022-April - (2022)
+
+Corruption Exposes You: Statistical Key Recovery from Compound Logic Locking
+by
+Kaur A., Saha S., Karfa C., Mukhopadhyay D. Proceedings - International Symposium on Quality Electronic Design, ISQED 2022-April - (2022)
+
+Timed speculative attacks exploiting store-to-load forwarding bypassing cache-based countermeasures
+by
+Chakraborty A., Singh N., Bhattacharya S., Rebeiro C., Mukhopadhyay D. Proceedings - Design Automation Conference  553-558 (2022)
+
+TransNet: Shift Invariant Transformer Network for Side Channel Analysis
+by
+Hajra S., Saha S., Alam M., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13503 LNCS 371-396 (2022)
+
+Innovation Practices Track: Security in Test and Test for Security
+by
+Qu G., Tan B., Pratihar K., Mukhopadhyay D., Karri R. Proceedings of the IEEE VLSI Test Symposium 2022-April - (2022)
+
+Work-in-Progress: CAMiSE: Content Addressable Memory-integrated Searchable Encryption
+by
+Bag A., Patranabis S., Mukhopadhyay D. Proceedings - 2022 International Conference on Compilers, Architecture, and Synthesis for Embedded Systems, CASES 2022  21-22 (2022)
+
+DIP Learning on CAS-Lock: Using Distinguishing Input Patterns for Attacking Logic Locking
+by
+Saha A., Chatterjee U., Mukhopadhyay D., Chakraborty R.S. Proceedings of the 2022 Design, Automation and Test in Europe Conference and Exhibition, DATE 2022  688-693 (2022)
+
+AntiSIFA-CAD: A framework to thwart SIFA at the layout level
+by
+Sadhukhan R., Saha S., Mukhopadhyay D. IEEE/ACM International Conference on Computer-Aided Design, Digest of Technical Papers, ICCAD  - (2022)
+
+Light but Tight: Lightweight Composition of Serialized S-Boxes with Diffusion Layers for Strong Ciphers
+by
+Sadhukhan R., Chakraborty A., Datta N., Patranabis S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13783 LNCS 28-49 (2022)
+
+Revisiting Logic Obfuscation Using Cellular Automata
+by
+Saha A., Banerjee H. , Chakraborty R.  S., Mukhopadhyay D. Asian Symposium on Cellular Automata Technology  - (2022)
+
+ASHES 2022-6th Workshop on Attacks and Solutions in Hardware Security
+by
+Chang C.H., Forte D., Mukhopadhyay D., Rührmair U. Proceedings of the ACM Conference on Computer and Communications Security  3545-3546 (2022)
+
+Efficient Loop Abort Fault Attacks on Supersingular Isogeny based Key Exchange (SIKE)
+by
+Beegala P., Roy D.B., Ravi P., Bhasin S., Chattopadhyay A., Mukhopadhyay D. Proceedings - IEEE International Symposium on Defect and Fault Tolerance in VLSI and Nanotechnology Systems, DFT 2022-October - (2022)
+
+SMarT: A SMT Based Privacy Preserving Smart Meter Streaming Methodology
+by
+Ghosh S., Dey S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13783 LNCS 267-286 (2022)
+
+Formal Analysis of Physically Unclonable Functions
+by
+Chatterjee D., Mukhopadhyay D., Hazra A. IEEE/IFIP International Conference on VLSI and System-on-Chip, VLSI-SoC 2021-October - (2021)
+
+Formal Analysis of Physically Unclonable Functions (Poster)
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A. 29th International Conference on Very Large Scale Integration (VLSI-SoC)  - (2021)
+
+Auto-PUFChain: An Automated Interaction Tool for PUFs and Blockchain in Electronic Supply Chain
+by
+Chaudhary C.K., Chatterjee U., Mukhopadhayay D. Proceedings of the 2021 Asian Hardware Oriented Security and Trust Symposium, AsianHOST 2021  - (2021)
+
+SACReD: An Attack Framework on SAC Resistant Delay-PUFs leveraging Bias and Reliability Factors
+by
+Chatterjee D., Chatterjee U., Mukhopadhyay D., Hazra A. Proceedings - Design Automation Conference 2021-December 85-90 (2021)
+
+Shortest Path to Secured Hardware: Domain Oriented Masking with High-Level-Synthesis
+by
+Sadhukhan R., Saha S., Mukhopadhyay D. Proceedings - Design Automation Conference 2021-December 223-228 (2021)
+
+Deep Learning assisted Cross-Family Profiled Side-Channel Attacks using Transfer Learning
+by
+Thapar D., Alam M., Mukhopadhyay D. Proceedings - International Symposium on Quality Electronic Design, ISQED 2021-April 178-185 (2021)
+
+Demand Manipulation Attack Resilient Privacy Aware Smart Grid using PUFs and Blockchain
+by
+Dey S., Mukhopadhyay D. , Ghosh S. CIMSS workshop in ACNS  - (2021)
+
+Demand Manipulation Attack Resilient Privacy Aware Smart Grid Using PUFs and Blockchain
+by
+Ghosh S., Chatterjee U., Chatterjee D., Masburah R., Mukhopadhyay D., Dey S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12809 LNCS 252-275 (2021)
+
+Design and Analysis of Logic Locking Techniques
+by
+Saha A., Mukhopadhyay D., Chakraborty R.S. IEEE/IFIP International Conference on VLSI and System-on-Chip, VLSI-SoC 2021-October - (2021)
+
+A Good Anvil Fears No Hammer: Automated Rowhammer Detection Using Unsupervised Deep Learning
+by
+Chakraborty A., Alam M., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12809 LNCS 59-77 (2021)
+
+Divided We Stand, United We Fall: Security Analysis of Some SCA+SIFA Countermeasures Against SCA-Enhanced Fault Template Attacks
+by
+Saha S., Bag A., Jap D., Mukhopadhyay D., Bhasin S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13091 LNCS 62-94 (2021)
+
+Transform Without Encode is not Sufficient for SIFA and FTA Security: A Case Study
+by
+Saha S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12910 LNCS 85-104 (2021)
+
+Compact and Secure Generic Discrete Gaussian Sampler based on HW/SW Co-design
+by
+Sharma S., Bag A., Mukhopadhyay D. Proceedings of the 2020 Asian Hardware Oriented Security and Trust Symposium, AsianHOST 2020  - (2020)
+
+Cryptographically Secure Multi-tenant Provisioning of FPGAs
+by
+Bag A., Patranabis S., Roy D.B., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12586 LNCS 208-225 (2020)
+
+Skip to Secure: Securing Cyber-Physical Control Loops with Intentionally Skipped Executions
+by
+Adhikary S., Koley I., Ghosh S.K., Ghosh S., Dey S., Mukhopadhyay D. CPSIOTSEC 2020 - Proceedings of the 2020 Joint Workshop on CPS and IoT Security and Privacy  81-86 (2020)
+
+Design Automation for Side Channel Resistant Lightweight Cryptography
+by
+Sadhukhan R., Mukhopadhyay D. IEEE/IFIP International Conference on VLSI and System-on-Chip, VLSI-SoC 2020-October 202-203 (2020)
+
+LoPher: SAT-Hardened logic embedding on block ciphers
+by
+Saha A., Saha S., Chowdhury S., Mukhopadhyay D., Bhattacharya B.B. Proceedings - Design Automation Conference 2020-July - (2020)
+
+LoPher: SAT-Hardened Logic Embedding on Block Ciphers
+by
+Saha A., Saha S. , Chowdhury S. , Mukhopadhyay D. , Bhattacharya B.  B. DAC (Design Automation Conference)  - (2020)
+
+A Minimalistic Perspective on Koblitz Curve Scalar Multiplication for FPGA Platforms
+by
+Chowdhury S., Roy D.B., Mukhopadhyay D. IEEE/IFIP International Conference on VLSI and System-on-Chip, VLSI-SoC 2020-October 70-75 (2020)
+
+Stupify: A Hardware Countermeasure of KRACKs in WPA2 using Physically Unclonable Functions
+by
+Chatterjee U., Sadhukhan R., Mukhopadhyay D., Subhra Chakraborty R., Mahata D., Prabhu M. The Web Conference 2020 - Companion of the World Wide Web Conference, WWW 2020  217-221 (2020)
+
+Toward Secure Composition of Integrated Circuits and Electronic Systems: On the Role of EDA
+by
+Knechtel J., Kavun E. , Regazzoni F. , Heuser A. , Chattopadhyay A. , Dey S. , Mukhopadhyay D. , Fei Y. , Belenky Y. , Levi I. , Güneysu T. , Schaumont P. , Polian I. DATE  - (2020)
+
+Towards Secure Composition of Integrated Circuits and Electronic Systems: On the Role of EDA
+by
+Knechtel J.,  Kavun E.  B., Regazzoni F. , Heuser A. , Chattopadhyay A. , Mukhopadhyay D. , Dey S. , Fei Y. , Belenky Y. , Levi I. , Güneysu T. , Schaumont P. , Polian I. DATE  - (2020)
+
+ExplFrame: Exploiting Page Frame Cache for Fault Analysis of Block Ciphers
+by
+Chakraborty A., Bhattacharya S., Saha S., Mukhopadhyay D. Proceedings of the 2020 Design, Automation and Test in Europe Conference and Exhibition, DATE 2020  1303-1306 (2020)
+
+Faultless to a Fault? The Case of Threshold Implementations of Crypto-systems vs Fault Template Attacks
+by
+Mukhopadhyay D. IEEE/ACM International Conference on Computer-Aided Design, Digest of Technical Papers, ICCAD 2020-November - (2020)
+
+Fault Template Attacks on Block Ciphers Exploiting Fault Propagation
+by
+Saha S., Bag A. , Roy D.  B., Patranabis S. , Mukhopadhyay D. Eurocrypt  612-643 (2020)
+
+Formal Synthesis of Monitoring and Detection Systems for Secure CPS Implementations
+by
+Koley I., Ghosh S.K., Dey S., Mukhopadhyay D., Kashyap A.K.N., Kumar Singh S., Lokesh L., Purakkal J.N., Sinha N. Proceedings of the 2020 Design, Automation and Test in Europe Conference and Exhibition, DATE 2020  314-317 (2020)
+
+PUF-G: A CAD Framework for Automated Assessment of Provable Learnability from Formal PUF Representations
+by
+Chatterjee D., Mukhopadhyay D., Hazra A. IEEE/ACM International Conference on Computer-Aided Design, Digest of Technical Papers, ICCAD 2020-November - (2020)
+
+In-situ Extraction of Randomness from Computer Architecture through Hardware Performance Counters
+by
+Alam M., Singh A. , Bhattacharya S. , Pratihar K. , Mukhopadhyay D. CARDIS  - (2019)
+
+ALAFA: Automatic leakage assessment for fault attack countermeasures
+by
+Saha S., Kumar S.N., Patranabis S., Mukhopadhyay D., Dasgupta P. Proceedings - Design Automation Conference  - (2019)
+
+A machine learning based approach to predict power efficiency of S-boxes
+by
+Sadhukhan R., Datta N., Mukhopadhyay D. Proceedings - 32nd International Conference on VLSI Design, VLSID 2019 - Held concurrently with 18th International Conference on Embedded Systems, ES 2019  531-532 (2019)
+
+POSTER: Hardware Acceleration of Searchable Encryption,
+by
+Bag A., Patranabis S. , Tribhuvan L. , Mukhopadhyay D. ACMSIGSAC Conference on Computer and Communications  2018  - (2019)
+
+Deep Learning Based Diagnostics for Rowhammer Protection of DRAM Chips
+by
+Chakraborty A., Alam M., Mukhopadhyay D. Proceedings of the Asian Test Symposium 2019-December 86-91 (2019)
+
+PUFSSL: An OpenSSL Extension for PUF based Authentication
+by
+Chatterjee U., Sadhukhan R., Govindan V., Mukhopadhyay D., Chakraborty R.S., Pati S., Mahata D., Prabhu M.M. International Conference on Digital Signal Processing, DSP 2018-November - (2019)
+
+RATAFIA: Ransomware analysis using time and frequency informed autoencoders
+by
+Alam M., Bhattacharya S., Dutta S., Sinha S., Mukhopadhyay D., Chattopadhyay A. Proceedings of the 2019 IEEE International Symposium on Hardware Oriented Security and Trust, HOST 2019  218-227 (2019)
+
+RATAFIA: Ransomware Analysis using Time and Frequency Informed Encoders
+by
+Alam M., Bhattacharya S. , Dutta S. , Mukhopadhyay D. , Chattopadhyay A. HOST  - (2019)
+
+United we stand: A threshold signature scheme for identifying outliers in PLCs
+by
+Chatterjee U., Santikellur P., Sadhukhan R., Govindan V., Mukhopadhyay D., Chakraborty R.S. Proceedings - Design Automation Conference  - (2019)
+
+United We Stand: A Threshold Signature Scheme for Identifying Outliers in PLCs (short-paper)
+by
+Chatterjee U., Santikellur P. , Sadhukhan R. , Govindan V. , Mukhopadhyay D. , Chakraborty R.  S. Design Automation Conference  1-2 (2019)
+
+Formal analysis of PUF instances leveraging correlation-spectra in boolean functions
+by
+Chatterjee D., Hazra A., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11947 LNCS 142-158 (2019)
+
+Revisiting the Security of LPN based RFID Authentication Protocol and Potential Exploits in Hardware Implementations
+by
+Bagadia K., Chatterjee U. , Roy D.  B., Mukhopadhyay D. , Chakraborty R.  S. International Conference on Security, Privacy and Applied Cryptographic Engineering (SPACE)  214-230 (2019)
+
+Function Private Predicate Encryption for Low Min-Entropy Predicates
+by
+Patranabis S., Mukhopadhyay D., Ramanna S.C. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11443 LNCS 189-219 (2019)
+
+Function Private Predicate Encryption for Low Min-Entropy Predicates
+by
+Patranabis S., Mukhopadhyay D. , Ramanna S.  C. PKC 2019 - 22nd Conference on the Practice and Theory of Public Key Cryptography  - (2019)
+
+How secure are deep learning algorithms from side-channel based reverse engineering?
+by
+Alam M., Mukhopadhyay D. Proceedings - Design Automation Conference  - (2019)
+
+How Secure are Deep Learning Algorithms from Side-Channel based Reverse Engineering?
+by
+Alam M., Mukhopadhyay D. DAC (Design Automation Conference)  - (2019)
+
+Not Used  Once - Practical fault attack on pqm4 implementations of NIST candidates
+by
+Ravi P., Basu Roy D. , Bhasin S. , Chattopadhyay A. , Mukhopadhyay D. COSADE 2019  232-250 (2019)
+
+Number â  Not Usedâ   Once - Practical Fault Attack on pqm4 Implementations of NIST Candidates
+by
+Ravi P., Roy D.B., Bhasin S., Chattopadhyay A., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11421 LNCS 232-250 (2019)
+
+Number "Not Used" Once - Practical Fault Attack on pqm4 Implementations of NIST Candidates
+by
+Ravi P., Roy D.  B., Bhasin S. , Chattopadhyay A. , Mukhopadhyay D. COSADE  - (2019)
+
+A 0.16pJ/bit recurrent neural network based PUF for enhanced machine learning atack resistance
+by
+Shah N., Alam M., Sahoo D.P., Mukhopadhyay D., Basu A. Proceedings of the Asia and South Pacific Design Automation Conference, ASP-DAC  627-632 (2019)
+
+A 0.16pJ/bit recurrent neural network based PUF for enhanced machine learning attack resistance.
+by
+Shah N., Alam M. , Sahoo D.  P., Mukhopadhyay D. , Basu A. ASP-DAC 2019  627-632 (2019)
+
+E cient Secure k-Nearest Neighbours over Encrypted Data
+by
+Kaul A.,  Kesarwani M. , Meheta S. , Mukhopadhyay D. , Naldurg P. , Patranabis S. , Singh G. International Conference on Extending Database Technology (EDBT),  - (2018)
+
+Side-Channel Assisted Malware Classi er with Gradient Descent Correction for Embedded Platforms
+by
+Alam M., Mukhopadhyay D. ,  Kadiyala S.  P.,  Lam S. , Srikanthan T. PROOFS@CHES 2018  1-15 (2018)
+
+Online Detection and Reactive Countermeasure for Leakage from BPU Using TVLA
+by
+Bhattacharya S., Bhasin S., Mukhopadhyay D. Proceedings of the IEEE International Conference on VLSI Design 2018-January 155-160 (2018)
+
+Efficient secure k-nearest neighbours over encrypted data
+by
+Kesarwani M., Patranabis S., Kaul A., Singh G., Mukhopadhyay D., Naldurg P., Mehta S. Advances in Database Technology - EDBT 2018-March 564-575 (2018)
+
+Template-based fault injection analysis of block ciphers
+by
+Ghoshal A., Patranabis S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11348 LNCS 21-36 (2018)
+
+Template-Based Fault Injection Analysis of Block Ciphers
+by
+Ghoshal A., Patranabis S. , Mukhopadhyay D. SPACE 2018  21-24 (2018)
+
+POSTER: Authenticated key-exchange protocol for heterogeneous CPS
+by
+Harishma B., Chatterjee U., Patranabis S., Mukhopadhyay D. ASIACCS 2018 - Proceedings of the 2018 ACM Asia Conference on Computer and Communications Security  849-851 (2018)
+
+PUFSSL: An OpenSSL Extension for PUF based Authentication
+by
+Chatterjee U., Sadhukhan R. , Govindan V. , Mukhopadhyay D. , Chakraborty R.  S., Pati S. , Mahata D. , Prabhu M.  M. IEEE International Conference on Digital Signal Processing (DSP 2018)  1-5 (2018)
+
+Trustworthy proofs for sensor data using FPGA based physically unclonable functions
+by
+Chatterjee U., Sahoo D.P., Mukhopadhyay D., Chakraborty R.S. Proceedings of the 2018 Design, Automation and Test in Europe Conference and Exhibition,  DATE 2018 2018-January 1504-1507 (2018)
+
+Trustworthy Proofs for Sensor Data using FPGA based Physically Unclonable Functions
+by
+Chatterjee U., Sahoo D.  P., Mukhopadhyay D. , Chakraborty R.  S. Design, Automation and Test in Europe (DATE)  1504-1507 (2018)
+
+Rapid detection of rowhammer attacks using dynamic skewed hash tree
+by
+Vig S., Lam S. , Bhattacharya S. , Mukhopadhyay D. HASP@ISCA 2018  7-8 (2018)
+
+Rapid detection of RowHammer attacks using dynamic skewed hash tree
+by
+Vig S., Lam S.-K., Bhattacharya S., Mukhopadhyay D. ACM International Conference Proceeding Series  - (2018)
+
+Minimalistic perspective to public key implementations on FPGA
+by
+Basu Roy D., Mukhopadhyay D. Proceedings of IEEE Computer Society Annual Symposium on VLSI, ISVLSI 2018-July 381-386 (2018)
+
+DFARPA: Di erential fault attack resistant physical design automation.
+by
+Khairallah M.,  Sadhukhan R. , Samanta R. , Breier J. , Bhasin S. , Chattopadhyay A. , Chakraborty R.  S., Mukhopadhyay D. DATE 2018  1171-1172 (2018)
+
+DFARPA: Differential fault attack resistant physical design automation
+by
+Khairallah M., Sadhukhan R., Samanta R., Breier J., Bhasin S., Chakraborty R.S., Chattopadhyay A., Mukhopadhyay D. Proceedings of the 2018 Design, Automation and Test in Europe Conference and Exhibition,  DATE 2018 2018-January 1171-1174 (2018)
+
+Result pattern hiding searchable encryption for conjunctive queries
+by
+Lai S., Patranabis S., Sakzad A., Liu J.K., Mukhopadhyay D., Steinfeld R., Sun S.-F., Liu D., Zuo C. Proceedings of the ACM Conference on Computer and Communications Security  745-762 (2018)
+
+Result Pattern Hiding Searchable Encryption for Conjunctive Queries
+by
+Lai S., Patranabis S. , Sakzad A. , Liu J. , Mukhopadhyay D. , Steinfield R. , Sun S. , Liu D. , Zuo C. CCS  - (2018)
+
+Di erential Fault Attack on SKINNY Block Cipher
+by
+Vafaei N., Bagheri N. , Saha S. , Mukhopadhyay D. SPACE 2018  - (2018)
+
+Differential fault attack on SKINNY block cipher
+by
+Vafaei N., Bagheri N., Saha S., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11348 LNCS 177-197 (2018)
+
+Revisiting FPGA Implementation of Montgomery Multiplier in Redundant Number System for E cient ECC Application in GF(p)
+by
+Basu Roy D., Mukhopadhyay D. FPL 2018  323-326 (2018)
+
+Differential Fault Attack Resistant Physical Design Automation
+by
+Khairallah M., Sadhukhan R. , Samanta R. , Breier J. , Bhasin S. , Chakraborty R.  S., Chattopadhyay A. , Mukhopadhyay D. Design, Automation and Test in Europe (DATE)  - (2018)
+
+Revisiting FPGA implementation of montgomery multiplier in redundant number system for efficient ECC application in GF(p)
+by
+Mukhopadhyay D., Roy D.B. Proceedings - 2018 International Conference on Field-Programmable Logic and Applications, FPL 2018  323-326 (2018)
+
+BLIC: A blockchain protocol for manufacturing and supply chain management of ICS
+by
+Bose S., Raikwar M., Mukhopadhyay D., Chattopadhyay A., Lam K.-Y. Proceedings - IEEE 2018 International Congress on Cybermatics: 2018 IEEE Conferences on Internet of Things, Green Computing and Communications, Cyber, Physical and Social Computing, Smart Data, Blockchain, Computer and Information Technology, iThings/GreenCom/CPSCom/SmartData/Blockchain/CIT 2018  1326-1335 (2018)
+
+Breaking Redundancy-Based Countermeasures with Random Faults and Power Side Channel
+by
+Saha S., Jap D., Breier J., Bhasin S., Mukhopadhyay D., Dasgupta P. Proceedings - 2018 Workshop on Fault Diagnosis and Tolerance in Cryptography, FDTC 2018  15-22 (2018)
+
+One Plus One is More than Two: A Practical Combination of Power and Fault Analysis Attacks on PRESENT and PRESENT-Like Block Ciphers
+by
+Patranabis S., Breier J. , Mukhopadhyay D. , Bhasin S. FDTC 2017  25-32 (2017)
+
+Opening pandora s box: Implication of RLUT on secure FPGA applications and IP security
+by
+Basu Roy D., Bhasin S. ,  Nikolic I. , Mukhopadhyay D. IVSW 2017  134-139 (2017)
+
+Using Tweaks To Design Fault Resistant Ciphers (Full Version)
+by
+Patranabis S., Basu Roy D. , Mukhopadhyay D. Conf. Computing Frontiers 2017  402-408 (2017)
+
+An Automated Framework for Exploitable Fault Identification in Block Ciphers   A Data Mining Approach
+by
+Saha S., Kumar U. , Mukhopadhyay D. , Dasgupta P. 6th International Workshop on Security Proofs for Embedded Systems (PROOFS)  - (2017)
+
+A Practical Fault Attack on ARX-Like Ciphers with a Case Study on ChaCha20
+by
+Dilip Kumar S., Patranabis S. , Breier J. , Mukhopadhyay D. , Bhasin S. , Chattopadhyay A. , Baksi A. FDTC 2017  33-40 (2017)
+
+Lightweight Design Choices for LED-like Block Ciphers.
+by
+Sarkar S.,  Syed H. , Sadhukhan R. , Mukhopadhyay D. INDOCRYPT 2017  267-281 (2017)
+
+Side Channel Evaluation of PUF-Based Pseudorandom Permutation
+by
+Sahoo D. P., Nguyen P.  H., Roy D.  B., Mukhopadhyay D. , Chakraborty R.  S. Euromicro Conference on Digital System Design (DSD)  237-243 (2017)
+
+Automatic Generation of HCCA Resistant Scalar Multiplication Algorithm by Proper Sequencing of Field Multiplier Operands
+by
+Das P., Basu Roy D. , Mukhopadhyay D. Proceedings of PROOFS (co-held with CHES 2017)  - (2017)
+
+Tackling the Time-Defence: An Instruction Count Based Micro-architectural Side-Channel Attack on Block Ciphers
+by
+Alam M., Bhattacharya S. , Mukhopadhyay D. SPACE 2017  30-52 (2017)
+
+Formal Fault Analysis of Branch Predictors: Attacking countermeasures of Asymmetric key ciphers
+by
+Bhattacharya S., Mukhopadhyay D. Proofs 2016 (co-held with CHES 16)  - (2016)
+
+Testability based Metric for Hardware Trojan Vulnerability Assessment
+by
+Saha S., Chakraborty R.  S., Mukhopadhyay D. EUROMICRO Digital System Design Conference (DSD)  - (2016)
+
+Testability based Metric for Hardware Trojan Vulnerability Assessment,
+by
+Saha S., Chakraborty R.  S., Mukhopadhyay D. 19th Euromicro Conference on Digital Systems Design (DSD) 2016  - (2016)
+
+Parsimonious design strategy for linear layers with high di usion in block ciphers.
+by
+Patranabis S., Basu Roy D. , Shrivastava Y. , Mukhopadhyay D. IEEE HOST 2016  31-36 (2016)
+
+Curious case of Rowhammer: Flipping Secret Exponent Bits using Timing Analysis
+by
+Bhattacharya S., Mukhopadhyay D. CHES 2016  602-624 (2016)
+
+Using Tweaks to Design Fault Resistant Ciphers.
+by
+Patranabis S., Basu Roy D. , Mukhopadhyay D. VLSI Design 2016  585-586 (2016)
+
+Improved Atomicity to Prevent HCCA on NIST Curves.
+by
+Das P., Basu Roy D. , Mukhopadhyay D. AsiaPKC@AsiaCCS 2016  - (2016)
+
+A Formal Security Analysis of Even-Odd Sequential Prefetching in Pro led Cache-Timing Attacks
+by
+Bhattacharya S., Rebeiro C. , Mukhopadhyay D. HASP 2016, co-held with ISCA  - (2016)
+
+Remote Dynamic Clock Reconfiguration based Attacks on Internet of Things Applications
+by
+Johnson A. P., Patranabis S. , Chakraborty R.  S., Mukhopadhyay D. EUROMICRO Digital System Design Conference (DSD)  - (2016)
+
+Secure Public Key Hardware for IoT Applications
+by
+Das P., Basu Roy D. , Mukhopadhyay D. 59th International Mid-West Symposium on Circuits and Systems,  - (2016)
+
+Shu ing Across Rounds: A Lightweight Strategy to Counter Side-channel Attacks
+by
+Patranabis S., Basu Roy D. , Vadnala P.  K., Mukhopadhyay D. , Ghosh S. ICCD 2016  440-443 (2016)
+
+A Practical Template Attack on MICKEY128 2.0 Using PSO Generated IVs and LS-SVM
+by
+Chakraborty A., Mukhopadhyay D. VLSI Design 2016  529-534 (2016)
+
+SmashClean: A Hardware level mitigation to stack smashing attacks in OpenRISC
+by
+Alam M., Basu Roy D. , Bhattacharya S. , Govindan V. , Chakraborty R.  S., Mukhopadhyay D. ACM/IEEE International Conference on Formal Methods and Models for System Design (MEMOCODE)  - (2016)
+
+Cryptanalysis of Robust Ring Oscillator PUF with Enhanced Challenge-Response Set
+by
+Nguyen P. H., Sahoo D.  P., Chakraborty R.  S., Mukhopadhyay D. Design, Automation and Test in Europe (DATE)  - (2015)
+
+Dynamic Key-Aggregate Cryptosystem on Elliptic Curves for Online Data Sharing.
+by
+Patranabis S., Shrivastava Y. , Mukhopadhyay D. INDOCRYPT 2015  25-44 (2015)
+
+ECC on Your Fingertips: A Single Instruction Approach for Lightweight ECC Design in GF(p)
+by
+Basu Roy D., Das P. , Mukhopadhyay D. SAC 2015  - (2015)
+
+Towards Ideal Arbiter PUF Design on Xilinx FPGA: a Practitioner's Perspective
+by
+Sahoo D. P., Chakraborty R.  S., Mukhopadhyay D. EUROMICRO Digital System Design Conference (DSD)  - (2015)
+
+Using State Space Encoding To Counter Biased Fault Attacks on AES Countermeasures
+by
+Patrababis S., Chakrabarti A. , Mukhopadhyay D. , Chakrabarti P.  P. IACR Cryptology  - (2015)
+
+Who Watches the Watchmen?: Utilizing Performance Monitors for Compromising Keys of RSA on Intel Platforms
+by
+Bhattacharya S., Mukhopadhyay D. CHES 2015  248-266 (2015)
+
+Fault Tolerant Infective Countermeasure for AES.
+by
+Patranabis S., Chakraborty A. , Mukhopadhyay D. SPACE 2015  - (2015)
+
+From theory to practice of private circuit: A cautionary note.
+by
+Basu Roy D., Bhasin S. , Guilley S. , Danger J. , Mukhopadhyay D. ICCD 2015  296-303 (2015)
+
+Improved practical di erential fault analysis of grain-128
+by
+Dey P.,  Chakraborty A. , Adhikari A. , Mukhopadhyay D. DATE 2015  459-464 (2015)
+
+A Biased Fault Attack on the Time Redundancy Countermeasure for AES.
+by
+Patranabis S., Chakraborty A. , Ha Nguyen P. , Mukhopadhyay D. COSADE 2015  189-203 (2015)
+
+Modi ed Transparency Order Property: Solution or Just Another Attempt
+by
+Picek S., Mazumdar B. , Mukhopadhyay D. ,  Batina L. SPACE 2015  210-227 (2015)
+
+A practical DPA on Grain v1 using LS-SVM.
+by
+Chakraborty A., Mazumdar B. , Mukhopadhyay D. HOST 2015  44-47 (2015)
+
+Highly Compact Automated Implementation of Linear CA on FPGAs
+by
+Palchaudhuri A., Chakraborty R.  S., Salman M. , Kardas S. , Mukhopadhyay D. ACRI 2014  388-397 (2014)
+
+Khudra: A New Lightweight Block Cipher for FPGAs.
+by
+Kolay S., Mukhopadhyay D. SPACE 2014  - (2014)
+
+NREPO: Normal basis Recomputing with Permuted Operands
+by
+Guo X., Mukhopadhyay D. , Jin C. , Karri R. HOST 2014  - (2014)
+
+On the Optimal Pre-processing for Non-pro ling Di erential Power Analysis
+by
+Hajra S., Mukhopadhyay D. COSADE 2014  161-178 (2014)
+
+Circuits and Synthesis Mechanism for Hardware Design to Counter Power Analysis Attacks
+by
+De P., Banerjee K. , Mandal C. , Mukhopadhyay D. DSD 2014  520-527 (2014)
+
+Composite PUF: A new design paradigm for Physically Unclonable Functions on FPGA.
+by
+Sahoo D., Saha S. , Mukhopadhyay D. , Chakraborty R.  S.,  Kapoor H. HOST 2014  - (2014)
+
+Tile Before Multiplication: An E cient Strategy to Optimize DSP Multiplier for Accelerating Prime Field ECC for NIST Curves
+by
+Basu Roy D., Mukhopadhyay D. , Izumi M. , Takakashi J. DAC 2014  - (2014)
+
+Destroying Fault Invariant with Randomization - A Countermeasure for AES Against Di erential Fault Attacks
+by
+Tupsamudre H.,  Bisht S. , Mukhopadhyay D. CHES 2014  93-111 (2014)
+
+DRECON: DPA Resistant Encryption by Construction
+by
+Hajra S., Rebeiro C. , Bhasin S. ,  Bajaj G. ,  Sharma S. ,  Guilley S. , Mukhopadhyay D. AFRICACRYPT 2014  420-439 (2014)
+
+Fault attack on AES via hardware Trojan insertion by dynamic partial recon guration of FPGA over ethernet
+by
+Johnson A., Saha S. , Chakraborty R.  S., Mukhopadhyay D. WESS 2014  - (2014)
+
+Fibonacci LFSR vs. Galois LFSR: Which is More Vulnerable to Power Attacks?
+by
+Chakraborty A., Mazumdar B. , Mukhopadhyay D. SPACE 2014  - (2014)
+
+Design and implementation of rotation symmetric S-boxes with high nonlinearity and high DPA resilience.
+by
+Mazumdar B., Mukhopadhyay D. , Sengupta I. HOST 2013  - (2013)
+
+Design of Low Area-overhead Ring Oscillator PUF with Large Challenge Space
+by
+Sahoo D. P., Mukhopadhyay D. , Chakraborty R.  S. International Conference on Reconfigurable Computing and FPGAs (ReConFig)  - (2013)
+
+Improved Di erential Fault Analysis of CLEFIA
+by
+Ali S., Mukhopadhyay D. FDTC 2013:  - (2013)
+
+Multivariate Leakage Model for Improving NonPro ling DPA on Noisy Power Traces,
+by
+Hajra S., Mukhopadhyay D. Proceedings of Inscrypt 2013  - (2013)
+
+ole of Power Grid in Side Channel Attack and Power-Grid-Aware Secure Design
+by
+Wang X.,  Yueh W. , Basu Roy D. , Mukhopadhyay S. , Mukhopadhyay D. , Bhunia S. DAC 2013  - (2013)
+
+On-line testing for di erential fault attacks in cryptographic circuits.
+by
+Mukhopadhyay D. IOLTS 2013  226-227 (2013)
+
+Unraveling timewarp: what all the fuzz is about?
+by
+Bhattacharya S., Rebeiro C. , Mukhopadhyay D. HASP 2013  - (2013)
+
+Design for Security of Block Cipher S-Boxes to Resist Di erential Power Attacks
+by
+Mazumdar B., Mukhopadhyay D. , Sengupta I. Proceedings of VLSID 2012, Hyderabad (best student paper award in VLSID 2012)  - (2012)
+
+Di erential Fault Analysis of Two sh
+by
+Ali S., Mukhopadhyay D. Proceedings of Inscrypt 2012  - (2012)
+
+E cient High Speed Implementation of Flexible Characteristic-2 Multipliers on FPGAs
+by
+Basu Roy D., Mukhopadhyay D. VDAT 2012  - (2012)
+
+E ect of Malicious Hardware Logic on Circuit Reliability
+by
+Burman S., Palchaudhuri A. , Chakraborty R.  S., Mukhopadhyay D. VDAT 2012  - (2012)
+
+Generating Expander Graphs Using Cellular Automata.
+by
+Mukhopadhyay D. ACRI 2012  52-62 (2012)
+
+Hardware Prefetchers Leak: A Revisit of SVF for Cache-Timing Attacks, Proceedings of Hardware and Architectural Support for Security and Privacy,
+by
+Bhattacharya S., Rebeiro C. , Mukhopadhyay D. HASP, Co-held with MICRO 12.  - (2012)
+
+Pushing the Limits of High-Speed GF(2 m ) Elliptic Curve Scalar Multiplication on FPGAs.
+by
+Rebeiro C., Roy S.  S., Mukhopadhyay D. CHES 2012  - (2012)
+
+Theoretical Modeling of the ItohTsujii Inversion Algorithm for Enhanced Performance on k-LUT based FPGAs
+by
+Roy S. S., Rebeiro C. , Mukhopadhyay D. DATE (Design, Automation and Test in Europe)  - (2011)
+
+Accelerating Itoh-Tsujii Multiplicative Inversion Algorithm for FPGAs,
+by
+Roy S. S., Rebeiro C. , Mukhopadhyay D. Proceedings of GLS-VLSI 2011, EPFL, Lausanne, Switzerland.  - (2011)
+
+A Di erential Fault Analysis on AES Key Schedule using Single Fault,
+by
+Ali S., Mukhopadhyay D. Proceeding of FDTC 2011, Nara, Japan, September 28, 2011 IEEE Computer Society 2011  - (2011)
+
+A Di erential Fault Analysis on AES Key Schedule using Single Muli-Byte Fault ,
+by
+Ali S., Mukhopadhyay D. In the Proceedings of CARDIS 2011  - (2011)
+
+An Enhanced Differential Cache Attack on CLEFIA for Large Cache Lines
+by
+Rebeiro C., Poddar R. , Datta A. , Mukhopadhyay D. Proceedings of Indocrypt 2011, Lecture Notes in Computer Science, 7107  - (2011)
+
+An Improved Di erential Fault Analysis on AES-256
+by
+Ali S., Mukhopadhyay D. Proceedings of Africacrypt 2011, Senegal, Lecture Notes in Computer Science.  - (2011)
+
+Cryptanalysis of CLEFIA using Di erential Methods with Cache Trace Patterns
+by
+Rebeiro C., Mukhopadhyay D. CT-RSA  - (2011)
+
+Di erential Fault Analysis of the Advanced Encryption Standard using a Single Fault,
+by
+Tunstall M., Mukhopadhyay D. Proceedings of WISTP, Greece, Lecture Notes in Computer Science.  - (2011)
+
+Multi-level Attack: an Emerging Threat Model for Cryptographic Hardware
+by
+Ali S. S., Mukhopadhyay D. , Chakraborty R.  S., Bhunia S. Design, Automation and Test in Europe (DATE)  - (2011)
+
+Multilevel Attack: an Emerging Threat Model for Cryptographic Hardware
+by
+Ali S., Chakraborty R.  S., Mukhopadhyay D. , Bhunia S. DATE (Design, Automation and Test in Europe)  - (2011)
+
+PKDPA: An Enhanced Di erential Power Attack on FPGAs,
+by
+Saha D., Mukhopadhyay D. , Chowdhury D.  R. Proceedings of Indocrypt 2011, Lecture Notes in Computer Science  - (2011)
+
+PKDPA: An Enhanced Di erential Power Attack on FPGAs,
+by
+Saha D., Mukhopadhyay D. , Chowdhury D.  R. Proceedings of Indocrypt 2011, Lecture Notes in Computer Science  - (2011)
+
+d-Monomial Tests of Nonlinear Cellular Automata for Cryptographic Design
+by
+Karmakar S., Mukhopadhyay D. , Chowdhury D.  R. 9th International Conference on Cellular Automata for Research and Industry (ACRI)  - (2010)
+
+High Speed Flexible Pairing Cryptoprocessor on FPGA Platform
+by
+Ghosh S., Mukhopadhyay D. , Chowdhury D.  R. Pairing  - (2010)
+
+High Speed Fp Multipliers and Adders on FPGA Platform
+by
+Ghosh S., Mukhopadhyay D. , Chowdhury D.  R. DASIP  - (2010)
+
+New Pseudo Near Collision on Tiger
+by
+Mallik D., Mukhopadhyay D. International Conference on Security and Cryptography, Secrypt  - (2010)
+
+Pinpointing Cache Timing Attacks on AES
+by
+Rebeiro C., Mondal M. , Mukhopadhyay D. Proceedings of 23rd International Conference on VLSI Design, VLSID  - (2010)
+
+A New Fault Attack on the Advanced Encryption Standard Hardware
+by
+Mukhopadhyay D. Proceedings of IEEE 19th European Conference on Circuit Theory and Design  - (2009)
+
+An Improved Fault Based Attack of the Advanced Encryption Standard
+by
+Mukhopadhyay D. Proceedings of 2nd African International Conference on Cryptology, AFRICACRYPT  - (2009)
+
+Cache Timing Attacks on CLEFIA
+by
+Rebeiro C., Mukhopadhyay D. , Takahash J. , Fukunaga T. Proceedings of 10th International Conference on Cryptology in India, INDOCRYPT  - (2009)
+
+High Speed Compact Elliptic Curve Cryptoprocessor for FPGA Platforms
+by
+Rebeiro C., Mukhopadhyay D. Proceedings of 9th International Conference on Cryptology in India, INDOCRYPT 2008  - (2008)
+
+Power Attack Resistant E cient FPGA Architecture for Karatsuba Multiplier
+by
+Rebeiro C., Mukhopadhyay D. Proceedings of 21st IEEE Conference on VLSI Design 2008  - (2008)
+
+Scan Based Side Channel Attacks on Stream Ciphers and Their Counter-Measures
+by
+Agrawal M., Karmakar S. , Saha D. , Mukhopadhyay D. Proceedings of 9th International Conference on Cryptology in India, INDOCRYPT 2008  - (2008)
+
+Theory of Composing Non-linear Machines with Predictable Cyclic Structures
+by
+Mukhopadhyay D., Chowdhury D.  R., Rebeiro C. Proceedings of 8th International Conference on Cellular Automata for Research and Industry (ACRI)  - (2008)
+
+Strengthening NLS against Crossword Puzzle Attack
+by
+Bhattacharya D., Mukhopadhyay D. , Saha D. , Chowdhury D.  R. 12th Australasian Conference on Information Security and Privacy (ACISP)  - (2007)
+
+An Area optimized Recon gurable Encryptor for AES-Rijndael
+by
+Alam M., Ray S. , Mukhopadhyay D. , Chowdhury D.  R., Sengupta I. Design, Automation and Test in Europe, DATE 2007  - (2007)
+
+An E cient Design of Cellular Automata based Cryptographically Robust One-Way Function
+by
+Mukhopadhyay D., Joshi P. , Chowdhury D.  R. Proceedings of 20th IEEE International Conference on VLSI Design  - (2007)
+
+Design of a Di erential Power Analysis Resistant AES S-Box
+by
+Kumar K., Mukhopadhyay D. , Chowdhury D.  R. Proceedings of 8th International Conference on Cryptology in India, INDOCRYPT  - (2007)
+
+LFSR Based Stream Ciphers are vulnerable to Power Attacks
+by
+Burman S., Mukhopadhyay D. , Kamakoti V. Proceedings of 8th International Conference on Cryptology in India, INDOCRYPT  - (2007)
+
+A Cellular Automata Based Approach for Generation of Large Primitive Polynomial and its Application to RS-coded MPSK Modulation
+by
+Bhattacharya D., Mukhopadhyay D. , Chowdhury D.  R. Proceedings of the 7th International Conference on Cellular Automata for Research and Industry (ACRI 2006)  - (2006)
+
+Design and Analysis of a Robust and E cient Block Cipher Using Cellular Automata
+by
+Joshi P., Mukhopadhyay D. , Chowdhury D.  R. Proceedings of the 20th International Conference on Advanced Networking and Applications (AINA 06)  - (2006)
+
+Generation of Expander Graphs Using Cellular Automata and its Applications to Cryptography
+by
+Mukhopadhyay D., Chowdhury D.  R. Proceedings of the 7th International Conference on Cellular Automata for Research and Industry (ACRI 2006)  - (2006)
+
+CryptoScan: A Secured Scan Chain Architecture
+by
+Mukhopadhyay D., Banerjee S. , Chowdhury D.  R., Bhattacharya B.  B. Proceedings of Asian Test Symposium  - (2005)
+
+CCMEA : Customized Cellular Message Encryption Algorithm for Wireless Networks
+by
+Mukhopadhyay D., Chaudhury A. , Nebhnani A. , Chowdhury D.  R. Proceedings of International Conference on Information Systems Security (ICISS 2005)  - (2005)
+
+Computer Aided Test (CAT) Tool for Mixed Siganal SOCs
+by
+Banerjee S., Mukhopadhyay D. , Chowdhury D.  R. Proceedings of the 18th International Conference on VLSI Design 2005  - (2005)
+
+Characterization of a Class of Complemented Group Cellular Automata
+by
+Mukhopadhyay D., Chowdhury D.  R. 6th International Conference on Cellular Automata for Research and Industry, ACRI  - (2004)
+
+Reformatting Test Patterns for Embedded Core Based Systems Using Test Access Mechanism (TAM) Switch
+by
+Basu S., Mukhopadhyay D. , Chowdhury D.  R., Sengupta I. , Bhawmick S. Proceedings of International Conference on ASP-DAC and VLSI Design 2002  - (2002)
+
+Book Chapter/Section
+
+Physically Unclonable Functions
+by
+Danger J.-L., Guilley S., Mukhopadhyay D., Ruhrmair U. Embedded Cryptography 2 (Encyclopedia)  339-374 (2025)
+
+Fault Attacks on Symmetric Cryptography
+by
+Mukhopadhyay D., Saha S. Embedded Cryptography 1 (Encyclopedia)  285-309 (2025)
+
+Micro-architectural attacks and countermeasures on public-key implementations
+by
+Bhattacharya S., Mukhopadhyay D. Frontiers in Hardware Security and Trust  143-171 (2021)
+
+Internet of Things
+by
+Sahoo D.P., Bag A., Patranabis S., Mukhopadhyay D., Chakraborty R.S. Fault-tolerant implementations of physically unclonable functions on FPGA  129-153 (2019)
+
+Fault-Tolerant Implementations of Physically Unclonable Functions on FPGA
+by
+Sahoo D. P., Bag A. , Patranabis S. , Mukhopadhyay D. , Chakraborty R.  S. Security and Fault Tolerance in Internet of Things  129-153 (2018)
+
+Idempotent Instructions to Counter Fault Analysis Attacks Automated Methods in Cryptographic Fault Analysis
+by
+Patranabis S., Mukhopadhyay D. Automated Methods in Cryptographic Fault Analysis  - (2018)
+
+ExpFault: An Automated Framework for Block Cipher Fault Analysis
+by
+Saha S., Mukhopadhyay D. , Dasgupta P. Automated Methods in Cryptographic Fault Analysis  - (2018)
+
+Exploitable Fault Space Characterization: A Complementary Approach
+by
+Saha S., Jap D. , Patranabis S. , Mukhopadhyay D. , Bhasin S. Automated Methods in Cryptographic Fault Analysis  - (2018)
+
+Security of Crypto IP Core: Issues and Countermeasures
+by
+Roy D. B., Mukhopadhyay D. Fundamentals of IP and SoC Security Design, Verification, and Debug  - (2017)
+
+Testing of Side-Channel Leakage of Cryptographic Intellectual Properties: Metrics and Evaluations
+by
+Roy D. B., Bhasin S. , Patranabis S. , Mukhopadhyay D. Hardware IP Security and Trust  - (2017)
+
+Fault Attacks on AES and their Countermeasures
+by
+Ali S., Guo X. , Karri R. , Mukhopadhyay D. Secure System Design and Trustable Computing  - (2016)
+
+Symposium
+
+MADelO : A Modelling and Assessment Framework for Delay PUFs leveraging Gradient-based Optimization Technique
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A. IEEE Computer Society Annual Symposium on VLSI (ISVLSI)  1-7 (2025)
+
+(Short Paper) Breaching the Gap: Modelling SRAM-PUFs via Side-Channel Signatures
+by
+Pratihar K., Chatterjee S. , Chakraborty R.  S., Mukhopadhyay D. IEEE/ACM Great Lakes Symposium on VLSI  - (2024)
+
+Composite PUF: A New Design Paradigm for Physically Unclonable Functions on FPGA
+by
+Sahoo D. P., Saha S. , Mukhopadhyay D. , Chakraborty R.  S., Kapoor H. IEEE International Symposium on Hardware-Oriented Security and Trust (HOST)  - (2014)
+
+Testability of Cryptographic Hardware and Detection of Hardware Trojans
+by
+Mukhopadhyay D., Chakraborty R.  S. IEEE Asian Test Symposium (ATS)  - (2011)
+
+Patent
+
+A Multiplexer based System for Electronic Device Authentication and Preventing Counterfeiting of the Electronic Device
+by
+Sahoo D. P., Mukhopadhyay D. , Nguyen P.  H., Chakraborty R.  S.   - (2024)
+
+System and Method for Dynamic Partial Reconfiguration of Circuits Mapped or Configured on FPGA Platform (Indian patent No. 417967)
+by
+Johnson A., Chakraborty R.  S., Mukhopadhyay D. , Irani C.   - (2023)
+
+System for Logic Circuit Obfuscation and Method Thereof
+by
+Mukhopadhyay D., Chakraborty R.  S., Saha A. , Das S.   - (2023)
+
+A System For Detecting Ransomware In A Computer System And A Method Thereof
+by
+Alam M., Bhattacharya S. , Mukhopadhyay D.   - (2018)
+
+Resistance to cache timing attacks on block cipher encryption
+by
+Rebeiro C., Mukhopadhyay D.   - (2017)
+
+A Cache Timing Attack Resistant Prefetching Architecture
+by
+Bhattacharya S., Rebeiro C. , Mukhopadhyay D.   - (2013)
+
+Book
+
+Light-weight Symmetric Ciphers: Design, Analysis, and Implementation
+by
+Dutta  N., Mukhopadhyay D.   - (2022)
+
+Fault Tolerant Architectures for Cryptography and Hardware Security
+by
+Patranabis S., Mukhopadhyay D.   - (2018)
+
+Hardware Security: Design, Threats and Safeguards
+by
+Mukhopadhyay D., Chakraborty R.  S. Hardware Security: Design, Threats and Safeguards  - (2014)
+
+Timing Channels in Cryptography: A Microarchitectural Perspective
+by
+Rebeiro C., Mukhopadhyay D. , Bhattacharya S.   - (2014)
+
+Cryptography and Network Security
+by
+Forouzan B., Mukhopadhyay D.   - (2011)
+
+Edited Volume
+
+Proceedings of the 2022 Workshop on Attacks and Solutions in Hardware Security
+by
+Chang C., Rührmair U. , Mukhopadhyay D. , Forte D. Proceedings of the 2022 Workshop on Attacks and Solutions in Hardware Security, ASHES 2022, Los Angeles, CA, USA  - (2022)
+
+Proceedings of the 5th Workshop on Attacks and Solutions in Hardware Security, Virtual Event, Republic of Korea
+by
+Chang C., Rührmair U. , Katzenbeisser S. , Mukhopadhyay D. ISBN 978-1-4503-8662-3  - (2021)
+
+Welcome Message
+by
+Shukla S., Chakraborty R.S., Mukhopadhyay D., Zhou P. Proceedings of the 2020 Asian Hardware Oriented Security and Trust Symposium, AsianHOST 2020  - (2020)
+
+Guest Editorial: Special Section on Autonomous Intelligence for Security and Privacy Analytics
+by
+Mishra P., Mukhopadhyay D., Bhunia S. IEEE Transactions on Very Large Scale Integration (VLSI) Systems 27 2703-2705 (2019)
+
+Guest Editorial Special Section on Security Challenges and Solutions with Emerging Computing Technologies
+by
+Chattopadhyay A., Ghosh S., Burleson W., Mukhopadhyay D. IEEE Transactions on Very Large Scale Integration (VLSI) Systems 27 2469-2472 (2019)
+
+Guest Editorial: Special Section on Emerging Challenges and Solutions in Hardware Security,
+by
+Forte D., Mukhopadhyay D. , Polian I. , Fei Y. , Cammarota R. ACM Journal of Emerging Technologies in Computing Systems  - (2018)
+
+Proceedings of Asian Hardware Oriented Security and Trust Symposium
+by
+Chakraborty R. S., Jin Y. , Cao Y. , Shukla S. , Qu G. , Mukhopadhyay D. AsianHOST, IEEExplore  - (2018)
+
+Progress in Cryptology - INDOCRYPT 2014 - 15th International Conference on Cryptology in India
+by
+Meier W., Mukhopadhyay D. Lecture Notes in Computer Science 8885  - (2014)
+
+Security, Privacy, and Applied Cryptography   Engineering - Third International Conference, SPACE 2013
+by
+Gierlichs B., Guilley S. , Mukhopadhyay D. Lecture Notes in Computer Science 8204  - (2013)
+
+Security Aspects in Information Technology
+by
+Joye M., Tunstall M. , Mukhopadhyay D. Lecture Notes in Computer Science 7011  - (2011)
+
+Report
+
+PAC Learnability of iPUF Variants
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A.   - (2022)
+
+Systematically Quantifying Cryptanalytic Non-Linearities in Strong PUFs
+by
+Chatterjee D., Pratihar K. , Hazra A. , Rührmair U. , Mukhopadhyay D.   - (2022)
+
+Learnability of Multiplexer PUF and S_N -PUF : A Fourier-based Approach
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A.   - (2021)
+
+Physically Related Functions: A New Paradigm for Light-weight Key-Exchange
+by
+Chatterjee D., Boyapally H. , Patranabis S. , Chatterjee U. , Mukhopadhyay D. , Hazra A.   - (2021)
+
+Improved Fault Templates of Boolean Circuits in Cryptosystems can Break Threshold Implementations
+by
+Mukhopadhyay D.   - (2020)
+
+Interpose PUF can be PAC Learned
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A.   - (2020)
+
+Post Quantum ECC on FPGA Platform
+by
+Roy D. B., Mukhopadhyay D.   - (2019)
+
+Adversarial Attacks and Defences: A Survey
+by
+Chakraborty A., Alam M. , Dey V. , Chattopadhyay A. , Mukhopadhyay D.   - (2018)
+
+Testability Analysis of PUFs Leveraging Correlation-Spectra in Boolean Functions
+by
+Chatterjee D., Hazra A. , Mukhopadhyay D.   - (2018)
+
+Lightweight Symmetric-Key Hidden Vector Encryption without Pairings
+by
+Patranabis S., Mukhopadhyay D.   - (2017)
+
+A Formal Analysis of Prefetching in Profiled Cache-Timing Attacks on Block Ciphers
+by
+Rebeiro C., Mukhopadhyay D.   - (2015)
+
+Scalar Multiplication on Koblitz Curves using \tau^2-NAF
+by
+Roy S. S., Rebeiro C. , Mukhopadhyay D. , Takahashi J. , Fukunaga T.   - (2011)
+
+Differential Fault Analysis of AES using a Single Multiple-Byte Fault
+by
+Ali S., Mukhopadhyay D. , Tunstall M.   - (2010)
+
+Diagonal Fault Attack on the Advanced Encryption Standard
+by
+Saha D., Mukhopadhyay D. , Chowdhury D.  R.   - (2009)
+
+Differential Fault Analysis of the Advanced Encryption Standard using a Single Fault
+by
+Tunstall M., Mukhopadhyay D.   - (2009)
+
+Key Mixing in Block Ciphers through Addition modulo 2^n
+by
+Mukhopadhyay D., Chowdhury D.  R.   - (2005)
+
+Workshop
+
+Physically Related Functions: A New Hardware Security Primitive for Lightweight Cryptographic Protocols
+by
+Chatterjee D., Harishma B. , Patranabis S. , Chatterjee U. , Hazra A. , Mukhopadhyay D. Workshop on Sustainability in Security, Security for Sustainability (SUSSEC) at DATE 2022  - (2022)
+
+Physically Related Functions: A New Paradigm for Light-weight Key-Exchange
+by
+Chatterjee D., Boyapally H. , Patranabis S. , Chatterjee U. , Mukhopadhyay D. , Hazra A. Workshop on SecURity, REliAbiLity, test, prIvacy, Safety and Trust of Future Devices (SURREALIST)  - (2021)
+
+Fault Tolerant Implementations of Delay-based Physically Unclonable Functions on FPGA
+by
+Sahoo D. P., Patranabis S. , Mukhopadhyay D. , Chakraborty R.  S. Fault Diagnosis and Tolerance in Cryptography (FDTC)  - (2016)
+
+Improved Test Pattern Generation for Hardware Trojan Detection using Genetic Algorithm and Boolean Satisfiability
+by
+Saha S., Chakraborty R.  S., Nuthakki S.  S., Rohilla A. , Mukhopadhyay D. Workshop on Cryptographic Hardware and Embedded Systems (CHES)  - (2015)
+
+A Novel Attack on a FPGA based True random Number Generator
+by
+Johnson A. P., Chakraborty R.  S., Mukhopadhyay D. Workshop on Embedded Systems Security (WESS, part of ACM ESWEEK)  - (2015)
+
+Rede ning the Transparency Order
+by
+Chakraborty K.,  Sarkar S. ,  Maitra S. , Mazumdar B. , Mukhopadhyay D. Workshop on Coding and Cryptography (WCC) 2015  - (2015)
+
+Fault Attack on AES via Hardware Trojan Insertion by Dynamic Partial Reconfiguration of FPGA over Ethernet
+by
+Johnson A. P., Saha S. , Chakraborty R.  S., Mukhopadhyay D. , Goren S. Workshop on Embedded Systems Security (WESS, part of ACM ESWEEK)  - (2014)
+
+TweLEX: A Tweaked Version of the LEX Stream Cipher
+by
+Mondal M., Datta A. , Datta N. , Mukhopadhyay D. 5th Benelux Workshop on Information and System Security (Wissec)  - (2010)
+
+An E cient End to End Design of Rijndael Cryptosystem in 0.18 µ CMOS
+by
+Mukhopadhyay D., Chowdhury D.  R. Proceedings of the 18th International Conference on VLSI Design 2005 jointly held with 4th International Conference on Embedded Systems Design  - (2005)
+
+A New Strategy and Design For Mixed signal SOC Testing
+by
+Gururao C. V., Mukhopadhyay D. , Chowdhury D.  R. In the digest of the papers of 4th International Workshop on RTL and High Level Testing (WRTLT 03) in conjunction with ATS 03  - (2003)
+
+Educational Package
+
+Hardware Security
+by
+Mukhopadhyay D.   - (2019)
+
+Cryptography and Network Security
+by
+Mukhopadhyay D.   - (2012)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+CACHE TIMING ATTACK ON CLEFIA
+VLSI DESIGN OF ELLIPTIC CURVE CRYPTOSYSTEM TOLERANT AGAINST POWER ATTACKS
+DESIGN AND EVALUATION OF PSEC-KEM
+DEVELOPMENT OF ELLIPTIC CURVE HARDWARE ENGINE ON RECONFIGURABLE PLATFORM
+DESIGN AND ANALYSIS OF SIDE CHANNEL ATTACK RESISTANT SYMMETRIC KEY CRYPTOSYSTEMS
+Design and Evaluation of PSEC-KEM for Prime Fields
+DESIGN OF A CONTROLLER FOR FINITE FIELD DIELD ARITHMETIC ON FPGAS
+Side-Channel Attack (SCA) Evaluation of PSEC-KEM
+Power Analysis Attacks Evaluation of P S E C - K E M
+DESIGN OF SIDE CHANNEL ATTACK RESISTANT PROGRAMABLE BLOCK CIPHERE ON FPGA
+Design of instruction set architecture for cryptography and cryptanalysis applications
+Power analysis attacks evaluation of OEF-based PSEC-KEM
+Indigenous design methodologies for elliptic curve cryptography on FPGs
+Next generation secured internet of things (SGDRI)
+Light Crypto: Ultra - light weight robust cryto - architecture for performance and energy
+Design Implementation & Evaluation of Encryption/Decryption Unit for IFF System
+Automating Fault Based Cryptanalysis in Secured Embedded Applications using Machine Learning
+DESIGN & ANALYSIS OF A LIGHT WEIGHT CRYPTOGRAPHIC SYSTEM ON FPGS
+Power attacks on stream ciphers and cache memory attacks
+Securing internet-of-things using unconventional cryptographic techniques
+Next Generation Secured Internet of Things (IoT), (Swarnajayanti Fellowship 2015-16)
+Verification of Hall - OS Security Features
+Information Security Education and Awareness (ISEA) Project Phase-II
+Mission Impossible? Post-Quantum Secure Computation on Encrypted Data with Distributed Description
+Secure Resource-Constrained Communication Framework for Tactical Networks Using Physically Unclonable Functions (SeRFPUF)
+Design and Implementation of Efficient and Secure Searchable Encryption
+Side Channel Attack Counter Measures for Security Hardware Extension for Automotive
+Cyber Security Research in CPS
+Leakage Resilient Mult-bit Adaptable PUF Architecture
+Qualcomm Faculty Award
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Hardware Security in the  Context of a Connected World: Threats and Mitigations
+Hardware Trojan attack Test bed on FPGA based systems
+Implementation of Monitors and Secure Manoeuvres for Semi-Autonomous Connected Vehicle Platoons
+Implementation of Monitors and Secure Manoeuvres for Semi-Autonomous Connected Vehicle Platoons
+Implementation of Monitors and Secure Manoeuvres for SemiAutonomous Connected Vehicle Platoons
+Machine learning based model building attacks on PUFs
+Partnership 2020: Leveraging US-India Cooperation in Higher Education to Harness Opportunities and Innovation [Innovation Domain: Secure Analytics in Cloud Computing]
+Robustness Analysis of Automotive Control Systems
+STUDY OF HADWARE MALWARE VUNERABILITIES & MITIGATION TECHNOLIQUES FOR FPGAS
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Akashdeep Saha (2024)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Systematic Design and Efficient Automated Implementation of Secure Logic Locking
+
+
+
+
+
+Anirban Chakraborty (2024)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Exploring Side-Channel Leakages in Modern Computer Architectures
+
+
+
+
+
+Anju  P J (2016)
+
+Area of Research:
+Hardware Trojan Evaluation Platform on FPGA
+
+Thesis Title:
+Remote Dynamic Partial Reconfiguration for Emerging IoT Applications: Threats and Countermeasures
+
+
+
+
+
+Arnab Bag (2023)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Design and Analysis of Advanced Searchable Symmetric Encryption Systems
+
+
+
+
+
+Boyapally Harishma (2023)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Design and Analysis of Secured Protocols using Hardware Intrinsic Primitives
+
+
+
+
+
+Debapriya Basu Roy (2020)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Security Aware Architectural Exploration of Public Key Algorithms
+
+
+
+
+
+Durba Chatterjee (2024)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Formal Methods for Design and Analysis of Physically Unclonable Functions
+
+
+
+
+
+Durga Prasad Sahoo (2017)
+
+Area of Research:
+Machine Learning based Model-building Attacks on Physically Unclonable Functions
+
+Thesis Title:
+Design and Analysis of Secure Physically Unclonable Function Compositions
+
+
+
+
+
+Manaar Alam (2022)
+
+Area of Research:
+Machine Learning in Security/Cryptography
+
+Thesis Title:
+Design and Analysis of Robust Machine Learning in the Context of Computer Security
+
+
+
+
+
+Rajat Sadhukhan (2023)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Design Automation for Side Channel and Fault Attack Resistant Lightweight Cryptography
+
+
+
+
+
+Sarani Bhattacharya (2019)
+
+Area of Research:
+Cryptography and Architecture Security
+
+Thesis Title:
+Micro-Architectural Attacks and Countermeasures on Public-Key Cryptosystems
+
+
+
+
+
+Sayandeep Saha (2021)
+
+Area of Research:
+Formal Methods in Cryptography
+
+Thesis Title:
+Revisiting Fault Analysis of Block Ciphers: Attacks, Defenses, and Vulnerability Assessment Frameworks
+
+
+
+
+
+Sikhar Patranabis (2019)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Cryptography in the Cloud: A Study of Searchable and Predicate Encryption
+
+
+
+
+
+Suvadeep Hajra (2025)
+
+Area of Research:
+ML and Security
+
+Thesis Title:
+Deep Learning in Side-Channel Analysis: Challenges and Strategies
+
+
+
+
+
+Urbi Chatterjee (2020)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Design, Analysis and Implementation of Physically Unclonable Function based Authentication Frameworks for Internet-of-Things
+
+
+
+MS
+Students
+
+
+
+Abhishek Chakraborty (2016)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Side-Channel Analysis of Shift Register Based Stream Ciphers
+
+
+
+
+
+Anupam Mondal (2024)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Hardware-Assisted Lightweight Authentication and Attestation Mechanism for Embedded Devices
+
+
+
+
+
+Indrasish Saha (2014)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Attacks on FPGA-based System Implementations
+
+
+
+
+
+Poulami Das (2017)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Design and Analysis of Elliptic Curve Cryptosystems against Horizontal Attacks
+
+
+
+
+
+Sayandeep Saha (2016)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Improved ATPG Techniques and Testability Based Metric for Hardware Trojan Horses
+
+
+
+
+
+Siddhartha Chowdhury (2023)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+A Minimalistic Perspective on Hardware Designs for Modern-day Public-Key Cryptosystems
+
+
+
+
+
+Souvik Kolay (2015)
+
+Area of Research:
+Cryptography and VLSI Design
+
+Thesis Title:
+Lightweight Crypto-Primitives on FPGAs
+
+
+
+
+
+Suvadeep Hajra (2014)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Optimization of Non-profiling Multivariate Differential Power Analysis
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

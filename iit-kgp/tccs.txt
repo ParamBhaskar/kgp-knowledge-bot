@@ -1,0 +1,279 @@
+DEBUG-VIEW START 3 APPPATH/Views/vw_home.php
+
+DEBUG-VIEW START 1 APPPATH/Views/header.php
+
+html
+
+
+
+
+
+
+Technology Co-operative Credit Society Limited, IIT Kharagpur-721302
+
+
+
+
+
+
+
+
+
+Home
+
+Team
+
+About
+
+Rules Regulations
+
+Gallery
+
+Downloads
+
+
+
+
+Night Mode
+
+
+
+
+
+
+DEBUG-VIEW ENDED 1 APPPATH/Views/header.php
+
+
+Hello!, Welcome to Our Website!
+
+
+
+
+marquee behavior="alternate" > <font color=red>New File (<b>FestAdv-2025.pdf</b>) Added in download section . <a href="https://tccs.iitkgp.ac.in/public/uploads/FestAdv-2025.pdf" target=_blank>Direct Link</a></font></marquee
+We are thrilled to welcome you to the official launch of our The Technology Co-operative Credit Society Ltd. website!. This platform marks the beginning of an exciting journey where we aim to connect, inform, and serve you better. Our goal with this website is to create a user-friendly and informative space that reflects our values and vision. We will be continuously updating it with latest information as we receive it from our team.
+We invite you to explore, engage, and grow with us. Your feedback is always welcome as we strive to improve and enhance your experience.
+Thank you for being a part of this new chapter. Here’s to new beginnings!
+Warm regards,
+Technology Co-operative Credit Society Ltd.
+The Chairman
+
+The society currently has
+887
+active members. Loans are offered at a rate of 8.5% pa. Approximatly 40% of the members have taken loan.
+
+
+
+
+Employee Retiring this Month
+
+Anil Kumar Gupta
+Retiring: 30-Nov-2025
+Satrughna Singh
+Retiring: 30-Nov-2025
+
+
+
+
+
+
+
+
+-------------------- ---------------------
+
+Bootstrap Carousel
+
+
+Indicators
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Carousel Items
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Navigation Controls
+
+
+
+Previous
+
+
+
+
+Next
+
+
+
+Style Tweaks
+
+
+Initialize the Lightbox
+
+
+-------------------- ---------------------
+
+
+
+
+Total Members :
+887
+
+
+Rate of Loans :
+8.5%
+
+
+Members of Board :
+12
+
+
+Members of Staff :
+4
+
+
+
+81032
+
+Timings: 9:00AM to 6:00PM
+
+
+
+
+
+
+
+New Member?
+: You have to join first. Fill the form, submit the data. You will be contacted by the TCCS Office soon for completing procedure.
+(
+Note:
+This is One Time Procedure Only
+)
+
+Join Now
+
+
+Already Joined?
+: You have to register for login. Fill the form, submit the data. Once the registration is approved, you can login.
+(
+Note:
+This is One Time Procedure Only
+)
+
+Register Now
+
+
+Already Registered?
+: You can now login. Fill your email-id , submit it to get Otp. Once the OTP is received, you can login.
+(
+Note:
+This is Regular Procedure
+)
+
+Login Now
+
+
+
+
+
+DEBUG-VIEW START 2 APPPATH/Views/footer.php
+
+
+
+Disclaimer
+:  Information on this website is provided for immediate reference only. For accurate and up-to-date details, please verify directly at our office.
+
+© Technology Co-operative Credit Society, IIT Kharagpur
+This website is
+currently
+maintained & administered by
+D Durga Prasad
+, email: ddprasad@gmail.com
+
+
+
+
+
+-------------------------------------------------------------
+
+DEBUG-VIEW ENDED 2 APPPATH/Views/footer.php
+
+
+
+DEBUG-VIEW ENDED 3 APPPATH/Views/vw_home.php

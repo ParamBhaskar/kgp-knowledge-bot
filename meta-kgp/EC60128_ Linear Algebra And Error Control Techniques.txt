@@ -1,0 +1,99 @@
+EC60128Course name
+Linear Algebra And Error Control TechniquesOffered by
+Electronics & Electrical Communication EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+
+
+
+
+
+1
+
+
+
+
+
+
+
+
+
+4
+
+
+
+
+
+
+
+
+
+6
+
+
+
+
+
+
+
+
+
+4
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+
+
+
+
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Pre-requisites: NoneGroups, Fields, Galois fields, basic properties,
+computational polynomials. Vector spaces, matrices, combinational sets,
+Projective geometry sets, Euclidian geometry sets. ARQ techniques and
+performance. Block cyclic code theory, weight distribution, shortened cyclic
+codes, Golay, RS codes, Error trapping and majority logic decoding of cyclic
+codes. Finite geometry coding. Sequential decoding convolution codes. Burst
+error correcting block and convolution codes. Product codes, Concatenated
+codes. Coding and modulation, Comparison of different coding schemes.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

@@ -1,0 +1,920 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mathematics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adrijit Goswami
+
+
+
+
+
+Apurba Das
+
+
+
+
+
+Arindam Banerjee
+
+
+
+
+
+Bappaditya Bhowmik
+
+
+
+
+
+Bodhayan Roy
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+
+
+Chandal Nahak
+
+
+
+
+
+Debapriya Biswas
+
+
+
+
+
+Debjani Chakraborty
+
+
+
+
+
+Dipankar Ghosh
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+
+
+Geetanjali Panda
+
+
+
+
+
+Gnaneshwar Nelakanti
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+
+
+Kamalakshya Mahatab
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+
+
+Mithun Bhowmik
+
+
+
+
+
+Mousumi Mandal
+
+
+
+
+
+Naveen Kumar Garg
+
+
+
+
+
+Nitin Gupta
+
+
+
+
+
+P V S N Murthy
+
+
+
+
+
+Pawan Kumar
+
+
+
+
+
+Prateep Chakraborty
+
+
+
+
+
+Pratima Panigrahi
+
+
+
+
+
+Rajni Kant Pandey
+
+
+
+
+
+Ramakrishna Nanduri
+
+
+
+
+
+Ratna Dutta
+
+
+
+
+
+Rupanwita Gayen
+
+
+
+
+
+Somesh Kumar
+
+
+
+
+
+Somnath Bhattacharyya
+
+
+
+
+
+Soumitra Ghara
+
+
+
+
+
+Soumyarup Banerjee
+
+
+
+
+
+Sourav Mukhopadhyay
+
+
+
+
+
+Swanand Ravindra Khare
+
+
+
+
+
+Swarup Kumar Panda
+
+
+
+
+
+T Raja Sekhar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+Assistant Professor Grade-I
+
+Mathematics
+
+
++91-3222-284762
+
+
+parvez@maths.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Commutative Algebra & Algebraic Geometry
+
+Algebraic K-theory
+
+Homotopical Algebra
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+K-theories are very important invariant associated to the algebras, varieties, schemes and spaces.
+I work on K-theory of monoid algebras and toric varieties.
+My another area of research is projective module over affine algebras, i.e.,
+vector bundles over affine schemes. This is "essentially" a study of lineal algebra
+over commutative rings with 1. Projective modules are "locally" free module.
+Free modules over commutative rings are those modules which have a basis.
+Then one would like to investigate 'how far" a projective module from being
+a free module. Starting point of all these is a famous conjecture of J.-P. Serre.
+The statement is "every projective modules over polynomial rings are free".
+This is now a theorem due to Quillen and Suslin. The "equivalent" question in
+linear algebra is: given a vector (a_1,...a_n) in R^n (here R is a commutative
+ring with 1) such that a_1b_1+...+a_nb_n=1, then can we write down (or find
+in an existential way) nxn invertible matrix such that first row is (a_1,...,a_n)?
+Here is the link for JRF recruitment: http://www.iitkgp.ac.in/temporary-jobs (2nd adv. from the last)
+
+
+
+All Publications
+
+
+K-theory of monoid algebras and  a question of Gubeladze
+by
+Sarwar H. P., Krishna A.  Journal of the Institute of Mathematics Jussieu 18 1051-1085 (2019)
+
+Existence of a unimodular element in a projective modules over symbolic Rees algebras
+by
+Sarwar H. P., Bhaumik C.  Proceeding Mathematical Sciences, IAS 133 - (2023)
+
+Negative K-theory and Chow group of monoid algebras
+by
+Sarwar H. P., Krishna A.  K-Theory Conference (AMS, Contemporary Mathematics)  195-224 (2020)
+
+Stability results for projective modules over Rees algebras
+by
+Sarwar H. P., Rao R.  A.  Journal of Pure and Applied Algebra 223 1-9 (2018)
+
+Some results about projective modules over monoid algebras
+by
+Sarwar H. P.  Communications in Algebra 44 2256-2263 (2016)
+
+Serre dimension of monoid algebras
+by
+Sarwar H. P., Keshari M.  K.  Proc. of Mathematical Sciences (Indian acad Sci.) 127 269-280 (2017)
+
+Ideal class groups of monoid algebras
+by
+Sarwar H. P.  Journal of Commutative Algebra 9 303-312 (2017)
+
+Serre dimension and Euler class group of overrings of polynomial rings
+by
+Sarwar H. P., Keshari M.  K.  Journal of Commutative Algebra 9 213-242 (2017)
+
+K_0-stability over monoid algebras
+by
+Sarwar H. P.  Annals of K-theory 6 629-649 (2021)
+
+The third homology of symplectic groups and algebraic K-theory
+by
+Sarwar H. P., Schlichting M.  American Journal of Mathematics  - (Accepted/In-Press)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Homology stability of classical groups and its application to projective module and K-theory
+National Board of Higher Mathematics (NBHM)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Md Abu Raihan
+
+Area of Research:
+Algebraic K-theory
+
+
+
+
+
+Soumik Mukherjee
+
+Area of Research:
+Algebraic Geometry
+
+
+
+
+
+Sudip Manna
+
+Area of Research:
+Algebraic Geometry
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Inspire Faculty Award
+
+SERB overseas fellowship
+
+Awared Silver Medal Math, IITG
+
+Institute Merit Scholarship
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+The third homology of symplectic groups and algebraic K-theory
+by
+Sarwar H. P., Schlichting M. American Journal of Mathematics  - (Accepted/In-Press)
+
+Efficient generation, unimodular element in a geometric subring of a polynomial ring
+by
+Banerjee S., Bhaumik C., Sarwar H.P. Journal of Algebra and its Applications  - (2025)
+
+Existence of a unimodular element in a projective modules over symbolic Rees algebras
+by
+Sarwar H. P., Bhaumik C. Proceeding Mathematical Sciences, IAS 133 - (2023)
+
+K_0-stability over monoid algebras
+by
+Sarwar H. P. Annals of K-theory 6 629-649 (2021)
+
+K-theory of monoid algebras and  a question of Gubeladze
+by
+Sarwar H. P., Krishna A. Journal of the Institute of Mathematics Jussieu 18 1051-1085 (2019)
+
+Stability results for projective modules over Rees algebras
+by
+Sarwar H. P., Rao R.  A. Journal of Pure and Applied Algebra 223 1-9 (2018)
+
+Serre dimension and Euler class group of overrings of polynomial rings
+by
+Sarwar H. P., Keshari M.  K. Journal of Commutative Algebra 9 213-242 (2017)
+
+Serre dimension of monoid algebras
+by
+Sarwar H. P., Keshari M.  K. Proc. of Mathematical Sciences (Indian acad Sci.) 127 269-280 (2017)
+
+Ideal class groups of monoid algebras
+by
+Sarwar H. P. Journal of Commutative Algebra 9 303-312 (2017)
+
+Some results about projective modules over monoid algebras
+by
+Sarwar H. P. Communications in Algebra 44 2256-2263 (2016)
+
+Conferences
+
+Negative K-theory and Chow group of monoid algebras
+by
+Sarwar H. P., Krishna A. K-Theory Conference (AMS, Contemporary Mathematics)  195-224 (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Algebraic K-theory of Monoid Algebras
+Projective Modules and K-Theory
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Chandan Bhaumik (2025)
+
+Area of Research:
+Algebraic K-theory
+
+Thesis Title:
+A Study of Certain K-theoretical Properties of Subrings of Polynomial Rings
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+2
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

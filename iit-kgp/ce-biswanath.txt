@@ -1,0 +1,1021 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Civil Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Ghosh Dastider
+
+
+
+
+
+Amit Shaw
+
+
+
+
+
+Anirban Dhar
+
+
+
+
+
+Arghya Deb
+
+
+
+
+
+Aritra Chatterjee
+
+
+
+
+
+Ashok Kumar Gupta
+
+
+
+
+
+Bhargab Maitra
+
+
+
+
+
+Biswanath Banerjee
+
+
+
+
+
+Brajesh Kumar Dubey
+
+
+
+
+
+Damodar Maity
+
+
+
+
+
+Debarghya Chakraborty
+
+
+
+
+
+Debasis Roy
+
+
+
+
+
+Dhrubajyoti Sen
+
+
+
+
+
+Dilip Kumar Baidya
+
+
+
+
+
+Kousik Deb
+
+
+
+
+
+Kranthi Kumar Kuna
+
+
+
+
+
+Kusam Sudhakar Reddy
+
+
+
+
+
+Lingadahally S Ramachandra
+
+
+
+
+
+M Amaranatha Reddy
+
+
+
+
+
+Madhumita Paul
+
+
+
+
+
+Makarand Madhao Ghangrekar
+
+
+
+
+
+Manish Pandey
+
+
+
+
+
+Mohammad Saud Afzal
+
+
+
+
+
+Nirjhar Dhang
+
+
+
+
+
+Paramita Bhattacharya
+
+
+
+
+
+Prashanth Reddy Hanmaiahgari
+
+
+
+
+
+Puneet Kumar Patra
+
+
+
+
+
+Rajib Maity
+
+
+
+
+
+Shaikh Jahangir Hossain
+
+
+
+
+
+Shubha Verma
+
+
+
+
+
+Sudha Goel
+
+
+
+
+
+Sudhir Kumar Barai
+
+
+
+
+
+Sujit Kumar Dash
+
+
+
+
+
+Sushanta Chakraborty
+
+
+
+
+
+Troyee Tanu Dutta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Biswanath Banerjee
+
+
+
+Associate Professor
+
+Civil Engineering
+
+
++91-3222-283426
+
+
+biswanath@civil.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Computational Mechanics
+
+Inverse Problems
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interests center around broad area of computational mechanics. My work involved in developing computational/numerical methods for inverse problems, in particular inverse problems associated with mechanics of solids/fluids. My research activities include nonlinear mechanics of solids, Cosserat point theory, inverse problems and structural health monitoring, Elasto/Viscoelastography, multiscale formulations.
+
+
+All Publications
+
+
+Elastic-Gap Free Formulation in Strain Gradient Plasticity Theory
+by
+Mukherjee A., Banerjee B.  Journal of Applied Mechanics, ASME 91 061008- (2024)
+
+A mixed variational framework for eigenstrain and residual stress reconstruction
+by
+Naskar S., Banerjee B.  Journal of Engineering Mechanics, ASCE 149 - (2023)
+
+Strain gradient plasticity with nonlinear evolutionary energetic higher order stresses
+by
+Mukherjee A., Banerjee B.  International Journal of Plasticity 169 - (2023)
+
+Anisotropic Linear Elastic Parameter Estimation Using Error in Constitutive Equation Functional
+by
+S. Guchhait, B. Banerjee  Proceedings of the Royal Society A 472 (2192) - (2016)
+
+Elastic Parameter Identification of Plate Structures Using Modal Response: An ECE Based Approach
+by
+B. Banerjee  Journal of Engineering Mechanics, ASCE 142(1), 04015059 1-10 (2016)
+
+A mixed finite element based inverse approach for residual stress reconstruction
+by
+Naskar S., Banerjee B.  International Journal of Mechanical Sciences 196 - (2021)
+
+Constitutive Error Based Material Parameter Estimation Procedure for Hyperelastic Material
+by
+S. Guchhait, B. Banerjee  Computer Methods in Applied Mechanics and Engineering 297 455-475 (2015)
+
+Constitutive error based parameter estimation technique for plate structures using free vibration signatures
+by
+Guchhait S., Banerjee B.  Journal of Sound and Vibration 419 302-317 (2018)
+
+Large Scale Parameter Estimation Problems in Frequency-Domain Elastodynamics Using an Error in Constitutive Equation Functional
+by
+B. Banerjee, T. F. Walsh, W. Aquino and M. Bonnet  Computer Methods in Applied Mechanics and Engineering 253 60-72 (2013)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Quality Investigation of Materials
+Various Sponsors,SSC PROJECTS PRIVATE LIMITED
+Reviewing hydraulic and hydrological calculations and technical vetting of structural design and drawing of P-8, P-12, P-13, P35 and P-37 foundations of proposed Vikramshila bridge
+MINISTRY OF SURFACE TRANSPORT ROAD WING, Regional Office, Patna, Bihar, Ministry of Road Transport and Highways
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Ramic fiber in defence applications
+Development of low-cost protective units
+Ministry of Textile, GoI
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Prithwish Bhandari
+
+Area of Research:
+Concrete FRP Interface Study
+
+
+
+
+
+Sunipta Rout
+
+Area of Research:
+Mechanics of Material
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Elastic-Gap Free Formulation in Strain Gradient Plasticity Theory
+by
+Mukherjee A., Banerjee B. Journal of Applied Mechanics, ASME 91 061008- (2024)
+
+Torsional response of microwires using multi-term nonlinear kinematic hardening model within strain gradient plasticity framework
+by
+Mukherjee A., Banerjee B. European Journal of Mechanics; A/Solids 106 105317- (2024)
+
+A mixed variational framework for eigenstrain and residual stress reconstruction
+by
+Naskar S., Banerjee B. Journal of Engineering Mechanics, ASCE 149 - (2023)
+
+Strain gradient plasticity with nonlinear evolutionary energetic higher order stresses
+by
+Mukherjee A., Banerjee B. International Journal of Plasticity 169 - (2023)
+
+Dynamic instability characteristic of damped laminated composite conical shell panel under periodic axial compression
+by
+Kumar R., Ramachandra L.S., Banerjee B. Mechanics of Advanced Materials and Structures 28 441-456 (2021)
+
+A mixed finite element based inverse approach for residual stress reconstruction
+by
+Naskar S., Banerjee B. International Journal of Mechanical Sciences 196 - (2021)
+
+Taylor impact test revisited: Determination of plasticity parameters for metals at high strain rate
+by
+Sen S., Banerjee B., Shaw A. International Journal of Solids and Structures 193-194 357-374 (2020)
+
+Constitutive error based parameter estimation technique for plate structures using free vibration signatures
+by
+Guchhait S., Banerjee B. Journal of Sound and Vibration 419 302-317 (2018)
+
+Thermo-mechanical material parameters identification using error in constitutive equation approach
+by
+Guchhait S., Banerjee B. , Alla J. Inverse Problems in Science and Engineering 26 1356-1382 (2018)
+
+Semi-analytical approach for thermal buckling and postbuckling response of rectangular composite plates subjected to localized thermal heating
+by
+Kumar R., Ramachandra L.  S., Banerjee B. Acta Mechanica 228 1-25 (2017)
+
+Nonlinear Stability and Dynamics of Composite Skew Plates under Nonuniform Loadings using Differential Quadrature Method
+by
+R. Kumar, B. Banerjee, L. S. Ramachandra Mechanics Research Communications 73 76-90 (2016)
+
+Nonlinear Stability Characteristics of Composite Cylindrical Panel Subjected to Non-uniform In-plane Mechanical and Localized Thermal Loadings
+by
+Kumar R., Ramachandra L.  S., Banerjee B. Proceedings of the Indian National Science Academy 82 271-288 (2016)
+
+Anisotropic Linear Elastic Parameter Estimation Using Error in Constitutive Equation Functional
+by
+S. Guchhait, B. Banerjee Proceedings of the Royal Society A 472 (2192) - (2016)
+
+Elastic Parameter Identification of Plate Structures Using Modal Response: An ECE Based Approach
+by
+B. Banerjee Journal of Engineering Mechanics, ASCE 142(1), 04015059 1-10 (2016)
+
+Dynamic Instability of Damped Composite Skew Plates under Non-uniform In-plane Periodic Loading
+by
+Kumar R., Ramachandra L.  S., Banerjee B. International Journal of Mechanical Sciences 103 74-88 (2015)
+
+An Axisymmetric Model for Taylor Impact Test and Estimation of Metal Plasticity
+by
+S. Chakraborty, A. Shaw, and B. Banerjee Proceedings of the Royal Society A 471 (2174) - (2015)
+
+Constitutive Error Based Material Parameter Estimation Procedure for Hyperelastic Material
+by
+S. Guchhait, B. Banerjee Computer Methods in Applied Mechanics and Engineering 297 455-475 (2015)
+
+Large Scale Parameter Estimation Problems in Frequency-Domain Elastodynamics Using an Error in Constitutive Equation Functional
+by
+B. Banerjee, T. F. Walsh, W. Aquino and M. Bonnet Computer Methods in Applied Mechanics and Engineering 253 60-72 (2013)
+
+New computational approaches for wrinkled and slack membranes
+by
+Pimprikar N. A., Banerjee B. , Roy D. , Vasu R.  M., Reid S.  R. International Journal of Solids and Structures 47 2476-2486 (2010)
+
+Convergence analyses of the Newton algorithm and a pseudo-time marching scheme for diffuse correlation tomography
+by
+Varma H. M., Banerjee B. , Roy D. , Nandakumaran A.  K., Vasu R.  M. JOSA A: Journal of Optical Society of America A 27 259-267 (2010)
+
+Self-Regularized Pseudo Time Marching Schemes for Structural System Identification with Static Measurements
+by
+Banerjee B., Roy D. , Vasu R.  M. International Journal for Numerical Methods in Engineering 82 896-916 (2010)
+
+Efficient Implementations of a Pseudo-Dynamical Stochastic Filtering Strategy for Static Elastography
+by
+B. Banerjee, D. Roy and R. M. Vasu Medical Physics 36 (8) 3470-3476 (2009)
+
+Pseudo Time Marching Schemes for Inverse Problems in Structural Health Assessment and Medical Imaging
+by
+Varma H. M., Banerjee B. , Nandakumaran A.  K., Vasu R.  M., Roy D. Current Science 97 1220-1226 (2009)
+
+A Pseudo-Dynamical Systems Approach to a Class of Inverse Problems in Engineering
+by
+B. Banerjee, D. Roy and R. M. Vasu Proceedings of the Royal Society A 465 (2105) 1561-1579 (2009)
+
+A Pseudo-Dynamic Sub-Optimal Filter for Elastography under Static Loading and Measurements
+by
+Banerjee B., Roy D. , Vasu R.  M. Physics in Medicine and Biology 54 285-305 (2009)
+
+The theory of Cosserat points applied to the analyses of wrinkle and slack membranes
+by
+B. Banerjee, A. Shaw and D. Roy Computational Mechanics 43(3) 415-429 (2009)
+
+A NURBS-based Parametric Method Bridging Mesh-free and Finite Element Formulations
+by
+Shaw A.,  R. , Banerjee B. Computer Modeling in Engineering & Sciences 26 31-60 (2008)
+
+Quantitative Photoacoustic Tomography from Boundary Pressure Measurements: Non-iterative Recovery of Optical Absorption Coefficient from the Reconstructed Absorbed Energy Map
+by
+B. Banerjee, S. Bagchi, R. M. Vasu and D. Roy Journal of Optical Society of America A 25(9) 2347-2356 (2008)
+
+Conferences
+
+Error in Constitutive Equation based Approach for Isotropic Material Parameter Estimation in Frequency-Domain Elastodynamics
+by
+Guchhait S., Banerjee B. Lecture Notes in Civil Engineering 103 311-322 (2021)
+
+Post-buckled vibration characteristics of composite skew plates under concentrated in-plane loadings
+by
+Kumar R., Ramachandra L.  S., Banerjee B. International Conference on Vibration Problem  89-89 (2015)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Vetting of structural drawings for New 4 MGD Water Supply Project
+Effect of Interfacial Gaps in FRP Strengthened Structural Components: An Experimental/Numerical Study
+Vetting of Design and Drawings of Foundation and Substructure (3rd and 4th Line, at Bina-Jhansi Section) of Bridge No. 992
+Vetting of Structural Design of Foundation 2 OHR of Capacity 1000KL and 1500KL Developed by PHED
+RCC substructure of the PEB workshop shed
+Vetting of structural design and drawing of 69 MLD WTP at Sankrail Block
+Checking structural health of two OHR in Bishnupur Municipality, West Bengal
+Vetting of design of foundation of 500 KL OHT at Banharishpur
+Structural health checking seven OHR and three CWR of Kharagpur Municipality
+Review of Structural Design and Drawings of ESR (150 KL Capacity and Staging Height of 25 m) Located at Garikhas Under Ã¢Â?Â?Garikhas-Kajri Rural Pipe Water Supply SchemeÃ¢Â?Â in Medininagar Division in Palamu District
+Review of Structural Drawing of the ESR (100 kl Capacity and Staging Height of 24 m) Under Koderma, Domchanch, Jayanagar Mega Scheme RWSS in Village Nimadih Under  Domchanch  Block
+Structural safety audit of administrative building and canteen building at IOCL Haldia
+Structural Health Assessment of Midnapore College (Second Campus)
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+An integrated computational and experimental approach to structural design for ballistic impacts and blasts
+Design check of technical building M21
+Development of Ramie Fibre-based Cost Effective Protective Shield Against Impact and Blast
+Development of Smoothed Particle Hydrodynamics (SPH) Capability for Naval Applications
+Proof Checking of Structural Design and Drawings of ROB at Bandel Carshed and Adi-Saptagram on GT Road
+Proof Checking of Structural Design for Proposed Construction of 2400 Seater Capacity Auditorium Under Dhana Dhanye Project at Alipore, Kolkata - 700 027
+Structural Audit of APAS Co-op housing Society Ltd. Building at New Town APAS Co-op Housing Society Ltd.
+Technical vetting of  structural design and drawings of 35 MLD STP in Maheshtala Municipality in the State of West Bengal under HAM.
+Vetting of Health Check-up Report submitted against Administration Building for Baranagar STP
+Vetting of Structural Design & Drawings for G+5 Storeyed building of Belda College
+Vetting of Structural Design and Drawing of the Proposed STPs at Arupara, Bally and Baranagar
+Vetting of structural design calculation and GA drawings of bridge nos. 133/2, 145/3, 154/3, 165/2, 166/1 and 175/1 of NH-60.
+Vetting of structural design of retaining walls, NAT and VIFT wing wall (CF-1,RW-6,RW-5,RW-4,RW-3,RW-2).
+Cheking of pile safety for piles S11, S13, S14, S15 and S16
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anjan Mukherjee (2024)
+
+Area of Research:
+Inverse Problems in Mechanics
+
+Thesis Title:
+Size Effect in Strain Gradient Plasticity Theory Considering Nonlinearity in Higher-Order Stresses
+
+
+
+
+
+Rajesh Kumar (2017)
+
+Area of Research:
+Structural health monitoring
+
+Thesis Title:
+Stability of Composite Skew Plates and Shell Panels under Localized In-plane Mechanical and Thermal Loads
+
+
+
+
+
+Shyamal Guchhait (2018)
+
+Area of Research:
+Inverse Problems in Mechanics
+
+Thesis Title:
+Elastic Material Parameter Estimation: A Constitutive Error Based Approach
+
+
+
+
+
+Sudipta Naskar (2025)
+
+Area of Research:
+Parameter Estimation
+
+Thesis Title:
+Full-field Eigenstrain and Residual Stress Estimation from Partially Measured Response
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+7
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

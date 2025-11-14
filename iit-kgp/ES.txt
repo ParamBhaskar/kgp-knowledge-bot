@@ -1,0 +1,838 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Energy Science and Engineering
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+School of Energy Science & Engineering (SESE) was started in 2013 as an inter-disciplinary program at IIT-Kharagpur. This School provides critical research inputs in all aspects of energy sectors as well as innovative technologies for energy systems. SESE also provides research leadership at the national and international level by offering an interdisciplinary research forum and academic program f
+...
+Read More
+
+
+School of Energy Science & Engineering (SESE) was started in 2013 as an inter-disciplinary program at IIT-Kharagpur. This School provides critical research inputs in all aspects of energy sectors as well as innovative technologies for energy systems. SESE also provides research leadership at the national and international level by offering an interdisciplinary research forum and academic program for the study of energy systems, which emphasize on technology demonstration and collaboration. This School has initiated Ph. D. programs in Energy Science and Engineering (from Autumn 2014-15) and a two-year M. Tech. program in Energy Science and  Engineering ( from Autumn 2015-16). It has plans to offer MS by research and dual degree courses in future. These programs are intended to provide the students with a comprehensive exposure in energy engineering. This school conducts and supports research activities with multidisciplinary inputs from several departments/centers such as Electrical Engineering, Mechanical Engineering, Chemical Engineering, Biotechnology, Agriculture and Food Engineering, Physics, Chemistry, Metallurgical & Materials Engineering, Materials Science, etc. The core areas of research are highlighted below:Fundamentals of Energy Sciences:Thermodynamics, Thermochemical and Electrochemical Reactions, Transport phenomena including heat and mass transfer and electrochemical phenomena, Solid-state phenomena including photo, thermal and electrical aspects, Bio-processes, Nano-sciences, Deep ocean processes, Gas and Fluid Dynamics, Nuclear sciences. Energy Resources:Non renewable and renewable resources - Coal, Petroleum, Natural Gas, Solar, Wind, Geothermal, Wave, Ocean-thermal, Biomass, Hydrogen, etc. Energy Systems: Energy Conversion Systems for Oil, Gas, Coal, Solar, Wind, Biomass,Nuclear, Hydrogen, Ocean Waves and Waste, Power generation, Transmission, Distribution, and Access. Power Systems - IC Engines, Advanced Fuel Technology based combustion ignition, Electric, and Hybrid Systems. Embedded generation systems, Smart grids,Electrochemical systems, New age Fuel systems; Hybrid and electrical systems.Other Aspects of Energy Science & Engineering: Energy Materials; Energy Storage & Transportation; Energy Efficient Devices & Systems
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/ES?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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DkGokjWE2tDyAN5ihsgZGaYWweWq1qVi1jfSwMMbTke4qnhTwcVi0dSu0MknA6GoGkkfoMCrn2cHkAUxkCnGKV7DdNtFRIckk96sxgAgAdKeqFhgL1qzBCF6ipcioU9R8EBPLCrtraG7vYLZMgzOEyOwPU/lmmKDlQK6zwbYB3kvnH3fkj/Hr/SpgnJm1ZqnA6+JBGgVQAB2Hp0FS96aBwKWu1bHj9RaKKKYBRRRQAUUUUAFFFFAHxB47/5KH4m/7Ct1/wCjWrn66Dx3/wAlD8Tf9hW6/wDRrVz9ABRRRQAUUUUAff8ARRRQAUUUUAFFFFABRRRQAUZ4zQaaQSRg8DrSAUHIzTJFVl+YZ/nUlIaGBxPjHRvNt1vouWX5Wx6VwhjCkj9a9lu7fcrDbujYYeP1HrXm+saJNYzu6xsbZj8jY4HsaxnE7KE+jMIBlHBqRV/iPNO2kdRj604AA4rF3O1K4cHoOalRPzpFUdq1dG0ptUvREv3Ew0h/uikk3oOTjCN2W9B0aTUrjdIGW3XBY/3vavQIII7eIRxIqIOgAplnaRWdusMK7UWrArppw5UeVWquoxaKKK1MhBnJpaKKACiiigAooooAKKKKAPiDx3/yUPxN/wBhW6/9GtXP10Hjv/kofib/ALCt1/6NaufoAKKKKACiiigD7/ooooAKKKKACiiigAooooAKQUtFABRRRQAhzVd7YFywAO4YZT0NWaKVgON13wtGEa4so8Dq0Y/pXFyoInIIIOa9kbJHFcj4m8PJMrXlsoVxzIoHX3FYzp9Tsw9ezszhjKBwCfoK7vwGkZ067mCgSNPtY+oCjH8zXBNbsrd+TgV3Xw/jI0++kycNcAAfRF/xqKS942xT9w7CloorqPNCiiigAooooAKKKKACiiigAooooA+IPHf/ACUPxN/2Fbr/ANGtXP10Hjv/AJKH4m/7Ct1/6NaufoAKKKKACiiigD7/AKKKKACiiigAooooAKKKKACiiigAooooAKKKKAEpkib0K4qSikwOE8RaOIJDOg2xuefY10fhqxaw0OCJ/wDWMDI/1Y5x+GQPwrQubWK6j2SoGU9Qe4z/APWqYDFTGNmazquSsx1FFFWZBRRRQAUUUUAFFFFABRRRQAUUUUAfEHjv/kofib/sK3X/AKNaufroPHf/ACUPxN/2Fbr/ANGtXP0AFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQB//9k="/>" alt="faculty">
+
+
+
+
+
+
+Prof. Debaprasad Kastha
+Chairperson of the School
+
+
+kastha@ee.iitkgp.ac.in
+
+
++91-3222-260800
+
+
+
+
+
+"School of Energy Science & Engineering (SESE) offers multidisciplinary teaching and research. The M Tech program offered by the school currently take students from Electrical, Mechanical and Chemical background. SESE also offers MS and Ph D programs. Research students work under faculties engaged in research in current area research. Apar
+...
+Read More
+
+
+"School of Energy Science & Engineering (SESE) offers multidisciplinary teaching and research. The M Tech program offered by the school currently take students from Electrical, Mechanical and Chemical background. SESE also offers MS and Ph D programs. Research students work under faculties engaged in research in current area research. Apart from using the facilities available in SESE, the students have the opportunity to use the facilities available in other department as well. The students can pursue research in the area of Solar Photo Voltaic, Solar Thermal, Bio energy, smart grid, hybrid system, etc. The school has plans to start Dual degree program in Energy."
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+
+
+
+
+10.	Computational Biology Laboratory
+Bio Energy Laboratory Division
+Bio-Energy Laboratory
+Electrical System Laboratory
+Energy Storage Laboratory
+Mechanical Systems Laboratory
+Microgrid Control Room
+Microgrid Laboratory
+Research Students Room ( Pc Lab.)
+Solar Simulator Laboratory
+Wind Tunnel Facility
+
+
+
+
+
+Bioenergy
+Computational Fluid Dynamics
+Computer Simulation of Biomolecules
+Energy conversion and storage
+Energy materials
+Engineered oxide & semiconductor heterostructures
+Fuel cells
+Interfacial Phenomena
+Lithium Metal Batteries
+Lithium-ion battery modelling
+Machine learning
+Metabolic Engineering: Synthetic Biology
+Modelling and Simulation
+Molecular simulation
+Multi-Omics Systems Biology
+Nano Materials
+Perovskite Solar cells
+Sodium ion batteries
+Solar and Wind Energy Conversion
+Solar Photovoltaics
+Storage and Microgrid Technology
+Structural Chemistry
+Thermal management of Li-ion batteries
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

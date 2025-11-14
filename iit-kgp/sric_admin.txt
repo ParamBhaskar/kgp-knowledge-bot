@@ -1,0 +1,319 @@
+html
+
+
+
+
+
+======= Header =======
+
+
+
+SRIC
+, IIT Kharagpur
+
+Uncomment below if you prefer to use an image logo
+
+<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>
+
+
+
+Home
+
+About
+
+
+Deans Message
+
+Administration
+
+Rules
+
+
+SRIC Rules
+
+Institute Overhead (Amendment) Rules
+
+
+
+Staff
+
+Project: Snapshot
+
+Committees
+
+
+
+News
+
+
+New Outcome
+
+Call for Proposal
+
+
+
+Projects
+
+
+Major Projects
+
+Research Projects
+
+Consultancy Projects
+
+All Projects
+
+
+
+Patent and IP
+
+
+IPR&IR
+
+Register a Patent
+
+
+
+<li><a class="nav-link scrollto" href="https://sric.iitkgp.ac.in/web4/tech">Patent and IP</a></li>
+
+Lab to Market
+
+
+Industry Tech Transfer Details
+
+Research Activities
+
+Available Technology & TRL
+
+
+
+li><a class="nav-link scrollto" href="#team">Downloads</a></li
+
+Career
+
+
+Project Positions
+
+Project Staff
+
+
+
+Contact us
+
+Others
+
+
+Gallery
+
+SRIC Forms
+
+
+
+li><a class="getstarted scrollto" href="#about">Contact</a></li
+
+
+
+
+
+End Header
+
+
+
+
+Administration
+
+
+The Administrative Members of SRIC
+
+The administrator's legacy is not what they achieve, but the difference they make in the world.
+- Stephen Covey
+
+
+
+
+
+
+Surjya Kanta Pal
+Dean, Research and Development (R&D)
+Email: deanrd@iitkgp.ac.in
+Phone: 03222-282037
+
+
+
+Debalay Chakrabarti
+Associate Dean Research & Development
+Email: asso_deanrd2@iitkgp.ac.in; debalay@metal.iitkgp.ac.in
+Phone: 03222-282049
+
+
+
+Abhijit Mukherjee
+Associate Dean, Research & Development
+Email: abhijit@gg.iitkgp.ac.in
+Phone: 03222-282195
+
+
+
+Debdeep Mukhopadhyay
+Associate Dean, Research & Development
+Email: debdeep@cse.iitkgp.ac.in
+Phone: 03222-282198
+
+
+
+Santanu Das
+Deputy Registrar
+Email: santanu@adm.iitkgp.ac.in
+Phone: 03222-282190
+
+
+
+Deepayan Maiti
+Administrative Officer
+Email: deepayan@eoffice.iitkgp.ac.in
+Phone: 03222-281284
+
+
+
+
+======= Footer =======
+
+
+
+
+
+
+
+SRIC
+
+Indian Institute of Technology
+
+Kharagpur, WB
+721302, INDIA
+
+Phone:
++91 03222 282192
+
+Email:
+sricoffice@sric.iitkgp.ac.in
+
+
+
+
+
+
+a href="#" class="google-plus"><i class="bx bxl-skype"></i></a
+
+
+
+
+
+
+Useful Links
+
+
+
+Home
+
+
+Administration
+
+
+Staff
+
+
+Career
+
+
+Contact Us
+
+
+
+
+Our Services
+
+
+
+Research Projects
+
+
+Consultancy Projects
+
+
+Patent & IP
+
+
+Lab to Market
+
+
+Career
+
+
+
+
+Our Newsletter
+
+Coming Soon!!
+
+
+
+
+
+
+
+
+
+© Copyright
+SRIC, IIT Kharagpur
+. All Rights Reserved
+
+
+All the links in the footer should remain intact.
+
+You can delete the links only if you purchased the pro version.
+
+Licensing information: https://bootstrapmade.com/license/
+
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/multi-responsive-bootstrap-template/
+Designed by
+BootstrapMade
+
+
+
+End Footer
+
+
+
+
+
+
+Vendor JS Files
+
+
+
+
+
+
+
+
+<script type="text/javascript" src='https://sric.iitkgp.ac.in/web4/public/assets/vendor/pretty-photo/js/jquery.prettyPhoto.js' async></script>
+
+Template Main JS File
+
+
+
+
+
+
+
+Include DataTables Buttons library
+
+DataTables CSS
+
+
+
+jQuery and DataTables JS
+
+
+
+DataTables Buttons

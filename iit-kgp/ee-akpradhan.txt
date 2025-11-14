@@ -1,0 +1,1864 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+Professor
+
+Electrical Engineering
+
+
++91-3222-283098
+
+
+akpradhan@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+NPTEL SWAYAM video course on POWER SYSTEM PROTECTION running coming semester |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Power System Protection
+
+Storage and Microgrid Technology
+
+Synchrophasor Technology Applications
+
+Smart Grid and Renewable Integration
+
+Machine Learning appl to Power System
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Prof Pradhan has research focus  in the area of Power System Protection and Monitoring.   His fundamental research contributions are in the field of directional and distance relaying for power networks and vulnerability assessment of Power System following disturbance where he has published more than 70 IEEE Transaction papers. He established pioneering research in the field of Wide Area Measurement technology for power system. In Smart Grid technolog, he is also involved in AC and DC microgrid  protection. Curently he is involved with time domain protection including travelling wave based techniques.
+
+
+All Publications
+
+
+An accurate fault location method for multi-circuit series compensated transmission lines
+by
+Gajare S., Pradhan A.  K.  IEEE Trans on Power Delivery 32 572-580 (2016)
+
+A three-terminal line protection scheme immune to power swing
+by
+Nayak P. K., Pradhan A.  K., Bajpai P.  IEEE Trans. on Power Delivery 31 999-1006 (2016)
+
+An accurate non-iterative fault location technique for low voltage DC microgrid
+by
+Mohanty R., Mukha Balaji U. , Pradhan A.  K.  IEEE Transaction on Power Delivery 31 475-481 (2016)
+
+Faulty line identification algorithm for secured backup protection using PMUs
+by
+Saha Roy B. K., Sharma R. , Pradhan A.  K.  Electric Power Components and Systems 45 491-504 (2017)
+
+Improved transverse current differential protection resistant to power swing
+by
+Rao J., Pradhan A.  K.  INAE LETTER 1 53-58 (2016)
+
+A transfer trip scheme to supervise zone 3 operation
+by
+Rao J., Pradhan A.  K.  INAE Letter 1 9-13 (2016)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Design and development of novel protection and fault location
+techniques for transmission lines in the presence of renewable
+sources.
+Science and Engineering Research Board (SERB)
+Development of Real Time Energy Management System for Electrical Vehicle Aggregator by Considering Renewable Energy Uncertainties and False Data Injection Cyber Attack in Microgrids
+Anusandhan National Research Foundation (ANRF)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Centre of Excellence on Energy Aware Urban Infrastructure
+Science and Engineering Research Board (SERB)
+Research & Development of a Decision Support Tool for renewable energy resources redispatch from Load Despatch Centres
+SOUTHERN REGIONAL LOAD DESPATCH CENTRE (SRLDC)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Aarthi V
+
+Area of Research:
+Power system Protection
+
+
+
+
+
+Barsa Barnali Das
+
+Area of Research:
+Power System Protection
+
+
+
+
+
+Chandra Sekhara Panda
+
+Area of Research:
+Power System Protection
+
+
+
+
+
+Katariya Karan Vasudev
+
+Area of Research:
+Power System Monitoring and  Protection
+
+
+
+
+
+Neethu George
+
+Area of Research:
+Power system protection
+
+
+
+
+
+Pratik Kumar Singh
+
+Area of Research:
+Power System Monitoring and Protection
+
+
+
+
+
+Ratnakar Nutenki
+
+Area of Research:
+Power System
+
+
+
+
+
+Sweta Shree Panda
+
+Area of Research:
+Power System Protection
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Young Engineer Award
+
+Fellow
+
+Fellow
+
+Fellow
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+NPTEL SWAYAM video course on POWER SYSTEM PROTECTION running coming semester |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+WAMS based event analytics in power system: a data-driven framework for disturbance characterization and source localization in India grid
+by
+Kataria K., Yadav R. , Kumar S. , Pradhan A.  K., Kamwa I. Power and Energy Magazine  - (2025)
+
+Coordination of Distance and Positive Sequence Voltage-Restrained Overcurrent Relays for Protection of Distribution Systems with PV Plants
+by
+Mishra P., Bajpai P. , Pradhan A.  K. Electric Power Systems Research 242 - (2025)
+
+Phasor-Based Identification of CVT Ferroresonance With Divergent Density Distribution of Intrinsic Modes
+by
+Singh S., Yadav R. , Pradhan A.  K. Transactions on Industry Applications 61 - (2025)
+
+Frequency Estimation for Energy Rate-Based Forced Oscillation Source Identification Using Its Properties on Modes Decomposed by Matrix Pencil Function
+by
+Kataria K., Pullaguram D. , Pradhan A.  K. IEEE Transactions on Instrumentation & Measurement 74 - (2025)
+
+Positive sequence component based directional relaying for lines integrated with solar photovoltaic plant
+by
+Chowdhury A., Nayak K. , Pradhan A.  K. Electric Power Systems Research 237 - (2024)
+
+Source-Independent Zone-1 Protection for Converter-Dominated Power Networks
+by
+Paladhi S., Kurre J.R., Pradhan A.K. IEEE Transactions on Power Delivery 39 341-351 (2024)
+
+Accurate Voltage Phasor Measurement for Electric Power Transmission Line Protection Using Current Sensor
+by
+Mohanty R., Pradhan A.K., Dutta P.K. IEEE Sensors Letters 8 1-4 (2024)
+
+Spectral Continuity and Subspace Change Detection for Recovery of Missing Harmonic Features in Power Quality
+by
+Yadav R., Pradhan A.K., Kamwa I. IEEE Transactions on Power Delivery 39 180-191 (2024)
+
+Applying shape of current traveling waves for transmission line protection
+by
+Nayak K., Jena S. , Pradhan A.  K. Electric Power Systems Research  - (2024)
+
+Mitigating the impact of false data in wide area control of power systems
+by
+Mahish P., Pradhan A.  K., Mishra S. Electric Power Systems Research  - (2024)
+
+Fundamental factors influencing bus coherency in distribution networks with distributed energy resources
+by
+Singh P., Yadav R. , Pradhan A.  K., Kamwa I. International Journal of Electrical Power & Energy Systems 147 108778-108778 (2023)
+
+Nonunit Protection of Parallel Lines Connecting Solar Photovoltaic Plants
+by
+Choudhury  A., Paladhi S. , Pradhan A.  K. IEEE SYSTEMs JOURNAL 17 2961-2970 (2023)
+
+Local positive sequence component based protection of series compensated parallel lines connecting solar photovoltaic plants
+by
+Choudhury A., Paladhi  S. , Pradhan A.  K. Electric Power Systems Research 225 - (2023)
+
+Sequence Current-Based Inrush Detection in High-Permeability Core Transformer
+by
+Mishra P., Swain A. , Pradhan A.  K., Bajpai P. IEEE transactions on Instrumentation and Measurement 72 - (2023)
+
+Faulted Section Identification in Mixed Lines Using One End Current Traveling Waves
+by
+Nayak K., Pradhan A.  K. IEEE Systems Journal 17 1443-1452 (2023)
+
+A Traveling Wave Based Method for Protection of Shunt Capacitor Bank
+by
+Jena S., Mohanty R., Pradhan A.K. IEEE Transactions on Power Delivery 37 2599-2609 (2022)
+
+A Hybrid Time-Domain Protection Scheme for Series Compensated Transmission Lines
+by
+Od N., Pradhan A.K., George N. IEEE Transactions on Power Delivery 37 1823-1833 (2022)
+
+Subcycle transmission line protection using time-domain similarity measure
+by
+Sirisha A.N.R.L., Pradhan A.K. International Journal of Electrical Power and Energy Systems 137 107766-107766 (2022)
+
+Bus protection in systems with inverter interfaced renewables using composite sequence currents
+by
+Jena S., Paladhi S., Pradhan A.K. International Journal of Electrical Power and Energy Systems 136 107665-107665 (2022)
+
+Wavelet probability distribution mapping for detection and correction of dynamic data injection attacks in WAMS
+by
+Yadav R., Pradhan A.K. International Journal of Electrical Power and Energy Systems 134 107447-107447 (2022)
+
+Disaster Management Kit for Ambulatory Fishing Communities of Chilika: Case Studies and Impact Assessment
+by
+Mohapatra M., Kataria K. , Pradhan A.  K., Patnaik P. International Journal of Advances in Science, Engineering and Technology(IJASEAT) 9 - (2022)
+
+Accurate Superimposed Component Estimation for Improved Relay Performance During Power Swing
+by
+Paladhi S., Pradhan A.K., Rao J.G. IEEE Systems Journal 16 6119-6129 (2022)
+
+Time-Domain Directional Relaying Using Only Fault Current for Distribution System with PV Plant
+by
+Mishra P., Pradhan A.K., Bajpai P. IEEE Transactions on Power Delivery 37 2867-2874 (2022)
+
+Time-Domain Techniques for Line Protection Using Three-Dimensional Cartesian Coordinates
+by
+Mohanty R., Sahu N.K., Pradhan A.K. IEEE Transactions on Power Delivery 37 3740-3751 (2022)
+
+Protecting Distribution Systems With Inverter-Interfaced PV Plants Using Q-Axis Components
+by
+Mishra P., Singh P., Pradhan A.K., Bajpai P. IEEE Systems Journal 16 1763-1773 (2022)
+
+Protection of Networked Microgrids Using Relays with Multiple Setting Groups
+by
+Alam M.N., Chakrabarti S., Pradhan A.K. IEEE Transactions on Industrial Informatics 18 3713-3723 (2022)
+
+Adaptive Unit Protection for Lines Connecting Large Solar Plants Using Incremental Current Ratio
+by
+Chowdhury A., Paladhi S., Pradhan A.K. IEEE Systems Journal 16 3272-3283 (2022)
+
+n adaptive underfrequency load shedding scheme in the presence of solar photovoltaic plants
+by
+Chandra A., Pradhan A.  K. IEEE SYSTEMS JOURNAL 15 1235-1244 (2021)
+
+Travelling Wave Based Directional Relaying without Using Voltage Transients
+by
+Nayak K., Jena S., Pradhan A.K. IEEE Transactions on Power Delivery 36 3274-3277 (2021)
+
+An Adaptive Underfrequency Load Shedding Scheme in the Presence of Solar Photovoltaic Plants
+by
+Chandra A., Pradhan A.K. IEEE Systems Journal 15 1235-1244 (2021)
+
+Precise Traveling Wave Based Transmission Line Fault Location Method Using Single-Ended Data
+by
+Naidu O., Pradhan A.  K. IEEE Transactions on Industrial Informatics 17 5197-5207 (2021)
+
+Precise Traveling Wave-Based Transmission Line Fault Location Method Using Single-Ended Data
+by
+Naidu O.D., Pradhan A.K. IEEE Transactions on Industrial Informatics 17 5197-5207 (2021)
+
+A Cosine Similarity Based Centralized Protection Scheme for DC Microgrids
+by
+Mohanty R., Sahoo S., Pradhan A.K., Blaabjerg F. IEEE Journal of Emerging and Selected Topics in Power Electronics  - (2021)
+
+Adaptive Distance Protection for Lines Connecting Converter-Interfaced Renewable Plants
+by
+Paladhi S., Pradhan A.K. IEEE Journal of Emerging and Selected Topics in Power Electronics 9 7088-7098 (2021)
+
+Adaptive Distance Relaying for Distribution Lines Connecting Inverter-Interfaced Solar PV Plant
+by
+Mishra P., Pradhan A.K., Bajpai P. IEEE Transactions on Industrial Electronics 68 2300-2309 (2021)
+
+A Positive Sequence Relaying Method for Solar Photovoltaic Integrated Distribution System
+by
+Mishra P., Pradhan A.K., Bajpai P. IEEE Transactions on Power Delivery  - (2020)
+
+Detection and Classification of Faults in Solar PV Array Using Thevenin Equivalent Resistance
+by
+Karmakar B., Pradhan A.  K. IEEE Journal of Photovoltaics 10 644-654 (2020)
+
+Detection and Classification of Faults in Solar PV Array Using Thevenin Equivalent Resistance
+by
+Karmakar B.K., Pradhan A.K. IEEE Journal of Photovoltaics 10 644-654 (2020)
+
+Adaptive Distance Relaying for Distribution Lines Connecting Inverter-Interfaced Solar PV Plant
+by
+Mishra P., Pradhan A.  K., Bajpai P. ,  .. IEEE  TRANSACTIONS ON INDUSTRIAL ELECTRONICS 68 2300-2309 (2020)
+
+Mitigating Subsynchronous Resonance Using Synchrophasor Data Based Control of Wind Farms
+by
+Mahish P., Pradhan A.K. IEEE Transactions on Power Delivery 35 364-376 (2020)
+
+Mitigating Subsynchronous Resonance Using Synchrophasor Data Based Control of Wind Farms
+by
+Mahish P., Pradhan A.  K. IEEE  TRANSACTIONS ON POWER DELIVERY 35 364-376 (2020)
+
+Model-free angle stability assessment using wide area measurements
+by
+Chandra A., Pradhan A.K. International Journal of Electrical Power and Energy Systems 120 - (2020)
+
+Model-free angle stability assessment using wide area measurements
+by
+Chandra A., Pradhan A.  K. International Journal of Electrical Power and Energy systems, Elsevier 120 - (2020)
+
+Model Free Traveling Wave Based Fault Location Method for Series Compensated Transmission Line
+by
+Naidu O., Pradhan A.  K.,  .. IEEE Access 8 193128-193137 (2020)
+
+Model Free Traveling Wave Based Fault Location Method for Series Compensated Transmission Line
+by
+Naidu O.D., Pradhan A.K. IEEE Access 8 193128-193137 (2020)
+
+A Local measurement based protection technique for distribution system with photovoltaic plants
+by
+Singh P., Pradhan A.K. IET Renewable Power Generation 14 996-1003 (2020)
+
+A Local measurement based protection technique for distribution system with photovoltaic plants
+by
+Singh P., Pradhan A.  K. IET RENEWABLE POWER GENERATION 14 96-1003 (2020)
+
+Distributed Synchronized Control in Grid Integrated Wind Farms to Improve Primary Frequency Regulation
+by
+Mahish P., Pradhan A.  K. IEEE  TRANSACTIONS ON POWER SYSTEMS 35 362-373 (2020)
+
+Distributed Synchronized Control in Grid Integrated Wind Farms to Improve Primary Frequency Regulation
+by
+Mahish P., Pradhan A.K. IEEE Transactions on Power Systems 35 362-373 (2020)
+
+Time-Domain Protection and Fault Location of Wye-Connected Shunt Capacitor Banks Using Superimposed Current and Differential Voltage
+by
+Mohanty R., Pradhan A.K. IEEE Transactions on Power Delivery  - (2020)
+
+Cosine Similarity Based Directional Comparison Scheme for Subcycle Transmission Line Protection
+by
+A N R L S., Pradhan A.K. IEEE Transactions on Power Delivery  - (2019)
+
+Resilient protection scheme preserving system integrity during stressed condition
+by
+Paladhi S., Pradhan A.  K. IET GENERATION TRANSMISSION AND DISTRIBUTION 13 3188-3194 (2019)
+
+Resilient protection scheme preserving system integrity during stressed condition
+by
+Paladhi S., Pradhan A.K. IET Generation, Transmission and Distribution 13 3188-3194 (2019)
+
+MVDC microgrid protection using a centralized communication with a localized backup scheme of adaptive parameters
+by
+Nougain V., Mishra S. , Pradhan A.  K. IEEE  TRANSACTIONS ON POWER DELIVERY 34 869-878 (2019)
+
+Travelling-wave-based protection of transmission line using single-end data
+by
+Sawai S., Pradhan A.  K. IET GENERATION TRANSMISSION AND DISTRIBUTION 13 4659-4666 (2019)
+
+MVDC Microgrid Protection Using a Centralized Communication With a Localized Backup Scheme of Adaptive Parameters
+by
+Nougain V., Mishra S., Pradhan A.K. IEEE Transactions on Power Delivery 34 869-878 (2019)
+
+Travelling-wave-based protection of transmission line using single-end data
+by
+Sawai S., Pradhan A.K. IET Generation, Transmission and Distribution 13 4659-4666 (2019)
+
+DC ring bus microgrid protection using the oscillation frequency and transient power
+by
+Mohanty R., Pradhan A.  K. IEEE SYSTEMS  JOURNAL 13 875-884 (2019)
+
+DC ring bus microgrid protection using the oscillation frequency and transient power
+by
+Mohanty R., Pradhan A.K. IEEE Systems Journal 13 875-884 (2019)
+
+Supervisory protection of islanded network using synchrophasor data
+by
+Kundu P., Pradhan A.K. IEEE Transactions on Smart Grid 10 1772-1780 (2019)
+
+Supervisory protection of islanded network using synchrophasor data,
+by
+Kundu P., Pradhan A.  K. IEEE Smart Grid 10 1772-1780 (2019)
+
+Application of weather forecasting model WRF for operational electric power network managementâ  a case study for Phailin cyclone
+by
+Sahoo B., Bhaskaran P.K., Pradhan A.K. Theoretical and Applied Climatology 137 871-891 (2019)
+
+Application of weather forecasting model WRF for operational electric power network management a case study for Phailin cyclone
+by
+Sahoo B., Bhaskaran P.  K., Pradhan A.  K. Theoretical and Applied Climatology 137 871-891 (2019)
+
+A Spectrum Similarity Approach for Identifying Coherency Change Patterns in Power System Due to Variability in Renewable Generation
+by
+Yadav R., Pradhan A.K., Kamwa I. IEEE Transactions on Power Systems 34 3769-3779 (2019)
+
+Online voltage stability and load margin assessment using wide area measurements
+by
+Chandra A., Pradhan A.K. International Journal of Electrical Power and Energy Systems 108 392-401 (2019)
+
+A Spectrum Similarity Approach for Identifying Coherency Change Patterns in Power System Due to Variability in Renewable Generation
+by
+Yadav R., Pradhan A.  K., Kamwa I. IEEE  TRANSACTIONS ON POWER SYSTEMS 34 3769-3779 (2019)
+
+Online voltage stability and load margin assessment using wide area measurements
+by
+Chandra A., Pradhan A.  K. Electrical Power and Energy systems, Elsevier 108 392-401 (2019)
+
+Voltage control of PV inverter connected to unbalanced distribution system
+by
+Mishra P., Pradhan A.K., Bajpai P. IET Renewable Power Generation 13 1587-1594 (2019)
+
+Voltage control of PV inverter connected to unbalanced distribution system
+by
+Bajpai P., Pradhan A.  K., Mishra P. IET Renewable Power Generation  1587-1594 (2019)
+
+Distributed synchronized control in grid integrated wind farms to improve primary frequency regulation
+by
+Mahish P., Pradhan A.  K. IEEE  TRANSACTIONS ON POWER SYSTEMS  362-373 (2019)
+
+Wide area predictive control of power system considering communication delay and data drops
+by
+Mahish P., Pradhan A.K., Sinha A.K. IEEE Transactions on Industrial Informatics 15 3243-3253 (2019)
+
+Mitigating subsynchronous resonance using synchrophasor data based control of wind farms
+by
+Mahish P., Pradhan A.  K. IEEE Transactions on Power Delivery 35 364-376 (2019)
+
+Real-time event classification in power system with renewables using kernel density estimation and deep neural network
+by
+Yadav R., Raj S. , Pradhan A.  K. IEEE  TRANSACTIONS ON SMART GRID 10 6849-6859 (2019)
+
+A traveling wave based fault location method using unsynchronized current measurements
+by
+Naidu O., Pradhan A.  K. IEEE Power Delivery 34 505-513 (2019)
+
+Investigating the impact of protection system reinforcement cost on the consumers associated with renewable integrated distribution network
+by
+Murari K., Padhy N.P., Pradhan A.K., Li F. IET Generation, Transmission and Distribution 13 1572-1588 (2019)
+
+Real-Time Event Classification in Power System with Renewables Using Kernel Density Estimation and Deep Neural Network
+by
+Yadav R., Raj S., Pradhan A.K. IEEE Transactions on Smart Grid 10 6849-6859 (2019)
+
+A Traveling Wave-Based Fault Location Method Using Unsynchronized Current Measurements
+by
+Naidu O., Pradhan A.K. IEEE Transactions on Power Delivery 34 505-513 (2019)
+
+Investigating the impact of protection system reinforcement cost on the consumers associated with renewable integrated distribution network
+by
+Murari K., Padhy N.  P., Pradhan A.  K., Li F. IET GENERATION TRANSMISSION AND DISTRIBUTION 13 1572-1588 (2019)
+
+Real-time multiple event detection and classification in power system using signal energy transformations,
+by
+Yadav R., Pradhan A.  K., Kamwa I. IEEE INDUSTRIAL INFORMATICS 15 1521-1531 (2019)
+
+Real-Time Multiple Event Detection and Classification in Power System Using Signal Energy Transformations
+by
+Yadav R., Pradhan A.K., Kamwa I. IEEE Transactions on Industrial Informatics 15 1521-1531 (2019)
+
+Adaptive zone-1 setting following structural and operational changes in power system
+by
+Paladhi S., Pradhan A.  K. IEEE Power Delivery 33 560-569 (2018)
+
+Adaptive Zone-1 Setting Following Structural and Operational Changes in Power System
+by
+Paladhi S., Pradhan A.K. IEEE Transactions on Power Delivery 33 560-569 (2018)
+
+Power network protection using wide-area measurements considering uncertainty in data availability
+by
+Kundu P., Pradhan A.  K. IEEE SYSTEMS JOURNAL 12 3358-3368 (2018)
+
+Power Network Protection Using Wide-Area Measurements Considering Uncertainty in Data Availability
+by
+Kundu P., Pradhan A.K. IEEE Systems Journal 12 3358-3368 (2018)
+
+A superimposed current based unit protection scheme for DC microgrid,
+by
+Mohanty R. K., Pradhan A.  K. IEEE Smart Grid 9 3917-3919 (2018)
+
+A superimposed current based unit protection scheme for DC microgrid,"
+by
+Mohanty R., Pradhan A.  K. IEEE SMART GRID 9 3917-3919 (2018)
+
+A Superimposed Current Based Unit Protection Scheme for DC Microgrid
+by
+Mohanty R., Pradhan A.K. IEEE Transactions on Smart Grid 9 3917-3919 (2018)
+
+Protection of smart DC microgrid with ring configuration using parameter estimation approach
+by
+Mohanty R., Pradhan A.K. IEEE Transactions on Smart Grid 9 6328-6337 (2018)
+
+Protection of smart DC microgrid with ring configuration using parameter estimation approach
+by
+Mohanty R., Pradhan A.  K. IEEE SMART GRID 9 6328-6337 (2018)
+
+Real-time analysis of power system protection schemes using synchronized data,
+by
+Kundu P., Pradhan A.  K. IEEE Trans. Ind.ustrialInformatics 14 3831-3839 (2018)
+
+Real-Time Analysis of Power System Protection Schemes Using Synchronized Data
+by
+Kundu P., Pradhan A.K. IEEE Transactions on Industrial Informatics 14 3831-3839 (2018)
+
+Real-time event identification using synchrophasor data from selected buses
+by
+Kundu P., Pradhan A.K. IET Generation, Transmission and Distribution 12 1664-1671 (2018)
+
+Real-time event identification using synchrophasor data from selected buses
+by
+Kundu P., Pradhan A.  K. IET Proc. Gen., Trans. & Distribution 12 1664-1671 (2018)
+
+Faulted section identification for DC distribution systems using smart meter data
+by
+Mohanty R. K., Pradhan A.  K. IET Proc. Gen., Trans. & Distribution 12 1030-1038 (2018)
+
+Faulted section identification for DC distribution systems using smart meter data
+by
+Mohanty R., Pradhan A.K. IET Generation, Transmission and Distribution 12 1030-1037 (2018)
+
+An  adaptive  alpha  plane  line  differential protection
+by
+Sarangi S., Pradhan A.  K. IET Generation, Transmission & Distribution 11 2468-2477 (2017)
+
+Faulty line identification algorithm for secured backup protection using PMUs
+by
+Saha Roy B. K., Sharma R. , Pradhan A.  K. Electric Power Components and Systems 45 491-504 (2017)
+
+Wide-area measurement system-based supervision of protection schemes with minimum number of phasor measurement units
+by
+Gajare S., Rao J.  G., Pradhan A.  K. Philosophical  Transaction A, Royal Society London 375 1-18 (2017)
+
+Supervising distance relay during power swing using synchrophasor measurements
+by
+Rao J. G., Pradhan A.  K. IET Generation, Transmission & Distribution 11 4136-4145 (2017)
+
+Synchrophasor based intelligent autoreclosing scheme for series compensated transmission lines
+by
+Gajare S., Pradhan A.  K. IEEE Transactions on Power Delivery 32 2255-2262 (2017)
+
+A method for accurate parameter estimation of series compensated transmission lines using synchronized data
+by
+Gajare S., Pradhan A.  K. IEEE TRANSACTIONS ON POWER SYSTEMS 32 4843-4850 (2017)
+
+An accurate fault location method for multi-circuit series compensated transmission lines
+by
+Gajare S., Pradhan A.  K. IEEE Trans on Power Delivery 32 572-580 (2016)
+
+An accurate non-iterative fault location technique for low voltage DC microgrid
+by
+Mohanty R., Mukha Balaji U. , Pradhan A.  K. IEEE Transaction on Power Delivery 31 475-481 (2016)
+
+Reducing current transformer saturation effect in phasor measurement unit
+by
+Jena P., Pradhan A.  K. International Transactions on Electrical Energy Systems 26 1397-1407 (2016)
+
+Improved transverse current differential protection resistant to power swing
+by
+Rao J., Pradhan A.  K. INAE LETTER 1 53-58 (2016)
+
+A three-terminal line protection scheme immune to power swing
+by
+Nayak P. K., Pradhan A.  K., Bajpai P. IEEE Trans. on Power Delivery 31 999-1006 (2016)
+
+A transfer trip scheme to supervise zone 3 operation
+by
+Rao J., Pradhan A.  K. INAE Letter 1 9-13 (2016)
+
+Power-swing detection using moving window averaging of current signals
+by
+Rao J., Pradhan A.  K. IEEE Trans. on Power Delivery 30 368-376 (2015)
+
+Adaptive direct underreaching transfer trip protection scheme for three-terminal line
+by
+Sarangi S., Pradhan A.  K. IEEE Trans. on Power Delivery 30 2383-2391 (2015)
+
+Secured zone 3 protection during stressed condition
+by
+Nayak P. K., Pradhan A.  K. IEEE  Trans. on Power Delivery 30 89-96 (2015)
+
+Online identification of protection element failure using wide area measurements
+by
+Kundu P., Pradhan A.  K. IET Proc. Gen., Trans. & Distribution 9 115-123 (2015)
+
+Directional relaying during secondary arc using negative sequence superimposed technique
+by
+Jena P., Pradhan A.  K. IEEE Trans. on Power Delivery 30 1626- (2015)
+
+Wide-area measurement-based backup protection for power network with series compensation
+by
+Nayak P. K., Pradhan A.  K., Bajpai P. IEEE  Trans. on Power Delivery 29 1970-1977 (2014)
+
+Wide area measurement based protection support during power swing,
+by
+Kundu P., Pradhan A.  K. Electrical Power and Energy Systems 63 546-554 (2014)
+
+Synchronised data-based adaptive backup protection for series compensated line
+by
+Sarangi S., Pradhan A.  K. IET Proc. Gen., Trans. & Distribution 8 1979-1986 (2014)
+
+Synchrophasor assisted zone-3 operation
+by
+Kundu P., Pradhan A.  K. IEEE TRANS. ON POWER DELIVERY 29 660-667 (2014)
+
+A fault detection technique for the series-compensated line during power swing,
+by
+Nayak P., Pradhan A.  K., Bajpai P. IEEE TRANS. ON POWER DELIVERY 28 714-722 (2013)
+
+Directional relaying during single-pole tripping using phase change in negative-sequence current,
+by
+Jena P., Pradhan A.  K. IEEE TRANS. ON POWER DELIVERY 28 1548-1557 (2013)
+
+Directional relaying for double circuit line with series compensation
+by
+Biswal M., Pati B. , Pradhan A.  K. IET Proc. Gen., Trans. & Distribution 52 198-206 (2013)
+
+Directional relaying in the presence of a thyristor-controlled series capacitor,  IEEE
+by
+Jena P., Pradhan A.  K. IEEE TRANS. ON POWER DELIVERY 28 628-636 (2013)
+
+Differential power based symmetrical fault detection during power swing,
+by
+Rao J., Pradhan A.  K. IEEE TRANS.ON POWER DELIVERY 27 1557-1564 (2012)
+
+Directional relaying of series-compensated line using an integrated approach
+by
+Biswal M., Pati B. , Pradhan A.  K. Electric Power Components and Systems 40 691-710 (2012)
+
+An optimal PMU placement technique for power system observability
+by
+Saha Roy B. K., Pradhan A.  K. ELECTRIC POWER AND ENERGY SYSTEMS 42 71-77 (2012)
+
+Book Chapter/Section
+
+Secured relaying using synchronised data
+by
+Kundu P., Sarangi S. , Pradhan A.  K. Synchronized Phasor Measurements for Smart Grids  - (2024)
+
+Wide Area Measurement based Network Protection
+by
+Kundu P., Sarangi S. , Pradhan A.  K. Synchronized Phasor Measurements for Smart Grid  - (2017)
+
+Network Protection Systems Considering the Presence of STATCOMs
+by
+Pradhan A. K., Jena P. Static Compensators (STATCOMs) in Power Systems  715-735 (2014)
+
+Conferences
+
+A Novel Approach for Enhancing Cyber Resiliency in Distance Relay using PCA and Random Forest
+by
+Mani Tripathi A., Yadav R. , Pradhan A.  K. 15th International Conference on Computing Communication and Networking Technologies (ICCCNT)  - (2024)
+
+Enhancing Grid Stability and Economic Efficiency through Geographically Diversified Solar PV Deployment: A Case Study of the North-Eastern Region of India
+by
+K.,  S. ,  A. ,  B. ,  C. ,  A. ,   . ,  R. , Pradhan A.  K. NPSC 2024 IIT INDORE  - (2024)
+
+Investigation of Low Frequency Power System Oscillations in North Eastern Regional Grid of India
+by
+S.,  K. ,  P. ,  K. ,  B. ,  B. ,  A. ,  D. , Pradhan A.  K. NPSC 2024 IIT INDORE  - (2024)
+
+Protection for Turn-to-Turn Internal Fault in Shunt Reactors using Time-Domain Approach
+by
+Mohanty R., Pradhan A.K. 2023 7th International Conference on Computer Applications in Electrical Engineering-Recent Advances: Sustainable Transportation Systems, CERA 2023  - (2023)
+
+Protection for Turn-to-Turn Internal Fault in Shunt Reactors using Time-Domain Approach
+by
+Mohanty R., Pradhan A.  K. International Conference on Computer Applications In Electrical Engineering-Recent Advances (CERA) 2023  - (2023)
+
+Characterization of Arc/spark Discharge Phenomena in Low Voltage Distribution Systems in the Presence of Power Electronic Devices
+by
+Nutenki R., Routray A., Pradhan A.K. 2023 11th National Power Electronics Conference, NPEC 2023  - (2023)
+
+Characterization of Arc/spark Discharge Phenomena in Low Voltage Distribution Systems in the Presence of Power Electronic Devices
+by
+Nutanki R., Routray A. , Pradhan A.  K. National Power Electronics Conference ( NPEC)  - (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Katariya K. V., Kumar S. , Borah P.  J., De S.  C., Mallick A. , Pradhan A.  K., Pullaguram D.  R. 2023 10th IEEE International Conference on Power Systems (ICPS)  1-6 (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Katariya K.V., Kumar S., Borah P.J., Chandra De S., Mallick A., Pradhan A.K., Reddy Pullaguram D. 2023 10th IEEE International Conference on Power Systems, ICPS 2023  - (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Kataria  K., Kumar S. , Borah P. , De S.  C., Mallick A. , Pradhan A.  K., Pullaguram D.  R. International Conference on Power Systems (ICPS)  - (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Kataria  K., Kumar S. , Borah P. , De S.  C., Mallick A. , Pradhan A.  K., Pullaguram D.  R. International Conference on Power Systems (ICPS)  - (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Kataria  K., Kumar S. , Borah P. , De S.  C., Mallick A. , Pradhan A.  K., Pullaguram D.  R. International Conference on Power Systems (ICPS)  - (2023)
+
+A Fault Classification Method For Power Transmission Line Connected to Converter Interfaced Renewable Power Plants
+by
+Khan Y. U., Naidu O.  D., Pradhan A.  K. National Power Systems Conference (NPSC) 2022  - (2022)
+
+[PDF] from ieee.org Differential Protection for Lines Connected to Inverter-Based Resources: Problems and Solution
+by
+George N., Naidu O.  D., Pradhan A.  K. National Power Systems Conference (NPSC) 2022  - (2022)
+
+Analysis of Recent Indian Power System Oscillations in North Eastern Region
+by
+Katariya K.,  Kumar S. , Roy N. , De S.  C., Singh S. , Pradhan A.  K., Bajpai P. National Power Systems Conference (NPSC)2022  - (2022)
+
+Interpreting Synchronized Substation Voltage Data
+by
+Katariya K., Kumar S., Roy N., De S.C., Pradhan A.K., Bajpai P. Lecture Notes in Electrical Engineering 812 575-592 (2022)
+
+Directional Relaying Applying Phase Quantities of Current Traveling Wave and Prefault Voltage
+by
+Nayak K., Pradhan A.  K. National Power Systems Conference (NPSC) 2022  631-636 (2022)
+
+Matrix Pencil Method Based Oscillation Monitoring - A Case Study in 240-Bus WECC Test System
+by
+Katariya K., Pradhan A.K., Bajpai P. 2022 International Conference on Intelligent Controller and Computing for Smart Power, ICICCSP 2022  - (2022)
+
+Enhance Selectivity of Cross Differential Relay for Parallel Lines Connecting Solar Photovoltaic Plant
+by
+Chowdhury A., Paladhi S. , Pradhan A.  K. National Power Systems Conference (NPSC)2022  - (2022)
+
+Fast and Sensitive Time-Domain Protection of Shunt Capacitor Banks
+by
+Mohanty R., Pradhan A.K. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  - (2021)
+
+Adaptive Voltage Restrained Overcurrent Relaying for Protection of Distribution System with PV Plant
+by
+Mishra P., Pradhan A.K., Bajpai P. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  - (2021)
+
+Line Protection Challenges and Its Mitigation in a New Grid Scenario
+by
+Kurre J.R., Paladhi S., Pradhan A.K. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  - (2021)
+
+Communication assisted protection scheme with localized backup for AC microgrid
+by
+Nayak K., Pradhan A.K. 2020 21st National Power Systems Conference, NPSC 2020  - (2020)
+
+Synchrophasor Data Based Distributed Droop Control in Grid Integrated Wind Farms to Improve Primary Frequency Response
+by
+Mahish P., Pradhan A.K. 2019 8th International Conference on Power Systems: Transition towards Sustainable, Smart and Flexible Grids, ICPS 2019  - (2019)
+
+Traveling Wave based Adaptive Auto-reclosing and Fault Location for Three-terminal Mixed Lines
+by
+Naidu O.D., Pradhan A.K., Krishnamurthy P. 2019 IEEE PES GTD Grand International Conference and Exposition Asia, GTD Asia 2019  466-471 (2019)
+
+A State Predictive Approach to Mitigate Communication Latency and Data Loss for Wide Area Control of Power System
+by
+Mahish P., Pradhan A.K. IEEE Power and Energy Society General Meeting 2019-August - (2019)
+
+Online Voltage Stability Assessment using Wide Area Measurements
+by
+Chandra A., Pradhan A.K. 2019 8th International Conference on Power Systems: Transition towards Sustainable, Smart and Flexible Grids, ICPS 2019  - (2019)
+
+Accelerated Zone-2 Protection Scheme for Transmission Lines using Traveling Waves
+by
+Naidu O.D., Pradhan A.K., George N. 2019 8th International Conference on Power Systems: Transition towards Sustainable, Smart and Flexible Grids, ICPS 2019  - (2019)
+
+Hybrid fault location method for two terminal mixed lines using one ended measurements
+by
+Naidu O.D., Pradhan A.K. Asia-Pacific Power and Energy Engineering Conference, APPEEC 2018-October 128-132 (2018)
+
+Testing a communication assisted protection scheme for AC microgrid in a laboratory setup
+by
+Nayak K., Mohanty R., Pradhan A.K. 2017 6th International Conference on Computer Applications in Electrical Engineering - Recent Advances, CERA 2017 2018-January 286-290 (2018)
+
+Protection of DC and hybrid AC-DC microgrids with ring configuration
+by
+Mohanty R., Pradhan A.K. 2017 7th International Conference on Power Systems, ICPS 2017  607-612 (2018)
+
+Traveling wave based fault location of multi-terminal transmission lines
+by
+Sawai S., Pradhan A.K., Naidu O.D. Asia-Pacific Power and Energy Engineering Conference, APPEEC 2017-November 1-6 (2018)
+
+Adaptive Relay Setting for Protection of Distribution System with Solar PV
+by
+Bajpai P., Pradhan A.  K., Mishra P. 20th National Power Systems Conference (NPSC),  - (2018)
+
+Adaptive Zone-1 Setting Following Structural and Operational Changes in Power System
+by
+Paladhi S., Pradhan A.  K. PES GM  - (2018)
+
+Secured relay operations during power swing
+by
+Kundu P., Pradhan A.K. 2017 7th International Conference on Power Systems, ICPS 2017  37-42 (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Estimating direction of high impedance faults in an integrated network
+PROTECTING POWER SYSTEM USING WIDE AREA MEASUREMENTS
+A Study on Hunting and its Mitigation in CESC Power System
+Low Tension Cable Fault Location in CESC System
+Intelligent tools for smart electrical grids
+Advanced communication and control for the prevention of blackouts (ACCEPT)
+High energy and power density (HEAPD) solutions to large energy deficits
+Resiliency Modeling and Analysis with Recommendations for Overhead LV Distribution Network of CESC Ltd. in Kolkata Region
+Design Development and Assessment of Solar PV Based DC Microgrid Pilot at NETRA
+Stability Analysis, Protection and Coordinated Control of Networked Microgrids
+Assessment of Solar PV plant generation in
+WBSEDCL projects at Salboni, Patni, Dhaka, and
+Raniganj in West Bengal
+Socializing the Micro-Solar Dome: Empowering Marginalized Rural SC Communities through Solar Illumination and Solar Electricity
+Socializing the Micro-Solar Dome: Empowering Marginalized Rural ST and Tribal Communities through Solar Illumination and Solar Electricity
+Transmission Line Protection in the Presence of Bulk Solar Photo Voltaic Power Plants
+Development of Cyber Resilient Protection Scheme for AC Microgrid
+High Sensitive Grounded Conductor Identification for Human Safety in Low Tension (LT) Systems
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A STUDY OF THE IMPACTS OF INCREASED PENETRATION OF WIND POWER ON POWER SYSTEM STABILITY
+Artificial intelligence for societal needs: knowledge discovery and intelligent decision making for solving problems in Indian context related to energy, climate, water, disaster management and traffic
+Cyber Security of Power Systems through Design-for Prevention, Real-time Detection and Effective Intervention
+DEVELOPMENT OF A SUBSTATION AUTOMATION SYSTEM PHASE-I (MONITORING)
+DEVELOPMENT OF DECISION SUPPORT TOOLS FOR SECURE ENERGY MANAGEMENT
+Estimation of Technical Transmission and Distribution Losses for NESCO, Odisha
+Improving End-of-Life Care (EoLC) for the elderly by integrating Indic perspectives on ageing and dying
+IMPULSE TEST ON 5 MVA, 33/11 KV TRANSFORMER
+IMPULSE TEST ON 6.3 MVA 33/11 KV TRANSFORMER
+IMPULSE TEST ON 630 KVA 11/433 KV TRANSFORMER
+INSPECTION CUM SURVEY AND EVALUATION OF SOLAR PV HLS INSTALLED THROUGH WBREDA IN WEST BENGAL
+Reconfiguring DANA (generosity) as a new institutional financial mechanism for social enterprises
+UK India Clean Energy Research institute (UKICERI)
+Validation of Design of EPC Project - Raipur
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Ammanamanchi N Rama Lakshmi Sirisha (2023)
+
+Area of Research:
+power system  protection
+
+Thesis Title:
+Parameter Estimation of Fault Current Limiter and Subcycle Transmission Line Protection
+
+
+
+
+
+Arghadeep Chowdhury (2024)
+
+Area of Research:
+Smart grid
+
+Thesis Title:
+Protection of Transmission Lines Connecting Solar Photovoltaic Plants
+
+
+
+
+
+Arkadipta Chandra (2021)
+
+Area of Research:
+Smart Grid
+
+Thesis Title:
+Assessment and Retention of Grid Stability using Wide Area Measurement Systems
+
+
+
+
+
+Binoy Kumar Karmakar (2019)
+
+Area of Research:
+Electric Power systems
+
+Thesis Title:
+Partial Shading Mitigation, Fault Identification in Solar PV System and Microgrid Control
+
+
+
+
+
+Demudunaidu  Obbalareddi (2022)
+
+Area of Research:
+power system protection
+
+Thesis Title:
+Traveling Wave Based Fault Location and Protection for Power Transmission Lines
+
+
+
+
+
+Gajare Swaroop Subhash (2017)
+
+Area of Research:
+POWER SYSTEM PROTECTION
+
+Thesis Title:
+Analysis and Protection of Series Compensated Transmission Lines using Synchronized Data
+
+
+
+
+
+Ganeswara Rao Jada (2016)
+
+Area of Research:
+Power System Protection
+
+Thesis Title:
+Improved Distance Relay Performance during Power Swing using Innovative Algorithms
+
+
+
+
+
+Kuldip Nayak (2024)
+
+Area of Research:
+power system protection
+
+Thesis Title:
+Traveling Wave based Transmission Line Protection and Faulted Section Identification
+
+
+
+
+
+Parul Singh (2024)
+
+Area of Research:
+Power System Monitoring and Protection
+
+Thesis Title:
+Monitoring and Protection of Distribution Systems in the Presence of Renewables
+
+
+
+
+
+Pratim Kundu (2018)
+
+Area of Research:
+Power System Protection
+
+Thesis Title:
+Power Network Protection Using  Synchrophasor Measurements
+
+
+
+
+
+Priyanka Mishra (2022)
+
+Area of Research:
+Impact of high Solar PV penetration on power system protection
+
+Thesis Title:
+Protection of Distribution Systems in the Presence of Inverter-Interfaced Solar Photovoltaic Plants
+
+
+
+
+
+Priyatosh Mahish (2021)
+
+Area of Research:
+Power System Monitoring and protection
+
+Thesis Title:
+Synchrophasor Data based Control of Power Systems
+
+
+
+
+
+Rabindra Mohanty (2018)
+
+Area of Research:
+POWER SYSTEM PROTECTION
+
+Thesis Title:
+Protection and Fault Location for DC Microgrids
+
+
+
+
+
+Ravi  Yadav (2020)
+
+Area of Research:
+power system
+
+Thesis Title:
+Power System Monitoring and Analysis using Synchrophasor Data
+
+
+
+
+
+Saumendra Sarangi (2017)
+
+Area of Research:
+Power System Protection
+
+Thesis Title:
+Adaptive Power Network Protection  Using Synchronized Data
+
+
+
+
+
+Subhadeep Paladhi (2021)
+
+Area of Research:
+power system protection
+
+Thesis Title:
+Distance Protection for Lines Connecting Converter-Interfaced Renewable Sources
+
+
+
+MS
+Students
+
+
+
+Arbhita Mani Tripathi (2025)
+
+Area of Research:
+Cyber Security in Power Systems
+
+Thesis Title:
+Cybersecurity Strategies for Electric Power System Protection
+
+
+
+
+
+Katariya Karan Vasudev (2022)
+
+Area of Research:
+power system protection
+
+Thesis Title:
+Synchronized Measurement Refinement and Oscillation Source Detection in Power Systems
+
+
+
+
+
+Kuldip Nayak (2019)
+
+Area of Research:
+power system  protection
+
+Thesis Title:
+Protection of AC and DC Microgrids
+
+
+
+
+
+Pratim Kundu (2013)
+
+Area of Research:
+Power System Protection
+
+Thesis Title:
+Wide Area Measurement based Power System Protection
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

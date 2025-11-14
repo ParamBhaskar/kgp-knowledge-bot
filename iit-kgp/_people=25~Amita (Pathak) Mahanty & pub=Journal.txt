@@ -1,0 +1,2506 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Amita (Pathak) Mahanty
+
+
+Sensitive Detection of Hg2+ and l-Cysteine through Optical Asymmetry-Tuned Fluorescence Switch Off-On Behavior in N-Doped Chiral Carbon Dot
+
+Authors :
+Angana Bhattacharya, Dipanjan Samanta, Manisha Shaw, Md Abdus Salam Shaik, Rajarshi Basu, Imran Mondal, Amita Pathak*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Applied Bio Materials,
+Year :
+2024,
+Post On :
+14-12-2024
+
+Link
+
+
+
+
+Chirality Cascade and Atomic-Scale Helicity in Hierarchical Chiral CuO Nanostructures
+
+Authors :
+Dipanjan Samanta, Manisha Shaw, Md Abdus Salam Shaik, Rajarshi Basu, Imran Mondal, Angana Bhattacharya, and Amita Pathak*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry C,
+Year :
+2024,
+Post On :
+12-09-2024
+
+Link
+
+
+
+
+Influence of Nitrogen-Doped Carbon Dots on H• Radical-Mediated Au–H Formation in the Hydrogenation of 4-Nitrophenol Using NCDs-Au Nanohybrids
+
+Authors :
+Imran Mondal, Dipanjan Samanta, Md Abdus Salam Shaik, Manisha Shaw, Angana Bhattacharya, Rajarshi Basu, Amita Pathak*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir,
+Year :
+2024,
+Post On :
+26-08-2024
+
+Link
+
+
+
+
+Biocompatible fluorescent carbon nanoparticles as nanocarriers for targeted delivery of tamoxifen for regression of Breast carcinoma
+
+Authors :
+Nagaprasad Puvvada, Md. Abdus Salam Shaik, Dipanjan Samanta, Manisha Shaw, Imran Mondal, Rajarshi Basu, Angana Bhattachariya, Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy,
+Year :
+2024,
+Post On :
+26-06-2024
+
+Link
+
+
+
+
+Chiral carbon dots: a smart choice for inhibition of human serum albumin fibrillation
+
+Authors :
+Suraj Konar, Shubhatam Sen and Amita Pathak
+
+Volumn :
+48,
+Pages :
+2933-2944
+
+Journal :
+New Journal of Chemistry,
+Year :
+2024,
+Post On :
+10-05-2024
+
+Link
+
+
+
+
+“Click” Chemistry Assisted Synthesis of Magnetite-CNT Nanohybrid Supported Gold Nanoparticles for Enhanced Catalytic Reduction of 4-Nitrophenol
+
+Authors :
+Imran Mondal, Dipanjan Samanta,  Md Abdus Salam Shaik, , Rajarshi Basu, Angana Bhattacharya, Manisha Shaw, Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ChemistrySelect,
+Year :
+2023,
+Post On :
+22-12-2023
+
+Link
+
+
+
+
+Ethanol Gas Sensors Using Semi-Hedgehog-like CuO Nanostructures: Studying the Role of Oxygen Vacancies, Unsaturated Cu-Sites, and Hole Accumulation Layer
+
+Authors :
+Manisha Shaw, Dipanjan Samanta, Md Abdus Salam Shaik, Rajarshi Basu, Debasish Das*, Amita Pathak*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Applied Nano Material,
+Year :
+2023,
+Post On :
+29-11-2023
+
+Link
+
+
+
+
+White light emission from helically stacked humin-mimic based H-aggregates in heteroatom free carbon dots
+
+Authors :
+Md Abdus SalamShaik1, DipanjanSamanta1, Ankit Kumar Sharma, Manisha Shaw, Sayan Prodhan, Rajarshi Basu, Imran Mondal, Shailab Singh, Prasanta Kumar Dutta, Amita Pathak
+
+Volumn :
+15,
+Pages :
+19238 - 19254
+
+Journal :
+Nanoscale,
+Year :
+2023,
+Post On :
+22-11-2023
+
+Link
+
+
+
+
+Engineering Hierarchical Self-Assembled PANI-/1T@2H MoS2 Nanostructure toward Ultrahigh Performance Supercapacitor Electrodes
+
+Authors :
+Rosy Rahman, Priyanka Rani, Subhadip Ghosh,  Anupam Midya  , Amita Pathak* *, and Tapan Kumar Nath*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Applied Energy Materials,
+Year :
+2023,
+Post On :
+13-10-2023
+
+Link
+
+Abstract
+
+
+
+
+Optical Asymmetry and Structural Complexity in Hierarchically Organized Chiral CuO Nanostructures: Insight into the Geometric and Crystallographic Effects on Cooperative Chirality
+
+Authors :
+Dipanjan Samanta1, Manisha Shaw1, Md Abdus Salam Shaik1, Rajarshi Basu, Imran Mondal, Angana Bhattacharya, and Amita Pathak*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorganic Chemistry,
+Year :
+2023,
+Post On :
+06-10-2023
+
+Link
+
+
+
+
+Carbon Dots as a Fluorescent Probe for Appraising Morphology-Dependent Free-Radical-Scavenging Properties of CuO Nanostructures
+
+Authors :
+Dr. Suraj Konar, Md. Abdus Salam Shaik, Dipanjan Samanta, Manisha Shaw, Rajarshi Basu, Dr. Madhusudan Kr. Mahto, Imran Mondal, Prof. Amita Pathak
+
+Volumn :
+8,
+Pages :
+
+
+Journal :
+ChemistrySelect,
+Year :
+2023,
+Post On :
+20-06-2023
+
+Link
+
+
+
+
+Blue-Emissive Nitrogen-Doped Carbon Dots for Picric Acid Detection: Molecular Fluorescence Quenching Mechanism
+
+Authors :
+Madhusudan Kr. Mahto1 , Dipanjan Samanta1, Manisha Shaw, Md Abdus Salam Shaik, Rajarshi Basu, Imran Mondal, Angana Bhattacharya, and Amita Pathak*
+
+Volumn :
+6,
+Pages :
+8059–8070
+
+Journal :
+ACS Applied Nano Materials,
+Year :
+2023,
+Post On :
+04-05-2023
+
+Link
+
+
+
+
+Pyridinic-N-rich carbon dots in IFE-based Turn-off Fluorometric detection of nerve agent Mimic– Diethyl chlorophosphate and multicolor cell imaging
+
+Authors :
+Imran Mondal, Dipanjan Samanta, Manisha Shaw, Md Abdus Salam Shaik, Madhusudan Kr Mahto, Rajarshi Basu, Angana Bhattacharya, Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy,
+Year :
+2023,
+Post On :
+25-02-2023
+
+Link
+
+
+
+
+Solvent-induced switching between static and dynamic fluorescence quenching of N, S Co-doped carbon dots in sensing of Crotonaldehyde: A detailed systematic study
+
+Authors :
+Manisha Shaw, Dipanjan Samanta, Md Abdus Salam Shaik, Angana Bhattacharya, Rajarshi Basu, Imran Mondal, Amita Pathak
+
+Volumn :
+137,
+Pages :
+113600
+
+Journal :
+Optical Materials,
+Year :
+2023,
+Post On :
+24-02-2023
+
+Link
+
+
+
+
+Cover ART @Inorganic Chemistry
+
+Authors :
+Manisha Shaw , Dipanjan Samanta, Sharmita Bera, Madhusudan Kr Mahto, Md Abdus Salam Shaik, Suraj Konar, Imran Mondal, Dibakar Dhara, and Amita Pathak*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorganic Chemistry,
+Year :
+2022,
+Post On :
+04-05-2023
+
+Link
+
+Download File
+
+
+
+
+Role of Surface Oxygen Vacancies and Oxygen Species on CuO Nanostructured Surfaces in Model Catalytic Oxidation and Reductions: Insight into the Structure–Activity Relationship Toward the Performance
+
+Authors :
+Manisha Shaw1, Dipanjan Samanta1, Md Abdus Salam Shaik, Angana Bhattacharya, Rajarshi Basu, Imran Mondal, Amita Pathak
+
+Volumn :
+61,
+Pages :
+14568–14581
+
+Journal :
+Inorganic Chemistry,
+Year :
+2022,
+Post On :
+11-03-2023
+
+Link
+
+Abstract
+
+
+
+
+Fluorescent N, S co-doped Carbon Dots for Tartrazine Sensing and Mechanistic Perception of their Radical Scavenging Activity
+
+Authors :
+Md Abdus SalamShaik, DipanjanSamanta, ManishaShaw, ImranMondal, RajarshiBasu, AmitaPathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Sensors and Actuators Reports,
+Year :
+2022,
+Post On :
+05-11-2022
+
+Link
+
+
+
+
+Insights into the Multifunctional Applications of Strategical Co doped MoS2 Nanoflakes
+
+Authors :
+Rosy Rahman , S. Chaudhuri, Dipanjan Samanta , A. Pathak  and T. K. Nath
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Materials Advances,
+Year :
+2022,
+Post On :
+12-10-2022
+
+Link
+
+
+
+
+One Order Enhancement of Charge Carrier Relaxation Rate by Tuning Structural and Optical Properties in Annealed Cobalt Doped MoS2 Nanosheets
+
+Authors :
+Rosy Rahman,   Manobina Karmakar,  Dipanjan Samanta,  Amita Pathak,*   Prasanta Kumar Datta*  and  Tapan Kumar Nath*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New Journal of Chemistry,
+Year :
+2022,
+Post On :
+05-09-2022
+
+Link
+
+
+
+
+Sensitive detection of auric and sulphide ions using hybrid silver/nitrogen-doped carbon nanoparticles
+
+Authors :
+Sangeeta Tantubay , Himani Kalita,  Amita Pathak
+
+Volumn :
+330,
+Pages :
+129276
+
+Journal :
+Sensors and Actuators B: Chemical,
+Year :
+2021,
+Post On :
+05-04-2023
+
+Link
+
+
+
+
+Tuning of structural and optical properties with enhanced catalytic activity in chemically synthesized Co-doped MoS2 nanosheets
+
+Authors :
+Rosy Rahman,  Dipanjan Samanta,   Amita Pathak* and  Tapan Kumar Nath*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances,
+Year :
+2021,
+Post On :
+05-09-2022
+
+Link
+
+
+
+
+N-Doped Carbon Dot as fluorescent probe for detection of Cysteamine and multicolor cell imaging
+
+Authors :
+Suraj Konar, B.N. Prashanth Kumar, Madhusudan Kr. Mahto, Dipanjan Samanta, Md Abdus Salam Shaik, Manisha Shaw, Mahitosh Mandal, Amita Pathak
+
+Volumn :
+286,
+Pages :
+77-85
+
+Journal :
+Sensors    Actuators: B. Chemical,
+Year :
+2019,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Targeting of EGFR, VEGFR2, and Akt by Engineered Dual Drug Encapsulated Mesoporous Silica–Gold Nanoclusters Sensitizes Tamoxifen-Resistant Breast Cancer
+
+Authors :
+B. N. Prashanth Kumar, Nagaprasad Puvvada, Shashi Rajput, Siddik Sarkar, Madhusudan Kr. Mahto, Murali M. Yallapu, Amita Pathak, Luni Emdad, Swadesh K. Das, Rui L. Reis, S. C. Kundu, Paul B. Fisher and Mahitosh Mandal
+
+Volumn :
+15,
+Pages :
+2698-2713
+
+Journal :
+Mol. Pharmaceutics,
+Year :
+2018,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+N, S doped carbon dots—Plasmonic Au nanocomposites for visible-light photocatalytic reduction of nitroaromatics
+
+Authors :
+Madhusudan Kr. Mahto, Dipanjan Samanta, Suraj Konar , Himani Kalita, and Amita Pathak
+
+Volumn :
+33,
+Pages :
+3906-3916
+
+Journal :
+Journal of Materials Research,
+Year :
+2018,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Selective and sensitive detection of cinnamaldehyde by nitrogen and sulphur co-doped carbon dots: a detailed systematic study
+
+Authors :
+Suraj Konar,  Dipanjan Samanta,  Subhajit Mandal,  Subhayan Das,  Madhusudan Kr Mahto,  Manisha Shaw,  Mahitosh Mandal  and  Amita Pathak
+
+Volumn :
+8,
+Pages :
+42361-42373
+
+Journal :
+RSC Advances,
+Year :
+2018,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Fabrication and characterization of polyvinyl alcohol/metal (Ca, Mg, Ti) doped zirconium phosphate nanocomposite films for scaffold-guided tissue engineering application
+
+Authors :
+Himani Kalita, Pallabi Pal, Santanu Dhara and AmitaPathak
+
+Volumn :
+71,
+Pages :
+363-371
+
+Journal :
+Materials Science and Engineering: C,
+Year :
+2017,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Micellear Gold Nanoparticles as Delivery Vehicles for Dual Tyrosine Kinase Inhibitor ZD6474 for Metastatic Breast Cancer Treatment
+
+Authors :
+Siddik Sarkar, Suraj Konar, Puvvada Naga Prasad, Shashi Rajput, B. N. Prashanth Kumar, Raj R. Rao, Amita Pathak, Paul B. Fisher, and Mahitosh Mandal
+
+Volumn :
+33,
+Pages :
+7649-7659
+
+Journal :
+Langmuir,
+Year :
+2017,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Morphological Effects of CuO Nanostructures on Fibrillation of Human Serum Albumin
+
+Authors :
+Suraj Konar, Shubhatam Sen and Amita Pathak
+
+Volumn :
+121,
+Pages :
+11437-11448
+
+Journal :
+J. Phys. Chem. B,
+Year :
+2017,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Sonochemically synthesized biocompatible zirconium phosphate nanoparticles for pH sensitive drug delivery application
+
+Authors :
+H. Kalita, B.N. Prashanth Kumar, S. Tantubay, M. K. Mahto, M. Mandal and A. Pathak
+
+Volumn :
+60,
+Pages :
+84-91
+
+Journal :
+Materials Science and Engineering: C,
+Year :
+2016,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Fe3O4@zirconium phosphate core–shell nanoparticles for pH-sensitive and magnetically guided drug delivery applications
+
+Authors :
+Himani Kalita,  Shashi Rajput,  B. N. Prashanth Kumar,  Mahitosh Mandal  and  Amita Pathak
+
+Volumn :
+6,
+Pages :
+21285–21292
+
+Journal :
+RSC Advances,
+Year :
+2016,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Inhibition of fibrillation of human serum albumin through interaction with chitosan-based biocompatible silver nanoparticles
+
+Authors :
+Shubhatam Sen, Suraj Konar,  Bodhisatwa Das,  Amita Pathak,  Santanu Dhara,  Swagata Dasgupta  and  Sunando DasGupta
+
+Volumn :
+6,
+Pages :
+43104–43115
+
+Journal :
+RSC Advances,
+Year :
+2016,
+Post On :
+25-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Preparation of Hollow TiO2 Nanospheres for Biomedical Applications
+
+Authors :
+Himani Kalita and Amita Pathak
+
+Volumn :
+2,
+Pages :
+68-73
+
+Journal :
+Green Chemistry and Technology Letters, 2(2), 68-73 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Shape-dependent catalytic activity of CuO nanostructures,
+
+Authors :
+Suraj Konar, Himani Kalita, Nagaprasad Puvvada, SangeetaTantubay, Madhusudan Kr.Mahto, Suprakash Biswas and AmitaPathak
+
+Volumn :
+336,
+Pages :
+11-22
+
+Journal :
+Journal of Catalysis, 336, 11-22 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Overcoming Akt Induced Therapeutic Resistance in Breast Cancer through siRNA and Thymoquinone Encapsulated Multilamellar Gold Niosomes
+
+Authors :
+S. Rajput, N. Puvvada,B. N. P. Kumar, S. Sarkar, S. Konar, R. Bharti, G. Dey, A.. Mazumdar, A. Pathak, P.B. Fisher, M. Mandal
+
+Volumn :
+12,
+Pages :
+4214-4225
+
+Journal :
+Molecular Pharmaceutics, 12 (12) , 4214â€“422 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Carboxymethylated chitosan-stabilized copper nanoparticles: A promise to contribute a potent antifungal and antibacterial agent
+
+Authors :
+Sangeeta Tantubay, Sourav K Mukhopadhyay, Himani Kalita, Suraj Konar, Satyahari Dey, Amita Pathak, Panchanan Pramanik
+
+Volumn :
+17 (6),
+Pages :
+1-18
+
+Journal :
+Journal of Nanoparticle Research, 17 (6) 1-18 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Novel ZnO hollow-nanocarriers containing paclitaxel targeting folate-receptors in a malignant pH-microenvironment for effective monitoring and promoting breast tumor regression
+
+Authors :
+Nagaprasad Puvvada, Shashi Rajput, B.N. Prashanth Kumar, Siddik Sarkar, Suraj Konar, Keith R. Brunt, Raj R. Rao, Abhijit Mazumdar, Swadesh K. Das, Ranadhir Basu, Paul B. Fisher, Mahitosh Mandal and Amita Pathak
+
+Volumn :
+5,
+Pages :
+11760
+
+Journal :
+Scientific Reports, 5:11760, 1-15 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Phase transformation in Mn-doped titania hollow spheres and their biocompatibility studies
+
+Authors :
+H Kalita, S Konar, S Tantubay, MK Mahto, A Pathak
+
+Volumn :
+5,
+Pages :
+901–910
+
+Journal :
+Applied Nanoscience, 1-10 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Sequential release of drugs from hollow manganese ferrite nanocarriers for breast cancer therapy
+
+Authors :
+BN Prashanth Kumar, Nagaprasad P, S Rajput, S Sarkar, S K Das, L Emdad, D. Sarkar, P Venkatesan, I. Pal, G. Dey, S. Konar, K R Brunt, Raj R Rao, A. Mazumdar, S C Kundu, A Pathak, P B Fisher, M Mandal
+
+Volumn :
+3,
+Pages :
+90-101
+
+Journal :
+Journal of Materials Chemistry B,, 3 (1), 90-101. (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Effect of Functionalized Magnetic MnFe2O4 Nanoparticles on Fibrillation of Human Serum Albumin
+
+Authors :
+S Sen, S Konar, A Pathak, S Dasgupta, S DasGupta
+
+Volumn :
+118,
+Pages :
+11667?11676
+
+Journal :
+The Journal of Physical Chemistry B,, 118 (40), 11667-116 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Photoresponsive coumarin-tethered multifunctional magnetic nanoparticles for release of anticancer drug
+
+Authors :
+S. Karthik, Nagaprasad Puvvada, B. N. Prashanth Kumar, Shashi Rajput, Amita Pathak, Mahitosh Mandal, and N. D. Pradeep Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Appl. Mater. Interfaces, 5(11), 5232-5238 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Exploring the fluorescence switching phenomenon of curcumin encapsulated niosomes: in vitro real time monitoring of curcumin release to cancer cells
+
+Authors :
+Nagaprasad Puvvada, Shashi Rajput, B. N. Prashanth Kumar, Mahitosh Mandal and Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 3, 2553-2557 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+The Growth of Bismuth Sulfide Nanorods from Spherical-Shaped Amorphous Precursor Particles under Hydrothermal Condition
+
+Authors :
+Pravas Kumar Panigrahi and Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoparticles, Volume 2013, Article (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of biocompatible multicolor luminescent carbon dots for bioimaging applications
+
+Authors :
+Nagaprasad Puvvada, B N Prashanth Kumar, Suraj Konar, Himani Kalita, Mahitosh Mandal and Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+SCIENCE AND TECHNOLOGY OF ADVANCED MATERIALS, 13, 045008 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Effect of temperature on morphology of triethanolamine-assisted synthesized hydroxyapatite nanoparticles
+
+Authors :
+Nagaprasad Puvvada, Pravas Kumar Panigrahi, Himani Kalita, Keka R. Chakraborty, Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Applied Nanoscience, Vol 2 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Aqueous route for the synthesis of magnetite nanoparticles under atmospheric air: functionalization of surface with fluorescence marker
+
+Authors :
+Nagaprasad Puvvada, Dhritabrata Mandal, Pravas Kumar Panigrahi and Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Toxicology Research, Vol 1, pp 196 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Shape dependent peroxidase mimetic activity towards oxidation of Pyrogallol by H2O2
+
+Authors :
+Nagaprasad Puvvada, Pravas Kumar Panigrahi, Dhritabrata Mandal and Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 2, 3270-3273 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+A novel route for the synthesis of nanotubes and fullerene-like nanostructures of molybdenum disulfide
+
+Authors :
+Pravas Kumar Panigrahi and Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Materials Research Bulletin, 46 (12) 2240-224 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+The potential of celecoxib-loaded hydroxyapatite-chitosan nanocomposite for the treatment of colon cancer
+
+Authors :
+P. Venkatesan, Nagaprasad Puvvada, Rupesh Dash, B.N. Prashanth Kumar, Devanand Sarkar, Belal Azab, Amita Pathak, Subhas C. Kundu, Paul B. Fisher, Mahitosh Mandal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Biomaterials, 32 3794-3806 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Studies on the sensing behaviour of nanocrystalline CuGa2O4 towards hydrogen, liquefied petroleum gas and ammonia
+
+Authors :
+Biswas S. K., A. Sarkar, A. Pathak, and P. Pramanik
+
+Volumn :
+81,
+Pages :
+1607-1612
+
+Journal :
+Talanta, 81 1607â€“1612 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Room temperature synthesis of highly hemocompatible hydroxyapatite, study of their physical properties and spectroscopic correlation of particle size
+
+Authors :
+Nagaprasad Puvvada, Pravas Kumar Panigrahi and Amita Pathak
+
+Volumn :
+2,
+Pages :
+2631-2638
+
+Journal :
+Nanoscale, 2 2631â€“2638 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+Link
+
+
+
+
+Microwave-assisted synthesis of WS2 nanowires through tetrathiotungstate precursors
+
+Authors :
+Pravas Kumar Panigrahi and Amita Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Science and Technology of Advanced Materials, 9, 045008 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Chemical synthesis of environment-friendly nanosized yellow titanate pigments
+
+Authors :
+Soumya Kanti Biswas, Debasis Dhak, Amita Pathak, Panchanan Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Material Research Bulletin, 43, 665â€“675, (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Codoped Cr and W rutile nanosized powders obtained by pyrolysis of triethanolamine complexes
+
+Authors :
+Soumya K. Biswas, A. Pathak, N. K. Pramanik, D. Dhak, P. Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Ceramic International, 34 (8), 1875-1883 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of Nanocrystalline KTiOPO4 Powder by Chemical Method
+
+Authors :
+Soumya Kanti Biswas, Amita Pathak, Panchanan Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of the American Ceramic Society, 90(4), 1071-1076 (2007),
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Chemical Synthesis of Nanocrystalline Strontium Bismuth Tantalate (SBT) Powders Using Tantalum Tartarate complex
+
+Authors :
+A.B. Panda, A. Pathak, P. Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of American Ceramic Society, 89 [2] 737â€“739 (2006),
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Preparation of Nanosized Mixed-Oxide Powders using Triethanolamine / Diethanolamine as Complexing Agent
+
+Authors :
+A. Pathak, S. Mohapatra, S. Mohapatra, S.K. Biswas, D. Dhak, A. Tarafdar, P. Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+American Ceramic Society Bulletin, 83 (8), 9301-9306 (2004),
+Year :
+2004,
+Post On :
+22-12-2018
+
+
+
+
+A giant vesicle forming single tailed chiral surfactant for enantioseparation by micellar electrokinetic chromatography
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Chem. Soc. Chem. Comm., 1384-1385 PP (2003),
+Year :
+2003,
+Post On :
+22-12-2018
+
+
+
+
+Solvent-induced switching between static and dynamic fluorescence quenching of N, S Co-doped carbon dots in sensing of Crotonaldehyde: A detailed systematic study
+
+Authors :
+Manisha Shaw, Dipanjan Samanta, Md Abdus Salam Shaik, Angana Bhattacharya, Rajarshi Basu, Imran Mondal, Amita Pathak
+
+Volumn :
+137,
+Pages :
+
+
+Journal :
+Optical Materials,
+Year :
+,
+Post On :
+24-02-2023
+
+Link
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

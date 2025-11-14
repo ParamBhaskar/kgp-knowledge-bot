@@ -1,0 +1,1822 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: C Retna Raj
+
+
+Nitrogen and phosphorous co-doped graphitic carbon encapsulated ultrafine OsP2 nanoparticles a pH universal highly durable catalyst for hydrogen evolution reaction
+
+Authors :
+S. Chakrabartty, B. K. Barman and C. R. Raj
+
+Volumn :
+55,
+Pages :
+4399
+
+Journal :
+Chem. Commun,
+Year :
+2019,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Electrochemical Dealloying-Assisted Surface-Engineered Pd-Based Bifunctional Electrocatalyst for Formic Acid Oxidation and Oxygen Reduction
+
+Authors :
+S. Mondal and C. R. Raj
+
+Volumn :
+11,
+Pages :
+14110
+
+Journal :
+ACS Appl. Mater. Interfaces,
+Year :
+2019,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Carbothermal-Reduction-Assisted Phosphidation of Cobalt Affords Mesoporous Nitrogen-Doped Carbon-Embedded CoP Nanoelectrocatalysts for the Oxygen Reduction Reaction
+
+Authors :
+M. M. Kumar and C. R. Raj
+
+Volumn :
+2,
+Pages :
+643
+
+Journal :
+ACS Appl. Nano Mater,
+Year :
+2019,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Mo2C@NC nanowire bundle for efficient electrocatalytic hydrogen evolution
+
+Authors :
+S. Chakrabartty and C. R. Raj
+
+Volumn :
+43,
+Pages :
+19510
+
+Journal :
+International J. Hydrogen Energy,
+Year :
+2018,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Asymmetric Supercapacitor Based on Chemically Coupled Hybrid Material of Fe2O3-Fe3O4 Heterostructure and Nitrogen-Doped Reduced Graphene Oxide
+
+Authors :
+S. Mallick, P. P. Jana, and C. R. Raj
+
+Volumn :
+5,
+Pages :
+2348
+
+Journal :
+ChemElectroChem,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+
+
+
+Copper Nitride Nanostructure for the Electrocatalytic Reduction of Oxygen: Kinetics and Reaction Pathway
+
+Authors :
+S. Mondal and C. R. Raj
+
+Volumn :
+122,
+Pages :
+18468
+
+Journal :
+J. Phys. Chem. C,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Catalyst Support in Oxygen Electrocatalysis: A Case Study with CoFe Alloy Electrocatalyst
+
+Authors :
+A. Samanta and C. R. Raj
+
+Volumn :
+122,
+Pages :
+15843
+
+Journal :
+J. Phys. Chem. C,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Nanostructured Sulfur-Doped Porous Reduced Graphene Oxide for the Ultrasensitive Electrochemical Detection and Efficient Removal of Hg(II)
+
+Authors :
+B. Manna and C.R.Raj
+
+Volumn :
+6,
+Pages :
+6175
+
+Journal :
+ACS Sustainable Chem. Eng.,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Unzipping of Single-Walled Carbon Nanotube for the Development of Electrocatalytically Active Hybrid Catalyst of Graphitic Carbon and Pd Nanoparticles
+
+Authors :
+S. Mondal, S. Ghosh and C. R. Raj
+
+Volumn :
+3,
+Pages :
+622
+
+Journal :
+ACS Omega,
+Year :
+2017,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Polymer-based hybrid catalyst of low Pt content for electrochemical hydrogen evolution
+
+Authors :
+S. Chakrabartty, C. S. Gopinath and C. R. Raj
+
+Volumn :
+42,
+Pages :
+22821
+
+Journal :
+International J. Hydrogen Energy,
+Year :
+2017,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Inorganic Organic Hybrid 3D Redox Nanoarchitecture for the Electrocatalytic Sensing of Thiols
+
+Authors :
+B. Manna and C.R.Raj
+
+Volumn :
+5,
+Pages :
+9412
+
+Journal :
+ACS Sustainable Chem. Eng.,
+Year :
+2017,
+Post On :
+27-06-2019
+
+Link
+
+
+
+
+On the electrocatalytic activity of nitrogen-doped reduced graphene Oxide: Does the nature of nitrogen really control the activity towards oxygen reduction?
+
+Authors :
+SOURAV BAG and C RETNA RAJ
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Chem. Sci., 128, 339 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Rational functionalization of reduced graphene oxide with imidazolium-based ionic liquid for supercapacitor application
+
+Authors :
+Sourav Bag, Arpan Samanta, Prasenjit Bhunia, C. Retna Raj*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Journal of Hydrogen Energy, (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Facile shape-controlled growth of hierarchical mesoporous d-MnO2 for the development of asymmetric supercapacitors
+
+Authors :
+S. Bag and C. R. Raj*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem. A, 4, 8384 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Hierarchical three-dimensional mesoporous MnO2 nanostructures for high performance aqueous asymmetric supercapacitors
+
+Authors :
+S. Bag and C. R. Raj*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem. A, 4, 587 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Covalent functionalization and electrochemical tuning of reduced graphene oxide for the bioelectrocatalytic sensing of serum lactate
+
+Authors :
+B. Manna and C. R. Raj*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem. B, 4, 4585 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Emerging new generation electrocatalysts for oxygen reduction reaction
+
+Authors :
+C. R. Raj,*A. Samanta, S. H. Noh, S. Mondal, T. Okajima, T. Ohsaka
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem. A. 2016 (Review), 4, 11156 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+Link
+
+Abstract
+
+
+
+
+Nitrogen and Sulfur Dual-Doped Reduced Graphene Oxide: Synergistic Effect of Dopants Towards Oxygen Reduction Reaction
+
+Authors :
+Sourav Bag, Bodhisatwa Mondal, Ashok Kumar Das, C. Retna Raj *
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Electrochimica Acta, 163, 16â€“23 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Facile Growth of Multi-twined Au Nanostructures
+
+Authors :
+RAJ KUMAR BERAa, ASIM BHAUMIKb and C RETNA RAJa,?
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Chem. Sci., 127, 2111 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Pt-Pd nanoelectrocatalyst of ultralow Pt content for the oxidation of formic acid: Towards tuning the reaction pathway
+
+Authors :
+SOUROV GHOSH and C RETNA RAJ?
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Chem. Sci., 127, 949 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+A Rationally Designed Thymidine-Based Self-Assembled Monolayer on a Gold Electrode for Electroanalytical Applications
+
+Authors :
+Dhrubajyoti Datta, Raj Kumar Bera, Saibal Jana, Bhaskar Manna, Debayan Roy, Anakuthil Anoop, C. Retna Raj,* and Tanmaya Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Asian J., 10, 1554 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Visible-Light-Driven Production of Poly(a-terthiophene)-Au Nanoparticle Functional Hybrid Material, inside back cover page
+
+Authors :
+Raj Kumar Bera, Prasenjit Bhunia, Sukanta Chakrabartty, and C. Retna Raj
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ChemNanoMat, 1, 586 - 592 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Carbon nanotube-supported dendritic Pt-on-Pd nanostructures: growth mechanism and electrocatalytic activity towards oxygen reduction reaction
+
+Authors :
+Raj et al
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem. A,, 2, 2233 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Shape-controlled growth of surface-confined Au nanostructures for electroanalytical applications
+
+Authors :
+Ashok Kumar Das, C. Retna Raj
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Electroanal. Chem., 717-18, 140 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Enzyme-integrated cholesterol biosensing scaffold based on in situ synthesized reduced graphene oxide and dendritic Pd nanostructure
+
+Authors :
+Raj et al
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Biosensors and Bioelectronics, 62, 357 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Layered inorganic-organic hybrid material based on reduced graphene oxide and alpha-Ni(OH)2 for high performance supercapacitor electrodes
+
+Authors :
+Sourav Baga  and  C. Retna Raj
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem. A, 2, 17848-17856 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Facile Single-Step Synthesis of Nitrogen-Doped Reduced Graphene Oxide-Mn3O4 Hybrid Functional Material for the Electrocatalytic Reduction of Oxygen
+
+Authors :
+Sourav Bag, Kanak Roy, Chinnakonda S. Gopinath, and C. Retna Raj
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Appl. Mater. Interfaces, 6, 2692 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Antimicrobial activity of fluorescent Ag nanoparticles
+
+Authors :
+R.K. Bera, S.M. Mandal, and C.R. Raj
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Letters in Applied Microbiology, 58, 520 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

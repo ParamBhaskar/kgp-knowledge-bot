@@ -1,0 +1,1918 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Dibakar Dhara
+
+
+Polymer Grafted Magnetic Nanoparticles for Delivery of Anticancer Drug at Lower pH and Elevated Temperature
+
+Authors :
+S. Dutta, S. Parida, C. Maiti, R. Banerjee, M. Mandal, D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Colloid and Interface Science, 467, 70-80 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Nanocomposite Hydrogels for Selective Removal of Cationic Dyes From Aqueous Solutions
+
+Authors :
+S. Dutta, G. Biswas and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer Engineering and Science, 56, 776â€“785 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Comparative Study of Calf-Thymus DNA Complexation by Low Deneration PAMAM Dendrimers and Linear Cationic PEGylated Block Ccopolymers by Time-Resolved Fluorescence Spectroscopy
+
+Authors :
+D. Dey, C. Maiti, S. Sahoo and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Molecular Liquids, 221, 547â€“556 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Polymeric Nanostructures with pH-Labile Core for Controlled Drug Release
+
+Authors :
+R. Banerjee, S. Maiti, D. Dey, and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Colloid and Interface Science, 462, 176-182 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Temperature, pH and Redox Responsive Cellulose Based Hydrogels for Protein Delivery
+
+Authors :
+S. Dutta, P. Samanta and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Journal of Biological Macromolecules, 87, 92â€“100 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+pH-Induced Vesicle-to-Micelle Transition in Amphiphilic Diblock Copolymer: Investigation by Energy Transfer between in Situ Formed Polymer Embedded Gold Nanoparticles and Fluorescent Dye
+
+Authors :
+C. Maiti, R. Banerjee, S. Maiti, and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir, 31, 32-41 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+pH-Degradable and Thermoresponsive Water-Soluble Core Cross-Linked Polymeric Nanoparticles as Potential Drug Delivery Vehicle for Doxorubicin
+
+Authors :
+R. Banerjee, S. Parida, C. Maiti, M. Mandal and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 5, 83565-83575 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Effect of Preparation Temperature on Salt-Induced Deswelling and Pattern Formation in Poly(N-Isopropylacrylamide) Hydrogels
+
+Authors :
+S. Dutta and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer, 76, 62-69 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Photoresponsive Polymers based on Coumarin Moiety for the Controlled Release of Pesticide 2,4-D
+
+Authors :
+S. Atta, A. Paul, R. Banerjee, M. Bera, M. Ikbal, D. Dhara, N. D. P. Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 5, 99968-99975 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Interaction between Linear PEGylated Cationic Block Copolymers and Human Serum Albumin
+
+Authors :
+D. Dey and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Molecular Liquids, 212, 841-849 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Improved Swelling/Deswelling Behavior of Poly(N-Isopropylacrylamide) Gels with Poly(N,Nâ€™-Dimethylaminoethyl Methacrylate) Grafts
+
+Authors :
+S. Dutta and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Applied Polymer Science, 122, art. 42749 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Size- and Distance-Dependent Excitation Energy Transfer in Fluorophore Conjugated Block Copolymer â€“ Gold Nanoparticle Systems
+
+Authors :
+R. Banerjee, C. Maiti, S. Dutta and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer, 59, 243-251 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Interaction between Calf Thymus DNA and Cationic Bottle-Brush Copolymers: Equilibrium and Stopped-Flow Kinetic Studies
+
+Authors :
+D. Dey, C. Maiti, S. Maiti and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Physical Chemistry Chemical Physics, 17, 2366-2377 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Functional Group-Dependent Self-Assembled Nanostructures from Thermo-Responsive Triblock Copolymers
+
+Authors :
+R. Banerjee and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir, 30, 4137?4146 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Effect of Encapsulation of Curcumin in Polymeric Nanoparticles: How Efficient to Control ESIPT Process?
+
+Authors :
+C. Banerjee, S. Maiti, M. Mustafi, J. Kuchlyan, D. Banik, N. Kundu, D. Dhara and N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir, 30, 10834â€“10844 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Polyplex Formation between PEGylated Linear Cationic Block Copolymers and DNA: Equilibrium and Kinetic Studies
+
+Authors :
+D. Dey, S. Kumar, R. Banerjee, S. Maiti and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry B, 118, 7012â€“7025 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+1-Acetylferroceneoxime-based Photoacid Generators: Application towards Solâ€“Gel Transformation and Development of Photoresponsive Polymer for Controlled Wettability and Patterned Surfaces
+
+Authors :
+M. Ikbal, R. Banerjee, S. Barman, S. Atta, D. Dhara and N. D. P. Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Materials Chemistry C, 2, 4622â€“4630 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Biocompatible Mesoporous Silica-Coated Superparamagnetic Manganese Ferrite Nanoparticles for Targeted Drug Delivery and MR Imaging Applications
+
+Authors :
+by B. Sahoo, K. S. P. Devi, S. Dutta, T. K. Maiti, P. Pramanik and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Colloid and Interface Science, 431, 31-41 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of a New Rhodamine-Containing Block Copolymer for Highly Selective and Sensitive Detection of Cu2+ and CN- Ions in Aqueous Media
+
+Authors :
+R. Banerjee, D. S. Pal and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer International, 63, 1974â€“1981 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of Soluble Core Cross-Linked Polystyrene Star Polymer by Application of Acrylate-Nitrile Oxide â€˜Click Chemistryâ€™ Using Metal-Free Reagents
+
+Authors :
+R. Banerjee, S. Maiti and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Green Chemistry, 16, 1365-1373 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Thermoregulated Formation and Disintegration of Cationic Block Copolymer Vesicles: Fluorescence Resonance Energy Transfer Study
+
+Authors :
+C. Maiti, D. Dey, S. Mandal and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry B, 118, 2274â€“2283 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of PEG Containing Cationic Block Copolymers and their Interaction with Human Serum Albumin
+
+Authors :
+R. Banerjee, S. Gupta, D. Dey, S. Maiti and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Reactive and Functional Polymers, 74, 81-89 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Poly(Ethylene Glycol)-Containing Cationic Hydrogels with Lipophilic Character
+
+Authors :
+S. Dutta, D. Dey and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Applied Polymer Science, 131, art. 39873 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Thermal and pH Responsive Polymer-Tethered Multifunctional Magnetic Nanoparticles for Targeted Delivery of Anti-cancer Drug
+
+Authors :
+B. Sahoo, K. S. P. Devi , R. Banerjee, T. K. Maiti, P. Pramanik and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Applied Materials and Interfaces, 5, 3884â€“3893 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Stopped-Flow Kinetic Studies of Poly(amidoamine) Dendrimer-Calf Thymus DNA to form Dendriplexes
+
+Authors :
+D. Dey, S. Kumar, S. Maiti and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry B, 117, 13767?13774 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Spontaneous Formation of Vesicles from PEG Based Cationic Block Copolymers and AOT and Their Applications in Stabilizing Gold Nanoparticles
+
+Authors :
+R. Banerjee, S. Dutta, S. Pal and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry B, 117, 3624-3633 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Facile Preparation of Multifunctional Hollow Silica Nanoparticles and their Cancer Specific Targeting Effect
+
+Authors :
+B. Sahoo, K. S. P. Devi , S. K. Sahu, S. Nayek, T. K. Maiti, D. Dhara and P. Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Biomaterials Science, 1, 647-657 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+A Novel Approach for Efficient Immobilization and Stabilization of Papain on Magnetic Gold Nanocomposites
+
+Authors :
+B. Sahoo, S. K. Sahu, D. Bhattacharya, D. Dhara and P. Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Colloids and Surfaces B: Biointerfaces, 101, 280â€“ 289 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Development of 1-Hydroxy-2(1H)-quinolone-Based Photoacid Generators and Photoresponsive Polymer Surfaces
+
+Authors :
+M. Ikbal, R. Banerjee, S. Atta, A. Jana, D. Dhara, A. Anoop and N. D. P. Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemistry - A European Journal, 18, 11968 â€“ 11975 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, Photophysical and Photochemical Properties of Photoacid Generators Based on N-Hydroxyanthracene-1,9-dicarboxyimide and Their Application toward Modification of Silicon Surfaces
+
+Authors :
+M. Ikbal, R. Banerjee, S. Atta, D. Dhara, A. Anoop and N. D. P. Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Organic Chemistry, 77, 10557?10567 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Fabrication of Magnetic Mesoporous Manganese Ferrite Nanocomposites as Efficient Catalyst for Degradation of Dye Pollutants
+
+Authors :
+B. Sahoo, S, K. Sahu, S. Nayak, D. Dhara and P. Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Catalysis Science    Technology, 2, 1367â€“1374 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Water-Soluble Nanoparticles from Poly(Ethylene Glycol)-based Cationic Random Copolymers and Double-Tail Surfactant
+
+Authors :
+R. Banerjee, S. Maiti and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Colloids and Surfaces A: Physicochemical and Engineering Aspects, 395, 255-261 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Photoacid Generators (PAGs) based on N-Acyl-N-Phenylhydroxylamines for Carboxylic and Sulfonic Acids
+
+Authors :
+M. Ikbal, A. Jana, N.D.P. Singh, R. Banerjee and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron, 67, 3733-3742 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Physical Aging of Polycarbonate Block Copolymer: Ductility Rejuvenation Below the Glass Transition Temperature
+
+Authors :
+D. Dhara, A. Purushotham, N. Rosenquist, W. D. Richards, K. Maruvada and G. Chatterjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer Engineering and Science, 49, 1719â€“1726 (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+An Overview of the Biocompatibility of Polymeric Surfaces
+
+Authors :
+K. C. Glasgow and D. Dhara
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Symposium Series, 977, 268-282 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

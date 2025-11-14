@@ -1,0 +1,1052 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Somak Aditya
+
+
+
+Assistant Professor Grade-I
+
+Computer Science and Engineering
+
+
+
+
+saditya@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Natural Language Pocessing
+
+Computer Vision
+
+Artificial Intelligence
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Earlier Deep Learning systems practically aimed to learn to
+reason
+almost from scratch from data, bypassing readily available domain knowledge; and know-how of well-known reasoning processes (for example physical processes, mathematical theorems). As a result, the pre-Transformers era deep learning models achieved state-of-the-art accuracy in hard tasks, while being hard to interpret (non-interpretable), showing
+bias
+of different kinds, and exhibiting logically inconsistent results -- such as not being being able to solve simpler problems. This raises the question whether models have actually
+mastered
+the underlying tasks, following
+a sound reasoning path
+. Even in this era of foundational models (upto large reasoning models), LLMs (and LRMs) expected to learn such processes mostly from a large corpora using various objectives that does not explicitly
+enforce
+learning of
+sound
+reasoning processes (lacking any guarantees of formal systems). Naturally, the issue of inconsistency, and lack of reasoning ability still persists.
+In Tr^2AIL (Trust and Transparency in AI using Logic) lab, the umbrella theme of our research group is to bridge this gap by
+evaluating, enhancing, and explaining AI reasoning systems
+under the lens of Logic (or well-known reasoning processes). A part of effort is dedicated towards proposing various benchmarks to
+evaluate
+logical properties of the systems; marking a shift from the holistic accuracy as a standalone statistic. Insights from
+evaluation
+further informs
+enhancement
+, such as our reasoning dimension-wide evaluation informs our multi-hop proof generation for various NLP (QA/NLI) tasks, new tool-augmented models for complex math problems, neuro-symbolic models logical problem solving in natural language, and Process Reward Models for physical safety and logical coherence evaluations. We are also exploring the impact of our robust reasoning solutions in the field of Healthcare, and education.
+
+
+All Publications
+
+
+SMAB: MAB based word Sensitivity Estimation Framework and its Applications in Adversarial Text Generation
+by
+Pandey S. K., Vashishtha S. , Das D. , Choudhury M. , Aditya S.  NAACL 2025  9158-9176 (2025)
+
+Image Understanding using vision and reasoning through Scene Description  Graph
+by
+Aditya S., Yang Y. , Baral C. , Aloimonos Y.  Comput. Vis. Image Underst. 173 33-45 (2017)
+
+Code Prompting Elicits Conditional Reasoning Abilities in Text+Code LLMs
+by
+Puerto H., Tutek M., Aditya S., Zhu X., Gurevych I.  EMNLP 2024 - 2024 Conference on Empirical Methods in Natural Language Processing, Proceedings of the Conference  11234-11258 (2024)
+
+ERVQA: A Dataset to Benchmark the Readiness of Large Vision Language Models in Hospital Environments
+by
+Ray S., Gupta K., Kundu S., Kasat P.A., Aditya S., Goyal P.  EMNLP 2024 - 2024 Conference on Empirical Methods in Natural Language Processing, Proceedings of the Conference  15594-15608 (2024)
+
+MATHSENSEI: A Tool-Augmented Large Language Model for Mathematical Reasoning
+by
+Das D., Banerjee D. , Aditya S. , Kulkarni A.  NAACL 2024  - (2024)
+
+MATHSENSEI: A Tool-Augmented Large Language Model for Mathematical Reasoning
+by
+Das D., Banerjee D., Aditya S., Kulkarni A.  Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL 2024 1 942-966 (2024)
+
+TEXT2AFFORD: Probing Object Affordance Prediction abilities of Language Models solely from Text
+by
+Adak S., Agrawal D., Mukherjee A., Aditya S.  CoNLL 2024 - 28th Conference on Computational Natural Language Learning, Proceedings of the Conference  342-364 (2024)
+
+Tricking LLMs into Disobedience: Formalizing, Analyzing, and Detecting Jailbreaks
+by
+Rao A., Vashistha S., Naik A., Aditya S., Choudhury M.  2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation, LREC-COLING 2024 - Main Conference Proceedings  16802-16830 (2024)
+
+Tricking LLMs into Disobedience: Understanding, Analyzing, and Preventing Jailbreaks
+by
+Rao A., Vashishtha S. , Naik A. , Aditya S. , Choudhury M.  LREC-COLING 2024  - (2024)
+
+Prover: Generating Intermediate Steps for NLI with Commonsense Knowledge Retrieval and Next-Step Prediction
+by
+Ghoshal D., Aditya S. , Choudhury M.  AACL-IJCNLP  872-884 (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+The Role of Feedback in Vision-Language Enabled Embodied Agents towards Application to Disaster Management
+SRIC, IIT KHARAGPUR
+Travel Grant TrAIL Lab PI Somak Aditya
+Microsoft Research Lab India Pvt. Ltd.
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Using Large Language Models to Enhance Learning Efficiency and Student Engagement in Indian Education System
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arghyadeep Ghosh
+
+Area of Research:
+Neurosymbolic Reasoning in NLP, Safe AI
+
+
+
+
+
+Ishan Sahu
+
+Area of Research:
+Learning Enabled Cyber Physical Systems
+
+
+
+
+
+Sachin Vashistha
+
+Area of Research:
+Reasoning, NLP, Causality
+
+
+
+
+
+Subha Mondal
+
+Area of Research:
+Reasoning, NLP, Education and LLMs
+
+
+
+MS
+Students
+
+
+
+Aritra Dutta
+
+Area of Research:
+Reasoning, Vision and Language
+
+
+
+
+
+Kunal Kingkar Das
+
+Area of Research:
+Vision and Language
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+ELLIS Mobility program
+
+CIDSE Doctoral Fellowship
+
+ASU University Graduate Fellowship 2017
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+SMAB: MAB based word Sensitivity Estimation Framework and its Applications in Adversarial Text Generation
+by
+Pandey S. K., Vashishtha S. , Das D. , Choudhury M. , Aditya S. NAACL 2025  9158-9176 (2025)
+
+MATHSENSEI: A Tool-Augmented Large Language Model for Mathematical Reasoning
+by
+Das D., Banerjee D., Aditya S., Kulkarni A. Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, NAACL 2024 1 942-966 (2024)
+
+MATHSENSEI: A Tool-Augmented Large Language Model for Mathematical Reasoning
+by
+Das D., Banerjee D. , Aditya S. , Kulkarni A. NAACL 2024  - (2024)
+
+TEXT2AFFORD: Probing Object Affordance Prediction abilities of Language Models solely from Text
+by
+Adak S., Agrawal D., Mukherjee A., Aditya S. CoNLL 2024 - 28th Conference on Computational Natural Language Learning, Proceedings of the Conference  342-364 (2024)
+
+Tricking LLMs into Disobedience: Formalizing, Analyzing, and Detecting Jailbreaks
+by
+Rao A., Vashistha S., Naik A., Aditya S., Choudhury M. 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation, LREC-COLING 2024 - Main Conference Proceedings  16802-16830 (2024)
+
+Tricking LLMs into Disobedience: Understanding, Analyzing, and Preventing Jailbreaks
+by
+Rao A., Vashishtha S. , Naik A. , Aditya S. , Choudhury M. LREC-COLING 2024  - (2024)
+
+ERVQA: A Dataset to Benchmark the Readiness of Large Vision Language Models in Hospital Environments
+by
+Ray S., Gupta K., Kundu S., Kasat P.A., Aditya S., Goyal P. EMNLP 2024 - 2024 Conference on Empirical Methods in Natural Language Processing, Proceedings of the Conference  15594-15608 (2024)
+
+Code Prompting Elicits Conditional Reasoning Abilities in Text+Code LLMs
+by
+Puerto H., Tutek M., Aditya S., Zhu X., Gurevych I. EMNLP 2024 - 2024 Conference on Empirical Methods in Natural Language Processing, Proceedings of the Conference  11234-11258 (2024)
+
+Prover: Generating Intermediate Steps for NLI with Commonsense Knowledge Retrieval and Next-Step Prediction
+by
+Ghoshal D., Aditya S. , Choudhury M. AACL-IJCNLP  872-884 (2023)
+
+ReMask: A Robust Information-Masking Approach for Domain Counterfactual Generation
+by
+Hong P., Bhardwaj R. , Majumdar N. , Aditya S. , Poria S. ACL Long Paper Findings  - (2023)
+
+SYNC: A Structurally Guided Hard Negative Curricula for Generalizable Neural Code Search
+by
+Naik A., Das S. , Vedurada J. , Aditya S. AACL-IJCNLP 2023  83-103 (2023)
+
+Multilingual CheckList: Generation and Evaluation
+by
+Karthikeyan K., Bhatt S. , Singh P. , Aditya S. , Dandapat S. , Sitaram S. , Choudhury M. AACL-IJCNLP  - (2022)
+
+Vector Space Interpolation for Query Expansion
+by
+Ghosal D., Aditya S. , Dandapat S. , Choudhury M. AACL-IJCNLP  - (2022)
+
+TaxiNLI: Taking a Ride up the NLU Hill
+by
+Joshi P., Aditya S. , Sathe A. , Choudhury M. CoNLL  41-55 (2020)
+
+Integrating Knowledge and Reasoning in Image Understanding
+by
+Aditya S., Yang Y. , Baral C. IJCAI 2019  6252-6259 (2019)
+
+Spatial Knowledge Distillation to aid Visual Reasoning
+by
+Aditya S., Saha R. , Yang Y. , Baral C. IEEE WACV  227-235 (2019)
+
+Combining Knowledge and Reasoning through Probabilistic Soft Logic  for Image Puzzle Solving
+by
+Aditya S., Yang Y. , Baral C. , Aloimonos Y. UAI  238-248 (2018)
+
+Explicit Reasoning over End-to-End Neural Architectures for Visual Question Answering
+by
+Aditya S., Yang Y. , Baral C. AAAI  629-637 (2018)
+
+Towards Addressing the Winograd Schema Challenge - Building and Using a Semantic Parser and a Knowledge Hunting Module
+by
+Sharma A., Ha Vo N. , Aditya S. , Baral C. IJCAI  1319-1325 (2015)
+
+Journal
+
+LoNLI: An Extensible Framework for Testing Diverse Logical Reasoning Capabilities for NLI
+by
+Tarunesh I., Aditya S. , Choudhury M. Language Resources and Evaluation  - (2023)
+
+Image Understanding using vision and reasoning through Scene Description  Graph
+by
+Aditya S., Yang Y. , Baral C. , Aloimonos Y. Comput. Vis. Image Underst. 173 33-45 (2017)
+
+Workshop
+
+LITMUS Predictor: An AI Assistant for Building Reliable, High-Performing and Fair Multilingual NLP Systems
+by
+Srinivasan A., Kholkar G. , Kejriwal R. , Ganu T. , Dandapat S. , Sitaram S. , Santhanam B. , Aditya S. , Bali K. , Choudhury M. AAAI Demonstrations Track  - (2022)
+
+Analyzing the Effects of Reasoning Types on Cross-Lingual Transfer Performance
+by
+K K., Sathe A. , Aditya S. , Choudhury M. EMNLP MRL 2021  - (2021)
+
+Analyzing the Nuances of Transformers' Polynomial Simplification Abilities
+by
+Agarwal V., Aditya S. , Goyal N. ICLR MathAI 2021  - (2021)
+
+Uncovering Relations for Marketing Knowledge Representation
+by
+Aditya S., Sinha A. AAAI StarAI 2020  - (2020)
+
+Exploratory Navigation and Selective Reading
+by
+Modani N., Maheshwari P. , Deshpande H. , Sirpurkar S. ,  D. , Aditya S. AAAI Demonstrations Track  13632-13633 (2020)
+
+Identifying Various Kinds of Event Mentions in K-Parser Output.
+by
+Sharma A., Ha Vo N. , Aditya S. , Baral C. NAACL-HLT  82-88 (2015)
+
+Seminars
+
+Explainable Image Understanding Using Vision and Reasoning.
+by
+Aditya S. AAAI Doctoral Consortium  5028-5029 (2017)
+
+Symposium
+
+Visual Commonsense for Scene Understanding Using Perception, Semantic Parsing and Reasoning
+by
+Aditya S., Yang Y. , Baral C. , Aloimonos Y. , Fermüller C. AAAI Spring Symposium  - (2015)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Learning from Rules and Data for Image Analytics
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+2
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

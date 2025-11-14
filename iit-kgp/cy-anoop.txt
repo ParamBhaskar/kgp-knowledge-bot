@@ -1,0 +1,1165 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Chemistry
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+
+
+
+
+Anoop Ayyappan
+
+
+
+
+
+Avik Samanta
+
+
+
+
+
+Biswarup Jash
+
+
+
+
+
+C Retna Raj
+
+
+
+
+
+Debashis Ray
+
+
+
+
+
+Dibakar Dhara
+
+
+
+
+
+Ganesan Mani
+
+
+
+
+
+Ganesh Venkataraman
+
+
+
+
+
+Joykrishna Dey
+
+
+
+
+
+Kiran Ramakant Gore
+
+
+
+
+
+Kumar Biradha
+
+
+
+
+
+Madhab Chandra Das
+
+
+
+
+
+Manish Bhattacharjee
+
+
+
+
+
+Mintu Halder
+
+
+
+
+
+Modhu Sudan Maji
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+
+
+
+
+Nilmoni Sarkar
+
+
+
+
+
+Nirmalya Bag
+
+
+
+
+
+Partha Pratim Jana
+
+
+
+
+
+Piyush Mishra
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+
+
+
+
+Rajarshi Samanta
+
+
+
+
+
+Rambabu Reddi
+
+
+
+
+
+Sabyashachi Mishra
+
+
+
+
+
+Samik Nanda
+
+
+
+
+
+Sanjib Kumar Patra
+
+
+
+
+
+Sanjoy Bandyopadhyay
+
+
+
+
+
+Santanu Panda
+
+
+
+
+
+Shubhendu Palei
+
+
+
+
+
+Srabani Taraphder
+
+
+
+
+
+Sukanta Mandal
+
+
+
+
+
+Suman Kalyan Samanta
+
+
+
+
+
+Swagata Dasgupta
+
+
+
+
+
+Tapas Debsharma
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+
+
+Associate Professor
+
+Chemistry
+
+
++91-3222-283316
+
+
+anoop@chem.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Software Development
+
+Modelling Reaction Mechanism
+
+Chemical Evolution
+
+Computational chemistry
+
+Nanocluster modelling
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+My research in Computational Chemistry is centered on exploring unknown reactions and modeling nanoclusters and nanoalloys. This field is pivotal as it provides a deeper understanding of reaction mechanisms and advances material science and chemistry.
+Our team has successfully developed automated workflows for investigating unknown reactions, which have been effectively applied to explore prebiotic reactions. Additionally, we have created workflows to model atomic nanoclusters and mixed-element clusters. These innovations have been instrumental in understanding trends in properties as a function of size.
+To broaden the scope and influence of computational chemistry, we are developing open-source software. This initiative is aimed at streamlining and enhancing research in the field, allowing for more efficient and in-depth exploration.
+
+
+
+All Publications
+
+
+Performance of Density Functionals and Semiempirical 3c Methods for Small Gold-Thiolate Clusters
+by
+Khatun M., Paul S., Roy S., Dey S., Anoop A.  Journal of Physical Chemistry A 127 2242-2257 (2023)
+
+Photochemical Steps in Prebiotic Synthesis of Purine Precursors from HCN
+by
+Eliot Boulanger, Anakuthil Anoop, Dana Nachtigallova, Walter Thiel, Mario Barbatti  Angewandte Chemie International Edition 52 - (2013)
+
+Insights into the Active Catalyst Formation from Dinuclear Palladium Acetate in Pd-Catalyzed Coupling Reactions: A DFT Study
+by
+Roy S., Anoop A.  Journal of Physical Chemistry A 126 8562-8576 (2022)
+
+Significance of Conformational Analysis in the Computational Studies of the reactions in a Flexible Substrate: Tandem C-C Coupling and C-H Activation Reaction of a Diene
+by
+Ayyappan A., Rao D.  Y.  Journal of Physical Chemistry C 124 582-593 (2020)
+
+A Global Optimizer for Nanoclusters
+by
+Khatun M., Majumdar R.  S., Ayyappan A.  Frontiers in Chemistry 7 644-644 (2019)
+
+Density Functional Theory Study on the Formation of the Active Catalysts in Palladium Catalysed Reactions
+by
+Rao D. Y., Ayyappan A.  Journal of Indian Chemical Society 96 909-919 (2019)
+
+Prebiotic Chemistry of HCN Tetramerization by Automated Reaction Search
+by
+Ayyappan A., Nandi S. , Bhattacharyya D.  Chemistry - A European Journal 24 4885-4894 (2018)
+
+Does the Mechanism of the Garratt-Braverman Cyclization Differ with Substrates? A Computational Study on Bispropargyl Sulfones, Sulfides, Ethers, Amines and Methanes
+by
+Jana S., Anoop A.  Journal of Organic Chemistry 81 7411-7418 (2016)
+
+Viability of Aromatic All-Pnictogen Anions
+by
+Mandal S., Nandi S. , Ayyappan A. , Chattaraj P.  K.  Phys. Chem. Chem. Phys. 18 11738-11745 (2016)
+
+Effect of π-π Interaction in Bergman cyclisation
+by
+Jana S., Ayyappan A.  Physical Chemistry Chemical Physics  - (2015)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arpita Poddar
+
+Area of Research:
+Computational Quantum Chemistry
+
+
+
+
+
+Bhrigu Chakraborty
+
+Area of Research:
+Computational Chemistry
+
+
+
+
+
+Lazumla Tshering Sherpa
+
+Area of Research:
+Computational Chemistry
+
+
+
+
+
+Pratik Sarkar
+
+Area of Research:
+Computational Chemistry
+
+
+
+
+
+Sandip Giri
+
+Area of Research:
+Computational Chemistry
+
+
+
+
+
+Sayan Paul
+
+Area of Research:
+Computational Chemistry
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Linus Pauling Lecture Award
+
+Member, NASI
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Performance of Density Functionals and Semiempirical 3c Methods for Small Gold-Thiolate Clusters
+by
+Khatun M., Paul S., Roy S., Dey S., Anoop A. Journal of Physical Chemistry A 127 2242-2257 (2023)
+
+Stereochemistry of the Benzylidene  -Butyrolactone Dictates the Reductive Heck Cyclization Mode in the Asymmetric Synthesis of Aryltetralin Lignans: A Detailed Experimental and Theoretical Study
+by
+Sen B., Roy S., Garai S., Roy S., Anoop A., Hajra S. Journal of Organic Chemistry 87 3910-3921 (2022)
+
+CSinGe4 n2+ (n = 1-3): prospective systems containing planar tetracoordinate carbon (ptC)
+by
+Das P., Khatun M., Anoop A., Chattaraj P.K. Physical Chemistry Chemical Physics 24 16701-16711 (2022)
+
+Relativistic Effects in Platinum Nanocluster Catalysis: A Statistical Ensemble-Based Analysis
+by
+Nair A. S., Ayyappan A. , Ahuja R. , Pathak B. The Journal of Physical Chemistry 126 1345-1359 (2022)
+
+Oxygenolysis of a series of copper(II)-flavonolate adducts varying the electronic factors on supporting ligands as a mimic of quercetin 2,4-dioxygenase-like activity
+by
+Poddar N., Dey S. , Ayyappan A. , Mandal S. Dalton Transactions 51 4338-4353 (2022)
+
+Insights into the Active Catalyst Formation from Dinuclear Palladium Acetate in Pd-Catalyzed Coupling Reactions: A DFT Study
+by
+Roy S., Anoop A. Journal of Physical Chemistry A 126 8562-8576 (2022)
+
+Switching photorelease to singlet oxygen generation by oxygen functionalization of phenothiazine photocages
+by
+Ojha M., Banerjee M. , Ray S. , Singh A.  K., Ayyappan A. , Pradeep N.  D. Chemical Communications 58 2754-2757 (2022)
+
+Why an integrated approach between search algorithms and chemical intuition is necessary?
+by
+Thimmakondu V.S., Sinjari A., Inostroza D., Vairaprakash P., Thirumoorthy K., Roy S., Anoop A., Tiznado W. Physical Chemistry Chemical Physics 24 11680-11686 (2022)
+
+Why Are MgC3H Isomers Missing in the Interstellar Medium?
+by
+Panda S., Sivadasan D., Job N., Sinjari A., Thirumoorthy K., Anoop A., Thimmakondu V.S. Journal of Physical Chemistry A 126 4465-4475 (2022)
+
+Planar pentacoordinate carbon in [XC7H2]2+ (X = Be and Mg) and its derivatives
+by
+Sarkar P., Thirumoorthy K., Anoop A., Thimmakondu V.S. Physical Chemistry Chemical Physics 24 27606-27611 (2022)
+
+Effect of ancillary ligand on DNA and protein interaction of the two Zn (II) and Co (III) complexes: experimental and theoretical study
+by
+Das M., Brandao P., Mati S.S., Roy S., Anoop A., James A., De S., Das U.K., Laha S., Mondal J., Samanta B.C., Maity T. Journal of Biomolecular Structure and Dynamics  - (2021)
+
+Role of atomicity in the oxygen reduction reaction activity of platinum sub nanometer clusters: A global optimization study
+by
+Nair A.S., Anoop A., Ahuja R., Pathak B. Journal of Computational Chemistry 42 1944-1958 (2021)
+
+Bal4mg /0/+: Global minima with a planar tetracoordinate or hypercoordinate boron atom
+by
+Khatun M., Roy S., Giri S., Sasanka Sankhar Reddy C.H., Anoop A., Thimmakondu V.S. Atoms 9 - (2021)
+
+Detonation properties and impact sensitivities of trinitromethane derivatives of three-membered heterocyclic ring compounds
+by
+Ameen R., M F.P., Anoop A., R B.A. Journal of Molecular Graphics and Modelling 105 - (2021)
+
+Cal4mg0/ : Global minima with a planar tetracoordinate carbon atom
+by
+Job N., Khatun M., Thirumoorthy K., Sasanka Sankhar Reddy C.H., Chandrasekaran V., Anoop A., Thimmakondu V.S. Atoms 9 - (2021)
+
+Organomagnesium Crown Ethers and Their Binding Affinities with Li+, Na+, K+, Be2+, Mg2+, and Ca2+ Ions   A Theoretical Study
+by
+Roy S., Thirumoorthy K., Padidela U.K., Vairaprakash P., Anoop A., Thimmakondu V.S. ChemistrySelect 6 8782-8790 (2021)
+
+Iridium(III)-Catalyzed Intermolecular Mild N-Arylation of Aliphatic Amides Using Quinoid Carbene: A Migratory Insertion-Based Approach
+by
+Bera S., Roy S., Pal S.C., Anoop A., Samanta R. ACS Catalysis 11 10847-10854 (2021)
+
+Significance of Conformational Analysis in the Computational Studies of the reactions in a Flexible Substrate: Tandem C-C Coupling and C-H Activation Reaction of a Diene
+by
+Ayyappan A., Rao D.  Y. Journal of Physical Chemistry C 124 582-593 (2020)
+
+Mononuclear Ruthenium-Based Water Oxidation Catalyst Supported by Anionic, Redox-Non-Innocent Ligand: Heterometallic O-O Bond Formation via Radical Coupling Pathway
+by
+Kundu A., Dey S.  K., Dey S. , Ayyappan* A. , Mandal* S. Inorg. Chem. 59 1461-1470 (2020)
+
+Regioselective Synthesis of Benzo-Fused Tetrahydroisoquinoline-Based Biaryls through a Tandem One-Pot Halogenation of p-Benzynes from Enediynes and Suzuki-Miyaura Coupling
+by
+Basak A., Das E. Journal of Organic Chemistry 85 2697-2703 (2020)
+
+A Natural Alkaloid,  -Carboline, as a One- and Two-Photon Responsive Fluorescent Photoremovable Protecting Group: Sequential Release of the Same or Different Carboxylic Acids
+by
+Sikder A., Banerjee M. , Singha T. , Mondal S. , Datta P.  K., Ayyappan A. , Pradeep Singh N.  D. Organic Letters 22 6998-7002 (2020)
+
+Palladium-catalyzed expedient Heck annulations in 1-bromo-1,5-dien-3-ols: Exceptional formation of fused bicycles
+by
+Ray J. K., Sinha R. , Ray D. , Ray P. , Rao D.  Y., Ayyappan A. Tetrahedron Letter 60 931-935 (2019)
+
+How to achieve high regioselectivity in barrier-less nucleophilic addition to p-benzynes generated via Bergman Cyclization of unsymmetrical cyclic azaenediyne?
+by
+Das E., Basak S. , Ayyappan A. , Chand S. , Basak A. The Journal of Organic Chemistry 84 2911-2921 (2019)
+
+How To Achieve High Regioselectivity in Barrier-less Nucleophilic Addition to p- Benzynes Generated via Bergman Cyclization of Unsymmetrical Cyclic Azaenediyne?
+by
+Basak A., Ayyappan A. , Das E. , Basak S. , Chand S. Journal of Organic Chemistry 84 2911-2921 (2019)
+
+Cover Feature: Synthesis and Physicochemical Properties of Ruthenium(II) Complexes Having Pentadentate Scaffolds: Water Oxidation Activity and Deactivation Pathway
+by
+Kundu A., Khan S. , Dey S. , Dutta C. , Ayyappan A. , Mandal* S. Eur. J. Inorg. Chem. 2/2019 136-136 (2019)
+
+Density Functional Theory Study on the Formation of the Active Catalysts in Palladium Catalysed Reactions
+by
+Rao D. Y., Ayyappan A. Journal of Indian Chemical Society 96 909-919 (2019)
+
+A Global Optimizer for Nanoclusters
+by
+Khatun M., Majumdar R.  S., Ayyappan A. Frontiers in Chemistry 7 644-644 (2019)
+
+Synthesis and Physicochemical Properties of Ruthenium(II) Complexes Having Pentadentate Scaffolds: Water Oxidation Activity and Deactivation Pathwa
+by
+Kundu A., Khan S. , Dey S. , Dutta C. , Ayyappan A. , Mandal S. European Journal of Inorganic Chemistry 2019 164-177 (2019)
+
+Prebiotic Chemistry of HCN Tetramerization by Automated Reaction Search
+by
+Ayyappan A., Nandi S. , Bhattacharyya D. Chemistry - A European Journal 24 4885-4894 (2018)
+
+Experiment and Computational Study on the Regioselectivity of Nucleophilic Addition to Unsymmetrical p-Benzynes Derived from Bergman Cyclization of Enediynes
+by
+Das E., Basak S., Anoop A., Basak A. Journal of Organic Chemistry 83 7730-7740 (2018)
+
+Bis-Acetyl Carbazole: Photoremovable Protecting Group for Sequential Release of Two Different Functional Groups and its Application for Therapeutic Release
+by
+Pradeep N. D., Ayyappan A. , Venkatesh Y. , Nandi S. , Shee  . ,  Saha B. Eur. J. Org. Chem  6121-6130 (2017)
+
+ESIPT-Induced Fluorescent o-Hydroxycinnamate: Self-Monitoring Phototrigger for Prompt Image-Guided Uncaging of Alcohols
+by
+Pradeep N. D., Ayyappan A. , Paul  . , Mengji  . , Chandy  . , Nandi  . , Bera  . , Jana  . Org. Biomol. Chem 15 8544-8552 (2017)
+
+The pyrrole ring eta-2-hapticity bridged binuclear tricarbonyl Mo(0) and W(0) complexes: catalysis of regioselective hydroamination reactions and DFT calculations
+by
+Jha V. K., Mani G. , Rao D.  Y., Anoop A. Dalton Transactions 46 1840-1847 (2017)
+
+Complexation Behavior of the Tri-n-butyl Phosphate Ligand with Pu(IV) and Zr(IV): A Computational Study
+by
+Gopakumar G., Sreenivasulu B. , Suresh A. , Rao C.  B., Sivaraman N. , Joseph M. , Anoop A. ,    . ,    . Journal of Physical Chemistry A 120 4201-4210 (2016)
+
+A p-HydroxyphenacylBenzothiazoleChlorambucil Conjugate as a Real-Time-Monitoring Drug-Delivery System Assisted by Excited-State Intramolecular Proton Transfer
+by
+Barman S., Mukhopadhyay S.   .,  Biswas S. , Nandi S. , Gangopadhyay M. ,  Dey S. , Anoop A. , Pradeep Singh N.  D. Angewandte Chemie International Edition 55 4194-4198 (2016)
+
+Shifting the Reactivity of Bis-propargyl Ethers from Garratt Braverman Cyclization Mode to 1,5-H Shift Pathway To Yield 3,4-Disubstituted Furans: A Combined Experimental and Computational Study
+by
+Das J., Das E. , Jana S. , Addy P.  S., Anoop A. , Basak A. Journal of Organic Chemistry 81 450-457 (2016)
+
+Viability of Aromatic All-Pnictogen Anions
+by
+Mandal S., Nandi S. , Ayyappan A. , Chattaraj P.  K. Phys. Chem. Chem. Phys. 18 11738-11745 (2016)
+
+Does the Mechanism of the Garratt-Braverman Cyclization Differ with Substrates? A Computational Study on Bispropargyl Sulfones, Sulfides, Ethers, Amines and Methanes
+by
+Jana S., Anoop A. Journal of Organic Chemistry 81 7411-7418 (2016)
+
+Effect of π-π Interaction in Bergman cyclisation
+by
+Jana S., Ayyappan A. Physical Chemistry Chemical Physics  - (2015)
+
+Three- dimensional networks containing rectangular Sr4 and Ba4 units: Synthesis, structure, bonding, and potential application for Ne gas separation
+by
+Mandal S., Pan S. , Deb D. , Giri S. , Duley S. , Radenkovic S. , Cooper D.  L., Bultinck P. , Ayyappan A. , Bhattacharjee M. , Chattaraj P.  K. Int. J. Quantum Chem. 115 1501-1510 (2015)
+
+Structure-selectivity relationship in ruthenium-catalyzed regio- and stereoselective addition of alkynes to pyrazoles: An experimental and theoretical investigation
+by
+Das, U.K., Mandal, S., Anoop, A., Bhattacharjee, M. Journal of Organic Chemistry 79 - (2014)
+
+Photochemical Steps in Prebiotic Synthesis of Purine Precursors from HCN
+by
+Eliot Boulanger, Anakuthil Anoop, Dana Nachtigallova, Walter Thiel, Mario Barbatti Angewandte Chemie International Edition 52 - (2013)
+
+Synthesis of Angularly Fused Aromatic Compounds from Alkenyl Enediynes by a Tandem Radical Cyclization Process
+by
+Snigdha Roy, Anakuthil Anoop, Kumar Biradha, and Amit Basak Angewandte Chemie International Edition 50 - (2011)
+
+A Local Pair Natural Orbital Coupled Cluster Study of Rh Catalyzed Asymmetric Olefin Hydrogenation
+by
+Anakuthil Anoop, Walter Thiel, Frank Neese Journal of Chemical Theory and Computation 6 - (2010)
+
+Coordination Chemistry at Carbon
+by
+Manuel Alcarazo, Christian W. Lehmann, Anakuthil Anoop, Walter Thiel and Alois Fürstner Nature Chemistry 1 - (2009)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+COMPUTATIONAL STUDY OF GOLD CATALYSED CYDOISOMERISATION OF UNSATURATED HYDROCARBONS
+EFFECT OF Ï? Ï? INTERACTIONS IN CHEMICAL REACTIONS: COMPUTATIONAL STUDY OF BRAVERMAN CYCLISATION
+Structure Elucidation of Simple Hydrocarbons through Global Optimization using Density Functional Theory and Post HF Methods
+Computational Study of the Early Stages in the Palladium Catalyzed Coupling Reactions
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+New polymers and polymer composites: design, synthesis and advanced applications (SGDRI)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Davuluri Yogeswara Rao (2019)
+
+Area of Research:
+Computational Chemistry
+
+Thesis Title:
+Computational Study of Intramolecular Heck Reactions: Active Catalyst Formation, Regioselectivity, and Conformational Flexibility
+
+
+
+
+
+Eshani Das (2020)
+
+Area of Research:
+synthetic and computational chemistry
+
+Thesis Title:
+Exploring the Mechanistic and Synthetic Aspects of Bergman and Garratt-Braverman Intermediates, the p-Benzyne and Dehydro-3,4-Disubstituted Furan Diradical
+
+
+
+
+
+Maya Khatun (2023)
+
+Area of Research:
+Computational Chemistry
+
+Thesis Title:
+Implementation of Automated Search for Building Atomic Nanoclusters, and its Applications on Boron Group and Thiolate Protected Gold Nanoclusters
+
+
+
+
+
+Moumita Banerjee (2024)
+
+Area of Research:
+Physical Inorganic Chemistry involving Functional Inorganic Materials
+
+Thesis Title:
+Computational Insights into Photochemical Applications: Optoelectronics, Photoswitching, and Therapeutics
+
+
+
+
+
+Saibal Jana (2015)
+
+Area of Research:
+Computational Chemistry
+
+Thesis Title:
+Computational Studies on Mechanism of Cyclisation Reactions: Effect of pi-pi Interactions on Reactivity and Selectivity
+
+
+
+
+
+Saikat Roy (2023)
+
+Area of Research:
+Computational Chemistry
+
+Thesis Title:
+Incorporating Conformational Complexities in the Study of Reaction Mechanisms
+
+
+
+
+
+Subhajit Mandal (2016)
+
+Area of Research:
+Computational Chemistry
+
+Thesis Title:
+Computational Studies on Structure, Stability, Bonding, and Reactivity of Some Selected Aromatic Molecules
+
+
+
+
+
+Sunanda Panda (2024)
+
+Area of Research:
+Computational Chemistry
+
+Thesis Title:
+Computational Investigations of Prebiotic Precursors in Extraterrestrial Environments
+
+
+
+
+
+Surajit Nandi (2017)
+
+Area of Research:
+Computational Chemistry
+
+Thesis Title:
+Computational Studies of Chemical Reactions: Manual Modelling and Development of Automated Methods
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+3
+2
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

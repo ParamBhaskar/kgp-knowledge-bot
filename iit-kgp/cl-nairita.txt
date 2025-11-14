@@ -1,0 +1,653 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Kumar Rai
+
+
+
+
+
+Achanta Naga Venkata Satyanarayana
+
+
+
+
+
+Arun Chakraborty
+
+
+
+
+
+C Shaji
+
+
+
+
+
+Jayanarayanan Kuttippurath
+
+
+
+
+
+Mihir Kumar Dash
+
+
+
+
+
+Mukunda Dev Behera
+
+
+
+
+
+Nairita Pal
+
+
+
+
+
+Parthasarathi Chakraborty
+
+
+
+
+
+Pranab Deb
+
+
+
+
+
+Rashmi Rekha Nayak
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nairita Pal
+
+
+
+Assistant Professor Grade-I
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+
+
+
+nairita.pal@coral.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Students interested in pursuing High Performance Computing (HPC) and multiphase flows, please feel free to drop an email at nairita.pal@coral.iitkgp.ac.in |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Single and Multiphase Fluid Dynamics
+
+Global Ocean Models
+
+Earth System Models
+
+Turbulence modeling of RANS
+
+Pollutant Spill Modeling in Oceans
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I am interested in studying multiphase flows in turbulence. To this end, I have investigated mixing, phase-separation and interfacial phenomena in turbulence using High Performance Computing (HPC) and Direct Numerical Simulations, and turbulence closure models. Currently, I am interested in applying the turbulence theories and models to study real systems, e.g., global oceans. In this regard, I am studying the impact of tidal mixing on the transport properties such as the net heat flux using Earth System Models. The tidal force is a major driver of ocean currents, and ocean currents drive global climate change. I am interested in studying the effect of ocean hydrodynamics on ocean thermodynamics, and the ocean radiation properties (such as solar reflectivity).
+
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Fluid Mixing in Ideal Systems and Earth System Models
+Sponsored Research and Industrial Consultancy (SRIC)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Triparna Sanyal
+
+Area of Research:
+Physical oceanography, turbulence simulations and closure models
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Students interested in pursuing High Performance Computing (HPC) and multiphase flows, please feel free to drop an email at nairita.pal@coral.iitkgp.ac.in |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Barotropic tides in MPAS-Ocean (E3SM V2): impact of ice shelf cavities
+by
+Pal N. Geoscientific Model Development 16 - (2023)
+
+Scalable self attraction and loading calculations for unstructured ocean tide models
+by
+Brus S. R., Barton K.   ., Pal N. , Roberts A.  F., Engwirda D. , Petersen M.  R., Arbic B.  K., Wirasaet D. , Westerink J.  J., Schindelegger M. Ocean Modelling 182 - (2023)
+
+Global barotropic tide modeling using inline self attraction and loading in MPAS Ocean
+by
+Barton K. N., Pal N. , Brus S.  R., Petersen M.  R., Arbic B.  K., Engwirda D. , Roberts A.  F., Westerink J.  J., Wirasaet D. , Schindelegger M. Journal of Advances in Modeling Earth Systems 14 - (2022)
+
+Ephemeral antibubbles: Spatiotemporal evolution from direct numerical simulations
+by
+Pal N., Ramadugu R. , Perlekar P. , Pandit R. Physical Review Research 4 - (2022)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+8
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

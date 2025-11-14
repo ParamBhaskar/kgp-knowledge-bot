@@ -1,0 +1,1629 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Raja Datta
+
+Ph.D., IIT Kharagpur
+
+Professor
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-2283514
+
+
+rajadatta@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+“Digital India Excellence Award 2017”
+
+The “Train 10,000 Teachers” (T10KT) project implemented jointly by IIT Bombay and IIT Kharagpur has been awarded the “Digital India Excellence Award 2017” in the category "Education” by the Pan-IIM World Management Conference. Padmashree Prof. D. B. Phatak, Department of Computer Science and Engineering, is the Professor In-Charge from IIT Bombay and Prof. Raja Datta, Department of Electronics and Electrical Communication Engineering is the PI from IIT Kharagpur of this MHRD-funded project. This project will positively impact the education sector in the country.
+The award will be presented by the Hon'ble Minister for Human Resource Development at a function scheduled to be held on 16 December at IIM Lucknow. |
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Head, Computer and Informatics Centre
+
+Chairman, Computer Purchase and Network Maintenance Committee
+
+
+
+Research Areas
+
+
+
+Telecommunication Systems and Networks
+
+Optical Communication and Networks
+
+Sensor Networks
+
+Network Security
+
+Algorithms
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Network Function Virtualization (NFV) will now replace the proprietary hardware for carrying out the network functionalities. Further NFV framework can increase the flexibility and reduce network CAPEX and OPEX. NFV has to be optimized when this framework is pushed to the domain of Edge Computing. One of my team is working on 5G Edge computing. Quality of Service and Security in IoT is a major research topic I am interested in. One research groups is working in enhancing QoS with regard to the Internet traffic in IoT. Another group is working on sensor networks and the deployment of sensor nodes for critical area surveillance. Privacy preservation in sensor networks with emphasis to habitat monitoring is also researhed uopn. A research group is engaged in developing protocols for Interplanetary delay tolerant networks. The work is sponsored by ISRO. We are developing efficient protocols for Inter Planetary communication. A team is working on developing vehicular networks for 5G. Issues like RSU deployment, routing in V2V and V2X are being carried out. Projects on developing of Transport Layer protocol for wireless ad hoc networks, specifically for use in mobile ad hoc networks and SDR and designing campus networks are carried out by my netowrking team. Development of wireless MAC protocol is another important research topic my students are involved with. We have developed several protocols that enhances the performance of WLAN for multimedia communication. One of my research scholars is working on survivability of WDM networks in multi-domain optical networks. Recently I am also working on advance reservation for dynamic traffic scenario in WDM networks. Another work that we completed is the development of an automatic bridge health monitoring system for Indian Railways. We used wireless sensor networks for monitoring the vibrations of a railway bridge when a loaded train passes over it.
+
+
+All Publications
+
+
+A Resource Sharing Scheme for Intercell D2D Communication in Cellular Networks: A Repeated Game Theoretic Approach
+by
+Barik P. K., Shukla A.  K., Datta R. , Singhal C.  IEEE Transactions on Vehicular Technology 69 7806-7820 (2020)
+
+A Reverse Path-Flow Mechanism for Latency Aware Controller Placement in vSDN Enabled 5G Network
+by
+Basu D., Jain A., Ghosh U., Datta R.  IEEE Transactions on Industrial Informatics 17 6885-6893 (2021)
+
+A Secure Addressing Scheme for Large Scale Managed MANETs
+by
+Ghosh U., Datta R.  IEEE Transactions on Network and Service Management 12 483-495 (2015)
+
+An Algorithm for Optimal assignment of a wavelength in a Tree Topology and its Application in WDM networks
+by
+Datta R., Mitra B. , Ghose S. , Sengupta I.  IEEE Journal on Selected Areas in Communication (JSAC) 22 1589-1600 (2004)
+
+A Novel Approach for Efficient Usage of Intrusion Detection System in Mobile Ad Hoc Networks
+by
+Marchang N., Datta R. , Das S.  K.  IEEE Transactions on Vehicular Technology 66 1684-1695 (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Training, Development and Moodle Support for Technical Teachers through ICT
+Multiple Internal  and  Outside Sources
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+K Nalini
+
+Area of Research:
+Network Security
+
+
+
+
+
+Kaushik Das
+
+Area of Research:
+Communication networks
+
+
+
+
+
+M Jyothi Kiran
+
+Area of Research:
+Optical Networks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+“Digital India Excellence Award 2017”
+
+The “Train 10,000 Teachers” (T10KT) project implemented jointly by IIT Bombay and IIT Kharagpur has been awarded the “Digital India Excellence Award 2017” in the category "Education” by the Pan-IIM World Management Conference. Padmashree Prof. D. B. Phatak, Department of Computer Science and Engineering, is the Professor In-Charge from IIT Bombay and Prof. Raja Datta, Department of Electronics and Electrical Communication Engineering is the PI from IIT Kharagpur of this MHRD-funded project. This project will positively impact the education sector in the country.
+The award will be presented by the Hon'ble Minister for Human Resource Development at a function scheduled to be held on 16 December at IIM Lucknow. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+METHOD AND SYSTEM FOR CLOSED LOOP OPTIMIZATION OF BEYOND 5G OPEN RADIO ACCESS NETWORKS INVOLVING SIGMOID ENVELOPE PERFORMANCE MODELING
+by
+Pati P. S., Krishnaswamy D. , Sonu M. , Datta R.   - (2025)
+
+Journal
+
+A Terahertz Split Ring Resonator Nanosensor for Cardiac Biomarker Detection
+by
+Sharan B., Elayan H. , Ghosh A. , Datta R. , Jornet J.   ., Raja M. IEEE Sensors  - (2025)
+
+Gold-based nanoantenna design using golden ratio optimization for in-vivo communication at terahertz frequency
+by
+Sharan B., Raja M. , Gupta S.  H., Rajawat A. , Ghosh A. , Datta R. Nano Communication Networks 44 100575-100575 (2025)
+
+Quality of transmission assured joint RMLSA for elastic optical networks
+by
+Kiran M., Chebolu V. , Das G. , Datta R. Optical Fiber Technology 94 104326-104326 (2025)
+
+DOCA: A UAV-assisted Multi-hop D2D Resource Allocation Scheme for 5G and Beyond using Machine Learning
+by
+Barik P. K., Chaurasiya A.  D., Datta R. Telecommunication Systems 87 465-482 (2024)
+
+A Total Randomized SLP-Preserving Technique with Improved Privacy and Lifetime in WSNs for IoT and the Impact of Radio Range on SLP
+by
+Mukamanzi F., Raja M. , Datta R. , Koduru T. , Hanyurwimfura D. , Didacienne M. Sensors 23 - (2023)
+
+Fuzzy intelligence based V2V routing protocol in Internet of Vehicles: a cross-layer approach
+by
+Laha M., Datta R. Springer Computing 2023 1-25 (2023)
+
+DRIVE: Dynamic Resource Introspection and VNF Embedding for 5G using Machine Learning
+by
+Basu D., Kal S. , Ghosh U. , Datta R. IEEE Internet of Things 10 18971-18979 (2023)
+
+PARS: A Priority Aware Resource Sharing Scheme for Services With Differential QoS Requirements in a B5G Edge Network
+by
+Pati P. S., Somu M. , Datta R. , Krishnaswamy D. , Singhal C. IEEE Networking Letters 5 105-109 (2023)
+
+D2D-assisted user-centric adaptive video transmission in next generation cellular networks
+by
+Barik P. K., Singhal C. , Datta R. Elsevier Physical Communication 56 1-17 (2023)
+
+A Steiner Tree based efficient network infrastructure design in 5G urban vehicular networks
+by
+Laha M., Datta R. Elsevier Computer Communication 201 59-71 (2023)
+
+Travel Matrix Enabled Delta-Based Roadside Units Deployment for Vehicular Ad Hoc Networks: A Case of Kigali City
+by
+Twahirwa E., Laha M., Rwigema J., Datta R. Journal of Advanced Transportation 2022 - (2022)
+
+MFR- A Max-Flow based Routing for Future Interplanetary Networks
+by
+Dhara S., Ghose S. , Datta R. IEEE Transactions on Aerospace and Electronic Systems 58 5334-5350 (2022)
+
+Design and deployment of vehicular internet of things for smart city applications
+by
+Twahirwa E., Rwigema J., Datta R. Sustainability (Switzerland) 14 - (2022)
+
+Position-independent and Section-based Source Location Privacy Protection in WSN
+by
+Mukamanzi F., Raja M. , Koduru T. , Datta R. IEEE Transactions on Industrial Informatics 19 6636-6646 (2022)
+
+SoftDrone: Softwarized 5G assisted drone networks for dynamic resource sharing using machine learning techniques
+by
+Basu D., Kal S. , Ghosh U. , Datta R. Elsevier Computers and Electrical Engineering 101 107692-107692 (2022)
+
+Protecting Source Location Privacy in IoT Enabled Wireless Sensor Networks: the Case of Multiple Assets
+by
+Raja M., Koduru T. , Datta R. IEEE Internet of Things Journal 9 10807-10820 (2022)
+
+An Efficient Data Transmission Scheme through 5G D2D-enabled Relays in Wireless Sensor Networks
+by
+Barik P., Singhal C. , Datta R. Elsevier Computer Communications 168 102-113 (2021)
+
+Design considerations for transceiver limited elastic optical networks
+by
+Adhikari D., Datta R. , Datta D. Springer Photonic Network Communications 42 81-92 (2021)
+
+A Reverse Path-Flow Mechanism for Latency Aware Controller Placement in vSDN Enabled 5G Network
+by
+Basu D., Jain A., Ghosh U., Datta R. IEEE Transactions on Industrial Informatics 17 6885-6893 (2021)
+
+Optimal exploitation of on-street parked vehicles as roadside gateways for social iov a case of kigali city
+by
+Evariste T., Kasakula W., Rwigema J., Datta R. Journal of Open Innovation: Technology, Market, and Complexity 6 1-29 (2020)
+
+A Resource Sharing Scheme for Intercell D2D Communication in Cellular Networks: A Repeated Game Theoretic Approach
+by
+Barik P. K., Shukla A.  K., Datta R. , Singhal C. IEEE Transactions on Vehicular Technology 69 7806-7820 (2020)
+
+Impact of BER in Fragmentation-Aware Routing and Spectrum Assignment in Elastic Optical Networks
+by
+Adhikari D., Datta D. , Datta R. Elsevier Computer Networks 172 107167- (2020)
+
+DAMS: D2D-assisted Multimedia Streaming Service with Minimized BS Transmit Power in Cellular Networks
+by
+Barik P. K., Singhal C. , Datta R. Elsevier Computer Communication 144 149-161 (2019)
+
+CGR-BF: An Efficient Contact Utilization Scheme for Predictable Deep Space Delay Tolerant Network
+by
+Dhara S., Burleigh S. , Datta R. , Ghose S. Elsevier Acta Astronautica 151 401-411 (2018)
+
+A Novel Source Location Privacy Preservation Technique to Achieve Enhanced Privacy and Network Lifetime in WSNs
+by
+Manjula R., Datta R. Elsevier Pervasive and Mobile Computing 44 58-73 (2018)
+
+An Efficient Aggregation Technique for Data Privacy in Wireless Sensor Networks
+by
+Manjula R., Datta R. IET Networks 7 287-293 (2018)
+
+An Enhanced Source Location Privacy Protection Technique for Wireless Sensor Networks using Randomized Routes
+by
+Manjula R., Datta R. IETE Journal of Research 64 763-776 (2018)
+
+An Adaptive Protocol for Stable and Energy-Aware Routing in MANETs
+by
+Sarkar S., Datta R. IETE Technical Review 34 353-365 (2017)
+
+An Enhanced Source Location Privacy Protection Technique for Wireless Sensor Networks using Randomized Routes
+by
+Raja M., Datta R. IETE Journal of Research 64 764-776 (2017)
+
+A New Mobility-aware Route Selection Technique for Mobile Ad Hoc Networks
+by
+Sarkar S., Datta R. IET Wireless Sensor Systems 7 55-64 (2017)
+
+A Novel Approach for Efficient Usage of Intrusion Detection System in Mobile Ad Hoc Networks
+by
+Marchang N., Datta R. , Das S.  K. IEEE Transactions on Vehicular Technology 66 1684-1695 (2017)
+
+A Game Theoretic Framework for Stochastic Multipath Routing in Self-Organized MANETs
+by
+Sarkar S., Datta R. Elsevier Pervasive and Mobile Computing 39 117-134 (2017)
+
+A Secure and Energy-Efficient Stochastic Multipath Routing for Self-Organized Mobile Ad Hoc Networks
+by
+Sarkar S., Datta R. Elsevier Ad Hoc Networks 37 209-227 (2016)
+
+A Two-tier Strategy for Priority based Critical Event Surveillance with Wireless Multimedia Sensors
+by
+Bhatt R., Datta R. Springer Wireless Networks 22 267-284 (2016)
+
+A Cost Effective Event Detection System for Energy Efficient Railway Bridge Monitoring with Wireless Sensor Network
+by
+Ghosh S. K., Maroju S. , Datta R. , Biswas P.  K. EAI Endorsed Transactions on Future Internet 3 1-12 (2016)
+
+Performance Enhanced Transmission Control Protocol for Inter-Planetary Networks
+by
+Dhara S., Datta R. , Bandyopadhyay K. International Journal of Space Science and Engineering 3 219-245 (2015)
+
+A Secure Addressing Scheme for Large Scale Managed MANETs
+by
+Ghosh U., Datta R. IEEE Transactions on Network and Service Management 12 483-495 (2015)
+
+Cost Modelling and Studies with different Deployment Strategies for Wireless Multimedia Sensor Network over Flat and Elevated Terrains
+by
+Bhatt R., Datta R. Springer's International Journal of Wireless Information Networks 21 15-31 (2014)
+
+SDRP: Secure and Dynamic Routing Protocol for Mobile Ad Hoc Networks
+by
+Ghosh U., Datta R. IET Networks 3 235-243 (2014)
+
+IDSDDIP: A Secure Distributed Dynamic IP Configuration Scheme for Mobile Ad Hoc Networks
+by
+Ghosh U., Datta R. Wiley International Journal of Network Management 23 424-446 (2013)
+
+AODV based Technique for Quick and Secure Local Recovery from Link Failures in MANETs
+by
+Sarkar S., Datta R. International Journal of Communication Networks and Distributed Systems 11 92-116 (2013)
+
+Theoretical investigations of Trench-assisted  Large Mode-Area, Low Bend-Loss and  Single-Mode Microstructured Core fibers
+by
+Behera B., Maity A. , Varshney S.  K., Datta R. Elsevier Optics Communication 307 9-16 (2013)
+
+End-to-End Path Protection Considering Four Wave Mixing in Multi-Domain WDM Optical Networks
+by
+Thangaraj J., Meena S. , Datta R. Springer Journal of Optics 42 268-280 (2013)
+
+P-TCP: A Prediction Based Secure Itansmission Control Protocol for Wireless Ad Hoc Networks
+by
+Ghosh U., Datta R. IETE Journal of Research 59 364-375 (2013)
+
+Lightweight Trust-Based Routing Protocol for Mobile Ad Hoc Networks
+by
+Ningrinla Marchang and Raja Datta IET Information Security Vol. 6 (2) 77-83 (2012)
+
+Busy Tone Contention Protocol: A new High-Throughput and Energy Efficient Wireless Local Area Network Medium Access Control Protocol using Busy Tone
+by
+Jibukumar M. G., Datta R. , Biswas P.  K. International Journal of Communication Systems 25 991-1014 (2012)
+
+A Secure Dynamic IP Configuration Scheme for Mobile Ad Hoc Networks
+by
+Uttam Ghosh and Raja Datta Elsevier Ad Hoc Networks Vol. 9 1327-1342 (2011)
+
+Packet Loss-Ratio based Scheduler: An Adaptive Scheduler Scheme to increase the number of Multimedia Applications in WLAN
+by
+Jibukumar M. G., Datta R. , Biswas P.  K. International Journal of Ultra Wide Band Communication Systems 2 34-43 (2011)
+
+Improved Shared Resource Allocation Strategy with SLA for Survivability in WDM Optical Networks
+by
+Thangaraj J., Mankar P.  D., Datta R. Springer Journal of Optics 39 57-75 (2010)
+
+CoopMACA: A Cooperative MAC Protocol using Packet Aggregation
+by
+Jibukumar M. G. and Raja Datta and Prabir Kumar Biswas Springer Wireless Networks Vol. 16 (7) 1865-1883 (2010)
+
+ADIP: An Improved Authenticated Dynamic IP Configuration Scheme for Mobile Ad Hoc Networks
+by
+Ghosh U., Datta R. International Journal of Ultra Wideband Communications and Systems 1 102-117 (2009)
+
+Colaborative Techniques for Intrusion Detection in Mobile Ad Hoc Networks
+by
+Ningrinla Marchang and Raja Datta Elsevier Ad Hoc Networks Vol. 6 508-523 (2008)
+
+Two New Algorithms for Static Virtual Topology design in Optical WDM Networks
+by
+Datta R., Ghose S. , Sengupta I. International Journal on Wireless and Optical Communications 4 1-14 (2007)
+
+Static and Dynamic Connection Establishment in WDM Optical Networks: A Review
+by
+Datta R., Sengupta I. IETE Journal of Research 51 209-222 (2005)
+
+Multihop Virtual Topology Design in WDM Optical Networks for Self-Similar Traffic
+by
+Ghose S., Kumar R. , Banerjee N. , Datta R. Springer Photonic Network Communications 10 199-214 (2005)
+
+New Schemes for Connection Establishment in GMPLS Environment for WDM Networks
+by
+Datta R., Turuk A.  K., Ghose S. , Kumar R. , Sengupta I. International Journal on Wireless and Optical Communications 2 83-98 (2004)
+
+STAR-CUBE: A Special Purpose Interconnection Network for Signal Processing
+by
+Datta R., Biswas P.  K. IETE Journal of Research 50 9-24 (2004)
+
+An Algorithm for Optimal assignment of a wavelength in a Tree Topology and its Application in WDM networks
+by
+Datta R., Mitra B. , Ghose S. , Sengupta I. IEEE Journal on Selected Areas in Communication (JSAC) 22 1589-1600 (2004)
+
+Conferences
+
+Personalized Federated Learning for Smart Healthcare using SDN-driven Edge Computing
+by
+Basu D., Chaudhary R. , Ghosh U. , Datta R. SoutheastCon 2025  236-241 (2025)
+
+Resource Allocation and Service Provisioning for Softwarized Network Slicing using Game Theory: A Techno-economic Approach
+by
+Basu D., Sanyal S. , Das G. , Ghosh U. , Datta R. IEEE INDICON 2024  - (2024)
+
+ABACUS: A Joint Optimal Dynamic RMLSA in Elastic Optical Networks
+by
+Kiran J., V C. , Das G. , Datta R. 2024 34th International Telecommunication Networks and Applications Conference (ITNAC)  1-6 (2024)
+
+Dynamic Joint Deployment of SDN Controllers and Hypervisors for Softwarized 5G and Beyond The Indian Perspective
+by
+Basu D., Ghosh U. , Datta R. 24th International Conference on Distributed Computing and Networking  292-293 (2023)
+
+Increasing Source Privacy and Network Lifetime without Affecting Latency: a Strategic Random Walk for WSNs
+by
+Mukamanzi F., Raja M. , Datta R. , Koduru T. , Hanyurwimfura D. 2023 8th International Conference on Computer and Communication Systems (ICCCS)  677-682 (2023)
+
+SoftFlow: Distributed Control Plane Load Balancing in Softwarized 5G WANs using Flow Migration
+by
+Basu D., Gupta V.  K., Ghosh U. , Datta R. 2022 IEEE 13th Annual Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON)  - (2022)
+
+SoftHealth: Softwarized 5G-Driven Network Slicing for Real-time e-Healthcare Applications using ML
+by
+Basu D., Krishnakumar V., Ghosh U., Datta R. 2022 14th International Conference on COMmunication Systems and NETworkS, COMSNETS 2022  222-226 (2022)
+
+SVM-D: Efficient SHVC Video Multicast through D2D Offloading over 5G Cellular Networks
+by
+Barik P. K., Datta R. National Conference on Communications (NCC) 2022  - (2022)
+
+6G for Industry 5.0 and Smart CPS: A Journey from Challenging Hindrance to Opportunistic Future
+by
+Basu D., Ghosh U. , Datta R. 2022 IEEE Silchar Subsection Conference (SILCON)  - (2022)
+
+A brain to uav communication model using stacked ensemble csp algorithm based on motor imagery eeg signal
+by
+Parui S., Basu D. , Ghosh U. , Datta R. IEEE International Conference on Communications  - (2022)
+
+Context Sensing from Deployed IoT Sensors for Improved Public Transport Systems
+by
+Twahirwa E., Rwigema J., Datta R. Smart Innovation, Systems and Technologies 289 15-25 (2022)
+
+CoRAL: Coordinated Resource Allocation for Intercell D2D Communication in Cellular Networks
+by
+Barik P. K., Datta R. National Conference on Communications (NCC) 2022  - (2022)
+
+Intelligent On/Off Switching of mmRSUs in Urban Vehicular Networks: A Deep Q-Learning Approach
+by
+Laha M., Datta R. National Conference on Communications (NCC) 2022  - (2022)
+
+QoS-aware Dynamic Network Slicing and VNF Embedding in Softwarized 5G Networks
+by
+Basu D., Jain A. , Ghosh U. , Datta R. National Conference on Communications (NCC) 2022  - (2022)
+
+Efficient Last-Mile Link Adaptation in Next-Gen Wireless Heterogeneous Networks
+by
+Pati P.S., Sahoo S.S., Singhal C., Datta R. 2022 14th International Conference on COMmunication Systems and NETworkS, COMSNETS 2022  31-36 (2022)
+
+Multi-cluster Dynamic Load Balancing in vSDN-enabled 5G Heterogeneous Network for Smart Cyber-Physical Systems
+by
+Basu D., Jain A., Rao A.S., Ghosh U., Datta R. 2022 14th International Conference on COMmunication Systems and NETworkS, COMSNETS 2022  871-876 (2022)
+
+Efficient Message Dissemination in V2V Network: A Local Centrality- Based Approach
+by
+Laha M., Datta R. National Conference on Communications (NCC)-2021  - (2021)
+
+QoS-aware controller and hypervisor placement in vSDN-enabled 5G networks for time-critical applications
+by
+Basu D., Jain A., Ghosh U., Datta R. IEEE INFOCOM 2021 - IEEE Conference on Computer Communications Workshops, INFOCOM WKSHPS 2021  - (2021)
+
+QoS-aware dynamic controller implantation over vSDN-enabled UAV networks for real-time service delivery
+by
+Basu D., Jain A., Ghosh U., Datta R. DroneCom 2021 - Proceedings of the 4th ACM MobiCom Workshop on Drone Assisted Wireless Communications for 5G and Beyond  37-42 (2021)
+
+Realization of a Techno-Economic Controller Deployment Architecture for vSDN Enabled 5G Networks
+by
+Basu D., Rao A.  S., Ghosh U. , Datta R. International Conference on Distributed Computing and Networking  49-55 (2021)
+
+Context Sensing from Deployed IoT Sensors for Improved Public Transport Systems
+by
+Twahirwa E., Rwigema J. , Datta R. Intelligent Systems and Sustainable Computing: Proceedings of ICISSC 2021  15-25 (2021)
+
+A Budgeted Maximum Coverage based mmWave Enabled 5G RSUs Placement in Urban Vehicular Networks
+by
+Laha M., Datta R. 2021 International Conference on COMmunication Systems and NETworkS, COMSNETS 2021  387-395 (2021)
+
+Dynamic Cluster Based Control Plane Load Balancing in Large Scale vSDN-enabled 5G WAN
+by
+Basu D., Gupta V.K., Datta R., Ghosh U. 2021 IEEE 3rd PhD Colloquium on Ethically Driven Innovation and Technology for Society, PhD EDITS 2021  - (2021)
+
+Trajectory Prediction of UAVs for Relay-assisted D2D Communication Using Machine Learning
+by
+Barik P.K., Chaurasiya A.D., Datta R., Singhal C. 2021 National Conference on Communications, NCC 2021  - (2021)
+
+Load and Latency aware Cost Optimal Controller Placement in 5G Network using sNFV
+by
+Basu D., Datta R. , Ghosh U. , Rao A.  S. 21st International Workshop on Mobile Computing Systems and Applications (HotMobile 2020)  106-106 (2020)
+
+Edge Nodes Placement in 5G Enabled Urban Vehicular Networks: A Centrality-based Approach
+by
+Laha M., Kamble S. , Datta R. 26th National Conference on Communications (NCC-2020)  - (2020)
+
+A Novel Machine Learning Approach for Link Adaptation in 5G Wireless Networks
+by
+Pati P.S., Sahoo S.S., Krishnaswamy D., Datta R. 2020 2nd PhD Colloquium on Ethically Driven Innovation and Technology for Society, PhD EDITS 2020  - (2020)
+
+Network Selection for seamless connectivity through edge caching in 5G Heterogeneous Networks
+by
+Pati P. S., Barik P.  K., Singhal C. , Datta R. 21st International Conference on Distributed Computing and Networking  1-6 (2020)
+
+Energy-efficient User-centric Dynamic Adaptive Multimedia Streaming in 5G Cellular Networks
+by
+Barik P. K., Singhal C. , Datta R. 26th National Conference on Communications (NCC 2020)  - (2020)
+
+Optimized Controller Placement for Soft Handover in Virtualized 5G Network
+by
+Basu D., Jain A., Datta R., Ghosh U. 2020 IEEE Wireless Communications and Networking Conference Workshops, WCNCW 2020 - Proceedings  - (2020)
+
+FlexArch: Flexible Controller Placement Architecture for Hypervisor Assisted vSDN-enabled 5G Networks
+by
+Basu D., Jain A., Ghosh U., Datta R. 2020 IEEE Globecom Workshops, GC Wkshps 2020 - Proceedings  - (2020)
+
+CGR-SPI: A New Enhanced Contact Graph Routing for Multi-Source Data Communication in Deep Space Network
+by
+Dhara S., Goel C. , Datta R. , Ghose S. Seventh IEEE International Conference on Space Mission Challenges for Information Technology (SMC-IT 2019)  33-40 (2019)
+
+Probabilistic Node Scheduling in Dense Wireless Sensor Networks
+by
+Vishwanath A., Datta R., Marchang N. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2019-October 1169-1173 (2019)
+
+On Estimation of Number of Transceivers for Elastic Optical Networks
+by
+Adhikari D., Datta D. , Datta R. IEEE Wireless Communications and Networking Conference  - (2018)
+
+Throughput enhancement using d2d based relay-assisted communication in cellular networks
+by
+Barik P.K., Singhal C., Datta R. IEEE International Symposium on Personal, Indoor and Mobile Radio Communications, PIMRC 2017-October 1-6 (2018)
+
+Design methodologies for survivable elastic optical networks with guardband-constrained spectral allocation
+by
+Adhikari D., Datta R., Datta D. 2018 3rd International Conference on Microwave and Photonics, ICMAP 2018 2018-January 1-6 (2018)
+
+Design Methodologies for Survivable Elastic Optical Networks with Guardband- Constrained Spectral Allocation
+by
+Adhikari D., Datta D. , Datta R. 3rd International Conference on Microwave and Photonics  - (2018)
+
+Buffer Size Estimation for Nodes in Delay Tolerant Vehicular Networks under Self-Similar Traffic
+by
+Pramanik S., Datta R. Canadian Conference on Electrical and Computer Engineering  - (2018)
+
+Throughput Enhancement Using D2D Based Relay-Assisted Communication in Cellular Networks
+by
+Barik P. K., Singhal C. , Datta R. IEEE Personal, Indoor, and Mobile Radio Communications (PIMRC)  - (2017)
+
+Efficient Privacy Aware Routing Technique for Monitoring Assets with WSNs
+by
+Manjula R., Datta R. 15th ACM International Conference on Mobile Systems, Application and Services  - (2017)
+
+Self-Similarity of Data Traffic in a Delay Tolerant Network
+by
+Pramanik S., Datta R. IEEE Wireless Days  - (2017)
+
+Enhanced Transmission Control Protocol for Space Communication: A COTS Implementation
+by
+Dhara S., Datta R. , Bandyopadhyay K. IEEE National Conference on Communications (NCC)  - (2017)
+
+Event Driven Energy Drainage in Wireless Acoustic Sensor Nodes for Security Application
+by
+Sharma S., Datta R. , Sharad M. International Conference on Communication and Signal Processing  - (2016)
+
+Health Monitoring of Open Web Girder Railway Bridges using Wireless Sensor Networks
+by
+Velagandula S. D., Dhang N. , Datta R. EMI-2016, ASCE Engineering Mechanics Institute Conference 2016, Metz, France from October 25 - 27, 2016  - (2016)
+
+Cost Models for 3-D deployment of Wireless Multimedia Sensor Networks
+by
+Bhatt R., Datta R. IEEE TENCON  - (2016)
+
+Application of the Chinese Remainder Theorem for Source Location Privacy in Wireless Sensor Networks
+by
+Manjula R., Datta R. IEEE Techsym  - (2016)
+
+Vibration Based Damage Detection and Localization in Portal Frame Using Wavelet Analysis
+by
+Velagandula S. D., Ghosh S.  K., Maroju S. , Dutta D. , Dhang N. , Datta R. 5th Structural engineers World Congress (SEWC)  - (2015)
+
+Multivariate Autoregressive Statistical Time Series Methods for Damage Localization in Civil Structures
+by
+Ghosh S. K., Maroju S. , Dutta D. , Biswas P.  K., Datta R. , Dhang N. 5th Structural engineers World Congress (SEWC)  - (2015)
+
+Power Efficient Event Detection Scheme in Wireless Sensor Networks for Railway Bridge Health Monitoring System
+by
+Ghosh S. K., Maroju S. , Datta R. , Biswas P.  K. IEEE International Conference on Advanced Networks and Telecommunication Systems(ANTS)  - (2014)
+
+A Secure and Energy Efficient Stochastic Routing Protocol for Wireless Mobile Ad-Hoc Networks
+by
+Sarkar S., Datta R. IEEE national Conference on Communications  - (2014)
+
+Utilizing Graph Sampling and Connected Dominating Set  for Backbone Construction in Wireless Multimedia Sensor Networks
+by
+Bhatt R., Datta R. IEEE National Conference on Communications  - (2014)
+
+Energy Efficient Routing for Privacy Preservation of Assets Monitored with WSN
+by
+Manjula R., Datta R. IEEE Techsym 2104  - (2014)
+
+A Stochastic Process Based Framework of Redeployment Model for Wireless Sensor Network
+by
+Bhatt R., Datta R. Twenty Seventh IEEE International Conference on Advanced Information Networking and Application Workshop (AINAW)  - (2013)
+
+A Game Theoretic Model for Stochastic Routing in Self-Organized MANETs
+by
+Sarkar S., Datta R. IEEE Wireless Communications and Networking Conference (WCNC)  - (2013)
+
+A Mobility Based Path Selection Scheme for Mobile Ad Hoc Networks
+by
+Sarkar S., Datta R. National Conference on Communications (NCC)  - (2012)
+
+An Energy Efficient Scheduling Scheme for Intrusion Detection System in Mobile Ad-hoc Networks
+by
+Kisku B., Datta R. 2nd IEEE International Conference in Parallel, Distributed and Grid Computing (PDGC)  - (2012)
+
+An ID Based Secure Distributed Dynamic IP Configuration Scheme for Mobile Ad Hoc Networks
+by
+Ghosh U., Datta R. 13th International Conference on Distributed Computing and Networking (ICDCN)  - (2012)
+
+A Novel Signature Scheme to Secure Distributed Dynamic Address Configuration Protocol in Mobile Ad Hoc Networks
+by
+Ghosh U., Datta R. IEEE Wireless Communications and Networking Conference  - (2012)
+
+Transmission-efficient Group-key Generation in large dynamic MANET environments
+by
+Dey H., Datta R. 3rd International Conference on Emerging Applications of Information Technology  - (2012)
+
+A Trust Based Protocol for Energy-Efficient Routing in Self-Organized MANET
+by
+Sarkar S., Datta R. INDICON 2012  - (2012)
+
+Channel-Aware Key Management in MANET with Artificial Noise Forwarding
+by
+Dey H., Datta R. 3rd International Conference on Emerging Applications of Information Technology  - (2012)
+
+Monitoring Threshold Cryptography based Wireless Sensor Networks with Projective Plane
+by
+Dey H., Datta R. 5th International Conference on Computers and Devices for Communication  - (2012)
+
+Redeployment Strategies for Wireless Sensor Networks Under Random Node Failures and Budget Constraints
+by
+Bhatt R., Datta R. 2nd IEEE International Conference on Parallel, Distributed and Grid Computing  - (2012)
+
+A Threshold Cryptography based Authentication Scheme for Mobile Ad Hoc Network
+by
+Dey H., Datta R. 1st Intl. Conference on Computer Science and Information Technology  - (2011)
+
+Identity Based Secure AODV and TCP for Mobile Ad Hoc Networks
+by
+Ghosh U., Datta R. International Conference on Wireless Technologies for Humanitarian Relief (ACWR)  - (2011)
+
+New Packet Aggregation Schemes for Multimedia Applications in WLAN
+by
+Mangalathu  J. K., Datta R. 12th IEEE/IFIP Network Operations and Management Symposium (NOMS 2010)  - (2010)
+
+QSRec: An Algorithm for Quick and Secure Recovery from Link Failures in Mobile Ad Hoc Networks
+by
+Sarkar S., Datta R. International Conference on Communications, Computers and Devices (ICCCD)  - (2010)
+
+An Authenticated Dynamic IP Configuration Scheme for Mobile Ad hoc networks
+by
+Ghosh U., Datta R. Sixteenth International Conference on Wireless and Optical Communication Networks  - (2009)
+
+Energy Efficient Cluster Formation using Minimum Separation Distance and Relay CH's in Wireless Sensor Networks
+by
+Kalepu V. S., Datta R. Advanced Computing and Communications Conference (ADCOM)  - (2009)
+
+IDDIP: An ID based Secure Dynamic IP Configuration Scheme for Mobile Ad Hoc Networks
+by
+Ghosh U., Datta R. IFIP Network and Service Security International Conference (N2S 2009)  - (2009)
+
+MMIP: A New Dynamic IP Configuration Scheme with MAC Address Mapping for Mobile Ad hoc networks
+by
+Ghosh U., Datta R. National Conference in Communications (NCC)  - (2009)
+
+Coverage-Preserving Power Efficient Deployment in large Sensor Networks: A Game theoretical Approach
+by
+Marchang N., Tripathi R. , Datta R. International Conference on Communication, Convergence and Broadband Networking  - (2008)
+
+Persistence Based Cooperative MAC Protocol for Ad Hoc Wireless Networks
+by
+Duvvuru M., Datta R. IEEE region 10 Conference, TENCON 2008  - (2008)
+
+A Collaborative effort for Intrusion Detection in Mobile Ad-Hoc Networks
+by
+Marchang N., Ghosh U. , Datta R. 5th Asian International Mobile Computing Conference (AMOC 2007)  - (2007)
+
+Virtual Topology Design in WDM Optical Networks Using Multi-objective Optimization
+by
+Karki B., Paul A. , Datta R. 8th International Conference on Information Technology  - (2005)
+
+Wavelength assignment in a Ring Topology for Wavelength Routed WDM Optical Networks
+by
+Shukla A., Singh P.  L., Datta R. 8th International Conference on Information Technology  - (2005)
+
+Lightpath Provisioning in Wavelength Selective WDM Networks using GMPLS
+by
+Datta R., Ghose S. , Sengupta I. 6th International Conference on Information Technology  - (2003)
+
+A Rerouting Technique with Minimum Traffic Disruption for Dynamic Provisioning of Lightpaths
+by
+Datta R., Ghose S. , Sengupta I. IEEE International Conference on Networks  - (2003)
+
+Workshop
+
+SoftShield: Softwarized tactical network for mission critical military applications
+by
+Basu D., Patil H. , Ghosh U. , Datta R. IEEE Globecom Conference workshop, Capetown South Africa  - (2024)
+
+SoftChain: Dynamic Resource Management and SFC Provisioning for 5G using Machine Learning
+by
+Basu D., Kal S. , Ghosh U. , Datta R. IEEE Globecom Workshops  - (2022)
+
+SoftFloat: softwarized 5G-driven network slicing framework for QoS aware UAV communications
+by
+Basu D., Ghosh U. , Datta R. Proceedings of the 5th International ACM Mobicom Workshop on Drone Assisted Wireless Communications for 5G and Beyond  13-18 (2022)
+
+Pollution Context-Aware Representation in Vehicular Internet of Things for Smart Cities
+by
+Evariste T., Kasakula W. , Rwigema J. , Datta R. International Workshop on Distributed Computing for Emerging Smart Networks  23-39 (2020)
+
+BTCP: A New WLAN MAC Protocol to Support Multimedia Services
+by
+Mangalathu J. K., Datta R. , Biswas P.  K. Workshop on Mobile Systems (WOMS)  - (2008)
+
+An Intrusion Detection System for Mobile Ad-Hoc Networks
+by
+Marchang N., Datta R. IFIP Networking 2006 Workshop on Security and Privacy in Mobile and Wireless Networks  - (2006)
+
+New Scheme for Design of Static VirtualTopology in Wide Area Optical Networks
+by
+Datta R., Ghose S. , Sengupta I. International Workshop on Distributed Computing,  280-289 (2002)
+
+Symposium
+
+SoftSwitch: Load & Latency Aware Software Defined Tactical Network for Military Applications
+by
+Basu D., Patil H. , Datta R. , Ghosh U. 2024 IEEE 6th PhD Colloquium on Emerging Domain Innovation and Technology for Society (PhD EDITS)  1-2 (2024)
+
+Kalman Filter Based Variable Bit rate Vidio frame size prediction for multimedia networking
+by
+Mangalathu J., Datta R. , Biswas P.  K. International Symposium on Wireless Pervasive Computing (ISWPC)  - (2008)
+
+Book Chapter/Section
+
+Social Aspects of D2D Communications in IoT for 5G and Beyond Cellular Networks
+by
+Barik P. K., Gorai P. , Datta R. Advances in Social IoT  111-135 (2023)
+
+An SDN-IoT-Based Framework for Future Smart Cities: Addressing Perspective
+by
+Ghosh U., Chatterjee P. , Shetty S. , Datta R. Internet of Things and Secure Smart Environments: successes and Pittfalls  441-469 (2020)
+
+Secure Addressing Protocols for Mobile Ad Hoc Networks
+by
+Ghosh U., Chatterjee P. , Datta R. , Pathan A.  K., Rawat D.  B. Security Analytics for Internet of Everything  195-204 (2020)
+
+Softwarized Network Function Virtualization for 5G: Challenges and Opportunities
+by
+Basu D., Datta R. , Ghosh U. Internet of Things and Secure Smart Environments: Successes and Pitfalls  147-192 (2020)
+
+Security of Mobile Ad Hoc Networks
+by
+Datta R., Marchang N. Securing Cyber Physical Critical Infrastructure  147-190 (2012)
+
+Edited Volume
+
+Guest Editorial: Introduction to the Special Section on Artificial Intelligence/Machine Learning Enabled Reconfigurable Wireless Networks
+by
+Rawat D.B., Assaad M., Ghosh U., Datta R., Murugesan S., Koutsoukos X. IEEE Transactions on Network Science and Engineering 9 4-6 (2022)
+
+Book
+
+Internet of Things and Secure Smart Environment: Successes and Pitfalls
+by
+Ghosh U., Rawat D.  B., Datta R. , Pathan A.  K.   - (2020)
+
+Copyright
+
+DEEKSHAK - AN ONLINE SYNCHRONOUS TEACHING-LEARNING PLATFORM, L96288/2000
+by
+Datta R., Makhija B.  K., Kakadiya M.  K.   - (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DESIGNS AND DEVELOPMENT OF SECURE ROUTING PROTOCOL FOR MOBILE AD- HOC  NETWORKS (MANET)
+EFFICIENT AND RELIABLE TRANSPORT PROTOCOL FOR MOBILE AD HOC NETWORK
+DEVELOPMENT OF SECURE ENVIRONMENT FOR SENSITIVE INFORMATION TRANSACTION IN MOBILE AD-HOC NETWORKS (MANET)
+ENHANCEMENT OF TRANSPORT LAYER PERFORMANCE FOR INTOR PLANETARY NETWORK
+Implementation of Campus Network at Haldia Dock Complex
+Development of Railway bridge health monitoring system with wireless sensor networks
+Certification of RFID Based Port Access Control Tracking System (PACTS) at Haldia Dock Complex
+Teachers empowerment, student empowerment and integration of tools for improvement - synchronous delivery (Talk to a teacher)
+Protocol development for interplanetary delay tolerant network
+Improved Protocols, Techniques and Algorithms for Inter Planetary Networks-Phase
+Improved Protocols, Techniques and Algorithms for Inter Planetary Networks-Phase
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of remote centres in eastern India
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Deborsi Basu (2024)
+
+Area of Research:
+Communication Networks
+
+Thesis Title:
+Efficient Resource Management in Next-generation Softwarized Networks
+
+
+
+
+
+Devlina Adhikari (2021)
+
+Area of Research:
+Photonics
+
+Thesis Title:
+Design Methodologies for Impairment-Aware Elastic Optical Networks
+
+
+
+
+
+Jaisingh T (2016)
+
+Area of Research:
+Communication Networks
+
+Thesis Title:
+Lightpath Provisioning in Single and Multi-domain WDM Optical Networks
+
+
+
+
+
+Manjula R (2018)
+
+Area of Research:
+PRIVACY PRESERVATION IN SENSOR NETWORKS
+
+Thesis Title:
+Efficient Privacy Preservation Techniques for Wireless Sensor Networks
+
+
+
+
+
+Moyukh Laha (2022)
+
+Area of Research:
+Wireless Networks
+
+Thesis Title:
+Improved Service Provisioning in Next Generation Vehicular Networks
+
+
+
+
+
+Pradip Kumar Barik (2021)
+
+Area of Research:
+
+
+Thesis Title:
+Enhancing Device-to-Device Communications for Next Generation Cellular Networks
+
+
+
+
+
+Preeti Samhita Pati (2025)
+
+Area of Research:
+Wireless communication and networks
+
+Thesis Title:
+Resource Allocation Schemes for Diverse Service Requests in B5G Networks
+
+
+
+
+
+Ravindara Bhatt (2015)
+
+Area of Research:
+WIRELESS SENSOR NETWORK
+
+Thesis Title:
+Deployment Issues of Wireless Multimedia Sensor Networks for Surveillance Applications
+
+
+
+
+
+Sangita Dhara (2020)
+
+Area of Research:
+Development of Protocols for Inter Planetary Networks
+
+Thesis Title:
+Maximizing Throughput in Interplanetary Networks
+
+
+
+MS
+Students
+
+
+
+Maroju Suman (2017)
+
+Area of Research:
+Video Communication and Networking
+
+Thesis Title:
+Efficient Gathering of Sensed Data in Wireless Sensor Networks
+
+
+
+
+
+Sangita Dhara (2013)
+
+Area of Research:
+Enhancement of TCP for Interplanetary Network
+
+Thesis Title:
+Development of transport layer protocol for inter-planetary networks
+
+
+
+
+
+Somreeta Pramanik (2018)
+
+Area of Research:
+InterPlanetary Networks
+
+Thesis Title:
+Delay Tolerant Vehicular Networks Under Self-Similar Traffic: Analysis and Modelling
+
+
+
+
+
+Soumendu Kumar Ghosh (2017)
+
+Area of Research:
+Signal processing issues in steel bridges for Wireless Sensors
+
+Thesis Title:
+A Statistical Approach to Damage Identification in Railway Bridges using Energy Efficient Wireless Sensor Networks
+
+
+
+
+
+Velagandula Sathvik Dev (2017)
+
+Area of Research:
+Structural Health Monitoring
+
+Thesis Title:
+Health Monitoring of Railway Truss Bridges and Damage Identification in Bar Structures using Wireless Sensor Networks
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

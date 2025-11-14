@@ -1,0 +1,1813 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shamik Sural
+
+
+
+Professor
+
+Computer Science and Engineering
+
+
++91-3222-282330
+
+
+shamik@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Currently serving on the Editorial Board of ACM Transactions on Internet Technology. |
+
+Looking for a Ph.D. scholar to work in the field of computer security. Candidates with strong background in computer science and exceptionally good academic record may get in touch with me. |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Data and Application Security
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My current research interests are in Computer Security and Data Science. Specifically, we work in the domain of access control including role-based and attribute-based access control models.
+
+
+All Publications
+
+
+Performance analysis of dynamic ABAC systems using a queuing theoretic framework
+by
+Madkaikar G., Yelisetty K.S.M., Sural S., Vaidya J., Atluri V.  Computers and Security 154 - (2025)
+
+Blockchain based Secure Federated Learning with Local Differential Privacy and Incentivization
+by
+Chowdhury S. D., Reddy L. , Varun M. , Sengupta T. , Chakraborty S. , Sural S.  IEEE Transactions on Privacy  - (Accepted/In-Press)
+
+Generation of Optimized Solidity Code for Machine Learning Models using LLMs
+by
+Nikumbh S., Chakraborty S. , Sural S.  IEEE ICBC 2025  - (2025)
+
+InterAcct: Access Control for Permissioned Blockchain Interoperation
+by
+Sengupta T., Ghosh B.  C., Chakraborty S. , Sural S.  IEEE International Conference on Blockchain and Cryptocurrency (ICBC)  - (2025)
+
+Efficiently Supporting Attribute-Based Access Control in Linux
+by
+Varshith H.O.S., Sural S., Vaidya J., Atluri V.  IEEE Transactions on Dependable and Secure Computing 21 2012-2026 (2024)
+
+Towards Accurate and Stronger Local Differential Privacy for Federated Learning with Staircase Randomized Response
+by
+Varun M., Feng S., Wang H., Sural S., Hong Y.  CODASPY 2024 - Proceedings of the 14th ACM Conference on Data and Application Security and Privacy  307-318 (2024)
+
+Poster: APETEEt - Secure Enforcement of ABAC Policies using Trusted Execution Environment
+by
+Godhani P., Bharadhwaj R., Sural S.  Proceedings of ACM Symposium on Access Control Models and Technologies, SACMAT  47-49 (2023)
+
+RanSAM: Randomized Search for ABAC Policy Mining
+by
+Aggarwal N., Sural S.  CODASPY 2023 - Proceedings of the 13th ACM Conference on Data and Application Security and Privacy  291-293 (2023)
+
+Tool/Dataset Paper: Realistic ABAC Data Generation using Conditional Tabular GAN
+by
+Rai R., Sural S.  CODASPY 2023 - Proceedings of the 13th ACM Conference on Data and Application Security and Privacy  273-278 (2023)
+
+Enabling Attribute-based Access Control in NoSQL Databases
+by
+Gupta E., Sural S. , Vaidya J. , Atluri V.  IEEE Transactions on Emerging Topics in Computing 11 208-223 (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Attribute-based Access Control for Emergency Healthcare Management
+CISCO University Research Program Fund
+Internet of Blockchains (IoBC): Towards Standardizing Interconnecting Architecture for Siloed Blockchain Applications
+Science and Engineering Research Board (SERB)
+Internet of Blockchains (IoBC): Towards Standardizing Interconnecting Architecture for Siloed Blockchain Applications
+Anusandhan National Research Foundation (ANRF)
+PLACEMENT AND ROUTING OF ANALOG TEST STRUCTURES
+National semiconductor corporation
+Understanding and Predicting Opinion Dynamics In Collective Environment Using Deep Network Representation
+CISCO University Research Program Fund
+Unrestricted Grant by Flipkart
+Flipkart Internet Private Limited
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Tirthankar Sengupta
+
+Area of Research:
+Computer Security
+
+
+
+MS
+Students
+
+
+
+Shailesh Kumar Sharma
+
+Area of Research:
+Security and Privacy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Visiting Professorship, Rutgers University, NJ, USA
+
+ACM Distinguished Speaker
+
+Fulbright Nehru Academic and Professional Excellence Fellowship
+
+University Gold Medal
+
+Alexander von Humboldt Fellowship for Experienced Researchers
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Currently serving on the Editorial Board of ACM Transactions on Internet Technology. |
+
+Looking for a Ph.D. scholar to work in the field of computer security. Candidates with strong background in computer science and exceptionally good academic record may get in touch with me. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Blockchain based Secure Federated Learning with Local Differential Privacy and Incentivization
+by
+Chowdhury S. D., Reddy L. , Varun M. , Sengupta T. , Chakraborty S. , Sural S. IEEE Transactions on Privacy  - (Accepted/In-Press)
+
+Performance analysis of dynamic ABAC systems using a queuing theoretic framework
+by
+Madkaikar G., Yelisetty K.S.M., Sural S., Vaidya J., Atluri V. Computers and Security 154 - (2025)
+
+Progress Tracking and Responding to Online Public Shaming Events on Twitter
+by
+Basak R., Sural S., Ghosh S.K. IEEE Transactions on Computational Social Systems 11 2091-2104 (2024)
+
+Efficiently Supporting Attribute-Based Access Control in Linux
+by
+Varshith H.O.S., Sural S., Vaidya J., Atluri V. IEEE Transactions on Dependable and Secure Computing 21 2012-2026 (2024)
+
+Enabling Attribute-based Access Control in NoSQL Databases
+by
+Gupta E., Sural S. , Vaidya J. , Atluri V. IEEE Transactions on Emerging Topics in Computing 11 208-223 (2023)
+
+A Graph Theoretic Approach for Multi-Objective Budget Constrained Capsule Wardrobe Recommendation
+by
+Patil S., Banerjee D. , Sural S. ACM Transactions on Information Systems  - (2021)
+
+An Integrated Approach for Improving Brand Consistency of Web Content: Modeling, Analysis and Recommendation
+by
+Roy S., Sural S. , Chaya N. , Natarajan A. , Ganguly N. ACM Transaction on the Web  - (2021)
+
+Determination of stable structure of a cluster using convolutional neural network and particle swarm optimization
+by
+Mitra A., Jana G., Pal R., Gaikwad P., Sural S., Chattaraj P.K. Theoretical Chemistry Accounts 140 - (2021)
+
+Optimal Employee Recruitment in Organizations under Attribute-Based Access Control
+by
+Roy A., Sural S., Majumdar A.K., Vaidya J., Atluri V. ACM Transactions on Management Information Systems 12 - (2021)
+
+A Role-Based Administrative Model for Administration of Heterogeneous Access Control Policies and its Security Analysis
+by
+Singh M. P., Sural S. , Atluri V. , Vaidya J. Information Systems Frontiers  - (2021)
+
+Influence modeling of opinion switching by Twitter users in public shaming events
+by
+Basak R., Ghosh S.K., Sural S. Social Network Analysis and Mining 10 - (2020)
+
+Enabling Workforce Optimization in Constrained Attribute Based Access Control Systems
+by
+Roy A., Sural S. , Majumdar A.  K., Vaidya J. , Atluri V. IEEE Transactions on Emerging Topics in Computing  - (2020)
+
+Integrating firefly algorithm with density functional theory for global optimization of Al4 2  clusters
+by
+Mitra A., Jana G., Agrawal P., Sural S., Chattaraj P.K. Theoretical Chemistry Accounts 139 - (2020)
+
+Quantitative structure toxicity relationship: An  in silico study  using electrophilicity and hydrophobicity as descriptors
+by
+Jana G., Pal R. , Sural S. , Chattaraj P.  K. International Journal of Quantum Chemistry 120 26097- (2020)
+
+BOXREC: Recommending a Box of Preferred Outfits in Online Shopping
+by
+Banerjee D., Rao K.S., Sural S., Ganguly N. ACM Transactions on Intelligent Systems and Technology 11 1-28 (2020)
+
+BOXREC: Recommending a Box of Preferred Outfits in Online Shopping
+by
+Banerjee D., Rao K.  S., Sural S. , Ganguly N. ACM Transactions on Intelligent Systems and Technology 11 1-28 (2020)
+
+Modified Particle Swarm Optimization Algorithms for the Generation of Stable Structures of Carbon Clusters, Cn (n= 3-6, 10)
+by
+Jana G., Mitra A. , Pan S. , Sural S. , Chattaraj P.  K. Frontiers in chemistry  - (2019)
+
+Hydrophobicity versus electrophilicity: A new protocol toward quantitative structureâ  toxicity relationship
+by
+Pal R., Jana G., Sural S., Chattaraj P.K. Chemical Biology and Drug Design 93 1083-1095 (2019)
+
+Hydrophobicity versus electrophilicity: A new protocol toward quantitative structure toxicity relationship
+by
+Pal R., Jana G. , Sural S. , Chattaraj P.  K. Chemical Biology & Drug Design 93 1083-1095 (2019)
+
+Deploying ABAC policies using RBAC systems
+by
+Batra G., Atluri V. , Vaidya J. , Sural S. Journal of Computer Security 27 483-506 (2019)
+
+Policy Adaptation in Hierarchical Attribute-based Access Control Systems
+by
+Das S., Sural S. , Vaidya J. , Atluri V. ACM Transactions on Internet Technology 19 1-24 (2019)
+
+Security analysis of ABAC under an administrative model
+by
+Jha S., Sural S., Atluri V., Vaidya J. IET Information Security 13 96-103 (2019)
+
+Managing attribute-based access control policies in a unified framework using data warehousing and in-memory database
+by
+Singh M.P., Sural S., Vaidya J., Atluri V. Computers and Security 86 183-205 (2019)
+
+Security analysis of ABAC under an administrative model
+by
+Jha S., Sural S. , Atluri V. , Vaidya J. IET Information Security 13 96-103 (2019)
+
+Managing Attribute-Based Access Control Policies in a Unified Framework using Data Warehousing and In-Memory Database
+by
+Singh M. P., Sural S. , Vaidya J. , Atluri V. Computers & Security  183-205 (2019)
+
+Online Public Shaming on Twitter: Detection, Analysis, and Mitigation
+by
+Basak R., Sural S. , Ganguly N. , Ghosh S.  K. IEEE Transactions on Computational Social Systems 6 208-220 (2019)
+
+A side-channel attack on smartphones: Deciphering key taps using built-in microphones
+by
+Gupta H., Sural S., Atluri V., Vaidya J. Journal of Computer Security 26 255-281 (2018)
+
+A Side-channel Attack on Smartphones: Deciphering Key Taps using Built-in Microphones
+by
+Gupta H., Sural S. , Atluri  V. , Vaidya J. Journal of Computer Security 26 255-281 (2018)
+
+A machine learning technique toward generating minimum energy structures of small boron clusters
+by
+Mitikiri P., Jana G., Sural S., Chattaraj P.K. International Journal of Quantum Chemistry 118 - (2018)
+
+A Machine Learning Technique towards Generating Minimum Energy Structures of Small Boron Clusters
+by
+Mitikiri P., Jana G. , Sural S. , Chattaraj P.  K. International Journal of Quantum Chemistry 118 1-15 (2018)
+
+HyPE: A Hybrid Approach toward Policy Engineering for Attribute-Based Access Control
+by
+Das S., Sural S. , Vaidya J. , Atluri V. IEEE Letters of the Computer Society 1 25-29 (2018)
+
+Specification and Verification of Separation of Duty Constraints in Attribute based Access Control
+by
+Jha S., Sural S. , Atluri V. , Vaidya J. IEEE Transactions on Information Forensics and Security 13 897-911 (2018)
+
+Specification and Verification of Separation of Duty Constraints in Attribute-Based Access Control
+by
+Jha S., Sural S., Atluri V., Vaidya J. IEEE Transactions on Information Forensics and Security 13 897-911 (2018)
+
+Towards designing robust CAPTCHAs
+by
+Lorenzi D., Uzun E., Vaidya J., Sural S., Atluri V. Journal of Computer Security 26 731-760 (2018)
+
+Towards Designing Robust CAPTCHAs
+by
+Lorenzi D., Vaidya J. , Sural S. , Atluri V. Journal of Computer Security 26 731-760 (2018)
+
+Efficient computation of cross-sections from human brain model by geometric processing
+by
+Mandal P., Bhowmick P. , Mukhopadhyay J. , Sural S. Real Time Image Processing 15 421-434 (2018)
+
+Efficient computation of cross-sections from human brain model by geometric processing
+by
+Mondal P., Bhowmick P., Mukherjee J., Sural S. Journal of Real-Time Image Processing 15 421-434 (2018)
+
+Efficient Computation of Cross-sections from Human Brain Model by Geometric Processing
+by
+Mondal P., Bhowmick P. , Mukhopadhyay J. , Sural S. Journal of Real-time Image Processing 15 421-434 (2018)
+
+Migrating from RBAC to Temporal RBAC
+by
+Mitra B., Sural S. , Vaidya J. , Atluri V. IET Information Security 11 294-300 (2017)
+
+On Optimal Employee Assignment in Constrained Role Based Access Control Systems
+by
+Roy A., Sural S. , Majumdar A.  K., Vaidya J. , Atluri V. ACM Transactions on Management Information Systems 7 1-24 (2017)
+
+Attribute-based Access Control Management for Multi-Cloud Collaboration
+by
+John J. C., Sural S. , Gupta A. Concurrency and Computation: Practice and Experience 29 1-14 (2017)
+
+Consensus-based clustering for document image segmentation
+by
+Dey S., Mukhopadhyay J. , Sural S. International Journal of Dcoument Analysis and Recognition 19 351-368 (2016)
+
+Consensus-based clustering for document image segmentation
+by
+Dey S., Mukherjee J., Sural S. International Journal on Document Analysis and Recognition 19 351-368 (2016)
+
+Mining Temporal Roles using Many-Valued Concepts
+by
+Mitra B., Sural S. , Vaidya J. , Atluri V. Computers & Security 60 79-94 (2016)
+
+A Survey of Role Mining
+by
+Mitra B., Sural S. , Vaidya J. , Atluri V. ACM Computing Surveys 48 1-37 (2016)
+
+Minimizing Organizational User Requirement while Meeting Security Constraints
+by
+Roy A., Sural S. , Majumdar A.  K., Vaidya J. , Atluri V. ACM Transactions on Management Information Systems 12 1-25 (2015)
+
+Modeling, Synthesis and Characterization of Occlusion in Videos
+by
+Roy A., Chattopadhyay P. , Sural S. , Mukhopadhyay J. , Rigoll G. IET Computer Vision 9(6) pp. 821-830 (2015)
+
+Modelling, synthesis and characterisation of occlusion in videos
+by
+Roy A., Chattopadhyay P., Sural S., Mukherjee J., Rigoll G. IET Computer Vision 9 821-830 (2015)
+
+The Generalized Temporal Role Mining Problem
+by
+Mitra B., Sural S. , Atluri V. , Vaidya J. Journal of Computer Security 23 31-58 (2015)
+
+Information fusion from multiple cameras for gait-based re-identification and recognition
+by
+Chattopadhyay P., Sural S., Mukherjee J. IET Image Processing 9 969-976 (2015)
+
+Information Fusion from Multiple Cameras for Gait-based Re-identification and Recognition
+by
+Chattopadhyay P., Sural S. , Mukhopadhyay J. IET Image Processing Vol. 9(11) 969-976 (2015)
+
+Frontal gait recognition from occluded scenes
+by
+Chattopadhyay P., Sural S., Mukherjee J. Pattern Recognition Letters 63 9-15 (2015)
+
+Frontal Gait Recognition from Occluded Scenes
+by
+Chattopadhyay P., Sural S. , Mukhopadhyay J. Pattern Recognition Letters 63 9-15 (2015)
+
+Meeting Cardinality Constraints in Role Mining
+by
+Harika P., Nagajyothi M. , John J.  C., Sural S. , Vaidya J. , Atluri V. IEEE Transactions on Dependable and Secure Computing 12(1) pp. 71-84 (2015)
+
+Video analysis of Hammersmith lateral tilting examination using Kalman filter guided multi-path tracking
+by
+Dogra D.P., Badri V., Majumdar A.K., Sural S., Mukherjee J., Mukherjee S., Singh A. Medical and Biological Engineering and Computing 52 759-772 (2014)
+
+Video Analysis of Hammersmith Lateral Tilting Examination Using Kalman Filter Guided Multi Path Tracking
+by
+Dogra D., Badri V. , Majumdr A.  K., Sural S. , Mukhopadhyay J. , Mukherjee S. , Singh A. Medical and Biological Engineering and Computing 52 759-772 (2014)
+
+Security Analysis for Temporal Role Based Access Control
+by
+Uzun E., Atluri V. , Vaidya J. , Sural S. , Ferrera A. , Perlato G. , Madhusudhan P. Journal of Computer Security 22 961-996 (2014)
+
+Security Analysis of Temporal RBAC under an Administrative Model
+by
+Jha S., Sural S. , Vaidya J. , Atluri V. Computers and Security 46 154-172 (2014)
+
+Frontal gait recognition from incomplete sequences using RGB-D camera
+by
+Chattopadhyay P., Sural S., Mukherjee J. IEEE Transactions on Information Forensics and Security 9 1843-1856 (2014)
+
+Frontal Gait Recognition from Incomplete Sequences using RGB-D Camera
+by
+Chattopadhyay P., Sural S. , Mukhopadhyay J. IEEE Transactions on Information Forensics & Security 9 1843-1856 (2014)
+
+Pose Depth Volume Extraction from RGB-D Streams for Frontal Gait Recognition
+by
+Chattopadhyay P., Roy A. , Sural S. , Mukhopadhyay J. Journal of Visual Communication and Image Representation 25 53-63 (2014)
+
+Clustering Non-Ordered Discrete Data
+by
+Watve A., Pramanik S. , Jung S. , Jo B. , Kumar S. , Sural S. Journal of Information Science and Engineering 25 53-63 (2014)
+
+Skew Correction of Document Images by Rank Analysis in Farey Sequence
+by
+Pratihar S., Bhowmick P. , Sural S. , Mukhopadhyay J. International Journal of Pattern Recognition and Artificial Intelligence 27 1-35 (2013)
+
+AMTRAC: An Administrative Model for Temporal Role-based Access Control
+by
+Sharma M., Sural S. , Atluri V. , Vaidya J. Computers and Security 39 201-218 (2013)
+
+Towards using Covariance Matrix Pyramids as Salient Point Descriptors in 3D Point Clouds
+by
+Kaiser M., Xua X. , Kowlek B. , Sural S. , Rigoll G. Neurocomputing 120 101-112 (2013)
+
+Toward Automating Hammersmith Pulled-To-Sit Examination of Infants using Feature Point based Video Object Tracking
+by
+Dogra D., Majumdar A.  K., Sural S. , Mukhopadhyay J. , Mukherjee S. , Singh A. IEEE Transactions on Neural Systems & Rehabilitation Engineering  38-47 (2012)
+
+A hierarchical method combining gait and phase of motion with spatiotemporal model for person re-identification
+by
+Roy A., Sural S., Mukherjee J. Pattern Recognition Letters 33 1891-1901 (2012)
+
+A Hierarchical Method Combining Gait and Phase of Motion with Spatiotemporal Model for Person Reidentification
+by
+Roy A., Sural S. , Mukhopadhyay J. Pattern Recognition Letters 33 1891-1901 (2012)
+
+Analysis of Adductors Angle Measurement in Hammersmith Infant Neurological Examinations using Mean Shift Segmentation and Feature Point based Object Tracking
+by
+Dogra D., Majumdar A.  K., Sural S. , Mukhopadhyay J. , Mukherjee S. , Singh A. Computers in Biology and Medicine 42 925-934 (2012)
+
+Evaluation of Segmentation Techniques using Region Area and Boundary Matching Information
+by
+Dogra D., Majumdar A.  K., Sural S. Journal of Visual Communication and Image Representation 23 150-160 (2012)
+
+Gait Recognition using Pose Kinematics and Pose Energy Image
+by
+Roy A., Sural S. , Mukhopadhyay J. Signal Processing 92 780-792 (2012)
+
+A tool for automatic hammersmith infant neurological examination
+by
+Dogra D.P., Nandam K., Majumdar A.K., Sural S., Mukhopadhyay J., Majumdar B., Singh A., Mukherjee S. International Journal of E-Health and Medical Communications 2 1-13 (2011)
+
+State-based modeling and object extraction from echocardiogram video
+by
+Roy A., Sural S., Mukherjee J., Majumdar A.K. IEEE Transactions on Information Technology in Biomedicine 12 366-376 (2008)
+
+Graph-based multiplayer detection and tracking in broadcast soccer videos
+by
+Pallavi V., Mukherjee J., Majumdar A.K., Sural S. IEEE Transactions on Multimedia 10 794-805 (2008)
+
+Ball detection from broadcast soccer videos using static and dynamic features
+by
+Pallavi V., Mukherjee J., Majumdar A.K., Sural S. Journal of Visual Communication and Image Representation 19 426-436 (2008)
+
+New pixel-decimation patterns for block matching in motion estimation
+by
+Saha A., Mukherjee J., Sural S. Signal Processing: Image Communication 23 725-738 (2008)
+
+SKIP prediction for fast rate distortion optimization in H.264
+by
+Saha A., Mallick K., Mukherjee J., Sural S. IEEE Transactions on Consumer Electronics 53 1153-1160 (2007)
+
+Conferences
+
+Generation of Optimized Solidity Code for Machine Learning Models using LLMs
+by
+Nikumbh S., Chakraborty S. , Sural S. IEEE ICBC 2025  - (2025)
+
+InterAcct: Access Control for Permissioned Blockchain Interoperation
+by
+Sengupta T., Ghosh B.  C., Chakraborty S. , Sural S. IEEE International Conference on Blockchain and Cryptocurrency (ICBC)  - (2025)
+
+A Graph-Based Framework for ABAC Policy Enforcement and Analysis
+by
+Yang M., Atluri V., Sural S., Vaidya J. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14901 LNCS 3-23 (2024)
+
+Incentivized Federated Learning with Local Differential Privacy Using Permissioned Blockchains
+by
+De Chaudhury S., Reddy L., Varun M., Sengupta T., Chakraborty S., Sural S., Vaidya J., Atluri V. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14901 LNCS 301-319 (2024)
+
+Towards Accurate and Stronger Local Differential Privacy for Federated Learning with Staircase Randomized Response
+by
+Varun M., Feng S., Wang H., Sural S., Hong Y. CODASPY 2024 - Proceedings of the 14th ACM Conference on Data and Application Security and Privacy  307-318 (2024)
+
+Unlocking Efficiency: Adaptive Masking for Gene Transformer Models
+by
+Roy S., Sural S., Ganguly N. Frontiers in Artificial Intelligence and Applications 392 3195-3202 (2024)
+
+Queuing Theoretic Analysis of Dynamic Attribute-Based Access Control Systems
+by
+Madkaikar G., Sural S., Vaidya J., Atluri V. IFIP Advances in Information and Communication Technology 710 323-337 (2024)
+
+Interpretable Clinical Trial Search using Pubmed Citation Network
+by
+Roy S., Ganguly N., Sural S., Rudra K. Proceedings - 2023 IEEE International Conference on Digital Health, ICDH 2023  328-338 (2023)
+
+RanSAM: Randomized Search for ABAC Policy Mining
+by
+Aggarwal N., Sural S. CODASPY 2023 - Proceedings of the 13th ACM Conference on Data and Application Security and Privacy  291-293 (2023)
+
+Cross-chain Transfer of Snapshot Archives for Low-overhead Peer Management in Web 3.0
+by
+Sengupta T., Chakraborty S., Sural S. Proceedings - 2023 IEEE International Conference on Web Services, ICWS 2023  710-712 (2023)
+
+Ontology-based Evaluation of ABAC Policies for Inter-Organizational Resource Sharing
+by
+Gupta T., Sural S. IWSPA 2023 - Proceedings of the 9th ACM International Workshop on Security and Privacy Analytics  85-94 (2023)
+
+Tool/Dataset Paper: Realistic ABAC Data Generation using Conditional Tabular GAN
+by
+Rai R., Sural S. CODASPY 2023 - Proceedings of the 13th ACM Conference on Data and Application Security and Privacy  273-278 (2023)
+
+Poster: APETEEt - Secure Enforcement of ABAC Policies using Trusted Execution Environment
+by
+Godhani P., Bharadhwaj R., Sural S. Proceedings of ACM Symposium on Access Control Models and Technologies, SACMAT  47-49 (2023)
+
+Efficiently Supporting Attribute-Based Access Control in Relational Databases
+by
+Meena G., Paul P., Sural S. Proceedings - 2023 5th IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications, TPS-ISA 2023  230-239 (2023)
+
+Contemporaneous Update and Enforcement of ABAC Policies
+by
+Talegaon S., Batra G., Atluri V., Sural S., Vaidya J. Proceedings of ACM Symposium on Access Control Models and Technologies, SACMAT  31-42 (2022)
+
+Credit-based Peer-to-Peer Ride Sharing using Smart Contracts
+by
+Chopra S., Palanisamy B., Sural S. IEEE International Conference on Blockchain and Cryptocurrency, ICBC 2022  - (2022)
+
+Data Leakage Free ABAC Policy Construction in Multi-Cloud Collaboration
+by
+John J.C., Gupta A., Sural S. IEEE International Conference on Cloud Computing, CLOUD 2022-July 315-320 (2022)
+
+Towards Supporting Attribute-Based Access Control in Hyperledger Fabric Blockchain
+by
+Pericherla A., Paul P., Sural S., Vaidya J., Atluri V. IFIP Advances in Information and Communication Technology 648 IFIP 360-376 (2022)
+
+Decentralized Authorization in Web Services Using Public Blockchain
+by
+Varun M., Vasishta M.V.A., Palanisamy B., Sural S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12991 LNCS 27-42 (2022)
+
+Decentralized Authorization using Hyperledger Fabric
+by
+Vasishta M.V.A., Palanisamy B., Sural S. Proceedings - 2022 IEEE International Conference on Blockchain, Blockchain 2022  238-243 (2022)
+
+Identifying Channel Related Vulnerabilities in Zephyr Firmware
+by
+Rajgarhia D., Liu P., Sural S. Proceedings - IEEE Congress on Cybermatics: 2022 IEEE International Conferences on Internet of Things, iThings 2022, IEEE Green Computing and Communications, GreenCom 2022, IEEE Cyber, Physical and Social Computing, CPSCom 2022 and IEEE Smart Data, SmartData 2022  113-118 (2022)
+
+Poster: ASQL - Attribute Based Access Control Extension for SQL
+by
+Paul P., Gupta T., Sural S. Proceedings of ACM Symposium on Access Control Models and Technologies, SACMAT  259-261 (2022)
+
+Securing Smart Home IoT Systems with Attribute-Based Access Control
+by
+Goyal G., Liu P., Sural S. SaT-CPS 2022 - Proceedings of the 2022 ACM Workshop on Secure and Trustworthy Cyber-Physical Systems  37-46 (2022)
+
+Mitigating Frontrunning Attacks in Ethereum
+by
+Varun M., Palanisamy B., Sural S. BSCI 2022 - Proceedings of the 4th ACM International Symposium on Blockchain and Secure Critical Infrastructure  115-124 (2022)
+
+Enabling Attribute-Based Access Control in Linux Kernel
+by
+Varshith H.O.S., Sural S., Vaidya J., Atluri V. ASIA CCS 2022 - Proceedings of the 2022 ACM Asia Conference on Computer and Communications Security  1237-1239 (2022)
+
+BELDaaS: Blockchain Enabled Lucky Draw as a Service
+by
+Roy S., Sural S. Proceedings - 2022 IEEE International Conference on Services Computing, SCC 2022  158-163 (2022)
+
+Attribute-Based Access Control for NoSQL Databases
+by
+Gupta E., Sural S., Vaidya J., Atluri V. CODASPY 2021 - Proceedings of the 11th ACM Conference on Data and Application Security and Privacy  317-319 (2021)
+
+BEAAS: Blockchain enabled attribute-based access control as a service
+by
+Kumar R., Palanisamy B., Sural S. IEEE International Conference on Blockchain and Cryptocurrency, ICBC 2021  - (2021)
+
+BEAAS: Blockchain Enabled Attribute-Based Access Control as a Service
+by
+Kumar R., Palanisamy B. , Sural S. IEEE International Conference on Blockchain and Cryptocurrency  - (2021)
+
+Incremental Maintenance of ABAC Policies
+by
+Batra G., Atluri V., Vaidya J., Sural S. CODASPY 2021 - Proceedings of the 11th ACM Conference on Data and Application Security and Privacy  185-196 (2021)
+
+Knowledge-Aware Neural Networks for Medical Forum Question Classification
+by
+Roy S., Chakraborty S., Mandal A., Balde G., Sharma P., Natarajan A., Khosla M., Sural S., Ganguly N. International Conference on Information and Knowledge Management, Proceedings  3398-3402 (2021)
+
+Personalised fashion recommendation using deep learning
+by
+Sonie O., Chelliah M., Sural S. ACM International Conference Proceeding Series  368- (2019)
+
+Concept to code: Deep learning for fashion recommendation
+by
+Sonie O., Chelliah M., Sural S. The Web Conference 2019 - Companion of the World Wide Web Conference, WWW 2019  1319-1320 (2019)
+
+Policy Reconciliation and Migration in Attribute Based Access Control
+by
+Batra G., Atluri V. , Vaidya J. , Sural S. International Conference on Information Systems Security  99-120 (2019)
+
+PolTree: A data structure for making efficient access decisions in ABAC
+by
+Nath R., Das S., Sural S., Vaidya J., Atluri V. Proceedings of ACM Symposium on Access Control Models and Technologies, SACMAT  25-35 (2019)
+
+Towards an Aspect-Based Ranking Model for Clinical Trial Search
+by
+Roy S., Rudra K. , Agrawal N. , Sural S. , Ganguly N. International Conference on Computational Data and Social Networks  209-222 (2019)
+
+Understanding brand consistency fromweb content
+by
+Roy S., Ganguly N., Sural S., Chhaya N., Natarajan A. WebSci 2019 - Proceedings of the 11th ACM Conference on Web Science  245-253 (2019)
+
+Understanding Brand Consistency from Web Content
+by
+Roy S., Ganguly N. , Sural S. , Chhaya N. , Natrajan A. Web Science  245-253 (2019)
+
+VisMAP: Visual Mining of Attribute-Based Access Control Policies
+by
+Das S., Sural S. , Vaidya J. , Atluri V. , Rigoll G. International Conference on Information Systems Security  79-98 (2019)
+
+Security Analysis of Unified Access Control Policies
+by
+Singh M. P., Sural S. , Atluri V. , Vaidya J. International Conference On Secure Knowledge Management In Artificial Intelligence Era  126-146 (2019)
+
+Abacaas: Attribute-based access control as a service
+by
+Meshram A., Das S. , Sural S. , Vaidya J. , Atluri V. Ninth ACM Conference on Data and Application Security and Privacy  153-155 (2019)
+
+Abacaas: Attribute-based access control as a service
+by
+Meshram A., Das S., Sural S., Vaidya J., Atluri V. CODASPY 2019 - Proceedings of the 9th ACM Conference on Data and Application Security and Privacy  153-155 (2019)
+
+Central attribute authority (CAA): A vision for seamless sharing of organizational resources
+by
+Das S., Sural S., Vaidya J., Atluri V. Proceedings - 1st IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications, TPS-ISA 2019  209-217 (2019)
+
+Central Attribute Authority (CAA): A Vision for Seamless Sharing of Organizational Resources
+by
+Das S., Sural S. , Vaidya J. , Atluri V. IEEE International Conference on Trust, Privacy and Security in Intelligent Systems and Applications (TPS-ISA)  209-217 (2019)
+
+One for the Road: Recommendign Male Street Attire
+by
+Banerjee D., Ganguly N. , Sural S. , Sreenivasa Rao K. 26th Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD 2018)  571-582 (2018)
+
+One for the Road: Recommending Male Street Attire
+by
+Banerjee D., Ganguly N. , Sural S. , Rao K.  S. PAKDD  571-582 (2018)
+
+Enabling the deployment of ABAC policies in RBAC systems
+by
+Batra G., Atluri V., Vaidya J., Sural S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 10980 LNCS 51-68 (2018)
+
+Enabling the Deployment of ABAC Policies in RBAC Systems
+by
+Batra G., Atluri V. , Vaidya J. , Sural S. 32nd Annual IFIP WG 11.3 Conference on Data and Applications Security and Privacy  51-68 (2018)
+
+Poster: Using gini impurity to mine attribute-based access control policies with environment attributes
+by
+Das S., Sural S., Vaidya J., Atluri V. Proceedings of ACM Symposium on Access Control Models and Technologies, SACMAT  213-215 (2018)
+
+Predicted Edit Distance based Clustering of Gene Sequences
+by
+Islam A., Pramanik S. , Sural S. IEEE International Conference on Data Mining  1206-1211 (2018)
+
+Predicted Edit Distance Based Clustering of Gene Sequences
+by
+Pramanik S., Islam A.K.M.T., Sural S. Proceedings - IEEE International Conference on Data Mining, ICDM 2018-November 1206-1211 (2018)
+
+Using Gini Impurity to Mine Attribute-based Access Control Policies with Environment Attributes
+by
+Das S., Sural S. , Vaidya J. , Atluri V. ACM Symposium on Access Control Models and Technologies  213-215 (2018)
+
+A Comparative Study of Margin Noise Removal Algorithms on MarNR: A Margin Noise Dataset of Document Images
+by
+Dey S., Mitra B., Mukhopadhyay J., Sural S. Proceedings of the International Conference on Document Analysis and Recognition, ICDAR 4 35-39 (2018)
+
+A Comparative Study of Margin Noise Removal Algorithms on MarNR: A Margin Noise Dataset of Document Images
+by
+Dey S., Mitra B. , Mukhopadhyay J. , Sural S. Document Analysis and Recognition (ICDAR), 2017 14th IAPR International Conference on  35-39 (2017)
+
+Optimal Rule Mining for Dynamic Authorization Management in Collaborating Clouds using Attribute-based Access Control
+by
+John J. C., Sural S. , Gupta A. IEEE International Conference on Cloud Computing (Short Paper Track)  739-742 (2017)
+
+Policy Adaptation in Attribute-Based Access Control for Inter-organizational Collaboration
+by
+Das S., Sural S. , Vaidya J. , Atluri V. IEEE International Conference on Collaboration and Internet Computing  136-145 (2017)
+
+Poster: Constrained Policy Mining in Attribute Based Access Control
+by
+Gautam M., Jha S. , Sural S. , Vaidya J. , Atluri V. ACM Symposium on Access Control Models and Technologies  121-123 (2017)
+
+Preventing Unauthorized Data Flows
+by
+Uzun E., Parlato G. , Atluri V. , Ferrara A.  L., Vaidya J. , Sural S. , Lorenzi D. Annual IFIP WG 11.3 Conference on Data and Applications Security and Privacy (DBSec 2017)  41-62 (2017)
+
+RESTRAC: REference Sequence Based Space TRAnsformation for Clustering
+by
+Islam A., Pramanik S. , Mirjalili V. , Sural S. International Conference on Data Mining Workshops  462-269 (2017)
+
+Efficient bottom-up Mining of Attribute Based Access Control Policies
+by
+Talukdar T., Batra G. , Vaidya J. , Atluri V. , Sural S. IEEE International Conference on Collaboration and Internet Computing  339-348 (2017)
+
+EmojiTCHA: Using Emotion Recognition to Tell Computers and Humans Apart
+by
+Lorenzi D., Vaidya J. , Aich A. , Sural S. , Atluri V. , Calca J. International Conference on ICT Systems Security and Privacy Protection (IFIP SEC 2017)  281-295 (2017)
+
+Authorization Management in Multi-Cloud Collaboration using Attribute-based Access Control
+by
+John J. C., Sural S. , Gupta A. International Conference on Cloud Computing and Big Data (CloudCom-Asia)  - (2016)
+
+Deciphering Text from Touchscreen Key Taps
+by
+Gupta H., Sural S. , Atluri  V. , Vaidya J. 30th IFIP WG 11.3 Conference on Data and Applications Security and Privacy  3-18 (2016)
+
+An Administrative Model for Collaborative Management of ABAC Systems and its Security Analysis
+by
+Jha S., Sural S. , Atluri V. , Vaidya J. 2nd IEEE International Conference on Collaboration and Internet Computing  64-73 (2016)
+
+Removal of Gray Rubber Stamps
+by
+Dey S., Mukhopadhyay J. , Sural S. Document Analysis Systems (DAS) 2016  210-214 (2016)
+
+Removal of Gray Rubber Stamps
+by
+Dey S., Mukhopadhyay J., Sural S. Proceedings - 12th IAPR International Workshop on Document Analysis Systems, DAS 2016  210-214 (2016)
+
+Look Before You Shame: A Study on Shaming Activities on Twitter (Poster paper)
+by
+Basak R., Ganguly N. , Sural S. , Ghosh S.  K. 25th International World Wide Web Conference (WWW)  11-12 (2016)
+
+Text-Graphics Separation to Detect Logo and Stamp from Color Document Images: A Spectral Approach
+by
+Nandedkar A., Mukhopadhyay J. , Sural S. International Conference on Document Analysis and Recognition  571-575 (2015)
+
+Enforcing Separation of Duty in Attribute based Access Control Systems
+by
+Jha S., Sural S. , Atluri V. , Vaidya J. International Conference on Information Systems Security  61-78 (2015)
+
+Enhancing the Security of Image CAPTCHAs through Noise Addition
+by
+Lorenzi D., Uzun E. , Vaidya J. , Sural S. , Atluri V. 30th IFIP International Information Security and Privacy Conference  354-368 (2015)
+
+Generating Secure Images for CAPTCHAs through Noise Addition (Demo paper)
+by
+Lorenzi D., Chattopadhyay P. , Uzun E. , Vaidya J. , Sural S. , Atluri V. 20th ACM Symposium on Access Control Models and Technologies  169-172 (2015)
+
+Managing Multi-dimensional Multi-granular Security Policies using Data Warehousing
+by
+Singh M. P., Sural S. , Atluri V. , Vaidya J. , Yakub U. International Conference on Network and System Security  221-235 (2015)
+
+Migrating from DAC to RBAC
+by
+Uzun E., Lorenzi D. , Atluri V. , Vaidya J. , Sural S. 29th IFIP WG 11.3 Conference on Data and Applications Security and Privacy  69-84 (2015)
+
+Role Mining in the Presence of Separation of Duty Constraints
+by
+Sarana P., Roy A. , Sural S. , Vaidya J. , Atluri V. 11th International Conference on Information Systems Security  98-117 (2015)
+
+Impact of Multiple t-t SMER Constraints on Minimum User Requirement in RBAC
+by
+Roy A., Sural S. , Majumdar A.  K. International Conference on Information Systems Security  109-128 (2014)
+
+Anatomical model-guided segmentation of brain MR image sequences
+by
+Mondal P., Mukhopadhyay J., Sural S., Bhattacharyya P.P. ACM International Conference Proceeding Series 14 - (2014)
+
+Temporal RBAC Security Analysis using Logic Programming in the Presence of Administrative Policies
+by
+Jha S., Sural S. , Vaidya J. , Atluri V. International Conference on Information Systems Security  129-148 (2014)
+
+Exploiting Pose Information for Gait Recognition from Depth Streams
+by
+Chattopadhyay P., Sural S. , Mukhopadhyay J. 4th IEEE Workshop on Consumer Depth Cameras for Computer Vision in conjunction with ECCV  - (2014)
+
+Colored Rubber Stamp Removal from Document Images
+by
+Dey S., Mukhopadhyay J. , Sural S. , Bhowmick P. International Conference on Pattern Recognition and Machine Intelligence  545-550 (2013)
+
+Gait Recognition from Front and Back View Sequences captured using Kinect
+by
+Chattopadhyay P., Sural S. , Mukhopadhyay J. International Conference on Pattern Recognition and Machine Intelligence  196-203 (2013)
+
+Re-targeting of Multi-Script Document Images for Handheld Devices
+by
+Dey S., Mukhopadhyay J. , Sural S. , Bhowmick P. 4th International Workshop on Multilingual OCR  1-10 (2013)
+
+An Administrative Model for Spatio-Temporal Role based Access Control
+by
+Sharma M., Sural S. , Atluri V. , Vaidya J. International Conference on Information Systems Security  375-389 (2013)
+
+Analysis of TRBAC with Dynamic Temporal Role Hierarchies
+by
+Uzun E., Atluri V. , Vaidya J. , Sural S. 27th IFIP WG 11.3 Conference on Data and Applications Security and Privacy  297-304 (2013)
+
+Toward Mining of Temporal Roles
+by
+Mitra B., Sural S. , Atluri V. , Vaidya J. 27th IFIP WG 11.3 Conference on Data and Applications Security and Privacy  65-80 (2013)
+
+Web Services Based Attacks against Image CAPTCHAs
+by
+Lorenzi D., Vaidya J. , Sural S. , Atluri V. International Conference on Information Systems Security  214-229 (2013)
+
+Role Mining under Role-Usage Cardinality Constraint
+by
+John J. C., Sural S. , Atluri V. , Vaidya J. IFIP International Information Security and Privacy Conference  150-161 (2012)
+
+Analyzing Temporal Role Based Access Control Models
+by
+Uzun E., Atluri V. , Sural S. , Vaidya J. , Parthsarathy M. , Parlato G. , Ferrara A.  L. ACM Symposium on Access Control Models and Technologies  177-186 (2012)
+
+An Efficient Model-Guided Framework for Alignment of Brain MR Image Sequences
+by
+Mondal P., Mukhopadhyay J. , Sural S. , Bhattacharyya P. IEEE International Conference on Systems, Man and Cybernatics  2201-2206 (2012)
+
+Attacking Image Based CAPTCHAs Using Image Recognition Techniques
+by
+Lorenzi D., Vaidya J. , Uzun E. , Sural S. , Atluri V. International Conference on Information Systems Security  327-342 (2012)
+
+Minimum User Requirement in Role Based Access Control with Separation of Duty Constraints
+by
+Roy A., Sural S. , Majumdar A.  K. International Conference on Intelligent Systems Design and Applications  386-391 (2012)
+
+A hierarchical approach for content-based echocardiogram video indexing and retrieval
+by
+Roy A., Sural S., Mukherjee J., Majumdar A.K. ACM International Conference Proceeding Series  253-258 (2011)
+
+Security analysis and implementation of web-based telemedicine services with a four-tier architecture
+by
+Maji A.K., Mukhoty A., Majumdar A.K., Mukhopadhyay J., Sural S., Paul S., Majumdar B. Proceedings of the 2nd International Conference on Pervasive Computing Technologies for Healthcare 2008, PervasiveHealth  46-54 (2008)
+
+Book Chapter/Section
+
+IHIRD: A data set for Indian heritage image retrieval
+by
+Podder D., Shashaank M.A., Mukherjee J., Sural S. Digital Techniques for Heritage Presentation and Preservation  51-73 (2020)
+
+Methods in Pharmacology and Toxicology
+by
+Jana G., Pal R., Sural S., Chattaraj P.K. Quantitative structure-toxicity relationship models based on hydrophobicity and electrophilicity  661-679 (2020)
+
+Heritage Preservation: A Computational Approach
+by
+Podder D., Mukherjee J., Aswatha S.M., Mukherjee J., Sural S. Ontology-Driven content-based retrieval of heritage images  143-160 (2018)
+
+Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)
+by
+Das S., Mitra B., Atluri V., Vaidya J., Sural S. Policy engineering in RBAC and ABAC 11170 LNCS 24-54 (2018)
+
+One for the road: Recommending male street attire
+by
+Banerjee D., Ganguly N., Sural S., Rao K.S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 10939 LNAI 571-582 (2018)
+
+Symposium
+
+PolTree: A Data Structure for Making Efficient Access Decisions in ABAC
+by
+Nath R., Das S. , Sural S. , Vaidya J. , Atluri V. 24th ACM Symposium on Access Control Models and Technologies  25-35 (2019)
+
+Workshop
+
+Friends are Forever? Evolution of Active Friendship Clusters in Online Social Networks
+by
+Gupta H., Sural S. , Ganguly N. , Vaidya J. COMSNETS 2017 - Social Networking Workshop  558-563 (2017)
+
+Patent
+
+SURVEILLANCE USING PARTIAL GAIT SEQUENCES
+by
+Chattopadhyay P., Sural S. , Mukhopadhyay J.   - (2016)
+
+A SYSTEM FOR BRAIN ATLAS GENERATION AND BRAIN MR IMAGE   ANALYSIS METHOD INVOLVING THE SAME
+by
+Mondal P., Mukhopadhyay J. , Sural S. , Bhattacharyya P.  P.   - (2013)
+
+Book
+
+Medical Informatics and Tele-medicine: Recent Advances
+by
+Mukhopadhyay J., Ramamoorthy S. , Sural S.   - (2006)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+PROPERTIES OF HIGH DIMENSIONAL EUCLIDEAN SPACE AND THEIR APPLICATIONS IN APPROXIMATE NEAREST-NEIGHBOR SEARCH ON MULTIMEDIA DATABASES
+EFFICIENT INDEX-SUPPORTED MULTIMEDIA SEARCH ON THE INTERNET
+DEVELOPMENT OF SPATIO-TEMPORAL ACCESS CONTROL MODELS (ACM)
+FORMAL SECURITY ANALYSIS OF ACCESS CONTROL MODELS & EXTENSIONS
+DEVELOPMENT OF ALGORITHMS FOR IDENTIFYING INDIVIDUALS USING GAIT IN THE PRESENCE OF OCCLUSION.
+Where the Mind is Without Fear - Developing Enablers for Safe Communication in Online Social Networks
+Development of a Remote Healthcare Delivery System: Early Diagnosis, Therapy, Follow-up and Preventive Care for Non-communicable Diseases (Cardio-pulmonary) Project No. 6537
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Customizing Compatibility and Introducing Diversity during Complete Outfit Generation
+DEVELOPMENT OF A WEB-ENABLED E-HEALTHCARE SYSTEM FOR NEONATAL PATIENT CARE SERVICES
+Expansion of telemedicine project in Tripura
+Information Access from Document Images of Indian Languages (Project ID 5326)
+Information Access from Document Images of Indian Languages in IIT Kharagpur (Project ID # 5326)
+MODELLING AND MANAGEMENT OF DYNAMIC MULTIMEDIA OBJECTS
+Polarimetric Analysis of SAR Images for Segmentation, Classification and Recognition of Objects
+Preprocessing & Analysis of degraded documents under development of robust document image understanding system for documents in Indian Script - Phase II.
+Templates & R-Extraction Tools - II
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Arindam Roy (2020)
+
+Area of Research:
+Computer Security
+
+Thesis Title:
+Enabling Workforce Optimization in Constrained Access Control Systems
+
+
+
+
+
+Barsha Mitra (2016)
+
+Area of Research:
+Computer Security
+
+Thesis Title:
+Temporal Role Mining
+
+
+
+
+
+Debopriyo Banerjee (2021)
+
+Area of Research:
+Data Analytics
+
+Thesis Title:
+Modeling Aesthetics in Fashion Recommendation using Machine Learning
+
+
+
+
+
+John C John (2022)
+
+Area of Research:
+Multi-domain Distributed Security
+
+Thesis Title:
+Attribute-based Authorization Management in Multi-Domain Collaboration
+
+
+
+
+
+Mahendra Pratap Singh (2021)
+
+Area of Research:
+Computer Security
+
+Thesis Title:
+A Unified Framework for Managing Heterogeneous Access Control Policies
+
+
+
+
+
+Nandedkar Amit Vijay (2018)
+
+Area of Research:
+Image and video processing
+
+Thesis Title:
+Content Based Retrieval Of Official Documents
+
+
+
+
+
+Pratik Chattopadhyay (2015)
+
+Area of Research:
+Image and Video Processing
+
+Thesis Title:
+Frontal Gait Recognition using RGB-D Cameras
+
+
+
+
+
+Rajesh Basak (2022)
+
+Area of Research:
+Cloud Computing, Data Analytics
+
+Thesis Title:
+Detection, Analysis and Mitigation of Online Public Shaming
+
+
+
+
+
+Sadhana Jha (2018)
+
+Area of Research:
+Computer Security
+
+Thesis Title:
+Security Analysis of Attribute Based Access Control Systems
+
+
+
+
+
+Saptarshi Das (2022)
+
+Area of Research:
+Computer Security
+
+Thesis Title:
+Policy Engineering in Attribute-Based Access Control
+
+
+
+
+
+Soumyadeep Dey (2019)
+
+Area of Research:
+Image Processing & Pattern Recognition
+
+Thesis Title:
+Segmentation of Scanned Document Images and its Applications
+
+
+
+
+
+Soumyadeep Roy (2025)
+
+Area of Research:
+Machine Learning
+
+Thesis Title:
+Domain Adaptation for Medical Language Understanding
+
+
+
+MS
+Students
+
+
+
+Arindam Roy (2014)
+
+Area of Research:
+Cloud Computing and Security
+
+Thesis Title:
+Optimal user assignment in constrained role based access control systems
+
+
+
+
+
+Dipannita Podder (2018)
+
+Area of Research:
+Image Processing
+
+Thesis Title:
+Content Based Retrieval of Heritage Images
+
+
+
+
+
+Soumyadeep Roy (2019)
+
+Area of Research:
+Health Informatics
+
+Thesis Title:
+Computational Approaches for Online Reputation Monitoring[Modeling, Analysis and Recommendation]
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+2
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

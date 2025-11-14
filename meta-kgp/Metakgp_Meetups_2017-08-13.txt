@@ -1,0 +1,18 @@
+Meeting 13th August 2017
+Time and venue: Veggies, 9 PM
+
+Attendees:
+
+Arun Patro
+Mayank Roy
+Rishabh Madan
+Swapnil Kumar
+Nishant Nikhil
+Pranit Bauva
+Minutes
+Discussion regarding dates of introductory seminar, the current participation might be less due to society selections and foundation day on August 18th. The booking wont be cancelled until further discussion on slack.
+Nishant presented the YT-cache, a chrome extension he built. Still in development though.
+We should possibly roll out projects for juniors, Mayank suggested that TSA's github organisation has few projects which in Nishant's opinion would be interesting and kgp-centric, otherwise Pranit suggested simple fixes like pep8 on MetaKGP's repo would also be a nice beginner's work.
+
+
+

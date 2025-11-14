@@ -1,0 +1,1199 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Energy Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amit Ghosh
+
+
+
+
+
+Chirodeep Bakli
+
+
+
+
+
+Mayur Prakash Bonkile
+
+
+
+
+
+Sreeraj Puravankara
+
+
+
+
+
+Trilok Singh
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Chirodeep Bakli
+
+
+
+Associate Professor
+
+Energy Science and Engineering
+
+
+
+
+chirodeep@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Looking for interns proficient in coding |
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Nodal Officer, New Education Policy (NEP), 2020
+
+
+
+Research Areas
+
+
+
+Interfacial Phenomena
+
+Molecular simulation
+
+Solar and Wind Energy Conversion
+
+Computational Fluid Dynamics
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research focuses on multiscale fluid flow and heat transfer with the twin objectives to understand the interfacial interactions and flow physics with an aim to utilize the same to develop smart surfaces and for renewable energy generation. A part of the research focuses on length scales below micron dimensions where one has to resort to molecular level investigations. The results are used to propose capillary height dependent dynamic slip length which could explain the filling behavior in nanocapillaries. Related to flow in confinements, the interfacial slip was demonstrated as a complex function of the physical and chemical signature of the solid surface and the ionic inclusions in the solvent together interacting with the solvent molecules. In a pioneering work, the duality of wettability and slip length was challenged and flow optimization on a hydrophobic surface was performed to obtain stick and proposing methods to tune the surface wettability by altering the structure of the solid and the fluid at the interface. This understanding of interfacial phenomena from a multiscale approach gives one the ability to tweak surfaces to make them work according to the desired application.At the device level, research was conducted both theoretically and experimentally, to decipher the interdependence between the structure of electric double layer formation and the structure of the fluid at the interface under dynamic conditions. The analysis provides a road map for optimizing electrokinetic energy conversion efficiency. At the system level, the research focuses on wind energy conversion and harvesting solar thermal energy.
+
+
+
+All Publications
+
+
+Molecular self-assembly Enables Tuning of Nanopores in Atomically Thin Graphene Membranes for Highly Selective Transport
+by
+Jang D., Bakli C. , Chakraborty S. , Karnik R.  Advanced Materials  2108940- (2022)
+
+Nonlinear Amplification in Electrokinetic Pumping in Nanochannels in the Presence of Hydrophobic Interactions
+by
+Chakraborty S., Chatterjee D. , Bakli C.  Physical Review Letters 110 184503- (2013)
+
+Substrate wettability guided oriented self assembly of Janus particles
+by
+Banik M., Sett S., Bakli C., Raychaudhuri A.K., Chakraborty S., Mukherjee R.  Scientific Reports 11 1182- (2021)
+
+Upstream events dictate interfacial slip in geometrically converging nanopores
+by
+Mondal N., Chaudhuri A. , Bakli C. , Chakraborty S.  The Journal of Chemical Physics 16 164709-164709 (2021)
+
+Mechanistic insights into surface contribution towards heat transfer in a nanofluid
+by
+Singh A., Lenin R., Bari N.K., Bakli C., Bera C.  Nanoscale Advances 2 3507-3513 (2020)
+
+Anomalous interplay of slip, shear and wettability in nanoconfined water
+by
+Bakli C., Chakraborty S.  Nanoscale 11 11254-11261 (2019)
+
+Mimicking Wettability Alterations using Temperature Gradient for Water Nanodroplets
+by
+Bakli C., Pd S. , Chakraborty S.  Nanoscale 9 12509-12515 (2017)
+
+l Separation of Polymers in Nanochannels: Combined Influence of Wettability and Structure.
+by
+Pd S., Bakli C. , Chakraborty S.  Journal of Polymer Science, Part B: Polymer Physics 54 2118-2125 (2016)
+
+Rapid capillary filling via ion-water interactions over nanoscale
+by
+Bakli C., Chakraborty S.  Nanoscale 8 6535- (2016)
+
+Slippery to Sticky Transition of Hydrophobic Nanochannelsna
+by
+Bakli C., Chakraborty S.  Nano Letters 15 7497-7502 (2015)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+An interdisciplinary approach to Sustainable Energy Transition to Equitable Systems: The
+Role of Solar Energy and Thermal Storage within the UK-India contexts
+Scheme for Promotion of Academic and Research Collaboration (SPARC), Apex Committee of SPARC, Ministry of Education
+Understanding the heterogeneous vapour condensation and diffusion of gas mixtures in semiconductor equipment using molecular level simulation
+LAM Research Corporation
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Centre of Excellence on Energy Aware Urban Infrastructure
+Science and Engineering Research Board (SERB)
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+Development of Polymer Composite-Based Strain Sensors
+Ministry of Electronics and Information Technology
+Kotak-IITM Save Energy Mission (KISEM) spoke at IIT Kharagpur
+INDIAN INSTITUTE OF TECHNOLOGY MADRAS
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Abhirup Chaudhuri
+
+Area of Research:
+Microfluidics and Nanofluidics
+
+
+
+
+
+Anirban Roy
+
+Area of Research:
+Multiphase Microfluidics
+
+
+
+
+
+Diptesh Biswas
+
+Area of Research:
+Droplet Dynamics on Surfaces
+
+
+
+
+
+Ekta Tayal
+
+Area of Research:
+Multiphase Microfluidics
+
+
+
+
+
+Kunderu Pallavi
+
+Area of Research:
+Multiphase Flow
+
+
+
+
+
+Patwari Aditya Shivaji
+
+Area of Research:
+Microfluidics
+
+
+
+
+
+Pratim Biswas
+
+Area of Research:
+Environmental impact on health and wellbeing
+
+
+
+
+
+Rahul Roy
+
+Area of Research:
+Microfluidics and Nanofluidics
+
+
+
+
+
+Raju Mullick
+
+Area of Research:
+Environmental Neuorscience
+
+
+
+
+
+Shashi Rastogi
+
+Area of Research:
+Thermal management of devices
+
+
+
+
+
+Souhardya Modak
+
+Area of Research:
+Solar Energy Engineering
+
+
+
+
+
+Souparna Chakraborty
+
+Area of Research:
+Building Energy and District Cooling with Renewable Energy Integration
+
+
+
+
+
+Souradeep Satpathy
+
+Area of Research:
+Nanotechnology and Energy Materials
+
+
+
+
+
+Subradip Debnath
+
+Area of Research:
+Microfluidics
+
+
+
+
+
+Vikash Chandra
+
+Area of Research:
+Building Energy
+
+
+
+
+
+Vinay Arya
+
+Area of Research:
+Microfluidics and Nanofluidics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Associate West Bengal Academy of Science and Technology
+
+Outstanding Reviewer 2023
+
+Faculty Excellence Award
+
+J C Ghosh Award
+
+Institute Silver Medal IIT KGP
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Looking for interns proficient in coding |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+Optimizing Effectiveness of Double Pipe Heat Exchanger Using Nanofluids and Different Porous Fins Arrangements
+by
+Kumar A., Arya V. , Bakli C. ASME POWER 2021  - (Accepted/In-Press)
+
+Optimizing Water Harvesting on Bioinspired Surfaces: A Mesoscopic Perspective
+by
+Chakraborty S., Chaudhuri A. , Bakli C. ASME POWER 2021  - (Accepted/In-Press)
+
+Modeling Flow Dynamics of the Microchannel Heat Sinks Using Physics Informed Neural Network
+by
+Arya V., Roy  . , Sujith A. , Bakli C. International Conference on Applied Energy (ICAE) 2024, Niigata, Japan  - (2024)
+
+A Novel Core Annular Flow Inducing Device for Energy-Efficient Transportation of High Viscous Oil
+by
+Tayal E., Das G. , Bakli C. , Ray S. AIChE Annual Meet -2024  - (2024)
+
+Nanofluid-Induced Droplet Pinch-Off during Liquid-Liquid Flow in Mesoscale
+by
+Kunderu P., Das G. , Bakli C. , Ray S. AIChE Annual Meet-2024  - (2024)
+
+Thermographic Sensing of Benard-Cell Convection: Investigating Heat Transfer and Fluid Dynamics in Rectangular Containers with Free Surfaces
+by
+Rastogi S., Sohaliya,   . , Bakli C. "10th World Conference on Experimental Heat Transfer, fluid Mechanics and Thermodynamics  26-30 August 2024, Rhodes Island, Greece"  - (2024)
+
+Physics Informed Neural Network based Modelling of Microchannel Flow Dynamics
+by
+Arya V., Roy  . , Shajith A. , Bakli C. Bulletin of the American Physical Society DFD  - (2024)
+
+Tuning the dynamic wetting characteristics of a sessile droplet on a metallic platform through surfactant additives under ambient cooling
+by
+Debnath S., Roy  . , Patwari A. , Bakli C. , Chakraborty S. Proceedings of the 2nd International Conference on Fluid, Thermal and Energy Systems June 6-8, 2024, NIT Calicut, Kerala, India"  - (2024)
+
+Tuning the dynamic wetting characteristics of a sessile droplet on a metallic platform through surfactant additives under ambient cooling
+by
+Debnath S., Roy A. , Patwari A. , Chakraborty S. , Bakli C. Tuning the dynamic wetting characteristics of a sessile droplet on a metallic platform through surfactant additives under ambient cooling  - (2024)
+
+Utilizing Phase Change Material Integration for Passive Cooling in Direct Heat Gain Walls
+by
+Chandra V., Bakli C., Anand P. BuildSys 2023 - Proceedings of the10th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation  503-508 (2023)
+
+Passive building cooling using tree-shaped converging microchannel nets
+by
+Chakraborty S., Mondal N., Bakli C. AIP Conference Proceedings 2584 - (2023)
+
+Effect of surface roughness in parallel plate micro channels with varying aspect ratios: A multiscale modeling approach
+by
+Chaudhuri A., Mondal N., Bakli C., Chakraborty S. AIP Conference Proceedings 2584 - (2023)
+
+Optimization of Building Façade for Passive Thermal Management: A Machine Learning Based Simulation Study for Kolkata, India
+by
+Chakraborty S., Arya V., Ss S.S., Bakli C. BuildSys 2022 - Proceedings of the 2022 9th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation  413-418 (2022)
+
+Effect of Porous Walls and Nanofluids on the Thermo-Hydraulic Performance of Tapered Double-Layered Microchannel Heat Sink
+by
+Kumar A., Bakli C. American Society of Mechanical Engineers, Power Division (Publication) POWER 2022-July - (2022)
+
+Optimizing effectiveness of double pipe heat exchanger using nanofluid and different porous fins arrangement
+by
+Kumar A., Arya V., Bakli C. American Society of Mechanical Engineers, Power Division (Publication) POWER 2021-July - (2021)
+
+Optimizing water harvesting on bioinspired surfaces: A mesoscopic perspective
+by
+Chakraborty S., Chaudhuri A., Bakli C. American Society of Mechanical Engineers, Power Division (Publication) POWER 2021-July - (2021)
+
+Passive Building Cooling Using Tree-Shaped Converging Microchannel Nets.
+by
+Chakraborty S., Mondal N. , Halder P. ,  Sarkar P. , Bakli C. International Conference on Recent Advances in Fluid and Thermal Sciences  - (2021)
+
+Effect of Surface Roughness in Parallel Plate Micro Channels with Varying Aspect Ratios: A Multiscale Modeling Approach.
+by
+Chaudhuri A.,  Mondal N. , Bakli C. International Conference on Recent Advances in Fluid and Thermal Sciences  - (2021)
+
+Analysis of Performance of Soft Pelton Turbine Buckets with Hydrodynamic Slip for Small Scale Applications
+by
+Chate H., Kumar A. , Sarkar P. , Bakli C. Proceedings of the 7th International and 45th National Conference on Fluid Mechanics and Fluid Power (FMFP)  - (2018)
+
+Dynamics of Droplet Impingement on Liquid Infused Surfaces: Tuning Surfaces for Simultaneous Reduction of Rebound and Hysteresis
+by
+Bandopadhyay S., Bakli C. , Mukherjee R. , Chakraborty S. 71st Annual Meeting of the APS Division of Fluid Dynamics  - (2018)
+
+Dynamics of Droplet Impingement on Liquid Infused Surfaces: Tuning Surfaces for Simultaneous Reduction of Rebound and Hysteresis
+by
+Bandopadhyay S., Bakli C. , Mukherjee R. , Chakraborty S. 71st Annual Meeting of the APS Division of Fluid Dynamics  - (2018)
+
+Journal
+
+Hydrodynamic analysis of core annular flow with a viscoplastic lubricant
+by
+Tayal E., Ray S., Bakli C., Das G. International Journal of Multiphase Flow 182 - (2025)
+
+Electrokinetic energy harvesting over nanometer and sub-nanometer scales
+by
+Chakraborty S., Bakli C., Roy D., Chaudhuri A., Guha A., Patwari A. Applied Physics Reviews 12 - (2025)
+
+Nanofluid induced continuous production of monodispersed plugs during biphasic liquid flow in meso-scale
+by
+Pallavi K., Koshy A., Das G., Bakli C., Ray S. Chemical Engineering and Processing - Process Intensification 209 - (2025)
+
+Confinement and wettability-driven dispersed phase hydrodynamics in cross-flow jets at low velocity and density ratios
+by
+Mondal N., Biswas D., Mukherjee R., Bakli C. Physics of Fluids 37 - (2025)
+
+Interplay of fluid rheology and micro-patterning toward modulating draining characteristics on an inclined substrate
+by
+Das A., Kumar A., Bakli C. Physics of Fluids 36 - (2024)
+
+Interplay of roughness and wettability in microchannel fluid flows Elucidating hydrodynamic details assisted by deep learning
+by
+Mondal N., Arya V., Sarangi P., Bakli C. Physics of Fluids 36 - (2024)
+
+Passive fractionating mechanism for oil spill using shear-wettability modulation
+by
+Arya V., Chaudhuri A., Bakli C. Nanoscale 16 13885-13894 (2024)
+
+Estimating water transport in carbon nanotubes: a critical review and inclusion of scale effects
+by
+Karim K.E., Barisik M., Bakli C., Kim B. Physical Chemistry Chemical Physics 26 19069-19082 (2024)
+
+Revisiting the Young s Model for Ferrofluid Droplets: Magnetowetting or Magneto-dewetting?
+by
+Bhattacharjee D., Chakraborty S. , Bakli C. Colloids and Surfaces A 691 133878- (2024)
+
+Modulating fluid rheology and confinement toward augmenting the performance of a double layered microchannel heat sink
+by
+Kumar A., Das A., Bakli C. Heat Transfer 53 1190-1219 (2024)
+
+Unveiling the Potential of Metal-Organic Frameworks: Nucleation-Induced Strain Activating Electrocatalytic Water Splitting
+by
+Aashi N., Chaudhuri A., Krishankant N., Pundir V., Ahmed Z., Bera C., Bakli C., Bagchi V. ACS Sustainable Chemistry and Engineering 12 14276-14287 (2024)
+
+Ion-Solvent Interactions under Confinement Hold the Key to Tuning the DNA Translocation Speeds in Polyelectrolyte-Functionalized Nanopores
+by
+Kumar A., Chakraborty S. , Bakli C. Langmuir 40 7300-7309 (2024)
+
+Ion-Solvent Interactions under Confinement Hold the Key to Tuning the DNA Translocation Speeds in Polyelectrolyte-Functionalized Nanopores
+by
+Kumar A., Bakli C., Chakraborty S. Langmuir 40 7300-7309 (2024)
+
+How does the diurnal biological clock influence electrokinetics in a living plant?
+by
+Guha A., Bandyopadhyay S., Bakli C., Chakraborty S. Physics of Fluids 36 - (2024)
+
+How Does the Diurnal Biological Clock Influence Electrokinetics in a Living Plant?
+by
+Guha A., Bandyopadhyay S. , Chakraborty S. , Bakli C. Physics of Fluids 36 052015- (2024)
+
+Systematic design of tree-like branching network microchannel heat sinks for enhanced heat transfer with nanofluids
+by
+Rastogi S., Mondal N., Bakli C. Applied Thermal Engineering 257 - (2024)
+
+Wettability-modulated behavior of polymers under varying degrees of nano-confinement
+by
+Arya V., Chaudhuri A., Bakli C. Journal of Chemical Physics 160 - (2024)
+
+Non-monotonic variation in the streaming potential in polyelectrolyte grafted nanochannels mediated by ion partitioning effects
+by
+Patwari A., Kumar A., Bakli C., Chakraborty S. Analytica Chimica Acta 1321 - (2024)
+
+Non-Monotonic Variation in the Streaming Potential in Polyelectrolyte Grafted Nanochannels Mediated by Ion Partitioning Effects
+by
+Patwari A., Kumar A. , Chakraborty S. , Bakli C. Analytica Chimica Acta 1321 342997- (2024)
+
+Non-trivial thermal and rheological behaviour of complex nanofluids in bifurcated micro-confinements
+by
+Rastogi S., Mondal N., Bakli C. Thermal Science and Engineering Progress 47 - (2024)
+
+Capillary filling dynamics in closed-end carbon nanotubes Defying the classical Lucas-Washburn paradigm
+by
+Chaudhuri A., Arya V., Bakli C., Chakraborty S. Journal of Chemical Physics 161 - (2024)
+
+Capillary Filling Dynamics in Closed-End Carbon Nanotubes - Defying the Classical Lucas-Washburn Paradigm
+by
+Chaudhuri A., Arya V. , Bakli C. , Chakraborty S. Journal of Chemical Physics 161 184702- (2024)
+
+A 2.5 V In-Plane Flexi-Pseudocapacitor with Unprecedented Energy and Cycling Efficiency for All-Weather Applications
+by
+Yadav P., Samanta K., Arya V., Biswas D., Kim H.-S., Bakli C., Jung H.Y., Ghosh D. Small  - (2024)
+
+Carbonized Cotton Fibers for Ultrahigh Power-Density Electrokinetic Energy Harvesting
+by
+Saha K., Deka J., Kumar A., Mondal M., Bora B.R., Bakli C., Sood A.K., Chakraborty S., Raidongia K. ACS Applied Energy Materials 7 176-185 (2024)
+
+Carbonized Cotton Fibres for Ultra-High Power-Density Electrokinetic Energy Harvesting
+by
+Chakraborty S., Bakli C. , Saha K. , Deka K. , Kumar A. , Mondal M. , Bora B.  R., Sood A. , Raidongia K. ACS Applied Energy Materials 7 176-185 (2024)
+
+Carbonized Cotton Fibres for Ultra-High Power-Density Electrokinetic Energy Harvesting
+by
+Saha K., Deka K. , Kumar A. , Mondal M. , Bora B.  R., Sood A. , Raidongia K. , Chakraborty S. , Bakli C. ACS Applied Energy Materials 7 176-185 (2024)
+
+Flow rectification in a micro-nanochannel junction: Interplay of channel geometry and interfacial properties for directional transport
+by
+Mondal N., Bakli C. European Journal of Mechanics, B/Fluids 104 8-16 (2024)
+
+Applied Electric Field Effects on Diffusivity and Electrical Double-Layer Thickness
+by
+Masuduzzaman M., Bakli C., Barisik M., Kim B. Small 20 - (2024)
+
+To spill or not: Short-time pouring dynamics of a toppled liquid bottle
+by
+Roy A., Kumar A., Ray S., Das G., Bakli C. Physics of Fluids 36 - (2024)
+
+A facile design of porous heat sink optimized thermodynamically for thermo-hydraulic performance
+by
+Kumar A., Debnath S., Bakli C. Applied Thermal Engineering 250 - (2024)
+
+Renewable energy potential towards attainment of net-zero energy buildings status   A critical review
+by
+Christopher S., Vikram M.P., Bakli C., Thakur A.K., Ma Y., Ma Z., Xu H., Cuce P.M., Cuce E., Singh P. Journal of Cleaner Production 405 - (2023)
+
+Mapping Fluid Structuration to Flow Enhancement in Nanofluidic Channels
+by
+Chakraborty S., Agarwal A. , Arya V. , Golani B. , Bakli C. Journal of Chemical Physics 158 21470- (2023)
+
+COUPLED EFFECT OF VARIABLE WETTABILITY AND BODY FORCE ON FLUID FLOW THROUGH NANOCHANNELS: A MULTISCALE APPROACH
+by
+Chaudhuri A., Arya V., Bakli C. Computational Thermal Sciences 15 37-47 (2023)
+
+Coupling solute interactions with functionalized graphene membranes: towards facile membrane-level engineering
+by
+Arya V., Chaudhuri A., Bakli C. Nanoscale 139 - (2022)
+
+Understanding the mechanics of complex topology of the 3D printed Anthill architecture
+by
+Kushwaha B., Kumar A., Ambekar R.S., Arya V., Negedu S.D., Bakshi D., Olu F.E., Sastri Ayyagari R., Pal V., Sadasivuni K.K., Pugno N.M., Bakli C., Tiwary C.S. Oxford Open Materials Science 2 - (2022)
+
+Molecular self-assembly Enables Tuning of Nanopores in Atomically Thin Graphene Membranes for Highly Selective Transport
+by
+Jang D., Bakli C. , Chakraborty S. , Karnik R. Advanced Materials  2108940- (2022)
+
+Molecular Self-Assembly Enables Tuning of Nanopores in Atomically Thin Graphene Membranes for Highly Selective Transport
+by
+Jang D., Bakli C., Chakraborty S., Karnik R. Advanced Materials 34 - (2022)
+
+Interplay of wettability and confinement enhancing the performance of heat sinks
+by
+Kumar A., Bakli C. Applied Thermal Engineering 214 - (2022)
+
+Substrate wettability guided oriented self assembly of Janus particles
+by
+Banik M., Sett S., Bakli C., Raychaudhuri A.K., Chakraborty S., Mukherjee R. Scientific Reports 11 1182- (2021)
+
+Upstream events dictate interfacial slip in geometrically converging nanopores
+by
+Mondal N., Chaudhuri A., Bakli C., Chakraborty S. Journal of Chemical Physics 154 - (2021)
+
+Upstream events dictate interfacial slip in geometrically converging nanopores
+by
+Mondal N., Chaudhuri A. , Bakli C. , Chakraborty S. The Journal of Chemical Physics 16 164709-164709 (2021)
+
+Mechanistic insights into surface contribution towards heat transfer in a nanofluid
+by
+Singh A., Lenin R., Bari N.K., Bakli C., Bera C. Nanoscale Advances 2 3507-3513 (2020)
+
+Mechanistic insights of the surface contribution towards heat transfer in a nanofluid
+by
+Singh A., Lenin R. , Bari N.  K., Bakli C. , Bera C. Nanoscale Advances  - (2020)
+
+Anomalous interplay of slip, shear and wettability in nanoconfined water
+by
+Bakli C., Chakraborty S. Nanoscale 11 11254-11261 (2019)
+
+Anomalous Interplay of Slip, Shear and Wettability in Nanoconfined Water
+by
+Bakli C., Chakraborty S. Nanoscale 11 11254-11261 (2019)
+
+Mimicking Wettability Alterations using Temperature Gradient for Water Nanodroplets
+by
+Bakli C., Pd S. , Chakraborty S. Nanoscale 9 12509-12515 (2017)
+
+Rapid capillary filling via ion-water interactions over nanoscale
+by
+Bakli C., Chakraborty S. Nanoscale 8 6535- (2016)
+
+l Separation of Polymers in Nanochannels: Combined Influence of Wettability and Structure.
+by
+Pd S., Bakli C. , Chakraborty S. Journal of Polymer Science, Part B: Polymer Physics 54 2118-2125 (2016)
+
+Effect of entrapped phase on the filling characteristics of closed-end nanopores
+by
+Bakli C., Chakraborty S. Soft matter 11 161- (2015)
+
+Electrokinetic energy conversion in nanofluidic channels: Addressing the loose ends in nanodevice efficiency
+by
+Bakli C., Chakraborty S. Electrophoresis 36 675- (2015)
+
+Slippery to Sticky Transition of Hydrophobic Nanochannelsna
+by
+Bakli C., Chakraborty S. Nano Letters 15 7497-7502 (2015)
+
+Nonlinear Amplification in Electrokinetic Pumping in Nanochannels in the Presence of Hydrophobic Interactions
+by
+Chakraborty S., Chatterjee D. , Bakli C. Physical Review Letters 110 184503- (2013)
+
+Effect of presence of salt on the dynamics of water in uncharged nanochannels
+by
+Bakli C., Chakraborty S. The Journal of chemical physics 138 054504- (2013)
+
+Capillary filling dynamics of water in nanopores
+by
+Bakli C., Chakraborty S. Applied Physics Letters 101 153112- (2012)
+
+Patent
+
+A METHOD AND SYSTEM OF NANOFLUID INDUCED CONTINUOUS PRODUCTION OF MONODISPERSED ELONGATED DROPLETS
+by
+Kunderu P., Ray S. , Bakli C. , Das G.   - (2024)
+
+Device for Establishing And Stabilizing Core Annular Flow of High Viscous Liquid for Energy-Efficient Transportation
+by
+Das G., Bakli C. , Ray S. , Tayal E.   - (2024)
+
+Nanopore-Based Fluidic Memristor
+by
+Bakli C., Chakraborty S. , Guha A. , Roy D.   - (2023)
+
+Storage Based Solar Cooker With Sensor-Less Dual-Axis
+by
+Bakli C., Arya V. , Agarwal J. , Khaddeo K.   - (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Micro Green Roofing (IMPRINT-2)
+Energy Harvesting using Droplets on Slippery Surfaces
+Eco-friendly and Energy Efficient Storage of Bio-Hydrogen
+Solar Decathlon India Product Design
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+3D printing of intricate fluid conduits using ceramic particles for fluid flow
+Confinement-inducted Dynamics in Nanoscale Phase Transition
+Indo-Korean Joint Network Centre on Computational Materials
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Aniruddha Guha (2024)
+
+Area of Research:
+Microfluidics and Nanofluidics
+
+Thesis Title:
+Transport in Physiological and Bio-Inspired Ion-Channels: Implications in Plant-Based Energy Harvesting and Nanopore Based Synaptic-Mimics
+
+
+
+
+
+Avinash Kumar (2024)
+
+Area of Research:
+Microfluidics and Nanofluidics
+
+Thesis Title:
+Modulating Interfacial Phenomena over Small Scales for Optimal Energy Conversion, Thermal Management and Biomolecular Analysis
+
+
+
+
+
+Nilanjan Mondal (2024)
+
+Area of Research:
+Thermal Management of Devices
+
+Thesis Title:
+Unravelling Non-Intuitive Links between Bulk and Interfaces for Fluids at Micro and  Nanoscale
+
+
+
+MS
+Students
+
+
+
+Abhirup Chaudhuri (2022)
+
+Area of Research:
+Microfluidics and Nanofluidics
+
+Thesis Title:
+Modulating Nanofluidic Transport via Interfacial Interactions over Molecular Scales
+
+
+
+
+
+Souparna Chakraborty (2023)
+
+Area of Research:
+Building Energy
+
+Thesis Title:
+Optimization of Some Passive Technologies towards an Energy Efficient Building
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+2
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,914 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Artificial Intelligence
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adway Mitra
+
+
+
+
+
+Jiaul Hoque Paik
+
+
+
+
+
+Koustav Rudra
+
+
+
+
+
+Mahesh Mohan M R
+
+
+
+
+
+Plaban Kumar Bhowmick
+
+
+
+
+
+Prabhat Kumar Mishra
+
+
+
+
+
+Somdyuti Paul
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Jiaul Hoque Paik
+
+
+
+Associate Professor
+
+Artificial Intelligence
+
+
++91-3222-282116
+
+
+jiaul@ai.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Natural Language Pocessing
+
+Artificial Intelligence
+
+Information Retrieval
+
+Big Data Analytics
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I try to get my hands dirty on Machine Learning (a fancy name for statistics + computer programming), Natural Language Processing, Big Data Processing, and ML guided Artificial Intelligence.
+My research objective is to develop mathematical and computational models for data that are simple, stands on comprehensible theoretical foundation and withstand the test of rigorous experimental evaluation. I put considerable effort behind any research work that I do to fulfil the above three criteria.
+I enjoy writing non-trivial and efficient computer program for large data. In fact, thinking about efficient data structures, algorithms and their implementation on real data using a white box programming language is an intrinsic part of my thought process.
+
+
+
+All Publications
+
+
+A Deterministic-Probabilistic Approach to Neural Network Pruning
+by
+Banerjee S., Paik J.  H.  IEEE Transactions on Artificial Intelligence  - (Accepted/In-Press)
+
+A Positive-Unlabeled Learning Approach with Self-correcting Regularized Risk
+by
+Saha S., Hassan A. , Paik J.  H.  IEEE Transactions on Artificial Intelligence  - (Accepted/In-Press)
+
+A Stratified Seed Selection Algorithm for K-means Clustering on Big Data
+by
+Bajpai N., Paik J.  H., Sarkar S.  IEEE Transactions on Artificial Intelligence  - (Accepted/In-Press)
+
+A wrapper feature selection approach using Markov blankets
+by
+Hassan A., Paik J.  H., Khare S.  R.  Pattern Recognition  - (2025)
+
+Balanced Seed Selection for K-means Clustering with Determinantal Point Process
+by
+Bajpai N., Paik J.  H., Sarkar S.  Pattern Recognition  - (Accepted/In-Press)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Atif Hassan
+
+Area of Research:
+Machine learning and Deep learning with applications
+
+
+
+
+
+Debjani Mazumder
+
+Area of Research:
+Educational Data Mining
+
+
+
+
+
+Dipannita Podder
+
+Area of Research:
+Search Engines
+
+
+
+
+
+Dipojjwal Ghosh
+
+Area of Research:
+marketing analytics
+
+
+
+
+
+Namita Bajpai
+
+Area of Research:
+Artificial Intelligence
+
+
+
+
+
+Nazeer Haider
+
+Area of Research:
+Machine Learning
+
+
+
+
+
+Sayantan Saha
+
+Area of Research:
+Machine Learning
+
+
+
+
+
+Soumyadipta Banerjee
+
+Area of Research:
+Deep Learning
+
+
+
+
+
+Sudip Kumar Bhattacharya
+
+Area of Research:
+Complex system simulation
+
+
+
+
+
+Trishita Mukherjee
+
+Area of Research:
+Graph Machine Learning
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Research Excellence in Academia, Google USA
+
+Best paper in ACM SIGIR ICTIR, Delaware, USA
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+A Deterministic-Probabilistic Approach to Neural Network Pruning
+by
+Banerjee S., Paik J.  H. IEEE Transactions on Artificial Intelligence  - (Accepted/In-Press)
+
+A Positive-Unlabeled Learning Approach with Self-correcting Regularized Risk
+by
+Saha S., Hassan A. , Paik J.  H. IEEE Transactions on Artificial Intelligence  - (Accepted/In-Press)
+
+A Stratified Seed Selection Algorithm for K-means Clustering on Big Data
+by
+Bajpai N., Paik J.  H., Sarkar S. IEEE Transactions on Artificial Intelligence  - (Accepted/In-Press)
+
+Balanced Seed Selection for K-means Clustering with Determinantal Point Process
+by
+Bajpai N., Paik J.  H., Sarkar S. Pattern Recognition  - (Accepted/In-Press)
+
+A wrapper feature selection approach using Markov blankets
+by
+Hassan A., Paik J.  H., Khare S.  R. Pattern Recognition  - (2025)
+
+A Highly accurate machine-learning model to predict the cocoon shell weight of Tasar silkworm Antheraea mylitta
+by
+Alam K., Paik J.  H., Saha S. , Suresh R.  V. Agricultural Research  - (2024)
+
+Gender tagging of named entities using retrieval-assisted multi-context aggregation: An unsupervised approach
+by
+Das S., Paik J.H. Journal of the Association for Information Science and Technology 74 461-475 (2023)
+
+Researcher Influence Prediction (ResIP) using Academic Genealogy Network
+by
+Singh D. K., Bhowmick P.  K., Paik J.  H. Journal of Informetrics  0-0 (2023)
+
+Truncated Models for Probabilistic Weighted Retrieval
+by
+Paik J.H., Agrawal Y., Rishi S., Shah V. ACM Transactions on Information Systems 40 - (2022)
+
+Context-sensitive gender inference of named entities in text
+by
+Das S., Paik J.H. Information Processing and Management 58 - (2021)
+
+Parameterized Decay Model for Information Retrieval
+by
+Jiaul Paik ACM Transactions on Intelligent Systems and Technology 7 27:1--27:21 (2016)
+
+A Pólya Urn Document Language Model for Improved Information Retrieval
+by
+Ronan Cummins, Jiaul Paik, Yuanhua Lv ACM Transactions on Information Systems 33 21:1--21:34 (2015)
+
+Incremental blind feedback: An effective approach to automatic query expansion
+by
+Jiaul Paik, Dipasree Pal, Swapan Parui ACM Transactions on Asian Language Information Processing 13 13:1-13:22 (2014)
+
+Effective and Robust Query-Based Stemming
+by
+Jiaul Paik, Swapan Parui, Dipasree Pal, Stephen Robertson ACM Transactions on Information Systems 31 18:1--18:29 (2013)
+
+A Fast Corpus-Based Stemmer
+by
+Jiaul Paik, Swapan Parui ACM Transactions on Asian Language Information Processing 10 8:1--8:16 (2011)
+
+GRAS: An effective and efficient stemming algorithm for information retrieval
+by
+Jiaul Paik, Mandar Mitra, Swapan Parui, Kalervo Jarvelin ACM Transactions on Information Systems 29 19:1--19:24 (2011)
+
+Conferences
+
+RCAP: Robust, Class-Aware, Probabilistic Dynamic Dataset Pruning
+by
+Hassan A., Khare S. , Paik J.  H. Uncertainty in Artificial Intelligence  - (2025)
+
+SPvR: Structured Pruning via Ranking
+by
+Hassan A., Paik J.  H., Khare S. Uncertainty in Artificial Intelligence (UAI)  - (2025)
+
+Subclass-Aware Inclusive Classifier via Repulsive Hidden Strata
+by
+Bajpai N., Paik J.  H., Sarkar S. ACM CIKM  - (2025)
+
+Wide2Long: Learning Lens Compression and Perspective Adjustment for Wide-Angle to Telephoto Translation
+by
+Banerjee S., Paik J.  H., Sen D. IEEE/CVF International Conference on Computer Vision (ICCV)  - (2025)
+
+Learning Query Token Importance for Effective Document  Retrieval with Verbose Queries
+by
+Podder D., Paik J.  H., Mitra P. Forum for Information Retrieval Evaluation (FIRE)  - (2024)
+
+A Weighted Retrieval Model for Large Collections under the  Exceedance over Relevant Extremes
+by
+Podder D., Paik J.  H., Mitra P. Forum for Information Retrieval Evaluation  - (2024)
+
+A Graph Neural Network Model for Concept Prerequisite Relation Extraction
+by
+Mazumder D., Paik J.  H., Basu A. ACM CIKM  - (2023)
+
+Neural language model based attentive term dependence model for verbose query
+by
+Podder D., Paik J.  H., Mitra P. Association for the Advancement of Artificial Intelligence (AAAI)  - (2023)
+
+Resilience of Named Entity Recognition Models Under Adversarial Attack
+by
+Das S., Paik J.H. DADC 2022 - 1st Workshop on Dynamic Adversarial Data Collection, Proceedings of the Workshop  1-6 (2022)
+
+Assessment of Complexity Level in Decision Making: An Eye-Tracking Study
+by
+Nasreen S., Roy A.  K., Joshi P. , Singh N. , Guha R. , Paik J.  H. IEEE Conference of Engineering in Medicine & Biology Society (EMBC)  - (2019)
+
+Retrievability in API-Based "Evaluation as a Service"
+by
+Paik J. H., Lin J. ACM International Conference on the Theory of Information Retrieval  91-94 (2016)
+
+Using Zero-Resource Spoken Term Discovery for Ranked Retrieval
+by
+White J., Oard D. , Jansen A. , Paik J.  H., Sankepally R. NAACL  - (2015)
+
+A Probabilistic Model for Information Retrieval Based on Maximum Value Distribution
+by
+Paik J. H. ACM SIGIR  585-594 (2015)
+
+A Fixed-Point Method for Weighting Terms in Verbose Informational Queries
+by
+Paik J. H., Oard D. ACM CIKM  131-140 (2014)
+
+Assessing the Reliability and Reusability of an E-discovery Privilege Test Collection
+by
+Vinjumur J., Oard D. , Paik J.  H. ACM SIGIR  1047-1050 (2014)
+
+A Novel TF-IDF Weighting Scheme for Effective Ranking
+by
+Paik J. H. ACM SIGIR  343-352 (2013)
+
+A Novel Corpus-based Stemming Algorithm using Co-occurrence Statistics
+by
+Paik J. H., Pal D. , Parui S.  K. ACM SIGIR  863-872 (2011)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Direct-To-Home (DTH) SWAYAM Prabha
+Efficient Selective Search Architecture for Large Data
+Behavior Modeling in Multi-sensor Environments -- Integrating Environment Sensing, Human Sensing and Social Sensing for Rich Insights
+Integrated Information System and Knowledge Discovery Platform for ONGC
+AI for Digital Transformation
+Behavior Modeling in Multi-sensor Environments - Integrating Environment Sensing, Human Sensing & Social Sensing for Rich Insights - Smart Classroom
+TCS ION Industry Honor Certification Product: Big Data Analytics Advanced
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Automated Evaluation and Feedback Generation for Personalized Learning
+AWS:NAIRP:Creating a Collateral for Supporting Popular ML Applications on AWS Infrastructure through National AI Resource Platform
+Development of a Suite of Indigenous Assistive Systems and Tools for the Disabled Community in India (Project ID: 6087)
+Development of a Suite of Indigenous Assistive Systems and Tools for the Disabled Community in India - sub-project at IIT KGP (Project ID: 6087)
+Enhancing User Experience in Digital Library with Metadata Knowledge Graph
+House, Road and Well-being- A Quasi-experimental Analysis of PMGSY and PMAY(G) on Household and Community Level Wellbeing
+Identification of reusable economic indicators using enhanced satellite imagery and multi modal multi tasking deep learning method
+Setting up of Teaching Learning Centre for Pedagogy Design & Research
+Structural Utility of Migrant Labor Network: Analyzing COVID Disrupted Labor Market Network in the Informal Sector
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Dhananjay Kumar Vijay Singh Antarvaso Devi (2025)
+
+Area of Research:
+Text and Network Mining
+
+Thesis Title:
+Trend Analysis and Predictive Modelling in Academic Genealogy Networks
+
+
+
+
+
+Sudeshna Das (2023)
+
+Area of Research:
+Educational Information Retrieval
+
+Thesis Title:
+Automated Gender Bias Identification in Textbooks
+
+
+
+MS
+Students
+
+
+
+Anisha Kumari Nehra (2024)
+
+Area of Research:
+Learner Behavior Modelling
+
+Thesis Title:
+Analyzing Student Behavior on Video Lectures: An Eye Tracking-Based Study
+
+
+
+
+
+Susmita Das (2023)
+
+Area of Research:
+Knowledge Graph for Oil and Gas
+
+Thesis Title:
+Creating a Knowledge Graph for Oil and Gas
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+2
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

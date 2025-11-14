@@ -1,0 +1,1758 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Sukanta Mandal
+
+
+Impact of ligand steric hindrance on phenoxazinone synthase-like reactivity and antibacterial activity of cobalt(III) complexes of N2O donor ligands
+
+Authors :
+(25) Kannan Sree Vidya, Ganesh Yamuna, Nattamai Bhuvanesh, Ayyan Ghosh, Sreeja Dasgupta, Sukanta Mandal, Rajkumar Vasanthkumar, Pakiaraj Gurusaravanan, and Karuppasamy Sundaravel*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New J. Chem., DOI: 10.1039/D5NJ00515A,
+Year :
+2025,
+Post On :
+16-04-2025
+
+
+
+
+Carboxylato-bridged linear trinuclear copper(II) ferromagnetic complexes
+
+Authors :
+(24) A.K. Das, S. Mandal, N. Mukhopadhyay, F. Lloret, R. Mukherjee*
+
+Volumn :
+577,
+Pages :
+122501
+
+Journal :
+Inorg. Chim. Acta, 577, 122501,
+Year :
+2025,
+Post On :
+18-12-2024
+
+Link
+
+
+
+
+Monomeric Fe(III)-Hydroxo and Fe(III)-Aqua Complexes Display Oxidative Asynchronous Hydrogen Atom Abstraction Reactivity
+
+Authors :
+(23) Mofijul Molla, Anannya Saha, Suman K. Barman and Sukanta Mandal*
+
+Volumn :
+30,
+Pages :
+e202401163
+
+Journal :
+Chemistry- A European Journal, 30, e202401163,
+Year :
+2024,
+Post On :
+02-07-2024
+
+Link
+
+Download File
+
+
+
+
+Flavonol dioxygenation catalysed by cobalt(II) complexes supported with 3N(COO) and 4N donor ligands: a comparative study to assess the carboxylate effects on quercetin 2,4-dioxygenase-like reactivity
+
+Authors :
+(22) Nirmalya Podder, Anannya Saha, Suman K. Barman and Sukanta Mandal*
+
+Volumn :
+52,
+Pages :
+11465 - 11480
+
+Journal :
+Dalton Trans., 52, 11465 - 11480,
+Year :
+2023,
+Post On :
+04-07-2023
+
+Link
+
+
+
+
+The effects of metal cofactors on the reactivity of quercetin 2,4-dioxygenase: synthetic model studies with M(II)-complexes (M = Mn, Co, Ni, Cu, Zn) and assessment of the regulatory factors in catalytic efficacy
+
+Authors :
+(21) Nirmalya Podder and Sukanta Mandal*
+
+Volumn :
+51,
+Pages :
+17064–17080
+
+Journal :
+Dalton Trans., 51, 17064–17080,
+Year :
+2022,
+Post On :
+09-10-2022
+
+Link
+
+
+
+
+The impact of secondary coordination sphere engineering on water  oxidation reactivity catalysed by molecular ruthenium complexes:  a next-generation approach to develop advanced catalysts
+
+Authors :
+(20) Ayyan Ghosh, Sreeja Dasgupta, Animesh Kundu and Sukanta Mandal*
+
+Volumn :
+,
+Pages :
+10320–10337
+
+Journal :
+Dalton Trans.,51, 10320–10337,
+Year :
+2022,
+Post On :
+31-05-2022
+
+Link
+
+Download File
+
+
+
+
+Oxygenolysis of a series of copper(II)-flavonolate adducts varying the electronic factors on supporting ligands as a mimic of quercetin 2,4-dioxygenase-like activity
+
+Authors :
+(19) Nirmalya Podder, Subhasis Dey, Anakuthil Anoop,* and Sukanta Mandal*
+
+Volumn :
+51,
+Pages :
+4338 - 4353
+
+Journal :
+Dalton Trans., 51, 4338 - 4353,
+Year :
+2022,
+Post On :
+16-02-2022
+
+Link
+
+Download File
+
+
+
+
+Dangling Carboxylic Group That Participates in O-O Bond Formation Reaction to Promote Water Oxidation Catalyzed by a Ruthenium Complex: Experimental Evidence of an Oxide Relay Pathway
+
+Authors :
+(18) Animesh Kundu, Suman K. Barman, and Sukanta Mandal*
+
+Volumn :
+61,
+Pages :
+1426-1437
+
+Journal :
+Inorg. Chem. 61, 1426-1437,
+Year :
+2022,
+Post On :
+17-12-2021
+
+Link
+
+Download File
+
+
+
+
+Aerobic Oxidation of 2-Aminophenol Catalysed by a Series of Mononuclear Copper(II) Complexes: Phenoxazinone Synthase-like Activity and Mechanistic Study
+
+Authors :
+(17) Nirmalya Podder and Sukanta Mandal*
+
+Volumn :
+44,
+Pages :
+12793-12805
+
+Journal :
+New J. Chem. 44, 12793-12805,
+Year :
+2020,
+Post On :
+30-06-2020
+
+Link
+
+Download File
+
+Abstract
+
+
+
+
+Mononuclear Ruthenium-Based Water Oxidation Catalyst Supported by Anionic, Redox-Non-Innocent Ligand: Heterometallic O-O Bond Formation via Radical Coupling Pathway
+
+Authors :
+(16) Animesh Kundu, Suman Kr Dey, Subhasis Dey, Anakuthil Anoop,* and Sukanta Mandal*
+
+Volumn :
+59,
+Pages :
+1461-1470
+
+Journal :
+Inorg. Chem. 59, 1461-1470,
+Year :
+2020,
+Post On :
+16-12-2019
+
+Link
+
+Download File
+
+Abstract
+
+
+
+
+Cover Feature: Synthesis and Physicochemical Properties of Ruthenium(II) Complexes Having Pentadentate Scaffolds: Water Oxidation Activity and Deactivation Pathway
+
+Authors :
+(15) Animesh Kundu, Srimoyee Khan, Subhasis Dey, Chiranjit Dutta, Anakuthil Anoop, Sukanta Mandal*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Inorg. Chem. 2/2019 136,
+Year :
+2019,
+Post On :
+27-07-2020
+
+Link
+
+Download File
+
+
+
+
+Syntheses and physicochemical properties of ruthenium(II) complexes having pentadentate scaffold: water oxidation activity and deactivation pathway
+
+Authors :
+(14) Animesh Kundu, Srimoyee Khan, Subhasis Dey, Chiranjit Dutta, Anakuthil Anoop, Sukanta Mandal*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Inorg. Chem. 164-177,
+Year :
+2019,
+Post On :
+22-12-2018
+
+Download File
+
+
+
+
+Synthesis, Structure, Spectroscopy and Reactivity of New Heterotrinuclear Water Oxidation Catalysts
+
+Authors :
+(13) Lorenzo Mognon, Sukanta Mandal, Carmen E. Castillo, Jerome Fortage, Florian Molton, Guillem Aromi, Jordi Benet-Buchhlolz, Marie-Noelle Collomb and Antoni Llobet
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemical Science, 7, 3304-3312,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Water Oxidation Catalysis with Nonheme Iron Complexes under Acidic and Basic Conditions: Homogeneous or Heterogeneous?
+
+Authors :
+(12) Dachao Hong, Sukanta Mandal, Yusuke Yamada, Yong-Min Lee, Wonwoo Nam, Antoni Llobet and Shunichi Fukuzumi
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem. 52, 9522-9531,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Protonation Equilibrium and Hydrogen Production by a Dinuclear Cobalt-Hydride Complex Reduced by Cobaltocene with Trifluoroacetic Acid
+
+Authors :
+(11) Sukanta Mandal, Shinya Shikano, Yusuke Yamada, Yong-Min Lee, Wonwoo Nam, Antoni Llobet and Shunichi Fukuzumi
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Am. Chem. Soc. 135, 15294 - 15297,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Modeling Tyrosinase and Catecholase Activity Using New m-Xylyl Based Ligands with Bidentate Alkylamine Terminal Coordination
+
+Authors :
+(10) Sukanta Mandal, Jhumpa Mukherjee, Francese Lloret, and Rabindranath Mukherjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem. 51, 13148-13161,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Cobalt Analogs of Ru-Based Water Oxidation Catalysts: Overcoming Thermodynamic Instability and Kinetic Lability to Achieve Electrocatalytic O2 Evolution
+
+Authors :
+(9) Matthew L. Rigsby, Sukanta Mandal, Wonwoo Nam, Lara C. Spencer, Antoni Llobet and Shannon S. Stahl
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemical Science, 3, 3058-3062,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Catalytic Four-Electron Reduction of O2 via Rate-Determining Proton-Coupled Electron Transfer to a Dinuclear Cobalt-µ-1,2-peroxo Complex
+
+Authors :
+(8) Shunichi Fukuzumi, Sukanta Mandal, Kentaro Mase, Kei Ohkubo, Hyejin Park, Jordi Benet-Buchholz, Wonwoo Nam and Antoni Llobet
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Am. Chem. Soc. 134, 9906-9909,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+A Molecular Ruthenium Catalyst With Water-Oxidation Activity Comparable to that of Photosystem II
+
+Authors :
+(7) Lele Duan, Fernando Bozoglian, Sukanta Mandal, Beverly Stewart, Timofei Privalov, Antoni Llobet and Licheng Sun
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Nature Chemistry, 4, 418-423,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Ligand Influence over the Formation of Dinuclear [2+2] versus Trinuclear [3+3] CuI Schiff Base Macrocyclic Complexes
+
+Authors :
+(6) Arnau Arbuse, Sukanta Mandal, Somnath Maji, Ma Angeles Martinez, Xavier Fontrodona, Diana Utz, Frank W. Heinemann, Sandra Kisslinger, Siegfried Schindler, Xavier Sala and Antoni Llobet
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem. 50, 6878-6889,
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Syntheses, X-ray Structures, and Physicochemical Properties of Phenoxo-Bridged Dinuclear Nickel(II) Complexes: Kinetics of Transesterification of 2-Hydroxypropyl-p-nitrophenyl phosphate
+
+Authors :
+(5) Sukanta Mandal, V. Balamurugan, Francesc Lloret and Rabindranath Mukherjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem. 48, 7544-7556,
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Discrete and 1D Coordination Polymeric Chloro-Bridged Copper(II) Dimers Exhibiting Ferro- and Antiferromagnetic Exchange Coupling: Magneto-Structural Correlations and Non-Covalent Interactions
+
+Authors :
+(4) Sukanta Mandal, Francesc Lloret and Rabindranath Mukherjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chim. Acta. 362, 27-37,
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Modeling Tyrosinase Activity. Effect of Ligand Topology on Aromatic Ring Hydroxylation: An Overview
+
+Authors :
+(3) Anindita De, Sukanta Mandal and Rabindranath Mukherjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Inorg. Biochem. 102, 1170-1189,
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Formation of {CuIII2(?-O)2}2+ Core Due to Dioxygen Reactivity of a Copper(I) Complex Supported by a New Hybrid Tridentate Ligand: Reaction with Exogenous Substrates
+
+Authors :
+(2) Sukanta Mandal, Anindita De and Rabindranath Mukherjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemistry    Biodiversity, 5, 1594-1608,
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+A New Tyrosinase Model With 1,3-bis[(2-dimethylaminoethyl)iminomethyl]benzene: Binuclear Copper(I) and Phenoxo/Hydroxo-Bridged Dicopper(II) Complexes
+
+Authors :
+(1) Sukanta Mandal and Rabindranath Mukherjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chim. Acta. 359, 4019-4026,
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

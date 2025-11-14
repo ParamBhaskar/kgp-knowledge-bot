@@ -1,0 +1,944 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Bioscience and Biotechnology
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Agneyo Ganguly
+
+
+
+
+
+Amit Kumar Das
+
+
+
+
+
+Anindya Sundar Ghosh
+
+
+
+
+
+Arindam Mondal
+
+
+
+
+
+Dibyendu Samanta
+
+
+
+
+
+Mainak Bose
+
+
+
+
+
+Mrinal Kumar Maiti
+
+
+
+
+
+Nihar Ranjan Jana
+
+
+
+
+
+Pinaki Sar
+
+
+
+
+
+Ramkrishna Sen
+
+
+
+
+
+Ranjit Prasad Bahadur
+
+
+
+
+
+Riddhiman Dhar
+
+
+
+
+
+Ritesh Ghosh
+
+
+
+
+
+Ritobrata Goswami
+
+
+
+
+
+Somdeb Bose Dasgupta
+
+
+
+
+
+Soumya De
+
+
+
+
+
+Sudip Kumar Ghosh
+
+
+
+
+
+Vinay Patel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Agneyo Ganguly
+
+
+
+Associate Professor
+
+Bioscience and Biotechnology
+
+
++91-3222-282896
+
+
+agneyo@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Mechanistic studies of RecQ helicases
+
+Protein protein interactions
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+RecQ helicases are ubiquitious proteins required for maintenance of genome stability. In human, five RecQ family helicases have been identified of which, three are associated with genetic disorders like Bloom’s Syndrome, Werner’s syndrome and Rothmund-Thompson syndrome. Out of the five RecQ family helicases, the BLM, WRN and RecQ4 have been extensively studied with respect to DNA binding and unwinding activities. Among the five members of this helicase family, RecQ1 is the least explored helicase in terms of DNA binding and conformational changes associated with DNA recognition and unwinding. RecQ1 is known to unwind variety of substrates like Holliday junctions, forked duplexes and G-quadruplex DNA. Although RecQ1 has not been shown to be associated with any disease, the helicase has vital role in DNA repair and maintaining genome integrity. RecQ1 is the smallest and the most abundant RecQ helicase (72kDa). Diverse studies show that defects in or depletion of RecQ1 impairs cell growth, causes genome instability or induces mitotic catastrophe. RecQ1 is proposed to have a unique role in replication origin firing and nascent DNA synthesis and is critical for replication fork restart. Recently RecQ1 has gained attention due to its role in restoration of stalled replication forks upon DNA damage in association with other DNA repair proteins like PARP1. 
+Our group at IIT Kharagpur is mainly interested in structural and functional characterization of human RecQ1 and understanding the mechanism of unwinding and substrate specificity of human RecQ1 using fluorescence spectroscopic techniques. We are also studying the interactions of human RecQ1 with cellular protein partners that modulate its activity.
+Apart from human RecQ1 we are also trying to functionally characterize the RecQ helicases from human parasite L.donovani, so as to understand the active DNA repair processes in the parasite that involves RecQ helicases.
+
+
+All Publications
+
+
+Efficient coordination between the winged helix domain and the aromatic-rich loop restructures the ATPase domain and facilitates DNA unwinding by human RECQ1
+by
+Das T., Mukhopadhyay S. , Das A.  K., Ganguly A.  Nucleic Acids Research 53 - (2025)
+
+'LeishMan' topoisomerase I: an ideal chimera for unraveling the role of the small subunit of unusual bi-subunit topoisomerase I from Leishmania donovani
+by
+Ganguly A, Das BB, Sen N, Roy A, Dasgupta SB and Majumder HK  Nucleic Acids Res 34 6286-97 (2006)
+
+Residues at the interface between zinc binding and winged helix domains of human RECQ1 play a significant role in DNA strand annealing activity.
+by
+Mukhopadhyay S., Das T. , Bose M. , Jain C.  K., Chakraborty M. , Mukherjee S. , Shikha K. , Das A.  K., Ganguly A.  Nucleic Acids Research 49 11834-11854 (2021)
+
+The catalytic core of Leishmania donovani RECQ helicase unwinds a wide spectrum of DNA substrates and is stimulated by replication protein A.
+by
+Shikha K., Bharath G.  S., Mukhopadhyay S. , Chakraborty M. , Ghosh S. , Khatun S. , De D. , Gupta A.  N., Ganguly A.  The FEBS Journal 289 394-416 (2022)
+
+Human RecQ helicases in transcription-associated stress management: bridging the gap between DNA and RNA metabolism
+by
+Das T., Pal S. , Ganguly A.  Biological Chemistry 402 617-636 (2021)
+
+RecQ family helicases in replication fork remodelling and repair: Opening new avenues towards identification of potential targets for cancer chemotherapy
+by
+Jain C., Mukhopadhyay S. , Ganguly A.  Anticancer Agents in Medicinal Chemistry  - (2020)
+
+Crystal structures of Thermotoga maritima reverse gyrase: inferences for the mechanism of positive DNA supercoiling
+by
+Rudolph MG, Del Toro Duany Y, Jungblut SP, Ganguly A, Klostermeier D  Nucleic Acids Res 41 1058-70 (2013)
+
+Reverse Gyrase Transiently Unwinds Double-Stranded DNA in an ATP-Dependent Reaction
+by
+Ganguly A, Del Toro Duany Y, Klostermeier D  J Mol Biol. 425 32-40 (2013)
+
+ATP independent type IB topoisomerase of Leishmania donovani is stimulated by ATP: an insight into the functional mechanism
+by
+Sengupta S, Ganguly A, Roy A, Bosedasgupta S, D'Annessa I, Desideri A and Majumder HK  Nucleic Acids Res 39 3295-3309 (2011)
+
+The latch modulates nucleotide and DNA binding to the helicase-like domain of Thermotoga maritime reverse gyrase and is required for positive DNA supercoiling
+by
+Ganguly A, Del Toro Duany Y, Rudolph MG and Klostermeier D  Nucleic Acids Res. 39 1789-800 (2011)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Towards understanding the role of Winged Helix domain conformation in substrate selectivity, DNA binding and strand annealing activity of human RECQ1
+Science and Engineering Research Board (SERB)
+Towards understanding the role of Winged Helix domain conformation in substrate selectivity, DNA binding and strand annealing activity of human RECQ1
+Anusandhan National Research Foundation (ANRF)
+TRACER: Synthetic Notch-Driven Monocyte Engineering for Early Detection of Cancer Relapse
+Mercatus Center affiliated with George Mason University
+Understanding the role of RECQ helicase in DNA damage response in L. donovani parasites induced by anti-leishmanial drugs
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arif Uj Jaman
+
+Area of Research:
+Role of RecQ helicase in DNA damage response
+
+
+
+
+
+Ayan Chatterjee
+
+Area of Research:
+RecQ helicase from Leishmania donovani
+
+
+
+
+
+Mayukh Chakraborty
+
+Area of Research:
+RecQ1 interaction with replication protein A
+
+
+
+
+
+Sourav Misra
+
+Area of Research:
+Mechanistic studies of human RECQ1
+
+
+
+
+
+Surasree Pal
+
+Area of Research:
+Modulation of RecQ activity by replication protein A
+
+
+
+
+
+Susmita Ghosh
+
+Area of Research:
+DNA repair in Leishmania parasites
+
+
+
+
+
+Tiyan Biswas
+
+Area of Research:
+Structural and functional studies of human RECQ helicase
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+NASI Young Scientist 2008
+
+INSA Young Scientist 2008
+
+Marie Curie Fellowship 2009
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Efficient coordination between the winged helix domain and the aromatic-rich loop restructures the ATPase domain and facilitates DNA unwinding by human RECQ1
+by
+Das T., Mukhopadhyay S. , Das A.  K., Ganguly A. Nucleic Acids Research 53 - (2025)
+
+The catalytic core of Leishmania donovani RECQ helicase unwinds a wide spectrum of DNA substrates and is stimulated by replication protein A.
+by
+Shikha K., Bharath G.  S., Mukhopadhyay S. , Chakraborty M. , Ghosh S. , Khatun S. , De D. , Gupta A.  N., Ganguly A. The FEBS Journal 289 394-416 (2022)
+
+Plasmid DNA Undergoes Two Compaction Regimes under Macromolecular Crowding
+by
+Khatun S., Singh A. , Shikha K. , Ganguly A. , Gupta A.  N. ACS Macro Letters 11 186-192 (2022)
+
+Residues at the interface between zinc binding and winged helix domains of human RECQ1 play a significant role in DNA strand annealing activity.
+by
+Mukhopadhyay S., Das T. , Bose M. , Jain C.  K., Chakraborty M. , Mukherjee S. , Shikha K. , Das A.  K., Ganguly A. Nucleic Acids Research 49 11834-11854 (2021)
+
+Human RecQ helicases in transcription-associated stress management: bridging the gap between DNA and RNA metabolism
+by
+Das T., Pal S. , Ganguly A. Biological Chemistry 402 617-636 (2021)
+
+RecQ family helicases in replication fork remodelling and repair: Opening new avenues towards identification of potential targets for cancer chemotherapy
+by
+Jain C., Mukhopadhyay S. , Ganguly A. Anticancer Agents in Medicinal Chemistry  - (2020)
+
+Repulsive interaction induces fibril formation and their growth
+by
+Khatun S., Shikha K. , Ganguly A. , Pawar N. , Gupta A.  N. International journal of biological macromolecules 123 20-25 (2019)
+
+Differential contributions of the latch in Thermotoga maritima reverse gyrase to the binding of single-stranded DNA before and after ATP hydrolysis
+by
+Deltoro Y. D., Ganguly A. , Klostermeier D. Biological Chemistry 395 83-93 (2014)
+
+Reverse Gyrase Transiently Unwinds Double-Stranded DNA in an ATP-Dependent Reaction
+by
+Ganguly A, Del Toro Duany Y, Klostermeier D J Mol Biol. 425 32-40 (2013)
+
+Crystal structures of Thermotoga maritima reverse gyrase: inferences for the mechanism of positive DNA supercoiling
+by
+Rudolph MG, Del Toro Duany Y, Jungblut SP, Ganguly A, Klostermeier D Nucleic Acids Res 41 1058-70 (2013)
+
+The latch modulates nucleotide and DNA binding to the helicase-like domain of Thermotoga maritime reverse gyrase and is required for positive DNA supercoiling
+by
+Ganguly A, Del Toro Duany Y, Rudolph MG and Klostermeier D Nucleic Acids Res. 39 1789-800 (2011)
+
+ATP independent type IB topoisomerase of Leishmania donovani is stimulated by ATP: an insight into the functional mechanism
+by
+Sengupta S, Ganguly A, Roy A, Bosedasgupta S, D'Annessa I, Desideri A and Majumder HK Nucleic Acids Res 39 3295-3309 (2011)
+
+Mutational studies reveal lysine 352 on the large subunit is indispensable for catalytic activity of bi-subunit topoisomerase I from Leishmania donovani
+by
+Ganguly A, Sengupta S, Bosedasgupta S, Roy A, Majumder HK Mol Biochem Parasitol 165 57-66 (2009)
+
+Mitochondria-dependent reactive oxygen species-mediated programmed cell death induced by 3,3'-diindolylmethane through inhibition of F0F1-ATP synthase in unicellular protozoan parasite Leishmania donovani
+by
+Roy A, Ganguly A, BoseDasgupta S, Das BB, Pal C, Jaisankar P, Majumder HK Mol Pharmacol 74 1292-307 (2008)
+
+The large subunit of Leishmania topoisomerase I functions as the molecular steer in type IB topoisomerase
+by
+BoseDasgupta S., Ganguly A., Das BB.,  Roy A., Khalkho NVM. and Majumder HK Mol Microbiol 67 31-46 (2007)
+
+Betulinic acid, a catalytic inhibitor of topoisomerase I inhibits ROS mediated apoptotic topo I-DNA cleavable complex formation in prostate cancer cells but does not affect the process of cell death
+by
+Ganguly A., Das BB., Roy A., Sen N., BoseDasgupta S., Mukhopadhayay S. and Majumder HK Cancer Res 67 11848-58 (2007)
+
+'LeishMan' topoisomerase I: an ideal chimera for unraveling the role of the small subunit of unusual bi-subunit topoisomerase I from Leishmania donovani
+by
+Ganguly A, Das BB, Sen N, Roy A, Dasgupta SB and Majumder HK Nucleic Acids Res 34 6286-97 (2006)
+
+Camptothecin-induced imbalance in intracellular cation homeostasis regulates programmed cell death in unicellular hemoflagellate Leishmania donovani
+by
+Sen, N., Das, B. B., Ganguly, A., Mukherjee, T., Bandopadhyay, S., Majumder, H. K J Biol Chem 279 52366-75 (2004)
+
+Conferences
+
+1. Alteration in the winged helix domain dynamics affects substrate binding and unwinding activity of human RECQ1
+by
+Das T., Mukhopadhyay S. , Das A.  K., Ganguly A. Helicase and Nucleic acid based machines  - (2023)
+
+Insertion of a flexible linker alters winged helix domain dynamics affecting substrate binding and unwinding activity of human RECQ1
+by
+Das T., Mukhopadhyay S. , Ganguly A. Helicases and Nucleic Acid-based machines (Online)  - (2021)
+
+The catalytic core of L donovani RecQ functions like a robust helicase that can unwind a wide spectrum of DNA substrates and is stimulated by Replication Protein A
+by
+Shikha K., Bharath G.  S., Mukhopadhyay S. , Ganguly A. Eukaryotic DNA replication and genome maintenance  - (2019)
+
+Mutational analysis reveals interface residues on the Zinc binding and Winged Helix domains of human RECQ1 play significant role in DNA strand annealing activity
+by
+Mukhopadhyay S., Shikha K. , Mukherjee S. , Ganguly A. Eukaryotic DNA replication and genome maintenance  - (2019)
+
+Structural insight into conformational requirement of RecQ C-terminal domain for strand annealing activity of human RecQ1
+by
+Das T., Mukhopadhyay S. , Bose M. , Das A.  K., Ganguly A. The helicase and nucleic acid based machine conference  - (2019)
+
+An insight into molecular mechanism of DNA strand annealing activity of human RecQ1 helicase
+by
+Mukhopadhyay S., Phadke R. , Shikha K. , Ganguly A. IABS 2018  - (2018)
+
+Functional characterization of a BLM-homologue from protozoan parasite Leishmania donovani
+by
+Shikha K., Ghosh S. , Bharat S. , Mukhopadhyay S. , Ganguly A. International Conference on Contemporary Antimicrobial Research  - (2018)
+
+The helicase core like domain of  Leishmania donovani RecQ helicase can recognize and efficiently unwind preferred DNA substrates
+by
+Shikha K., Bharath S. , Mukhopadhyay S. , Ganguly A. EMBO Conference: Helicases and nucleic acid-based machines  - (2017)
+
+Identification and functional characterization of the helicase core domain of RecQ helicase from kinetoplastid parasite Leishmania donovani
+by
+Shikha K., Bharath S. , Mukhopadhyay S. , Ganguly A. TWAS Conference of Young Scientists on Infectious diseases: Biology to intervention strategies  - (2017)
+
+Symposium
+
+Dissecting functional mechanisms of DNA binding and recognition by eukaryotic RecQ helicases
+by
+Ganguly A. Regional Young Investigator's Meeting  - (2019)
+
+Insight into the molecular mechanism of DNA unwinding by RecQ helicase from Leishmania donovani
+by
+Shikha K., Bharath G.  S., Mukhopadhyay S. , Ganguly A. Indo-Brazil Symposium on Biochemistry of Kinetoplastid Parasites  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Participation of Students in the "International Genetically Engineered Machines" Contest (iGEM) 2016
+Towards understanding the modes of DNA binding and unwinding mechanism in human DNA repair helicose RecQ1
+An Insight into the Molecular Interactions Between Human Replication Protein A & Repair Helicase recQ1 & its Significance in DNA Repair
+An Insight into the Functional Mechanism of DNA Repair Helicase RecQ from Leishmania Donovani
+Spore Based Biosensors for Point-of-Care Diagnostics (ICG_2017)
+Towards Understanding the Molecular Interactions Between Human Replication Protein A and Repair Helicase recQ1
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Structural and Functional Characterization of Two-Component NHEJ DNA Repair System of Mycobacterium Tuberculosis
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Kumari Shikha (2022)
+
+Area of Research:
+DNA repair helicases
+
+Thesis Title:
+Functional Characterization of the Catalytic Core of a RecQ Helicase from Protozoan Parasite Leishmania donovani
+
+
+
+
+
+Swagata Mukhopadhyay (2022)
+
+Area of Research:
+DNA repair
+
+Thesis Title:
+Investigating the Molecular Mechanism of DNA Strand Annealing by Human RECQ1 Helicase
+
+
+
+
+
+Tulika Das (2024)
+
+Area of Research:
+Molecular Biology and Biophysics
+
+Thesis Title:
+Structure Based Mechanistic Insights into the Unwinding and Strand Annealing Activities of Human RECQ1 Helicase
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+5
+9
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

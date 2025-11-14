@@ -1,0 +1,7907 @@
+html
+
+
+
+
+<div class="color-palette">
+      <div class="color-option" data-theme="default-theme">Default</div>
+      <div class="color-option" data-theme="dark-theme">Dark</div>
+      <div class="color-option" data-theme="ocean-theme">Ocean</div>
+      <div class="color-option" data-theme="sunset-theme">Sunset</div>
+    </div>
+
+
+
+
+
+
+Apna
+IIT Kharagpur
+
+
++91 3222 282186
+contact.iic@iitkgp.ac.in
+
+<form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success" type="submit">Search</button>
+              </form>
+
+
+
+
+
+
+
+<svg viewBox="0 0 1962 178" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path fill="#3D405B" d="M 0 114 C 118.5 114 118.5 167 237 167 L 237 167 L 237 0 L 0 0 Z" stroke-width="0"></path> <path fill="#3D405B" d="M 236 167 C 373 167 373 128 510 128 L 510 128 L 510 0 L 236 0 Z" stroke-width="0"></path> <path fill="#3D405B" d="M 509 128 C 607 128 607 153 705 153 L 705 153 L 705 0 L 509 0 Z" stroke-width="0"></path><path fill="#3D405B" d="M 704 153 C 812 153 812 113 920 113 L 920 113 L 920 0 L 704 0 Z" stroke-width="0"></path><path fill="#3D405B" d="M 919 113 C 1048.5 113 1048.5 148 1178 148 L 1178 148 L 1178 0 L 919 0 Z" stroke-width="0"></path><path fill="#3D405B" d="M 1177 148 C 1359.5 148 1359.5 129 1542 129 L 1542 129 L 1542 0 L 1177 0 Z" stroke-width="0"></path><path fill="#3D405B" d="M 1541 129 C 1751.5 129 1751.5 138 1962 138 L 1962 138 L 1962 0 L 1541 0 Z" stroke-width="0"></path></svg>
+
+
+
+
+<h1 class="text-white mb-4 pb-2">Apna</h1>
+
+<h3 class="text-white mb-4 pb-2">Indian Institute of Technology Kharagpur</h3>
+
+<p style="color: white;">The motto of IIT Kharagpur is "योगः कर्मसु कौशलम्". This literally translates to "Excellence in action is Yoga", essentially implying that doing your work well is (true) yoga. This can be traced to Sri Krishna's discourse with Arjuna in the Bhagavad Gita. The quote, in the larger context of the Gita, urges man to acquire equanimity because a mind of equanimity allows a man to shed distracting thoughts of the effects of his deeds and concentrate on the task before him. Equanimity is the source of perfection in Karmic endeavours that leads to Salvation.</p>
+
+<a href="#section_2" class="btn custom-btn smoothscroll me-3">Learn more</a>
+
+
+
+
+
+
+
+
+
+start banner
+
+start navigation bar
+
+
+
+
+
+
+
+<a class="navbar-brand" href="#">Hidden brand</a>
+
+
+
+Notices
+
+
+
+Academic
+
+
+
+Administrative
+
+
+
+Hospital
+
+
+
+
+
+<a class="nav-link" href="https://apna.iitkgp.ac.in/web/comp/home">Internal Complaints</a>
+
+<a class="nav-link" href="http://noticeboard.iitkgp.ac.in/complaints" target="_blank">Internal Complaints</a>
+
+Internal Complaints
+
+
+
+
+
+
+end navigation bar
+
+start content section
+
+
+
+
+
+
+Today's Events
+
+
+
+
+Annual General Meeting (A.G.M.) 2025 of Staff Club
+AGM Notice of Staff Club (Reminder cum Corrigendum)
+Amendments to the Academic Calendar 2025-2026
+Notice for Extension  Seminar (ES)
+Notice for Extension  Seminar (ES)
+International Conference Seminar
+
+
+
+
+
+
+
+
+
+
+tabs start
+
+tabs start
+
+
+BCRTH Duty Roster
+BCRTH Visiting Doctors
+SPMSH Doctors
+Notices
+Documents
+
+
+
+
+Doctor
+Mon (08/01)
+Tue (09/01)
+Wed (10/01)
+Thu (11/01)
+Fri (12/01)
+Sat (13/01)
+Sun (14/01)
+Dharitri Goswami
+L
+C
+C
+B
+G
+G
+OFF
+Dharmsheel Gupta
+L
+L
+L
+L
+L
+C
+B
+Indranath Banerjee
+G
+G/OC
+G
+G
+G
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+IS
+Sonali Dhibar
+G
+G
+G
+G/OC
+G
+A
+OFF
+Doctor
+Mon (22/01)
+Tue (23/01)
+Wed (24/01)
+Thu (25/01)
+Fri (26/01)
+Sat (27/01)
+Sun (28/01)
+Dharitri Goswami
+C
+B
+G
+B
+A
+C
+OFF
+Dharmsheel Gupta
+G
+G
+G
+C
+B
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G
+H
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G
+OC
+OFF
+OC
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G
+G/OC
+H
+L
+OFF
+Doctor
+Mon (29/01)
+Tue (30/01)
+Wed (31/01)
+Thu (01/02)
+Fri (02/02)
+Sat (03/02)
+Sun (04/02)
+Dharitri Goswami
+B
+G
+G
+OFF
+C
+C
+B
+Dharmsheel Gupta
+G
+G
+G/OC
+G
+G
+B
+OFF
+Indranath Banerjee
+G/OC
+G
+G
+G
+G/OC
+OFF
+OC
+Nirmal Kumar Som
+G
+L
+G
+G
+G
+G
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G/OC
+G
+G/OC
+G
+G/OC
+OFF
+Doctor
+Mon (05/02)
+Tue (06/02)
+Wed (07/02)
+Thu (08/02)
+Fri (09/02)
+Sat (10/02)
+Sun (11/02)
+Dharitri Goswami
+A
+L
+OFF
+C
+C
+B
+A
+Dharmsheel Gupta
+G
+G
+C
+OFF
+B
+G
+OC
+Indranath Banerjee
+G
+G/OC
+G
+G/OC
+G/OC
+G
+OFF
+Nirmal Kumar Som
+L
+L
+L
+L
+G
+G/OC
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G/OC
+G
+G/OC
+G
+G
+G
+OFF
+Doctor
+Mon (12/02)
+Tue (13/02)
+Wed (14/02)
+Thu (15/02)
+Fri (16/02)
+Sat (17/02)
+Sun (18/02)
+Dharitri Goswami
+G
+C
+H
+B
+G
+OFF
+C
+Dharmsheel Gupta
+C
+B
+B
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+H
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+OC
+G/OC
+G/OC
+G
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+IS
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+H
+G
+G
+OFF
+OC
+Doctor
+Mon (26/02)
+Tue (27/02)
+Wed (28/02)
+Thu (29/02)
+Fri (01/03)
+Sat (02/03)
+Sun (03/03)
+Dharitri Goswami
+C
+C
+B
+OFF
+L
+L
+L
+Dharmsheel Gupta
+G
+G
+G
+G
+OFF
+C
+B
+Indranath Banerjee
+G/OC
+G
+G
+G/OC
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G
+G/OC
+G/OC
+G
+G/OC
+G
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+L
+L
+L
+L
+L
+A
+OC
+Doctor
+Mon (04/03)
+Tue (05/03)
+Wed (06/03)
+Thu (07/03)
+Fri (08/03)
+Sat (09/03)
+Sun (10/03)
+Dharitri Goswami
+C
+B
+G
+B
+A
+OFF
+L
+Dharmsheel Gupta
+A
+G
+B
+G
+G
+OFF
+C
+Indranath Banerjee
+G
+G/OC
+G
+G
+OFF
+G
+OC
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G
+G/OC
+G
+B
+OFF
+Doctor
+Mon (11/03)
+Tue (12/03)
+Wed (13/03)
+Thu (14/03)
+Fri (15/03)
+Sat (16/03)
+Sun (17/03)
+Dharitri Goswami
+L
+L
+L
+L
+L
+L
+L
+Dharmsheel Gupta
+B
+G
+B
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G/OC
+G/OC
+L
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+OFF
+A
+OC
+Doctor
+Mon (18/03)
+Tue (19/03)
+Wed (20/03)
+Thu (21/03)
+Fri (22/03)
+Sat (23/03)
+Sun (24/03)
+Dharitri Goswami
+G
+G
+G
+G
+A
+L
+OFF
+Dharmsheel Gupta
+B
+G
+C
+B
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G/OC
+C
+G
+OFF
+Nirmal Kumar Som
+G/OC
+L
+OFF
+G
+G/OC
+G/OC
+OC
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G/OC
+G
+G
+C
+OFF
+Doctor
+Mon (25/03)
+Tue (26/03)
+Wed (27/03)
+Thu (28/03)
+Fri (29/03)
+Sat (30/03)
+Sun (31/03)
+Dharitri Goswami
+H
+C
+B
+G
+H
+OFF
+C
+Dharmsheel Gupta
+H
+L
+G
+C
+B
+G
+OFF
+Indranath Banerjee
+OC
+G
+G/OC
+G
+H
+G
+OFF
+Nirmal Kumar Som
+H
+G/OC
+OFF
+G/OC
+OC
+G
+OC
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+IS
+G
+G
+G
+IS
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+H
+L
+L
+L
+H
+G/OC
+OFF
+Doctor
+Mon (01/04)
+Tue (02/04)
+Wed (03/04)
+Thu (04/04)
+Fri (05/04)
+Sat (06/04)
+Sun (07/04)
+Dharitri Goswami
+C
+B
+G
+G
+G
+B
+OFF
+Dharmsheel Gupta
+G
+G
+C
+B
+G
+G
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+IS
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G/OC
+L
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+IS
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G
+OFF
+A
+G/OC
+OC
+Doctor
+Mon (08/04)
+Tue (09/04)
+Wed (10/04)
+Thu (11/04)
+Fri (12/04)
+Sat (13/04)
+Sun (14/04)
+Dharitri Goswami
+C
+B
+G
+A
+C
+B
+OFF
+Dharmsheel Gupta
+G
+G
+G
+H
+B
+G
+OFF
+Indranath Banerjee
+G
+G
+G
+OC
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+OFF
+H
+G/OC
+G
+OC
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+H
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G/OC
+H
+G
+A
+OFF
+Doctor
+Mon (15/04)
+Tue (16/04)
+Wed (17/04)
+Thu (18/04)
+Fri (19/04)
+Sat (20/04)
+Sun (21/04)
+Dharitri Goswami
+G
+G
+B
+G
+A
+OFF
+C
+Dharmsheel Gupta
+C
+C
+OFF
+L
+G
+G
+H
+Indranath Banerjee
+G
+G
+L
+G
+OFF
+G/OC
+OC
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G/OC
+OFF
+H
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+H
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+B
+G/OC
+OFF
+G
+G
+H
+Doctor
+Mon (22/04)
+Tue (23/04)
+Wed (24/04)
+Thu (25/04)
+Fri (26/04)
+Sat (27/04)
+Sun (28/04)
+Dharitri Goswami
+B
+G
+G
+G
+L
+L
+OFF
+Dharmsheel Gupta
+G
+G
+L
+C
+B
+B
+OFF
+Indranath Banerjee
+G/OC
+G
+G/OC
+G
+G
+G
+OFF
+Nirmal Kumar Som
+L
+G/OC
+G
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+A
+G
+C
+OFF
+OC
+Doctor
+Mon (29/04)
+Tue (30/04)
+Wed (01/05)
+Thu (02/05)
+Fri (03/05)
+Sat (04/05)
+Sun (05/05)
+Dharitri Goswami
+C
+C
+B
+G
+G
+OFF
+L
+Dharmsheel Gupta
+G
+G
+H
+G
+C
+B
+OFF
+Indranath Banerjee
+G/OC
+G
+H
+G/OC
+G
+G
+OFF
+Nirmal Kumar Som
+G
+G/OC
+OC
+G
+OFF
+G/OC
+OC
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+IS
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+H
+G
+G/OC
+G
+OFF
+Doctor
+Mon (13/05)
+Tue (14/05)
+Wed (15/05)
+Thu (16/05)
+Fri (17/05)
+Sat (18/05)
+Sun (19/05)
+Dharitri Goswami
+B
+G
+G
+C
+B
+A
+OFF
+Dharmsheel Gupta
+G
+C
+B
+G
+G
+OFF
+C
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G/OC
+OFF
+L
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+G
+G/OC
+OFF
+Doctor
+Mon (27/05)
+Tue (28/05)
+Wed (29/05)
+Thu (30/05)
+Fri (31/05)
+Sat (01/06)
+Sun (02/06)
+Dharitri Goswami
+C
+B
+G
+G
+B
+G
+OFF
+Dharmsheel Gupta
+G
+G
+G
+C
+OFF
+G
+C
+Indranath Banerjee
+G
+G
+G/OC
+L
+L
+L
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G/OC
+G
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+L
+L
+L
+L
+L
+G/OC
+OC
+Doctor
+Mon (17/06)
+Tue (18/06)
+Wed (19/06)
+Thu (20/06)
+Fri (21/06)
+Sat (22/06)
+Sun (23/06)
+Dharitri Goswami
+C
+B
+G
+G
+OFF
+C
+B
+Dharmsheel Gupta
+H
+G
+C
+C
+B
+G
+OFF
+Indranath Banerjee
+H
+G
+G/OC
+OFF
+G
+G/OC
+OC
+Nirmal Kumar Som
+OC
+G/OC
+G
+G/OC
+G/OC
+G
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+IS
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+H
+G
+G
+G
+C
+OFF
+A
+Doctor
+Mon (24/06)
+Tue (25/06)
+Wed (26/06)
+Thu (27/06)
+Fri (28/06)
+Sat (29/06)
+Sun (30/06)
+Dharitri Goswami
+G
+G
+C
+C
+B
+G
+OFF
+Dharmsheel Gupta
+G
+G
+G
+B
+C
+B
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G/OC
+G
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+A
+G
+OFF
+Seema Roy
+L
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+G
+G/OC
+OFF
+Doctor
+Mon (01/07)
+Tue (02/07)
+Wed (03/07)
+Thu (04/07)
+Fri (05/07)
+Sat (06/07)
+Sun (07/07)
+Dharitri Goswami
+C
+B
+G
+G
+A
+OFF
+C
+Dharmsheel Gupta
+G
+G
+G
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+OFF
+OC
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+C
+B
+G
+G
+A
+OFF
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+G/OC
+G
+G
+G
+OFF
+Doctor
+Mon (08/07)
+Tue (09/07)
+Wed (10/07)
+Thu (11/07)
+Fri (12/07)
+Sat (13/07)
+Sun (14/07)
+Dharitri Goswami
+B
+G
+G
+G
+B
+OFF
+C
+Dharmsheel Gupta
+G
+G
+G
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G
+G/OC
+OFF
+OC
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+A
+G
+A
+OFF
+Seema Roy
+IS
+IS
+IS
+IS
+IS
+IS
+OFF
+Sonali Dhibar
+G
+G
+L
+G/OC
+G
+G
+OFF
+Doctor
+Mon (15/07)
+Tue (16/07)
+Wed (17/07)
+Thu (18/07)
+Fri (19/07)
+Sat (20/07)
+Sun (21/07)
+Dharitri Goswami
+B
+G
+C
+B
+A
+OFF
+L
+Dharmsheel Gupta
+G
+G
+H
+G
+G
+C
+OFF
+Indranath Banerjee
+G
+G
+H
+G/OC
+G
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G/OC
+OC
+G
+G/OC
+G
+OFF
+Praggya Rit Roy
+Prasanta Kumar Shannigrahi
+L
+L
+L
+L
+L
+L
+OFF
+Rakesh Jha
+C
+B
+A
+G
+G
+A
+OFF
+Seema Roy
+L
+L
+L
+L
+L
+L
+L
+Sonali Dhibar
+G
+G
+H
+G
+G
+G/OC
+OFF
+Doctor
+Mon (22/07)
+Tue (23/07)
+Wed (24/07)
+Thu (25/07)
+Fri (26/07)
+Sat (27/07)
+Sun (28/07)
+Dharitri Goswami
+C
+B
+G
+A
+OFF
+L
+C
+Dharmsheel Gupta
+G
+G
+G
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G/OC
+G/OC
+G
+OFF
+Praggya Rit Roy
+B
+G
+G
+G
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+C
+B
+G
+G
+A
+OFF
+Seema Roy
+L
+L
+L
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+G
+OFF
+OC
+Doctor
+Mon (29/07)
+Tue (30/07)
+Wed (31/07)
+Thu (01/08)
+Fri (02/08)
+Sat (03/08)
+Sun (04/08)
+Dharitri Goswami
+B
+G
+G
+B
+G
+G
+OFF
+Dharmsheel Gupta
+G
+G
+G
+G
+C
+B
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G
+G
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+G
+C
+B
+G
+G
+A
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+A
+G
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G/OC
+G
+G
+OFF
+Doctor
+Mon (12/08)
+Tue (13/08)
+Wed (14/08)
+Thu (15/08)
+Fri (16/08)
+Sat (17/08)
+Sun (18/08)
+Dharitri Goswami
+B
+A
+G
+H
+OFF
+L
+C
+Dharmsheel Gupta
+G
+G
+G
+H
+C
+C
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+H
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+OC
+G/OC
+OFF
+OC
+Praggya Rit Roy
+C
+C
+B
+A
+G
+G
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+H
+G
+G
+OFF
+Rakesh Jha
+L
+L
+L
+L
+L
+L
+OFF
+Seema Roy
+L
+L
+L
+H
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+G
+H
+G
+B
+OFF
+Doctor
+Mon (19/08)
+Tue (20/08)
+Wed (21/08)
+Thu (22/08)
+Fri (23/08)
+Sat (24/08)
+Sun (25/08)
+Dharitri Goswami
+C
+B
+G
+G
+A
+OFF
+C
+Dharmsheel Gupta
+G
+G
+OFF
+G
+G
+C
+B
+Indranath Banerjee
+G
+G/OC
+G/OC
+G
+L
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+G
+L
+L
+L
+G
+G
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+B
+C
+B
+G
+G
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+G
+OFF
+OC
+Doctor
+Mon (26/08)
+Tue (27/08)
+Wed (28/08)
+Thu (29/08)
+Fri (30/08)
+Sat (31/08)
+Sun (01/09)
+Dharitri Goswami
+B
+G
+G
+G
+OFF
+C
+B
+Dharmsheel Gupta
+G
+G
+C
+B
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G
+G
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+G
+G
+A
+G
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+G
+G
+C
+B
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G/OC
+G
+G
+G
+OFF
+Doctor
+Mon (02/09)
+Tue (03/09)
+Wed (04/09)
+Thu (05/09)
+Fri (06/09)
+Sat (07/09)
+Sun (08/09)
+Dharitri Goswami
+G
+OFF
+C
+C
+B
+A
+L
+Dharmsheel Gupta
+G
+G
+G
+B
+G
+G
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+G
+G
+A
+G
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+G
+G
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+OFF
+L
+L
+L
+L
+Doctor
+Mon (09/09)
+Tue (10/09)
+Wed (11/09)
+Thu (12/09)
+Fri (13/09)
+Sat (14/09)
+Sun (15/09)
+Dharitri Goswami
+C
+B
+G
+B
+G
+A
+OFF
+Dharmsheel Gupta
+G
+G
+G
+G
+OFF
+C
+B
+Indranath Banerjee
+G
+G/OC
+G/OC
+G
+G/OC
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+OFF
+G/OC
+OC
+Praggya Rit Roy
+G
+C
+C
+OFF
+G
+G
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+A
+L
+L
+L
+L
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+L
+L
+L
+L
+L
+L
+Doctor
+Mon (16/09)
+Tue (17/09)
+Wed (18/09)
+Thu (19/09)
+Fri (20/09)
+Sat (21/09)
+Sun (22/09)
+Dharitri Goswami
+H
+L
+C
+C
+B
+G
+OFF
+Dharmsheel Gupta
+H
+G
+G
+G
+G
+B
+OFF
+Indranath Banerjee
+H
+G/OC
+G/OC
+G
+G
+OFF
+OC
+Nirmal Kumar Som
+OC
+G
+G
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+A
+G
+G
+A
+OFF
+C
+B
+Prasanta Kumar Shannigrahi
+H
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+G
+A
+OFF
+Seema Roy
+H
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+L
+L
+L
+L
+L
+L
+Doctor
+Mon (23/09)
+Tue (24/09)
+Wed (25/09)
+Thu (26/09)
+Fri (27/09)
+Sat (28/09)
+Sun (29/09)
+Dharitri Goswami
+G
+C
+B
+G
+G
+OFF
+C
+Dharmsheel Gupta
+G
+G
+G
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G/OC
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+OFF
+G/OC
+G/OC
+OC
+Praggya Rit Roy
+G
+G
+C
+B
+A
+OFF
+B
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+G
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+G
+G
+G/OC
+G
+G
+OFF
+Doctor
+Mon (30/09)
+Tue (01/10)
+Wed (02/10)
+Thu (03/10)
+Fri (04/10)
+Sat (05/10)
+Sun (06/10)
+Dharitri Goswami
+B
+OFF
+C
+B
+L
+G
+C
+Dharmsheel Gupta
+G
+G
+H
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G
+H
+OFF
+G
+G/OC
+OC
+Nirmal Kumar Som
+G/OC
+G
+OC
+G/OC
+G/OC
+L
+OFF
+Praggya Rit Roy
+G
+G
+A
+G
+G
+G
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+H
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+H
+C
+B
+A
+OFF
+Seema Roy
+G
+G
+H
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+G/OC
+H
+G
+G
+G
+OFF
+Doctor
+Mon (07/10)
+Tue (08/10)
+Wed (09/10)
+Thu (10/10)
+Fri (11/10)
+Sat (12/10)
+Sun (13/10)
+Dharitri Goswami
+C
+C
+B
+H
+H
+H
+OFF
+Dharmsheel Gupta
+G
+G
+C
+B
+A
+A
+OFF
+Indranath Banerjee
+G/OC
+G
+OFF
+H
+H
+H
+OC
+Nirmal Kumar Som
+L
+G/OC
+G/OC
+OC
+H
+OC
+OFF
+Praggya Rit Roy
+G
+G
+G
+IS
+B
+IS
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+IS
+IS
+IS
+OC
+Rakesh Jha
+B
+A
+OFF
+H
+H
+C
+B
+Seema Roy
+G
+G
+G
+H
+H
+H
+OFF
+Sonali Dhibar
+G
+G
+A
+A
+OC
+H
+OFF
+Doctor
+Mon (14/10)
+Tue (15/10)
+Wed (16/10)
+Thu (17/10)
+Fri (18/10)
+Sat (19/10)
+Sun (20/10)
+Dharitri Goswami
+C
+B
+C
+B
+L
+L
+L
+Dharmsheel Gupta
+G
+G
+G
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G/OC
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+OFF
+G/OC
+G/OC
+G
+OC
+Praggya Rit Roy
+G
+G
+G
+G
+OFF
+C
+B
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+G
+G
+C
+B
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+L
+G
+G
+G
+G/OC
+OFF
+Doctor
+Mon (21/10)
+Tue (22/10)
+Wed (23/10)
+Thu (24/10)
+Fri (25/10)
+Sat (26/10)
+Sun (27/10)
+Dharitri Goswami
+L
+L
+L
+L
+L
+L
+L
+Dharmsheel Gupta
+L
+L
+L
+L
+L
+L
+L
+Indranath Banerjee
+G
+G/OC
+G/OC
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+G
+C
+B
+A
+OFF
+L
+L
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+OFF
+G
+C
+B
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+OFF
+A
+OC
+Doctor
+Mon (28/10)
+Tue (29/10)
+Wed (30/10)
+Thu (31/10)
+Fri (01/11)
+Sat (02/11)
+Sun (03/11)
+Dharitri Goswami
+C
+B
+G
+A
+C
+OFF
+A
+Dharmsheel Gupta
+L
+L
+L
+L
+L
+L
+C
+Indranath Banerjee
+G
+G
+OFF
+OC
+G
+G
+OC
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+H
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+L
+L
+L
+H
+L
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+H
+G
+G
+OFF
+Rakesh Jha
+A
+G
+A
+H
+OFF
+C
+B
+Seema Roy
+G
+G
+G
+H
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G/OC
+H
+L
+L
+OFF
+Doctor
+Mon (04/11)
+Tue (05/11)
+Wed (06/11)
+Thu (07/11)
+Fri (08/11)
+Sat (09/11)
+Sun (10/11)
+Dharitri Goswami
+G
+G
+C
+B
+G
+G
+OFF
+Dharmsheel Gupta
+C
+B
+G
+G
+G
+G
+OFF
+Indranath Banerjee
+G/OC
+G
+OFF
+L
+L
+L
+OC
+Nirmal Kumar Som
+G
+G/OC
+G
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+B
+G
+G
+G
+G
+A
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+G
+A
+OFF
+L
+C
+B
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G/OC
+G
+G
+G
+OFF
+Doctor
+Mon (11/11)
+Tue (12/11)
+Wed (13/11)
+Thu (14/11)
+Fri (15/11)
+Sat (16/11)
+Sun (17/11)
+Dharitri Goswami
+G
+A
+OFF
+C
+B
+G
+B
+Dharmsheel Gupta
+G
+G
+G
+G
+H
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+G/OC
+G
+H
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+OFF
+G
+OC
+G/OC
+OC
+Praggya Rit Roy
+C
+B
+A
+OFF
+H
+L
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+H
+G
+OFF
+Rakesh Jha
+G
+C
+B
+A
+H
+L
+OFF
+Seema Roy
+L
+G
+G
+G
+H
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G/OC
+H
+G
+OFF
+Doctor
+Mon (18/11)
+Tue (19/11)
+Wed (20/11)
+Thu (21/11)
+Fri (22/11)
+Sat (23/11)
+Sun (24/11)
+Dharitri Goswami
+G
+C
+C
+B
+G
+G
+OFF
+Dharmsheel Gupta
+L
+G
+B
+G
+G
+G
+OFF
+Indranath Banerjee
+G
+G
+G
+G
+G/OC
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G/OC
+G
+L
+L
+OFF
+Praggya Rit Roy
+B
+G
+G
+A
+G
+OFF
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+A
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G/OC
+G
+OFF
+OC
+Doctor
+Mon (25/11)
+Tue (26/11)
+Wed (27/11)
+Thu (28/11)
+Fri (29/11)
+Sat (30/11)
+Sun (01/12)
+Dharitri Goswami
+G
+G
+G
+G
+G
+G
+OFF
+Dharmsheel Gupta
+C
+C
+OFF
+G
+G
+G
+B
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+OFF
+OC
+Nirmal Kumar Som
+L
+G/OC
+G
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+B
+A
+G
+G
+A
+OFF
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+L
+L
+L
+L
+L
+L
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G/OC
+G
+A
+G
+G
+G
+OFF
+Doctor
+Mon (02/12)
+Tue (03/12)
+Wed (04/12)
+Thu (05/12)
+Fri (06/12)
+Sat (07/12)
+Sun (08/12)
+Dharitri Goswami
+L
+B
+A
+C
+L
+L
+OFF
+Dharmsheel Gupta
+G
+G
+OFF
+G
+G
+C
+OFF
+Indranath Banerjee
+G
+G
+G
+G
+G/OC
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G/OC
+G/OC
+L
+L
+OFF
+Praggya Rit Roy
+B
+OFF
+C
+B
+G
+G
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+C
+OFF
+G
+B
+G
+B
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+OFF
+G
+G
+OC
+Doctor
+Mon (09/12)
+Tue (10/12)
+Wed (11/12)
+Thu (12/12)
+Fri (13/12)
+Sat (14/12)
+Sun (15/12)
+Dharitri Goswami
+G
+G
+G
+G
+G
+G
+OFF
+Dharmsheel Gupta
+G
+G
+G
+G
+G
+G
+OFF
+Indranath Banerjee
+G/OC
+G
+L
+L
+L
+L
+OFF
+Nirmal Kumar Som
+G
+G/OC
+G/OC
+G
+G/OC
+OFF
+OC
+Praggya Rit Roy
+G
+G
+G
+C
+C
+OFF
+B
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+B
+A
+C
+B
+G
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+L
+G/OC
+G
+G/OC
+OFF
+Doctor
+Mon (16/12)
+Tue (17/12)
+Wed (18/12)
+Thu (19/12)
+Fri (20/12)
+Sat (21/12)
+Sun (22/12)
+Dharitri Goswami
+C
+C
+B
+G
+G
+G
+OFF
+Dharmsheel Gupta
+G
+G
+G
+G
+G
+B
+OFF
+Indranath Banerjee
+G
+G/OC
+G
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G/OC
+G/OC
+L
+OFF
+Praggya Rit Roy
+B
+G
+OFF
+G
+A
+G
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+L
+C
+B
+G
+A
+OFF
+Seema Roy
+L
+L
+L
+L
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+L
+G
+OFF
+G
+OC
+Doctor
+Mon (23/12)
+Tue (24/12)
+Wed (25/12)
+Thu (26/12)
+Fri (27/12)
+Sat (28/12)
+Sun (29/12)
+Dharitri Goswami
+G
+C
+C
+OFF
+L
+G
+B
+Dharmsheel Gupta
+G
+G
+H
+B
+B
+G
+OFF
+Indranath Banerjee
+G
+G
+OC
+G
+G
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G
+H
+G/OC
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+B
+G
+A
+G
+L
+C
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+H
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+H
+G
+A
+A
+OFF
+Seema Roy
+G
+G
+H
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+H
+OFF
+L
+L
+L
+Doctor
+Mon (30/12)
+Tue (31/12)
+Wed (01/01)
+Thu (02/01)
+Fri (03/01)
+Sat (04/01)
+Sun (05/01)
+Dharitri Goswami
+C
+B
+G
+G
+G
+G
+OFF
+Dharmsheel Gupta
+G
+G
+C
+B
+B
+G
+OFF
+Indranath Banerjee
+G
+G/OC
+L
+L
+L
+L
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G/OC
+G
+G/OC
+OFF
+Praggya Rit Roy
+G
+C
+OFF
+C
+B
+G
+B
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+L
+L
+L
+Rakesh Jha
+G
+OFF
+L
+G
+G
+A
+C
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+L
+L
+G
+G/OC
+OFF
+OC
+Doctor
+Mon (13/01)
+Tue (14/01)
+Wed (15/01)
+Thu (16/01)
+Fri (17/01)
+Sat (18/01)
+Sun (19/01)
+Dharitri Goswami
+B
+L
+C
+B
+G
+L
+OFF
+Dharmsheel Gupta
+G
+A
+G
+C
+B
+B
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+G
+OFF
+G/OC
+B
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+OFF
+OC
+Praggya Rit Roy
+G
+B
+A
+OFF
+A
+C
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+C
+B
+A
+G
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+G
+G
+C
+OFF
+A
+Doctor
+Mon (27/01)
+Tue (28/01)
+Wed (29/01)
+Thu (30/01)
+Fri (31/01)
+Sat (01/02)
+Sun (02/02)
+Dharitri Goswami
+G
+G
+C
+B
+A
+G
+OFF
+Dharmsheel Gupta
+G
+B
+G
+C
+C
+OFF
+A
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+OFF
+OC
+Praggya Rit Roy
+G
+G
+A
+OFF
+B
+C
+B
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+C
+B
+G
+G
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+A
+G/OC
+G
+A
+G
+G
+OFF
+Doctor
+Mon (10/02)
+Tue (11/02)
+Wed (12/02)
+Thu (13/02)
+Fri (14/02)
+Sat (15/02)
+Sun (16/02)
+Dharitri Goswami
+B
+A
+OFF
+L
+L
+L
+L
+Dharmsheel Gupta
+G
+G
+B
+C
+C
+OFF
+A
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+OFF
+OC
+Praggya Rit Roy
+C
+B
+A
+OFF
+L
+C
+B
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+C
+C
+B
+A
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+G
+A
+G
+G
+OFF
+Doctor
+Mon (24/02)
+Tue (25/02)
+Wed (26/02)
+Thu (27/02)
+Fri (28/02)
+Sat (01/03)
+Sun (02/03)
+Dharitri Goswami
+C
+B
+OFF
+B
+A
+A
+C
+Dharmsheel Gupta
+L
+L
+L
+L
+L
+L
+L
+Indranath Banerjee
+G
+G
+G
+G/OC
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G
+G/OC
+OFF
+OC
+Praggya Rit Roy
+G
+C
+C
+OFF
+B
+G
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+L
+L
+L
+L
+C
+B
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+A
+G
+OFF
+G
+L
+Doctor
+Mon (10/03)
+Tue (11/03)
+Wed (12/03)
+Thu (13/03)
+Fri (14/03)
+Sat (15/03)
+Sun (16/03)
+Dharitri Goswami
+C
+C
+B
+OFF
+H
+L
+C
+Dharmsheel Gupta
+G
+G
+OFF
+G
+C
+C
+B
+Indranath Banerjee
+G/OC
+G
+G
+G
+OC
+G/OC
+OFF
+Nirmal Kumar Som
+L
+G
+G/OC
+G/OC
+H
+G
+OFF
+Praggya Rit Roy
+G
+B
+G
+A
+H
+OFF
+L
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+H
+G
+OFF
+Rakesh Jha
+G
+G
+C
+B
+A
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+H
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+L
+G
+H
+OFF
+OC
+Doctor
+Mon (17/03)
+Tue (18/03)
+Wed (19/03)
+Thu (20/03)
+Fri (21/03)
+Sat (22/03)
+Sun (23/03)
+Dharitri Goswami
+B
+G
+G
+B
+G
+OFF
+C
+Dharmsheel Gupta
+G
+G
+C
+C
+OFF
+G
+B
+Indranath Banerjee
+G
+G
+OFF
+G
+G/OC
+G/OC
+OC
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G
+L
+OFF
+Praggya Rit Roy
+C
+B
+G
+OFF
+A
+G
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+C
+B
+G
+B
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G/OC
+OFF
+L
+L
+L
+Doctor
+Mon (24/03)
+Tue (25/03)
+Wed (26/03)
+Thu (27/03)
+Fri (28/03)
+Sat (29/03)
+Sun (30/03)
+Dharitri Goswami
+B
+A
+OFF
+L
+C
+C
+B
+Dharmsheel Gupta
+A
+G
+B
+G
+OFF
+G
+C
+Indranath Banerjee
+G/OC
+G
+G
+G/OC
+G
+G/OC
+OFF
+Nirmal Kumar Som
+L
+G/OC
+G/OC
+G
+G/OC
+OFF
+OC
+Praggya Rit Roy
+G
+C
+C
+B
+G
+G
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+A
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+L
+L
+L
+L
+L
+L
+Doctor
+Mon (31/03)
+Tue (01/04)
+Wed (02/04)
+Thu (03/04)
+Fri (04/04)
+Sat (05/04)
+Sun (06/04)
+Dharitri Goswami
+B
+G
+G
+G
+A
+OFF
+C
+Dharmsheel Gupta
+H
+G
+G
+G
+C
+C
+OFF
+Indranath Banerjee
+H
+G
+G/OC
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+OC
+G/OC
+G
+G/OC
+G/OC
+G
+OFF
+Praggya Rit Roy
+H
+A
+B
+C
+B
+G
+OFF
+Prasanta Kumar Shannigrahi
+H
+L
+G
+G
+G
+G
+OFF
+Rakesh Jha
+H
+C
+C
+B
+G
+A
+OFF
+Seema Roy
+H
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+L
+G
+G
+G
+OFF
+OC
+Doctor
+Mon (07/04)
+Tue (08/04)
+Wed (09/04)
+Thu (10/04)
+Fri (11/04)
+Sat (12/04)
+Sun (13/04)
+Dharitri Goswami
+B
+G
+C
+B
+G
+G
+OFF
+Dharmsheel Gupta
+G
+C
+B
+H
+B
+G
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+H
+G
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+OC
+G/OC
+G
+OFF
+Praggya Rit Roy
+G
+G
+A
+H
+OFF
+C
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+H
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+H
+A
+A
+OFF
+Seema Roy
+G
+G
+G
+H
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+H
+G
+G/OC
+OFF
+Doctor
+Mon (14/04)
+Tue (15/04)
+Wed (16/04)
+Thu (17/04)
+Fri (18/04)
+Sat (19/04)
+Sun (20/04)
+Dharitri Goswami
+C
+OFF
+G
+G
+A
+B
+C
+Dharmsheel Gupta
+H
+C
+B
+G
+H
+G
+OFF
+Indranath Banerjee
+H
+G
+G/OC
+OFF
+H
+G
+OC
+Nirmal Kumar Som
+OC
+G/OC
+G
+G/OC
+H
+G/OC
+OFF
+Praggya Rit Roy
+H
+L
+C
+B
+H
+OFF
+L
+Prasanta Kumar Shannigrahi
+H
+G
+G
+G
+H
+G
+OFF
+Rakesh Jha
+H
+G
+OFF
+L
+C
+C
+B
+Seema Roy
+H
+G
+G
+G
+H
+G
+OFF
+Sonali Dhibar
+H
+L
+G
+G
+OC
+G
+OFF
+Doctor
+Mon (21/04)
+Tue (22/04)
+Wed (23/04)
+Thu (24/04)
+Fri (25/04)
+Sat (26/04)
+Sun (27/04)
+Dharitri Goswami
+C
+B
+G
+G
+OFF
+L
+C
+Dharmsheel Gupta
+G
+G
+G
+G
+C
+C
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G/OC
+G
+OFF
+Praggya Rit Roy
+L
+C
+B
+G
+A
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+A
+L
+C
+B
+G
+A
+OFF
+Seema Roy
+L
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+OFF
+G
+G
+OC
+Doctor
+Mon (28/04)
+Tue (29/04)
+Wed (30/04)
+Thu (01/05)
+Fri (02/05)
+Sat (03/05)
+Sun (04/05)
+Dharitri Goswami
+C
+B
+G
+H
+OFF
+L
+C
+Dharmsheel Gupta
+G
+C
+C
+H
+G
+OFF
+B
+Indranath Banerjee
+G
+G
+G/OC
+OC
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+OFF
+H
+G/OC
+G/OC
+OC
+Praggya Rit Roy
+A
+G
+B
+A
+C
+C
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+H
+G
+G
+OFF
+Rakesh Jha
+L
+L
+L
+L
+L
+L
+L
+Seema Roy
+L
+L
+L
+H
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+L
+H
+A
+A
+OFF
+Doctor
+Mon (05/05)
+Tue (06/05)
+Wed (07/05)
+Thu (08/05)
+Fri (09/05)
+Sat (10/05)
+Sun (11/05)
+Dharitri Goswami
+B
+B
+G
+A
+OFF
+L
+L
+Dharmsheel Gupta
+G
+G
+G
+OFF
+B
+G
+C
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+OFF
+OC
+Praggya Rit Roy
+G
+G
+C
+C
+OFF
+B
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+C
+B
+G
+L
+L
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+G
+G
+A
+L
+OFF
+Doctor
+Mon (12/05)
+Tue (13/05)
+Wed (14/05)
+Thu (15/05)
+Fri (16/05)
+Sat (17/05)
+Sun (18/05)
+Dharitri Goswami
+H
+C
+C
+B
+G
+G
+OFF
+Dharmsheel Gupta
+H
+G
+G
+C
+B
+B
+OFF
+Indranath Banerjee
+H
+G
+G/OC
+G
+OFF
+G
+OC
+Nirmal Kumar Som
+OC
+G/OC
+G
+G
+G/OC
+G/OC
+OFF
+Praggya Rit Roy
+C
+B
+G
+A
+OFF
+A
+A
+Prasanta Kumar Shannigrahi
+H
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+H
+G
+B
+G
+A
+OFF
+C
+Seema Roy
+H
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+H
+G
+G
+G/OC
+G
+G
+OFF
+Doctor
+Mon (19/05)
+Tue (20/05)
+Wed (21/05)
+Thu (22/05)
+Fri (23/05)
+Sat (24/05)
+Sun (25/05)
+Dharitri Goswami
+C
+B
+G
+G
+OFF
+C
+B
+Dharmsheel Gupta
+G
+G
+OFF
+C
+B
+G
+A
+Indranath Banerjee
+G
+G
+G
+OFF
+G
+G/OC
+OC
+Nirmal Kumar Som
+G/OC
+G/OC
+L
+L
+G/OC
+L
+OFF
+Praggya Rit Roy
+G
+A
+A
+OFF
+L
+L
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+B
+C
+B
+G
+L
+L
+OFF
+Seema Roy
+L
+L
+L
+L
+L
+L
+OFF
+Sonali Dhibar
+G
+G
+G/OC
+G/OC
+A
+A
+OFF
+Doctor
+Mon (26/05)
+Tue (27/05)
+Wed (28/05)
+Thu (29/05)
+Fri (30/05)
+Sat (31/05)
+Sun (01/06)
+Dharitri Goswami
+G
+C
+B
+A
+OFF
+L
+L
+Dharmsheel Gupta
+G
+A
+G
+G
+C
+C
+OFF
+Indranath Banerjee
+G
+G
+G
+G/OC
+G/OC
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G/OC
+L
+L
+G/OC
+OFF
+Praggya Rit Roy
+B
+G
+A
+OFF
+G
+B
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+A
+A
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+L
+G
+G
+G
+OFF
+G
+OC
+Doctor
+Mon (02/06)
+Tue (03/06)
+Wed (04/06)
+Thu (05/06)
+Fri (06/06)
+Sat (07/06)
+Sun (08/06)
+Dharitri Goswami
+L
+L
+L
+C
+B
+A
+OFF
+Dharmsheel Gupta
+G
+B
+C
+B
+OFF
+H
+A
+Indranath Banerjee
+G
+G
+G
+L
+OFF
+H
+OC
+Nirmal Kumar Som
+G
+G/OC
+G
+G/OC
+G/OC
+OC
+OFF
+Praggya Rit Roy
+B
+G
+A
+G
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+H
+OFF
+Rakesh Jha
+C
+C
+B
+G
+G
+H
+OFF
+Seema Roy
+L
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G/OC
+G
+G/OC
+G
+A
+H
+OFF
+Doctor
+Mon (09/06)
+Tue (10/06)
+Wed (11/06)
+Thu (12/06)
+Fri (13/06)
+Sat (14/06)
+Sun (15/06)
+Dharitri Goswami
+C
+B
+G
+G
+OFF
+C
+B
+Dharmsheel Gupta
+G
+G
+C
+B
+G
+A
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G/OC
+OFF
+OC
+Praggya Rit Roy
+G
+A
+OFF
+C
+B
+G
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+C
+B
+G
+G
+G
+OFF
+Seema Roy
+G
+G
+G
+OFF
+L
+L
+L
+Sonali Dhibar
+L
+G/OC
+G
+G
+A
+G
+OFF
+Doctor
+Mon (16/06)
+Tue (17/06)
+Wed (18/06)
+Thu (19/06)
+Fri (20/06)
+Sat (21/06)
+Sun (22/06)
+Dharitri Goswami
+G
+G
+G
+C
+B
+A
+OFF
+Dharmsheel Gupta
+G
+C
+B
+G
+G
+C
+OFF
+Indranath Banerjee
+G
+G
+G
+G/OC
+G
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G/OC
+L
+L
+L
+OFF
+Praggya Rit Roy
+G
+A
+OFF
+G
+A
+B
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+A
+A
+G
+G
+OFF
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+G/OC
+OFF
+OC
+Doctor
+Mon (23/06)
+Tue (24/06)
+Wed (25/06)
+Thu (26/06)
+Fri (27/06)
+Sat (28/06)
+Sun (29/06)
+Dharitri Goswami
+C
+B
+G
+G
+C
+B
+OFF
+Dharmsheel Gupta
+G
+G
+G
+G
+A
+OFF
+C
+Indranath Banerjee
+G
+G
+G
+G
+G/OC
+OFF
+OC
+Nirmal Kumar Som
+G/OC
+G/OC
+G/OC
+G/OC
+L
+L
+L
+Praggya Rit Roy
+B
+G
+A
+OFF
+L
+C
+B
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+A
+C
+B
+OFF
+G
+A
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+G
+G/OC
+OFF
+Doctor
+Mon (30/06)
+Tue (01/07)
+Wed (02/07)
+Thu (03/07)
+Fri (04/07)
+Sat (05/07)
+Sun (06/07)
+Dharitri Goswami
+C
+B
+G
+G
+G
+OFF
+C
+Dharmsheel Gupta
+B
+OFF
+G
+A
+G
+C
+H
+Indranath Banerjee
+G/OC
+G
+G/OC
+G
+G/OC
+OFF
+H
+Nirmal Kumar Som
+L
+G/OC
+G
+G/OC
+G
+OFF
+H
+Praggya Rit Roy
+G
+G
+A
+C
+B
+A
+H
+Prasanta Kumar Shannigrahi
+G
+G
+G
+L
+G
+G
+H
+Rakesh Jha
+A
+OFF
+C
+B
+A
+G
+A
+Seema Roy
+L
+G
+G
+G
+G
+G
+H
+Sonali Dhibar
+G
+G
+L
+L
+OFF
+G/OC
+OC
+Doctor
+Mon (07/07)
+Tue (08/07)
+Wed (09/07)
+Thu (10/07)
+Fri (11/07)
+Sat (12/07)
+Sun (13/07)
+Dharitri Goswami
+C
+B
+G
+A
+OFF
+L
+G
+Dharmsheel Gupta
+G
+C
+B
+G
+A
+G
+OFF
+Indranath Banerjee
+L
+G
+G
+G
+G/OC
+G/OC
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G/OC
+G/OC
+G
+OFF
+OC
+Praggya Rit Roy
+G
+A
+C
+B
+G
+A
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+L
+L
+C
+C
+OFF
+B
+Seema Roy
+G
+G
+G
+G
+G
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+G
+G
+G
+G
+OFF
+Doctor
+Mon (14/07)
+Tue (15/07)
+Wed (16/07)
+Thu (17/07)
+Fri (18/07)
+Sat (19/07)
+Sun (20/07)
+Dharitri Goswami
+C
+B
+G
+G
+G
+G
+OFF
+Dharmsheel Gupta
+G
+C
+C
+OFF
+G
+A
+B
+Indranath Banerjee
+G
+G
+G
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G
+L
+OFF
+Praggya Rit Roy
+A
+G
+B
+C
+B
+G
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+G
+A
+OFF
+C
+B
+A
+Seema Roy
+G
+G
+G/OC
+G
+G/OC
+G
+OFF
+Sonali Dhibar
+G
+G
+G
+G
+OFF
+G/OC
+OC
+Doctor
+Mon (21/07)
+Tue (22/07)
+Wed (23/07)
+Thu (24/07)
+Fri (25/07)
+Sat (26/07)
+Sun (27/07)
+Dharitri Goswami
+G
+G
+G
+A
+OFF
+L
+C
+Dharmsheel Gupta
+C
+B
+G
+B
+G
+G
+OFF
+Indranath Banerjee
+G
+G
+G
+G
+OFF
+L
+L
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G
+G/OC
+OFF
+Praggya Rit Roy
+G
+C
+B
+OFF
+G
+A
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+A
+OFF
+L
+C
+B
+B
+Seema Roy
+G
+G
+G
+G
+G/OC
+OFF
+OC
+Sonali Dhibar
+G
+G/OC
+G/OC
+G
+G
+G
+OFF
+Doctor
+Mon (28/07)
+Tue (29/07)
+Wed (30/07)
+Thu (31/07)
+Fri (01/08)
+Sat (02/08)
+Sun (03/08)
+Dharitri Goswami
+B
+A
+C
+B
+OFF
+L
+B
+Dharmsheel Gupta
+C
+C
+OFF
+G
+G
+G
+A
+Indranath Banerjee
+G
+G
+G
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G
+G/OC
+G
+OFF
+Praggya Rit Roy
+G
+B
+G
+A
+G
+OFF
+C
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+G
+G
+G
+C
+B
+A
+OFF
+Seema Roy
+G
+G/OC
+G/OC
+G
+OFF
+L
+L
+Sonali Dhibar
+G
+G
+L
+G/OC
+OFF
+G/OC
+OC
+Doctor
+Mon (04/08)
+Tue (05/08)
+Wed (06/08)
+Thu (07/08)
+Fri (08/08)
+Sat (09/08)
+Sun (10/08)
+Dharitri Goswami
+G
+L
+L
+L
+L
+OFF
+B
+Dharmsheel Gupta
+G
+A
+G
+B
+C
+B
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G
+G
+G/OC
+OFF
+Praggya Rit Roy
+B
+G
+C
+C
+OFF
+G
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+C
+B
+G
+G
+A
+OFF
+C
+Seema Roy
+L
+L
+G
+G/OC
+G/OC
+G
+OFF
+Sonali Dhibar
+G
+G/OC
+G
+G
+OFF
+G
+OC
+Doctor
+Mon (11/08)
+Tue (12/08)
+Wed (13/08)
+Thu (14/08)
+Fri (15/08)
+Sat (16/08)
+Sun (17/08)
+Dharitri Goswami
+C
+B
+G
+G
+H
+OFF
+C
+Dharmsheel Gupta
+G
+G
+A
+B
+H
+G/OC
+OFF
+Indranath Banerjee
+G
+G
+G
+G
+H
+G
+OFF
+Nirmal Kumar Som
+G
+G
+OFF
+G
+OC
+G
+OC
+Praggya Rit Roy
+G
+A
+G
+A
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+H
+G
+OFF
+Rakesh Jha
+B
+G
+G
+C
+B
+A
+OFF
+Seema Roy
+G
+G
+G/OC
+G/OC
+H
+L
+OFF
+Sonali Dhibar
+G/OC
+G/OC
+G
+G
+H
+OFF
+L
+Doctor
+Mon (18/08)
+Tue (19/08)
+Wed (20/08)
+Thu (21/08)
+Fri (22/08)
+Sat (23/08)
+Sun (24/08)
+Dharitri Goswami
+B
+G
+OFF
+C
+B
+G
+C
+Dharmsheel Gupta
+C
+B
+G
+G
+G
+G/OC
+OFF
+Indranath Banerjee
+G
+G
+G/OC
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G
+G
+OFF
+Praggya Rit Roy
+G
+A
+OFF
+L
+C
+B
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+L
+C
+B
+G
+G
+OFF
+Seema Roy
+L
+L
+L
+L
+G/OC
+OFF
+OC
+Sonali Dhibar
+L
+L
+L
+L
+L
+L
+L
+Doctor
+Mon (25/08)
+Tue (26/08)
+Wed (27/08)
+Thu (28/08)
+Fri (29/08)
+Sat (30/08)
+Sun (31/08)
+Dharitri Goswami
+B
+G
+G
+G
+G
+B
+OFF
+Dharmsheel Gupta
+A
+C
+B
+OFF
+G
+G
+B
+Indranath Banerjee
+G
+G
+G
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G
+G/OC
+G
+OFF
+Praggya Rit Roy
+G
+G
+A
+C
+C
+OFF
+A
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+L
+L
+L
+L
+L
+A
+OFF
+Seema Roy
+G
+G
+G/OC
+G/OC
+G
+G
+OFF
+Sonali Dhibar
+L
+L
+L
+L
+L
+G/OC
+OC
+Doctor
+Mon (01/09)
+Tue (02/09)
+Wed (03/09)
+Thu (04/09)
+Fri (05/09)
+Sat (06/09)
+Sun (07/09)
+Dharitri Goswami
+C
+B
+G
+G
+A
+OFF
+C
+Dharmsheel Gupta
+G
+C
+B
+G
+B
+G/OC
+OFF
+Indranath Banerjee
+G
+G
+G
+G
+H
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+H
+G
+OFF
+Praggya Rit Roy
+A
+G
+A
+OFF
+C
+C
+B
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+H
+G
+OFF
+Rakesh Jha
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+OFF
+Seema Roy
+G
+G
+G
+G
+OC
+G
+OC
+Sonali Dhibar
+G
+G/OC
+G/OC
+A
+H
+G
+OFF
+Doctor
+Mon (15/09)
+Tue (16/09)
+Wed (17/09)
+Thu (18/09)
+Fri (19/09)
+Sat (20/09)
+Sun (21/09)
+Dharitri Goswami
+L
+C
+B
+G
+G
+OFF
+C
+Dharmsheel Gupta
+G
+A
+G
+A
+OFF
+C
+B
+Indranath Banerjee
+G
+G
+G
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+G
+G/OC
+G
+OFF
+OC
+Praggya Rit Roy
+L
+L
+L
+C
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+G
+G
+G
+G
+G/OC
+G/OC
+OFF
+Sonali Dhibar
+A
+G/OC
+G/OC
+G
+A
+G
+OFF
+Doctor
+Mon (22/09)
+Tue (23/09)
+Wed (24/09)
+Thu (25/09)
+Fri (26/09)
+Sat (27/09)
+Sun (28/09)
+Dharitri Goswami
+B
+C
+C
+OFF
+L
+L
+L
+Dharmsheel Gupta
+C
+B
+OFF
+A
+G
+G
+OC
+Indranath Banerjee
+L
+L
+G
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G
+G/OC
+G/OC
+G
+L
+L
+OFF
+Praggya Rit Roy
+A
+G
+A
+C
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+L
+L
+L
+L
+OFF
+Rakesh Jha
+Seema Roy
+L
+L
+G
+G
+G/OC
+G/OC
+OFF
+Sonali Dhibar
+G/OC
+G
+G
+G/OC
+A
+OFF
+A
+Doctor
+Mon (29/09)
+Tue (30/09)
+Wed (01/10)
+Thu (02/10)
+Fri (03/10)
+Sat (04/10)
+Sun (05/10)
+Dharitri Goswami
+L
+L
+L
+L
+L
+L
+L
+Dharmsheel Gupta
+H
+C
+B
+A
+G
+A
+OFF
+Indranath Banerjee
+H
+H
+H
+H
+G
+G
+OFF
+Nirmal Kumar Som
+H
+OC
+IS
+IS
+G/OC
+OFF
+OC
+Praggya Rit Roy
+C
+B
+A
+H
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+H
+H
+H
+H
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+H
+H
+OC
+OC
+G
+G
+OFF
+Sonali Dhibar
+OC
+H
+H
+H
+OFF
+G/OC
+A
+Doctor
+Mon (13/10)
+Tue (14/10)
+Wed (15/10)
+Thu (16/10)
+Fri (17/10)
+Sat (18/10)
+Sun (19/10)
+Dharitri Goswami
+C
+B
+G
+G
+A
+OFF
+C
+Dharmsheel Gupta
+A
+C
+B
+A
+OFF
+L
+L
+Indranath Banerjee
+G
+G
+G
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G
+G
+G
+G/OC
+G/OC
+OFF
+OC
+Praggya Rit Roy
+B
+G
+C
+C
+B
+A
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+G
+G/OC
+G/OC
+OFF
+L
+L
+L
+Sonali Dhibar
+G/OC
+G
+G
+G
+G
+G/OC
+OFF
+Doctor
+Mon (27/10)
+Tue (28/10)
+Wed (29/10)
+Thu (30/10)
+Fri (31/10)
+Sat (01/11)
+Sun (02/11)
+Dharitri Goswami
+C
+B
+G
+G
+OFF
+L
+C
+Dharmsheel Gupta
+L
+C
+C
+B
+G
+A
+OFF
+Indranath Banerjee
+G
+G
+G
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G/OC
+G
+G/OC
+G
+G
+OFF
+Praggya Rit Roy
+A
+G
+A
+G
+C
+B
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+G
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+G
+G
+G
+G
+G/OC
+OFF
+OC
+Sonali Dhibar
+G
+G
+G/OC
+G
+A
+G/OC
+OFF
+Doctor
+Mon (03/11)
+Tue (04/11)
+Wed (05/11)
+Thu (06/11)
+Fri (07/11)
+Sat (08/11)
+Sun (09/11)
+Dharitri Goswami
+C
+B
+B
+G
+G
+A
+OFF
+Dharmsheel Gupta
+G
+A
+H
+OFF
+A
+C
+C
+Indranath Banerjee
+G
+G
+IS
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G/OC
+G
+H
+G/OC
+L
+OFF
+OC
+Praggya Rit Roy
+B
+C
+H
+A
+B
+L
+OFF
+Prasanta Kumar Shannigrahi
+G
+G
+H
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+G
+G
+OC
+G
+G
+G/OC
+OFF
+Sonali Dhibar
+G
+G/OC
+H
+G
+G/OC
+G
+OFF
+Doctor
+Mon (10/11)
+Tue (11/11)
+Wed (12/11)
+Thu (13/11)
+Fri (14/11)
+Sat (15/11)
+Sun (16/11)
+Dharitri Goswami
+L
+C
+C
+B
+G
+A
+OFF
+Dharmsheel Gupta
+B
+G
+A
+G
+C
+C
+OFF
+Indranath Banerjee
+G
+G
+G
+G
+G
+G
+OFF
+Nirmal Kumar Som
+G
+G/OC
+G/OC
+G/OC
+G
+G
+OFF
+Praggya Rit Roy
+C
+B
+OFF
+G
+G
+B
+A
+Prasanta Kumar Shannigrahi
+G
+L
+L
+G
+G
+G
+OFF
+Rakesh Jha
+Seema Roy
+G
+G
+G
+G
+G/OC
+OFF
+OC
+Sonali Dhibar
+G/OC
+G
+L
+G
+A
+G/OC
+OFF
+
+
+
+
+Previous
+
+
+
+
+Next
+
+
+
+
+
+Previous
+
+
+
+Next
+
+
+
+
+
+A shift = 7 AM to 2 PM
+B shift = 2 PM to 10 PM
+C shift = 10 PM to 7 AM
+G shift = 9 AM to 12:30 PM and 4:30 PM to 7 PM
+L = Leave
+OC = On Call
+IS = In Station
+OFF
+
+
+CARDIOLOGIST
+DENTAL
+DERMATOLOGIST
+ENT
+GYNAE & OBSTERICS
+MEDICINE
+NEURO SURGEON
+OPHTHALMOLOGIST
+OPTOMETRIST
+ORTHOPADIC
+PAEDIATRICS
+PATHOLOGY
+PSYCHIATRY
+PUBLIC HEALTH
+PULMONOLOGIST
+SURGEON
+
+
+Name of the Consultant
+Days
+Timings
+Dr. Anjan Siotia
+Every 3rd SAT
+10.00 AM-01.00 PM
+Dr SAUBHIK KANJILAL
+EVERY 3rd  FRIDAY
+10.30 AM-12.30 PM
+Name of the Consultant
+Days
+Timings
+Dr. Barnali Pal (Ghosh)
+MON, WED, THURS
+09.00 AM-11.00 AM
+Dr. Barnali Pal (Ghosh)
+SAT (except 2nd and 4th) (Student, Kid)
+09.00 AM-11.00 AM
+Dr. Barnali Pal (Ghosh)
+TUE (Student, Kid), FRI (Student, Kid)
+05.00 PM-07.00 PM
+Dr. Radha Prabhu K
+TUES, FRI
+09.00 AM-11.00 AM
+Dr. Radha Prabhu K
+THURS
+05.00 PM-07.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Archana Saha
+SATURDAY
+10.00 AM-01.00 PM
+Dr. Archana Saha
+MONDAY
+04.30 AM-06.00 AM
+Dr. Archana Saha
+Wednasday
+04.00 PM-07.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Sanjay Kumar Gupta
+friday
+10.00 AM-04.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Hari Charan Ray
+THURSDA Y &FRIDAY
+05.00 PM-07.00 PM
+Dr. Parwati Patanik
+saturday
+05.00 PM-07.00 PM
+Dr. Parwati Patanik
+Wednasday
+05.00 PM-07.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Atis Basak
+MON, WED, FRI, SAT
+05.00 PM-07.00 PM
+Dr. Supriyo Pramanik
+SATURDAY
+11.00 AM-01.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Sunandan Basu
+Friday
+10.00 AM-12.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Roma Basu Maity
+THURS
+04.00 PM-07.00 PM
+Dr. Roma Basu Maity
+FRI
+05.00 PM-07.00 PM
+Dr. Deep Shikha Sing
+Wednasday
+04.00 PM-07.00 PM
+Dr. Deep Shikha Sing
+Tuesday
+04.00 PM-07.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Barnali Das
+MONDAY, WEDNESDAY, FRIDAY, SATURDAY
+09.00 AM-12.30 PM
+Dr. Barnali Das
+TUESDAY
+09.00 AM-10.00 AM
+Dr. Barnali Das
+MONDAY, TUESDAY, THURSDAY, FRIDAY, SATURDAY
+04.00 PM-07.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Arijit Das
+MONDAY
+05.30 PM-08.00 PM
+Dr. Arijit Das
+THURSDAY
+09.00 AM-03.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Mahasweta Chaudhuri
+SAT
+09.00 AM-12.30 PM
+Dr. Mahasweta Chaudhuri
+MON, TUE
+05.00 PM-07.00 PM
+Dr. Mahasweta Chaudhuri
+WED
+04.30 PM-07.00 PM
+Dr. Mahasweta Chaudhuri
+THU
+08.30 AM-10.30 AM
+Name of the Consultant
+Days
+Timings
+Dr. A K Maity
+THURS
+04.00 PM-07.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Sarbesh Sengupta
+MON, WED
+06.00 PM-08.00 PM
+Dr. Debabrata Majumder
+Friday
+06.00 PM-08.00 PM
+Dr. Debabrata Majumder
+saturday
+04.00 PM-06.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Balaram Sahoo
+MON, WED, THUR, FRIDAY
+04.00 PM-07.00 PM
+Dr. Balaram Sahoo
+MON, WED, THURS, FRI
+05.00 PM-07.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Arindam Datta
+Wednasday
+04.00 PM-07.00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Monojit Mondal
+TUES, THURS
+05.00 PM-07.00 PM
+
+
+
+Cardiology
+Chest (Pulmonary / Respiratory) Medicine
+Dental Surgery
+Dermatology
+ENT
+Eye (Opthalmology)
+Gynaecology & Obstetrics
+Medicine (General Medicine & Tropical Medicine)
+Neuro Medicine
+Orthopedic
+Paediatric
+Urologist
+
+
+
+Name of the Consultant
+Days
+Timings
+Dr. Nelson Ghosh
+Monday
+1:00 PM-4:00 PM
+Dr. Nelson Ghosh
+Saturday
+1:00 PM-4:00 PM
+Dr. Prof. Kanak Kumar Mitra
+Friday
+2:30 PM-5:30 PM
+Name of the Consultant
+Days
+Timings
+Dr. Arindam Datta
+Thursday
+12:00 PM-3:00 PM
+Dr. Jyothi Mariam Jose
+Monday to Saturday
+9:00 AM-5:00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Barnali Ghosh
+Friday
+2:00 PM-5:00 PM
+Dr. Barnali Ghosh
+Monday
+2:00 PM-5:00 PM
+Dr. Barnali Ghosh
+Saturday
+10:00 AM-1:00 PM
+Dr. Barnali Ghosh
+Wednesday
+2:00 PM-5:00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Archana Saha
+Saturday
+1:00 PM-4:00 PM
+Dr. Archana Saha
+Wednesday
+1:00 PM-4:00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Amitava Maity
+Friday
+2:00 PM-5:00 PM
+Dr. F R Khan
+Thursday
+2:00 PM-5:00 PM
+Dr. F R Khan
+Tuesday
+2:00 PM-5:00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Deepshikha Singh
+Tuesday
+10:00 AM-1:00 PM
+Dr. Deepshikha Singh
+Wednesday
+9:00 AM-12:00 PM
+Dr. Gautam Saha
+Friday
+2:00 PM-5:00 PM
+Dr. Gautam Saha
+Thursday
+2:00 PM-5:00 PM
+Dr. Gautam Saha
+Tuesday
+2:00 PM-5:00 PM
+Dr. Jajneswar Bhunia
+Monday
+9:00 AM-12:00 PM
+Dr. Jajneswar Bhunia
+Thursday
+9:00 AM-12:00 PM
+Name of the Consultant
+Days
+Timings
+Dr Prof Col Sujit Ghosh
+Thursday
+10:00 AM-12:00 PM
+Dr Prof Col Sujit Ghosh
+Tuesday
+10:00 AM-12:00 PM
+Dr. Barnali Ghosh
+Friday
+11:00 AM-2:00 PM
+Dr. Barnali Ghosh
+Monday
+2:00 PM-5:00 PM
+Dr. Barnali Ghosh
+Wednesday
+2:00 PM-5:00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Nirmal Kumar Som
+Friday
+2:00 PM-5:00 PM
+Dr. Nirmal Kumar Som
+Thursday
+2:00 PM-5:00 PM
+Dr. Nirmal Kumar Som
+Tuesday
+2:00 PM-5:00 PM
+Dr. Supriyo Pramanik
+Thursday
+10:30 AM-1:30 PM
+Dr. Supriyo Pramanik
+Tuesday
+10:30 AM-1:30 PM
+Name of the Consultant
+Days
+Timings
+Dr. Mrinal Acharya
+Thursday
+9:00 AM-12:00 PM
+Dr. Mrinal Acharya
+Tuesday
+9:00 AM-12:00 PM
+Name of the Consultant
+Days
+Timings
+Dr. Arijit Das
+Monday
+2:30 PM-5:30 PM
+Dr. Dibakar Patra
+Friday
+2:00 PM-5:00 PM
+Dr. Dibakar Patra
+Thursday
+2:00 PM-5:00 PM
+Dr. Soumya Ghosh
+Friday
+8:00 AM-11:00 AM
+Dr. Soumya Ghosh
+Saturday
+8:00 AM-11:00 AM
+Dr. Soumya Ghosh
+Thursday
+8:00 AM-11:00 AM
+Name of the Consultant
+Days
+Timings
+Dr. Mahasweta Chaudhuri
+Monday
+10:30 AM-1:30 PM
+Dr. Mahasweta Chaudhuri
+Thursday
+10:30 AM-1:30 PM
+Dr. Piyali Chatterjee
+Monday to Saturday
+9:00 AM-5:00 PM
+Name of the Consultant
+Days
+Timings
+Dr Bibaswan Maity
+Thursday
+2:00 PM-5:00 PM
+
+
+NON AVAILABILITY OF DR B GHOSH DENTAL SURGEON
+
+Posted on 2025-08-02 12:15:09
+Modal
+
+
+
+
+
+NON AVAILABILITY OF DR B GHOSH DENTAL SURGEON
+
+
+
+DR B GHOSH DENTAL SURGEON WILL BE UNAVAILABLE FOR CONSULTATION IN SPMSH 9/8/25 AND 20/8/25
+
+
+
+
+NONAVAILABILITY OF CONSULTANT
+
+Posted on 2025-03-20 19:15:19
+Modal
+
+
+
+
+
+NONAVAILABILITY OF CONSULTANT
+
+
+
+DR H C ROY CONSULTANT GYNAECOLOGIST WILL BE UNAVAILABLE ON 27/3/25 AND 28/3/25
+
+
+
+
+NONAVAILABILITY OF CONSULTANT
+
+Posted on 2025-03-20 19:14:02
+Modal
+
+
+
+
+
+NONAVAILABILITY OF CONSULTANT
+
+
+
+DR  ARIJIT DAS  ORTHOPAEDIC SURGEON WILL BE UNAVAIBLE ON 24/3/25,27/3/25 AND 31/3/25.HE WILL BE AVAILABLE ON 1/4/25 430 TO 730 PM .THEN AS PER SCHEDULE HE WILL BE AVAILABLE IN BCRTH.
+
+
+
+
+NONAVAILABILITY OF DERMATOLOGIST
+
+Posted on 2025-03-20 09:52:10
+Modal
+
+
+
+
+
+NONAVAILABILITY OF DERMATOLOGIST
+
+
+
+DR ARCHANA SAHA CONSULTANT DERMATOLOGIST WILL BE UNAVAILABLE IN BCRTH FROM 22/3/25 TO 29/3/25.INSTEAD SHE WILL BE AVAILABLE ON 1/4/25,8/4/25,15/4/25.
+
+
+
+
+NONAVAILABILITY OF PSYCHIATRIST DR D MAJUMDER
+
+Posted on 2025-03-11 09:27:45
+Modal
+
+
+
+
+
+NONAVAILABILITY OF PSYCHIATRIST DR D MAJUMDER
+
+
+
+DR D MAJUMDER CONSULTANT PSYCHIATRIST WILL BE UNAVAILABLE FOR CONSULTATION FROM 12/3/25 TO 21/3/25.
+
+
+
+
+unavailability of digital Xray
+
+Posted on 2022-12-09 09:59:04
+Modal
+
+
+
+
+
+unavailability of digital Xray
+
+
+
+Due to civil maintainance work digital Xray will be unavailable in BCRTH FROM 12/12/22 till further notice
+
+View Attachment
+
+
+
+EYE SCREENING AT BCRTH BY LAWRENCE AND MAYO
+
+Posted on 2022-10-12 09:38:46
+Modal
+
+
+
+
+
+EYE SCREENING AT BCRTH BY LAWRENCE AND MAYO
+
+
+
+Eye screening for all benefecieries will be done by Lawrence and Mayo in BCRTH on 13/10/22 and 14/10/22 from 10 AM to 6PM . A corporate discount will be given on purchase of spectacles,lenses,sunglasses.Necessary permission to conduct the camp has been obtained from higher authority.
+
+
+
+
+post covid vaccination
+
+Posted on 2021-03-30 18:39:53
+Modal
+
+
+
+
+
+post covid vaccination
+
+
+
+Kindly go through the attachment
+
+View Attachment
+
+
+
+COVID Precaution for campus comunity
+
+Posted on 2021-03-27 11:40:58
+Modal
+
+
+
+
+
+COVID Precaution for campus comunity
+
+
+
+Kindly go through the attachment.
+
+View Attachment
+
+
+
+Pathology, Radiology, Physiotherapy services suspended
+
+Posted on 2021-03-19 17:55:19
+Modal
+
+
+
+
+
+Pathology, Radiology, Physiotherapy services suspended
+
+
+
+This is for information of all that, all Laboratory Technicians (Pathology, Radiology, Physiotherapy) of BCRTH, IIT Kharagpur have been detailed for Election duty and most have left / will leave campus by Monday (22-03-2021). 
+Hence all laboratory testing (include sample collection for COVID-19 RT-PCR / Rapid Antigen) shall remain suspended w.e.f. 22-03-21 till Election are over and the Technicians resume duty.
+
+
+
+
+Pathology, Radiology, Physiotherapy services suspended
+
+Posted on 2021-03-19 17:55:19
+Modal
+
+
+
+
+
+Pathology, Radiology, Physiotherapy services suspended
+
+
+
+This is for information of all that, all Laboratory Technicians (Pathology, Radiology, Physiotherapy) of BCRTH, IIT Kharagpur have been detailed for Election duty and most have left / will leave campus by Monday (22-03-2021). 
+Hence all laboratory testing (include sample collection for COVID-19 RT-PCR / Rapid Antigen) shall remain suspended w.e.f. 22-03-21 till Election are over and the Technicians resume duty.
+
+
+
+
+COVID POSITIVEDR. SOM
+
+Posted on 2020-11-20 11:58:35
+Modal
+
+
+
+
+
+COVID POSITIVEDR. SOM
+
+
+
+THIS IS TO INFORM  ALL CONCERNED THAT DR. N.K. SOM, S.M.O., BCRTH, HAS TESTED POSITIVE FOR COVID 19 ON 20/11/2020 MORNING.
+ALL THOSE WHO HAVE COME IN CLOSE CONTACT WITH DR. SOM DURING THE LAST 5 DAYS ARE REQUESTED TO SELF ISOLATE FOR NEXT 14 DAYS, AND GET TESTED IF SYMPTOMATIC.
+DR. SOM WILL STAY OFF DUTY TILL FURTHER NOTICE.
+REGARDS
+SDG
+
+
+
+
+OPD services at B C Roy Technology Hospital will be rem
+
+Posted on 2020-10-21 17:01:32
+Modal
+
+
+
+
+
+OPD services at B C Roy Technology Hospital will be rem
+
+
+
+OPD services at B C Roy Technology Hospital will be remain closed on 23/10/2020 , 24/10/2020, 25/10/2020, 26/10/2020, and 27/10/2020 .
+
+Emergency Ambulance and FrankRoss Pharmacy will continue to operate. 
+Event Date
+
+
+
+
+SUSPENSION OF SERVICES AT BCRTH
+
+Posted on 2020-07-23 11:39:13
+Modal
+
+
+
+
+
+SUSPENSION OF SERVICES AT BCRTH
+
+
+
+DUE TO UNAVOIDABLE CIRCUMSTANCES ALL SERVICES EXCEPT EMERGENCY, AMBULANCE, AND FRANK ROSS WILL REMAIN SUSPENDED TEMPORARILY. INDOOR ADMISSIONS WILL ALSO BE CLOSED
+ALL REGULAR SERVICES WILL RESUME FROM SATURDAY 25TH MORNING.
+PMO
+
+
+
+
+REVISED FUNCTIONING
+
+Posted on 2020-03-21 17:16:22
+Modal
+
+
+
+
+
+REVISED FUNCTIONING
+
+
+
+PLEASE FOLLOW THE URGENT ATTACHMENT
+
+View Attachment
+
+
+
+latest corona advisory
+
+Posted on 2020-03-05 17:46:03
+Modal
+
+
+
+
+
+latest corona advisory
+
+
+
+please follow the attachment.
+the last page is particularly relevant for IITKGP.
+
+View Attachment
+
+
+
+LATEST CORONA TRAVEL ADVISORY
+
+Posted on 2020-03-02 17:51:15
+Modal
+
+
+
+
+
+LATEST CORONA TRAVEL ADVISORY
+
+
+
+DEAR ALL'
+PLEASE FOLLOW THE ATTACHMENT.
+PLS. ALSO CIRCULATE WIDELY ON YOUR OWN CAPACITY
+REGARDS
+SDG
+
+View Attachment
+
+
+
+CORONAVIRUS ADVISORY
+
+Posted on 2020-02-10 19:01:32
+Modal
+
+
+
+
+
+CORONAVIRUS ADVISORY
+
+
+
+DEAR ALL
+PLEASE FOLLOW THE ATTACHMENT
+REGARDS
+SDG
+
+View Attachment
+
+
+
+LEAVE OF ORTHOPEDIC DOCTOR
+
+Posted on 2020-02-04 10:52:34
+Modal
+
+
+
+
+
+LEAVE OF ORTHOPEDIC DOCTOR
+
+
+
+PLEASE NOTE THAT DR. SUTANU HAZRA, VISTING , ORTHOPEDICS, WILL BE ABSENT ON WEDNESDAY, 05/02/2020
+PMO
+
+
+
+
+coronavirus advisory
+
+Posted on 2020-01-28 10:05:03
+Modal
+
+
+
+
+
+coronavirus advisory
+
+
+
+PLEASE FOLLOW THE ADVISORY ATTACHED
+
+View Attachment
+
+
+
+PARTIAL SUSPENSION OF DENTAL OPD SERVICES
+
+Posted on 2020-01-21 16:26:27
+Modal
+
+
+
+
+
+PARTIAL SUSPENSION OF DENTAL OPD SERVICES
+
+
+
+DUE TO UNFORTUNATE ACCIDENT MET WITH BY DR. BARNALI PAL FROM COLLISION WITH STRAY DOGS, SHE HAS BEEN PUT ON ABSOLUTE BED REST FOR AN INDEFINITE PERIOD. HENCE OPD SERVICES FROM DR. PAL WILL BE UNAVAILABLE TILL FURTHER NOTICE.
+HOWEVER DR. RADHA PRABHU AND DR.  A.K. ROY WILL CONTINUE THEIR O.P.D. S .
+DR. BARNALI PAL'S FOLLOWUP PATIENTS MIGHT FOLLOW UP WITH  DR. PRABHU AND DR. ROY
+PMO
+
+
+
+
+absence of dr. sanjay gupta, ent, and p.m.o.
+
+Posted on 2020-01-03 11:29:50
+Modal
+
+
+
+
+
+absence of dr. sanjay gupta, ent, and p.m.o.
+
+
+
+1)DR. SANJAY GUPTA, ENT SPECIALIST WILL BE ON LEAVE  ON 09/01/2020 , THURSDAY, AND 10/01/2020, FRIDAY.
+2) P.M.O. WILL BE ON STATION LEAVE FROM 04/01/2020 TILL 07/01/2020. DR. N.K.SOM AND DR. P.K. SHANNIGRAHI WILL LOOK AFTER HIS DUTIES.
+
+
+
+
+BCRTH OPD
+
+Posted on 2019-12-27 16:37:51
+Modal
+
+
+
+
+
+BCRTH OPD
+
+
+
+5PM TO 8 PM OPD WILL BE ON HOLD TILL 05/01/2020.
+ORTHOPEDIC CONSULTANT DR. ARIJIT DAS IS ON LEAVE AND WILL JOIN ON 10/01/2020 AS PER OLD SCHEDULE
+PMO
+
+
+
+
+TEMPORARY CLOSURE OF GROUND FLOOR WARDS
+
+Posted on 2019-12-23 18:11:24
+Modal
+
+
+
+
+
+TEMPORARY CLOSURE OF GROUND FLOOR WARDS
+
+
+
+DUE TO ACUTE STAFF CRISIS BCRTH IS SUSPENDING SERVICES IN THE GROUNDFLOOR  FEMALE WARDS.
+FEMALE PATIENTS WILL HENCEFORTH BE ACCOMODATED IN THE 1ST FLOR.
+PLEASE AVOID CALLING  TELEPHONE NO. 82633 .
+WARD CONTACT ON 82635..
+ALSO, 2  OF THE 1ST FLOOR CABINS WILL BE RESERVED FOR LADY STUDENTS.
+NON EMERGENCY KOLKATA TRANSFERS WILL BE CARRIED OUT ONLY IN FIXED DAYTIME SLOTS FIXED BY M.O. DR. P.K. SHANNIGRAHI IN CONSULTATION WITH THE PIC AMBULANCE.
+REGULAR SERVICES WILL RESUME ONCE THIS STAFF CRISIS IS OVER
+
+PMO , BCRTH                                                                                                                          PIC, BCRTH
+
+
+
+
+SCRUB TYPHUS ADVISORY
+
+Posted on 2019-12-03 11:03:43
+Modal
+
+
+
+
+
+SCRUB TYPHUS ADVISORY
+
+
+
+PLEASE FOLLOW THE ATTACHMENT FOR PREVENTION OF SCRUB TYPHUS
+
+View Attachment
+
+
+
+DENGUE AND MALARIA  ADVISORY
+
+Posted on 2019-12-03 11:02:18
+Modal
+
+
+
+
+
+DENGUE AND MALARIA  ADVISORY
+
+
+
+PREVENTION MEASURES  FOR DENGUE AND MALARIA.
+
+View Attachment
+
+
+
+FIBROSCAN CAMP
+
+Posted on 2019-12-03 10:57:26
+Modal
+
+
+
+
+
+FIBROSCAN CAMP
+
+
+
+PLEASE TAKE NOTE OF THE FREE FIBROSCAN  CAMP TO BE HELD AT BCRTH ON SATURDAY, 07/12/19.
+
+View Attachment
+
+
+
+EMERGENCY SERVICES ONLY ON 25/11/2019
+
+Posted on 2019-11-20 17:20:20
+Modal
+
+
+
+
+
+EMERGENCY SERVICES ONLY ON 25/11/2019
+
+
+
+DUE TO LARGE NUMBER OF MEDICAL AND PARAMEDICAL STAFF  STAYING ON SPECIAL LEAVE FOR THE LOCAL ELECTIONS, B.C. ROY TECHNOLOGY HOSPITAL WILL RUN EMERGENCY SERVICES ONLY ON 25/11/2019. ALL  OTHER REGULAR SERVICES , INCLUDING O.P.D. WILL REMAIN SUSPENDED ON THAT DAY.
+P.M.O.
+
+
+
+
+DENGUE ADVISORY
+
+Posted on 2019-10-24 18:39:50
+Modal
+
+
+
+
+
+DENGUE ADVISORY
+
+
+
+RECENTLY THERE HAS BEEN AN INCREASED NUMBER OF ALLEGED DENGUE CASES REPORTING TO B.C.R.T.H.
+PLEASE FOLLOW THE ATTACHED ADVISORY FOR PREVENTION.
+P.M.O.
+
+View Attachment
+
+
+
+LEAVE OF DERMATOLOGIST, DR. ARCHANA SAHA
+
+Posted on 2019-10-04 16:57:01
+Modal
+
+
+
+
+
+LEAVE OF DERMATOLOGIST, DR. ARCHANA SAHA
+
+
+
+VISITING SPECIALIST, DERMATOLOGY, DR. ARCHANA SAHA, WILL BE ON LEAVE, FROM 03/10/19 ONWARDS TILL FURTHER NOTICE.
+P.M.O.
+
+
+
+
+DEMENTIA AWARENESS PROGRAMME
+
+Posted on 2019-09-19 10:30:09
+Modal
+
+
+
+
+
+DEMENTIA AWARENESS PROGRAMME
+
+
+
+DEMENTIA AWARENESS PROGRAMME
+
+B C Roy Technology Hospital and IIT Kharagpur pensionersâ association have jointly arranged for an awareness programme on Alzheimers , Dementia and related disorders.
+The programme will be held on 20th September , Friday, at 3 pm, at the S.N.BOSE auditorium, to commemorate the world Alzheimers day and month beginning on 21st September 2019 .
+Prof. Dr. Malay Ghoshal , Member ARDSI, Calcutta chapter and Professor of Psychiatry medicine at Medical College Hospital,Calcutta, secretary , ARDSI,Calcutta, along with Dr. Amitabha Ghosh , President ARDSI, Calcutta chapter , and Smt. Nilanjana Maulik, National coordinator, ARDSI, and Secretary ARDSI Calcutta will deliver lectures followed by question and answer session..
+You are cordially invited to grace the occasion with your presence.
+
+
+                                                                                                                  Dr. Indranath Banerjee,
+                                                                                                                  Organizing Secretary.
+
+
+
+
+ORTHO OPD CACELLED ON 18/09/19
+
+Posted on 2019-09-18 10:10:46
+Modal
+
+
+
+
+
+ORTHO OPD CACELLED ON 18/09/19
+
+
+
+THIS WEEKS ORTHO O.P.D. STANDS CANCELLED AS DR. SUTANU HAZRA HAS SUDDENLY FALLEN ILL..
+PMO, BCRTH
+
+
+
+
+cancellation  of opd of dr. s dasgupta on 12/09/2019
+
+Posted on 2019-09-11 18:13:42
+Modal
+
+
+
+
+
+cancellation  of opd of dr. s dasgupta on 12/09/2019
+
+
+
+DR. SAMIR DASGUPTA WILL NOT BE AVAILABLE FOR OPD CONSULTATION ON 12/09/2019.
+INCONVINIENCE IS REGRETTED.
+
+
+
+
+BREAKDOWN AT BCRTH MORTUARY
+
+Posted on 2019-09-07 11:03:20
+Modal
+
+
+
+
+
+BREAKDOWN AT BCRTH MORTUARY
+
+
+
+DEAR ALL
+PLEASE NOTE THAT THE HOSPITAL MORTUARY IS NOT WORKING.
+SERVICE REQUEST HAS ALREADY BEEN MADE.
+SHALL NOTIFY ONCE WORKING CONDITION IS RESTORED
+REGRET THE INCONVINIENCE THIS MIGHT CAUSE
+SDG
+P M O, B.C.R.T.H.
+
+
+
+
+MOU WITH DESUN HOSPITAL
+
+Posted on 2019-09-03 17:55:13
+Modal
+
+
+
+
+
+MOU WITH DESUN HOSPITAL
+
+
+
+PLEASE NOTE THAT THE M.O.U. WITH  DESUN HOSPITAL HAS BEEN EXTENDED, AS PER THE ATTACHMENT
+
+View Attachment
+
+
+
+pathology deptt, bcrth
+
+Posted on 2019-08-23 11:01:05
+Modal
+
+
+
+
+
+pathology deptt, bcrth
+
+
+
+BCRTH LAB HAS RESTARTED ALL REGULAR BIOCHEMISTRY SERVICES.
+PMO, BCRTH
+
+
+
+
+resignation of visiting consultant
+
+Posted on 2019-08-22 10:19:37
+Modal
+
+
+
+
+
+resignation of visiting consultant
+
+
+
+for notice of all concerned, there are presently no chestconsultants visiting bcrth.
+
+
+
+
+MOU WITH KOLKATA, HOWRAH AND BHUBANESWAR HOSPITALS
+
+Posted on 2019-07-12 10:24:06
+Modal
+
+
+
+
+
+MOU WITH KOLKATA, HOWRAH AND BHUBANESWAR HOSPITALS
+
+
+
+DETAILED LIST OF HOSPITALS WITH WHICH INSTITUTE HAS UNDERGONE M.O.U.
+
+View Attachment
+
+
+
+OPD CARDIOLOGY CLINIC
+
+Posted on 2019-03-11 17:44:08
+Modal
+
+
+
+
+
+OPD CARDIOLOGY CLINIC
+
+
+
+Next OPD Visit of Dr Arajit Ghosh Visitng Consultant (Cardiologist) on 20.03.19 (Wednesday ) at BCRTH
+
+Next OPD Visit of Dr Anjan Siotia Visitng Consultant (Cardiologist) on 16.03.19 (Saturday ) at BCRTH
+Event Date
+
+
+
+
+Non availability of visiting consultant
+
+Posted on 2019-01-19 20:15:44
+Modal
+
+
+
+
+
+Non availability of visiting consultant
+
+
+
+Dr. A. Saha visiting consultant ( dermatologist ) on leave on 21.01.19 
+Dr. A.K. Bisai visiting consultant ( Ophthalmologist ) on leave on 21.01.19
+
+
+
+
+Nonavailability of visiting consultant(Cardiologist )
+
+Posted on 2019-01-16 20:07:52
+Modal
+
+
+
+
+
+Nonavailability of visiting consultant(Cardiologist )
+
+
+
+Due to some unavoidable  circumstance  Dr.  Anjan Siotia  visiting consultantCardiologist  will  not be available for consultancy at BCRTH from 19.01.19 (Saturday)  .
+
+
+
+
+OPD  CARDIOLOGY CLINIC
+
+Posted on 2019-01-08 18:39:18
+Modal
+
+
+
+
+
+OPD  CARDIOLOGY CLINIC
+
+
+
+Next OPD visit of Dr Arajit Ghosh ,visiting consultant  (Cardiologist  ) on 16.01.19 ( Wednesday  ) at BCRTH
+
+
+
+
+unavailability of Dr. Chittaranjan  Bar( Dermatologist)
+
+Posted on 2019-01-08 11:05:10
+Modal
+
+
+
+
+
+unavailability of Dr. Chittaranjan  Bar( Dermatologist)
+
+
+
+unavailability of of Dr. Chittaranjan  Bar( Dermatologist)
+
+Service of Dr. Chittaranjan Bar  Visiting Consultant ( Dermatologist)  is unavailable until further order.
+
+
+
+
+Modified  OPD Consultations
+
+Posted on 2019-01-07 19:16:56
+Modal
+
+
+
+
+
+Modified  OPD Consultations
+
+
+
+Modified  OPD
+FROM 07.01.19 (MONDAY ) Dr. Samir Dasgupta will be available for OPD Consultations on 
+MONDAY            5p.m. âto  7 p.m.
+WEDNESDAY   5p.m. âto  7 p.m.
+FRIDAY              5p.m. âto  7 p.m.
+
+Sub:- Diabetes /Endocrine
+
+
+
+
+Non availability of visiting consultant
+
+Posted on 2019-01-01 19:55:20
+Modal
+
+
+
+
+
+Non availability of visiting consultant
+
+
+
+Dr. P Patanaik  Visiting Consultant ( Gynecologist ) on leave  2.01.2019
+
+
+
+
+Availability of Gastroenterology
+
+Posted on 2018-10-06 10:13:18
+Modal
+
+
+
+
+
+Availability of Gastroenterology
+
+
+
+Dr. Sudipta Ghosh  visitng consultant  ( Gastroenterology ) availaable on 22.09.18
+
+
+
+
+Nonavaiablity of Dermatology Consultant
+
+Posted on 2018-10-06 10:12:13
+Modal
+
+
+
+
+
+Nonavaiablity of Dermatology Consultant
+
+
+
+Dr. C. Bar (dermatologst)visiting consultion on leave on Today ( 26.09.18)
+
+
+
+
+Test Notice Subjects
+
+Posted on 2018-06-08 12:02:30
+Modal
+
+
+
+
+
+Test Notice Subjects
+
+
+
+Test Notice Bodys
+
+
+
+
+Hospital Documents/Forms
+
+
+
+MOU with Hospitals at Kolkata and Bhubaneswar
+
+MOU with Hospitals at Durgapur
+
+MOU with Hospitals at Kharagpur
+
+Empanelment of Pathkind Diagnostics Private Limited, Kolkata
+
+Neighbourhood Medical Facilities
+
+
+
+
+end of tab-content
+
+tabs end
+
+
+tabs end
+
+
+
+Events start
+
+<div class="col-12">
+
+
+
+Upcoming Events
+
+
+
+
+Physics Colloquium, Prof. Ajay Soni, on 18th nov on 18-11-2025 00:00:00
+
+
+CP&NMC Meeting Scheduled on 17th November 2025 at 11 AM on 17-11-2025 11:00:00
+
+
+Certificate Course in Sanskrit by CoE-IKS & CSU on 15-11-2025 09:00:00
+
+
+SYNOPSIS SEMINAR OF MS. JYOTHIRMAI BALLA on 18-11-2025 12:00:00
+
+
+TFS Movie for This Weekend on 14-11-2025 20:00:00
+
+
+ADVERTISEMENT FOR TEMPORARY POSITIONS AT TFS on 25-11-2025 06:00:00
+
+
+
+</div>
+
+Events end
+
+
+
+
+
+
+end content section
+
+start footer section
+
+
+
+
+
+<div class="col-lg-4 col-md-6 footer-about">
+                    <div class="d-flex flex-column align-items-center justify-content-center  h-100 bg-secondary p-4">
+                        <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                                <h3 class="text-light mb-0">Quick Links</h3>
+                        </div>
+                        <div class="link-animated d-flex flex-column justify-content-start">
+                            <a class="text-light mb-2" href="https://www.iitkgp.ac.in" target="_blank"><i class="bi bi-arrow-right  me-2"></i>IIT KGP</a>
+                            <a class="text-light mb-2" href="https://erp.iitkgp.ac.in" target="_blank"><i class="bi bi-arrow-right me-2"></i>ERP</a>
+                            <a class="text-light mb-2" href="http://www.cdc.iitkgp.ac.in" target="_blank"><i class="bi bi-arrow-right  me-2"></i>Career Development Center</a>
+                            <a class="text-light mb-2" href="https://www.iitkgp.ac.in/academic-calendar-ug" target="_blank"><i class="bi bi-arrow-right  me-2"></i>Academic Calendar</a>
+                            <a class="text-light mb-2" href="https://www.iitkgp.ac.in/holidays" target="_blank"><i class="bi bi-arrow-right  me-2"></i>Institute Holidays</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+Quick Links
+
+
+
+IIT KGP
+
+ERP
+
+Career Development Center
+
+Academic Calendar
+
+Institute Holidays
+
+
+
+
+
+Service Sections
+
+
+
+Civil Construction & Maintenance
+
+Estate (E&M) Works Section
+
+Water Works & Sanitory Section
+
+Horticulture
+
+
+
+
+
+Useful Links
+
+
+
+Manual for Updating Institute Website
+
+Documents & Forms
+
+Rules & Regulations
+
+Electricity Tariff
+
+Guesthouse Tariff
+
+iMedix
+
+
+
+
+
+Miscelleneous Links
+
+
+
+Technology Co-operative Credit Society
+
+Gymkhana
+
+Technology Aquatic Society
+
+NPTEL Video Courses
+
+Technology Club
+
+Employees Union
+
+SC/ST Employees Association
+
+Day Care Center
+
+Campus Shops : Pay Electricity and Water Charges
+
+
+
+
+
+
+
+
+
+end footer section
+
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+Optional JavaScript; choose one of the two!
+
+Option 1: Bootstrap Bundle with Popper
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+<script src="https://apna.iitkgp.ac.in/web/assets/owlcarousel/owl.carousel.min.js"></script>

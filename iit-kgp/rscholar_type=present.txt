@@ -1,0 +1,1740 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="http://www.chemistry.iitkgp.ac.in/assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+CALLOUT
+
+
+
+
+Research Scholars
+
+The list of Research Scholars .....
+
+
+
+
+/CALLOUT
+
+
+
+
+
+
+
+
+
+
+Present Scholars
+
+Show Previous Scholars
+
+
+
+
+
+
+
+
+
+
+
+Research Scholar
+
+
+
+
+
+
+
+
+
+Research Scholar
+
+
+
+
+
+
+
+
+
+Aankhi Khamrai
+Research Scholar
+
+
+
+
+
+
+
+
+
+AMIT SINGH
+Research Scholar
+
+
+
+
+
+
+
+
+
+AMITABHA BOSE
+Research Scholar
+
+
+
+
+
+
+
+
+
+Amrita Paul
+Research Scholar
+
+
+
+
+
+
+
+
+
+AMRITA CHAUDHURI
+Research Scholar
+
+
+
+
+
+
+
+
+
+Angana Bhattacharya
+Research Scholar
+
+
+
+
+
+
+
+
+
+Anindita Goswami
+Research Scholar
+
+
+
+
+
+
+
+
+
+Aniruddha Kundu
+Research Scholar
+
+
+
+
+
+
+
+
+
+Anirudhha Das
+Research Scholar
+
+
+
+
+
+
+
+
+
+Antara Sikder
+Research Scholar
+
+
+
+
+
+
+
+
+
+Arnab Das
+Research Scholar
+
+
+
+
+
+
+
+
+
+Arpan Samanta
+Research Scholar
+
+
+
+
+
+
+
+
+
+Arpita Tripathy
+Research Scholar
+
+
+
+
+
+
+
+
+
+Arun Biswas
+Research Scholar
+
+
+
+
+
+
+
+
+
+Arun Biswas
+Research Scholar
+
+
+
+
+
+
+
+
+
+Arun Biswas
+Research Scholar
+
+
+
+
+
+
+
+
+
+ASHRUKANA DAS
+Research Scholar
+
+
+
+
+
+
+
+
+
+Asmita Saha (Internship), B.Sc: Presidency University
+Research Scholar
+
+
+
+
+
+
+
+
+
+Atashi Panda
+Research Scholar
+
+
+
+
+
+
+
+
+
+Avik Bhanja
+Research Scholar
+
+
+
+
+
+
+
+
+
+Ayyan Ghosh (Ph.D.)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Biswajit Roy
+Research Scholar
+
+
+
+
+
+
+
+
+
+Bodhiswatya Mandi (JRF), Education: M.Sc: IIT Kharagpur
+Research Scholar
+
+
+
+
+
+
+
+
+
+Davaluri Yogeswara Rao
+Research Scholar
+
+
+
+
+
+
+
+
+
+Debarati Bhattacharya
+Research Scholar
+
+
+
+
+
+
+
+
+
+Debnath Pratihar
+Research Scholar
+
+
+
+
+
+
+
+
+
+Deepnath Bajani
+Research Scholar
+
+
+
+
+
+
+
+
+
+Dipanjan Samanta
+Research Scholar
+
+
+
+
+
+
+
+
+
+Dishari Medda
+Research Scholar
+
+
+
+
+
+
+
+
+
+DIVYA RAI
+Research Scholar
+
+
+
+
+
+
+
+
+
+Eshani Das
+Research Scholar
+
+
+
+
+
+
+
+
+
+GOURHARI JANA
+Research Scholar
+
+
+
+
+
+
+
+
+
+GOURHARI JANA
+Research Scholar
+
+
+
+
+
+
+
+
+
+GOURHARI JANA
+Research Scholar
+
+
+
+
+
+
+
+
+
+Gourhari Jana
+Research Scholar
+
+
+
+
+
+
+
+
+
+Homen Dahal
+Research Scholar
+
+
+
+
+
+
+
+
+
+https://www.msmlabiitkgp.com/group
+Research Scholar
+
+
+
+
+
+
+
+
+
+Imran Mondal
+Research Scholar
+
+
+
+
+
+
+
+
+
+Kanak Kanti Das
+Research Scholar
+
+
+
+
+
+
+
+
+
+Krishna Biswas
+Research Scholar
+
+
+
+
+
+
+
+
+
+Krishna Halder
+Research Scholar
+
+
+
+
+
+
+
+
+
+Krishna Kanta Samanta, (JRF), (M.Sc: Vidyasagar University)
+Research Scholar
+
+
+
+
+
+
+
+
+
+KUMARES SARKAR
+Research Scholar
+
+
+
+
+
+
+
+
+
+Lazumla Tshering Sherpa
+Research Scholar
+
+
+
+
+
+
+
+
+
+Mamata Ojha
+Research Scholar
+
+
+
+
+
+
+
+
+
+Manas Ghara
+Research Scholar
+
+
+
+
+
+
+
+
+
+Manick Mistri
+Research Scholar
+
+
+
+
+
+
+
+
+
+Manikanta Kumar Mopidevi
+Research Scholar
+
+
+
+
+
+
+
+
+
+MANIKLAL SHEE
+Research Scholar
+
+
+
+
+
+
+
+
+
+Manisha Shaw
+Research Scholar
+
+
+
+
+
+
+
+
+
+Manoranjan Bera
+Research Scholar
+
+
+
+
+
+
+
+
+
+Maya Khatun
+Research Scholar
+
+
+
+
+
+
+
+
+
+Md Abdus Salam Shaik
+Research Scholar
+
+
+
+
+
+
+
+
+
+MEGHNA GHOSH (SRF)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Mofijul Molla (Ph.D.)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Moromi Nath
+Research Scholar
+
+
+
+
+
+
+
+
+
+Mouli Das Dawn
+Research Scholar
+
+
+
+
+
+
+
+
+
+Moumita Banerjee
+Research Scholar
+
+
+
+
+
+
+
+
+
+NANIGOPAL BERA (SRF)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Nirmal Pal
+Research Scholar
+
+
+
+
+
+
+
+
+
+Pabitra Mondal
+Research Scholar
+
+
+
+
+
+
+
+
+
+PAMPA MONDAL
+Research Scholar
+
+
+
+
+
+
+
+
+
+Prasenjit Das
+Research Scholar
+
+
+
+
+
+
+
+
+
+Pratik Sarkar
+Research Scholar
+
+
+
+
+
+
+
+
+
+PRATYUSHKIRAN NANDI (SRF)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Pritam Roy
+Research Scholar
+
+
+
+
+
+
+
+
+
+Rajarshi Basu
+Research Scholar
+
+
+
+
+
+
+
+
+
+Rajesh Chakraborty
+Research Scholar
+
+
+
+
+
+
+
+
+
+RAJESH MAITI
+Research Scholar
+
+
+
+
+
+
+
+
+
+Rajib Moi
+Research Scholar
+
+
+
+
+
+
+
+
+
+Rajkumar Sahoo (SRF), Education: M.Sc-IIT PATNA
+Research Scholar
+
+
+
+
+
+
+
+
+
+Rajkumar Bunkar (MS 2022-23)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Ranajit Saha
+Research Scholar
+
+
+
+
+
+
+
+
+
+Ranita Pal
+Research Scholar
+
+
+
+
+
+
+
+
+
+RASHMITA PAN
+Research Scholar
+
+
+
+
+
+
+
+
+
+Ritwik Hazra
+Research Scholar
+
+
+
+
+
+
+
+
+
+Ruchi Jha
+Research Scholar
+
+
+
+
+
+
+
+
+
+Saheb Bag
+Research Scholar
+
+
+
+
+
+
+
+
+
+Saikat Roy
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sakshi Mishra (JRF), (M.Sc- University of Allahabad)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Samir Manna
+Research Scholar
+
+
+
+
+
+
+
+
+
+Santanu Ghora
+Research Scholar
+
+
+
+
+
+
+
+
+
+SATYAJIT KHATUA
+Research Scholar
+
+
+
+
+
+
+
+
+
+Saugat Mondal
+Research Scholar
+
+
+
+
+
+
+
+
+
+Shaheen Sultana
+Research Scholar
+
+
+
+
+
+
+
+
+
+Shailendra Kumar
+Research Scholar
+
+
+
+
+
+
+
+
+
+Shalini Joshi
+Research Scholar
+
+
+
+
+
+
+
+
+
+Shalini Joshi
+Research Scholar
+
+
+
+
+
+
+
+
+
+Siniya Mondal
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sneha Mridha, (JRF), (M.Sc: NIT Durgapur)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Soumilee Nandy
+Research Scholar
+
+
+
+
+
+
+
+
+
+Soumilee Nandy
+Research Scholar
+
+
+
+
+
+
+
+
+
+Soumyajit Karmakar
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sourav Manna
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sourav Mondal
+Research Scholar
+
+
+
+
+
+
+
+
+
+SOURAV MALLICK
+Research Scholar
+
+
+
+
+
+
+
+
+
+SOUVIK LAYEK (SRF)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Souvik Sasmal
+Research Scholar
+
+
+
+
+
+
+
+
+
+SOUVIK RAY
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sreeja Dasgupta (Ph.D.)
+Research Scholar
+
+
+
+
+
+
+
+
+
+Subhabrat Panda
+Research Scholar
+
+
+
+
+
+
+
+
+
+Subhajit Saha
+Research Scholar
+
+
+
+
+
+
+
+
+
+SUBHANKAR SANTRA
+Research Scholar
+
+
+
+
+
+
+
+
+
+Subhasis Dey
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sudipta Ghosh
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sukanta Chakrabartty
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sultana Parveen
+Research Scholar
+
+
+
+
+
+
+
+
+
+Suman Ghosh
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sumit gangopadhyay
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sunanda Panda
+Research Scholar
+
+
+
+
+
+
+
+
+
+Sunita Muduli
+Research Scholar
+
+
+
+
+
+
+
+
+
+Swagata Paul
+Research Scholar
+
+
+
+
+
+
+
+
+
+Swagata Patra
+Research Scholar
+
+
+
+
+
+
+
+
+
+Tamal Ballav
+Research Scholar
+
+
+
+
+
+
+
+
+
+Tanmaya Das
+Research Scholar
+
+
+
+
+
+
+
+
+
+TANMOY PAUL
+Research Scholar
+
+
+
+
+
+
+The Modal
+
+
+Modal content
+
+
+
+×
+
+
+
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

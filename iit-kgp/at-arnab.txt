@@ -1,0 +1,995 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Advanced Technology Development Centre
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Arnab Sarkar
+
+
+
+
+
+Ayantika Chatterjee
+
+
+
+
+
+Banibrata Mukherjee
+
+
+
+
+
+Kaushal Kumar Bhagat
+
+
+
+
+
+Prasun Mishra
+
+
+
+
+
+Shyamal Kumar Das Mandal
+
+
+
+
+
+Somnath Sengupta
+
+
+
+
+
+Syamsundar De
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Arnab Sarkar
+
+
+
+Associate Professor
+
+Advanced Technology Development Centre
+
+
++91-3222-281954
+
+
+arnab@atdc.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Real-time Cyber-Physical Systems
+
+Computer Architecture
+
+Algorithms for Smart Grids
+
+Multi-access Edge Computing
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+* Resource Allocation Strategies in Real-time (RT) Cyber-physical Systems (CPS)
+* ---- Energy, Temperature, Cache and Fault Aware Real-time Scheduling
+* ---- ~~ Use slack processor capacities to imbibe DVFS, DPM, fault-tolerance etc.
+* ---- Processor and Bus Co-scheduling Strategies for RT Automotive Systems
+* ---- SCDES Based Formal Approaches towards RT Scheduler Synthesis in CPS
+* ---- ~~ Computes a supervisor that determines all safe execution sequences corresponding to the specifications of a given task set and platform
+* ---- Spatio-Temporal Scheduling on FPGAs
+* ---- ~~ Tasks are digital circuits represented as bit-streams
+* ---- ~~ Tasks have spatial (area) as well as temporal (execution time) resource requirements
+* ---- ~~ Fully and run-time partially reconfigurable FPGAs have varying reconfiguration overheads
+* Scheduling Strategies for Multimedia Services in Cellular Networks
+* ---- Development of efficient QoS/QoE aware in-network/client-side downlink scheduling strategies
+* RT Memory Controller Designs to achieve Predictable memory Access Times
+
+
+
+All Publications
+
+
+PRESTO: A Penalty-Aware Real-Time Scheduler for Task Graphs on Heterogeneous Platforms
+by
+Senapati D., Sarkar A. , Karfa C.  IEEE Transactions on Computers 71 421-435 (2022)
+
+Spatio-Temporal Scheduling of Preemptive Real-Time Tasks on Partially Reconfigurable Systems
+by
+Saha S., Sarkar A. , Chakrabarti A.  ACM Transactions on Design Automation of Electronic Systems (ACM TODAES) 22 7101-7125 (2017)
+
+Fault-Tolerant Real-Time Fair Scheduling on Multiprocessor Systems with Cold-Standby
+by
+Nair P. P., Sarkar A. , Biswas S.  IEEE Transactions on Dependable Secure Computing 18 1718-1732 (2021)
+
+HMDS: A Makespan Minimizing DAG Scheduler for Heterogeneous Distributed Systems
+by
+Senapati D., Sarkar A., Karfa C.  ACM Transactions on Embedded Computing Systems 20 - (2021)
+
+Resource-Optimal Fault-Tolerant Scheduler Design for Task Graphs Using Supervisory Control
+by
+Devaraj R., Sarkar A.  IEEE Transactions on Industrial Informatics 17 7325-7337 (2021)
+
+Brownout Based Blackout Avoidance Strategies in Smart Grids
+by
+Raj B. D., Kumar S. , Padhi S. , Sarkar A. , Mondal A. , Ramamritham K.  IEEE Transactions on Sustainable Computing 6 586-598 (2021)
+
+Client-Side QoE Management for SVC Video Streaming: An FSM Supported Design Approach
+by
+Kumar S., Devaraj R. , Sarkar A. , Sur A.  IEEE Transactions on Network and Service Management 16 1113-1126 (2019)
+
+A Soft Real-time Memory Request Scheduler for Phase Change Memory Systems
+by
+Aswathy N.S., Kapoor H.K., Sarkar A.  Proceedings - 2021 IEEE 27th International Conference on Embedded and Real-Time Computing Systems and Applications, RTCSA 2021  109-118 (2021)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+A smart Revenue Optimization Framework for On-demand Scheduling and Routing of Heterogeneous EVs
+IIT PATNA
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Aakashjit Bhattacharya
+
+Area of Research:
+Resource Provisioning for Real-time IoT Systems
+
+
+
+
+
+Adity Ghosh
+
+Area of Research:
+Resource Allocation Strategies for Multi-access Edge Computing
+
+
+
+
+
+Anik Roy
+
+Area of Research:
+Rsource Allocation in 5G Networks
+
+
+
+
+
+Ankita Sarmah
+
+Area of Research:
+Smart Scheduling and Routing Strategies for Freight Vehicle Fleets
+
+
+
+
+
+Avaneesh Kumar Singh
+
+Area of Research:
+Smart and connected mobility
+
+
+
+
+
+Chhavi Chaudhary
+
+Area of Research:
+Guided Search Based Scheduling Strategies in Cyber-Physical Systems
+
+
+
+
+
+Dipankar Mandal
+
+Area of Research:
+
+
+
+
+
+
+Meshram Suraj Shalikram
+
+Area of Research:
+
+
+
+
+
+
+Sreyashi Mukherjee
+
+Area of Research:
+Real-time Scheduling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Hybrid-Sched: A QoS Adaptive Offline-online Scheduler for Real-time Tasks on Multi-cores
+by
+Nair P. P., Reddi H. , Devaraj R. , Sarkar A. Journal of Scheduling  - (Accepted/In-Press)
+
+Causally-aware Reinforcement Learning for Joint Communication and Sensing
+by
+Roy A., Banerjee S. , Sadasivan J. , Sarkar A. , Dey S. IEEE Transactions on Machine Learning in Communications and Networking (IEEE TMLCN)  - (Accepted/In-Press)
+
+SHIELD: Security-Aware Scheduling for Real-Time DAGs on Heterogeneous Systems
+by
+Senapati D., Bhagat P., Karfa C., Sarkar A. ACM Transactions on Cyber-Physical Systems 9 - (2025)
+
+Hybrid-sched: a QoS adaptive offline online scheduler for real-time tasks on multi-cores
+by
+Purushothaman Nair P., Reddi H., Devaraj R., Sarkar A. Journal of Scheduling  - (2024)
+
+SHIELD: Security-aware Scheduling for Real-Time  DAGs on Heterogeneous Systems
+by
+Senapati D., Bhagat P. , Karfa C. , Sarkar A. ACM Transactions on Cyber-Physical Systems 9 1-29 (2024)
+
+TMDS: A Temperature-aware Makespan Minimizing DAG Scheduler for Heterogeneous Distributed Systems
+by
+Senapati D., Sarkar A. , Karfa C. ACM Transactions on Design Automation of Electronic Systems (ACM TODAES) 28 9901-9922 (2023)
+
+Energy-aware Real-time Scheduling of Multiple Periodic DAGs on Heterogeneous Systems
+by
+Senapati D., Sarkar A. , Karfa C. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 42 2447-2660 (2023)
+
+Comments on IPPTS: An Efficient Algorithm for Scientific Workflow Scheduling in Heterogeneous Computing Systems
+by
+Devaraj R., Sarkar A. IEEE Transactions on Parallel and Distributed Systems 34 810-811 (2023)
+
+A Predictable QoS-aware Memory Request Scheduler for Soft Real-time Systems
+by
+Aswathy N.S., Sarkar A., Kapoor H. ACM Transactions on Embedded Computing Systems 22 3901-3925 (2023)
+
+SAFLA: Scheduling Multiple Real-time Periodic Task Graphs on Heterogeneous Systems
+by
+Roy S. K., Devaraj R. , Sarkar A. IEEE Transactions on Computers 72 1067-1080 (2023)
+
+Contention Cognizant Scheduling of Task Graphs on Shared Bus-Based Heterogeneous Platforms
+by
+Roy S. K., Devaraj R. , Sarkar A. IEEE Transactions on Computer Aided Design of Integrated Circuits and Systems 41 281-293 (2022)
+
+Deep Learning Model for Content Aware Caching at MEC Servers
+by
+Lekharu A., Jain M., Sur A., Sarkar A. IEEE Transactions on Network and Service Management 19 1413-1425 (2022)
+
+An efficient framework for brownout based appliance scheduling in microgrids
+by
+Raj B.D., Sarkar A., Goswami D. Sustainable Cities and Society 83 - (2022)
+
+PRESTO: A Penalty-Aware Real-Time Scheduler for Task Graphs on Heterogeneous Platforms
+by
+Senapati D., Sarkar A. , Karfa C. IEEE Transactions on Computers 71 421-435 (2022)
+
+HMDS: A Makespan Minimizing DAG Scheduler for Heterogeneous Distributed Systems
+by
+Senapati D., Sarkar A. , Karfa C. ACM Transactions on Embedded Computing Systems 20 1-26 (2021)
+
+Resource-Optimal Fault-Tolerant Scheduler Design for Task Graphs Using Supervisory Control
+by
+Devaraj R., Sarkar A. IEEE Transactions on Industrial Informatics 17 7325-7337 (2021)
+
+Fault-Tolerant Real-Time Fair Scheduling on Multiprocessor Systems with Cold-Standby
+by
+Nair P. P., Sarkar A. , Biswas S. IEEE Transactions on Dependable Secure Computing 18 1718-1732 (2021)
+
+TARTS: A Temperature-Aware Real-Time Deadline-Partitioned Fair Scheduler
+by
+Moulik S., Sarkar A. , Kapoor H.  K. Journal of Systems Architecture 112 101847- (2021)
+
+Brownout Based Blackout Avoidance Strategies in Smart Grids
+by
+Raj B. D., Kumar S. , Padhi S. , Sarkar A. , Mondal A. , Ramamritham K. IEEE Transactions on Sustainable Computing 6 586-598 (2021)
+
+Optimal work-conserving scheduler synthesis for real-time sporadic tasks using supervisory control of timed discrete-event systems
+by
+Devaraj R., Sarkar A. , Biswas S. Journal of Scheduling 24 69-82 (2021)
+
+SLAQA: Quality-level Aware Scheduling of Task Graphs on Heterogeneous Distributed Systems
+by
+Roy S. K., Devaraj R. , Sarkar A. , Senapati D. ACM Transactions on Embedded Computing Systems 20 1-31 (2021)
+
+Contention-aware optimal scheduling of real-time precedence-constrained task graphs on heterogeneous distributed systems
+by
+Roy S. K., Devaraj R. , Sarkar A. , Maji K. , Sinha S. Journal of Systems Architecture 105 101706- (2020)
+
+Control-schedule co-design for fast stabilization in real time systems facing repeated reconfigurations
+by
+Mayank J., Mondal A. , Sarkar A. Design Automation for Embedded Systems 23 79-101 (2019)
+
+Supervisory Control Approach and its Symbolic Computation for Power-Aware RT Scheduling
+by
+Devaraj R., Sarkar A. , Biswas S. IEEE Transactions on Industrial Informatics 15 787-799 (2019)
+
+Client-Side QoE Management for SVC Video Streaming: An FSM Supported Design Approach
+by
+Kumar S., Devaraj R. , Sarkar A. , Sur A. IEEE Transactions on Network and Service Management 16 1113-1126 (2019)
+
+A hybrid offline-online approach to adaptive downlink resource allocation over LTE
+by
+Kumar S., Devaraj R. , Sarkar A. IEEE/CAA journal of Automatica Sinica 6 766-777 (2019)
+
+HEALERS: a heterogeneous energy-aware low-overhead real-time scheduler
+by
+Moulik S., Sarkar A. , Kapoor H.  K. IET Computers and Digital Techniques 13 470-480 (2019)
+
+Energy Aware Frame Based Fair Scheduling
+by
+Moulik S., Sarkar A. , Kapoor H.  K. Sustainable Computing, Informatics and Systems (SUSCOM) 18 66-77 (2018)
+
+Co-scheduling Persistent Periodic and Dynamic Aperiodic Real-Time Tasks on Reconfigurable Platforms
+by
+Saha S., Sarkar A. , Charabarti A. , Ghosh R. IEEE Transactions on Multi-Scale Computing Systems (IEEE TMSCS) 4 41-54 (2018)
+
+Design of Light Weight Exact DES Diagnosers using Measurement Limitation: Case Study of EFI system.
+by
+Nair P. P., Sarkar A. , Biswas S. International Journal of Systems Science 49 1760-1783 (2018)
+
+Fault-Tolerant Preemptive Aperiodic RT Scheduling by Supervisory Control of TDES on Multiprocessors
+by
+Devaraj R., Sarkar A. , Biswas S. ACM Transactions on Embedded Computing Systems (ACM TECS) 16 1-25 (2017)
+
+Comments on  Supervisory control for real-time scheduling of periodic and sporadic tasks with resource constraints  [Automatica 45 (2009) 2597 2604]
+by
+Devaraj R., Sarkar A. , Biswas S. Automatica 82 332-334 (2017)
+
+Spatio-Temporal Scheduling of Preemptive Real-Time Tasks on Partially Reconfigurable Systems
+by
+Saha S., Sarkar A. , Chakrabarti A. ACM Transactions on Design Automation of Electronic Systems (ACM TODAES) 22 7101-7125 (2017)
+
+Real-time Scheduling on Dynamic Resources in a Fog Computing Environment
+by
+Kochar V., Sarkar A. Journal of Low Power Electronics (JOLPE) 13 616-626 (2017)
+
+A Resource Allocation Framework for Adaptive Video Streaming Over LTE
+by
+Kumar S., Sarkar A. , Sur A. Journal of Network and Computer Applications (JNCA) 97 126-139 (2017)
+
+ERfair Scheduler with Processor Suspension for Real-Time Multiprocessor Embedded Systems
+by
+Nair P. P., Sarkar A. , Harsha N.  M., Gandhi M. , Chakrabarti P.  P., Ghose S. ACM Transactions on Design Automation of Electronic Systems (ACM TODAES) 22 1-25 (2016)
+
+A Three Level LTE Downlink Scheduling Framework for RT VBR Traffic
+by
+Kumar S., Sarkar A. , Sriram S. , Sur A. Computer Networks 91 654-674 (2015)
+
+A Design Fix to Supervisory Control for Fault-tolerant Scheduling of Real-time Multiprocessor Systems with Aperiodic Tasks
+by
+Devaraj R., Sarkar A. , Biswas S. International Journal of Control 88 2211-2216 (2015)
+
+Scheduling Dynamic Hard Real-Time Task Sets on Fully and Partially Reconfigurable Platforms
+by
+Saha S., Sarkar A. , Chakrabarti A. IEEE Embedded Systems Letters 7 23-26 (2015)
+
+Sticky-ERfair: A Task-Processor Affinity Aware Proportional Fair Scheduler
+by
+Sarkar A., Ghose S. , Chakrabarti P.  P. Real Time Systems Journal 47 356-377 (2011)
+
+A Corrigendum to: "Sticky-ERfair: a task-processor affinity aware proportional fair scheduler"
+by
+Sarkar A., Ghose S. , Chakrabarti P.  P. Real Time Systems Journal 47 382-385 (2011)
+
+A Low Overhead Partition-Oriented ERfair Scheduler for Hard Real-Time Embedded Systems
+by
+Sarkar A., Shanker A. , Ghose S. , Chakrabarti P.  P. IEEE Embedded Systems Letters 3 5-8 (2011)
+
+Partition Oriented Frame-Based Fair Scheduler
+by
+Sarkar A., Chakrabarti P.  P., Ghose S. Journal of Parallel and Distributed Computing 70 707-718 (2010)
+
+Frame-Based Proportional Round-Robin
+by
+Sarkar A., Chakrabarti P.  P., Kumar R. IEEE Transactions on Computers 55 1121-1129 (2006)
+
+Conferences
+
+A Multi-UAV Router and Scheduler for Executing Spatially Scattered Real-time Tasks
+by
+Mukherjee S., Yadav S. , Kumar Y.  A., Sarkar A. 37th Euromicro Conference on Real-Time Systems (ECRTS 2025)  - (Accepted/In-Press)
+
+Adaptive Beamforming for Connected Vehicles - A Co-simulation Framework
+by
+Roy A., Reddy V. , Hazra S. , Banerjee S. , Sarkar A. , Dey S. 16th ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS '25)  - (Accepted/In-Press)
+
+MERGERS: Multi-access Edge Resource GovErnance for Real-Time SaaS Systems
+by
+Bhattacharya A., Sarkar A. , Banerjee A. 38th International Conference on VLSI Design and 2024 23rd International Conference on Embedded Systems (VLSID)  1-6 (2025)
+
+MERGERS: Multi-Access Edge Resource Governance for Real-Time SaaS Systems
+by
+Bhattacharya A., Sarkar A., Banerjee A. Proceedings of the IEEE International Conference on VLSI Design  1-6 (2025)
+
+Efficient Scheduling of Real-Time Messages over Heterogeneous in-Vehicle Network Domains
+by
+Kota R., Mayank J. , Sarkar A. 100th IEEE Vehicular Technology Conference (VTC2024-Fall)  - (2024)
+
+Efficient Scheduling of Real-Time Messages over Heterogeneous in-Vehicle Network Domains
+by
+Chowdary Kota R.M., Mayank J., Sarkar A. IEEE Vehicular Technology Conference  - (2024)
+
+ERS: Energy-efficient Real-time DAG Scheduling on Uniform Multiprocessor Embedded Systems
+by
+Senapati D., Maurya D., Sarkar A., Karfa C. Proceedings of the IEEE International Conference on VLSI Design  354-359 (2024)
+
+SRS-Mig: Selection and Run-time Scheduling of page Migration for improved response time in hybrid PCM-DRAM memories
+by
+Aswathy N.S., Bhavanasi S., Sarkar A., Kapoor H.K. Proceedings of the ACM Great Lakes Symposium on VLSI, GLSVLSI  217-222 (2022)
+
+Non-preemptive Real-time Task Scheduling on Heterogeneous Systems-A Supervisory Control Based Optimal Approach
+by
+Devaraj R., Sarkar A., Biswas S. 2022 European Control Conference, ECC 2022  900-905 (2022)
+
+Performance-Effective DAG Scheduling for Heterogeneous Distributed Systems
+by
+Senapati D., Sarkar A. , Karfa C. 23rd INTERNATIONAL CONFERENCE ON DISTRIBUTED COMPUTING AND NETWORKING  234-235 (2022)
+
+A Supervisory Control Approach for Scheduling Real-time Periodic Tasks on Dynamically Reconfigurable Platforms
+by
+Kajela C., Devaraj R. , Sarkar A. , Saha S. Euromicro Digital System Design (Euromicro DSD/SEAA) 2022  - (2022)
+
+A Soft Real-time Memory Request Scheduler for Phase Change Memory Systems
+by
+Aswathy N.S., Kapoor H.K., Sarkar A. Proceedings - 2021 IEEE 27th International Conference on Embedded and Real-Time Computing Systems and Applications, RTCSA 2021  109-118 (2021)
+
+Processor and Bus Co-scheduling Strategies for Real-time Tasks with Multiple Service-levels
+by
+Roy S.K., Sarkar A., Gangopadhyay R. Proceedings - 2021 IEEE 27th International Conference on Embedded and Real-Time Computing Systems and Applications, RTCSA 2021  21-30 (2021)
+
+HMDS: A Makespan Minimizing DAG Scheduler for Heterogeneous Distributed Systems
+by
+Senapati D., Sarkar A., Karfa C. ACM Transactions on Embedded Computing Systems 20 - (2021)
+
+Deep Learning based Prediction Model for Adaptive Video Streaming
+by
+Lekharu A., Mouli K.  Y., Sur A. , Sarkar A. International Conference on COMmunication Systems & NETworkS (COMSNETS)  - (2020)
+
+EA-HRT: An Energy-Aware scheduler for Heterogeneous Real-Time systems
+by
+Moulik S., Chowdhary R. , Das Z. , Sarkar A. 25th Asia and South Pacific Design Automation Conference (ASP-DAC)  - (2020)
+
+HEART: A Heterogeneous Energy-Aware Real-Time Scheduler
+by
+Moulik S., Devaraj R. , Sarkar A. 32nd International Conference on VLSI Design and 2019 18th International Conference on Embedded Systems (VLSID)  - (2019)
+
+Optimal Scheduling of Precedence-constrained Task Graphs on Heterogeneous Distributed Systems with Shared Buses
+by
+Roy S. K., Devaraj R. , Sarkar A. , Sinha S. , Maji K. IEEE 22nd International Symposium on Real-Time Distributed Computing (ISORC)  - (2019)
+
+Optimal Scheduling of PTGs with Multiple Service Levels on Heterogeneous Distributed Systems
+by
+Roy S. K., Devaraj R. , Sarkar A. American Control Conference (ACC)  - (2019)
+
+Symposium
+
+A Meta-heuristic Real-time Task Graph Scheduler for Partially   Occupied Edge Computing Platforms
+by
+Ghosh A., Sarkar A. , Mondal A. 28th IEEE International Symposium On Real-Time Distributed Computing (ISORC 2025)  - (Accepted/In-Press)
+
+Book
+
+Algorithms
+by
+Sarkar A., Nair P.  P.   1-263 (2023)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+A Software Tool for the Planning and Design of Smart MicroPower Grids (Proposal ID - 6158)(IIT Gwahati)
+A Computational Backbone Design Framework for Industrial Processes to Enable Industry 4.0 Readiness
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

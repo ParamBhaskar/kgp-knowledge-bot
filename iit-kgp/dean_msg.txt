@@ -1,0 +1,301 @@
+html
+
+
+
+
+
+======= Header =======
+
+
+
+SRIC
+, IIT Kharagpur
+
+Uncomment below if you prefer to use an image logo
+
+<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>
+
+
+
+Home
+
+About
+
+
+Deans Message
+
+Administration
+
+Rules
+
+
+SRIC Rules
+
+Institute Overhead (Amendment) Rules
+
+
+
+Staff
+
+Project: Snapshot
+
+Committees
+
+
+
+News
+
+
+New Outcome
+
+Call for Proposal
+
+
+
+Projects
+
+
+Major Projects
+
+Research Projects
+
+Consultancy Projects
+
+All Projects
+
+
+
+Patent and IP
+
+
+IPR&IR
+
+Register a Patent
+
+
+
+<li><a class="nav-link scrollto" href="https://sric.iitkgp.ac.in/web4/tech">Patent and IP</a></li>
+
+Lab to Market
+
+
+Industry Tech Transfer Details
+
+Research Activities
+
+Available Technology & TRL
+
+
+
+li><a class="nav-link scrollto" href="#team">Downloads</a></li
+
+Career
+
+
+Project Positions
+
+Project Staff
+
+
+
+Contact us
+
+Others
+
+
+Gallery
+
+SRIC Forms
+
+
+
+li><a class="getstarted scrollto" href="#about">Contact</a></li
+
+
+
+
+
+End Header
+
+
+
+
+
+
+
+
+
+Message from the desk of Dean R&D
+
+h3>Welcome to our Website!</h3
+
+Sponsored Research and Industrial Consultancy, is a vibrant unit of Indian Institute of Technology, Kharagpur that majorly extend the managerial support to sponsored research and consultancy activities of the Institute.
+
+This unit is also actively engaged in protecting the Intellectual Property developed through innovative research by the faculty, researchers and students from 19 Departments, 11 Centres, 10 Schools, 10 Centre of Excellences (CoEs) and 2 Academics established at the Institute.
+
+In addition to the different sponsored research from various government or non-government organizations and national or multinational industries, it is also taking a proactive role in protecting and guiding the innovations and technology transfer. The wide spectrum of the work carried out by the active minds can be visualized through the hyperlinks.
+
+
+
+Sponsored Research and Industrial Consultancy, is a vibrant unit of Indian Institute of Technology, Kharagpur that majorly extend the managerial support to sponsored research and consultancy activities of the Institute.
+
+Prof. Surjya Kanta Pal
+Dean (R&D)
+
+
+
+We encourage all researchers to innovate and create industrial products, processes, systems or softwares, to bring revolution in scientific and social reforms. This unit also encourages the new start-ups and entrepreneurship development program by the students, faculty & researchers and always encourages translational research for which a novel cell "Lab to Market" has been created.
+
+I trust the capabilities and unwavering dedication of each and every mind of this institute to make these initiatives a grand success. Let us approach these tasks with enthusiasm, determination and positivity hoping that our efforts will bring a long lasting impact on society.
+
+
+
+
+
+
+
+
+
+
+
+======= Footer =======
+
+
+
+
+
+
+
+SRIC
+
+Indian Institute of Technology
+
+Kharagpur, WB
+721302, INDIA
+
+Phone:
++91 03222 282192
+
+Email:
+sricoffice@sric.iitkgp.ac.in
+
+
+
+
+
+
+a href="#" class="google-plus"><i class="bx bxl-skype"></i></a
+
+
+
+
+
+
+Useful Links
+
+
+
+Home
+
+
+Administration
+
+
+Staff
+
+
+Career
+
+
+Contact Us
+
+
+
+
+Our Services
+
+
+
+Research Projects
+
+
+Consultancy Projects
+
+
+Patent & IP
+
+
+Lab to Market
+
+
+Career
+
+
+
+
+Our Newsletter
+
+Coming Soon!!
+
+
+
+
+
+
+
+
+
+© Copyright
+SRIC, IIT Kharagpur
+. All Rights Reserved
+
+
+All the links in the footer should remain intact.
+
+You can delete the links only if you purchased the pro version.
+
+Licensing information: https://bootstrapmade.com/license/
+
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/multi-responsive-bootstrap-template/
+Designed by
+BootstrapMade
+
+
+
+End Footer
+
+
+
+
+
+
+Vendor JS Files
+
+
+
+
+
+
+
+
+<script type="text/javascript" src='https://sric.iitkgp.ac.in/web4/public/assets/vendor/pretty-photo/js/jquery.prettyPhoto.js' async></script>
+
+Template Main JS File
+
+
+
+
+
+
+
+Include DataTables Buttons library
+
+DataTables CSS
+
+
+
+jQuery and DataTables JS
+
+
+
+DataTables Buttons

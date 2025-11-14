@@ -1,0 +1,832 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nano Science and Technology
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+The SNST, IIT Kharagpur serves as a vibrant interdisciplinary hub, merging expertise across physics, chemistry, biology, and engineering to pioneer nanoscale research and innovation. IIT Kharagpur’s SNST is a multidisciplinary powerhouse that brings together around 40 faculty members spanning over 12 departments including 3 core faculty since it formed in 2013. Its mission is to develop
+...
+Read More
+
+
+The SNST, IIT Kharagpur serves as a vibrant interdisciplinary hub, merging expertise across physics, chemistry, biology, and engineering to pioneer nanoscale research and innovation. IIT Kharagpur’s SNST is a multidisciplinary powerhouse that brings together around 40 faculty members spanning over 12 departments including 3 core faculty since it formed in 2013. Its mission is to develop transformative technologies and prototypes addressing national and global challenges—particularly in healthcare, agriculture, environment, energy, and food & nutrition—while also fostering scientific outreach among youth.The faculty members are involved in the research activities of (a) Nanofabrication / Nanoelectronic & Photonic Devices / NEMS / Nanosensors; (b) Bulk nanostructured materials for structural applications, (c) Novel nanomaterials : Synthesis, self-assembly and applications; (d) Nanostructured coatings for energy conversion/storage and surface engineering, (d) Nano-biotechnology, (e) Computational nanostructures etc. The school has recently established two new facilities, viz. Spark Plasma Sintering (SPS) of nanopowders for fabrication of compacts and electron Beam Lithography (EBL) System for fabricating Nanoelectronic devices. In addition, the existing facilities in different laboratories of the institute are currently being utilized by the faculty members for the research in the broad area of nanomaterials and devices. The school currently has nine enrolled Ph.D. students and offers an elective subject on Introduction to Nano-Science and Technology, Fundamentals and Properties of Nanoclusters, Nano-Pharmaceuticals: Engineering and Application, so on. The school is currently offering a Ph.D. program for advanced research in various aspects of nanotechnolog.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/NT?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Narayan Chandra Das
+Chairperson of the School
+
+
+ncdas@rtc.iitkgp.ac.in
+
+
++91-3222-282224									  |
++91-3222-255303
+
+
+
+
+
+It is my privilege to welcome you to the School of Nanoscience and Technology at the Indian Institute of Technology Kharagpur. Since its inception, the School has been dedicated to advancing the frontiers of nanoscience and nanotechnology through cutting-edge research, interdisciplinary collaborations, and innovative teaching.
+Nanoscience
+...
+Read More
+
+
+It is my privilege to welcome you to the School of Nanoscience and Technology at the Indian Institute of Technology Kharagpur. Since its inception, the School has been dedicated to advancing the frontiers of nanoscience and nanotechnology through cutting-edge research, interdisciplinary collaborations, and innovative teaching.
+Nanoscience is at the heart of transformative technologies that are shaping the future of healthcare, energy, environment, materials, and electronics. At IIT Kharagpur, we are building strong foundations in fundamental science while addressing real-world challenges through the design and engineering of nanomaterials, nanodevices, and nanosystems. Our faculty and researchers are actively engaged in pioneering areas such as nanostructured materials, nano-bio interfaces, nanoelectronics, energy storage and conversion, sensors, and sustainable nanotechnologies.
+We strive to nurture young minds with a spirit of curiosity and innovation, offering them a dynamic academic and research environment enriched with state-of-the-art facilities. The School maintains close collaborations with leading institutions and industries worldwide, ensuring that our students and researchers are well-prepared to contribute to national missions and global scientific advancements.
+As we move forward, our vision is to translate knowledge into impactful technologies that support sustainable development, promote societal well-being, and strengthen India’s position in the global nanotechnology landscape.
+I invite you to explore the School of Nanoscience and Technology, engage with our programs, and join us in shaping the future through nanoscience.
+
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+
+
+
+
+Electron Beam Lithography Laboratory
+Spark Plasma Sintering Facility
+
+
+
+
+
+Biomaterials
+Catalysis & Spectroscopy using Metal Nanoparticles
+Energy harvesting materials
+Functional materials
+Macromolecules
+Multifunctional materials
+Nanoclusters
+Nanofibers and Nanoparticle - Healthcare
+Nanomaterials
+Nanomedicine
+Quantum Materials and Applications
+Sensor materials and device
+Technologies for Affordable Healthcare
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

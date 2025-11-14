@@ -1,0 +1,1120 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Chemical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Kumar Gupta
+
+
+
+
+
+Amandeep Jindal
+
+
+
+
+
+Amiya Kumar Jana
+
+
+
+
+
+Ananta Kumar Sarkar
+
+
+
+
+
+Arnab Atta
+
+
+
+
+
+Bhaskar Bhaduri
+
+
+
+
+
+Bhim Charan Meikap
+
+
+
+
+
+Debasis Sarkar
+
+
+
+
+
+Gargi Das
+
+
+
+
+
+Harikrishnan G
+
+
+
+
+
+Jayanta Chakraborty
+
+
+
+
+
+Joydip Chaudhuri
+
+
+
+
+
+Koustuv Ray
+
+
+
+
+
+Madhusudan Sau
+
+
+
+
+
+Manish Kaushal
+
+
+
+
+
+Monojit Chakraborty
+
+
+
+
+
+Namrata Deepakrao Gaikwad
+
+
+
+
+
+Narayan Chandra Pradhan
+
+
+
+
+
+Nikita Dewangan
+
+
+
+
+
+Nikita Saxena
+
+
+
+
+
+Parag Arvind Deshpande
+
+
+
+
+
+Rabibrata Mukherjee
+
+
+
+
+
+Rahul Ranjan
+
+
+
+
+
+Sirshendu De
+
+
+
+
+
+Somenath Ganguly
+
+
+
+
+
+Sonali Sengupta
+
+
+
+
+
+Sourav Mondal
+
+
+
+
+
+Sudipto Chakraborty
+
+
+
+
+
+Sunando Dasgupta
+
+
+
+
+
+Suverna Trivedi
+
+
+
+
+
+Swambabu Varanasi
+
+
+
+
+
+Swati  Neogi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Debasis Sarkar
+
+
+
+Professor
+
+Chemical Engineering
+
+
+
+
+dsarkar@che.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Optimization with uncertainty
+
+Computational System Biology
+
+Crystallization Engineering
+
+Multi-objective Optimization
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+The research at
+Crystallization and Biosystems Engineering Laboratory
+lies in the general areas of Process Systems Engineering. We are involved in the development and integrated application of various tools of modeling, analysis, optimization and control for crystallization and bioprocess systems.
+Computational System Biology:
+The goal of computational systems biology is to use computational and mathematical approaches to understand the complex interactions within biological systems and use that knowledge to design microbial strains with enhanced capability. We focus on developing and analyzing genome-scale metabolic models for enhanced production of biofuels/biochemicals using the synergy of systems biology and process systems engineering approaches.
+Crystallization Process Engineering:
+We work on all aspects of process engineering related to crystallization of organic chemicals and pharmaceuticals so as to achieve crystal products with target attributes such as size distribution, polymorphic form, purity, etc. We develop models based on population balance equations for optimization and control of cooling, anti-solvent, and ultrasound-assisted crystallization processes. We also study co-crystallization of pharmaceuticals to enhance their property.
+Multi-objective Optimization:
+In many realistic engineering problems, objectives under consideration conflict with each other and solution to such a problem is represented by a set of solutions belonging to Pareto Optimal Front. We use evolutionary algorithms, such as genetic algorithms, for solution of multi-objective optimization problems that appear in chemical and biochemical processes.
+
+
+
+All Publications
+
+
+Sonofragmentation of rectangular plate-like crystals: Bivariate population balance modeling and experimental validation
+by
+Das A., Bhoi S. , Sarkar D. , Kumar J.  Crystal Growth & Design 20 5424-5434 (2020)
+
+Particle engineering by optimization for the unseeded batch cooling crystallization of L-asparagine monohydrate
+by
+Bhoi S., Lenka M. , Sarkar D.  CrystEngComm 19 6373-6382 (2017)
+
+Hybrid finite volume and Monte Carlo method for solving multidimensional population balance equations in crystallization processes
+by
+Bhoi S., Sarkar D.  Chemical Engineering Science 217 115511-15 (2020)
+
+Sonofragmentation of two-dimensional plate-like crystals: Experiments and Monte Carlo simulations
+by
+Bhoi S., Das A. , Kumar J. , Sarkar D.  Chemical Engineering Science 203 12-27 (2019)
+
+Solubility measurements and thermodynamic modeling of pyrazinamide in five different solvent-antisolvent mixtures
+by
+Maharana A., Sarkar D.  Fluid Phase Equilibria 497 33-54 (2019)
+
+Production of the metastable  -polymorphic form of pyrazinamide by isothermal internal seeding anti-solvent crystallization
+by
+Digarse H., Sarkar D.  Journal of Crystal Growth 526 - (2019)
+
+Combined cooling and antisolvent crystallization of L-asparagine monohydrate
+by
+Lenka M., Sarkar D.  Powder Technology 334 106-116 (2018)
+
+Constructing regions of attainable sizes and achieving target size distribution in a batch cooling sonocrystallization process
+by
+Bhoi S., Sarkar D.  Ultrasonics - Sonochemistry 42 162-170 (2018)
+
+Improving crystal size distribution by internal seeding combined cooling/antisolvent crystallization with a cooling/heating cycle
+by
+Lenka M., Sarkar D.  Journal of Crystal Growth 486 130-136 (2018)
+
+Nucleation kinetics from metastable zone widths for sonocrystallization of L-phenylalanine
+by
+Mastan T., Lenka M. , Sarkar D.  Ultrasonics Sonochemistry 36 497-506 (2017)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Ajit Singathia
+
+Area of Research:
+Biosystems Engineering
+
+
+
+
+
+Gargi
+
+Area of Research:
+Crystallization Engineering
+
+
+
+
+
+Sreya Banerjee
+
+Area of Research:
+Optimization
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Book Chapter/Section
+
+Principles of crystallization process
+by
+Bhoi S., Lenka M., Sarkar D. Mass Transfer Operations in the Food Industry: Unit Operations and Processing Equipment in the Food Industry  15-43 (2024)
+
+Concomitant Conversion of Glycerol into Biomass and Lipid by an Oleaginous Yeast and Biodiesel Production
+by
+Kumar R. R., Sadasivuni C. , Sarkar D. , Sen R. Biospectrum  - (2023)
+
+Journal
+
+Continuous Isothermal Antisolvent Crystallization of Pyrazinamide in a Coiled Flow Inverter Device
+by
+Gargi N., Arif M.A., Trinadh K.V.V.S., Maharana A., Sarkar D. Industrial and Engineering Chemistry Research 63 17221-17235 (2024)
+
+Multivariate population balance modeling and simulation of ultrasound-assisted crystallization of a plate-type pharmaceutical: Nucleation, growth, and breakage
+by
+Maharana A., Das A., Kumar J., Sarkar D. Computers and Chemical Engineering 184 - (2024)
+
+Simultaneously maximizing microalgal biomass and lipid productivities by machine learning driven modeling, global sensitivity analysis and multi-objective optimization for sustainable biodiesel production
+by
+Kumar R.R., Sarkar D., Sen R. Applied Energy 358 122597- (2024)
+
+Multi-dimensional population balance modeling of sonocrystallization of pyrazinamide with systematic estimation of kinetic parameters based on uncertainty and sensitivity analyses
+by
+Maharana A., Sehrawat P. , Das A. , Kumar J. , Sarkar D. Chemical Engineering Research and Design 200 356-373 (2023)
+
+Two-dimensional population balance modelling and validation of combined cooling and antisolvent crystallization of l-asparagine monohydrate
+by
+Lenka M., Bhoi S., Sarkar D. CrystEngComm 25 1424-1435 (2023)
+
+Two-dimensional population balance modelling and validation of combined cooling and antisolvent crystallization of l-asparagine monohydrate
+by
+Lenka M., Bhoi S. , Sarkar D. CrystEngComm 25 1424-1435 (2023)
+
+Effects of Ultrasound and Its Amplitude on the Metastable Zone Width, Induction Time, and Nucleation Kinetics of Pyrazinamide in Acetone
+by
+Maharana A., Sarkar D. Industrial and Engineering Chemistry Research 61 11262-11275 (2022)
+
+Parameter Identification in Population Balance Models Using Uncertainty and Sensitivity Analysis
+by
+Sehrawat P., Sarkar D., Kumar J. Industrial and Engineering Chemistry Research 61 8673-8684 (2022)
+
+Sonofragmentation of rectangular plate-like crystals: Bivariate population balance modeling and experimental validation
+by
+Das A., Bhoi S. , Sarkar D. , Kumar J. Crystal Growth & Design 20 5424-5434 (2020)
+
+Multi-fold enhancement in sustainable production of biomass, lipids and biodiesel from oleaginous yeast: An artificial neural network-genetic algorithm approach
+by
+Kumar R., Dhanarajan G., Sarkar D., Sen R. Sustainable Energy and Fuels 4 6075-6084 (2020)
+
+Hybrid finite volume and Monte Carlo method for solving multidimensional population balance equations in crystallization processes
+by
+Bhoi S., Sarkar D. Chemical Engineering Science 217 115511-15 (2020)
+
+Production of the metastable  -polymorphic form of pyrazinamide by isothermal internal seeding anti-solvent crystallization
+by
+Digarse H., Sarkar D. Journal of Crystal Growth 526 - (2019)
+
+Solubility measurements and thermodynamic modeling of pyrazinamide in five different solvent-antisolvent mixtures
+by
+Maharana A., Sarkar D. Fluid Phase Equilibria 497 33-54 (2019)
+
+Sonofragmentation of two-dimensional plate-like crystals: Experiments and Monte Carlo simulations
+by
+Bhoi S., Das A. , Kumar J. , Sarkar D. Chemical Engineering Science 203 12-27 (2019)
+
+Determination of meatastable zone width and nucleation kinetics for combined cooling and antisolvent crystallization of Lasparagine monohydrate in water-isopropanol mixture
+by
+Lenka M., Sarkar D. Journal of crystal growth 501 66-73 (2018)
+
+Combined cooling and antisolvent crystallization of L-asparagine monohydrate
+by
+Lenka M., Sarkar D. Powder Technology 334 106-116 (2018)
+
+Constructing regions of attainable sizes and achieving target size distribution in a batch cooling sonocrystallization process
+by
+Bhoi S., Sarkar D. Ultrasonics - Sonochemistry 42 162-170 (2018)
+
+Improving crystal size distribution by internal seeding combined cooling/antisolvent crystallization with a cooling/heating cycle
+by
+Lenka M., Sarkar D. Journal of Crystal Growth 486 130-136 (2018)
+
+Nucleation kinetics from metastable zone widths for sonocrystallization of L-phenylalanine
+by
+Mastan T., Lenka M. , Sarkar D. Ultrasonics Sonochemistry 36 497-506 (2017)
+
+Particle engineering by optimization for the unseeded batch cooling crystallization of L-asparagine monohydrate
+by
+Bhoi S., Lenka M. , Sarkar D. CrystEngComm 19 6373-6382 (2017)
+
+Modelling and experimental validation of ultrasound assisted unseeded batch cooling crystallization of L-asparagine monohydrate
+by
+Bhoi S., Sarkar D. CrystEngComm 18 4863-4874 (2016)
+
+Polymorphism control of p-aminobenzoic acid by isothermal anti-solvent crystallization
+by
+Garg R. K., Sarkar D. Journal of Crystal Growth 454 180-185 (2016)
+
+Solubility of L -asparagine monohydrate in water and water- isopropanol mixed solvents: Measurements and thermodynamic modelling
+by
+Lenka M., Sarkar D. Fluid Phase Equilibria 412 168-176 (2016)
+
+In silico analysis of bioethanol overproduction by genetically modified microorganisms in coculture fermentation
+by
+K. P. L., Sarkar D. Biotechnology Research International  - (2015)
+
+In situ determination of metastable zone width by a simple optical probe
+by
+Jaiswal A., Sarkar D. Crystal Research & Technology 50 347-353 (2015)
+
+Determination of metastable zone width, induction period and primary nucleation kinetics for cooling crystallization of L-asparagine monohydrate
+by
+Lenka M., Sarkar D. Journal of Crystal Growth 408 85-90 (2014)
+
+Determination of the Metastable zone width by a simple optical probe
+by
+Chaitanya K., Sarkar D. Chemical Engineering & Technology 37 1037-1042 (2014)
+
+Dynamic flux balance analysis of batch fermentation: effect of genetic manipulations on ethanol production
+by
+K. P. L., Sarkar D. Bioprocess and Biosystems Engineering 37 617-627 (2014)
+
+In silico analysis of bioethanol production from glucose/xylose mixtures during fed-batch fermentation of co-culture and mono-culture systems
+by
+K. P. L., Sarkar D. Biotechnology and Bioprocess Engineering 19 879-891 (2014)
+
+Probing the bioethanol production potential of Scheffersomyces (Pichia) stipitis using validated genome-scale model
+by
+K. P. L., Sarkar D. Biotechnology Letters 36 2443-2451 (2014)
+
+Measuring the Three-Dimensional Morphology of Crystals Using Regular Reflection of Light
+by
+Chakraborty J., Sarkar D. , Singh A. , Bharti A.  K. Crystal Growth design 12 6042-6049 (2012)
+
+Conferences
+
+Continuous Anti-solvent Crystallization in a Single-Stage MSMPR
+by
+G., Sarkar D. Chemcon 2024 Conference  - (2024)
+
+Genome-Scale Metabolic Modeling for Microalgae Chlorella sp.
+by
+Singathia A., Sarkar D. Chemcon 2024 Conference  - (2024)
+
+Chance-Constrained Dynamic Optimization using Bonobo Optimizer and its Application to Batch Preferential Crystallization Process
+by
+Banerjee S., Sarkar D. Chemcon 2024 Conference  - (2024)
+
+Continuous Antisolvent Crystallization in a Coil Flow Inverter Device
+by
+G., Sarkar D. IIChE - CHEMCON 2023  - (2023)
+
+Strategic Implementation of Integrated Oleaginous yeast- microalgae Symbiosis for Efficient Mitigation of Biogenic CO2.
+by
+Kumar R. R., Sarkar D. , Sen R. ASM Microbe Conference  - (2023)
+
+Optimization of Batch Cooling Preferential Crystallization under Model Parameter Uncertainty.
+by
+Banerjee S., Sarkar D. IIChE - CHEMCON 2023  - (2023)
+
+Optimization of Microalgal Cultivation using Genome-Scale Metabolic Model.
+by
+Singathia A. S., Sarkar D. IIChE - CHEMCON 2023  - (2023)
+
+Strategies for Effective Utilization of Petroleum Waste Water and CO 2 for Enhanced Production of Microalgal Biomass, Lipid Synthesis and CO2 Biofixation
+by
+Kumar R., Sarkar D. , Sen R. 4th Biological Engineering Society Conference 2022 (BESCON 2022)  - (2022)
+
+Two-dimensional population balance modelling for sonocrystallization of plate-like polymorphic form of pyrazinamide
+by
+Maharana A., Sarkar D. PSE Asia 2022  - (2022)
+
+Particle size control by ultrasound
+by
+Bhoi S., Sarkar D. Spring 2019 ACS National Meeting and Exposition  - (2019)
+
+Dynamic Flux Balance Analysis of Bioethanol Production  by Zymomonas Mobilis
+by
+K. P. L., Sarkar D. Sustainable Energy and Environmental Sciences (SEES - 2019)  - (2019)
+
+Image segmentation of multi-shaped overlapping objects
+by
+Abhinav K., Chauhan J.S., Sarkar D. VISIGRAPP 2018 - Proceedings of the 13th International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications 4 410-418 (2018)
+
+Molecule2Vec: Vector Space Representation of Organic Molecules for prediction of properties using Deep Neural networks
+by
+Ghosh A., Sarkar D. 7th EuCheMS Chemistry Congress  - (2018)
+
+Dynamic flux balance analysis of Zymomonas mobilis for bioethanol production
+by
+K. P. L., Sarkar D. ICFMCE 2017  - (2017)
+
+Spherical Co-crystallization of Ascorbic acid and Nicotinamide
+by
+Pattanayak L., Sarkar D. CHEMCON 2017  - (2017)
+
+Combined Cooling and Anti-Solvent Crystallization of L-Asparagine Monohydrate
+by
+Lenka M., Sarkar D. AIChE Annual Meeting 2016  - (2016)
+
+Sonocrystallization of L-asparagine monohydrate
+by
+Bhoi S., Sarkar D. AIChE Annual Meeting 2016  - (2016)
+
+Symposium
+
+Particle Size Control in Sonocrystallization: Population Balance Modeling and Monte Carlo Simulation
+by
+Sarkar D. Interdisciplinary and transdisciplinary modelling tools for particulate systems  - (2023)
+
+Educational Package
+
+Plant Design and Economics
+by
+Sarkar D.   - (2020)
+
+Chemical Process Instrumentation
+by
+Sarkar D.   - (2018)
+
+Optimization in Chemical Engineering
+by
+Sarkar D.   - (2018)
+
+Workshop
+
+Combined cooling and antisolvent crystallization of L-asparagine monohydrate
+by
+Lenka M., Sarkar D. BIWIC 2016  - (2016)
+
+Sonocrystallization of L-asparagine monohydrate
+by
+Bhoi S., Sarkar D. BIWIC 2016  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+OPTIMIZATION OF BATCH CRYSTALLIZATION PROCESS UNDER UNCERTAINITY
+Particle Engineering by Model Based Control of Ultrasound Assisted Crystallization Processes for Organic Chemicals & Pharmaceuticals
+Development of Antisolvent Crystallization Method to Produce Manganese Sulphate Crystals from Leach Liquor
+Continuous Crystallization for Production of Active Pharmaceutical Ingredients with Desired Polymorphic Form and Crystal Size Distribution
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Experimental and theoretical investigations of polymerization-grade ethylene synthesis
+Process development for the concomitant production of bioemulsifier, lipid, biodiesel, glycerol and biomass as animal/fish feed using industrial waste in a renewable yeast feedstock based biorefinary model
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Maharana (2023)
+
+Area of Research:
+Crystallization Engineering
+
+Thesis Title:
+Sonocrystallization of Pyrazinamide: Multi-dimensional Population Balance Modelling and Monte Carlo Simulation
+
+
+
+
+
+Lisha K  P (2016)
+
+Area of Research:
+Computational Biology
+
+Thesis Title:
+In Silico Analysis of Bioethanol Production using Genome-Scale Metabolic Models
+
+
+
+
+
+Maheswata Lenka (2019)
+
+Area of Research:
+Studies on combined cooling and anti-solvent crystallization processes
+
+Thesis Title:
+Combined Cooling and Antisolvent Crystallization of L-Asparagine Monohydrate: Experiments and Modelling
+
+
+
+
+
+Ravi Ranjan Kumar (2024)
+
+Area of Research:
+Process & Product Development
+
+Thesis Title:
+Machine-Learning Driven Modeling and Optimization of Independent Cultivation of Oleaginous Yeast and Microalga for Biodiesel Production Leading towards Developing a Closed-Loop Integrated Symbiotic Ecosystem
+
+
+
+
+
+Stutee Bhoi (2019)
+
+Area of Research:
+Crystallization
+
+Thesis Title:
+Sonocrystallization and Sonofragmentation: Experiments and Modelling
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,1131 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+Assistant Professor Grade-I
+
+Electrical Engineering
+
+
+
+
+drpullaguram@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Warden, J C Bose Hall
+
+
+
+Research Areas
+
+
+
+AC and DC Microgrid
+
+Smart Grid and Renewable Integration
+
+Power System Analysis, Dynamics & Control
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+My research focuses on critical areas of modern power systems including microgrid systems, renewable energy integration, power system dynamics, and optimization techniques. My work involves developing advanced control strategies, optimizing system performance, and enhancing the resilience and efficiency of power grids to pave the way for a sustainable energy future.
+
+
+
+All Publications
+
+
+Cyber-Resilient Strategy for DC Microgrids Against Concurrent FDI and DoS Attacks
+by
+Tadepalli P.S., Pullaguram D., Alam M.N.  IEEE Transactions on Industrial Informatics  - (2025)
+
+DC Microgrid Average Voltage Regulation and Current Sharing With Solely Current Communication
+by
+Tadepalli P. S., Pullaguram D.  R., Alam  M.  N.  EEE Journal of Emerging and Selected Topics in Industrial Electronics 6 457-463 (2025)
+
+Resilient Dynamic Average Secondary Control for DC Microgrids Against FDI Attacks
+by
+Tadepalli P.S., Pullaguram D., Alam M.N.  IEEE Transactions on Industry Applications  - (2025)
+
+Frequency Estimation for Energy Rate Based Forced Oscillation Source Identification using its Properties on Modes Decomposed by Matrix Pencil Function
+by
+Katariya K.V., Pullaguram D.R., Pradhan A.K.  IEEE Transactions on Instrumentation and Measurement  - (2025)
+
+Resilient Event-Driven Distributed Control for DC Microgrids Against False Data Injection Attacks
+by
+Annavaram D., Mishra S., Pullaguram D.  IEEE Transactions on Smart Grid 15 5358-5372 (2024)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development and Testing of Cyber Resilient strategies for Converter Dominant Microgrid Systems
+ISIRD, SRIC
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+Research & Development of a Decision Support Tool for renewable energy resources redispatch from Load Despatch Centres
+SOUTHERN REGIONAL LOAD DESPATCH CENTRE (SRLDC)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Barsa Barnali Das
+
+Area of Research:
+Power System Protection
+
+
+
+
+
+Chandra Sekhara Panda
+
+Area of Research:
+Power System Protection
+
+
+
+
+
+Katariya Karan Vasudev
+
+Area of Research:
+Power System Monitoring and  Protection
+
+
+
+
+
+Kodati Bhanu Venkata Siva Saikiran
+
+Area of Research:
+Stability and Security of Renewable Integrated Power systems
+
+
+
+
+
+Moningi Srivalli
+
+Area of Research:
+Energy Storage and management
+
+
+
+
+
+Nagireddy Naveen
+
+Area of Research:
+Power Systems Microgrid
+
+
+
+
+
+Sweta Shree Panda
+
+Area of Research:
+Power System Protection
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+POWERGRID-IEEE India Council Excellence Young Engineer Award
+
+INAE Young Associat
+
+POSOCO Power System Award (PPSA-2018)
+
+Scientific High Level Visiting Fellowships (SSHN)-2023 Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Resilient Dynamic Average Secondary Control for DC Microgrids Against FDI Attacks
+by
+Tadepalli P.S., Pullaguram D., Alam M.N. IEEE Transactions on Industry Applications  - (2025)
+
+Cyber-Resilient Strategy for DC Microgrids Against Concurrent FDI and DoS Attacks
+by
+Tadepalli P.S., Pullaguram D., Alam M.N. IEEE Transactions on Industrial Informatics  - (2025)
+
+DC Microgrid Average Voltage Regulation and Current Sharing With Solely Current Communication
+by
+Tadepalli P. S., Pullaguram D.  R., Alam  M.  N. EEE Journal of Emerging and Selected Topics in Industrial Electronics 6 457-463 (2025)
+
+Frequency Estimation for Energy Rate Based Forced Oscillation Source Identification using its Properties on Modes Decomposed by Matrix Pencil Function
+by
+Katariya K.V., Pullaguram D.R., Pradhan A.K. IEEE Transactions on Instrumentation and Measurement  - (2025)
+
+Enhanced Validation of Intelligent Control Algorithms in AC Microgrids; [Améliorer la validation des algorithmes de contrôle intelligent dans les micro-réseaux à courant alternatif]
+by
+Abhishek G.S., Injeti S.K., Pullaguram D.R. IEEE Canadian Journal of Electrical and Computer Engineering  - (2024)
+
+Resilient Event-Driven Distributed Control for DC Microgrids Against False Data Injection Attacks
+by
+Annavaram D., Mishra S., Pullaguram D. IEEE Transactions on Smart Grid 15 5358-5372 (2024)
+
+Energy management strategy for standalone DC microgrid system with photovoltaic/fuel cell/battery storage
+by
+Gugulothu R.,  Nagu B. , Pullaguram D.  R. Journal of Energy Storage 57 - (2023)
+
+High-performance computing for static security assessment of large power systems
+by
+Kagita V. R., Panda S.  K., Krishan R. , Pullaguram D.  R., Aswanth J. Connection Science 35 1-20 (2023)
+
+Optimal coordinated energy management strategy for standalone solar photovoltaic system with hybrid energy storage
+by
+Gugulothu R., Nagu B. , Pullaguram D.  R., Babu B. Journal of Energy Storage 67 1-27 (2023)
+
+Optimal Power Flow in AC/DC Microgrids With Enhanced Interlinking Converter Modeling
+by
+Pullaguram D. R., Madani R. , Altun T. , Davoudi A. IEEE Journal of Emerging and Selected Topics in Industrial Electronics 3 527-537 (2022)
+
+Resilient AC Microgrids Against Correlated Attacks
+by
+Zuo S., Pullaguram D.  R., Rajabinezhad M. , Lewis F.  L., Davoudi A. IEEE Access 11 1603-1612 (2022)
+
+Distributed Control Microgrids: Cyber-Attack Models, Impacts and Remedial Strategies
+by
+Tadepalli P. S., Pullaguram D.  R. IEEE Transactions on Signal and Information Processing over Networks 8 1008-1023 (2022)
+
+A computationally efficient jaya optimization for fuel cell maximum power tracking
+by
+Gugulothu R., Nagu B. , Pullaguram D.  R. Energy Sources, Part A: Recovery, Utilization, and Environmental Effects 44 1541-1565 (2022)
+
+Small-Signal Stability-Constrained Optimal Power Flow for Inverter Dominant Autonomous Microgrids
+by
+Pullaguram D. R., Madani R. , Altun T. , Davoudi A. IEEE Transactions on Industrial Electronics 69 7318-7328 (2021)
+
+Fully distributed hierarchical control strategy for multi inverter based AC microgrids
+by
+Pullaguram D. R., Rana R. , Mishra S. , Senroy N. IET Renewable Power Generation 14 2468-2476. (2020)
+
+A Robust H  Multivariable Stabilizer Design for Droop Based Autonomous AC Microgrid
+by
+Sharma R., Mishra S. , Pullaguram D.  R. IEEE Transactions on Power Systems 35 4369-4382 (2020)
+
+A standalone BLDC based solar air cooler with MPP tracking for improved efficiency
+by
+Madichetty S., Pullaguram D.  R., Mishra S. CSEE Journal of Power and Energy Systems 5 111-119 (2019)
+
+A containment based distributed finite-time controller for bounded voltage regulation & proportionate current sharing in DC microgrids
+by
+Sahoo S., Pullaguram D.  R., Mishra S. , Wu J. , Senroy N. Applied Energy 228 2526-2538 (2018)
+
+Event-Triggered Communication Based Distributed Control Scheme for DC Microgrid
+by
+Pullaguram D. R., Mishra S. , Senroy N. IEEE Transactions on Power Systems 33 5583-5593 (2018)
+
+Coordinated single-phase control scheme for voltage unbalance reduction in low voltage network
+by
+Pullaguram D. R., Mishra S. , Senroy N. Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences 375 1-15 (2017)
+
+Design and Tuning of Robust Fractional Order Controller for Autonomous Microgrid VSC System
+by
+Pullaguram D. R., Mishra S. , Senroy N. , Mukherjee M. IEEE Transactions on Industry Applications 54 91-101 (2017)
+
+Single-phase synchronverter for a grid-connected roof top photovoltaic system
+by
+Mishra S., Pullaguram D.  R., Buragappu S.  A., Ramasubramanian D. IET Renewable Power Generation 10 1187-1194 (2015)
+
+Conferences
+
+A Transactive Energy Framework for Real-Time Primary Frequency Support by Active Distribution Networks
+by
+Mishra A., Mallick A., Hota A.R., Pullaguram D., Bajpai P. Conference Proceedings - 13th IEEE Power and Energy Society: Innovative Smart Grid Technologies - Asia, ISGT Asia 2024  - (2024)
+
+An FDI Resilient Dynamic Average Distributed Control for DC Microgrids
+by
+Tadepalli P. S., Pullaguram D.  R., Alam M.  N. 2023 IEEE International Conference on Power Electronics, Smart Grid, and Renewable Energy (PESGRE)  1-5 (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Katariya K. V., Kumar S. , Borah P.  J., De S.  C., Mallick A. , Pradhan A.  K., Pullaguram D.  R. 2023 10th IEEE International Conference on Power Systems (ICPS)  1-6 (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Kataria  K., Kumar S. , Borah P. , De S.  C., Mallick A. , Pradhan A.  K., Pullaguram D.  R. International Conference on Power Systems (ICPS)  - (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Kataria  K., Kumar S. , Borah P. , De S.  C., Mallick A. , Pradhan A.  K., Pullaguram D.  R. International Conference on Power Systems (ICPS)  - (2023)
+
+An Investigation of Recent Power System Oscillations in North Eastern Region Grid of India
+by
+Kataria  K., Kumar S. , Borah P. , De S.  C., Mallick A. , Pradhan A.  K., Pullaguram D.  R. International Conference on Power Systems (ICPS)  - (2023)
+
+Performance Analysis of Homogeneous and Heterogeneous Microgrid based on Droop and VSG-Based Control
+by
+Patil V., Mishra S. , Pullaguram D.  R. 2023 IEEE International Conference on Power Electronics, Smart Grid, and Renewable Energy (PESGRE)  1-5 (2023)
+
+Static Security Assessment of Large Power Systems Under Contingency Cases
+by
+Nandini P., Krishan R. , Pullaguram D.  R. 2022 IEEE 10th Power India International Conference (PIICON)  1-6 (2022)
+
+Static Security Assessment of Large Power Systems Under N-1-1 Contingency
+by
+Prabhakar P., Krishan R. , Pullaguram D.  R. 22nd National Power Systems Conference (NPSC)  35-40 (2022)
+
+Observer Based Paradigm for Resilient Secondary Control of AC Microgrids
+by
+Kumar M., Krishan R. , Pullaguram D.  R. EEE International Conference on Electronics, Computing and Communication Technologies (CONECCT)  1-6 (2022)
+
+Effect of CPL on the Stability of DC Microgrid
+by
+Nagamalli K., Tadepalli P. , Pullaguram D.  R. 2022 IEEE 2nd International Conference on Sustainable Energy and Future Electric Transportation (SeFeT)  1-6 (2022)
+
+Modeling and design of virtual inertia based rooftop PV
+by
+Pullaguram D. R., Mishra S. , Senroy N. 2018 IEEMA Engineer Infinite Conference (eTechNxT)  1-6 (2018)
+
+Cascaded Fractional Order and Sliding Mode Control for an Autonomous Voltage Source Inverter
+by
+Mudaliyar S., Pullaguram D.  R., Mishra S. , Senroy N. 2018 IEEE Power & Energy Society General Meeting  1-5 (2018)
+
+A Fuzzy Assisted Enhanced Control for Utility Connected Rooftop PV
+by
+Pullaguram D. R., Bhattacharya S. , Mishra S. , Senroy N. 2017 IFAC World congress  7693-7698 (2017)
+
+A high voltage gain non-isolated modified three-port DC/DC converter based on integrated Boost-Cuk topology
+by
+Kumar M., Babu Y. , Pullaguram D.  R., Mishra S. 2017 IEEE PES Asia-Pacific Power and Energy Engineering Conference (APPEEC)  1-6 (2017)
+
+An adaptive droop based cooperative control framework in DC microgrids
+by
+Sahoo S., Pullaguram D.  R., Mishra S. , Senroy N. 2017 IEEE Power & Energy Society General Meeting  1-5 (2017)
+
+Investigation of distributed cooperative control for DC microgrids in different communication medium
+by
+Sahoo S., Zhang C. , Pullaguram D.  R., Mishra S. , Wu J. , Senroy N. 9th International Conference on Applied Energy, ICAE2017  2218-2223 (2017)
+
+Isolated PV battery management system to power home appliances
+by
+Pullaguram D. R., Mudaliyar S. , Mishra S. , Senroy N. 2017 7th International Conference on Power Systems (ICPS)  1-6 (2017)
+
+Standalone BLDC based solar air cooler with MPPT tracking for improved efficiency
+by
+Pullaguram D. R., Mishra S. , Banerjee S. , Pullaguram D.  R. 2016 IEEE 7th Power India International Conference (PIICON)  1-6 (2016)
+
+Non-linear fractional order controllers for autonomous microgrid system
+by
+Pullaguram D. R., Mukherjee M. , Mishra S. , Senroy N. 2016 IEEE 6th International Conference on Power Systems (ICPS)  1-6 (2016)
+
+A consensus priority algorithm based V2G charging framework for frequency response
+by
+Sahoo S., Pullaguram D.  R., Mishra S. 2016 IEEE 7th Power India International Conference (PIICON)  1-6 (2016)
+
+Dynamic droop based inverter control for autonomous microgrid
+by
+Mukherjee M., Pullaguram D.  R., Mishra S. 2016 Biennial International Conference on Power and Energy Systems: Towards Sustainable Energy (PESTSE)  1-6 (2016)
+
+Lyapunov based frequency independent current controller for grid connected single phase PV systems
+by
+Mishra S., Sharma D. , Kumar Y. , Pullaguram D. , Pullaguram D.  R. 2016 7th India International Conference on Power Electronics (IICPE)  1-6 (2016)
+
+Power flow algorithm for radial distribution system with voltage sensitive loads
+by
+Krishna T., Subrahamanyam B. , Pullaguram D.  R., Ramana N. , Kamakshaiah S. 2012 Annual IEEE India Conference (INDICON)  1-6 (2012)
+
+Book Chapter/Section
+
+Cyber security threats in multi-agent microgrids
+by
+Pullaguram D. R., Sahoo S. Cyber Security for Microgrids  105-125 (2022)
+
+INTEGRATION OF RENEWABLE ENERGY IN SMART GRID
+by
+Mishra S., Pullaguram D.  R., V Z. Applications of Modern Heuristic Optimization Methods in Power and Energy Systems  613-773 (2020)
+
+Patent
+
+A Back to Back DCDC-PV Battery Isolated System to Mimic Inverter to Drive Daily Appliances
+by
+Mishra S., Pullaguram D.  R., Das D. , Senroy N.   - (2017)
+
+Low Disruption Current Estimated Boost Converter For PV Maximum Power Extraction
+by
+Mishra S., Pullaguram D.  R., Das D.   - (2016)
+
+Workshop
+
+A Systematic State of Charge based V2G Charging Framework for Frequency Response
+by
+Mishra S., Sahoo S. , Pullaguram D.  R. 9th IFAC Symposium on Control of Power and Energy Systems CPES 2015  31-36 (2015)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Design Verification and Audit of 240 and 400 Sq. mm DC Positive Power Cables and Audit of the Cables for Kolkata Metro Extension Project
+High Sensitive Grounded Conductor Identification for Human Safety in Low Tension (LT) Systems
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

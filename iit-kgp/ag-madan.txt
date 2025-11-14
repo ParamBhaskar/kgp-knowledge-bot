@@ -1,0 +1,1942 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Agricultural and Food Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abir Chakravorty
+
+
+
+
+
+Adinpunya Mitra
+
+
+
+
+
+Amey Pathak
+
+
+
+
+
+Ankit Shekhar
+
+
+
+
+
+Ashok Mishra
+
+
+
+
+
+Bhabani Sankar Das
+
+
+
+
+
+Bhupendra M Ghodki
+
+
+
+
+
+Brajesh Kumar Panda
+
+
+
+
+
+Chandranath Chatterjee
+
+
+
+
+
+Damodhara Rao Mailapalli
+
+
+
+
+
+Dibyendu Kamilya
+
+
+
+
+
+Dillip Kumar Swain
+
+
+
+
+
+Gayatri Mishra
+
+
+
+
+
+Gourav Dhar Bhowmick
+
+
+
+
+
+Hari Niwas Mishra
+
+
+
+
+
+Hifjur Raheman
+
+
+
+
+
+Jayeeta Mitra
+
+
+
+
+
+Jayraj P
+
+
+
+
+
+Joydeep Banerjee
+
+
+
+
+
+Kanishka Bhunia
+
+
+
+
+
+Madan Kumar Jha
+
+
+
+
+
+Mohan Das
+
+
+
+
+
+Narendra Singh Raghuwanshi
+
+
+
+
+
+Nirupama Mallick
+
+
+
+
+
+P Srinivasa Rao
+
+
+
+
+
+Peeyush Soni
+
+
+
+
+
+Poulomi Ganguli
+
+
+
+
+
+Praveen Kumar Sappati
+
+
+
+
+
+Prem Prakash Srivastav
+
+
+
+
+
+Prithwiraj Dey
+
+
+
+
+
+Priyabrata Pradhan
+
+
+
+
+
+Punyadarshini Punam Tripathy
+
+
+
+
+
+Rajendra Machavaram
+
+
+
+
+
+Rajendra Singh
+
+
+
+
+
+Rintu Banerjee
+
+
+
+
+
+Ronit Mandal
+
+
+
+
+
+Somsubhra Chakraborty
+
+
+
+
+
+Sridhar Sahoo
+
+
+
+
+
+Subhadip Dey
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Madan Kumar Jha
+
+
+
+Professor
+
+Agricultural and Food Engineering
+
+
++91-3222-283116
+
+
+madan@agfe.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Head, Agricultural and Food Engineering
+
+Head, Center for Rural Development and Innovative Sustainable Technology
+
+
+
+Research Areas
+
+
+
+Basin-wide Groundwater Modeling
+
+Water Harvesting and Artificial Recharge
+
+GW Management using RS, GIS and MCDA
+
+Goundwater-Surface Water Interaction
+
+Field Investigation & Seawater Intrusion
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+
+1. Basin-wide numerical simulation-cum-optimization modeling and field investigation (quantity and quality) of inland and coastal aquifer systems, including recharge and seawater intrusion analyses for the efficient utilization of water resources in diverse agro-climatic and hydrogeologic regions.
+
+2. Planning, design and techno-economic feasibility of Rainwater Harvesting (RWH) and Managed Aquifer Recharge (MAR) for sustainable water management.
+
+3. Application of IoT and Artificial Intelligence (AI) techniques in Groundwater Hydrology using real-world data.
+
+4. Evaluation of climate and socio-economic change impacts on inland and coastal groundwater systems.
+
+5.Application of Geospatial (RS and GIS) and Multicriteria Decision Analysis (MCDA) techniques for the integrated planning, development and management of groundwater and surface water resources (both quantity and quality).
+
+6. Stream-aquifer and tide-aquifer interactions: field investigation as well as forward and inverse modeling using real-world data.
+
+7. Field investigation and numerical modeling of flow and transport processes in lateritic vadose-zone systems in relation to groundwater recharge and contamination.
+
+8. Evaluation of conventional and emerging optimization techniques for the estimation of aquifer and well parameters from aquifer-test data.
+
+9. Development of innovative, indigenous and user-friendly professional software and Decision Support System (DSS) for efficient analysis and management of water resources.
+
+
+
+
+All Publications
+
+
+Efficacy of neural network and genetic algorithm techniques in simulating spatio-temporal fluctuations of groundwater
+by
+Jha M. K., Sahoo S.  Hydrological Processes 29 671-691 (2015)
+
+Rainwater harvesting planning using geospatial techniques and multicriteria decision analysis
+by
+Jha M. K., Chowdary V.  M., Kulkarni Y. , Mal B.  C.  Resources, Conservation and Recycling 83 96-111 (2014)
+
+Simulation-optimization modelling for sustainable groundwater management in a coastal basin of Orissa, India
+by
+Rejani, R., Jha, M.K. and Panda, S.N.  Water Resources Management Springer, 23(2) 235-263 (2009)
+
+Vertical electrical sounding survey and resistivity inversion using Genetic Algorithm optimization technique
+by
+Jha, M.K., Kumar, S. and Chowdhury, A.  Journal of Hydrology Elsevier, 359(1-2) 71-87 (2008)
+
+Comparative evaluation of statistical tests for time series analysis: An application to hydrologic time series
+by
+Machiwal, D. and Jha, M.K.  Hydrological Sciences Journal Taylor & Francis and IAHS, 53(2) 353-366 (2008)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Disease Detection and Effective Control using Versatile UAVs and UGVs in Apple Orchard
+ICAR
+Network Project on Engineering Intervention in Micro-Irrigation System - MIS for Improving Water Productivity
+Central Institute of Agricultural Engineering (Indian Council of Agricultural Research)
+PFDC Project
+The Director of Horticulture Department of Food Processing Industries  and  Horticulture
+PFDC Project
+The Director of Horticulture Department of Food Processing Industries  and  Horticulture
+Scientific Study in and Around OMC Iron Ore Mines in Khandadhar Region, Sundergarh, Odisha
+ODISHA MINING CORPORATION LIMITED
+Technical vetting of hydraulic and process design, flow diagram as well as structural design and construction drawing for proposed project of 5.57 MLD Punarbhaba river and 5.92 MLD for Tangon River in Malda District and Design Vetting of Infiltration Galleries.
+SRIRAM ENTERPRISES
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Gaurav Mourya
+
+Area of Research:
+Groundwater Management
+
+
+
+
+
+Sabinaya Biswal
+
+Area of Research:
+Groundwater and Climate Change
+
+
+
+
+
+Shyam Sundar Bhardwaj
+
+Area of Research:
+Integrated River Basin Management
+
+
+
+
+
+Subhankar Ghosh
+
+Area of Research:
+Coastal Aquifer Management
+
+
+
+
+
+Yuvraj Nanasaheb Dhivar
+
+Area of Research:
+Groundwater Management
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Alexander von Humboldt Fellowship
+
+Institute Chair Professor Award-2022
+
+Global Top 2% Scientists
+
+Eminent Water Resources Scientist Award
+
+Editor of "Water Resources Research" journal
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Congress
+
+Comparative assessment of machine learning techniques for predicting seawater intrusion vulnerability in a coastal aquifer of West Bengal, eastern India
+by
+Ghosh S., Jha M.  K., Pandey V.  M. 7th Regional Science & Technology Congress (RSTC): 2024-25, Region 4  84- (2025)
+
+Edited Volume
+
+Thank You to Our 2023 Reviewers
+by
+Destouni G., Bierkens M., Castelletti A., Fatichi S., Islam S., Jha M.K., Kollet S., Miao C., Moradkhani H., Sanchez-Vila X., Sawyer A., Singha K., Stahl K., Troch P., Wohl E. Water Resources Research 60 - (2024)
+
+Journal
+
+Modeling saltwater intrusion into groundwater using a prey-predator model
+by
+Samanta  A., Chatterjee T. , Mandal P. , Chatterjee A. , Jha M.  K., Singh M.  K. Journal of Hydrologic Engineering, ASCE 29 - (2024)
+
+Groundwater resources: challenges and future opportunities
+by
+Mukherjee A., Jha M.  K., Kim K. , Pacheco F. Scientific Reports 14 - (2024)
+
+Understanding the Significance of Weather and Soil Microclimate for Improvement of Potato Yield Using SUBSTOR and Statistical Models
+by
+Biswal P., Swain D.K., Jha M.K. Potato Research  - (2024)
+
+Evaluating trends in groundwater quality of coastal alluvial aquifers of Eastern India for sustainable groundwater management
+by
+Ghosh S., Jha M.  K. Environmental Science and Pollution Research  - (2024)
+
+Impact of water-saving techniques on optimal allocation of resources and agricultural income in a river basin of eastern India: A case study
+by
+Mahapatra S., Jha M.  K. Journal of Agricultural Engineering (India), Sepcial Issue 61 - (2024)
+
+Assessing Efficacy of Baseflow Separation Techniques in a Himalayan River Basin, Northern India
+by
+Bhardwaj S.S., Jha M.K., Uniyal B. Environmental Processes 11 - (2024)
+
+Complex network analysis of groundwater level in Sina Basin, Maharashtra, India
+by
+Bharti V., Roshni T., Jha M.K., Ghorbani M.A., Ibrahim O.R.A. Environment, Development and Sustainability 26 18017-18032 (2024)
+
+A hybrid machine learning-based multi-DEM ensemble model of river cross-section extraction: implications on streamflow routing
+by
+Biswal S., Sahoo B. , Jha M.  K., Bhuyan M.  K. Journal of Hydrology 625 - (2023)
+
+Spatiotemporal variability and trends in the rainfall and temperature of a sub-tropical region of Eastern India and their implications
+by
+Singh L. K., Jha M.  K., Pandey M. Pure and Applied Geophysics  1-19 (2023)
+
+A copula model of extracting DEM-based cross-sections for estimating ecological flow regimes in data-limited deltaic-branched river systems
+by
+Biswal S., Sahoo B. , Jha M.  K., Bhuyan M.  K. Journal of Environmental Management 342 - (2023)
+
+Trends and variability of rainfall in Tripura state of India in 1986 2019 and key drivers
+by
+Murasingh S., Kuttippurath J. , Raj S. , Jha M.  K., Varikoden H. , Debnath S. Pure and Applied Geophysics  - (2022)
+
+Straw mulch with limited drip irrigation influenced soil microclimate in improving tuber yield and water productivity of potato in subtropical India
+by
+Biswal P., Swain D.K., Jha M.K. Soil and Tillage Research 223 - (2022)
+
+Global Assessment of Groundwater Stress Vis-à-Vis Sustainability of Irrigated Food Production
+by
+Mohan C., Western A.W., Jha M.K., Wei Y. Sustainability (Switzerland) 14 - (2022)
+
+Environmental flow estimation for regulated rivers under data-scarce condition
+by
+Mahapatra S., Jha M.  K. Journal of Hydrology 614 - (2022)
+
+Groundwater recharge over the past 100 years: Regional spatiotemporal assessment and climate change impact over the Saguenay-Lac-Saint-Jean region, Canada
+by
+Boumaiza L., Walter J., Chesnaux R., Lambert M., Jha M.K., Wanke H., Brookfield A., Batelaan O., Galvão P., Laftouhi N.-E., Stumpp C. Hydrological Processes 36 - (2022)
+
+A Novel GIS-Based Modeling Approach for Evaluating Aquifer Susceptibility to Anthropogenic Contamination
+by
+Jenifer M.A., Jha M.K. Sustainability (Switzerland) 14 - (2022)
+
+Long-term trends and projections of hydrological fluxes under RCP climate change scenarios for a mountainous river catchment of northeast India
+by
+Murasingh S., Kuttippurath J. , Sandeep Dash S. , Raj S. , Remesan R. , Jha M.  K., Kumar P. Journal of Water and Climate  - (2022)
+
+Management of groundwater drought risk by reliability theory and copula model in Sina basin, India
+by
+Roshni T., Choudhary S., Jha M.K., Ghorbani M.A., Wable P.S. Sustainable Water Resources Management 8 - (2022)
+
+Assessment of precipitation trends and its implications in the semi-arid region of Southern India
+by
+Jenifer M.A., Jha M.K. Environmental Challenges 5 - (2021)
+
+Evaluation of water demand and supply under varying meteorological conditions in Eastern India and mitigation strategies for sustainable agricultural production
+by
+Singh L.K., Jha M.K., Chowdary V.M. Environment, Development and Sustainability 23 1264-1291 (2021)
+
+Planning rainwater conservation measures using geospatial and multi-criteria decision making tools
+by
+Singh L.K., Jha M.K., Chowdary V.M. Environmental Science and Pollution Research 28 1734-1751 (2021)
+
+Observed rainfall changes in the past century (1901 2019) over the wettest place on Earth
+by
+Kuttippurath J., Murasingh S., Stott P.A., Balan Sarojini B., Jha M.K., Kumar P., Nair P.J., Varikoden H., Raj S., Francis P.A., Pandey P.C. Environmental Research Letters 16 - (2021)
+
+Efficacy of machine learning techniques in predicting groundwater fluctuations in agro-ecological zones of India
+by
+Mohapatra J.B., Jha P., Jha M.K., Biswal S. Science of the Total Environment 785 - (2021)
+
+Modeling Soil Moisture and Flow Dynamics of Variably Saturated Heterogeneous Lateritic Porous Media under Wheat Crop
+by
+Mahapatra S., Jha M.K. Journal of Irrigation and Drainage Engineering 147 - (2021)
+
+Investigating groundwater condition and seawater intrusion status in coastal aquifer systems of eastern india
+by
+Halder S., Dhal L., Jha M.K. Water (Switzerland) 13 - (2021)
+
+Assessing multi-criteria decision analysis models for predicting groundwater quality in a river basin of south india
+by
+Jenifer M.A., Jha M.K., Khatun A. Sustainability (Switzerland) 13 - (2021)
+
+Application of catastrophe theory to spatial analysis of groundwater potential in a sub-humid tropical region: a hybrid approach
+by
+Singh L.K., Jha M.K., Chowdary V.M. Geocarto International  - (2020)
+
+Application of catastrophe theory to spatial analysis of groundwater potential in a sub-humid tropical region: A hybrid approach
+by
+Singh L. K., Jha M.  K., Chowdary V.  M. Geocarto International  - (2020)
+
+Optimization modeling for conjunctive use planning in Upper Damodar River basin, India
+by
+Jha M.K., Singh L.K., Nayak G.K., Chowdary V.M. Journal of Cleaner Production 273 - (2020)
+
+Simulation-optimization for conjunctive water resources management and optimal crop planning in kushabhadra-bhargavi river delta of eastern india
+by
+Jha M.K., Peralta R.C., Sahoo S. International Journal of Environmental Research and Public Health 17 - (2020)
+
+Insight into the precipitation behavior of gridded precipitation data in the Sina basin
+by
+Sireesha C., Roshni T., Jha M.K. Environmental Monitoring and Assessment 192 - (2020)
+
+Optimizing chlorophyll meter (SPAD) reading to allow efficient nitrogen use in rice and wheat under rice-wheat cropping system in eastern India
+by
+Ghosh M., Swain D.K., Jha M.K., Tewari V.K., Bohra A. Plant Production Science 23 270-285 (2020)
+
+Development of a rainfall Stability Index using probabilistic indicators
+by
+Machiwal D., Jha M.K., Gupta A. Ecological Indicators 115 - (2020)
+
+Chlorophyll Meter-based Nitrogen management in a Rice-Wheat cropping system in Eastern India
+by
+Ghosh M., Swain D.  K., Jha M.  K., Tewari V.  K. International Journal of Plant Production 14 355-371 (2020)
+
+Chlorophyll Meter-Based Nitrogen Management in a Rice Wheat Cropping System in Eastern India
+by
+Ghosh M., Swain D.K., Jha M.K., Tewari V.K. International Journal of Plant Production 14 355-371 (2020)
+
+Clustering of Groundwater Wells and Spatial Variation of Groundwater Recharge in Sina Basin, India
+by
+Roshni T., Nayahi J.V., Jha M.K., Nehar M., Sourav C., Wable P.S. Asian Journal of Water, Environment and Pollution 17 11-21 (2020)
+
+Assessing groundwater quality for drinking water supply using hybrid fuzzy-GIS-based water quality index
+by
+Jha M.K., Shekhar A., Jenifer M.A. Water Research 179 - (2020)
+
+Assessing variability of infiltration characteristics and reliability of infiltration models in a tropical sub-humid region of India
+by
+Mahapatra S., Jha M.  K., Biswal S. , Senapati D. Scientific Reports 10 - (2020)
+
+Assessing Variability of Infiltration Characteristics and Reliability of Infiltration Models in a Tropical Sub-humid Region of India
+by
+Mahapatra S., Jha M.K., Biswal S., Senapati D. Scientific Reports 10 - (2020)
+
+Identification of critical areas and evaluation of best management practices using SWAT for sustainable watershed management
+by
+Uniyal B., Jha M.K., Verma A.K., Anebagilu P.K. Science of the Total Environment 744 - (2020)
+
+Mapping of laterite zones using 2D electrical resistivity tomography survey in parts of Paschim Medinipur, West Bengal, India: An approach for artificial groundwater recharge
+by
+Panda K. P., Upadhyay A. , Jha M.  K., Sharma S.  P. Journal of Earth System Science 129 - (2020)
+
+Mapping of laterite zones using 2D electrical resistivity tomography survey in parts of Paschim Medinipur, West Bengal, India: An approach for artificial groundwater recharge.
+by
+Panda K. P., Upadhyay A. , Jha M.  K., Sharma S.  P. Journal of earth System Sceince 129 1-15 (2020)
+
+Predicting groundwater depth fluctuations using deep learning, extreme learning machine and Gaussian process: a comparative study
+by
+Kumar D., Roshni T., Singh A., Jha M.K., Samui P. Earth Science Informatics 13 1237-1250 (2020)
+
+Evaluation of crop water demand for sustainable crop production using geospatial tools in a canal command of West Bengal
+by
+Singh L.K., Jha M.K., Chowdary V.M., Sannigrahi S. Journal of Agrometeorology 21 427-433 (2019)
+
+Development and evaluation of hybrid artificial neural network architectures for modeling spatio-temporal groundwater fluctuations in a complex aquifer system
+by
+Roshni T., Jha M.  K., Deo R.  C., Vandana A. Water Resources Management 33 2381-2397 (2019)
+
+Development and Evaluation of Hybrid Artificial Neural Network Architectures for Modeling Spatio-Temporal Groundwater Fluctuations in a Complex Aquifer System
+by
+Roshni T., Jha M.K., Deo R.C., Vandana A. Water Resources Management 33 2381-2397 (2019)
+
+Infiltration characteristics of lateritic vadose zones: Field experiments and modeling.
+by
+Jha M. K., Mahapatra S. , Mohan C. , Pohshna C. Soil & Tillage Research 187 219-234 (2019)
+
+Assessing suitability of temperature-based reference evapotranspiration methods for semi-arid basin of Maharashtra
+by
+Wable P.S., Jha M.K., Gorantiwar S.D. Journal of Agrometeorology 21 351-356 (2019)
+
+Assessing suitability of temperature-based reference evapotranspiration methods for semi-arid basin of Maharashtra
+by
+Wable P. S., Jha M.  K., Gorantiwar S.  D. Journal of Agrometeorology 21 351-356 (2019)
+
+Simulation of regional irrigation requirement with SWAT in different agro-climatic zones driven by observed climate and two reanalysis datasets.
+by
+Uniyal B., Dietrich J. , Vua N. , Jha M.  K., Arumí J. Science of the Total Environment 649 846-865 (2019)
+
+On the estimation of hydraulic conductivity of layered vadose zones with limited data availability
+by
+Mahapatra S., Jha M.  K. Journal of Earth System Science 128 - (2019)
+
+Comparison of Drought Indices in a Semi-Arid River Basin of India
+by
+Wable P.S., Jha M.K., Shekhar A. Water Resources Management 33 75-102 (2019)
+
+Analysis of trend in temperature and rainfall time series of an Indian arid region: comparative evaluation of salient techniques
+by
+Machiwal D., Gupta A., Jha M.K., Kamble T. Theoretical and Applied Climatology 136 301-320 (2019)
+
+Development and analysis of the Soil Water Infiltration Global database
+by
+Rahmati M., WeihermÃ¼ller L., Vanderborght J., Pachepsky Y.A., Mao L., Sadeghi S.H., Moosavi N., Kheirfam H., Montzka C., Van Looy K., Toth B., Hazbavi Z., Al Yamani W., Albalasmeh A.A., Alghzawi M.Z., Angulo-Jaramillo R., Antonino A.C.D., Arampatzis G., Armindo R.A., Asadi H., Bamutaze Y., Batlle-Aguilar J., BÃ©chet B., Becker F., BlÃ¶schl G., Bohne K., Braud I., Castellano C., CerdÃ  A., Chalhoub M., Cichota R., CÃ slerovÃ¡ M., Clothier B., Coquet Y., Cornelis W., Corradini C., Coutinho A.P., De Oliveira M.B., De Macedo J.R., DurÃ£es M.F., Emami H., Eskandari I., Farajnia A., Flammini A., Fodor N., Gharaibeh M., Ghavimipanah M.H., Ghezzehei T.A., Giertz S., Hatzigiannakis E.G., Horn R., JimÃ©nez J.J., Jacques D., Keesstra S.D., Kelishadi H., Kiani-Harchegani M., Kouselou M., Jha M.K., Lassabatere L., Li X., Liebig M.A., Lichner L., LÃ³pez M.V., Machiwal D., Mallants D., Mallmann M.S., De Oliveira Marques J.D., Marshall M.R., Mertens J., Meunier F., Mohammadi M.H., Mohanty B.P., Pulido-Moncada M., Montenegro S., Morbidelli R., Moret-FernÃ¡ndez D., Moosavi A.A., Mosaddeghi M.R., Mousavi S.B., Mozaffari H., Nabiollahi K., Neyshabouri M.R., Ottoni M.V., Ottoni Filho T.B., Pahlavan-Rad M.R., Panagopoulos A., Peth S., Peyneau P.-E., Picciafuoco T., Poesen J., Pulido M., Reinert D.J., Reinsch S., Rezaei M., Roberts F.P., Robinson D., Rodrigo-Comino J., Rotunno Filho O.C., Saito T., Suganuma H., Saltalippi C., SÃ¡ndor R., SchÃ¼tt B., Seeger M., Sepehrnia N., Sharifi Moghaddam E., Shukla M., Shutaro S., Sorando R., Stanley A.A., Strauss P., Su Z., Taghizadeh-Mehrjardi R., Taguas E., Teixeira W.G., Vaezi A.R., Vafakhah M., Vogel T., Vogeler I., Votrubova J., Werner S., Winarski T., Yilmaz D., Young M.H., Zacharias S., Zeng Y., Zhao Y., Zhao H., Vereecken H. Earth System Science Data 10 1237-1263 (2018)
+
+Framework for Standardizing Less Data-Intensive Methods of Reference Evapotranspiration Estimation
+by
+Singh L.K., Jha M.K., Pandey M. Water Resources Management 32 4159-4175 (2018)
+
+Application of Archimedean copulas to the impact assessment of hydro-climatic variables in semi-arid aquifers of western India.
+by
+Wable P. S., Jha M.  K. Hydrogeology Journal 26 89-108 (2018)
+
+Comparative evaluation of GIS-based models for mapping aquifer vulnerability in hard-rock terrains.
+by
+Jenifer M., Jha M.  K. Environmental Earth Sciences 77 - (2018)
+
+Comparison of drought indices in a semi-arid river basin of India.
+by
+Wable P. S., Jha M.  K., Shekhar A. Water Resources Management  - (2018)
+
+Comprehensive risk assessment of groundwater contamination in a weathered hard-rock aquifer system of India.
+by
+Jenifer  ., Jha M.  K. Journal of Cleaner Production 201 853-868 (2018)
+
+Assessing the accuracy of GIS-based Multi-Criteria Decision Analysis approaches for mapping groundwater potential.
+by
+Singh L. K., Jha M.  K., Chowdary V.  M. Ecological Indicators 91 24-37 (2018)
+
+Assessment and mapping of groundwater vulnerability to pollution: Current status and challenges
+by
+Machiwal D., Jha M.K., Singh V.P., Mohan C. Earth-Science Reviews 185 901-927 (2018)
+
+Hydrogeologic and hydraulic characterization of aquifer and nonaquifer layers in a lateritic terrain (West Bengal, India)
+by
+Biswal S., Jha M.  K., Sharma S.  P. Hydrogeology Journal 26 1947-1973 (2018)
+
+Numerical analysis of a deltaic aquifer system for sustainable management of groundwater
+by
+Mohanty S., Jha M.  K., Gupta V. , Chaudhari S.  K., Mal B.  C. Indian Journal of Soil Conservation 46 151-159 (2018)
+
+Analysis of trend in temperature and rainfall time series of an Indian arid region: comparative evaluation of salient techniques.
+by
+Machiwal D., Gupta A. , Jha M.  K., Kamble T. Theoretical and Applied Climatology  - (2018)
+
+Mapping lithological variations in a river basin of West Bengal, India using electrical resistivity survey: implications for artificial recharge.
+by
+Panda K. P., Sharma S.  P., Jha M.  K. Environmental Earth Sciences 77 626-636 (2018)
+
+Chlorophyllmeter-based nitrogen management of wheat in Eastern India
+by
+Ghosh M., Swain D.  K., Jha M.  K., Tewari V.  K. Experimental Agriculture  1-14 (2017)
+
+Multi-criteria analysis and GIS modeling for identifying prospective water harvesting and artificial recharge sites for sustainable water supply
+by
+Singh L. K., Jha M.  K., Chowdary V.  M. Journal of Cleaner Production 142 1436-1456 (2017)
+
+Comparison of Analytic Hierarchy Process, Catastrophe and Entropy techniques for evaluating groundwater prospect of hard-rock aquifer systems
+by
+Jenifer M. A., Jha M.  K. Journal of Hydrology 548 605-624 (2017)
+
+Numerical groundwater-flow modeling to evaluate potential effects of pumping and recharge: Implications for sustainable groundwater management in the Mahanadi delta region, India
+by
+Sahoo S., Jha M.  K. Hydrogeology Journal 25(8) 2489-2511 (2017)
+
+Application of Archimedean copulas to the impact assessment of hydro-climatic variables in semi-arid aquifers of western India
+by
+Wable P. S., Jha M.  K. Hydrogeology Journal DOI: 10.1007/s10040-017-1636-7 - (2017)
+
+Evaluation of groundwater resources for sustainable groundwater development in a semi-arid river basin of India
+by
+Wable P. S., Jha M.  K., Murasingh S. Environmental Earth Sciences 76: 601 - (2017)
+
+Pattern recognition in lithology classification: modeling using neural networks, self-organizing maps and genetic algorithms
+by
+Sahoo S., Jha M.  K. Hydrogeology Journal 25 311-330 (2017)
+
+Hydrologic and hydrogeologic analyses of an alluvial aquifer underlying Kushabhadra-Bhargavi River basin, Odisha, India
+by
+Nayak A. K., Sahoo S. , Jha M.  K., Pingale S.  M. Arabian Journal of Geosciences 9 1-14 (2016)
+
+Evaluating persistence and identifying trends and abrupt changes in monthly and annual rainfalls of a semi-arid region in Western India
+by
+Machiwal D., Jha M.  K. Theoretical and Applied Climatology DOI 10.1007/s00704-016-1734-9 1-20 (2016)
+
+Exploring hydrogeology and groundwater dynamics in a lateritic terrain of West Bengal, India, under limited data conditions
+by
+Machiwal D., Jha M.  K. Environmental Earth Sciences 75 1-19 (2016)
+
+GIS-based water balance modeling for estimating regional specific yield and distributed recharge in data scarce hard-rock regions
+by
+Machiwal D., Jha M.  K. Journal of Hydro-environment Research 9 554-568 (2015)
+
+Identifying sources of groundwater contamination in a hard-rock aquifer system using multivariate statistical analyses and GIS-based geostatistical modeling techniques
+by
+Machiwal D., Jha M.  K. Journal of Hydrology: Regional Studies 4 80-110 (2015)
+
+Efficacy of neural network and genetic algorithm techniques in simulating spatio-temporal fluctuations of groundwater
+by
+Jha M. K., Sahoo S. Hydrological Processes 29 671-691 (2015)
+
+Runoff estimation by composite and distributed curve number methods using remote sensing data
+by
+Mohanty  S., Jena  S.  K., Jha M.  K., Dash J.  S., Kumar A. Indian Journal of Soil Conservation 43 120-124 (2015)
+
+Using artificial neural network approach for simultaneous forecasting of weekly groundwater levels at multiple sites
+by
+Mohanty S., Jha M.  K., Raul S.  K., Panda R.  K., Sudheer K.  P. Water Resources Management 29 5521-5532 (2015)
+
+Evaluation of a GIS-based watershed model for streamflow and sediment-yield simulation in the upper Baitarani River basin of eastern India
+by
+Verma A. K., Jha M.  K. Journal of Hydrologic Engineering 20 10.1061-5584.0001134, C50150 (2015)
+
+Evaluation of GIS-based multicriteria decision analysis and probabilistic modeling for exploring groundwater prospect
+by
+Sahoo S., Jha M.  K., Kumar N. , Chowdary V.  M. Environmental Earth Sciences 74 2223-2246 (2015)
+
+On the statistical forecasting of groundwater levels in unconfined aquifer systems
+by
+Sahoo S., Jha M.  K. Environmental Earth Sciences 73 3119-3136 (2015)
+
+Parameter identification and uncertainty analysis for simulating streamflow in a river basin of Eastern India
+by
+Uniyal B., Jha M.  K., Verma A.  K. Hydrological Processes 29 3744-3766 (2015)
+
+Performance evaluation of a hand pump with provision of a sealed secondary water sump
+by
+Sarkar A., Jha M.  K. Agric Eng International: CIGR Journal 17 166-175 (2015)
+
+Assessing climate change impact on water balance components of a river basin using SWAT model
+by
+Uniyal B., Jha M.  K., Verma A.  K. Water Resources Management 29 4767-4785 (2015)
+
+Analysis of spatial variation of groundwater depths using geostatistical modeling
+by
+Sahoo S., Jha M.  K. International Journal of Applied Engineering Research 9 317-322 (2014)
+
+Application of genetic algorithm technique to inverse modeling of tide-aquifer interaction
+by
+Jha M. K., Singh A. Environmental Earth Sciences 71 3655-3672 (2014)
+
+Characterizing rainfall-groundwater dynamics in a hard-rock aquifer system using time series, geographic information system and geostatistical modeling
+by
+Machiwal D., Jha M.  K. Hydrological Processes 28 2824-2843 (2014)
+
+Rainwater harvesting planning using geospatial techniques and multicriteria decision analysis
+by
+Jha M. K., Chowdary V.  M., Kulkarni Y. , Mal B.  C. Resources, Conservation and Recycling 83 96-111 (2014)
+
+Comparative evaluation of numerical model and artificial neural network for simulating groundwater flow in KathajodiSurua Inter-basin of Odisha, India
+by
+Mohanty S., Jha M.  K., Kumar A. , Panda D.  K. Journal of Hydrology 495 38-51 (2013)
+
+Groundwater-level prediction using multiple linear regression and artificial neural network techniques: a comparative assessment
+by
+Sahoo S., Jha M.  K. Hydrogeology Journal 21 1865-1887 (2013)
+
+Optimal development of groundwater in a well command of eastern India using integrated simulation and optimization modelling
+by
+Mohanty S., Jha M.  K., Kumar A. , Brahmanand P.  S. Irrigation and Drainage 62 363-376 (2013)
+
+Application of hybrid neural network in modeling water table fluctuations
+by
+Sahoo S., Jha M.  K. Journal of Groundwater Research 2 9-19 (2013)
+
+Precision nitrogen management using chlorophyll meter for improving growth, productivity and N use efficiency of rice in subtropical climate
+by
+Ghosh M., Swain D.  K., Jha M.  K., Tewari V.  K. Journal of Agricultural Science 5 253-266 (2013)
+
+Evaluating spatio-temporal changes in groundwater quality of pre-Cambrian aquifer system in Udaipur District of Rajasthan
+by
+Machiwal D., Jha M.  K. Memoir 82 146-157 (2013)
+
+Hydrologic and hydrogeologic characterization of a deltaic aquifer system in Orissa, eastern India
+by
+Mohanty S., Jha M.  K., Kumar A. , Jena S.  K. Water Resources Management 26 1899-1928 (2012)
+
+A data-driven approach for analyzing dynamics of tide-aquifer interaction in coastal aquifer systems
+by
+Singh A., Jha M.  K. Environmental Earth Sciences 65 1333-1355 (2012)
+
+Modeling short-term spatial and temporal variability of groundwater level using geostatistics and GIS
+by
+Machiwal D., Mishra A. , Jha M.  K., Sharma A. , Sisodia S.  S. Natural Resources Research 21 117-136 (2012)
+
+Optimal cropping and groundwater management in a costal basin
+by
+Rejani R., Panda S.  N., Jha M.  K., Mull R. Journal of Indian Water Resources Society 31 19-34 (2011)
+
+Assessment of groundwater potential in a semi-arid region of India using remote sensing, GIS and MCDM techniques
+by
+Machiwal D., Jha M.  K., Mal B.  C. Water Resources Management 25 1359-1386 (2011)
+
+GIS-based assessment and characterization of groundwater quality in a hard-rock hilly terrain of western India
+by
+Machiwal D., Jha M.  K., Mal B.  C. Environmental Monitoring and Assessment 174 645-663 (2011)
+
+Evaluation of HEC-HMS and WEPP for simulating watershed runoff using remote sensing and geographical information system
+by
+Verma A. K., Jha M.  K., Mahana R.  K. Paddy and Water Environment 8 131-144 (2010)
+
+Artificial neural network modeling for groundwater level forecasting in a river island of eastern India
+by
+Mohanty S., Jha M.  K., Kumar A. , Sudheer K.  P. Water Resources Management 24 1845-1865 (2010)
+
+Performance evaluation of an indigenous metallic treadle pump
+by
+Sarkar A., Jha M.  K. Journal of Agricultural Engineering 47 48-52 (2010)
+
+Groundwater assessment in Salboni Block, West Bengal (India) using remote sensing, GIS and MCDA techniques
+by
+Jha M. K., Chowdary V.  M., Chowdhury A. Hydrogeology Journal 18 1713-1728 (2010)
+
+Characterization of stream-aquifer system and dynamics of stream-aquifer interaction in Kathajodi River Basin, Orissa
+by
+Mohanty S., Jha M.  K., Kumar A. , James B.  K. Journal of Indian Water Resources Society 30 1-9 (2010)
+
+Delineation of groundwater recharge zones and identification of artificial recharge sites in West Medinipur District, West Bengal using RS, GIS and MCDM techniques
+by
+Chowdhury A., Jha M.  K., Chowdary V.  M. Environmental Earth Sciences 59 1209-1222 (2010)
+
+Modeling and evaluation of greenhouse for floriculture in subtropics
+by
+Kumar K. S., Jha M.  K., Tiwari K.  N., Singh A. Energy and Buildings 42 1075-1083 (2010)
+
+Sustainable water resources management: Need for action, Editorial
+by
+Jha M. K. Research Journal of Chemistry and Environment 14 1-3 (2010)
+
+Filtering techniques for quantifying tidal impacts on groundwater: A comparative analysis
+by
+Namgial, D. and Jha, M.K. Current Science IAS, 96(7) 947-956 (2009)
+
+Simulation-optimization modelling for sustainable groundwater management in a coastal basin of Orissa, India
+by
+Rejani, R., Jha, M.K. and Panda, S.N. Water Resources Management Springer, 23(2) 235-263 (2009)
+
+Integrated remote sensing and GIS-based approach for assessing groundwater potential in West Medinipur district, West Bengal, India
+by
+Chowdhury, A., Jha, M.K., Chowdary, V.M. and Mal, B.C. International Journal of Remote Sensing Taylor & Francis, 30(1) 231-250 (2009)
+
+Sustainable rural livelihoods through participatory natural resources management: A case study
+by
+Chakraborty, P., Tewari, H.R. and Jha, M.K. Journal of Rural Development NIRD, 28(1) 85-100 (2009)
+
+Cost-effective approaches for sustainable groundwater management in alluvial aquifer systems
+by
+Jha M. K., Kamii Y. , Chikamori K. Water Resources Management 23 219-233 (2009)
+
+Design and technology for greenhouse cooling in tropical and subtropical regions: A review
+by
+Kumar, K.S., Tiwari, K.N. and Jha, M.K. Energy and Buildings Elsevier, 41(12) 1269-1275 (2009)
+
+Ensuring sustainable water supplies: A study of groundwater conditions in Salboni block, West Bengal
+by
+Chowdhury, A., Jha, M.K. and Kumar, S. Environmental Quality Management Wiley, 18(2) 29-46 (2008)
+
+Simulation modeling for efficient groundwater management in Balasore coastal basin, India
+by
+Rejani, R., Jha, M.K., Panda, S.N. and Mull, R. Water Resources Management Springer, 22(1) 23-50 (2008)
+
+Hydraulic parameters of coastal aquifer systems by direct methods and an extended tide-aquifer interaction technique
+by
+Jha, M.K., Namgial, D., Kamii, Y. and Peiffer, S. Water Resources Management Springer, 22(12) 1899-1923 (2008)
+
+Vertical electrical sounding survey and resistivity inversion using Genetic Algorithm optimization technique
+by
+Jha, M.K., Kumar, S. and Chowdhury, A. Journal of Hydrology Elsevier, 359(1-2) 71-87 (2008)
+
+Comparative evaluation of statistical tests for time series analysis: An application to hydrologic time series
+by
+Machiwal, D. and Jha, M.K. Hydrological Sciences Journal Taylor & Francis and IAHS, 53(2) 353-366 (2008)
+
+Development and testing of SISCASDE: Computer software for the selection, design and evaluation of surface irrigation systems
+by
+Tiwari, M.K. and Jha, M.K. International Journal of Environment and Development Serials Publications, 5(2) 227-249 (2008)
+
+Conferences
+
+Comparative evaluation of index-based techniques for seawater intrusion vulnerability analysis
+by
+Ghosh S., Jha M.  K., Pandey V.  M., Rahman A. 3rd International Conference on Advancements in Engineering Education (iCAEED 2024)  74-84 (2024)
+
+Characterizing long-term rainfall trends in a sub-catchment of lower Mahanadi River Basin, India
+by
+Biswal S., Jha M.  K., Sahoo B. , Rahman A. International Conference on Water and Environmental Engineering (iCWEE)  75-83 (2022)
+
+GIS-based water budget framework for assessing groundwater: regional spatiotemporal variation and climate change impact over the past 100 years
+by
+Boumaiza L., Walter J. , Chesnaux R. , Lambert M. , Jha M.  K., Wanke H. , Brookfield A. , Batelaan O. , Galvaeo P. , Laftouhi N. , Stumpp C. Joint AGC/AMC/IAH-CNC Conference  - (2022)
+
+Impact of water-saving irrigation methods on optimal allocation of resources in an agriculture-dominated river basin of India
+by
+Mahapatra S., Kashyap A. , Jha M.  K., Rahman A. International Conference on Water and Environmental Engineering (iCWEE2022)  28-35 (2022)
+
+Analysis of trend in groundwater-quality parameters: A case study
+by
+Ghosh S., Jha M.  K. Second International Conference on Recent Advances in Water Science and Technology (ICRAWST 2022)  01-29 (2022)
+
+Future climatic patterns and sustainability of current cropping patterns in a water-scarce river basin of Eastern India
+by
+Mahapatra S., Jha M.  K. EGU General Assembly 2021  - (2021)
+
+Comparative evaluation of SRTM and MERIT DEMs in simulating streamflow dynamics in a complex deltaic river basin
+by
+Biswal S., Sahoo B. , Jha M.  K., Bhuyan M.  K. HYDRO 2020 International, 25th International Conference on Hydraulics, Water Resources and Coastal Engineering  86- (2021)
+
+Sustainable management of groundwater in India: A pipe dream or realistic future?
+by
+Jha M. K. International E-Conference on Water Source Sustainability  - (2021)
+
+An environment concerned risk based approach for evaluating watershed health
+by
+Mahapatra S., Jha M.  K. HYDRO 2020 International, 25th International Conference on Hydraulics, Water Resources and Coastal Engineering  205- (2021)
+
+Estimating groundwater recharge in a lateritic terrain using water table fluctuation and Visual HELP techniques
+by
+Senapati  ., Jha M.  K. Roorkee Water Conclave (RWC-2020)  111- (2020)
+
+Efficacy of Electromagnetic Measurements for Exploring Aquifers at Greater Depths in Lateritic Terrains, West Bengal, India
+by
+Sharma S. P., Panda K.  P., Jha M.  K., Mogi T. AGU 2019  GP13C-060- (2019)
+
+Modeling river flow dynamics in a complex distributary system of river deltaic plain (Bibcode: 2019AGUFM.H13N1911B)
+by
+Biswal S., Sahoo B. , Jha M.  K. American Geophysical Union, Fall Meeting 2019  Abstract #H13N-191- (2019)
+
+Evaluation of daily and monthly streamflow simulation for a hilly watershed of North-East India
+by
+Murasingh S., Jha M.  K., Das S.  S., Kuttippurath J. AGU Fall meeting  - (2018)
+
+Evaluation of daily and monthly streamflow simulation for a hilly watershed of North-East India
+by
+Murasingh S., Jha M.  K., Dash S.  S., Kuttippurath J. 2018 Fall Meeting of American Geopysical Union  - (2018)
+
+Field exploration for hydrogeologic characterization and performance evaluation of grain-size analysis methods
+by
+Biswal S., Jha M.  K. Proceedings of the International Conference on Water & Wastewater Management and Modeling (ICWWMM-2018)  - (2018)
+
+GIS-based watershed modeling: An effective tool for watershed management
+by
+Verma  A. K., Jha M.  K. National Conference on Natural Resource Management for Climate Smart Sustainable Agriculture  1-8 (2017)
+
+Groundwater-surface water interaction: Current status and challenges
+by
+Jha M. K. 7th International Ground Water Conference (IGWC-2017) on Ground Water Vision 2030  1-11 (2017)
+
+Electrical Resistivity Studies between Subarnarekha and Kangsabati Rivers, Paschim Medinipur (W.B.), India
+by
+Panda K., Jha M.  K., Sharma S.  P. AGU, 2017, USA  - (2017)
+
+Spatio-temporal analysis of annual rainfall time series of Damodar Canal Command
+by
+Pandey M., Jha M.  K., Singh L.  K. Proceedings of the 50th Annual Convention of ISAE and Symposium on Agricultural Engineering in Nation Building: Contributions and Challenges  1-10 (2016)
+
+Groundwater potential assessment in Tiruchirappalli district of Tamil Nadu using Catastrophe method
+by
+Jenifer M. A., Jha M.  K. International Conference on Emerging Technologies in Agricultural and Food Engineering (ETAE-2016)  1-13 (2016)
+
+Hydraulic characterization of vadose zone: Case study
+by
+Mahapatra S., Jha M.  K. Proceedings of the 50th Annual Convention of ISAE and Symposium on Agricultural Engineering in Nation Building: Contributions and Challenges  1-8 (2016)
+
+Estimation of drought return periods using Bivariate Copula
+by
+Wable P. S., Jha M.  K., Shekhar A. International Conference on Emerging Technologies in Agricultural and Food Engineering (ETAE-2016)  1-10 (2016)
+
+Book Chapter/Section
+
+GIS-based multi-criteria decision analysis for identifying rainwater harvesting structures sites in a semiarid river basin
+by
+Wable P. S., Jha M.  K., Chowdary V.  M., Mahapatra S. Impacts of Urbanization on Hydrological Systems in India  1-23 (2023)
+
+GIS-Based Multi-criteria Decision Analysis for Identifying Rainwater Harvesting Structures Sites in a Semiarid River Basin
+by
+Wable P.S., Jha M.K., Chowdary V.M., Mahapatra S. Impacts of Urbanization on Hydrological Systems in India  1-23 (2023)
+
+Advances in Modeling and Interpretation in Near Surface Geophysics
+by
+Sharma S. P., Panda K.  P., Jha M.  K. Resolving suppression ambiguity in Schlumberger sounding data through joint interpretation with Audio-Magnetotelluric (AMT) data  1-18 (2020)
+
+Probability-based approach for evaluating groundwater risk assessment in Sina basin, India
+by
+Roshni T., Choudhary S. , Jha M.  K., Mandal N. Handbook of Probabilistic Models  289-304 (2020)
+
+GIS and Geostatistical Techniques for Groundwater Science
+by
+Sharma P., Machiwal D., Jha M.K. Overview, current status, and future prospect of stochastic time series modeling in subsurface hydrology  133-151 (2019)
+
+Emerging Issues and Technologies in Salinity Management for Agriculture
+by
+Machiwal D., Jha M.  K. Groundwater contamination: Recent advances in identifying sources  97-134 (2017)
+
+Groundwater Assessment, Modeling and Management
+by
+Jha M. K., Sahoo S. , Chowdary V.  M., Kumar N. GIS-based probabilistic models as spatial prediction tools for mapping regional groundwater potential  85-98 (2016)
+
+Precision Farming and Resource Management
+by
+Wable P. S., Jha M.  K., Shekhar A. Estimation of drought return periods using Bivariate Copula  271-280 (2016)
+
+Precision Farming and Resource Management
+by
+Jenifer M., Jha M.  K. Groundwater potential assessment in Tiruchirappalli district of Tamil Nadu using Catastrophe method  305-316 (2016)
+
+Soil and Water Engineering: Principles and Applications of Modeling
+by
+Mohanty S., Jha M.  K. Role of simulation modeling of aquifer systems in water resources planning and management  409-429 (2016)
+
+Soil and Water Engineering: Principles and Applications of Modeling
+by
+Machiwal D., Dayal D. , Jha M.  K. Sustainability concept to evaluate performance of rainfall time series  479-500 (2016)
+
+Souvenir of the International Conference on Emerging Technologies in Agricultural and Food Engineering
+by
+Jha M. K. Sustaining our water resources into 21st century  21-28 (2016)
+
+Geographic Information Systems (GIS): Techniques, Applications and Technologies
+by
+Machiwal, D. and Jha, M.K. Role of geographic information system for water quality evaluation  217-278 (2014)
+
+On a Sustainable Future of the Earth s Natural Resources
+by
+Jha, M.K. Sustainable management of groundwater resources in developing countries: Constraints and challenges  325-348 (2013)
+
+On a Sustainable Future of the Earth s Natural Resources
+by
+Singh, A. and Jha, M.K. Efficacy of tide-aquifer interaction models for characterizing coastal aquifer systems  435-444 (2013)
+
+Aquifers: Formation, Transport and Pollution
+by
+Jha, M.K. GIS-based groundwater modeling: An integrated tool for managing groundwater-induced disasters  149-190 (2011)
+
+Advances in Water Quality Control
+by
+Machiwal, D. and Jha, M.K. Tools and techniques for water quality interpretation  211-251 (2010)
+
+Natural and Anthropogenic Disasters: Vulnerability, Preparedness and Mitigation
+by
+Bandyopadhyay, S. and Jha, M.K. Potential of geospatial technologies for mitigating land and water related disasters  469-502 (2010)
+
+Natural and Anthropogenic Disasters: Vulnerability, Preparedness and Mitigation
+by
+Tiwary, P. and Jha, M.K. and Venugopalan, M.V. Decision support system: Concept and potential for integrated water resources management  503-535 (2010)
+
+Natural and Anthropogenic Disasters: Vulnerability, Preparedness and Mitigation
+by
+Jha, M.K. Natural and anthropogenic Disasters: An overview  1-16 (2010)
+
+Natural and Anthropogenic Disasters: Vulnerability, Preparedness and Mitigation
+by
+Jha, M.K. Sustainable management of disasters: Challenges and prospects  598-609 (2010)
+
+Groundwater for Sustainable Development: Problems, Perspectives and Challenges
+by
+Jha, M.K., Namgial, D., Kamii, Y. and Peiffer, S. Numerical analysis of tide-aquifer interaction data for estimating aquifer parameters  B13.1-B13.8 (2008)
+
+Groundwater for Sustainable Development: Problems, Perspectives and Challenges
+by
+Mohanty, S., Jha, M.K., Mal, B.C., Srivastava, R.C. and James, B.K. Hydrogeologic analysis of Kathajodi River basin, Orissa, India  B5.1-B5.9 (2008)
+
+Irrigation systems and water management in India
+by
+Jha M. K., Kamii Y. Manual of Irrigation, Drainage and Water Management  296-314 (2000)
+
+Patent
+
+An Improved Hand Pumping System
+by
+Jha M. K., Sarkar A.   - (2022)
+
+Seminars
+
+Aquifer vulnerability vis-à-vis groundwater sustainability: Where are we heading?
+by
+Jha M. K. National Seminar on Resilience of Groundwater Resources for Accommodating Changing Climate Scenarios  - (2021)
+
+Solution of suppression ambiguity in DC resistivity data from AMT data
+by
+Sharma S. P., Panda K.  P., Jha M.  K. AEG 2018  - (2018)
+
+Extraction of geo-morphological characteristics of watershed using digital elevation model and GIS
+by
+Verma A. K., Jha M.  K. Proceedings of the National Seminar on Sustainable Natural Resources and Its Utilization for Enhancing the Agricultural Productivity in India  1-10 (2010)
+
+Book
+
+Land and Water Management Engineering,Seventh Edition
+by
+Murty V. N., Jha M.  K.   1-636 (2018)
+
+Precision Farming and Resource Management
+by
+Tiwari K. N., Jha M.  K., Chatterjee C. , Mishra A. , Et A.  L.   1-446 (2016)
+
+Hydrologic Time Series Analysis: Theory and Practice
+by
+Machiwal D., Jha M.  K. Hydrologic Time Series Analysis: Theory and Practice  1-303 (2012)
+
+Natural and Anthropogenic Disasters: Vulnerability, Preparedness and Mitigation
+by
+Jha M. K. Natural and Anthropogenic Disasters: Vulnerability, Preparedness and Mitigation  1-615 (2010)
+
+Applications of Remote Sensing and GIS Technologies in Groundwater Hydrology: Past, Present and Future
+by
+Jha M. K., Peiffer S.   1-201 (2006)
+
+Monograph
+
+Groundwater Level Forecasting in a Deltaic Aquifer of Eastern India Using Artificial Neural Network Approach
+by
+Mohanty  S., Jha M.  K., Jena S.  K., Kumar A. , Panigrahi P. , James B.  K., Ambast S.  K.   1-30 (2016)
+
+Souvenir. International Conference on Emerging Technologies in Agricultural and Food Engineering (ETAE-2016)
+by
+Jha M. K., Editor I.  C.   1-328 (2016)
+
+Groundwater Assessment in Kathajodi-Surua Inter-Basin for Sustainable Water Resources Management in Deltaic Aquifers
+by
+Mohanty S., Jha M.  K., Kumar A. , Jena S.  K. Research Bulletin  1-41 (2014)
+
+Groundwater Modeling for Sustainable Aquifer Management in a River Island of Eastern India
+by
+Mohanty  ., Jha M.  K., Kumar A. , Srivastava R.  C. Research Bulletin  1-37 (2014)
+
+Efficacy of direct tidal methods for identifying hydraulic parameters of coastal aquifers
+by
+Jha, M.K. and Kamii, Y. Research Report of Kochi University, Natural Science  155-166 (2009)
+
+Trend analysis of annual and seasonal rainfall series in Kochi Prefecture
+by
+Kamii, Y., Jha, M.K. and Chikamori, K. Research Report of Kochi University, Natural Science  167-177 (2009)
+
+
+Strategies for soil conservation in a hilly watershed: A modeling approach
+by
+Verma, A.K. and Jha, M.K. Proceedings of the National Seminar on Rehabilitation and Reclamation of Degraded Land through Cost Effective Bio-Engineering Measures  87-93 (2015)
+
+Drought characterization using Bivariate Copula: A case study
+by
+Wable, P.S., Jha, M.K. and Sharma, S. Proceedings of the 49th Annual Convention of ISAE and Symposium on Engineering Solutions for Sustainable Agriculture and Food Processing  1-5 (2015)
+
+Groundwater scenario in South Tripura district of northeast India
+by
+Murasingh, S., Wable, P.S. and Jha, M.K. Proceedings of the 20th International Conference on Hydraulics, Water Resources and River Engineering (HYDRO-2015 International)  1-8 (2015)
+
+Infiltration characteristics of lateritic vadose zone: A case study
+by
+Mohan, C. and Jha, M.K. Proceedings of the 49th Annual Convention of ISAE and Symposium on Engineering Solutions for Sustainable Agriculture and Food Processing  1-10 (2015)
+
+Artificial neural network modeling for groundwater level forecasting of a group of wells in a deltaic aquifer of Eastern India
+by
+Mohanty, S., Kumar, A., Panigrahi, P. and Jha, M.K. 56th Annual Technical Session of The Institution of Engineers (India)  1-8 (2015)
+
+Groundwater scenario in India and numerical modeling approach for its management
+by
+Mohanty, S., Jha, M.K. and Kumar, A. Proceedings of the National Seminar on Sustaining Agriculture under the Prevalence of Natural Disasters  1-12 (2014)
+
+Modeling the impacts of climate change on runoff in a river basin of eastern India
+by
+Uniyal, B., Jha, M.K. and Verma, A.K. Proceedings of the International Congress on Agriculture, Food Engineering and Environmental Sciences: Sustainable Approaches (AFEESSA-2014)  1-6 (2014)
+
+Assessment of groundwater recharge using water-table fluctuation method and water balance model
+by
+Sahoo, S. and Jha, M.K. Proceedings of the Seventh International Conference on Environmental Science and Technology (ICEST-2014)  1-6 (2014)
+
+Simulating watershed runoff using GIS and remote sensing
+by
+Verma, A.K. and Jha, M.K. Proceedings of the National Seminar on Emerging Challenges and Prospective Strategies for Hill Agriculture in 2050  1-8 (2014)
+
+Space inputs for watershed management: An approach for adaptability to climate change
+by
+Chowdary, V.M., Jha, M.K., Kulkarni, Y., Dutta, D. and Sharma, J.R. Proceedings of the Regional Workshop on Groundwater Resources, Development and Management Strategies in West Bengal  1-6 (2014)
+
+Drought analysis using artificial neural network: A case study
+by
+Wable, P.S., Sharma, S. and Jha, M.K. Proceedings of the 19th International Conference on Hydraulics, Water Resources, Coastal and Environmental Engineering (HYDRO-2014 International)  80-83 (2014)
+
+Development of a groundwater flow simulation model for a deltaic aquifer in eastern India
+by
+Mohanty, S., Jha, M.K. and Kumar, A. Proceedings of the 47th Annual Convention of ISAE and International Symposium on Bio-Energy: Challenges and Opportunities  1-12 (2013)
+
+Evaluation of groundwater sustainability in a deltaic region of Mahanadi, Odisha
+by
+Sahoo, S. and Jha, M.K. Proceedings of the 47th Annual Convention of ISAE and International Symposium on Bio-Energy: Challenges and Opportunities  1-6 (2013)
+
+Simulation-optimisation modelling for efficient groundwater management in a deltaic aquifer of eastern India
+by
+MohantyJha, M.K. and Kumar, A. Paper presented at India Water Week-2013  1-10 (2013)
+
+Simulation-optimization modeling for optimal management of groundwater in a well command of eastern India
+by
+Mohanty, S., Jha, M.K. and Kumar, A. 54th Annual Technical Session  10-20 (2013)
+
+Statistical modeling of groundwater in an alluvial aquifer system
+by
+Sahoo, S. and Jha, M.K. Proceedings of the Centenary Session of the Indian Science Congress 2013  1-6 (2013)
+
+Application of hybrid neural networks in the prediction of groundwater salinity
+by
+Sahoo, S. and Jha, M.K. Proceedings of the 18th Conference on Hydraulics, Water Resources, Coastal and Environmental Engineering (HYDRO-2013 International)  447-455 (2013)
+
+A hybrid neural network technique in modeling water table fluctuations
+by
+Sahoo, S. and Jha, M.K. Proceedings of the Fifth International Groundwater Conference (IGWC-2012)  1-10 (2012)
+
+Evaluation of ArcSWAT model for streamflow simulation
+by
+Verma, A.K. and Jha, M.K. Proceedings of the International SWAT Conference 2012  1-13 (2012)
+
+Groundwater modelling for optimal crop planning in a coastal aquifer of Orissa
+by
+Mohanty, S., Jha, M.K. and Kumar, A. Proceedings of the National Seminar on Impact of IT on Modern Indian Society of 21st Century  1-9 (2012)
+
+Optimal groundwater management in a coastal aquifer of Eastern India
+by
+Mohanty, S., Jha, M.K., Kumar, A. and Anand, P.S.B. Proceedings of the 46th Annual Convention of ISAE and International Seminar on Grain Storage  1-14 (2012)
+
+Precision nitrogen management for improving rice yield in lateritic soils
+by
+Ghosh M., Swain, D.K., Jha, M.K., and Tewari, V.K. Proceedings of the Third National Conference on Agro-Informatics and Precision Agriculture 2012 (AIPA 2012)  173-176 (2012)
+
+Role of decision support system in water resources management: An overview
+by
+Tiwary, P. and Jha, M.K. Proceedings of the 45th Annual Convention of ISAE and International Symposium on Water for Agriculture  1-8 (2011)
+
+Sustainable management of groundwater resources in developing countries: Constraints and challenges
+by
+Jha, M.K. Proceedings of the Humboldt Kolleg and International Conference on Recent Advancements in Earth Resources Research: The Road to the Future (Earth-Future)  1-23 (2011)
+
+Development of a groundwater flow simulation model in a coastal aquifer of Orissa
+by
+Mohanty, S., Jha, M.K. and Kumar, A. Proceedings of the National Symposium on Sustaining Agricultural Productivity and Food Security under Changing Climate  1-13 (2011)
+
+Hydraulic characterization of coastal aquifer systems: A top-down approach
+by
+Jha, M.K. and Singh, A. Proceedings of the 4th ASCE-EWRI International Perspective on Water Resources & the Environment  1-10 (2011)
+
+Inverse modeling of tide-aquifer interaction using Genetic Algorithm
+by
+Singh, A. and Jha, M.K. Proceedings of the Humboldt Kolleg and International Conference on Recent Advancements in Earth Resources Research: The Road to the Future (Earth-Future)  1-9 (2011)
+
+Analysis of natural recharge and groundwater dynamics in alluvial aquifer systems
+by
+Jha, M.K., Roshni, T. and Kamii, Y. Proceedings of the International Conference on Water, Environment, Energy and Society (WEES-2009) Vol. 1, Hydrologic and Hydraulic Modeling, 12-16 January 2009, New Delhi, India 436-442 (2009)
+
+Comparative evaluation of HEC-HMS and WEPP hydrologic models for simulating watershed runoff
+by
+Verma, A.K., Jha, M.K. and Mahana, R.K. Proceedings of the ISAE Annual Convention and Symposium  1-10 (2009)
+
+Computer software for computing ETo, ETc and irrigation scheduling using modern guidelines
+by
+Jha, M.K. and Kamii, Y. Proceedings of the Chugoku-Shikoku Regional Seminar of the Japanese Society of Agricultural Meteorology (JSAM)  70-73 (2009)
+
+Evaluating spatio-temporal changes in groundwater quality of pre-Cambrian aquifer system in southern Rajasthan
+by
+Machiwal, D., Jha, M.K. and Mal, B.C. Proceedings of the National Seminar on Changing Geohydrological Scenario and Its Environmental Impact  1-10 (2009)
+
+Evaluation of numerical model and ANN technique for simulating groundwater in a river island of Orissa
+by
+Mohanty, S., Jha, M.K. and Kumar, A. Proceedings of the International Conference on Food Security and Environmental Sustainability (FSES-2009)  1-10 (2009)
+
+Groundwater potential zoning by remote sensing, GIS and MCDM techniques: A case study of eastern India
+by
+Jha, M.K., Bongane, G.M. and Chowdary, V.M. Proceedings of the Symposium JS.4 at the IAHS & IAH Convention  432-441 (2009)
+
+Groundwater potential zoning in Bankura District, West Bengal
+by
+Bongane, G.M., Jha, M.K. and Chowdary, V.M. Proceedings of the ISAE Annual Convention and Symposium  1-10 (2009)
+
+Groundwater scenario in Kathajodi River basin of Orissa
+by
+Mohanty, S., Jha, M.K., Kumar, A. and James, B.K. Proceedings of the Workshop on Groundwater Scenario and Quality in Orissa  82-90 (2009)
+
+Prediction of groundwater level in Kathajodi River basin using artificial neural network approach
+by
+Mohanty, S., Jha, M.K., Kumar, A., James, B.K. and Jena, S.K. 50th Annual Technical Session  166-175 (2009)
+
+Rainfall and groundwater dynamics in Pre-Cambrian aquifer systems of western India
+by
+Machiwal, D., Jha, M.K. and Mal, B.C. Proceedings of the International Conference on Food Security and Environmental Sustainability (FSES-2009)  1-8 (2009)
+
+Simulation of runoff in Upper Baitarni River basin of eastern India using a GIS-based watershed model
+by
+Verma, A.K. and Jha, M.K. Proceedings of the International Conference on Food Security and Environmental Sustainability (FSES-2009)  1-10 (2009)
+
+Tidal efficiency and time lag methods for determining hydraulic diffusivity of coastal aquifer systems
+by
+Jha, M.K. and Kamii, Y. Proceedings of the Chugoku-Shikoku Regional Seminar of JSIDRE, the Japanese Society of Irrigation, Drainage and Reclamation Engineering (JSIDRE)  9-11 (2009)
+
+Evaluation of CHEMFLO for simulating NO3- and K+ transport in the vadose zone
+by
+Jha, M.K., Behera, S. and Kar, S. Proceedings of the 42nd ISAE Convention and National Symposium  1-9 (2008)
+
+Modeling groundwater fluctuations in unconfined aquifers by Artificial Neural Networks
+by
+Roshni, T., Jha, M.K. and Kamii, Y. Proceedings of the Second International Junior Researcher and Engineer Workshop on Hydraulic Structures  165-173 (2008)
+
+Selection of artificial recharge sites in West Midnapur District of West Bengal, India: A GIS approach
+by
+Chowdhury, A., Jha, M.K., Chowdary, V.M. and Mal, B.C. Proceedings of the International Conference on Groundwater Dynamics and Global Change  1-10 (2008)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DESIGN OF IRRIGATION PROJECTS FOR BINPUR-I AND BINPUR-II BLOCKS (IPBB)
+GROUNDWATER ASSESSMENT AND RECHARGE ANALYSIS SOFTWARE
+GW Exploration at Bengal College of Engg. & Tech. Campus, Durgapur
+Planning and Design of Rainwater Harvesting Systems for Cement  Grinding Unit, Purulia, West Bengal
+Geophysical and hydrogeological characterization of aquifers and artificial recharges of groundwater at IIT Karagpur campus for sustainable water supply (SGBSI)
+Investigation of groundwater dynamics and recharge potential under salient crop production systems of Eastern India
+Development and Management of Integrated Water Resource in Different Agro-Ecological Regions of India
+Field Investigation and Numerical Modeling of Seawater Intrusion in a Coastal Basin of West Bengal, Eastern India (ICG_2017)
+Design Vetting of Infiltration Galleries
+PRECISION FARMING DEVELOPMENT CENTRE
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of e-courses for B. Tech. (Agricultural Engineering)
+Improving groundwater levels and quality through enhanced water use efficiency in eastern Indian agriculture
+PRECISION FARMING TECHNOLOGIES BASED ON MICROPROCESSOR AND DECISION SUPPORT SYSTEMS FOR ENHANCING INPUT APPLICATION EFFICIENCY IN PRODUCTION AGRICULTURE
+Preparation of State-Specific Action Plan for Water Sector in West Bengal
+Sustainable food security through: Technological interventions for production, processing and logistics
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Annie Jenifer M (2018)
+
+Area of Research:
+Groundwater Hydrology
+
+Thesis Title:
+Integrated Groundwater Assessment in Hard-Rock Aquifer Systems Using Geospatial and Geostatistical Modeling
+
+
+
+
+
+Laishram Kanta Singh (2021)
+
+Area of Research:
+Watershed Management
+
+Thesis Title:
+Conjunctive Use Planning for Sustainable Irrigation Water Management in Damodar Canal Command, West Bengal
+
+
+
+
+
+Mainak Ghosh (2015)
+
+Area of Research:
+Precision farming in Rice-wheat production system
+
+Thesis Title:
+Precision Nitrogen Management for Rice-Wheat Cropping System in Lateritic Soil
+
+
+
+
+
+Poonam Biswal (2023)
+
+Area of Research:
+Drip irrigation in rice-potato system
+
+Thesis Title:
+Drip Irrigation and Mulching Management for Rice-Potato System in Subtropical India
+
+
+
+
+
+Sasmita Sahoo (2015)
+
+Area of Research:
+Groundwater Management
+
+Thesis Title:
+ASSESSMENT OF GROUNDWATER RESOURCES AND SIMULATION-OPTIMIZATION MODELING IN DELTAIC AQUIFER SYSTEMS
+
+
+
+
+
+Subrata Halder (2023)
+
+Area of Research:
+Groundwater Modeling
+
+Thesis Title:
+Simulation-Optimization Modeling for Sustainable Groundwater Management in a Coastal Basin of Eastern India
+
+
+
+
+
+Surajit Murasingh (2023)
+
+Area of Research:
+Impact of Climate Change and Land Use/Land Cover Change on Water Resources
+
+Thesis Title:
+Impact of Changes in Climate and Land Use Land Cover on the Manu-Deo Sub-basin of North-East India
+
+
+
+
+
+Wable Pawan Shyamrao (2018)
+
+Area of Research:
+Water Management
+
+Thesis Title:
+DROUGHT ASSESSMENT AND MANAGEMENT IN SINA RIVER BASIN OF MAHARASHTRA
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+0
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

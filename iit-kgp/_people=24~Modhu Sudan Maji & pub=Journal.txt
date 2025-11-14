@@ -1,0 +1,1580 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Modhu Sudan Maji
+
+
+For complete list of publications, follow:
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+https://www.msmlabiitkgp.com/publication,
+Year :
+2020,
+Post On :
+15-09-2020
+
+
+
+
+Weakly Coordinating Ketone-Directed Cp*Co(III)-Catalyzed C-H Allylation on Arenes and Indoles
+
+Authors :
+M. R. Sk, S. S. Bera, and M. S. Maji
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Org. Lett. 2018, 20, 134-137.,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Cobalt(III)-Catalyzed Construction of Benzofurans, Benzofuranones and One-Pot Orthogonal C-H Functionalizations to Access Polysubstituted Benzofurans
+
+Authors :
+S. S. Bera, S. Debbarma, S. Jana, and M. S. Maji
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Adv. Synth. Catal. 2018, 360, 2204â€“2210.,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+A Tethered Ru-S Complex with an Axial Chiral Thiolate Ligand for Cooperative Si-H Bond Activation: Application to Enantioselective Imine Reduction
+
+Authors :
+Simon WÃ¼bbolt, Modhu Sudan Maji, Elisabeth Irran, Martin Oestreich
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur. J. 2017, 23, 6213.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Cp*CoIII-Catalyzed syn-Selective C-H Hydroarylation of Alkynes Using
+Benzamides: An Approach Towards Highly Conjugated Organic Frameworks
+
+Authors :
+S. S. Bera, S. Debbarma, A. K. Ghosh, S. Chand, and M. S. Maji
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Org. Chem. 2017, 82, 420-430.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Transition-Metal-Free Redox-Neutral One-Pot C3-Alkenylation of Indoles Using Aldehydes
+
+Authors :
+S. Sahu, A. Banerjee, and M. S. Maji
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Org. Lett.  2017, 19, 464-467.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Benzannulation of 2-Alkenyl Indoles Using Aldehydes by Sequential-Triple-Relay Catalysis: A Route to Carbazoles and Carbazole Alkaloids
+
+Authors :
+A. Banerjee,  S. Sahu, and M. S. Maji
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Adv. Synth. Catal.  2017, 359, 1860-1866.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Cp*Rh(III)-Catalyzed Directed Amidation of Aldehydes Using Anthranils
+
+Authors :
+S. Debbarma and M. S. Maji
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Org. Chem. 2017, 3699-3706.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Cp*Rh(III)-Catalyzed Low Temperature C-H Allylation of N-Aryl-trichloro Acetimidamide
+
+Authors :
+S. Debbarma, S. S. Bera, and M. S. Maji
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Org. Chem. 2016, 81, 11716â€“11725.,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Catalytic and Asymmetric Fluorolactonisations of Carboxylic Acids through Anion Phase Transfer
+
+Authors :
+Dixit Parmar, Modhu Sudan Maji, Magnus Rueping 
+?
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur. J. 2014, 20, 83.,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+On the Mechanism and Selectivity of N-triflylphosphoramide Catalyzed (3+2) Cycloaddition between Hydrazones and Alkenes
+
+Authors :
+Xin Hong, Hatice Baspnar KÃ¼Ã§Ã¼k, Modhu Sudan Maji, Yun-Fang Yang, Magnus Rueping, and K. N. Houk
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Am. Chem. Soc. 2014, 136, 13769.,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Relay Catalysis: Combined Metal Catalyzed Oxidation and Asymmetric Iminium Catalysis for the Synthesis of Bi- and Tricyclic Chromenes
+
+Authors :
+Magnus Rueping, Jeremy Dufour, and Modhu Sudan Maji
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun. 2012, 48, 3406.,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Asymmetric BrÃ¸nsted Acid Catalyzed Cycloadditions â€“Efficient Enantioselective Synthesis of Pyrazolidines, Pyrazolines and 1,3-Diamines from N-Acyl Hydrazones and Alkenes
+
+Authors :
+Magnus Rueping, Modhu Sudan Maji, Hatice Ba?p?nar KÃ¼Ã§Ã¼k, Iuliana Atodiresei
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Angew. Chem. Int. Ed. 2012, 51, 12864. ,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Transition Metal Free Synthesis of Conjugated Polymers from Bis-Grignard Reagents by Using TEMPO as Oxidant
+
+Authors :
+Modhu Sudan Maji, Thorben Pfeifer, and Armido Studer
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur. J. 2010, 16, 5872.,
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Transition-Metal-Free Sonogashira-Type Coupling of Aryl and Alkynyl Grignard Reagents by Using TEMPO as an Oxidant
+
+Authors :
+Modhu Sudan Maji, Sandip Murarka, and Armido Studer
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Org. Lett. 2010, 12, 3878. (Highlighted in Synfacts 2010, 1401).,
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Transition-Metal-Free Oxidative Homocoupling of Aryl, Alkenyl, and Alkynyl Grignard Reagents with TEMPO
+
+Authors :
+Modhu Sudan Maji, Armido Studer
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Synthesis, 2009(14):2467-2470,
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Desymmetrization of Metallated Cyclohexadiene with Chiral N-tert-Butanesulfinyl Imines
+
+Authors :
+Modhu Sudan Maji, Roland FrÃ¶hlich, and Armido Studer
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Org. Lett. 2008, 10, 1847.,
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Oxidative Homocoupling of Aryl, Alkenyl, and Alkynyl Grignard Reagents with TEMPO and Dioxygen
+
+Authors :
+Modhu Sudan Maji, Thorben Pfeifer, and Armido Studer
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Angew. Chem. Int. Ed. 2008, 47(49):9547-50 ,
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

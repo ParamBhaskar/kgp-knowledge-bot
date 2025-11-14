@@ -1,0 +1,1476 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Debdoot Sheet
+
+
+
+Associate Professor
+
+Electrical Engineering
+
+
++91-3222-283082
+
+
+debdoot@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Learn about the exciting world of Deep Learning and Medical Imaging. Register for the DLMI SS 2024 Summer School on http://digital-health.one/dlmi/2024/ |
+
+Deep Learning for Visual Computing Summer School 2017 (DLVC 2017) - http://www.ee.iitkgp.ac.in/ispschool/ |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Computer Vision
+
+Medical Informatics
+
+Machine learning
+
+Biomedical Systems
+
+Medical Imaging
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research is focused on developing machine learning algorithms with deep neural networks and graphical models for visual computing including medical image analysis and surgical informatics.
+
+
+All Publications
+
+
+Designing Deep Neural High-Density Compression Engines for Radiology Images
+by
+Raj A., Sathish R. , Sarkar T. , Sethuraman R. , Sheet D.  Circuits, Systems, and Signal Processing 42 643-682 (2023)
+
+Spatiotemporal Deep Networks for Detecting Abnormality in Videos
+by
+Sharma M. K., Sheet D. , Biswas P.  K.  Multimedia Tools and Applications 79 11237-11268 (2020)
+
+Frame-level global context modeling for detection and localization of abnormality
+by
+Sharma M. K., Kumar V. , Sheet D. , Biswas P.  K.  Multimedia Tools and Applications  1-26 (2023)
+
+Cholectriplet2021: A benchmark challenge for surgical action triplet recognition
+by
+Nwoye C. I., Raviteja S. , Sathish R. , Balasubramanian V. , Sheet D.  Medical Image Analysis 86 102803--21 (2023)
+
+I m GROOT: a multi head multi GRaph netwOrk recognizing surgical actiOn Triplets
+by
+Raviteja S., Sathish R. , Agrawal R. , De U. , Chakrabarti P.  P., Sheet D.  Thirteenth Indian Conference on Computer Vision, Graphics and Image Processing  1-9 (2022)
+
+Verifiable and Energy Efficient Medical Image Analysis with Quantised Self-attentive Deep Neural Networks
+by
+Sathish R., Khare S.  R., Sheet D.  25th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI) W. Affordable AI and Healthcare for Resource Diverse Global Health (FAIR 2022)  178-189 (2022)
+
+CHAOS challenge-combined (CT-MR) healthy abdominal organ segmentation
+by
+Kavur A. E., Sheet D.  Medical Image Analysis 69 101950-101950 (2021)
+
+Local instance and context dictionary-based detection and localization of abnormalities
+by
+Sharma M. K., Sheet D. , Biswas P.  K.  Machine Vision and Applications 32 1-21 (2021)
+
+Detection of Breast Cancer From Whole Slide Histopathological Images Using Deep Multiple Instance CNN
+by
+Das K., Conjeti S. , Chatterjee J. , Sheet D.  IEEE Access 8 213502-213511 (2020)
+
+IDRiD: Diabetic Retinopathy   Segmentation and Grading Challenge
+by
+Porwal P., Sheet D.  Medical Image Analysis 59 101561-101561 (2020)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Kumar
+
+Area of Research:
+Medical image analysis, video processing, explainable models.
+
+
+
+
+
+Anupam Borthakur
+
+Area of Research:
+Federated Learning under Differential Privacy for Medical Imaging
+
+
+
+
+
+Ashraf Haroon Rashid
+
+Area of Research:
+Multilinear Tensor Algebra for Deep Learning and Medical Imaging
+
+
+
+
+
+Asim Manna
+
+Area of Research:
+Deep Learning, Medical Imaging, Visual Hashing
+
+
+
+
+
+Chinmay Kumar Behera
+
+Area of Research:
+Deep Learning, Machine Vision, Industrial Process Monitoring
+
+
+
+
+
+Dipayan Dewan
+
+Area of Research:
+Neuro information science, Music cognition, Emotion analytics
+
+
+
+
+
+Laveena Kewlani
+
+Area of Research:
+Deep Learning, Federated Learning, Distributed Optimization
+
+
+
+
+
+Maddimsetti Srinivas
+
+Area of Research:
+Computational medical imaging and image analysis
+
+
+
+
+
+Raj Krishan Ghosh
+
+Area of Research:
+Computational ultrasonic imaging and deep learning
+
+
+
+
+
+Sista Raviteja
+
+Area of Research:
+Surgical Video Analytics and Surgical Informatics
+
+
+
+MS
+Students
+
+
+
+Vimal Prasad
+
+Area of Research:
+Deep Learning Models for Cross Modal Medical Image Simulation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+MHRD Samadhan
+
+Senior Member IEEE
+
+IEM-UEM Distinguished Alumnus
+
+DAAD PhD Scholar - 2011-12
+
+IEEE CS RE Merwin Scholar
+
+GE Edison Challenge Winner
+
+IEEE CS R.E.Merwin Scholar
+
+Fraunhofer Appl. Award-IGGSS12
+
+IEM-UEM Distinguished Alumnus
+
+GE Edison Challenge (Winner)
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Learn about the exciting world of Deep Learning and Medical Imaging. Register for the DLMI SS 2024 Summer School on http://digital-health.one/dlmi/2024/ |
+
+Deep Learning for Visual Computing Summer School 2017 (DLVC 2017) - http://www.ee.iitkgp.ac.in/ispschool/ |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+A System and Method for Precise Acquisition of Ultrasound Images
+by
+Kumar A., Raviteja S. , Gowda C. , Sheet D.   - (2025)
+
+Digital microscopy equipment with image acquisition, image analysis and network communication
+by
+Garud H, Sheet D, Chatterjee J, Mahadevappa M, Ray AK US Patent  - (2011)
+
+Journal
+
+OPHash: learning of organ and pathology context-sensitive hashing for medical image retrieval
+by
+Manna A., Sathish R. , Sethuraman R. , Sheet D. Journal of Medical Imaging 12 017503-017503 (2025)
+
+Structured hashing with deep learning for modality, organ, and disease content sensitive medical image retrieval
+by
+Manna A., Dewan D. , Sheet D. Scientific Reports 15 8912-8912 (2025)
+
+A wrapper method for finding optimal subset of multimodal Magnetic Resonance Imaging sequences for ischemic stroke lesion segmentation
+by
+Sathish R., Sheet D. Computers in Biology and Medicine 185 109590-109590 (2025)
+
+Simulating cross modal medical images using multi task adversarial learning of a deep convolutional neural network
+by
+Kumar V., Sharma M.  K., Jehadeesan R. , Venkatraman B. , Sheet D. International Journal of Imaging Systems and Technology 34 e231-13 (2024)
+
+Artificial Intelligence (AI) Based Model for Prediction of Adversity Outcome Following Laparoscopic Cholecystectomy a Preliminary Report
+by
+Agrawal R., Hossain S. , Bisht H. , Sista R. , Chakrabarti P.  P., Sheet D. , De U. Indian Journal of Surgery  1-8 (2024)
+
+Frame-level global context modeling for detection and localization of abnormality
+by
+Sharma M. K., Kumar V. , Sheet D. , Biswas P.  K. Multimedia Tools and Applications  1-26 (2023)
+
+Designing Deep Neural High-Density Compression Engines for Radiology Images
+by
+Raj A., Sathish R. , Sarkar T. , Sethuraman R. , Sheet D. Circuits, Systems, and Signal Processing 42 643-682 (2023)
+
+Cholectriplet2021: A benchmark challenge for surgical action triplet recognition
+by
+Nwoye C. I., Raviteja S. , Sathish R. , Balasubramanian V. , Sheet D. Medical Image Analysis 86 102803--21 (2023)
+
+CholecTriplet2022: Show me a tool and tell me the triplet   An endoscopic vision challenge for surgical action triplet detection
+by
+Nwoye C. I., Yu T. , Sharma S. , Raviteja S. , Sathish R. , Poudel P. , Bhattarai B. , Sheet D. , Padoy N. Medical Image Analysis 89 102888-23 (2023)
+
+Local instance and context dictionary-based detection and localization of abnormalities
+by
+Sharma M. K., Sheet D. , Biswas P.  K. Machine Vision and Applications 32 1-21 (2021)
+
+Cross-sectional visual comparison of remineralization efficacy of various agents on early smooth surface caries of primary teeth with swept source optical coherence tomography
+by
+Thomas C. S., Sharma D.  S., Sheet D. , Mukhopadhyay A. , Sharma S. Journal of Oral Biology and Craniofacial Research 11 628-637 (2021)
+
+CHAOS challenge-combined (CT-MR) healthy abdominal organ segmentation
+by
+Kavur A. E., Sheet D. Medical Image Analysis 69 101950-101950 (2021)
+
+Detection of Breast Cancer From Whole Slide Histopathological Images Using Deep Multiple Instance CNN
+by
+Das K., Conjeti S. , Chatterjee J. , Sheet D. IEEE Access 8 213502-213511 (2020)
+
+Spatiotemporal Deep Networks for Detecting Abnormality in Videos
+by
+Sharma M. K., Sheet D. , Biswas P.  K. Multimedia Tools and Applications 79 11237-11268 (2020)
+
+IDRiD: Diabetic Retinopathy   Segmentation and Grading Challenge
+by
+Porwal P., Sheet D. Medical Image Analysis 59 101561-101561 (2020)
+
+Evaluation of Commonly Used Algorithms for Thyroid Ultrasound Images Segmentation and Improvement Using Machine Learning Approaches
+by
+Poudel P., Illanes A. , Sheet D. , Friebe M. Journal of Healthcare Engineering 2018 - (2018)
+
+Anatomical Structure Segmentation in Ultrasound Volumes using Cross Frame Belief Propagating Iterative Random Walks
+by
+China D., Illanes A. , Poudel P. , Friebe M. , Mitra P. , Sheet D. IEEE Journal of Biomedical and Health Informatics  - (2018)
+
+Learning of speckle statistics for in vivo and noninvasive characterization of cutaneous wound regions using laser speckle contrast imaging
+by
+Basak K., Dey G. , Mahadevappa M. , Mandal M. , Sheet D. , Dutta P.  K. Microvascular Research 107 6-16 (2016)
+
+Supervised domain adaptation of decision forests: Transfer of models trained in vitro for in vivo intravascular ultrasound tissue characterization
+by
+Conjeti S., Katouzian A. , Guha Roy A. , Loic P. , Sheet D. , Carlier S.  J., Laine A.  F., Navab N. Medical Image Analysis 32 1-17 (2016)
+
+Global Spectral and Local Molecular Connects for Optical Coherence Tomography Features to Classify Oral Lesions towards Unravelling Quantitative Imaging Biomarkers
+by
+Banerjee S., Chatterjee S. , Anura A. , Chakrabarty J. , Pal M. , Ghosh B. , Paul R.  R., Sheet D. , Chatterjee J. RSC Advances 6 7511-7520 (2016)
+
+Lumen segmentation in intravascular optical coherence tomography using backscattering tracked and initialized random walks
+by
+Guha Roy A., Conjeti S. , Carlier S.  J., Dutta P.  K., Kastrati A. , Laine A.  F., Navab N. , Katouzian A. , Sheet D. IEEE Journal of Biomedical and Health Informatics 20 606-614 (2016)
+
+Hunting for necrosis in the shadows of intravascular ultrasound
+by
+Sheet D, Karamalis A, Eslami A, Noel PB, Virmani R, Nakano M, Chatterjee J, Ray AK, Laine AF, Carlier SG, Navab N, Katouzian A Computerized Medical Imaging and Graphics 38(2) 104-112 (2014)
+
+Joint learning of ultrasonic backscattering statistical physics and signal confidence primal for characterizing atherosclerotic plaques using intravascular ultrasound
+by
+Sheet D, Karamalis A, Eslami A, Noel PB, Chatterjee J, Ray AK, Laine AF, Carlier SG, Navab N, Katouzian A Medical Image Analysis 18(1) 103-117 (2014)
+
+In situ histology of mice skin through transfer learning of tissue energy interaction in optical coherence tomography
+by
+Sheet D, Chaudhary A, Karri SPK, Das D, Katouzian A, Banerjee P, Navab N, Chatterjee J, Ray AK Journal of Biomedical Optics 18(9) 090503-1-3 (2013)
+
+Iterative self-organizing atherosclerotic tissue labeling in intravascular ultrasound images and comparison with virtual histology
+by
+Katouzian A, Karamalis A, Sheet D, Konofagou E, Baseri B, Carlier SG, Eslami A, Koenig A, Navab N, Laine AF IEEE Transactions on Biomedical Engineering 59(11) 3039- 3049 (2012)
+
+Brightness preserving dynamic fuzzy histogram equalization
+by
+Sheet D, Garud H, Suveer A, Chatterjee J and Mahadevappa M IEEE Transactions on Consumer Electronics 56(4) 2475-2480 (2010)
+
+Conferences
+
+Frequency Agnostic Tissue Characterization in Ultrasound Imaging using Backscattered Signal Statistics
+by
+Gadge A., Kumar A. , Sheet D. 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)  1-5 (2025)
+
+Learning Neural Networks for Multi-label Medical Image Retrieval Using Hamming Distance Fabricated with Jaccard Similarity Coefficient
+by
+Manna A., Sheet D. International Conference on Pattern Recognition  251-266 (2024)
+
+Constant Time Decision Trees and Random Forest
+by
+Srinivas M., Sheet D. International Conference on Pattern Recognition  456-470 (2024)
+
+Exploring the Limits of VLMs: A Dataset for Evaluating Text-to-Video Generation
+by
+Srivastava A., Sista R. , Chakrabarti P.  P., Sheet D. Indian Conference on Computer Vision Graphics and Image Processing (ICVGIP)  1-9 (2024)
+
+MeDiANet: A Lightweight Network for Large-scale Multi-disease Classification of Multi-modal Medical Images Using Dilated Convolution and Attention Network
+by
+Dewan D., Manna A. , Srivastava A. , Borthakur A. , Sheet D. International Conference on Pattern Recognition  170-184 (2024)
+
+Fantom: Federated Adversarial Network for Training Multi-Sequence Magnetic Resonance Imaging in Semantic Segmentation
+by
+Borthakur A., Srivastava A. , Kar A. , Dewan D. , Sheet D. 2024 IEEE International Conference on Image Processing (ICIP)  3972-3978 (2024)
+
+FedERA: Framework for Federated Learning with Diversified Edge Resource Allocation
+by
+Borthakur A., Kasliwal A. , Manna A. , Dewan D. , Sheet D. 2024 2nd International Conference on Federated Learning Technologies and Applications (FLTA)  47-54 (2024)
+
+Exploiting Richness of Learned Compressed Representation of Images for Semantic Segmentation
+by
+Kakaiya R. J., Sathish R. , Sethuraman R. , Sheet D. IEEE International Conference on Multimedia and Expo  481-484 (2023)
+
+Fed2Tier: A Two-Tier Federated Learning System Towards Green Computation
+by
+Borthakur A., Srivastava A. , Kasliwal A. , Sheet D. 3rd International Conference on AI-ML Systems  1-3 (2023)
+
+I m GROOT: a multi head multi GRaph netwOrk recognizing surgical actiOn Triplets
+by
+Raviteja S., Sathish R. , Agrawal R. , De U. , Chakrabarti P.  P., Sheet D. Thirteenth Indian Conference on Computer Vision, Graphics and Image Processing  1-9 (2022)
+
+Design of a System and Method for Optimal selection of Tumor Slice using Linear Ultrasound Imaging for Histopathology
+by
+Kumar A., Sheet D. Thirteenth Indian Conference on Computer Vision, Graphics and Image Processing  1-8 (2022)
+
+Assessing Lobe-wise Burden of COVID-19 Infection in Computed Tomography of Lungs using Knowledge Fusion from Multiple Datasets
+by
+Visvanathan M., Balasubramanian V. , Sathish R. , Balasubramaniam S. , Sheet D. 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)  3961-3964 (2021)
+
+Learning to Generate Missing Pulse Sequence in MRI using Deep Convolution Neural Network Trained with Visual Turing Test
+by
+Kumar V., Sharma M.  K., Jehadeesan R. , Venkatraman B. , Suman G. , Patra A. , Goenka A.  H., Sheet D. 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)  3419-3422 (2021)
+
+Adversarial Training of Deep Convolutional Neural Network for Multi-organ Segmentation from Multi-sequence MRI of the Abdomen
+by
+Kumar V., Sharma M.  K., Jehadeesan R. , Venkatraman B. , Sheet D. 2021 International Conference on Intelligent Technologies (CONIT)  1-6 (2021)
+
+Distill DSM: Computationally efficient method for segmentation of medical imaging volumes
+by
+Maheshwari H., Goel V. , Sethuraman R. , Sheet D. Medical Imaging with Deep Learning  1-11 (2021)
+
+Thyroid Nodule Segmentation and Pathological Clustering in Ultrasound Images using a Fast Deep Convolutional Neural Network
+by
+Goel V., Gomes Ataide E.  J., Maheshwari H. , Ghosh R. , Kumar A. , Illanes A. , Schenke S. , Ghazzawi S. , Kreissl M.  C., Friebe M. , Sheet D. CARS 2021 Computer Assisted Radiology and Surgery Congress  1-6 (2021)
+
+Learning Decision Ensemble using a Graph Neural Network for Comorbidity Aware Chest Radiograph Screening
+by
+Chakravarty A., Sarkar T. , Ghosh N. , Sethuraman R. , Sheet D. 42nd Annual International Conferences of the IEEE Engineering in Medicine and Biology Society  1234-1237 (2020)
+
+Lung Segmentation and Nodule Detection in Computed Tomography Scan using a Convolutional Neural Network Trained Adversarially using Turing Test Loss
+by
+Sathish R., Sathish R. , Sethuraman R. , Sheet D. 2020 42nd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)  1331-1334 (2020)
+
+A Systematic Search over Deep Convolutional Neural Network Architectures for Screening Chest Radiographs
+by
+Mitra A., Chakravarty A. , Ghosh N. , Sarkar T. , Sethuraman R. , Sheet D. 42nd Annual International Conferences of the IEEE Engineering in Medicine and Biology Society  1225-1228 (2020)
+
+A Two-Stage Multiple Instance Learning Framework for the Detection of Breast Cancer in Mammograms
+by
+Chandra S. K., Chakravarty A. , Ghosh N. , Sarkar T. , Sethuraman R. , Sheet D. 42nd Annual International Conferences of the IEEE Engineering in Medicine and Biology Society  1128-1131 (2020)
+
+Adversarially Trained Convolutional Neural Networks for Semantic Segmentation of Ischaemic Stroke Lesion using Multisequence Magnetic Resonance Imaging
+by
+Sathish R., Rajan R. , Vupputuri A. , Ghosh N. , Sheet D. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  1010-1013 (2019)
+
+Adversarially Trained Convolutional Neural Networks for Semantic Segmentation of Ischaemic Stroke Lesion using Multisequence Magnetic Resonance Imaging
+by
+Sathish R., Rajan R. , Vupputuri A. , Ghosh N. , Sheet D. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  1010-1013 (2019)
+
+Adversarially Trained Deep Neural Semantic Hashing Scheme for Subjective Search in Fashion Inventory
+by
+Singh S., Dasgupta M. , Sheet D. 2019 4th International Workshop on Fashion and KDD, 25th ACM SIGKDD Conference on Knowledge Discovery and Data Mining  1-4 (2019)
+
+Learning with Multitask Adversaries using Weakly Labelled Data for Semantic Segmentation in Retinal Images
+by
+Saha O., Sathish R. , Sheet D. Int. Conf. Medical Imaging with Deep Learning (MIDL)  414-426 (2019)
+
+Radiologist Validated Systemic Search over Deep Neural Networks for Screening Musculoskeletal Radiographs
+by
+Chakravarty A., Sarkar T. , Ghosh N. , Sethuraman R. , Sheet D. Medical Imaging meets NeurIPS Workshop at 33rd Annual Conference on Neural Information Processing Systems  1-4 (2019)
+
+Unit Impulse Response as an Explainer of Redundancy in a Deep Convolutional Neural Network
+by
+Sathish R., Sheet D. Explainable AI Workshop, 2019 IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2019)  24-27 (2019)
+
+Image Embedding for Detecting Irregularity
+by
+Sharma M. K., Sheet D. , Biswas P.  K. 3rd International Conference on Computer Vision and Image Processing  243-255 (2019)
+
+Jointly Learning Convolutional Representations to Compress Radiological Images and Classify Thoracic Diseases in the Compressed Domain
+by
+Ranjan E., Paul S. , Kapoor S. , Kar A. , Sethuraman R. , Sheet D. Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP)  - (2018)
+
+Deep Neural Architecture for Localization and Tracking of Surgical Tools in Cataract Surgery
+by
+Banerjee N., Sathish R. , Sheet D. International Conference on Clinical and Medical Image Analysis (ICCMIA)  31-38 (2018)
+
+Fully Convolutional Model for Variable Bit Length and Lossy High Density Compression of Mammograms
+by
+Kar A., Karri S.  K., Ghosh N. , Sethuraman R. , Sheet D. IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops  2591-2594 (2018)
+
+A Deep Convolutional Neural Network Based Classification Of Multi-Class Motor Imagery With Improved Generalization
+by
+Kar A., Bera S. , Karri S.  K., Ghosh S. , Mahadevappa M. , Sheet D. 40th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  5085-5088 (2018)
+
+Abnormality Detecting Deep Belief Network
+by
+Sharma M. K., Sheet D. , Biswas P.  K. International Conference on Advances in Information Communication Technology & Computing  11- (2016)
+
+Deep neural ensemble for retinal vessel segmentation in fundus images towards achieving label-free angiography
+by
+Lahiri A., Guha Roy A. , Sheet D. , Biswas P.  K. 38th Annual Conference of the IEEE Engineering in Medicine and Biology Society  1340-1343 (2016)
+
+Immersive augmented reality system for assisting needle positioning during ultrasound guided intervention
+by
+Kanithi P. K., Chatterjee J. , Sheet D. 10th Indian Conference on Computer Vision, Graphics and Image Processing  65- (2016)
+
+A generalized framework for stain separation in digital pathology applications
+by
+Ghosh B., Karri S.  K., Sheet D. , Garud H. , Ghosh A. , Ray A.  K., Chatterjee J. IEEE Annual India Conference (INDICON)  1-4 (2016)
+
+Landscaping of Random Forests through Controlled Deforestation
+by
+Das K., Guha Roy A. , Chatterjee J. , Sheet D. 22nd National Conference on Communication  1-5 (2016)
+
+Limitations with measuring performance of techniques for abnormality localization in surveillance video and how to overcome them?
+by
+Sharma M. K., Sarkar S. , Sheet D. , Biswas P.  K. 10th Indian Conference on Computer Vision, Graphics and Image Processing  1-8 (2016)
+
+An unsupervised approach for overlapping cervical cell cytoplasm segmentation
+by
+Kumar P., Happy S.  L., Chatterjee S. , Sheet D. , Routray A. IEEE EMBS Conference on Biomedical Engineering and Sciences  106-109 (2016)
+
+An unsupervised approach for overlapping cervical cell cytoplasm segmentation
+by
+Pranav  K., S. L.  H. , Swarnadip  C. , Sheet D. , Routray A. IECBES 2016 - IEEE-EMBS Conference on Biomedical Engineering and Sciences  106-109 (2016)
+
+Simulation of B-mode Optical Coherence Tomography from Histology
+by
+Das K., Guha Roy A. , Ghosh B. , Chatterjee J. , Sheet D. IEEE Int. Symp. on Biomedical Imaging (ISBI)  - (2016)
+
+Copyright
+
+Pre-Operative Review Reporting and Data System for Laparoscopic Cholecystectomy (L-158499/2024)
+by
+Bisht H., Sista R. , Agrawal R. , Hossain S. , De U. , Chakrabarti P.  P., Sheet D.   1-4 (2024)
+
+Workshop
+
+Research Reproducibility Paper: Learning Neural Networks for Multi-label Medical Image Retrieval Using Hamming Distance Fabricated with Jaccard Similarity Coefficient
+by
+Manna A., Sheet D. 5th Workshop on Reproducible Research in Pattern Recognition  91-98 (2024)
+
+MeDiANet Implementation and Reproducibility Details
+by
+Dewan D., Manna A. , Mohanty D. , Sheet D. 5th Workshop on Reproducible Research in Pattern Recognition  107-114 (2024)
+
+Verifiable and Energy Efficient Medical Image Analysis with Quantised Self-attentive Deep Neural Networks
+by
+Sathish R., Khare S.  R., Sheet D. 25th International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI) W. Affordable AI and Healthcare for Resource Diverse Global Health (FAIR 2022)  178-189 (2022)
+
+Identification of Cervical Pathology in Colposcopy Images using Adversarially Trained Convolutional Neural Networks
+by
+Nandy A., Sathish R. , Sheet D. Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP) - MedImage Workshop  - (2018)
+
+Multitask Learning of Temporal Connectionism in Convolutional Networks using a Joint Distribution Loss Function to Simultaneously Identify Tools and Phase in Surgical Videos
+by
+Mandal S. S., Sathish R. , Sheet D. Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP) - MedImage Workshop  - (2018)
+
+Learning Latent Temporal Connectionism of Deep Residual Visual Abstractions for Identifying Surgical Tools in Laparoscopy Procedures
+by
+Mishra K., Sathish R. , Sheet D. Deep Vision at The 30th IEEE/CVF Conference on Computer Vision and Pattern Recognition  1-8 (2017)
+
+Tracking of Retinal Microsurgery Tools using Late Fusion of Responses from Convolutional Neural Network over Pyramidally Decomposed Frames
+by
+Mishra K., Sathish R. , Sheet D. MedImage at 10th Indian Conference on Computer Vision, Graphics and Image Processing  - (2016)
+
+Segmentation of Lumen and External Elastic Laminae in Intravascular Ultrasound Images using Ultrasonic Backscattering Physics Initialized Multiscale Random Walks
+by
+China D., Mitra P. , Sheet D. MedImage at 10th Indian Conference on Computer Vision, Graphics and Image Processing  - (2016)
+
+Methods and System for Segmented of Isolated Nuclei in Microscopic Images of Breast Fine Needle Aspiration Cytology Images
+by
+Garud H., Karri S.  K., Ghosh A. , Sheet D. , Chatterjee J. , Mahadevappa M. , Ray A.  K. MedImage at 10th Indian Conference on Computer Vision, Graphics and Image Processing  - (2016)
+
+Symposium
+
+Zero-Shot Multi-Frequency Ultrasound Simulation using Physics Informed GAN
+by
+Ghosh R. K., Sheet D. 2024 IEEE South Asian Ultrasonics Symposium  1-4 (2024)
+
+SERPENT-VLM : Self-Refining Radiology Report Generation Using Vision Language Models
+by
+Kapadnis M. N., Pratik S. , Nandy A. , Ray S. , Goyal P. , Sheet D. 2024 Annual Conference of the North American Chapter of the Association for Computational Linguistics - 6th Clinical Natural Language Processing Workshop  1-9 (2024)
+
+PVA based Anatomical Phantom of Rat Liver for Ultrasound Imaging
+by
+Kumar A., Sheet D. 2024 IEEE South Asian Ultrasonics Symposium  1-4 (2024)
+
+Attention In A Little Network Is All You Need To Go Green
+by
+Dewan D., Borthakur A. , Sheet D. 2023 IEEE 20th International Symposium on Biomedical Imaging  1-4 (2023)
+
+Federated Learning for Site Aware Chest Radiograph Screening
+by
+Chakravarty A., Kar A. , Sethuraman R. , Sheet D. 2021 IEEE 18th International Symposium on Biomedical Imaging (ISBI)  1077-1081 (2021)
+
+Zero-Shot Adaptation to Simulate 3D Ultrasound Volume by Learning a Multilinear Separable 2D Convolutional Neural Network
+by
+Mooga A., Sethuraman R. , Sheet D. 2020 IEEE 17th International Symposium on Biomedical Imaging (ISBI)  1780-1783 (2020)
+
+SUMNet: Fully Convolutional Model for Fast Segmentation of Anatomical Structures in Ultrasound Volumes
+by
+Nandamuri S., China D. , Mitra P. , Sheet D. IEEE International Symposium on Biomedical Imaging (ISBI)  - (2019)
+
+Learning a Deep Convolution Network with Turing Test Adversaries for Microscopy Image Super Resolution
+by
+Tom F., Mudhra D. , Sharma H. , Rai Dastidar T. , Sheet D. IEEE International Symposium on Biomedical Imaging (ISBI)  - (2019)
+
+UltraCompression: Framework for High Density Compression of Ultrasound Volumes using Physics Modeling Deep Neural Networks
+by
+China D., Tom F. , Nandamuri S. , Kar A. , Srinivasan M. , Mitra P. , Sheet D. IEEE International Symposium on Biomedical Imaging (ISBI)  - (2019)
+
+Classifying Histopathology Whole-Slides using Fusion of Decisions from Deep Convolutional Network on a Collection of Random Multi-views at Multi-magnifications
+by
+Das K., Karri S.  K., Guha Roy A. , Chatterjee J. , Sheet D. International Symposium on Biomedical Imaging  1024-1027 (2017)
+
+Multiscale Distribution Preserving Autoencoders for Plaque Detection in Intravascular Optical Coherence Tomography
+by
+Guha Roy A., Conjeti S. , Carlier S.  G., Houissa K. , Koenig A. , Kastrati A. , Dutta P.  K., Laine A.  F., Navab N. , Katouzian A. , Sheet D. International Symposium on Biomedical Imaging  1359-1362 (2016)
+
+Book Chapter/Section
+
+Deep Neural Architecture for Localization and Tracking of Surgical Tools in Cataract Surgery
+by
+Banerjee N., Sathish R. , Sheet D. Computer Aided Intervention and Diagnostics in Clinical and Medical Images  31-38 (2019)
+
+Phase Identification and Workflow Modeling in Laparoscopy Surgeries Using Temporal Connectionism of Deep Visual Residual Abstractions
+by
+Mishra K., Sathish R. , Sheet D. Handbook of Deep Learning Applications  201-217 (2019)
+
+On the Fly Segmentation of Intravascular Ultrasound Images Powered by Learning of Backscattering Physics
+by
+China D., Mitra P. , Sheet D. Classification in BioApps  351-380 (2018)
+
+Domain Adapted Model for In Vivo Intravascular Ultrasound Tissue Characterization
+by
+Conjeti S., Guha Roy A. , Sheet D. , Carlier S.  G., Sayeda-mahmood T. , Navab N. , Katouzian A. Computing and Visualization for Intravascular Imaging and Computer Assisted Stenting  157-181 (2017)
+
+Multimodality Breast Imaging: Diagnosis and Treatment
+by
+Garud H, Sheet D, Chatterjee J, Mahadevappa M, Ray AK and Ghosh A Computer Vision Theoretic Approach for Breast Cancer Diagnosis: Commonly Perceived Diagnostic Significance of Cytological Features and Feature Usability Analysis of an Existing Breast Cancer Database  361-382 (2013)
+
+Educational Package
+
+Deep Learning for Visual Computing (DLVC)
+by
+Sheet D.   - (2017)
+
+Medical Image Analysis (NPTEL Online Course)
+by
+Sheet D.   - (2016)
+
+Others
+
+Toward a Comprehensive Cure: Digital information and communication technology is helping to meet health care challenges in India
+by
+Sheet D. IEEE Pulse  34-37 (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+GPU education center
+Digital Pathology Image Compression via Deep Learning based Super Resolution
+Method for precisely guiding needle towards uterine tumors with ultrasonic imaging assistance
+Computed super-resolution optical coherence tomography
+Establishment of TIH on AI and ML for ICPS
+Collaborative Research on Artificial Intelligence, Imaging and Computing Platforms for Steel Plant Process Monitoring
+Collaborative Research on Artificial Intelligence for Microscopy Imaging and Image Analysis
+Development of Automatic Target Recognition (ATR) Application
+Collaborative Research on Artificial Intelligence, Imaging and Computing Platforms for Steel Plant Process Monitoring
+MIRIAD: Many Incarnations of Screening Radiology for High Throughput Disease Screening Via Multiple Instance Reinforcement Learning with Adversarial Deep Neural Networks
+SERB ITS Scheme
+Technology enhanced dissemination of specialized educational and research contents
+on Engineering and Healthcare
+Simulating Multimodal MRI Brain Equivalents from CT Brain for Emergency Neuroimaging
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AWS:NAIRP:Creating a Collateral for Supporting Popular ML Applications on AWS Infrastructure through National AI Resource Platform
+Campus Rakshak: An Agent-based Simulation
+Framework for Assessment of Intervention Strategy against Covid-19 Spreading in Campuses
+Integrated application of multimodal optical coherence tomography and multispectral imaging for spatio-functional characterization of skin towards in vivo histology
+TensorFlow Research Award 2019
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Apoorva Srivastava (2025)
+
+Area of Research:
+Biomedical Signal Processing
+
+Thesis Title:
+A Neural Network-based Framework for Secured and Automated Screening of Arrhythmia Using Multichannel Electrocardiogram
+
+
+
+
+
+Debarghya China (2019)
+
+Area of Research:
+Medical Image Analysis
+
+Thesis Title:
+Shallow to Deep Machine Learning Algorithms for Anatomical Structure Segmentation in Clinical Ultrasound and Their Application to High Density Compression
+
+
+
+
+
+Kausik Das (2022)
+
+Area of Research:
+Computational imaging and machine learning
+
+Thesis Title:
+Supervised and Semi-supervised Multiple Instance Deep Learning Algorithms for Histopathology Whole Slide Image Analysis
+
+
+
+
+
+Rachana Sathish (2025)
+
+Area of Research:
+Computer assisted intervention, machine learning, medical image computing
+
+Thesis Title:
+Investigating Perception Modelling, Redundancy and Linearity in Neural Networks for Designing Resource Economical Systems beyond Conventional Deep Learning
+
+
+
+MS
+Students
+
+
+
+Rakshith Sathish (2024)
+
+Area of Research:
+Explainable Deep Learning
+
+Thesis Title:
+Deep Learning System Design for Medical Image Analysis
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

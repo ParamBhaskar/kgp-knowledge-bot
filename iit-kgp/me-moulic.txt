@@ -1,0 +1,1003 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mechanical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Guha
+
+
+
+
+
+Aditya Bandopadhyay
+
+
+
+
+
+Aghna Mukherjee
+
+
+
+
+
+Ajay Muljibhai Sidpara
+
+
+
+
+
+Ambatipudi Mani Kalyani
+
+
+
+
+
+Amiya Ranjan Mohanty
+
+
+
+
+
+Anandaroop Bhattacharya
+
+
+
+
+
+Anirvan Dasgupta
+
+
+
+
+
+Archana Arbind
+
+
+
+
+
+Arun Kumar Samantaray
+
+
+
+
+
+Asimava Roy Choudhury
+
+
+
+
+
+Atul Jain
+
+
+
+
+
+Biswajit Bharat
+
+
+
+
+
+Cheruvu Siva Kumar
+
+
+
+
+
+Chirag Deepak Kalelkar
+
+
+
+
+
+Dhananjay Kumar Srivastava
+
+
+
+
+
+Dilip Kumar Pratihar
+
+
+
+
+
+Goutam Chakraborty
+
+
+
+
+
+Jeevanjyoti Chakraborty
+
+
+
+
+
+Kingshook Bhattacharyya
+
+
+
+
+
+Korak Sarkar
+
+
+
+
+
+Maddali Ramgopal
+
+
+
+
+
+Mahendra Reddy Vanteru
+
+
+
+
+
+Manab Kumar Das
+
+
+
+
+
+Manas Chandra Ray
+
+
+
+
+
+Mihir Sarangi
+
+
+
+
+
+Nilanjan Das Chakladar
+
+
+
+
+
+Pabitra Badhuk
+
+
+
+
+
+Partha Pratim Bandyopadhyay
+
+
+
+
+
+Partha Saha
+
+
+
+
+
+Poonam Sundriyal
+
+
+
+
+
+Prasanta Kumar Das
+
+
+
+
+
+Prashant Kumar
+
+
+
+
+
+Purbarun Dhar
+
+
+
+
+
+Rajaram Lakkaraju
+
+
+
+
+
+Ranjan Bhattacharyya
+
+
+
+
+
+Sandipan Ghosh Moulic
+
+
+
+
+
+Sanjay Gupta
+
+
+
+
+
+Sankha Deb
+
+
+
+
+
+Sati Nath Bhattacharyya
+
+
+
+
+
+Siddharth Tamang
+
+
+
+
+
+Somnath Roy
+
+
+
+
+
+Soumitra Paul
+
+
+
+
+
+Sourav Mitra
+
+
+
+
+
+Subhransu Roy
+
+
+
+
+
+Sukanta Kumar Dash
+
+
+
+
+
+Suman Chakraborty
+
+
+
+
+
+Surjya Kanta Pal
+
+
+
+
+
+Sushanta Kumar Panda
+
+
+
+
+
+Venkata Naga Vamsi Munagala
+
+
+
+
+
+Vikranth Racherla
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sandipan Ghosh Moulic
+
+
+
+Professor
+
+Mechanical Engineering
+
+
++91-3222-282988
+
+
+moulic@mech.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Convective Heat Transfer
+
+Hydrodynamic and Thermal Instability
+
+Spectral Methods in Fluid Dynamics
+
+Flow over Wavy Surfaces
+
+Computational Fluid Dynamics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research involves theoretical analysis and numerically intensive computations of fluid flow and heat transfer. This includes application of singular perturbation techniques such as the method of matched asymptotic expansions to external natural-convection and mixed-convection boundary layer flows over wavy surfaces using non-orthogonal boundary-fitted coordinates, ‘interactive’ boundary-layer analysis of the ‘triple-deck’ structure of high Reynolds number flows over small protrusions on plates, analysis of the ‘double-deck’ structure of natural-convection boundary-layer flows near small protrusions on vertical plates, weakly nonlinear analysis of instability using the method of multiple scales, application of the rapid distortion theory of turbulence, numerical solution of the Navier-Stokes system for incompressible flows using finite difference, finite volume and spectral methods, numerical solution of the non-similar boundary-layer equations using adaptive marching techniques, and computation of two-fluid incompressible flows using interface capturing methods such as the level-set method. I am interested in solving challenging problems of fundamental nature.
+My doctoral research involved the development of a vectorized computer program for solving the three-dimensional time-dependent Navier-Stokes equations using a Fourier-Chebyshev spectral method. The computer code was used to perform direct numerical simulations of instability and transition in mixed convection flows and rotating Taylor-Couette flows, using the CRAY XMP supercomputer at Arizona State University and the CRAY C90 supercomputer at the Pittsburg Supercomputing Center; the results demonstrated the existence of multiple equilibrium states, dependent on initial conditions, and the importance of non-linear interactions in determining the equilibrium state of the flow. My students have been involved in developing accurate numerical methods for simulating two-fluid incompressible flows using level-set methods and solving problems of hydrodynamic stability using Chebyshev collocation methods employing primitive variables on non-staggered grids. The level set method has been used to simulate liquid sloshing. The Chebyshev collocation method has been used to study the stability of buoyancy-driven flows.
+
+
+
+All Publications
+
+
+Natural convection along a vertical wavy surface with uniform heat flux
+by
+S. Ghosh Moulic and L.S. Yao  ASME Journal of Heat Transfer 111 1106-1108 (1989)
+
+Non-Newtonian Natural Convection along a vertical flat plate with uniform surface temperature
+by
+S. Ghosh Moulic and L.S. Yao  ASME Journal of Heat Transfer 131 062501(1-8) (2009)
+
+Mixed convection along a wavy surface
+by
+S. Ghosh Moulic and L.S. Yao  ASME Journal of Heat Transfer 111 974-979 (1989)
+
+Natural convection near a small protrusion on a vertical plate
+by
+S. Ghosh Moulic and L.S. Yao  International Journal of Heat and Mass Transfer 35 2931-2940 (1992)
+
+Finite amplitude instability of mixed convection
+by
+B. B. Rogers, S. Ghosh Moulic and L.S. Yao  Journal of Fluid Mechanics 254 229-250 (1993)
+
+Uncertainty of convection
+by
+L.S. Yao and S. Ghosh Moulic  International Journal of Heat and Mass Transfer 37 1713-1721 (1994)
+
+Taylor-Couette instability with a continuous spectrum
+by
+L.S. Yao and S. Ghosh Moulic  ASME Journal of Applied Mechanics 62 915-923 (1995)
+
+Nonlinear instability of travelling waves with a continuous spectrum
+by
+L.S. Yao and S. Ghosh Moulic  International Journal of Heat and Mass Transfer 38 1751-1772 (1995)
+
+Taylor-Couette instability of travelling waves with a continuous spectrum
+by
+S. Ghosh Moulic and L.S. Yao  Journal of Fluid Mechanics 324 181-198 (1996)
+
+Mixed convection along a semi-infinite vertical flat plate with uniform surface heat flux
+by
+S. Ghosh Moulic and L.S. Yao  ASME Journal of Heat Transfer 131 022502(1-8) (2009)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Sayantan Dawn
+
+Area of Research:
+Biological fluid dynamics
+
+
+
+
+
+Soumyadeep Das
+
+Area of Research:
+Microfluidics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Experimental Investigation of Buoyancy-Induced Convection in High-Porosity Aluminium Metal Foams Under Different Orientations
+by
+Ramakrishna T., Moulic S.  G., Bhattacharya A. ASME Journal of Thermal Science and Engineering Applications 13 0610031-06100310 (2021)
+
+Prediction of Heat Transfer to Fully Developed Pipe Flows with a Modified Power Law Viscosity Model
+by
+Molla M. M., Moulic S.  G., Yao L.  S. SCIREA Journal of Mechanics 1 1-47 (2016)
+
+Mixed convection along a semi-infinite vertical flat plate with uniform surface heat flux
+by
+S. Ghosh Moulic and L.S. Yao ASME Journal of Heat Transfer 131 022502(1-8) (2009)
+
+Non-Newtonian Natural Convection along a vertical flat plate with uniform surface temperature
+by
+S. Ghosh Moulic and L.S. Yao ASME Journal of Heat Transfer 131 062501(1-8) (2009)
+
+Taylor-Couette instability of travelling waves with a continuous spectrum
+by
+S. Ghosh Moulic and L.S. Yao Journal of Fluid Mechanics 324 181-198 (1996)
+
+Nonlinear instability of travelling waves with a continuous spectrum
+by
+L.S. Yao and S. Ghosh Moulic International Journal of Heat and Mass Transfer 38 1751-1772 (1995)
+
+Taylor-Couette instability with a continuous spectrum
+by
+L.S. Yao and S. Ghosh Moulic ASME Journal of Applied Mechanics 62 915-923 (1995)
+
+Uncertainty of convection
+by
+L.S. Yao and S. Ghosh Moulic International Journal of Heat and Mass Transfer 37 1713-1721 (1994)
+
+Finite amplitude instability of mixed convection
+by
+B. B. Rogers, S. Ghosh Moulic and L.S. Yao Journal of Fluid Mechanics 254 229-250 (1993)
+
+Natural convection near a small protrusion on a vertical plate
+by
+S. Ghosh Moulic and L.S. Yao International Journal of Heat and Mass Transfer 35 2931-2940 (1992)
+
+Mixed convection along a wavy surface
+by
+S. Ghosh Moulic and L.S. Yao ASME Journal of Heat Transfer 111 974-979 (1989)
+
+Natural convection along a vertical wavy surface with uniform heat flux
+by
+S. Ghosh Moulic and L.S. Yao ASME Journal of Heat Transfer 111 1106-1108 (1989)
+
+Conferences
+
+An efficient algorithm for stability analysis of time-periodic flows
+by
+Sarkar U. K., Moulic S.  G. 5th International Conference on Computational Methods for Thermal Problems, THERMACOMP2018  519-522 (2018)
+
+Congress
+
+Experimental Study on Buoyancy-Induced Convection in Open Cell Aluminium Metal Foams
+by
+Krishna T. R., Moulic S.  G., Bhattacharya A. International Mechanical Engineering Congress and Exposition (IMECE)  - (2017)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Tupakula Rama Krishna (2021)
+
+Area of Research:
+Fluid flow and convective heat transfer
+
+Thesis Title:
+Numerical and Experimental Investigation of Buoyancy Induced Convection in High Porosity Media
+
+
+
+
+
+Uttam Kumar Sarkar (2018)
+
+Area of Research:
+Hydrodynamic and Thermal Stability
+
+Thesis Title:
+Automatic Determination of the Neutral Curve of Linear Stability of Steady and Time-Periodic Flows using Pseudo-Arclength Continuation
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+1
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

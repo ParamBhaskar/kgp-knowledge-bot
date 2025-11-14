@@ -1,0 +1,973 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Aerospace Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Akshay Prakash
+
+
+
+
+
+Amardip Ghosh
+
+
+
+
+
+Anup Ghosh
+
+
+
+
+
+Arnab Roy
+
+
+
+
+
+Bhrigu Nath Singh
+
+
+
+
+
+Chetankumar Sureshbhai Mistry
+
+
+
+
+
+Dipak Kumar Maiti
+
+
+
+
+
+Kalyan Prasad Sinhamahapatra
+
+
+
+
+
+Manoranjan Sinha
+
+
+
+
+
+Mira Mitra
+
+
+
+
+
+Mohammed Rabius Sunny
+
+
+
+
+
+Mrinal Kaushik
+
+
+
+
+
+Naba Kumar Peyada
+
+
+
+
+
+Prasun Jana
+
+
+
+
+
+Ratan Joarder
+
+
+
+
+
+Sandeep Saha
+
+
+
+
+
+Sikha Hota
+
+
+
+
+
+Somnath Ghosh
+
+
+
+
+
+Srinibas Karmakar
+
+
+
+
+
+Sunil Manohar Dash
+
+
+
+
+
+Suresh Chandra Pradhan
+
+
+
+
+
+Susmita Bhattacharyya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Prasun Jana
+
+
+
+Associate Professor
+
+Aerospace Engineering
+
+
+
+
+prasun@aero.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Aerospace Structures
+
+Computational Solid Mechanics
+
+Composite & Functionally Graded Material
+
+Elastic Stability
+
+Mechanics of Composites
+
+Noise and Vibration Control
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interests lie primarily in the use of
+computational mechanics
+to address some underlying questions of
+material modelling
+and
+structural design
+. Presently, I am working on the following broad topics of research:
+1) Optimal design of thin-walled beam/plate structures
+2) Elasto-plastic behaviour of ellipsoidal inclusions
+3) Vibration analysis of plates using Dynamic Stiffness Method (DSM)
+4) Buckling and post-buckling behaviour of FGM and composite plates
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Performance improvement of auxetic core based composite
+sandwich plates: Machine learning-based optimization studies
+and experimental validation
+Science and Engineering Research Board (SERB)
+Performance improvement of auxetic core based composite sandwich plates: Machine learning-based optimization studies and experimental validation
+Anusandhan National Research Foundation (ANRF)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Bibhu Prasad Mahapatra
+
+Area of Research:
+Composite Structures
+
+
+
+
+
+Gajjala Rahul Reddy
+
+Area of Research:
+Elasto-plastic buckling and impact analysis of composite structuress
+
+
+
+
+
+Leeladhar Rajput
+
+Area of Research:
+Dynamic Analysis of Nano Composite Structures
+
+
+
+
+
+Md Faisal Shahab
+
+Area of Research:
+Analysis of auxetic core based sandwich structures
+
+
+
+
+
+Sushree Das
+
+Area of Research:
+Vibration and Buckling Analysis of Functionally Graded Plates
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Teaching Excellence, IIT Mandi
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+3D micromechanics assisted finite element approach for bending analysis of straight/wavy CNT-reinforced multi-scale hybrid composite plate
+by
+Rajput L., Jana P. Mechanics Based Design of Structures and Machines 53 3074-3104 (2025)
+
+A closed form dynamic stiffness formulation for buckling analysis of FG-CNTRC plate and plate assemblies with internal line support
+by
+Kumar R., Jana P. Mechanics Based Design of Structures and Machines 53 1683-1708 (2025)
+
+Controlled dynamic response of a novel auxetic sandwich structure: A tunable tetrachiral core with dual-FG nanocomposite skin
+by
+Mahapatra B.P., Maiti D.K., Jana P. International Journal of Mechanics and Materials in Design 21 81-106 (2025)
+
+Coupled nano-interfacial and agglomeration effects on elastic behavior of hybrid composites using multi-scale modeling
+by
+Rajput L., Jana P. International Journal of Mechanical Sciences  - (2025)
+
+Prestressed vibration and buckling analysis of graphene platelets reinforced composite plates using the dynamic stiffness method
+by
+Kumar R., Jana P. Acta Mechanica 235 5963-5992 (2024)
+
+Buckling analysis of nonuniformly compressed rectangular FG-CNT reinforced laminated composite plate resting on elastic foundation: An analytical solution
+by
+Das S., Jana P. Mechanics of Advanced Materials and Structures  - (2024)
+
+Active vibration suppression of tetrachiral auxetic core sandwich panel with CFRP skin: An RVE homogenization-assisted finite element approach
+by
+Mahapatra B.P., Sinha V., Maiti D.K., Jana P. European Journal of Mechanics, A/Solids 106 - (2024)
+
+Dynamic stiffness method for exact modal analysis of sigmoid functionally graded rectangular plate resting on elastic foundation
+by
+Kumar R., Jana P. Archive of Applied Mechanics  - (2023)
+
+Comments on "Sigmoid functionally graded plates embedded on Winklerâ  Pasternak foundation: Free vibration analysis by dynamic stiffness method  [Compos. Struct. 288 (2022) 115400]"
+by
+Kumar R., Jana P. Composite Structures 325 - (2023)
+
+Vibration response of FG-CNTRC plate resting on non-homogeneous elastic foundation via a closed-form dynamic stiffness formulation
+by
+Kumar R., Jana P. Structures 57 - (2023)
+
+Rigorous plane-stress solution and buckling analysis of rectangular functionally graded plates subjected to non-uniform edge loads
+by
+Das S., Jana P. Mechanics Based Design of Structures and Machines  - (2023)
+
+Cross-section optimization of thin-walled open-section composite column for maximizing its ultimate strength
+by
+Choudhary P.K., Mahato P.K., Jana P. Proceedings of the Institution of Mechanical Engineers, Part L: Journal of Materials: Design and Applications 236 413-428 (2022)
+
+Free vibration analysis of uniform thickness and stepped P-FGM plates: A FSDT-based dynamic stiffness approach
+by
+Kumar R., Jana P. Mechanics Based Design of Structures and Machines  - (2022)
+
+Exact modal analysis of multilayered FGCNT plate assemblies using the dynamic stiffness method
+by
+Kumar R., Jana P. Mechanics of Advanced Materials and Structures  - (2022)
+
+Accurate solution for free vibration behaviour of stepped FGM plates implementing the dynamic stiffness method
+by
+Kumar S., Jana P. Structures 45 1971-1989 (2022)
+
+Optimization of surface-profile of orthotropic cylindrical shell for maximizing its ultimate strength
+by
+Choudhary P.K., Mahato P.K., Jana P. Mechanics of Advanced Materials and Structures  1-13 (2021)
+
+Thermoelastic study of a functionally graded annular fin with variable thermal parameters using semiexact solution
+by
+Ranjan R., Mallick A. , Jana P. Journal of Thermal Stresses 42 1272-1297 (2019)
+
+Application of dynamic stiffness method for accurate free vibration analysis of sigmoid and exponential functionally graded rectangular plates
+by
+Kumar S., Jana P. International Journal of Mechanical Sciences 163 - (2019)
+
+Optimal design of thin-walled open cross-section column for maximum buckling load
+by
+Alam M.I., Kanagarajan B., Jana P. Thin-Walled Structures 141 423-434 (2019)
+
+Free vibration analysis of thin functionally graded rectangular plates using the dynamic stiffness method
+by
+Kumar S., Ranjan V. , Jana P. Composite Structures 197 39-53 (2018)
+
+Position optimization of circular/elliptical cutout within an orthotropic rectangular plate for maximum buckling load
+by
+Choudhary P. K., Jana P. Steel and Composite Structures 29 39-51 (2018)
+
+Elastic-plastic Behavior of an Ellipsoidal Inclusion Embedded in an Elastic Matrix
+by
+Jana P. Procedia Engineering 173 1116-1121 (2017)
+
+Optimal design of uniaxially compressed perforated rectangular plate for maximum buckling load
+by
+Jana P. Thin-Walled Structures 103 225-230 (2016)
+
+Hysteretic damping in an elastic body with frictional microcracks
+by
+Biswas S., Jana P. , Chatterjee A. International Journal of Mechanical Sciences 108-109 61-71 (2016)
+
+Power-law damping from dispersed elasto-plastic flaws with Weibull-distributed strengths
+by
+Jana P., Chatterjee A. International Journal of Mechanical Sciences 87 137-149 (2014)
+
+Computational prediction of modal damping ratios in thin-walled structures
+by
+Jana P., Chatterjee A. Journal of Sound and Vibration 333 7125-7134 (2014)
+
+Modal damping in vibrating objects via dissipation from dispersed frictional microcracks
+by
+Jana P., Chatterjee A. Proceedings of the Royal Society A 469: 20120685 - (2013)
+
+Analytical solutions for buckling of simply supported rectangular plates due to non-linearly distributed in-plane bending stresses
+by
+Jana P., Bhaskar K. Structural Engineering and Mechanics 26 151-162 (2007)
+
+Analytical solutions for buckling of simply supported rectangular plates under non-uniform biaxial compression or uniaxial compression with lateral restraint
+by
+Jana P., Bhaskar K. International Journal of Mechanical Sciences 49 1104-1112 (2007)
+
+Stability analysis of simply supported rectangular plates under non-uniform uniaxial compression using approximate plane stress solution
+by
+Jana P., Bhaskar K. Thin-Walled Structures 44 507-516 (2006)
+
+Conferences
+
+Dynamic Crushing Behavior of Novel Auxetic Tubular Structure under Quasi-static and Rapid Compression
+by
+Mahapatra B.P., Chauhan R., Jana P. AIAA Science and Technology Forum and Exposition, AIAA SciTech Forum 2025  - (2025)
+
+MODAL ANALYSIS OF PRE-STRESSED RECTANGULAR PLATE USING THE DYNAMIC STIFFNESS METHOD
+by
+Kumar R., Jana P. Proceedings of the International Congress on Sound and Vibration  - (2023)
+
+FREE VIBRATION ANALYSIS OF FUNCTIONALLY GRADED PLATE WITH ARBITRARILY SHAPED CUTOUT
+by
+Kumar R., Chaudhary K.N., Jana P. Proceedings of the International Congress on Sound and Vibration  - (2023)
+
+Analytical Solution for Buckling of Functionally Graded Sandwich Plate Subjected to Parabolically Varying Edge Load
+by
+Das S., Jana P. 8th Asian Conference on Mechanics of Functional Materials Structure 2022  - (2022)
+
+Buckling analysis of corrugated sandwich structures: a RVE based multi-scale approach
+by
+Adithya T., Jana P. 6th International Conference on Structural Integrity and Durability - ICSID 2022  - (2022)
+
+Dynamic stiffness method applied for free vibration analysis of a stepped FGM plate using shear deformation theory
+by
+Kumar R., Jana P. International Conference on Aviation Technology-Current Scenario  - (2020)
+
+Optimization of open-section columns for maximum buckling load using Genetic Algorithm technique
+by
+Saha S., Jana P. International Conference on Aviation Technology-Current Scenario  - (2020)
+
+Free vibration analysis of thin E-FGM plates resting on elastic foundation by using the Dynamic Stiffness Method
+by
+Kumar S., Jana P. 7th ECCOMAS Thematic Conference on the Mechanical Response of Composites: COMPOSITES 2019  - (2019)
+
+Optimal location of cutout within a cross-ply laminated cantilever beam for maximum lateral buckling load
+by
+Choudhary P.K., Mahato P.K., Jana P. Journal of Physics: Conference Series 1240 - (2019)
+
+Location optimization of circular cutout within a simply supported orthotropic rectangular plate for maximum buckling load
+by
+Choudhary P., Jana P. International Conference on Composite Materials and Structures (ICCMS)  - (2017)
+
+Frictional dissipation at a small crack under multiaxial periodic stresses
+by
+Jana P., Chatterjee A. 15th National Conference on Machines and Mechanisms (NaCoMM)  - (2011)
+
+Buckling of rectangular plates under non-uniform compression using rigorous plane stress solution
+by
+Jana P., Bhaskar K. International Conference on Theoretical, Analytical, Computational and Experimental Mechanics (ICTACEM)  - (2004)
+
+Book Chapter/Section
+
+Stress behavior of an elasto-plastic ellipsoidal inhomogeneity embedded in an elastic matrix under sinusoidal loading
+by
+Jayswal S., Jana P. Recent Advances in Computational and Experimental Mechanics- Vol II  421-433 (2022)
+
+Analytical solution for buckling of rectangular plate subjected to non-uniform uniaxial compression using FSDT
+by
+Das S., Jana P. Recent Advances in Computational and Experimental Mechanics- Vol II  487-496 (2022)
+
+Dynamic stiffness method for free vibration analysis of stepped plate using the first-order shear deformation theory
+by
+Kumar R., Jana P. Recent Advances in Computational and Experimental Mechanics- Vol II  33-45 (2022)
+
+Edited Volume
+
+Recent Advances in Computational and Experimental Mechanics, Vol I
+by
+Maity D., Patra P.  K., Afzal M.  S., Ghoshal R. , Mistry C.  S., Jana P. , Maiti D.  K. Recent Advances in Computational and Experimental Mechanics, Vol I  - (2022)
+
+Recent Advances in Computational and Experimental Mechanics, Vol II
+by
+Maiti D. K., Jana P. , Mistry C.  S., Ghoshal R. , Afzal M.  S., Patra P.  K., Maity D. Recent Advances in Computational and Experimental Mechanics, Vol II  - (2022)
+
+Symposium
+
+Elastic-plastic behavior of an ellipsoidal inclusion embedded in an elastic matrix
+by
+Jana P. 11th International Symposium on Plasticity and Impact Mechanics (IMPLAST) 173 - (2016)
+
+Congress
+
+Frictional hysteresis in an elastic body with microcracks
+by
+Biswas S., Jana P. , Chatterjee A. Sixth International Congress on Computational Mechanics and Simulation (ICCMS)  - (2016)
+
+Power-law damping from dispersed elasto-plastic flaws with Weibull-distributed strengths
+by
+Jana P., Chatterjee A. 17th U.S. National Congress on Theoretical and Applied Mechanics  - (2014)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Optimal Design of Thin-Walled Beam/Plate Structures for Maximum Elasto-plastic Buckling Load
+Numerical and Experimental Study of the Damping Characteristics of Composite Structures
+Modeling and Simulation of Bird Impact on PEEK Prepreg Composites and Stretched Acrylate for Aerospace Applications
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Raj Kumar (2024)
+
+Area of Research:
+Analysis of Aerospace Structures
+
+Thesis Title:
+Vibration and Buckling Analysis of Advanced Composite Plates Using Closed-Form Dynamic Stiffness Formulation
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+9
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

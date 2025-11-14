@@ -1,0 +1,1332 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Bioscience and Biotechnology
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Agneyo Ganguly
+
+
+
+
+
+Amit Kumar Das
+
+
+
+
+
+Anindya Sundar Ghosh
+
+
+
+
+
+Arindam Mondal
+
+
+
+
+
+Dibyendu Samanta
+
+
+
+
+
+Mainak Bose
+
+
+
+
+
+Mrinal Kumar Maiti
+
+
+
+
+
+Nihar Ranjan Jana
+
+
+
+
+
+Pinaki Sar
+
+
+
+
+
+Ramkrishna Sen
+
+
+
+
+
+Ranjit Prasad Bahadur
+
+
+
+
+
+Riddhiman Dhar
+
+
+
+
+
+Ritesh Ghosh
+
+
+
+
+
+Ritobrata Goswami
+
+
+
+
+
+Somdeb Bose Dasgupta
+
+
+
+
+
+Soumya De
+
+
+
+
+
+Sudip Kumar Ghosh
+
+
+
+
+
+Vinay Patel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Anindya Sundar Ghosh
+
+
+
+Professor
+
+Bioscience and Biotechnology
+
+
++91-3222-283798
+
+
+asghosh@bt.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Bacterial biofilm formation
+
+Bacterial cell shape
+
+Antimicrobial Resistance
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+Penicillin-interactive enzymes (PIEs) include penicillin-binding proteins (PBPs) and beta-lactamases (BLAs). PBPs catalyze the synthesis and remodeling of peptidoglycan (PG). We focus on PG-remodeling enzymes, DD-carboxypeptidases (DD-CPases), encoded by dacA, dacC, dacD and ampH. The characteristic features of DD-CPases are maintaining cell shape and intrinsic beta-lactam resistance, though there are inter and intra species variations in their physiological activities. Therefore, we intend to categorize DD-CPases thoroughly based on their physiological and biochemical functions in Escherichia coli, Klebsiella pneumoniae, Acinetobacter baumannii, Mycobaterium smegmatis and Mycobaterium tuberculosis. Moreover, we intend to find whether these DD-CPases have any other roles, namely, in evading immunological response, biofilm formation, antibiotic resistance, etc.
+As PBPs and BLA share common ancestry, through specific mutational analyses, we aim to know whether their activities are linked and identify the exact point of divergence of these two enzymes. Furthermore, we intend to probe the physiology of BLAs in bacterial cells apart from their roles in cleaving beta-lactams. Various types of BLAs, like TEM1, OXA, ESBL, Metallo-beta lactamases (MBL) and AmpC have a different spectrum of activity. Some of them are intrinsically expressed while the others need induction for proper expression. We are involved in studying the pathway of induction of these enzymes, which can be exploited to design future antimicrobial agents.
+We are also involved in identifying the genes related to biofilm formation in E. coli, K. pneumoniae, A. baumannii and M. smegmatis using molecular genetics techniques. Furthermore, we are engaged in characterizing several putative efflux-pump proteins in search of efflux–pump inhibitors for designing combination therapy and intend to correlate biofilm formation with efflux-pump proteins, or BLAs or any other factors, which can lead to multi-drug resistance phenotypes. In addition, we design and validate effective antibiotic combinations and diagnostic tools for BLA detection.
+
+
+
+All Publications
+
+
+Involvement of CorA of Mycobacterium smegmatis in exerting intrinsic resistance towards structurally unrelated antibiotics
+by
+Chatterjee D., Daya Manasi A.  R., Rastogi S.  K., Panda A.  P., Biju B. , Bhattacharyya D. , Ghosh A.  S.  Journal of Applied Microbiology 135 lxae29- (2024)
+
+Deletion of penicillin-binding protein 5 (PBP5) sensitises Escherichia coli cells to beta-lactam agents
+by
+Sujoy K Sarkar, Chiranjit Chowdhury and Anindya S Ghosh © [Communicating Author ©]  International Journal of Antimicrobial Agents 35 244-249 (2010)
+
+P-type ATPase zinc transporter Rv3270 of Mycobacterium tuberculosis enhances multi-drug efflux activity
+by
+Chatterjee D., Panda A.P., Daya Manasi A.R., Ghosh A.S.  Microbiology (United Kingdom) 170 001441- (2024)
+
+Two non-active site residues W165 and L166 prominently influence the beta-lactam hydrolytic ability of OXA-23 beta-lactamase
+by
+Jain D., Verma J. , Tjavath A. , Bhattacharjee A. , Ghosh A.  S.  Journal of Antibiotics 76 489-498 (2023)
+
+A NiCoT family metal transporter of Mycobacterium tuberculosis (Rv2856/NicT) behaves as a drug efflux pump that facilitates cross-resistance to antibiotics
+by
+Adhikary A., Biswal S., Chatterjee D., Ghosh A.S.  Microbiology (United Kingdom) 168 - (2022)
+
+Glutamic acid at position 152 and serine at position 191 are key residues required for the metallo- -lactamase activity of NDM-7
+by
+Kumar G., Issa B., Biswal S., Jain D., Bhattacharjee A., Ghosh A.S.  International Journal of Antimicrobial Agents 55 - (2020)
+
+Absence of the glycosyltransferase WcaJ in Klebsiella pneumoniae ATCC13883 affects biofilm formation, increases polymyxin resistance and reduces murine macrophage activation.
+by
+Pal S., Verma J. , Mallick S. , Rastogi S.  K., Kumar A. , Ghosh A.  S.  Microbiology 165 891-904 (2019)
+
+Role of Escherichia coli endopeptidases and dd-carboxypeptidases in infection and regulation of innate immune response.
+by
+Mallick S., J D. , J V. , S M. , Maiti T.  K., Ghosh A.  S.  Microbes & Infection 21 464-474 (2019)
+
+Two DD-carboxypeptidases from Mycobacterium smegmatis affect cell surface properties through regulation of peptidoglycan cross-linking and glycopeptidolipids
+by
+Ghosh A. S., Pandey S. , Pal S. , N G.  K., Bansal A. , Mallick S.  Journal of Bacteriology 200 e00760--17 (2018)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Deciphering the role of functional amyloid-mediated antimicrobial resistance in Escherichia coli
+Anusandhan National Research Foundation (ANRF)
+Designing a secondary resistance based biomarker for detection of
+antimicrobial resistance (AMR) in multi drug resistant bacteria
+Department of Biotechnology
+Designing a secondary resistance based biomarker for detection of antimicrobial resistance (AMR) in multi drug resistant bacteria
+Department of Biotechnology
+Exploring the possible mechanisms of Placentrex in the inhibition of bacterial growth by assessing its effect on antimicrobial susceptibility and biofilm formation
+ALBERT DAVID LIMITED
+Investigating the role of Eut microcompartment in competitive fitness of Salmonella enterica in intramacrophagic environment
+Indian Council of Medical Research, Dept. of Health Research, Ministry of Health  and  Family Welfare
+Search for antibiotic-consuming bacteria for reduction of persistent antibiotic residues in the environment with a target to design and establish on-site beta-lactam bioremediation strategy
+Department of Biotechnology
+Search for antibiotic-consuming bacteria for reduction of persistent antibiotic residues in the environment with a target to design and establish on-site beta-lactam bioremediation strategy
+Department of Biotechnology
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Aditya Prasad Panda
+
+Area of Research:
+Microbes and infection
+
+
+
+
+
+Anindya Banerjee
+
+Area of Research:
+Beta-lactam antibiotic resistance
+
+
+
+
+
+Arunava Das
+
+Area of Research:
+Antimicrobial resistance
+
+
+
+
+
+Bayomi Biju
+
+Area of Research:
+Bacterial biofilm and antimicrobial resistance
+
+
+
+
+
+Debasmita Chatterjee
+
+Area of Research:
+Molecular microbiology
+
+
+
+
+
+Debleena Bhattacharyya
+
+Area of Research:
+Antimicrobial chemotherapy
+
+
+
+
+
+Tejavath Ajith
+
+Area of Research:
+Antimicrobial resistance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Fellow (Elected) Royal Society of Biology
+
+Fellow: WB Acad. Sc. & Tech.
+
+DUO-INDIA 2020 Fellowship
+
+UNESCO-ASM Award 2006
+
+IUMS-SGM Fellowship Award-2009
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+MSMEG_3978 (BlaE) from Mycobacterium smegmatis is an extended-spectrum beta-lactamase with a critical tyrosine residue governing its deacylation
+by
+Panda A. P., Ghosh A. , Biswal S. , Ghosh A.  S. FEMS Microbiology Letters 372 fnaf0- (2025)
+
+Conserved ancillary residues situated proximally to the VIM-2 active-site affect its metallo  -lactamase activity
+by
+Jain D., Ajith T. , Verma J. , Chatterjee D. , Ghosh A.  S. FEMS Microbiology Letters 372 fnaf0- (2025)
+
+Involvement of CorA of Mycobacterium smegmatis in exerting intrinsic resistance towards structurally unrelated antibiotics
+by
+Chatterjee D., Daya Manasi A.  R., Rastogi S.  K., Panda A.  P., Biju B. , Bhattacharyya D. , Ghosh A.  S. Journal of Applied Microbiology 135 lxae29- (2024)
+
+The MSMEG_1586 of M. smegmatis Is a Penicillin-Interactive Enzyme That Can Potentially Hydrolyse Aztreonam and Cephalosporins
+by
+Panda A. P., Pandey S.  D., Jain D. , Ghosh A.  S. Current Microbiology 81 26- (2024)
+
+The physiological role of Acinetobacter baumannii DacC is exerted through influencing cell shape, biofilm formation, the fitness of survival and manifesting DD-carboxypeptidase and beta-lactamase dual-enzyme activities
+by
+Pal S., Jain D. , Biswal S. , Rastogi S.  K., Kumar G. , Ghosh A.  S. FEMS Microbiology Letters  fnae0- (2024)
+
+P-type ATPase zinc transporter Rv3270 of Mycobacterium tuberculosis enhances multi-drug efflux activity
+by
+Chatterjee D., Panda A.P., Daya Manasi A.R., Ghosh A.S. Microbiology (United Kingdom) 170 001441- (2024)
+
+Involvement of the non-active site residues in the catalytic activity of NDM-4 metallo beta-lactamase
+by
+Verma J., Jain D. , Panda A.  P., Kant S. , Ghosh A.  S. The Protein Journal 42 316-326 (2023)
+
+Two non-active site residues W165 and L166 prominently influence the beta-lactam hydrolytic ability of OXA-23 beta-lactamase
+by
+Jain D., Verma J. , Tjavath A. , Bhattacharjee A. , Ghosh A.  S. Journal of Antibiotics 76 489-498 (2023)
+
+Antimicrobial Peptides Designed against the  -Loop of Class A  -Lactamases to Potentiate the Efficacy of  -Lactam Antibiotics
+by
+Biswal S., Caetano K., Jain D., Sarrila A., Munshi T., Dickman R., Tabor A.B., Rath S.N., Bhakta S., Ghosh A.S. Antibiotics 12 - (2023)
+
+ABC superfamily transporter Rv1273c of Mycobacterium tuberculosis acts as a multidrug efflux pump
+by
+Adhikary A., Chatterjee D. , Ghosh A.  S. FEMS Microbiology Letters 372 1-8 (2023)
+
+Deciphering the role of residues in the loops nearing the active site of OXA-58 in imparting beta-lactamase activity
+by
+Jain D., Verma J., Ghosh A.S. Microbiology (United Kingdom) 168 - (2022)
+
+Role of AmpC-inducing genes in modulating other serine beta-lactamases in Escherichia coli
+by
+Mallik D., Jain D. , Bhakta S. , Ghosh A.  S. Antibiotics 11 67- (2022)
+
+A NiCoT family metal transporter of Mycobacterium tuberculosis (Rv2856/NicT) behaves as a drug efflux pump that facilitates cross-resistance to antibiotics
+by
+Adhikary A., Biswal S., Chatterjee D., Ghosh A.S. Microbiology (United Kingdom) 168 - (2022)
+
+The Putative Major Facilitator Superfamily (MFS) Protein Named Rv1877 in Mycobacterium tuberculosis Behaves as a Multidrug Efflux Pump
+by
+Adhikary A., Biswal S., Ghosh A.S. Current Microbiology 79 - (2022)
+
+Comparative insight into the roles of the non active-site residues E169 and N173 in imparting the beta-lactamase activity of CTX-M-15
+by
+Verma J., Jain D. , Mallick D. , Ghosh A.  S. FEMS Microbiology Letters 369 - (2022)
+
+PBP4 and PBP5 are involved in regulating exopolysaccharide synthesis during Escherichia coli biofilm formation.
+by
+Mallick S., Kiran S. , Maiti T.  K., Ghosh A.  S. Microbiology 167 - (2021)
+
+Glutamic acid at position 152 and serine at position 191 are key residues required for the metallo- -lactamase activity of NDM-7
+by
+Kumar G., Issa B., Biswal S., Jain D., Bhattacharjee A., Ghosh A.S. International Journal of Antimicrobial Agents 55 - (2020)
+
+MSMEG_2432 of Mycobacterium smegmatis mc2155 is a dual function enzyme that exhibits DD-carboxypeptidase and  -lactamase activities.
+by
+Pandey S. D., Jain D. , Kumar N. , Adhikary A. , Ghosh A.  S. Microbiology 166 546-553 (2020)
+
+Thiol stabilized copper nanoparticles exert antimicrobial properties by preventing cell division in Escherichia coli
+by
+Ganesh K.N., Pandey S.D., Mallick S., Ghosh S.K., Pramanik P., Ghosh A.S. Indian Journal of Biochemistry and Biophysics 57 151-157 (2020)
+
+Absence of the glycosyltransferase WcaJ in Klebsiella pneumoniae ATCC13883 affects biofilm formation, increases polymyxin resistance and reduces murine macrophage activation.
+by
+Pal S., Verma J. , Mallick S. , Rastogi S.  K., Kumar A. , Ghosh A.  S. Microbiology 165 891-904 (2019)
+
+Bio-surfactin stabilised silver nanoparticles exert inhibitory effect over New-Delhi metallo-beta-lactamases (NDMs) and the cells harbouring NDMs
+by
+Kumar G., Kumar G. , Mallick S. , Ghosh S.  K., Pramanik P. , Ghosh A.  S. FEMS Microbiology Letters 366 118- (2019)
+
+Role of Escherichia coli endopeptidases and dd-carboxypeptidases in infection and regulation of innate immune response.
+by
+Mallick S., J D. , J V. , S M. , Maiti T.  K., Ghosh A.  S. Microbes & Infection 21 464-474 (2019)
+
+Rapid Fluorescent-Based Detection of New Delhi Metallo- -Lactamases by Photo-Cross-Linking Using Conjugates of Azidonaphthalimide and Zinc(II)-Chelating Motifs.
+by
+Singha M., Kumar G. , Jain D. , Kumar N.  G., Ray D. , Ghosh A.  S., Basak A. ACS Omega 4 10891-898 (2019)
+
+Substitution of Alanine at Position 184 with Glutamic Acid in Escherichia coli PBP5  -Like Loop Introduces a Moderate Cephalosporinase Activity
+by
+Kar D., Pandey S.  D., Mallick S. , Dutta M. , Ghosh A.  S. THE PROTEIN JOURNAL 37 122-131 (2018)
+
+Glutamate residues at positions 162 and 164 influence the beta-lactamase activity of SHV-14 obtained from Klebsiella pneumoniae.
+by
+Ghosh A. S., Kumar G. , Biswal S. , Nathan S. FEMS Microbiology Letters 365 259- (2018)
+
+Involvement of AmpG in mediating a dynamic relationship between serine beta-lactamase induction and biofilm forming ability of Escherichia coli.
+by
+Mallik D., Pal S. , Ghosh A.  S. FEMS Microbiology Letters 365 -065 (2018)
+
+Two DD-carboxypeptidases from Mycobacterium smegmatis affect cell surface properties through regulation of peptidoglycan cross-linking and glycopeptidolipids
+by
+Ghosh A. S., Pandey S. , Pal S. , N G.  K., Bansal A. , Mallick S. Journal of Bacteriology 200 e00760--17 (2018)
+
+E152A substitution drastically affects NDM-5 activity
+by
+Kumar G., Issa B. , Kar D. , Biswal S. , Ghosh A.  S. FEMS Microbiology Letters 364, fnx008 - (2017)
+
+Use of azidonaphthalimide carboxylic acids as fluorescent templates with a built-in photoreactive group and a flexible linker simplifies protein labeling studies: applications in selective tagging of HCAII and penicillin binding proteins.
+by
+Singha M., Roy S. , Panday S.  D., Bag S.  S., Bhattacharya P. , Das M. , Ghosh A.  S., Ray D. , Basak A. Chemical Communications (CAMB) 53 13015-13018 (2017)
+
+A Tyrosine Residue Along with a Glutamic Acid of the Omega-Like Loop Governs the Beta-Lactamase Activity of MSMEG_4455 in Mycobacterium smegmatis.
+by
+Bansal A., Kar D. , Pandey S. , Macha A. , Kumar N. G. , Nathan S. , Ghosh A.  S., Ghosh A.  S. The Protein Journal 36 220-227 (2017)
+
+Effect of single-dose carbapenem exposure on transcriptional expression of blaNDM-1 and mexA in Pseudomonas aeruginosa
+by
+Choudhury D., Paul D. , Ghosh A.  S., Das Talukdar A. , Dutta Choudhury M. , Maurya A.  P.,  Dhar (chanda) D. , Chakravarty A. , Bhattacharjee A. Journal of Global Antimicrobial Resistance 07 72-77 (2016)
+
+Identifiation of a multidrug efflux pump in Mycobacterium smegmatis
+by
+Bansal A., Mallik D. , Kar D. , Ghosh A.  S. FEMS Microbiology Letters 363 - (2016)
+
+Silk fibroin nanoparticles support in vitro sustained antibiotic release and osteogenesis on titanium surface
+by
+Sharma S., Bano S. , Ghosh A.  S., Mandal M. , Kim H. , Dey T. , Kundu S.  C. Nanomedicine: Nanotechnology, Biology, and Medicine 12 1193-1204 (2016)
+
+Potential mode of protection of silkworm pupae from environmental stress by harboring the bacterial biofilm on the surfaces of silk cocoons.
+by
+Halder P. K., Naskar D. , Kumar A. , Yao J. , Kundu S.  C., Ghosh A.  S. Current Microbiology 70 228-234 (2015)
+
+Escherichia coli O8-antigen enhances biofilm formation under agitated conditions
+by
+Kumar A., Mallik D. , Pal S. , Mallick S. , Sarkar S. , Chandra A. , Ghosh A.  S. FEMS Microbiology Letters 362 -112 (2015)
+
+A putative lowmolecular mass (LMM) penicillinbinding protein (PBP) of Mycobacterium smegmatis exhibits prominent physiological characteristics of DDCarboxypeptidase and beta-lactamase
+by
+Bansal A., Kar D. ,  Murugan R.  A., Mallick S. , Dutta M. ,  Pandey S.  D., Chowdhury  C. , Ghosh A.  S. MICROBIOLOGY (SGM-UK) 161 1081-1091 (2015)
+
+A single amino acid substitution in the OMEGA-like loop of E. coli PBP5 disrupts its ability to maintain cellshape and intrinsic beta-lactam resistance
+by
+Dutta M., Kar D. , Bansal A. , Chakraborty, S. , Ghosh A.  S. MICROBIOLOGY (SGM-UK) 161 895-902 (2015)
+
+PBP deletion mutants of Escherichia coli exhibit irregular distribution of MreB at the deformed zones
+by
+Vijayan S., Mallick S. , Dutta M. , Narayani M. , Ghosh A.  S. Current Microbiology 68 174-179 (2014)
+
+Templating effect of 1, 5-disubstituted 1,2,3-triazole-linked disaccharides on size, shape and antibacterial activity of silver nanoparticles
+by
+Kayet A., Dutta D. , Kumar N.  G., Ghosh A.  S., Pathak T. RSC Advances 4 63036-63038 (2014)
+
+Multiple resistance mechanisms acting in unison in an Escherichia coli clinical isolate
+by
+Mallik D., Kumar A. , Sarkar S.  K., Ghosh A.  S. Curent Microbiology 67 748-753 (2013)
+
+Deletion of penicillin-binding protein 1b impairs biofilm formation and motility in Escherichia coli
+by
+Akash Kumar, Sujoy Sarkar, Dipankar Ghosh and Anindya S Ghosh © [Communicating Author ©] Research in Microbiology 163 (4) 254-7 (2012)
+
+Moderate deacylation efficiency of DacD explains its ability to partially restore beta-lactam resistance in E. coli PBP5 mutant
+by
+Chowdhury C., Kar D. , Dutta M. , Kumar A. , Ghosh A.  S. FEMS Microbiology Letters 337 73-80 (2012)
+
+Sub-inhibitory cefsulodin sensitization of E. coli to beta-lactams is mediated by PBP1b inhibition
+by
+Sujoy Sarkar, Mouparna Dutta, Akash Kumar, Dhriti Mallik and Anindya S Ghosh © [Communicating Author ©] PLoS One 7 (11) - (2012)
+
+Differences in active-site microarchitecture explain the dissimilar behaviors of PBP5 and 6 in Escherichia coli
+by
+Chowdhury C., Ghosh A.  S. Journal of Molecular Graphics and Modelling 29 650-656 (2011)
+
+PBP5, PBP6 and DacD play different roles in intrinsic beta-lactam resistance of Escherichia coli
+by
+Sarkar S. K., Dutta M. , Chowdhury C. , Kumar A. , Ghosh A.  S. MICROBIOLOGY (SGM-UK) 157 2702-2707 (2011)
+
+A weak DDcarboxypeptidase activity explains the inability of PBP 6 to substitute for PBP 5 in maintaining normal cell shape in Escherichia coli
+by
+Chiranjit Chowdhury, Tapas R. Nayak, Kevin D. Young and Anindya S. Ghosh © [Communicating Author ©] FEMS Microbiology Letters 303 76-83 (2010)
+
+Deletion of penicillin-binding protein 5 (PBP5) sensitises Escherichia coli cells to beta-lactam agents
+by
+Sujoy K Sarkar, Chiranjit Chowdhury and Anindya S Ghosh © [Communicating Author ©] International Journal of Antimicrobial Agents 35 244-249 (2010)
+
+Involvement of O8-antigen in altering  -lactam antibiotic susceptibilities in Escherichia coli
+by
+Sarkar S. K., Ghosh A.  S. FEMS Microbiology Letters 282 59-64 (2008)
+
+Physiological functions of Dalanine carboxypeptidases in Escherichia coli
+by
+Anindya S Ghosh ©, Chiranjit Chowdhury and David E. Nelson, [Communicating Author ©] Trends in Microbiology 16(7) 309-317 (2008)
+
+Loss of O-antigen increases cell shape abnormalities in penicillin-binding protein mutants of Escherichia coli
+by
+Ghosh A. S., Melquist A.  L., Young K.  D. FEMS Microbiology Letters 263 252-257 (2006)
+
+Common  -lactamases inhibit bacterial biofilm formation.
+by
+Gallant C. V., Daniels C. , Leung J.  M., Ghosh A.  S., Kotra L. , Young K.  D., Burrows L. Molecular Microbiology 54 1012-1024 (2005)
+
+Helical disposition of protein and lipopolysaccharide in the outer membrane of Escherichia coli
+by
+Anindya S. Ghosh and Kevin D. Young Journal of Bacteriology 187 (6) 1913-1922 (2005)
+
+Branching sites and morphological abnormalities behave as ectopic poles in shapedefective Escherichia coli
+by
+Trine Nilsen *, Anindya S. Ghosh*, Marcia B. Goldberg and Kevin D. Young (* Co-First Author) Molecular Microbiology 52 (4) 1045-1054 (2004)
+
+Conferences
+
+A tyrosine residue regulates the deacylation efficiency in the beta-lactamase BlaE (MSMEG_3978) of Mycobacterium smegmatis.
+by
+Panda A. P., Ghosh A.  S. FEMS MICRO MILAN 2025  - (2025)
+
+Deciphering the role of the ancillary residues in maintaining the activity and substrate specificity of OXA-232 beta lactamase
+by
+Ajith T., Ghosh A.  S. FEMS MICRO MILAN 2025  - (2025)
+
+Putative MFS transporter Rv1250 of Mycobacteriu tuberculosis is involved in multi-drug efflux activity
+by
+Chatterjee D., Ghosh A.  S. Navigating Efflux Proteins through Fundamental Research and Clinical Translation   Multi-Drug Efflux Systems   Gordon Research Conference  - (2025)
+
+Functional insights into Rv0783c of Mycobacterium tuberculosis: a multidrug efflux pump with a prominent role in biofilm formation
+by
+Bhattacharyya D., Chatterjee D. , Ghosh A.  S. FEMS MICRO MILAN 2025  - (2025)
+
+Human placental extract demonstrates in vitro antibiofilm activity against Pseudomonas aeruginosa and Escherichia coli.
+by
+Biju B., Jain D. , Neogi T. , Chakraborty P.  D., Ghosh A.  S. FEMS MICRO 2025  - (2025)
+
+Magnesium transporter CorA of Mycobacterium smegmatis influences multi-drug efflux activity
+by
+Chatterjee D., R D.  A., Ghosh A.  S. ASM Microbes-2024  - (2024)
+
+Non-active site amino acid residues as the potential targets for designing inhibitors against various classes of beta-lactamase
+by
+Ghosh A. S. Bioradiance-2024  - (2024)
+
+Substitution of valine to glutamic acid in the omega-like loop of MSMEG_6194 of Mycobacterium smegmatis inter-changes its activity from a DD-carboxypeptidase to a beta-lactamase
+by
+Panda A. P., Ghosh A.  S. ASM Microbes-2024  - (2024)
+
+P-type ATPase zinc transporter Rv3270 of Mycobacterium tuberculosis enhances multi-drug efflux activity against structurally unrelated antibiotics
+by
+Ghosh A. S. ANTIMICROBIAL RESISTANCE CONFERENCE (AMRC 2024)  - (2024)
+
+Involvement of magnesium transporter CorA of Mycobacterium smegmatis in exerting intrinsic resistance towards structurally unrelated antibiotics
+by
+Ghosh A. S. International Conference of Contemporary Antimicrobial Research-2024 (ICCAR-2024)  - (2024)
+
+P-type ATPase metal transporter Rv3270 of Mycobacterium tuberculosis enhances multi-drug efflux activity
+by
+Chatterjee D., Ghosh A.  S. Annual Conference of Society of Biological Chemists (SBC)  - (2023)
+
+The MSMEG_1586 of Mycobacterium smegmatis is a penicillin-interactive enzyme that can potentially hydrolyze aztreonam and cephalosporins
+by
+Panda A. P., Pandey S.  D., Ghosh A.  S. Annual Conference of Society of Biological Chemists-2023  - (2023)
+
+Small active site groove volume explains poor DD-carboxypeptidase activity of AmpH in E. coli
+by
+Kar D., Ghosh A.  S. International Conference on Contemporary Antimicrobial Research (ICCAR-2018),  95- (2018)
+
+Low-molecular-mass penicillin-binding proteins  affect Escherichia coli biofilm formation by regulating the synthesis of its exopolysaccharides
+by
+Mallick S., Kiran K.  S., Verma J. , Maiti T.  K., Ghosh A.  S. International Conference on Contemporary Antimicrobial Research (ICCAR-2018)  29- (2018)
+
+Understanding the role of Glu169 present in the omega-loop of CTX-M-15 beta-lactamase
+by
+Verma J., Ghosh A.  S. International Conference on Contemporary Antimicrobial Research (ICCAR-2018),  32- (2018)
+
+Reporting a dual activity metal and antibiotic efflux pump of Mycobacterium tuberculosis
+by
+Adhikary A., Ghosh A.  S. International Conference on Contemporary Antimicrobial Research (ICCAR-2018)  34- (2018)
+
+Bio-surfactin stabilized silver nano-particles exert inhibitory effect over New-Delhi Metallo beta-lactamases
+by
+N G. K., Kumar G. , Mallick S. , Ghosh S.  K., Pramanik P. , Ghosh A.  S. International Conference on Contemporary Antimicrobial Research (ICCAR-2018)  25- (2018)
+
+S191A mutation restrict the metallo-betalactamase activity of NDM-7
+by
+Ghosh A. S. 2nd International COnference of Contemporary Antimicrobial Research (ICCAR-2018)  21- (2018)
+
+A Tale of Two Enzymes: DD-Carboxypeptidase and Beta-lactamase
+by
+Ghosh A. S. International Conference on Contemporary Antimicrobial Research  - (2016)
+
+Non-essential PBPs and beta-lactam resistance
+by
+Ghosh A. S. Microcon-2016 (West Bengal Chapter)  - (2016)
+
+Seminars
+
+Involvement of two mycobacterial metal transporters in exerting intrinsic resistance towards structurally unrelated antibiotics
+by
+Chatterjee D., Ghosh A.  S. Diverse Functions and Unifying Themes Within Multi-Drug Efflux Pumps in Global Health and Disease   Multi-Drug Efflux Systems   Gordon Research Seminar.  - (2025)
+
+Patent
+
+THIN FILM COATING FOR PREVENTING BIOFOULING OF SUBMERGED SURFACES
+by
+Kumar A., Roy D. , Ghosh A.  S., Aich S.   - (2023)
+
+METHODS FOR DETECTION OF CARBAPENEM RESISTANCE IN PATHOGENIC BACTERIA AND COMPOSITION THEREOF
+by
+Bhattacharjee A.,  Choudhury  .  A., Ghosh A.  S.,  I.   - (2023)
+
+Congress
+
+Non-active site residues D192 and S217 influence the metallo beta-lactamase activity of NDM-4
+by
+Ghosh A. S., Verma J. , Jain D. 10th Congress of European Microbiologists  - (2023)
+
+The residues N210 and D182 in VIM-2 metallo beta-lactamase influence on substrate specificity and stability of the enzyme
+by
+Jain D., Ghosh A.  S. 10th Congress of European Microbiologists  - (2023)
+
+K224A substitution in the loop near to active site of OXA-23 drastically affects its beta-lactamase activity
+by
+Jain D., Ghosh A.  S. FEMS 2019, 8th Congress of European Microbiologists  - (2019)
+
+Molecular characterization of a dual activity metal and antibiotic efflux pump from Mycobacterium tuberculosis
+by
+Adhikari A., Ghosh A.  S. FEMS 2019, 8th Congress of European Microbiologists  - (2019)
+
+Role of Escherichia coli endopeptidases and DD-carboxypetidases in infection and regulation of innate immune response
+by
+Mallick S., Das J. , Verma J. , Mathew S. , Maiti T.  K., Ghosh A.  S. FEMS 2019, 8th Congress of European Microbiologists  - (2019)
+
+E169 in CTX-M-15 plays an imperative role in its physiological activity in Gram negative bacteria, presented
+by
+Verma J., Ghosh A.  S. FEMS 2019, 8th Congress of European Microbiologists  - (2019)
+
+Book Chapter/Section
+
+Influence of bacterial cell wall modulating genes and enzymes on biofilm formation with special emphasis on the role of DD-carboxypeptidases of bacteria
+by
+Rastogi S. K., Ghosh A.  S. Understanding Microbial Biofilms  357-372 (2022)
+
+PBP Isolation and DD-Carboxypeptidase Assay
+by
+Ghosh A. S., Pal S. Acinetobacter baumannii  207-225 (2019)
+
+Book
+
+Molecular Study on DD-Carboxypeptidases: Characterization of LMM PBPs
+by
+Kar D., Ghosh A.  S.   - (2019)
+
+Workshop
+
+Non-essential Penicillin-binding Proteins and beta-lactam resistance
+by
+Ghosh A. S. Exploring biology of antibiotic resistance and potential targets for early diagnosis and effective management of infectious diseases  - (2017)
+
+Fundamentals of bacterial biofilm development
+by
+Ghosh A. S. Workshop on Biofilm Biology to Drug Development - 2016  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+EXPRESSION OPTIMIZATION AND PARTIAL PURIFICATION OF SOLUBLE PENICILLIN-BINDING PROTEIN 6 AND FUSION PROTEINS OF PENICILLIN-BINDING PROTEINS 5 AND 6 FROM ESCHERICHIA COLI
+ESTABLISHMENT OF AN IN VIVO METHOD FOR DETECTION OF O-ANTIGENS IN GRAM-NEGATIVE BACTERIA
+FUNCTIONAL CHARATERIZATION OF SOLUBLE PENICILLINBINDING PROTEIN 6 OF ESCHERICHIA COLI
+ROLE OF PENICILLIN BINDING PROCESS AND O-ANTIGENS IN THE DEVELOPMENT OF BETA-LACTAM ANTIBIOTIC RESISTANCE IN GRAM NEGATIVE BACTERIA
+MOLECULAR CHARACTERIZATION OF DACD ( A PUTATIVE DD-CARBOXPEPTIDISE) OF ESCHERICHA COLI.
+EFFECTS OF AUXILIARY MEMBRANE COMPONENTS ON BIOFILM FORMATION IN ESCHERICHIA COLI
+Molecular characterization of putative DD-carboxypeptidase of Klebsiella pneumoniae (SGIRG)
+Molecular characterization of the emerging beta-lactamases in Gram-negative bacilli
+Molecular characterization of the penicillin interactive enzymes (Low Molecular Mass) of mycobacterium smegmatis
+Molecular analysis of efflux pump mediated antibiotic resistance in Gram negative bacilli
+Physiological Characterization of MSMEG_2432, a Putative D, D-carboxypeptidase of Mycobacterium Smegmatis
+Physiological characterization of AmpH protein of Escherichia coli
+Role of Peptidoglycan Remodeling Enzymes in Regulating the Immunogenic of Escherichia Coli
+Potential Utilities of Bacterial Microcompartments at Harsh Reaction Conditions Employed in Biocatalytic Industries
+10th FEMS Congress of European Microbiologists (FEMS-2023), Germany (09 July, 2023 to 13 July, 2023)
+Identification and Characterization of Putative Metallo-Beta-Lactamases from Mycobacterium Smegmatis
+Physiology of Putative DD-CPase (Rv3330) of Mycobacterium Tuberculosis
+Molecular Analysis of Emerging Carbapenem Hydrolysing Class D Beta-Lactamases (CHDLs) in Gram Negative Bacteria and their Control using Anti Plasmid Compounds
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of Indigenous Detection Tool for Entamoeba Histolytica from Stool Sample
+Development of Infrastructure for Germ-Free/Gnotobiotic Mice for Screening of Psychobiotics Strains (SGDRI-2015)
+Study for Determining Efficiency of Sodium Saccharin on Hypobromous Acid Aided Treatment of Aqueous Systems/Process Water for Bio-fouling Control
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Ankita Bansal (2016)
+
+Area of Research:
+Molecular microbiology
+
+Thesis Title:
+Physiological Characterization of Low-Molecular-Mass Penicillin Interactive Enzymes of Mycobacteria
+
+
+
+
+
+Anwesha Adhikary (2023)
+
+Area of Research:
+Antibacterial resistance
+
+Thesis Title:
+Molecular Analysis of Efflux Pump-Mediated Antibiotic Resistance, Metal-Antibiotic Cross-Resistance, and the Role of Efflux Pumps in Biofilm Formation
+
+
+
+
+
+Debasish Kar (2017)
+
+Area of Research:
+Molecular Microbiology
+
+Thesis Title:
+Molecular characterization of DD-carboxypeptidases of Escherichia coli and Klebsiella pneumoniae through mutation analysis
+
+
+
+
+
+Dhriti Mallik (2017)
+
+Area of Research:
+Antimicrobial Chemotherapy
+
+Thesis Title:
+An insight into antibacterial resistance emphasizing  beta-lactamase induction and its physiological impact in Escherichia coli
+
+
+
+
+
+Diamond Jain (2023)
+
+Area of Research:
+Antimicrobial chemotherapy
+
+Thesis Title:
+Physiological Assessment of the Roles of Non-Active Site Residues on the Performance of Carbapenemases of Gram-Negative Bacteria
+
+
+
+
+
+Ganesh Kumar N (2019)
+
+Area of Research:
+Antimicrobial activities of copper nanoparticles
+
+Thesis Title:
+Understanding the Mechanistic Basis of Thiol Stabilized Copper Nanoparticles and Biosurfactant Stabilized Silver Nanoparticles in Exerting the Antimicrobial Activity
+
+
+
+
+
+Gaurav Kumar (2018)
+
+Area of Research:
+Physiological function of penicillin-interactive enzymes
+
+Thesis Title:
+Molecular Characterization of beta-lactamases in Klebsiella pneumoniae
+
+
+
+
+
+Jyoti Verma (2022)
+
+Area of Research:
+Antimicrobials
+
+Thesis Title:
+Functional Validation of the Non-Active Site Residues Affecting the Performance of Class A and Class B Beta-Lactamases
+
+
+
+
+
+Mallick Sathi N N Sima (2018)
+
+Area of Research:
+Infection immunity
+
+Thesis Title:
+Role of low molecular mass penicillin-binding proteins in modulating the immunogenic response and biofilm formation of Escherichia coli
+
+
+
+
+
+Mouparna Dutta (2015)
+
+Area of Research:
+Molecular Microbiology
+
+Thesis Title:
+Molecular Characterization of DD-Carboxypeptidase Homologues of Klebsiella pneumoniae
+
+
+
+
+
+Paramita Biswas (2025)
+
+Area of Research:
+Nutraceutical biotechnology
+
+Thesis Title:
+Isolation, Purification and Characterization of Non-Digestible Oligosaccharides (NDOs) from Great Millet (Sorghum vulgare) Grain
+
+
+
+
+
+Sarmistha Biswal (2023)
+
+Area of Research:
+Beta-lactam interactive enzymes
+
+Thesis Title:
+Deciphering the Role of Omega-Loop in Penicillin-Interactive Enzymes and Evaluation of Peptides Designed against it to Counter  Lactam Antibiotic Resistance
+
+
+
+
+
+Shilpa Pal (2020)
+
+Area of Research:
+Antimicrobial chemotherapy
+
+Thesis Title:
+Effect of Alterations in the Bacterial Cell Surface on the Physiology of Opportunistic Gram-negative Pathogens
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+5
+9
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

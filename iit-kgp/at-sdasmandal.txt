@@ -1,0 +1,1132 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Advanced Technology Development Centre
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Arnab Sarkar
+
+
+
+
+
+Ayantika Chatterjee
+
+
+
+
+
+Banibrata Mukherjee
+
+
+
+
+
+Kaushal Kumar Bhagat
+
+
+
+
+
+Prasun Mishra
+
+
+
+
+
+Shyamal Kumar Das Mandal
+
+
+
+
+
+Somnath Sengupta
+
+
+
+
+
+Syamsundar De
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shyamal Kumar Das Mandal
+
+
+
+Associate Professor
+
+Advanced Technology Development Centre
+
+
++91-3222-282106
+
+
+sdasmandal@cet.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Computer Aided Assessment
+
+Pedagogy Design
+
+Educational Psychology
+
+Speech Processing
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+Speech based technology development for e-learning:
+This involves work on Speech Attributes and Lexical Expert System based Spoken Item Recognition, Spoken language Acquisition and Prosody modeling.  My achievements during this period is evidenced by a number of publications in reputed Research Journals and Conference Proceedings, organization of major conferences and guidance of Ph D and M Tech Scholars in the areas of:
+
+Speech Attributes and Lexical Expert System based Spoken Item Recognition
+Study of segmental and supra segmental aspects of non native (L2) English and native (L1) English.
+Prosody modeling for Bangla
+Outcome based Curriculum development with 21st century pedagogy:
+Since 2009
+,
+CET, IIT Kharagpur has been in the forefront of the project “Developing Suitable Pedagogical Methods for Various Classes, Intellectual Calibres and Research in E-learning”, a flagship project under the NMEICT, sponsored by the MHRD. In addition to being the Anchor Institution, IIT Kharagpur developed a collaborative web based tool for developing, monitoring, sharing and administering Outcome-based Curricula. I was responsible for conceiving and successfully implementing this software tool.
+
+
+
+All Publications
+
+
+Prosodic word boundary detection from Bengali continuous speech
+by
+Das S. K., Bhowmik T.  Language Resources and Evaluation 13 1-9 (2019)
+
+Word boundary detection based on suprasegmental features: A case study on Bangla speech
+by
+Das S. K., Gupta B. , Datta A.  K.  International Journal of Speech Technology 9(1) 17-28 (2007)
+
+Deep Neural Network based Place and Manner of Articulation Detection and Classification for Bengali Continuous Speech
+by
+Bhowmik T., Chowdhury A. , Das S.  K.  Procedia Computer Science 125 895-901 (2018)
+
+Discourse prosody planning in native (L1) and nonnative (L2)(L1-Bengali) English: a comparative study
+by
+Saha S. N., Das S.  K.  International Journal of Speech Technology 20(2) 305-326 (2017)
+
+Phonetic realization of English lexical stress by native (L1) Bengali speakers compared to native (L1) English speakers
+by
+Saha S. N., Das S.  K.  Computer Speech & Language 47 1-15 (2017)
+
+English lexical stress produced by native (L1) Bengali speakers compared to native (L1) English speakers: an acoustic study
+by
+Das S. K., Saha S.  N.  International Journal of Speech Technology 19(4) 827-840 (2016)
+
+Image Inpainting Through Metric Labeling via Guided Patch Mixing
+by
+Kumar V., Mukhopadhyay J. , Das S.  K.  IEEE Trans. of Image Processing 25 5212-5226 (2016)
+
+Attributes of good teaching in engineering education in Indian subcontinent
+by
+Bhattacharya B., Chaubey A. , Das S.  K.  S dhan 43 188-200 (2018)
+
+Manner of Articulation based Bengali Phoneme Classification
+by
+Bhowmik T., Das S.  K.  International Journal of Speech Technology  1-18 (2018)
+
+F0 contour generation and synthesis using Bengali Hmm-based speech synthesis system
+by
+Mukherjee S., Das S.  K.  International Journal of Speech Technology 18(1) 25-36 (2015)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Accent conversion using Cycle Generative Adversarial Network (CycleGAN)
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+FIST- PROJECT (Level-2)
+Department of Science and  Technology (DST)
+Malaviya Mission Capacity Building Teaching Learning Programme on Holistic and Multidisciplinary Education
+UNIVERSITY GRANTS COMMISSION
+Malaviya Mission Capacity Building Teaching Learning Programme on Holistic and Multidisciplinary Education
+UNIVERSITY GRANTS COMMISSION
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AnatomiX: Immersive Learning of Human Anatomy through Extended Reality for Medical Students
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arundhati Boruah
+
+Area of Research:
+Data Driven Precision Agriculture
+
+
+
+
+
+Deblina Kar
+
+Area of Research:
+Health care electronics
+
+
+
+
+
+Debolina Pramanik
+
+Area of Research:
+Embedded Sensing and Interfacing electronics
+
+
+
+
+
+G Satya Prasad
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+Puja Bharati
+
+Area of Research:
+Speech Processing
+
+
+
+
+
+Sabyasachi Chandra
+
+Area of Research:
+Foreign Accent Conversion
+
+
+
+
+
+Sonali Das
+
+Area of Research:
+VLSI Design
+
+
+
+
+
+Suman Kumar Pal
+
+Area of Research:
+Optical Sensors
+
+
+
+
+
+Sumana Samanta
+
+Area of Research:
+VLSI Design
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Faculty Excellence Awards
+
+•Fellow of JSPS (short-term),2010
+
+• National award of “TI DSP Challenge” in 1997
+
+• National award of Young IT Professional in 2003,
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+Web Development and Evaluation of Instructional Objectives  Quality Using Natural Language Processing
+by
+Mohanta J., Jain M., Jain M.M., Mandal S.K.D. Lecture Notes in Networks and Systems 1152 379-391 (2025)
+
+Investigating Data Requirements for Hindi Speaker Recognition: A Comparative Study with English
+by
+Khadse P., Chandra S., Bharati P., Pramanik D., Prasad G.S., Aitawade A., Mandal S.K.D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15300 LNAI 201-209 (2025)
+
+Volatile Organic Gaseous Compound Biomarkers for Cardiovascular Diseases: A Review
+by
+Kar D., Mandal S.K.D., Bhattacharya T.K. 2024 International Conference on Innovations and Challenges in Emerging Technologies, ICICET 2024  - (2024)
+
+Volatile Organic Gaseous Compound Biomarkers for Gastrointestinal Carcinoma: A Review
+by
+Kar D., Mandal S.K.D., Bhattacharya T.K. 2024 International Conference on Innovations and Challenges in Emerging Technologies, ICICET 2024  - (2024)
+
+Speech Enhancement Using LinkNet Architecture
+by
+Patel A., Prasad G.S., Chandra S., Bharati P., Das Mandal S.K. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14338 LNAI 245-257 (2023)
+
+ATT:Adversarial Trained Transformer forÂ Speech Enhancement
+by
+Aitawade A., Bharati P., Chandra S., Prasad G.S., Pramanik D., Khadse P.S., Das Mandal S.K. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14338 LNAI 258-270 (2023)
+
+Automatic Deep Neural Network-Based Segmental Pronunciation Error Detection of L2 English Speech (L1 Bengali)
+by
+Bharati P., Chandra S., Das Mandal S.K. Proceedings of the Annual Conference of the International Speech Communication Association, INTERSPEECH 2023-August 3068-3072 (2023)
+
+Elevating Paddy Crop Health Monitoring: A Vision Transformer Approach with Comparative Analysis
+by
+Boruah A., Das S.  K., Machavaram R. International Conference on Systems and Technologies for Smart Agriculture (ICSTA 2023)  - (2023)
+
+nhancing quality education by implementing an outcome  based curriculum in large classroom
+by
+Das S. K., Mohanta J. IN4OBE Virtual Summit 2022  - (2022)
+
+Towards The Development Of Accent Conversion Model For (L1)Bengali Speaker Using Cycle Consistent Adversarial Network (Cyclegan)
+by
+Das S. K., Chandra S. , Bharati P. 25th Conference of the Oriental COCOSDA  1-5 (2022)
+
+An Approach to Design Hidden Markov Model Based Module for Automatic Annotation to Native Bengali Speakers  English Speech
+by
+Das S. K., Saha S.  N. ISACS 2022  - (2022)
+
+Cognitive complexity analysis of learning-related texts: A case study on school textbooks
+by
+Das S., Das Mandal S.K., Basu A. Advances in Intelligent Systems and Computing 1241 AISC 74-84 (2020)
+
+Mining multiple informational text structure from text data
+by
+Das S., Das Mandal S.K., Basu A. Procedia Computer Science 167 2211-2220 (2020)
+
+Design and Implementation of a Biosensing Microsystem for Non-Invasive Estimation of NIR-Visible Spectrum
+by
+Das S. K., Sen P.  K., Rahaman Laskar M. 2019 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  - (2019)
+
+Non-invasive Estimation of Blood Glucose Level in Visible-NIR Spectrum: System and Software Design
+by
+Das S. K., Sen P.  K. International Conference on Wireless Communications Signal Processing and Networking (WiSPNET)  416-420 (2019)
+
+Identifying the cognitive level of a Learning Material based on Information Type
+by
+Das S., Das S.  K., Basu A. The Future of Learning Conference  - (2018)
+
+Deep neural network based recognition and classification of bengali phonemes: A case study of bengali unconstrained speech
+by
+Bhowmik T., Choudhury A., Das Mandal S.K. Communications in Computer and Information Science 827 750-760 (2018)
+
+Outcome Based Education with 21st Century Pedagogy
+by
+Das S. K. Indo-Global Education Summit & Expo  - (2017)
+
+PHONOLOGICAL REALIZATION OF ENGLISH LEXICAL STRESS PLACEMENT BY NATIVE (L1) BENGALI SPEAKERS
+by
+Saha S. N., Das S.  K. Oriental COCOSDA 2016  - (2017)
+
+Detection and classification of place and manner of articulation for Bengali continuous speech
+by
+Bhowmik T., Das S.  K. International Conferences SPIN-2014,  578-583 (2017)
+
+INCLUSION OF MANNER OF ARTICULATION TO ACHIEVE IMPROVED PHONEME CLASSIFICATION ACCURACY FOR BENGALI CONTINUOUS SPEECH
+by
+Bhowmik  T., Das S.  K. Oriental COCOSDA 2016  - (2017)
+
+Why students leave: Comprehending student attrition
+by
+Bhattacharya R., Guha R. , Bhattacharya B. , Das S.  K. 19th International Conference of Applied Psychology  - (2017)
+
+neural network based phonological feature extraction for Bengali continuous speech
+by
+Bhowmik T., Das S.  K. IConSIP 2016  1-5 (2016)
+
+Phonological Realization of English Lexical Stress Placement by Native (L1) Bengali Speaker
+by
+Saha S. N., Das S.  K. Oriental COCOSDA-2016  26-28 (2016)
+
+A comparative study on phonological feature detection from continuous speech with respect to variable corpus size
+by
+Bhowmik T., Das S.  K. IEEE TechSym-2016  311-316 (2016)
+
+Image defencing via signal demixing
+by
+Kumar V., Mukhopadhyay J. , Das S.  K. ICVGIP-2016  1-7 (2016)
+
+Recognition of Bengali Phoneme from Unconstrained Speech using Stacked Denoising Autoencoder
+by
+Bhowmik T., Das S.  K. Oriental COCOSDA 2016  - (2016)
+
+Study of Acoustic Correlates of English Lexical Stress Produced by Native (L1) Bengali Speakers Compared to Native (L1) English Speakers
+by
+Saha S. N., Das S.  K. INTERSPEECH-2015  815-819 (2015)
+
+Detection of attributes for Bengali phoneme in continuous speech using deep neural network
+by
+Bhowmik T., Das S.  K. SPIN  103-108 (2015)
+
+Acoustic analysis of English lexical stress produced by native (L1) Bengali speakers compared to native (L1) English speakers
+by
+Saha S. N., Das S.  K. O-COCOSDA/CASLRE  107-112 (2015)
+
+Generation of F0 Contour Using Deep Boltzmann Machine and Twin Gaussian Process Hybrid Model for Bengali Language
+by
+Mukherjee S., Das S.  K. INTERSPEECH-2014  2445-2449 (2014)
+
+Analysis of L2 English (L1 Bengali) Speech by Automatic Annotation Using HTK(Best Student Paper)
+by
+Saha S. N., Das S.  K. International Conference on Natural Language Processing  111-117 (2014)
+
+PL-ILT: A web tool for creation of pronunciation lexicon in Indian languages(Best Paper award)
+by
+Mukherjee S., Das S.  K. O-COCOSDA-2013  1-4 (2013)
+
+Places and manner of articulation of bangla consonants: An epg based study
+by
+Das S. K. INTERSPEECH-2011  3149-3151 (2011)
+
+Modeling of sentence-medial pauses in bangla readout speech: occurrence and duration
+by
+Das S. K. INTERSPEECH-2010  1764-1767 (2010)
+
+Journal
+
+Outcome-Based Curriculum Design an Open-Source Framework for Quality Education
+by
+Das S. K., Mohanta J. SSRN 4824308  - (2024)
+
+Transforming Education using the learner-centric approach
+by
+Mohanta J. Education Research Network  - (2023)
+
+Utterance partitioning for for speaker recognition : An experimental review and analysis with new findings under GMM-SVM framework
+by
+Sen N.,  M. , Patil H. , Das S.  K., Sreenivasa Rao K. , Basu T.  K. International Journal of Speech Technology 21 1067-1088 (2021)
+
+Classification of Action Verbs of Bloom s Taxonomy Cognitive Domain: An Empirical Study
+by
+Das S., Das Mandal S.K., Basu A. Journal of Education  - (2021)
+
+Mining multiple informational text structure from text data
+by
+Das S. K., Das S. , Basu A. Procedia Computer Science 167 2211-2220 (2020)
+
+Mining multiple informational text structure from text data
+by
+Basu A., Das S. , Das S.  K. Procedia Computer Science 167 2211-2220 (2020)
+
+Identification of Cognitive Learning Complexity of Assessment Questions Using Multi-class Text Classification
+by
+Das S. K., Basu A. , Das S. Contemporary Educational Technology 12(2) 275- (2020)
+
+Prosodic word boundary detection from Bengali continuous speech
+by
+Das S. K., Bhowmik T. Language Resources and Evaluation 13 1-9 (2019)
+
+Attributes of good teaching in engineering education in Indian subcontinent
+by
+Bhattacharya B., Chaubey A. , Das S.  K. S dhan 43 188-200 (2018)
+
+Manner of Articulation based Bengali Phoneme Classification
+by
+Bhowmik T., Das S.  K. International Journal of Speech Technology  1-18 (2018)
+
+Deep Neural Network based Place and Manner of Articulation Detection and Classification for Bengali Continuous Speech
+by
+Bhowmik T., Chowdhury A. , Das S.  K. Procedia Computer Science 125 895-901 (2018)
+
+Discourse prosody planning in native (L1) and nonnative (L2)(L1-Bengali) English: a comparative study
+by
+Saha S. N., Das S.  K. International Journal of Speech Technology 20(2) 305-326 (2017)
+
+Phonetic realization of English lexical stress by native (L1) Bengali speakers compared to native (L1) English speakers
+by
+Saha S. N., Das S.  K. Computer Speech & Language 47 1-15 (2017)
+
+Image Inpainting Through Metric Labeling via Guided Patch Mixing
+by
+Kumar V., Mukhopadhyay J. , Das S.  K. IEEE Trans. of Image Processing 25 5212-5226 (2016)
+
+English lexical stress produced by native (L1) Bengali speakers compared to native (L1) English speakers: an acoustic study
+by
+Das S. K., Saha S.  N. International Journal of Speech Technology 19(4) 827-840 (2016)
+
+F0 contour generation and synthesis using Bengali Hmm-based speech synthesis system
+by
+Mukherjee S., Das S.  K. International Journal of Speech Technology 18(1) 25-36 (2015)
+
+Word boundary detection based on suprasegmental features: A case study on Bangla speech
+by
+Das S. K., Gupta B. , Datta A.  K. International Journal of Speech Technology 9(1) 17-28 (2007)
+
+Symposium
+
+Spectroscopic Detection of Potassium and Phosphorous in Soil Samples
+by
+Pal S. K., De P.  K., Ganguli P. , Das S.  K. International Conference on Optics, Photonics & Quantum Information (OPTIQ - 2023)  - (2023)
+
+Educational Package
+
+Accreditation and Outcome based Learning
+by
+Das S. K.   - (2022)
+
+Signal Processing Techniques and its Applications
+by
+Das S. K.   - (2022)
+
+Development of Framework and Guidelines for Quality E-content Development
+by
+Bhagat K. K., Das S.  K., Bhattacharya B.   - (2020)
+
+Accreditation and Outcome based Learning
+by
+Das S. K., Ray A.  K.   - (2019)
+
+MOOC course on Audio System Engg.
+by
+Das S. K.   - (2016)
+
+OUTCOME BASED PEDAGOGIC PRINCIPLES FOR EFFECTIVE TEACHING
+by
+Das S. K.   - (2016)
+
+Patent
+
+Design and Development of Screening Apparatus for Non-invasive Blood Glucose Estimation and Feature extraction from Joint Visible-Infrared Spectrum
+by
+Das S. K., Sen P.  K.   - (2019)
+
+Book Chapter/Section
+
+Heritage Preservation: A Computational Approach
+by
+Kumar V., Mukherjee J., Das Mandal S.K. Restoration of digital images of old degraded cave paintings via patch size adaptive source-constrained inpainting  87-109 (2018)
+
+Importance of Utterance Partitioning in SVM Classifier with GMM Supervectors for Text Independent Speaker Verification
+by
+Nirmalya S., Patil H.  A., Das Mandal S.  K., Sreenivasa Rao K. Mining Intelligence and Knowledge Exploration (LNCS)  780-789 (2013)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+CREATION OF INTEGRATED DEVELOPMENT ENVIRONMENT (IDE) FOR GENERATION OF PRONUNCIATION LEXICON FOR INDIAN LANGUAGES (PLIL) IN W3C PRONUNCIATION LEXICON STANDARD (PLS) & EXAMPLE LEXICON IN HINDI & BANGLA LANGUAGES
+Indian Languages Requirement for W3C SSML & SGRS Standard: Study and Evaluation - Bengali
+AI Based Spoken Language Learning System
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+"Developing suitable pedagogical methods for various classes, intellectual calibers and research in e-learning ICE - main phase
+Development of Framework and Guidelines for Quality E-content Development (Phase-II)
+Development of Framework and Guidelines for Quality E-content Development Phase-I
+Digital Technology Integration in Teaching and Learning in Indian Higher Education
+Investigating the Differences in Scientific Epistemic Beliefs, Conceptions of Learning Science and Self-Efficacy of Learning Science between Taiwan and India: A Cross-Country Study
+Setting up of Teaching Learning Centre for Pedagogy Design & Research
+Speech based access of Agricultural commodity prices and weather information in 12 Indian languages / dialects. Automatic speech recognition (ASR) consortium - Phase II
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Jyotiprava Mohanta (2024)
+
+Area of Research:
+Effectiveness of the outcome base curriculum towards improving educational quality
+
+Thesis Title:
+Effectiveness of the Outcome-based Curriculum towards Implementing a Learner-centric Approach for Technical Education
+
+
+
+
+
+Shambhu Nath Saha (2016)
+
+Area of Research:
+second language acquisition
+
+Thesis Title:
+Segmental and Suprasegmental aspects of Non-native (L2) English by Native (L1) Bengali Speakers compared to Native (L1) English: A Study
+
+
+
+
+
+Sudipta Acharya (2020)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Spoken Language Prosody and its Modeling for Bangla Language
+
+
+
+
+
+Syaamantak Das (2021)
+
+Area of Research:
+Cognitive Approach to Learning and Evaluation
+
+Thesis Title:
+Identification of Cognitive Level of Educational Texts and Assessments: A Case Study on NCERT School Textbooks
+
+
+
+
+
+Tanmay Bhowmik (2017)
+
+Area of Research:
+SPEECH PROCESSING
+
+Thesis Title:
+Prosodic and Phonological Feature based Speech Recognition System for Bengali
+
+
+
+
+
+Veepin Kumar (2016)
+
+Area of Research:
+Video and Image Processing
+
+Thesis Title:
+Image Inpainting through Metric Labeling
+
+
+
+MS
+Students
+
+
+
+Krishna Dulal Dalapati (2020)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Development of a Diagnostic Test-based Formative Assessment System
+
+
+
+
+
+Prasanta Kr Sen (2021)
+
+Area of Research:
+
+
+Thesis Title:
+Design and Development of a Non-invasive Blood Glucose Screening System based on NIR-Visible Spectrum
+
+
+
+
+
+Sankar Mukherjee (2014)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Modification of F0 contour in Bengali HMM based Speech  Synthesis System
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

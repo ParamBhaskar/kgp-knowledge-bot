@@ -1,0 +1,1314 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Chemical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Kumar Gupta
+
+
+
+
+
+Amandeep Jindal
+
+
+
+
+
+Amiya Kumar Jana
+
+
+
+
+
+Ananta Kumar Sarkar
+
+
+
+
+
+Arnab Atta
+
+
+
+
+
+Bhaskar Bhaduri
+
+
+
+
+
+Bhim Charan Meikap
+
+
+
+
+
+Debasis Sarkar
+
+
+
+
+
+Gargi Das
+
+
+
+
+
+Harikrishnan G
+
+
+
+
+
+Jayanta Chakraborty
+
+
+
+
+
+Joydip Chaudhuri
+
+
+
+
+
+Koustuv Ray
+
+
+
+
+
+Madhusudan Sau
+
+
+
+
+
+Manish Kaushal
+
+
+
+
+
+Monojit Chakraborty
+
+
+
+
+
+Namrata Deepakrao Gaikwad
+
+
+
+
+
+Narayan Chandra Pradhan
+
+
+
+
+
+Nikita Dewangan
+
+
+
+
+
+Nikita Saxena
+
+
+
+
+
+Parag Arvind Deshpande
+
+
+
+
+
+Rabibrata Mukherjee
+
+
+
+
+
+Rahul Ranjan
+
+
+
+
+
+Sirshendu De
+
+
+
+
+
+Somenath Ganguly
+
+
+
+
+
+Sonali Sengupta
+
+
+
+
+
+Sourav Mondal
+
+
+
+
+
+Sudipto Chakraborty
+
+
+
+
+
+Sunando Dasgupta
+
+
+
+
+
+Suverna Trivedi
+
+
+
+
+
+Swambabu Varanasi
+
+
+
+
+
+Swati  Neogi
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sudipto Chakraborty
+
+
+
+Professor
+
+Chemical Engineering
+
+
++91-3222-283942
+
+
+sc@che.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Head, Chemical Engineering
+
+
+
+Research Areas
+
+
+
+Ultrafast Cooling (Spray, Jet, Coolants)
+
+Process modelling and simulation
+
+Piezoelectric Nano Generator
+
+CFD and Heat transfer
+
+Carbon based nano-materials
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Our research group is devoted to work in the area of fluid mechanics, heat transfer, and material synthesis along with its applications. The major verticals are as follows:
+Industrial Scale Heat Transfer:
+Our research group developed new cooling process in the form of jet, jet array, spray and air atomized spray using various coolants. The work has been started keeping in mind the cooling of hot rolled steel with an initial temperature of 1000oC. We used water as a traditional coolant and added surfactant (SDS, CTAB, Tween 20 etc.), polymer (PVP etc.), salt (NaCl, MgSO4etc.), alcohol, nanoparticle (Cu, Al2O3, LDH, TiO2etc) as additives to the coolant. We introduced bimetallic layered double hydroxide (LDH) as nanofluid coolant which has synergistic thermal properties of two individual metals. This experimental research mostly encompasses boiling heat transfer.
+Ultra-fast Transport Phenomena:
+Mostly, we cover the liquid drop impact on liquid surface and our research intends to experimentally and numerically enrich the transport phenomena occurring at the liquid-liquid interface using a sophisticated instrument like high speed camera (100000 fps) and GERRIS software. The numerous fascinating outcomes of drop dynamics like coalescence, vortex ring, jetting, splashing, bubble entrapment etc. are elucidated using a simple drop impingement system of microsyringe and needle. We have pioneered research on drop impact interfacial chemical reaction and phase change problem.
+Graphene Based Application:
+We endeavour on virgin application of Graphene oxide (GO) and reduced Graphene oxide (rGO). Different grades and sizes of Graphene oxide are synthesized using improved thermal reduction method. We investigated on the bactericidal efficacy of these materials by studying the bacteria cell membrane damage, growth inhibition on both gram positive and gram negative bacteria. Future work is in progress for drug encapsulation and delivery.
+
+
+All Publications
+
+
+On the generation of vorticity and hydrodynamics of vortex ring during liquid drop impingement
+by
+Behera M. R., Dasgupta A. , Chakraborty S.  Physics of Fluids 31 - (2019)
+
+Heat transfer from a hot moving steel plate by using Cu-Al layered double hydroxide nanofluid based air atomized spray
+by
+Jha J. M., Sarkar I. , Chakraborty S. , Pal S.  K., Chakraborty S.  Experimental Heat Transfer 30 500-516 (2017)
+
+A Review on Low-Dimensional Nanomaterials: Nanofabrication, Characterization and Applications
+by
+Paras, Yadav K., Kumar P., Teja D.R., Chakraborty S., Chakraborty M., Mohapatra S.S., Sahoo A., Chou M.M.C., Liang C.-T., Hang D.-R.  Nanomaterials 13 - (2023)
+
+Investigation of regimes and associated flow structures during impingement of a liquid drop on a liquid pool
+by
+Behera M. R., Rao A. , Dasgupta A. , Chakraborty S.  Phys. Rev. Fluids 8 1-22 (2023)
+
+Surfactant-based CuWater Nanofluid Spray for Heat Transfer Enhancement of High Temperature Steel Surface
+by
+Ravikumar S.V., Jha J.M., Haldar K., Pal S.K., Chakraborty Sudipto  Trans. ASME JHeat Transfer 137(5) 051504-1-8 (2015)
+
+Synthesis of Cu Al layered double hydroxide nanofluid and characterization of its thermal properties
+by
+Chakraborty S., Sarkar I. , Haldar  . , Pal S.  K., Chakraborty S.  Applied Clay Science 107 98-108 (2015)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Analysis of chemical and allied samples
+Various Govt. and Private Agencies
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Deepu Kumar Jha
+
+Area of Research:
+Modelling and Simulation
+
+
+
+
+
+Km Madhu Paswan
+
+Area of Research:
+Energy Harvesting
+
+
+
+
+
+Paras
+
+Area of Research:
+Fluid Dynamics
+
+
+
+
+
+Sounak Chanda
+
+Area of Research:
+Fuel Cell
+
+
+
+
+
+Suparna Bhattacharyya
+
+Area of Research:
+Heat Transfer
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Microstructure and Corrosion Changes Due to Spray Cooling: How Synthesized Wastewater Effects the Electroless Composite Coating
+by
+Bhattacharyya S., Choudhary D., Kumar P., Chakraborty S. Arabian Journal for Science and Engineering 50 3807-3819 (2025)
+
+Synthesis, characterization and application of SiO2 and CuO nanofluid in spray cooling of hot steel plate
+by
+Chakraborty S.,  P.  K. Heat and Mass Transfer 59 (8), 1409-1436  - (2024)
+
+Development of Electroless Ni-P-Cu Composite Coating: A Characterisation, Corrosion and Thermal Study on AISI-1040 Used in Heat Exchangers
+by
+Bhattacharyya S., Kumar P., Choudhary D., Pal S.K., Chakraborty S. JOM 76 6600-6614 (2024)
+
+Investigation of regimes and associated flow structures during impingement of a liquid drop on a liquid pool
+by
+Behera M. R., Rao A. , Dasgupta A. , Chakraborty S. Phys. Rev. Fluids 8 1-22 (2023)
+
+Investigation of regimes and associated flow structures during impingement of a liquid drop on a liquid pool
+by
+Behera M.R., Rao A., Dasgupta A., Chakraborty S. Physical Review Fluids 8 - (2023)
+
+Investigation of spray cooling in an inclined nozzle-plate configuration with varying coolant temperature
+by
+Chakraborty S.,  P.  K. Experimental Heat Transfer 36 (7), 1060-1077  - (2023)
+
+Synthesis, characterization and application of SiO2 and CuO nanofluid in spray cooling of hot steel plate
+by
+Kumar P., Chaurasia C.K., Das S., Bhattacharyya S., Chakraborty S. Heat and Mass Transfer/Waerme- und Stoffuebertragung  - (2023)
+
+A Review on Low-Dimensional Nanomaterials: Nanofabrication, Characterization and Applications
+by
+Paras, Yadav K., Kumar P., Teja D.R., Chakraborty S., Chakraborty M., Mohapatra S.S., Sahoo A., Chou M.M.C., Liang C.-T., Hang D.-R. Nanomaterials 13 - (2023)
+
+A corrosion and tribo-failure analysis of Ni-P-Cu coated mild steel (AISI-1040) at varied copper concentration
+by
+Bhattacharyya S., Mohanty D., Kumar P., Kalyan Das S., Sahoo P., Pal S.K., Chakraborty S. Engineering Failure Analysis 146 - (2023)
+
+Investigation of regimes during partial/complete coalescence of a liquid drop on a liquid pool
+by
+Behera M.R., Dasgupta A., Chakraborty S. Chemical Engineering Science 251 - (2022)
+
+Experimental investigation of hot AISI 304 steel plate with very-high mass-flux varying water temperature spray
+by
+Kumar P., Chakraborty S. Heat Transfer 51 1110-1137 (2022)
+
+Role of anisotropic pinning and liquid properties during partial rebound of droplets on unidirectionally structured hydrophobic surfaces
+by
+Parihar V., Chakraborty S., Das S., Chakraborty S., DasGupta S. Chemical Engineering Science 230 - (2021)
+
+Antibacterial effect of ciprofloxacin loaded reduced graphene oxide nanosheets against Pseudomonas aeruginosa strain
+by
+Bhattacharya P., Sengupta I., Dey A., Chakraborty S., Neogi S. Colloids and Interface Science Communications 40 - (2021)
+
+Viscous diffusion induced evolution of a vortex ring
+by
+Behera M.R., Dasgupta A., Chakraborty S. Physics of Fluids 33 - (2021)
+
+Investigating the effect of graphite pretreatment and contribution of the oxidizer in the synthesis of graphite oxide by hummers approach
+by
+Sengupta I., Kumar S.S.S.S., Pal S.K., Chakraborty S. Fullerenes Nanotubes and Carbon Nanostructures  - (2021)
+
+Thermo-hydrodynamic analysis of drop impact calcium alginate gelation process
+by
+Haldar K., Chakraborty S. European Journal of Mechanics, B/Fluids 86 231-242 (2021)
+
+In-vitro release study through novel graphene oxide aided alginate based pH-sensitive drug carrier for gastrointestinal tract
+by
+Sengupta I., Kumar S.S.S., Gupta K., Chakraborty S. Materials Today Communications 26 - (2021)
+
+Characterization of structural transformation of graphene oxide to reduced graphene oxide during thermal annealing
+by
+Sengupta I., Sharat Kumar S.S.S., Pal S.K., Chakraborty S. Journal of Materials Research 35 1197-1204 (2020)
+
+Bactericidal effect of graphene oxide and reduced graphene oxide: Influence of shape of bacteria
+by
+Sengupta I., Bhattacharya P., Talukdar M., Neogi S., Pal S.K., Chakraborty S. Colloids and Interface Science Communications 28 60-68 (2019)
+
+Effect of surfactant on thermo-physical properties and spray cooling heat transfer performance of Cu-Zn-Al LDH nanofluid
+by
+Chakraborty S., Sengupta I., Sarkar I., Pal S.K., Chakraborty S. Applied Clay Science 168 43-55 (2019)
+
+Application of binary mixed surfactant additives in jet impingement cooling of a hot steel plate
+by
+Sarkar I., Jha J.M., Priyanka V., Pal S.K., Chakraborty S. Heat and Mass Transfer/Waerme- und Stoffuebertragung 55 3413-3425 (2019)
+
+Influence of Marangoni stress on the variation in number of coalescence cascade stages
+by
+Haldar K., Chakraborty S., Chakraborty S. Canadian Journal of Chemical Engineering 97 983-994 (2019)
+
+On the generation of vorticity and hydrodynamics of vortex ring during liquid drop impingement
+by
+Behera M. R., Dasgupta A. , Chakraborty S. Physics of Fluids 31 - (2019)
+
+Spray cooling of hot steel plate using aqueous solution of surfactant and polymer
+by
+Chakraborty S., Sarkar I., Roshan A., Pal S.K., Chakraborty S. Thermal Science and Engineering Progress 10 217-231 (2019)
+
+Investigation of chemical reaction during sodium alginate drop impact on calcium chloride film
+by
+Haldar K., Chakraborty S. Physics of Fluids 31 - (2019)
+
+Removal of fluoride from wastewater using HCl-treated activated alumina in a ribbed hydrocyclone separator
+by
+Patra G., Das P., Chakraborty S., Meikap B.C. Journal of Environmental Science and Health - Part A Toxic/Hazardous Substances and Environmental Engineering 53 601-608 (2018)
+
+Role of chemical reaction and drag force during drop impact gelation process
+by
+Haldar K., Chakraborty S. Colloids and Surfaces A: Physicochemical and Engineering Aspects 559 401-409 (2018)
+
+Role of vortex finder depth on pressure drop and performance efficiency in a ribbed hydrocyclone
+by
+Patra G., Chakraborty S., Meikap B.C. South African Journal of Chemical Engineering 25 103-109 (2018)
+
+Application of response surface methodology (RSM) for optimization of leaching parameters for ash reduction from low-grade coal
+by
+Behera S.K., Meena H., Chakraborty S., Meikap B.C. International Journal of Mining Science and Technology 28 621-629 (2018)
+
+Application of TiO2 nanofluid-based coolant for jet impingement quenching of a hot steel plate
+by
+Sarkar I., Chakraborty S. , Roshan A. , Behera D.  K., Pal S.  K., Chakraborty S. Experimental Heat Transfer  01-16 (2018)
+
+Comparative study on different additives with a jet array on cooling of a hot steel surface
+by
+Sarkar I., Chakraborty S., Ashok A., Sengupta I., Pal S.K., Chakraborty S. Applied Thermal Engineering 137 154-163 (2018)
+
+Synthesis of Cu-Al LDH nanofluid and its application in spray cooling heat transfer of a hot steel plate
+by
+Chakraborty S., Sarkar I., Ashok A., Sengupta I., Pal S.K., Chakraborty S. Powder Technology 335 285-300 (2018)
+
+Effect of liquid pool concentration on chemically reactive drop impact gelation process
+by
+Haldar K., Chakraborty S. Journal of Colloid and Interface Science 528 156-165 (2018)
+
+Thermal reduction of graphene oxide: How temperature influences purity
+by
+Sengupta I., Chakraborty S., Talukdar M., Pal S.K., Chakraborty S. Journal of Materials Research 33 4113-4122 (2018)
+
+Thermo-physical properties of Cu-Zn-Al LDH nanofluid and its application in spray cooling
+by
+Chakraborty S., Sarkar I., Ashok A., Sengupta I., Pal S.K., Chakraborty S. Applied Thermal Engineering 141 339-351 (2018)
+
+Demineralization mechanism and influence of parameters on high ash Indian coal by chemical leaching of acid and alkali solution
+by
+Behera S.K., Chakraborty S., Meikap B.C. International Journal of Coal Science and Technology 5 142-155 (2018)
+
+Removal of ash from low grade Indian coal by chemical leaching technique
+by
+Behera S.K., Chakraborty S., Meikap B.C. Mineral Processing and Extractive Metallurgy Review 39 59-67 (2018)
+
+Experimental investigation on the effect of dispersant addition on thermal and rheological characteristics of TiO2 nanofluid
+by
+Chakraborty S., Sarkar I. , Behera D.  K., Pal S.  K., Chakraborty S. Powder Technology 307 10-24 (2017)
+
+Effect of alumina nanofluid jet on the enhancement of heat transfer from a steel plate
+by
+Tiara A. M., Chakraborty S. , Sarkar I. , Pal S.  K., Chakraborty S. Heat and Mass Transfer 53 2187-2197 (2017)
+
+Coal and Mineral  Benefication
+by
+Behera S. K., Chakraborty S. , Meikap B.  C. Fuel 96 102-109 (2017)
+
+Ultrafast cooling of a hot steel plate using Cu-Al layered double hydroxide nanofluid jet
+by
+Sarkar I., Chrakraborty S. , Jha J.  M., Pal S.  K., Chakraborty S. International Journal of Thermal Sciences 116 52-62 (2017)
+
+Heat transfer enhancement using surfactant based alumina nanofluid jet from a hot steel plate
+by
+Tiara A. M., Chakraborty S. , Sarkar I. , Ashok A. , Pal S.  K., Chakraborty S. Experimental Thermal and Fluid Science 89 295-303 (2017)
+
+Heat transfer from a hot moving steel plate by using Cu-Al layered double hydroxide nanofluid based air atomized spray
+by
+Jha J. M., Sarkar I. , Chakraborty S. , Pal S.  K., Chakraborty S. Experimental Heat Transfer 30 500-516 (2017)
+
+Synthesis and characterization of Zn-Al layered double hydroxide nanofluid and its application as a coolant in metal quenching
+by
+Tiara A. M., Chakraborty S. , Sarkar I. , Pal S.  K., Chakraborty S. Applied Clay Science 143 241-249 (2017)
+
+Performance evaluation of a hydrocyclone with a spiral rib for separation of particles
+by
+Patra G., Velpuri B. , Chakraborty S. , Meikap B.  C. Advanced Powder Technology 28 3222-3232 (2017)
+
+Effect of polymer additive on the cooling rate of a hot steel plate by using water jet
+by
+Sarkar I., Behera D.  K., Jha J.  M., Pal S.  K., Chakraborty S. Experimental Thermal and Fluid Science 70 105-114 (2016)
+
+Effect of polymer additive on the cooling rate of a hot steel plate by using water jet
+by
+Sarkar I., Behera D.  K., Jha  J.  M., Pal S.  K., Chakraborty S. Experimental Thermal and Fluid Science 70 105-114 (2016)
+
+Heat Transfer from a Hot Moving Steel Plate by Air-Atomized Spray Impingement
+by
+Jha J. M., Ravikumar S.  V., Haldar K. , Sarkar I. , Pal S.  K., Chakraborty S. Experimental Heat Transfer 29 78-96 (2016)
+
+Heat transfer in jet impingement on a hot steel surface using surfactant based Cu Al layered double hydroxide nanofluid
+by
+Tiara A. M., Chakraborty S. , Sarkar I. , Pal S.  K., Chakraborty S. International Journal of Heat and Mass Transfer 101 825-833 (2016)
+
+Jet impingement cooling of a hot moving steel plate: An experimental study
+by
+Jha J. M., V R.  S., Sarkar I. , Pal S.  K., Chakraborty S. Experimental Heat Transfer 29 615-631 (2016)
+
+Surfactant-based CuWater Nanofluid Spray for Heat Transfer Enhancement of High Temperature Steel Surface
+by
+Ravikumar S.V., Jha J.M., Haldar K., Pal S.K., Chakraborty Sudipto Trans. ASME JHeat Transfer 137(5) 051504-1-8 (2015)
+
+Synthesis of Cu Al layered double hydroxide nanofluid and characterization of its thermal properties
+by
+Chakraborty S., Sarkar I. , Haldar  . , Pal S.  K., Chakraborty S. Applied Clay Science 107 98-108 (2015)
+
+Heat transfer enhancement using air-atomized spray cooling with water Al2O3 nanofluid
+by
+Ravikumar S. V., Haldar K. , Jha J.  M., Chakraborty S. , Sarkar I. , Pal S.  K., Chakraborty S. International Journal of Thermal Sciences 96 85-93 (2015)
+
+Effect of oxide layer in the ultra fast cooling of a steel plate
+by
+Mohapatra S. S., Singh A. , Bhattacharya C. , V R.  S., Chakraborty S. , Pal S.  K. Experimental Heat Transfer 28 156-173 (2015)
+
+Ultrafast cooling of a hot moving steel plate by using alumina nanofluid based air atomized spray impingement
+by
+Jha J. M., Ravikumar S.   ., Tiara A.  M., Sarkar  . , Pal S.  K., Chakraborty S. Applied Thermal Engineering 75 738-747 (2015)
+
+Ultrafast cooling processes with surfactant additives for hot moving steel plate
+by
+Jha J. M., Ravikumar S.  V., Sarkar I. , Pal S.  K., Chakraborty S. Experimental Thermal and Fluid Science 68 135-144 (2015)
+
+Experimental investigation of air-atomized spray with aqueous polymer additive for high heat flux applications
+by
+Ravikumar S. V.,  Jha J.  M., Tiara A.  M., Pal S.  K., Chakraborty S. International Journal of Heat and Mass Transfer 72 362-377 (2014)
+
+Experimental investigation of effect of different types of surfactants and jet height on cooling of a hot steel plate
+by
+Ravikumar S. V., Jha J.  M., Mohapatra S.  S., Pal S.  K., Chakraborty S. Journal of Heat Transfer 136 072102-072102-10 (2014)
+
+Mixed-surfactant additives for enhancement of air-atomized spray cooling of a hot steel plate
+by
+Ravikumar S. V., Jha J.  M.,  Sarkar I. , Pal S.  K., Chakraborty S. Experimental Thermal and Fluid Science 55 210-220 (2014)
+
+Enhancement of cooling rate for a hot steel plate using air-atomized spray with surfactant-added water
+by
+Mohapatra S. S., Jha J.  M., Srikanth K. , Pal S.  K., Chakraborty S. Experimental Heat Transfer 27 72-90 (2014)
+
+Enhancement of heat transfer rate in air-atomized spray cooling of a hot steel plate by using an aqueous solution of non-ionic surfactant and ethanol
+by
+Ravikumar S. V., Jha J.  M., Sarkar I. , Pal S.  K., Chakraborty S. Applied Thermal Engineering 64 64-75 (2014)
+
+Ultra-fast cooling and its effect on the mechanical properties of steel
+by
+Mohapatra S. S., Ravikumar S.  V., Ranjan R. , Pal S.  K., Singh S.  B., Chakraborty S. Journal of Heat Transfer 136 0321011-0321019 (2014)
+
+Ultra Fast Cooling and Its Effect on the Mechanical Properties of Steel
+by
+Mohapatra S. S., Ravikumar S.  V., Ranjan R. , Pal S.  K., Singh S.  B., Chakraborty S. Journal of Heat Transfer 136 0321011-0321019 (2014)
+
+Ultra fast cooling of a hot steel plate by air atomized spray with salt solution
+by
+Mohapatra S. S., Singh A. , Bhattacharya C. , V R.  S., Chakraborty S. , Pal S.  K. Heat and Mass Transfer 50 587-601 (2014)
+
+Ultra fast cooling of hot steel plate by air atomized spray with salt solution
+by
+Mohapatra S. S., Ravikumar S.  V., Jha J.  M., Singh A.  K., Bhattacharya C. , Pal S.  K., Chakraborty S. Heat and Mass Transfer 50 587-601 (2014)
+
+Ultrafast cooling of medium carbon steel strip by air atomized water sprays with dissolved additives
+by
+Ravikumar S. V., Jha J.  M., Sarkar I. , Tiara A.  M., Pal S.  K., Chakraborty S. Ironmaking & Steelmaking 41 529-538 (2014)
+
+Experimental investigation of effect of a surfactant to increase cooling of hot steel plates by a water jet
+by
+Mohapatra S. S., Ravikumar S.  V., Verma A. , Pal S.  K., Chakraborty S. Journal of Heat Transfer 135 032101-032101 (2013)
+
+Experimental study of the effect of spray inclination on ultrafast cooling of a hot steel plate
+by
+Ravikumar S. V., Jha J.  M., Mohapatra S.  S., Sinha A. , Pal S.  K., Chakraborty S. Heat and Mass Transfer 49 1509-1522 (2013)
+
+Achievement of ultrafast cooling rate in a hot steel plate by air-atomized spray with different surfactant additives
+by
+Ravikumar S. V., Jha J.  M., Sarkar I. , Mohapatra S.  S., Pal S.  K., Chakraborty S. Experimental Thermal and Fluid Science 50 79-89 (2013)
+
+Influence of ultrafast cooling on microstructure and mechanical properties of steel
+by
+Ravikumar S. V., Jha J.  M., Mohapatra S.   ., Pal S.  K., Chakraborty S. steel research international 84 1157-1170 (2013)
+
+Ultra fast cooling of a hot steel plate by using high mass flux air atomized spray
+by
+Mohapatra S. S., Ravikumar S.  V., Pal S.  K., Chakraborty S. Steel Research International 84 229-236 (2013)
+
+Experimental studies on different cooling processes to achieve ultra-fast cooling rate for hot steel plate
+by
+Mohapatra S. S., Chakraborty S. , Pal S.  K. Experimental Heat Transfer 25 111-126 (2012)
+
+Experimental study and optimization of air atomized spray with surfactant added water to produce high cooling rate
+by
+Mohapatra S. S., Ravikumar S.  V., Andhare S. , Chakraborty S. , Pal S.  K. Journal of Enhanced Heat Transfer 19 397-408 (2012)
+
+Conferences
+
+Rice Husk-Derived Silica Nanoparticles Using Optimized Titrant Concentration for the One-Step Nanofluid Preparation
+by
+Kumar P., Chakraborty S. Lecture Notes in Mechanical Engineering  303-318 (2023)
+
+Characterization of thermophysical properties of graphene oxide and reduced graphene oxide nanofluids
+by
+Talukdar M., Sengupta  I. , Pal S.  K., Chakraborty S. 2018 MRS Spring Meeting & Exhibit  - (2018)
+
+Modified synthesis and reduction of graphene oxide by thermal treatment
+by
+Sengupta  I., Talukdar M. , Pal S.  K., Chakraborty S. 2018 MRS Spring Meeting & Exhibit  - (2018)
+
+Synthesis of titanium dioxide nanofluid and application in jet impingement cooling in steel industries
+by
+Sarkar I., Pal S.  K., Chakraborty S. ACS 254th National Meeting and Exposition  - (2017)
+
+Spray cooling of hot steel plate using water based TiO2 nanofluid
+by
+Chakraborty S., Pal S.  K., Chakraborty S. AIChE Annual Meeting  - (2016)
+
+Heat transfer enhancement from a hot steel plate using Triton X-100 surfactant additive in water jet
+by
+Sarkar I., Pal S.  K., Chakraborty S. 2016 AIChE Annual Meeting  - (2016)
+
+Experimental study of ultra-fast cooling of a hot steel plate by air-assisted spray at high mass flux
+by
+Mohapatra S. S., Reddy P.  V., Chakraborty S. , Pal S.  K. International Conference on Advanced in Materials and Materials Processing (ICAMMP)  - (2011)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DEVELOPMENT OF EXPERIMENTAL SETUP AND STUDY ON UPGRADATION OF HIGH ASH INDIAN COAL
+DESIGN OF BUBBLE COLUMN WITH EXTERNAL BUBBLE GENERATOR
+CFD AND EXPERIMENTAL STUDY OF MULTIPHASE SYSTEMS (SOLID-LIQUID AND GAS-LIQUID)
+MODELLING OF THERMITE BASED CLOSED CYCLE THERMAL SYSTEM
+MODELLING OF CHOCOLATE BEHAVIOUR DURING TEMPERING AND COOLING PROCESS (CBTP)
+SIMULATION STUDIES AND THEORETICAL ANALYSIS OF A CLOSED CYCLE BOILER REACTOR
+Heat Transfer Characterisation of Nozzles Used in Continuous Caster & Designing of Heat Transfer Simulator for Secondary Cooling Region
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+DESIGN VERIFICATION AND CRITICAL ANALYSIS OF BAG FILTERS INSTALLED AT SPONGE IRON PLANT IN ORISSA
+HYDRODYNAMICS STUDIES ON MICRO BUBBLE GENERATORS
+Microstructure Property Correlation in Hot and Cold Rolled High Strength Steels
+Performance characterization of a hydrocyclone with internals for separation of fine particle
+PERFORMANCE STUDY OF A HYDROCYCLONE
+Production of synthesis gas and its clean processing by a multi - stage wet scrubber
+TESTING & PROTOTYPE MANUFACTURING OF COMPOSITE PRODUCTS
+Thermo-mechanically Processed High Strength Baintic Steel Rails for Indian Railways - TBR Bridge Project
+Thermomechanically processed high strength bainitic steel rails for Indian Railways
+Verification of Bag Filter system at M/s Maithan Ispat Ltd.
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+A M Tiara (2018)
+
+Area of Research:
+Heat transfer
+
+Thesis Title:
+ENHANCEMENT OF HEAT TRANSFER BY USING METAL OXIDE AND METAL HYDROXIDE BASED NANOFLUIDS IN JET IMPINGEMENT COOLING
+
+
+
+
+
+Gayatree Patra (2018)
+
+Area of Research:
+Separation Technology
+
+Thesis Title:
+Performance and Characterization of a Hydrocyclone with Internals for Purification of  Wastewater
+
+
+
+
+
+Iman Sengupta (2022)
+
+Area of Research:
+Heat Transfer
+
+Thesis Title:
+Synthesis and Thermal Reduction of Graphene Oxide towards Fabrication of Antibacterial Carbon Nanomaterials
+
+
+
+
+
+Ishita Sarkar (2019)
+
+Area of Research:
+Enhancement of jet heat transfer
+
+Thesis Title:
+Additive based Jet Impingement Cooling of a Hot Steel Plate
+
+
+
+
+
+Jay Mant Jha (2016)
+
+Area of Research:
+Heat Transfer
+
+Thesis Title:
+Ultrafast cooling of a moving plate using different additives for jet and air atomized spray impingement
+
+
+
+
+
+Krishnayan Haldar (2020)
+
+Area of Research:
+Droplet dynamics and different transport processes
+
+Thesis Title:
+Dynamics of Liquid Drop Impact on Liquid Surface and Allied Interfacial Transport Phenomena
+
+
+
+
+
+Manas Ranjan Behera (2021)
+
+Area of Research:
+Transport phenomena
+
+Thesis Title:
+Liquid Drop Impingement on a Liquid Pool and Associated Flow Structures
+
+
+
+
+
+Prashant Kumar (2023)
+
+Area of Research:
+Heat Transfer
+
+Thesis Title:
+Spray Cooling of Hot Steel Plate with Nanofluid and Enhanced-Temperature Coolant
+
+
+
+
+
+S V Ravikumar Bandaru (2015)
+
+Area of Research:
+Heat transfer
+
+Thesis Title:
+Ultrafast Cooling of a High Temperature Surface Using Different Additive Based Cooling Processes
+
+
+
+
+
+Samarshi Chakraborty (2019)
+
+Area of Research:
+Enhancement of spray heat transfer
+
+Thesis Title:
+Thermo-Physical Characterization of Layered Double Hydroxide Nanofluid and its Application in Spray Heat Transfer
+
+
+
+
+
+Sushanta Kumar Behera (2018)
+
+Area of Research:
+Beneficiation of Coal/Ore
+
+Thesis Title:
+Beneficiation of Low Grade Indian Coal by Chemical Leaching Technique
+
+
+
+
+
+V Saikumar Reddy R (2019)
+
+Area of Research:
+Membrane Separation
+
+Thesis Title:
+Separation of Hydrogen from Mixtures with CO2 and CH4 by Indigenous Alumina and Mullite Supported Silica Membranes
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

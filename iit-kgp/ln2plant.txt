@@ -1,0 +1,238 @@
+html
+
+
+
+
+
+
+
+
+
+
+Toggle navigation
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+Program
+
+
+People
+
+
+Faculty
+
+Student
+
+Staff
+
+Alumni
+
+
+
+Research
+
+
+Facilities
+
+
+Liquid Nitrogen Plant
+
+Cryogen Free Superconducting Magnet (FIST)
+
+Vacuum hot furnace
+
+Vacuum Technology Lab
+
+Workshop
+
+Other Facilities
+
+
+
+Publication
+
+Contact Us
+
+
+
+
+
+
+
+
+
+Liquid Nitrogen Plant
+
+Liquid Nitrogen (LN2) plant at Cryogenic Engineering Centre
+
+
+
+
+
+
+Home
+
+
+
+Facility
+
+
+LN2 Plant
+
+
+
+
+
+
+
+Liquid Nitrogen (LN2) facility at IIT KGP
+
+Liquid nitrogen is widely used all over the world for its cryogenic properties which allow long term storage of biological samples. Storage of products such as blood, tissues, stem cells, viruses etc. in liquid nitrogen can ensure their long-term viability and supports not only medical research but also procedures as IVF and blood transfusion. Using liquid nitrogen is easier said then done. Especially in developping countries where there is no supply chain of liquid nitrogen from bulk suppliers. How to obtain this liquid nitrogen is then a question which needs to be answerred. A solution to this problem is to produce liquid nitrogen with an on-site liquid nitrogen production plant. Liquid nitrogen production is a process that starts with separating the nitrogen gas (78%) from the ambient air. Once the nitrogen gas is dried and cleaned from dust it is liquified. Stirling Cryogenics manufactures liquid nitrogen production plants with PSA air separation units and Stirling cycle liquefiers. Combining a PSA system with a Stirling cycle liquefier results in highly efficient liquid nitrogen production plants where electric power is the only required utility. The liquid nitrogen is stored in a storage tank connected to the liquefier forming a completely automatic unit where no operator attention is needed. The liquid nitrogen can be withdrawn from the storage tank by a flexible hose to fill smaller size dewars. Systems can also be offered with completely automated filling systems to maintain customers applications full of liquid nitrogen.
+
+Faculty-In-charge:
+
+Prof. T. K. Nandi
+
+LN2 Services
+
+
+LN2 Requisition Form
+
+
+Staffs
+
+
+
+
+Name
+
+Designation
+
+Contact Number
+
+
+
+
+
+Mr. Abhijit Banerjee
+
+Jr. Technical Superintendent
+
+9474065267
+
+
+
+Mr. Satrughna Chingri
+
+Sr. Attendant
+
+9434383104
+
+
+
+Mr. Ananda Sankar Dey
+
+Casual Staff
+
+9647364314
+
+
+
+
+Liquid Nitrogen Plant Gallery
+
+
+
+
+
+
+Liquid Nitrogen Plant
+
+
+
+
+
+
+
+
+
+Liquid Nitrogen Plant
+
+
+
+
+
+
+
+
+
+Liquid Nitrogen Plant
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+© 2025
+Cryogenic Engineering Centre
+. All Rights Reserved.
+
+
+
+Home
+
+About Us
+
+Feedback
+
+Contact Us
+
+#gototop
+
+
+
+
+
+/#footer
+
+js
+
+HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries
+
+WARNING: Respond.js doesn't work if you view the page via file://
+
+[if lt IE 9]>
+		<script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+			<![endif]
+
+JavaScript File
+
+
+
+
+
+
+<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.prettyPhoto.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/wow.min.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.bootstrap.newsbox.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.shorten.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/main.js"></script>

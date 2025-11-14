@@ -1,0 +1,1222 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Aerospace Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Akshay Prakash
+
+
+
+
+
+Amardip Ghosh
+
+
+
+
+
+Anup Ghosh
+
+
+
+
+
+Arnab Roy
+
+
+
+
+
+Bhrigu Nath Singh
+
+
+
+
+
+Chetankumar Sureshbhai Mistry
+
+
+
+
+
+Dipak Kumar Maiti
+
+
+
+
+
+Kalyan Prasad Sinhamahapatra
+
+
+
+
+
+Manoranjan Sinha
+
+
+
+
+
+Mira Mitra
+
+
+
+
+
+Mohammed Rabius Sunny
+
+
+
+
+
+Mrinal Kaushik
+
+
+
+
+
+Naba Kumar Peyada
+
+
+
+
+
+Prasun Jana
+
+
+
+
+
+Ratan Joarder
+
+
+
+
+
+Sandeep Saha
+
+
+
+
+
+Sikha Hota
+
+
+
+
+
+Somnath Ghosh
+
+
+
+
+
+Srinibas Karmakar
+
+
+
+
+
+Sunil Manohar Dash
+
+
+
+
+
+Suresh Chandra Pradhan
+
+
+
+
+
+Susmita Bhattacharyya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Kalyan Prasad Sinhamahapatra
+
+
+
+Emeritus Professor
+
+Aerospace Engineering
+
+
++91-3222-283018
+
+
+kalyanps@aero.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Professor Sinhamahapatra has a long experience of research of over 30 years in the fields of computational aerodynamics and fluid dynamics. During this long period he has been actively engaged in applied as well as fundamental research in several branches of fluid dynamics that include invscid flows, boundary layers, viscous-inviscid interaction, CFD algorithms for low- and high-speed flows,  domain decomposition and grid generation,  flow-induced vibration, fluid-structure interaction, reactive flows, bluff body flows, vortex tubes, large eddy simulation (LES) of turbulence, computational aeroacoustics and wind engineering. Large eddy simulation, aeroacoustics and internal flows are his current areas of interest. Professor Sinhamahapatra is actively involved in sponsored research, industrial consultancy and collaborative works.  He has completed about 30 sponsored projects funded by several reputed organizations which include BARC, ISRO, DRDO and Indian Railways, amongst others. He took the leading role in setting up an excellent computing facillity, a nodal centre of CFD, with the financial support from AR&DB, ADA and other organizations.  He is also involved in collaborative research and development with several aerospace industries and research agencies such as HAL, ADA, DRDL, GTRE and others.
+
+
+All Publications
+
+
+Unsteady aerodynamic calculations using three-dimensional Euler equations on unstructured dynamic grids
+by
+Sinhamahapatra K.P.  The Aeronautical Journal of the Royal Aeronautical Society 106 (1059) - (2002)
+
+Slosh dynamics of inviscid fluids in 2-dimensional tanks of various geometries using finite element method
+by
+Mitra S., Upadhyay P.P., and Sinhamahapatra K.P.  International Journal for Numerical Methods in Fluids 56 (9) - (2008)
+
+Numerical analysis of two-dimensional flow around two side-by-side circular cylinders at low Reynolds numbers
+by
+Singha S., Nagarajan K.K. and Sinhamahapatra K.P.  Physics of Fluids 28 (5) 053603-1,-21 (2016)
+
+Viscous Corrections on Wings in Incompressible Flow
+by
+Sinhamahapatra K.P. and Basu B.C.  The Aeronautical Journal of the Royal Aeronautical Society 94 (932) - (1990)
+
+Multi-Element Aerofoils in Viscous Flow
+by
+Sinhamahapatra K.P. and Basu B.C.  AIAA Journal 28 (5) - (1990)
+
+Incompressible Viscous Flow about Aircraft Configurations
+by
+Sinhamahapatra K.P., Singh N. and Basu B.C.  Journal of Aircraft 27 (2) - (1990)
+
+High-resolution numerical simulation of the flow about two cylinders in tandem at low Reynolds numbers
+by
+Singha S. and Sinhamahapatra K.P.  Journal of Fluids Engineering 132 (1) - (2009)
+
+Flow past a circular cylinder between parallel walls at low Reynolds number
+by
+Singha S. and Sinhamahapatra K.P.  Ocean Engineering 37 - (2010)
+
+Numerical Simulation of Shock-Vortex Interaction in Schardin's Problem
+by
+Halder Pabitra, De Sudipta, Sinhamahapatra K.P., Singh N.  Shock Waves 23 (5) - (2013)
+
+Slosh dynamics of liquid filled containers with submerged components using pressure based finite element method
+by
+Mitra S. and Sinhamahapatra K.P.  Journal of Sound and Vibration 304 (1-2) - (2007)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+International Symposium on Digital Libraries: Fostering Sustainable Development in Education
+Various Users, Participants
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+A LASER IGNITION SYSTEM FOR AIRCRAFT GAS TURBINE COMBUSTORS AND METHOD THEREOF
+by
+Joarder R., Pandey S. , S S. , Kumar A. , N S.  B., Sinhamahapatra K.  P.   - (2024)
+
+Journal
+
+Numerical Study on Mixing Characteristics of Circular and Non-Circular Jets
+by
+Sinhamahapatra K. P., Kumar C.  N. Defence Science Journal 74 206-215 (2024)
+
+Splitter plate based flow  control study for two square cylinders in tandem arrangement
+by
+Sinhamahapatra K. P., Dash S.  M., Sikdar P. , Sharma A. Ocean Engineering 281 1-20 (2023)
+
+Numerical study on mixing characteristics of symmetrical and asymmetrical twin jets
+by
+Sinhamahapatra K. P., Kumar N.  C. Journal of Mechanical Science and Technology 37 - (2023)
+
+A numerical study on the drag reduction and wake regime control of the tandem circular cylinders using splitter plates
+by
+Sikdar P., Dash S.  M., Sinhamahapatra K.  P. Journal of Computational Science 66 101927-101927 (2023)
+
+A numerical study on the drag reduction and wake regime control of the tandem circular cylinders using splitter plates
+by
+Sikdar P., Dash S.M., Sinhamahapatra K.P. Journal of Computational Science 66 - (2023)
+
+The effects of spacing to diameter ratio on mixing characteristics of circular and elliptical twin jets
+by
+Narendra Kumar C., Sinhamahapatra K.P. Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering  - (2023)
+
+A flexible forcing immersed boundary  scheme-based one-step simplified lattice Boltzmann method for two-dimensional fluid-solid interaction problems
+by
+Sikdar P., Dash S.  M., Sinhamahapatra K.  P. Computers & Fluids 265 1-17 (2023)
+
+Numerical Modelling of Wind Tunnel Internal Flow for CFD Assisted Design
+by
+Kesharwani S., Mistry C.  S., Roy S. , Roy A. , Sinhamahapatra K.  P. Journal of Institution of Engineers (India) Series C  - (2022)
+
+Dynamic analysis of fluid in 2-D prismatic tanks with triangular finite elements
+by
+Kumar A., Sinhamahapatra K.  P. International Journal of Fluid Mechanics Research 48 37-61 (2021)
+
+Experimental and numerical investigation of energy separation in counterflow and uniflow vortex tubes [Étude expérimentale et numérique de la séparation de l'énergie dans les tubes vortex à contre-courant et à courant parallèle]
+by
+Dutta T., Sinhamahapatra K.P., Bandyopadhyay S.S. International Journal of Refrigeration 123 9-22 (2021)
+
+Dynamic mode decomposition of supersonic turbulent pipe flow with and without shock train
+by
+Srinivasan G., Mahapatra S., Sinhamahapatra K.P., Ghosh S. Journal of Turbulence 21 1-16 (2020)
+
+Dynamic mode decomposition of supersonic turbulent pipe flow with and without shock train
+by
+Srinivasan G., Mahapatra S. , Sinhamahapatra K.  P., Ghosh S. Journal of Turbulence 21 - (2020)
+
+Investigation of the Influence of Convective Mach Number on Compressible Plane Jet Exhausting into Parallel Streams
+by
+Datta A., Sinhamahapatra K.P. Journal of The Institution of Engineers (India): Series C 99 401-412 (2018)
+
+Large-eddy simulation of shock turbulence interaction in supersonic diffuser flows
+by
+Mahapatra S., Kumar S. , Sinhamahapatra K.  P., Ghosh S. Journal of Turbulence 18 - (2017)
+
+Dynamics of rectangular tank with perforated vertical baffle
+by
+Kumar A. and Sinhamahapatra K.P. Ocean Engineering 126 384-401 (2016)
+
+Numerical analysis of characteristic features of shallow and deep cavity in supersonic flow
+by
+Poonkodi Sampath and Sinhamahapatra K. P. International Journal of Computational Fluid Dynamics 30 (3) 231-255 (2016)
+
+Numerical analysis of two-dimensional flow around two side-by-side circular cylinders at low Reynolds numbers
+by
+Singha S., Nagarajan K.K. and Sinhamahapatra K.P. Physics of Fluids 28 (5) 053603-1,-21 (2016)
+
+Numerical analysis on the heat and work transfer due to shear in a hot cascade Ranque-Hilsch vortex tube
+by
+Bej Nilotpala, Sinhamahapatra K.P. International Journal of Refrigeration 68 161-176 (2016)
+
+Damage potential of extreme wind events - Downburst and Tornado
+by
+Das K.K., Das H.R., Ghosh A.K., Sinhamahapatra K.P. Journal of Aerospace Engineering & Technology 6 (2) 28-46 (2016)
+
+Investigation of the Influence of Convective Mach Number on Compressible Plane Jet Exhausting into Parallel Streams
+by
+Data Abanti and Sinhamahapatra K.P. Journal of the Institution of Engineers, Series C 10.1007/s40032-016-0336-8 1-123 (2016)
+
+CFD study on the effects of viscous shear in a hot cascade Ranque-Hilsch vortex tube
+by
+Bej Nilotpala, Sinhamahapatra K.P. IOP Materials Science and Engineering 101 - (2015)
+
+Investigation of the influence of co-flow velocity ratio on a compressible plane jet exhausting into parallel streams
+by
+Datta Abanti, Sinhamahapatra K.P. Aerospace Science and Technology 45 - (2015)
+
+Vortex-Induced Vibration of a Circular Cylinder at Low and Subcritical Reynolds Numbers  Part 1: Low Reynolds Numbers
+by
+Singha S. and Sinhamahapatra K.P. Journal of Aerospace Engineering and Technology 5 (2) - (2015)
+
+Vortex-Induced Vibration of a Circular Cylinder at Low and Subcritical Reynolds Numbers  Part II: Subcritical Reynolds Number
+by
+Singha S. and Sinhamahapatra K.P. Journal of Aerospace Engineering and Technology 5 (2) - (2015)
+
+Exergy analysis of a hot cascade type Ranque-Hilsch vortex tube using turbulence model
+by
+Bej Nilotpala, Sinhamahapatra K.P. International Journal of Refrigeration 45 - (2014)
+
+Numerical and Experimental Investigation of Dry Thunderstorm Downburst using 3D LES
+by
+Das K.K., Ghosh, A.K., Sinhamahapatra K.P. International Journal of Applied Mathematics and Mechanics 10 (6) - (2014)
+
+Dynamics of Partially Filled Rectangular Rigid Tank with Surface Piercing Elements
+by
+Kumar A., Sinhamahapatra K.P. International Journal of Fluid Mechanics Research 41 (5) - (2014)
+
+Physical Simulations of Downburst and Tornado
+by
+Das K.K., Ghosh, A.K., Sinhamahapatra K.P. and Baruah B. International Journal of Applied Mathematics and Mechanics 10 (6) - (2014)
+
+CFD Study on the Effects of Nozzle Number on Turbulent Flow and Energy Separation in a Ranque-Hilsch Vortex Tube
+by
+Bej Nilotpala, Sinhamahapatra K.P. Applied Mechanics and Materials 465-466 - (2014)
+
+Interference Effect between Prismatic Buildings Subjected to Microburst Wind
+by
+Das K.K., Sinhamahapatra K.P., Ghosh A.K. Journal of Industrial Safety Engineering 1 (1) - (2014)
+
+Numerical Investigation of Three Dimensional Cavity Flow with a Curved Base using Space-Time Conservation and Solution Element Method
+by
+Poonkodi S., Srinivasan G., Sinhamahapatra K. P. Advances in Aerospace Science and Applications 2 (2) - (2013)
+
+Numerical Simulation of Low Reynolds Number Incompressible Flow over Two Side-by-Side Circular Cylinders
+by
+Singha S. and Sinhamahapatra K.P. Journal of Aerospace Engineering and Technology 3 (3) - (2013)
+
+Numerical Simulation of Shock-Vortex Interaction in Schardin's Problem
+by
+Halder Pabitra, De Sudipta, Sinhamahapatra K.P., Singh N. Shock Waves 23 (5) - (2013)
+
+Effects of Porous Internal Components on Liquid Slosh Dynamics, Journal of Porous Media
+by
+Kumar A., Sinhamahapatra K.P. Journal of Porous Media 16 (8) - (2013)
+
+CFD Analysis of Energy Separation in Ranque  Hilsch Vortex Tube at Cryogenic Temperature
+by
+Dutta T., Sinhamahapatra K.P. and Bandyopdhyay S.S. Journal of Fluids 2013 (562027) - (2013)
+
+Control of Vortex Shedding from a Circular Cylinder using Imposed Transverse Magnetic Field
+by
+Singha S. and Sinhamahapatra K.P. International Journal of Numerical Methods for Heat and Fluid Flow 21 (1) - (2011)
+
+Simulation of dry downburst wind using ANSYS
+by
+Das K.K., Sinhamahapatra K.P., Ghosh, A.K. and Das, H.R. International Journal of Advances in Science and Technology 2 (6) - (2011)
+
+Development of a numerical code for simulation of dry downburst using the impinging jet model
+by
+Das K.K., Sinhamahapatra K.P. and Ghosh A.K. International Journal of Applied Mathematics and Mechanics 7 (16) - (2011)
+
+Numerical investigation of gas species and energy separation in the Ranque  Hilsch vortex tube using real gas model
+by
+Dutta T., Sinhamahapatra K.P. and Bandyopdhyay S.S. International Journal of Refrigeration 34 (16) - (2011)
+
+Numerical Investigations of Supersonic Wake of a Wedge Using AUSM+ Scheme on Unstructured Grid
+by
+Halder Pabitra, Sinhamahapatra K.P., Singh N. Journal of Applied Mathematics and Mechanics 7 (11) - (2011)
+
+Numerical Simulation of Axisymmetric Cold Jets Using k-ε Turbulence Model
+by
+Upadhyay P.P., and Sinhamahapatra K.P Journal of the Institution of Engineers 92 - (2011)
+
+Experimental and Numerical investigation of the downburst wind profiles on different surfaces
+by
+Das K.K., Sinhamahapatra K.P. and Ghosh A.K. International Journal of Engineering Science and Technology, 3 (6) - (2011)
+
+Experimental and Numerical simulation of the translational downburst using impinging jet model
+by
+Das K.K., Sinhamahapatra K.P. and Ghosh A.K. International Journal of Engineering Science and Technology 3 (6) - (2011)
+
+Physical simulation of dry microburst using impinging jet model with swirl
+by
+Das K.K., Sinhamahapatra K.P. and Ghosh A.K. International Journal of Engineering Science and Technology, 3 (5) - (2011)
+
+Type-VI and Type-V Shock-Shock Interactions on Double-Wedge Geometries Using AUSM+ on Unstructured Grid
+by
+Halder Pabitra, Sinhamahapatra K.P., Singh N. International Journal of Hypersonics 1 (4) - (2010)
+
+Flow past a circular cylinder between parallel walls at low Reynolds number
+by
+Singha S. and Sinhamahapatra K.P. Ocean Engineering 37 - (2010)
+
+Comparison of different turbulence models in predicting the temperature separation in a Ranque  Hilsch vortex tube
+by
+Dutta T., Sinhamahapatra K.P. and Bandyopdhyay S.S. International Journal of Refrigeration 33 - (2010)
+
+Influence of various internal components on liquid slosh dynamics by finite element method
+by
+Mitra S., Kumar A. Khoo B.C. and Sinhamahapatra, K.P. International Journal of Fluid Mechanics Research 37 (4) - (2010)
+
+Investigation of the Axisymmetric Microburst Flow Field
+by
+Das K.K., Sinhamahapatra K.P. and Ghosh A.K. Journal of Wind and Engineering 7 (1) - (2010)
+
+High-resolution numerical simulation of the flow about two cylinders in tandem at low Reynolds numbers
+by
+Singha S. and Sinhamahapatra K.P. Journal of Fluids Engineering 132 (1) - (2009)
+
+Slosh dynamics of inviscid fluids in 2-dimensional tanks of various geometries using finite element method
+by
+Mitra S., Upadhyay P.P., and Sinhamahapatra K.P. International Journal for Numerical Methods in Fluids 56 (9) - (2008)
+
+2D simulation of fluid-structure interaction using finite element method
+by
+Mitra S. and Sinhamahapatra K.P. Finite Elements in Analysis and Design 45 (1) - (2008)
+
+Dynamics of Liquid inside a Container in Three Dimensions by Pressure Based Finite Element Method
+by
+Mitra S. and Sinhamahapatra K.P. International Journal of Dynamics of Fluids 4 (1) - (2008)
+
+Slosh dynamics of liquid filled containers with submerged components using pressure based finite element method
+by
+Mitra S. and Sinhamahapatra K.P. Journal of Sound and Vibration 304 (1-2) - (2007)
+
+Control of separation and vortex shedding from a bluff body using imposed magnetic field
+by
+Singha S., Sinhamahapatra K.P., and Mukharjea S.K. Journal of Fluids Engineering 129 (5) - (2007)
+
+A Fluid-Solid Finite Element Method for the Analysis of Reactor Safety Problems
+by
+Mitra S., Kumar A., and Sinhamahapatra K.P. Annals of Nuclear Energy 33 (8) - (2006)
+
+Unsteady aerodynamic calculations using three-dimensional Euler equations on unstructured dynamic grids
+by
+Sinhamahapatra K.P. The Aeronautical Journal of the Royal Aeronautical Society 106 (1059) - (2002)
+
+Status of CFD activities at IIT Kharagpur
+by
+Sinhamahapatra K.P., Laha M.K., Singh N.S., Bandyopadhyay G.B., and Ghosh A.K. The Journal of the Aeronautical Society of India 50 (4) - (1998)
+
+Two-dimensional implicit flux-split steady and unsteady Euler calculations using Unstructured moving grids
+by
+Sinhamahapatra K.P. and Singh N. The Aeronautical Journal of the Royal Aeronautical Society 101 - (1997)
+
+The Solution of the Navier-Stokes Equations for Two Dimensional Compressible Flows Using a Simple Second Order Accurate Algorithm
+by
+Sinhamahapatra K.P. The Aeronautical Journal of the Royal Aeronautical Society 97 - (1993)
+
+Incompressible Potential Flow Calculation about Harmonically Oscillating Three-dimensional Configurations
+by
+Sinhamahapatra K.P. and Singh N. The Journal of the Aeronautical Society of India 44 (3) - (1992)
+
+Incompressible Viscous Flow about Aircraft Configurations
+by
+Sinhamahapatra K.P., Singh N. and Basu B.C. Journal of Aircraft 27 (2) - (1990)
+
+Lift and Pitching Moment Measurement on a Swept Tapered Wing under Oscillatory Vertical Gusts
+by
+Sinhamahapatra K.P. and Basu B.C. The Journal of the Aeronautical Society of India 42 (2) - (1990)
+
+Multi-Element Aerofoils in Viscous Flow
+by
+Sinhamahapatra K.P. and Basu B.C. AIAA Journal 28 (5) - (1990)
+
+Viscous Corrections on Wings in Incompressible Flow
+by
+Sinhamahapatra K.P. and Basu B.C. The Aeronautical Journal of the Royal Aeronautical Society 94 (932) - (1990)
+
+Conferences
+
+Numerical investigation of parallel twin jet with equal and unequal nozzle pressure ratios
+by
+Chitimada N., Sinhamahapatra K.  P. AIAA SciTech Forum 2024  1-10 (2024)
+
+A CFD Study on Mixing Characteristics of Non-Circular Twin Orifice Jets
+by
+Sinhamahapatra K. P.,  Kumar N.  C., Chandiramani P.  N., Pranaykumar S. AIAA SCITECH 2023 Forum  doi.org/10.2514/6.2023-1616- (2023)
+
+Flow field characteristics of a subsonic single jet vs twin jet
+by
+Chitimada N., Sinhamahapatra K.  P. 15th International Symposium on Experimental and Computational Aerothermodynamics of Internal Flows  1-12 (2023)
+
+Effects of nozzle pressure ratio on mixing characteristics of underexpanded sonic twin jets
+by
+Chitimada N., Sinhamahapatra K.  P. 34th International Symposium on Shock Waves  1-14 (2023)
+
+FEM analysis of fluid motion in composite axisymmetric tanks
+by
+Sinhamahapatra K. P.,  A.  K. Global Conference on Naval Architecture and Ocean Engineering 2022  - (2022)
+
+Investigation on Ranque Hilsch Vortex Tube Using Different Turbulence Models
+by
+Singh S., Sinhamahapatra K.P., Bej N. Lecture Notes in Mechanical Engineering  237-244 (2021)
+
+Lattice Boltzmann Simulations of a Lid-Driven Cavity at Different Moving Lengths of the Top Lid
+by
+Sikdar P., Dash S.M., Sinhamahapatra K.P. Lecture Notes in Mechanical Engineering  203-211 (2021)
+
+The Effects of Spacing to Diameter Ratio on Mixing Characteristics of Twin Jets
+by
+Narendra C. K., Sinhamahapatra K.  P. 47th National Conference on Fluid Mechanics and Fluid Power  1-8 (2020)
+
+Lattice Boltzmann Simulations of a Lid-Driven Cavity at Different Moving Lengths of the Top Lid
+by
+Dash S. M., Sikdar P. , Sinhamahapatra K.  P. 46th National Conference on Fluid Mechanics and Fluid Power  53.1-53.5 (2019)
+
+Lattice Boltzmann Simulations of a Lid-Driven Cavity at Different Moving Lengths of the Top Lid
+by
+Sikdar P., Dash S.  M., Sinhamahapatra K.  P. 46TH National Conference on Fluid Mechanics and Fluid Power (FMFP-2019)  1-4 (2019)
+
+Three dimensional investigation on energy separation in a Ranque-Hilsch vortex tube
+by
+Bej N., Chaubdar P. , Pandey A. , Sinhamahapatra K.  P. 7th International Conference on Advances in Energy Research (ICAER 2019  164.1-164.7 (2019)
+
+Numerical study on the effects of conical angle on the performance of a vortex tube
+by
+Bej N., Chaubdar P. , Sinhamahapatra K.  P. 21st Annual CFD Symposium  9.1-9.6 (2019)
+
+Near Field Effects of Micro-Vortex Generators in Supersonic Intake
+by
+G. H., Sinhamahapatra K.  P., Kaushik M. 2nd National Aerospace Propulsion Conference  - (2018)
+
+Design aspects of large diameter, low speed axial flow fan for wind tunnel application
+by
+Mistry C. S.,  Kesharwani S. , Roy S. , Roy A. , Sinhamahapatra K.  P. ASME GT India  1-10 (2017)
+
+Dynamic analysis of Coaxial Annular cylindrical tank
+by
+Kumar A., Sinhamahapatra K.  P. 5h International Conference on Ship and Offshore Technology ICSOT 2017  ETAE 2017-1561-ETAE 2017-15 (2017)
+
+Large eddy simulation of supersonic intakes using  fth order free-stream preserving WENO scheme
+by
+G S., Sinhamahapatra K.  P. 23rd AIAA Computational Fluid Dynamics Conference  201736141-201736148 (2017)
+
+Shock Boundary Layer Interaction Control in Supersonic Intake using Cavity with Porous Surface
+by
+Kaushik M., Sinhamahapatra K.  P., Gunasekharan H. 35th AIAA Applied Aerodynamics Conference  - (2017)
+
+Shock Boundary Layer Interaction Control in Supersonic Intake using Cavity with Porous Surface
+by
+G. H., Kaushik M. , Sinhamahapatra K.  P. 35th AIAA Applied Aerodynamics Conference  - (2017)
+
+Shock Boundary Layer Interaction Control in Supersonic Intake using Cavity with Porous Surface
+by
+G. H., Kaushik M. , Sinhamahapatra K.  P. 35th AIAA Applied Aerodynamics Conference  - (2017)
+
+Shock-Boundary Layer Interaction Control using Innovative Micro-Vortex Generators in Supersonic Intake
+by
+G. H., Kaushik M. , Sinhamahapatra K.  P. 47th AIAA Fluid Dynamics Conference  - (2017)
+
+Shock-Boundary Layer Interaction Control using Innovative Micro-Vortex Generators in Supersonic Intake
+by
+Kaushik M., Sinhamahapatra K.  P., Gunasekharan H. 47th AIAA Fluid Dynamics Conference  - (2017)
+
+Micro-vortex Generator Controlled Shock-Boundary Layer Interactions in Supersonic Intake
+by
+Kaushik M., Sinhamahapatra K.  P., Gunasekharan H. 31st International Symposium of Shock Waves (ISSW31)  - (2017)
+
+New Design of a Compact Mixing Chamber of Hot Blast Stove
+by
+Dutta T., Sinhamahapatra K.  P. AIST 2017  903-913 (2017)
+
+Book
+
+Aerospace and Associated Technology
+by
+Sinhamahapatra K. P., Ghosh A. , Joarder R. , Hota S.   - (2022)
+
+Edited Volume
+
+Conference Proceedings
+by
+Ghosh A., Sinhamahapatra K.  P., Joarder R. , Hota S. Proceedings of the Joint Conference of ICTACEM 2021, APCATS 2021, AJSAE 2021 and AeSI 2021  1-400 (2022)
+
+Book of Abstracts
+by
+Ghosh A., Sinhamahapatra K.  P., Joarder R. , Hota S. Joint Conference of ICTACEM 2021, APCATS 2021, AJSAE 2021 and AeSI 2021  1-211 (2021)
+
+Book Chapter/Section
+
+Lecture Notes in Mechanical Engineering
+by
+Humrutha G., Sinhamahapatra K.P., Kaushik M. Near-field effectiveness of the sub-boundary layer vortex generators deployed in a supersonic intake  383-393 (2021)
+
+Micro-vortex Generator Controlled Shock-Boundary Layer Interactions in Supersonic Intake
+by
+G. H., Kaushik M. , Sinhamahapatra K.  P. 31st International Symposium on Shock Waves 1  - (2019)
+
+Advances in Fluid Mechanics VI, Transaction of the Wessex Institute
+by
+Sengupta S. and Sinhamahapatra K.P. A parallel computing framework and a modular collaborative CFD workbench in Java  - (2006)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DEVELOPMENT OF A THREE DIMENSIONAL UNSTEADY IMPLICIT HYPERSONIC VISCOUS TURBULENT FLOW SOLVER ON AN UNSTRUCTURED GRID
+AXISYMMETRIC AND NON AXISYMMETRIC, SUBSONIC AND SUPERSONIC JET AERODYNAMICS/AEROACOUSTICS USING THE THREE DIMENSIONAL NAVIER STOKES/EULER COUPLED SIMULATION
+LARGE EDDY SIMULATION OF TRANSONIC AND SUPERSONIC CAVITY FLOW FIELDS
+STUDY OF FLOW STRUCTURES AND ASSOCIATED IN A WEAPON BAY CAVITY USING LES.
+UPGRADATION OF THE ASSOCIATE NODE FOR CFD AT IIT KHARAGPUR
+LARGE EDDLY SIMULATION OF AURA-TYPE FLYING WING CONFIGURATIONS WITH DRAGEROUS AT OPERATING SPEED RANGE
+Wind tunnel testing of scaled down models of railway locomotive
+Estimation of acoustic load in AMCA weapon bay and hinge moment on doors
+Aerodynamics Modeling of Chaff Bloom
+Aerodynamics modeling of chaff bloom
+Numerical study on electro-hydrodynamics of immiscible or miscible fluids with conductivity gradient
+Numerical prediction of flow field, fountain flow and associated noise in supersonic impinging twin jet
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A Study on the Propulsion Performance of Turbulence Flapping Airfoils
+Aerodynamic design of traction rolling stock with speed potentials of 250 km/h upgradeable up to 350 km/h
+ANALYSIS AND DEVELOPMENT OF CONCEPTUAL DESIGN METHODOLOGIES FOR AIR COLLECTION AND ENRICHMENT SYSTEM OF AIR BREATHING PROPULSION - PHASE II
+Development of a numerical scheme to study the aerodynamics of chaff cloud
+Experimental Investigation of a Low Aspect Ratio Rigid Wing Executing Main Flapping Pitch and Heave Motions
+Investigation on the Distribution of Absorbed Energy After a Laser Induced  Breakdown in Quiescent Air
+LES of shock-turbulence interaction in supersonic pipe & diffuser flows
+LES SIMULATION ON HIGH SPEED REACTING FLOWS FOR SCRAMJET COMBUSTOR FLOW FIELD
+SETTING UP OF AR&DB S ASSOCIATE CENTRE FOR CFD AT IIT KHARAGPUR
+Study of Double Pulse Laser Ignition of an Atomized Fuel-air Mixture
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Arun Kumar (2018)
+
+Area of Research:
+Fluid-Structure Interaction
+
+Thesis Title:
+FEM Analysis of Slosh Dynamics in Various Tanks with Solid and Porous Internal Elements
+
+
+
+
+
+Chitimada Narendra Kumar (2024)
+
+Area of Research:
+Jet aerodynamics and aeroacoustics
+
+Thesis Title:
+Numerical and Experimental Investigation on the Mixing Characteristics of Circular and Non-Circular Twin Jets
+
+
+
+
+
+G Srinivasan (2019)
+
+Area of Research:
+Large Eddy Simulation
+
+Thesis Title:
+Large Eddy Simulation of High Reynolds Number Supersonic Flow in Intake and Open Cavity
+
+
+
+
+
+Nabanita Das (2019)
+
+Area of Research:
+Flow stability and transition
+
+Thesis Title:
+Linear Stability Analysis of Some Selected Incompressible and Compressible Flows
+
+
+
+
+
+Nilotpala Bej (2016)
+
+Area of Research:
+Computational Fluid Dynamics
+
+Thesis Title:
+Numerical studies on the performance enhancement of a Ranque-Hilsch vortex tube
+
+
+
+
+
+Poonkodi  S (2015)
+
+Area of Research:
+Transonic and Supersonic Cavity flows
+
+Thesis Title:
+Numerical Simulation And Analysis of Supersonic Flow Past Open Cavities
+
+
+
+
+
+Prabir Sikdar (2024)
+
+Area of Research:
+Fluid-Structure Interaction
+
+Thesis Title:
+Splitter Plate-based Passive and Active Flow Control Study for Tandem Cylinders of Different Geometrical Shapes using a novel Flexible Forcing Immersed Boundary Scheme-based One-step Simplified Lattice Boltzmann Method
+
+
+
+MS
+Students
+
+
+
+Abanti Datta (2015)
+
+Area of Research:
+Computational Fluid Dynamics
+
+Thesis Title:
+Investigation of the influence of convective Mach number and velocity ratio on compressible plane jet exhausting into parallel streams using direct numerical simulation
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+9
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

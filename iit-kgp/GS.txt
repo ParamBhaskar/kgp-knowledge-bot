@@ -1,0 +1,841 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+G.S Sanyal School of Telecommunication
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+The School was set up on Nov. 8, 1996 and was named in the honour of a distinguished faculty member and a former Director of the Institute, Prof. G. S. Sanyal. One of our illustrious alumnus and a successful entrepreneur Mr. Arjun Malhotra, had a vision of Telecommunication needs and its growth potential in India. Mr. Malhotra and his wife, Mrs. Kiran Malhotra, made an invaluable endowment for set
+...
+Read More
+
+
+The School was set up on Nov. 8, 1996 and was named in the honour of a distinguished faculty member and a former Director of the Institute, Prof. G. S. Sanyal. One of our illustrious alumnus and a successful entrepreneur Mr. Arjun Malhotra, had a vision of Telecommunication needs and its growth potential in India. Mr. Malhotra and his wife, Mrs. Kiran Malhotra, made an invaluable endowment for setting up the School of Telecommunications, to function as a center of excellence in the field of communication technology. It was conceived to fulfill the needs of education, research, technology development and training. The school has been assigned a role to collaborate with industry, academia, professional bodies etc. and function through various innovative means. 
+
+Following are the specific objectives of the School: 
+To take up research activities through M.S., Ph.D. and post-doctoral research programmes in order to keep pace with the advances in the area of telecommunications.
+To take up sponsored and consultancy projects from industries and government agencies.
+To offer general and specific tailor made training programmes on current topics.
+To set up laboratories and test facilities.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/GS?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, /9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCACNAGkDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3PTAF0u1UdolH6Crfaq9kMWNuPSNR+gqxQSFJmkzXD+OviDa+F4Gt4GSXUSOEzwnXk0N21D0On1bXdN0O28/ULuOBewZuW+g7151qPxx0mNHWwsridwdoZ8Kv165rxbxB4j1PXr4y6heTSk8Km/IB46DoB9PfrTrW2kgXyowcuC5cnaG/2ev+eam7ZSienj4y6sB57afF5efu5I4OcfqR/nmsi6+LHiSaZpEuUg+8dgQbQOOP85rg5YrrOGuQNqZVCMY57c49e1VJ47x7dthLtnGcYx6fXI61HNbdlqB774A+KUevyvZavLBDcKAY5MhVfsR9a9OR1ddyMGB7g5r4jjS4hmDLvjZSCSWwAfr1znPr1/GvSPBvxH1fRZoopJ2ntsgSRTMWCj1BPTv7e1UpCcbH0vRWVoetWuv6VFfWrAo4wy/3T3BrVqzMSil4ooGQ2wxbRD/YA/SpaZCP3Kf7o/lT6GJbGbrupro+i3d82P3SEqPU9v1xXyhrOpzavrM19dEuzSswOeD6CvoP4uXb2vgibYCTI4XA78H+uK+ZrS8k2RkRbmEhJYn1zgfmcf54lvUuK7HSW9q18zRFVVIwFyAMk4/lzXRaf4RtSqtDuV+Mtuznqai0azdbeJWGXIGT1yenf6V3OmabKEGTjODXDVqu9kehRoqyuYsXhiBMtIDI3q547dulMfQckbSoCtuGB+Vdp5IT5SMkVVlhLA7Bms+ZvVs6FTitked6roKFScEH+8AciuTa0Fsty80hXywVDA8kEdvfp+dep6jauq4IBzXnPiXRGnf7ZE4DJ1Vvunt1/KtKNR3s2YV6emh6H8DNeeW5u9LkLENH5q7hg5BAOfwx+Ve49q+Y/hS5s/HOnANgyMyOOnJU4xz06V9Niu+Ox5slqLRRS0xEcQxEo/2RT6ZH/q1+gp9ALY4/4kaW2qeELlExuj+f8MEf1r5t0TTZ5tfe2nXAibe3oTgAH8q+sdcZo9EvJFj8wrEzbfUAc14FY6aLfxHNIcjzoxIR2AyMcfT+dZVXY1pRuyxbxXPn+apWOJDxk4PHfvWwNQ1a0C+VErxn+IN2/Go5bNG1GB5Y3ls1OXjQ4J/z9a09K0gJHdP580oJ/ceYxAjGSckcg+nauWDUludsk46l/TdWF9Fsni2yA/N9B2qlqGsvHM0VpCWkGAOOM1nwSNHqcxjJCctx2+lS2eLi9YuSQxxnOO/OM55+tZX96xtq43K9zLqV1b75I4kY5HzuP6VgT201xFNBOpG5Ths5BFdNd6bEmoXTXNzctZlWMEaklwxxjPbA/wAiqlpC/wBizOB5g6cdq0m0nozCMW9TmvhhpV1P8QLZcMRbu0rnPZRjP0z/AJ9fpkdK8l+FthIuu6nfJAvkPmMyk8ghhwB+H8vWvWu1dsPhRwzVpMWiiirIGpwgHsKWkT7g+gpaA6FXUIRPp9zEf44mU/iDXjM0cEUdtKDmc7kbI5wCMD9K9ucbkK+oxXhmrReRdzKh3GO5cfQc1hWTa0NqDtLU6DTPLKgSfMcVozwloW2DbHjNc/pMw8wMTgfhWre67DBbum4YAwx7V53K7nqxnHluZulWT3Etw4KbjkHccEDFGnW4N48KEHHIPrWNZ6mGmuJY4ZUVvlDKD8wx0P1qfQ9Yjtb0qyGFgxKI5OSD161o6TtchVlsdcYUdMTDlR1IzWBfrGj4Q/LnGK3ZNThniLJgHoy571yd5IWdsE5zxzUKL5ki6ko8l0ei+BbdLXT5khIMbsJTj+83WuurkvAUIi0eRvmy0gGT7KOldbXp01aKTPIqW5nYWiikrQgRfuinU0dBTqGJBXE+PdFim0WS+t7eNZ4XEjsqjLDocnHPXvXbVHJGk0bRuoZGGCD0IpNX0GeF6dcBW2g9ferFzbCaPeJOd2cdc/nTfFWnDQdYuYLYnygVdP8AZUis611EToCXzxya4pwcZXR206ilFI6Swi3wgebtI9uenBqlqNiJX2M4cqDhivT9eKn08R3CrkswIzgtgZqDUp47ZmVXPC5xRZ2uaua2sRoDbA/vNzYAPHt1q94Y04at4ihR1DRofNkGOoHTP1NcjPqWx1Utl25HPau9+HGoQQ6hLBNkS3KjYx6cZOPxBqqcPfTZjUnaFkenxxpEgRFCqBgADAAqSiiuw4wooooEIOlLTR0FKaA6C1WvbyKxtJLiZsIg5qlqGv6dp2UmuA0vaJOWP+H41xXiHxA2rRKkOUg7Kecn1P4f401G4mzmvEOoyapqv2mXgyZAHoOmK5270y5tXNxZDdE33k/HrW3fxq+0pn5eSfTjp78H8qtWxDRbGAIPeuXE3hJNHXhkpRaZy0WtTwrt8t42PBBIBqK41OW6xtV3b0Azj/CuubS4hz5QdCRlev6UqaZEGDLCqj2A/SslURq6UrnNaPoc8sjXF2CMHIHYCtK3me01i3eAlXRsqRxg56/lW4UCR7VXA9Ky54ESaJvuljjPpkdaKcnKouwVaajTfc9g0fW7XU7SFlmQTMozGTg5+lawwa8XSZ0QSAmPCggg9snp6dq2rDxhqNoCGlE6KcYfn9etei4djzVKx6dRXM6d40067AWdjA5HUj5T+XIrY/tjTv8An9g/7+CpsyuZFDVfFelaTGwkuFkmA4ijO4598dK4XUvG+oakjrHst7cEbkXlipzjn8q5NYvNKM7FhISBnqDU8aKux27Eq2fQ5/lkVqoaEORaim8yQFnLGQZyfx/wqaKRBIQpPygAYILADgHH9P8AGqYiQXCxkDgkK3pkDGfzNJJCt4khC4YAkcYIORyD1H86uyJNBVSeMlSGQ+g4Prj09aeLV4sMOQRToW328ckZUoyblIxnpn064q5p9w0m6CVMMc7GPG4CuTGU3KN10OzBzSlZ9RYvMCglc/1qTLSnaF5I7VqW0RixvUFW9qlfZGeB75rylqeskYi2bu+CcAdaxNSO++KAYiQ7Dz29fz/nW7qmpiyTZH80rckenBrlXfzt5OSwG4hT+Nd2EpO/M0cGMqxtypmghLhZXyNx4X2FROpjXaxADc/e4U9qhdp43DpPneBsRlAHB6ZHI6+p+hpJZvPtVOCGAbIIGVI5I/z2r0rHmCudpJPbr7cH/Ef5FS7/APaX/viqvmD7Sh/57rtJ/T+lR+S/94fmKLIVgaQDzFxgxSBx9P8AJqRiHBVc4kAI9uB/hUccQLo5ziVNv1OAf8amhUqiP/cJBH5j/CnpuURSSupSZMnK46Z5H/6hV+1QJKXBGG549zUUQVMxORncSPxNPt1aEord8deeeKZIsYeGJDGwCsx3r2Pf8/f+dXlvIo5kVWkDxjdIT0IHYAe/sKot/qMZGEkIP5U6QjzrkEfwg8ZHWk0mrME2ndHV2upC+gXoGAywB74qtqerrbqIIV3SkDLdlHrXMy3f9m2/2iLeFjjG7YMk847/AOeakW5EsZkVPnZRId4PcHsen864vqi579Dv+uS9nbqE2WXLv5kucuSTjA7j/H+dQeUQqshUsMEjHUc81ZM4+bcWIjxtB7g/596iMZhJaPJ8s5HHVTg/412xSWxxNt6sYYNkbQhskAMhHsMH9cUxIdxVhjEhwx9CQQf5CpGV4wpznyznJ7hsf4Go3Z1WUeuJE9hnP8jTZIzbtiQk5MTjcB2+Y/8A1qjy/wDeP/fVPEgM54O2QLx+QNW/IT2/SpAqOD5EJUn5WDfkKVtx80LnEi71x68f/Xp4+7Ef9vGPwqVYwgi5JMb7M+ozVJBchCNcKsqMcsdvJ6HaKfulmjJIOY8nOPUU2cGCQxo2F+9+OcVdwFFxgfwr/I07WArOWYTIvG8CQcd8mgsWkjckkSKF6D1x/WpNoMlsTyXjIOfxpEjBgtyf+e39aLIGx6KGtpCy5wgx/P8ApU2E+2kEDHl4/p/WiBQ9pGD/ABwjP4CmXJ2NFIPvFBnP+8KLBciVFcKCeqlT+ppscivIiN/EhU/UZqwOR/uyYH4gVUZfLWRweVmwPyo6ATowZUB6OhHXqRmoQD+4JPrGx/DH9KjLlCR12SEZ9aJXZfPweUl3A9+tK1wEMW2MFuHQMv5N1pn233emTyst2e4JIx+ANT/Y4f7tKwH/2Q=="/>" alt="faculty">
+
+
+
+
+
+
+Prof. Goutam Das
+Chairperson of the School
+
+
+suvra@gssst.iitkgp.ac.in
+
+
++91-3222-282266									  |
++91-3222-282266
+
+
+
+
+
+Telecommunication is a fast evolving field with continuous innovations taking place across the globe. In this context G. S. Sanyal School of Telecommunication was set up for taking forward research in telecommunication independently and exclusively. It is our endeavour to make our contribution towards that end and continue to fulfil the goals that
+...
+Read More
+
+
+Telecommunication is a fast evolving field with continuous innovations taking place across the globe. In this context G. S. Sanyal School of Telecommunication was set up for taking forward research in telecommunication independently and exclusively. It is our endeavour to make our contribution towards that end and continue to fulfil the goals that was intended for this school. We strive to excel in the areas ranging from signal processing to communication networking and make a mark in the world of telecommunication.
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+
+
+
+
+Hardware Laboratory
+Mspc Lab
+Network Lab
+Project Lab
+
+
+
+
+
+5G/6G Communications
+6G communications
+AI enabled Wireless
+Biomedical Signal Processing
+Cellular Networks
+Cognitive Radio Networks
+Computer Communication and Networks
+Millimeter Wave Systems
+MIMO Wireless Communications
+Neuronal Communications
+Optical Communication and Networks
+Physical Layer communication theory
+Quantum Signal Processing
+Radio Access Network
+Sensor Networks
+Short Range Communications
+Telecommunication Systems and Networks
+Terahertz Communications
+THz communication
+Wireless Communications
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+5
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

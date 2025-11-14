@@ -1,0 +1,1176 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+Professor
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-283512
+
+
+mrityun@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+VLSI Signal Processing
+
+Compressed Sensing
+
+Applied Linear Algebra
+
+Digital and Adaptive Signal Processing
+
+Graph Signal Processing
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+The research interests of Prof. Chakraborty include Digital and Adaptive Signal Processing, VLSI Signal Processing, Compressive Sensing, Applied Linear Algebra and DSP applications to communications, speech and audio processing.  The major contributions made by him in these are as follows :
+
+A. He has been the first to show how the block floating point (BFP) data format which provides floating-point like high dynamic range at fixed-point like low complexity, can be used for realizing adaptive filters. This is a major breakthrough, as before this, the usage of BFP was limited only to fixed coefficient filters.
+
+B. He made a seminal theoretical contribution by showing that for multitonal signals, the filter weights in LMS-based adaptive filters can actually converge to their optimal values
+absolutely
+and not just in mean unlike for general signals.
+
+C. In compressive sensing (CS), he developed new upper bound relations for convergence of the generalized orthogonal matching pursuit.  Recently, he has determined iteration bounds for convergence of two important CS recovery algorithms, namely, CoSaMP and subspace pursuit.
+
+D. He has been the first to introduce CORDIC and also canonic-signed-digit format to reduce multiplicative complexities substantially in adaptive filters.
+
+E. His latest contributions include development of novel sparse adaptive filters based on convex combination and L1 norm regularization principles.
+Apart from the above, his other contributions include development of novel adaptive filters for estimating and tracking the delay of sinusoids for applications in radar and sonar, pipelined architectures for adaptive decision feedback equalizers, new algorithms for multichannel ARMA modeling and filtering, and fast algorithms for cyclostationary processes.
+
+
+
+All Publications
+
+
+``On the Number of Iterations for Convergence of CoSaMP and Subspace Pursuit Algorithms"
+by
+Satpathi S., Chakraborty M.  Journal of Applied and Computational  Harmonic Analysis 43 568-576 (2017)
+
+A New Adaptive Filter for Estimating and Tracking the Delay and the Amplitude of a Sinusoid
+by
+Chakraborty M.  IEEE Transactions on Instrumentation and Measurement  3049-3057 (2010)
+
+Sparse Adaptive Filtering by an Adaptive Convex Combination of the LMS and the ZA-LMS Algorithms
+by
+Das B. K., Chakraborty M.  IEEE Transactions on Circuits and Systems, Part I  1499-1507 (2014)
+
+A Block Floating-Point Treatment to the LMS Algorithm :  Efficient Realization and a Roundoff Error Analysis
+by
+Mitra A., Chakraborty M. , Sakai H.  IEEE  Transactions on Signal Processing  4536-4544 (2005)
+
+Convergence Analysis of a Complex LMS Algorithm with Tonal Reference Signals,  M. Chakraborty and H. Sakai
+by
+Chakraborty M., Sakai H.  IEEE  Transactions on Speech and Audio Processing  286-292 (2005)
+
+Improving the Bound on the RIP Constant in Generalized Orthogonal Matching Pursuit
+by
+Satpathi S., Das R.  L., Chakraborty M.  IEEE  Signal Processing Letters  1074-1077 (2013)
+
+An Efficient Algorithm for Solving General Periodic Toeplitz Systems
+by
+Chakraborty M.  IEEE Transactions on Signal Processing  784-787 (1998)
+
+On Convergence of Proportionate-Type Normalized Least Mean Square Algorithms
+by
+Das R. L., Chakraborty M.  IEEE Transactions on Circuits and Systems, Part II 62 491-495 (2015)
+
+An Improved L0-RLS Adaptive Filter
+by
+Das B. K., Chakraborty M.  IET Electronic Letters 53 1650-1651 (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Data Acquisition, Learning and Decision Making under Resource Constraints in Large Scale Wireless Sensor Networks
+Scheme for Promotion of Academic and Research Collaboration (SPARC), Apex Committee of SPARC, Ministry of Education
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Ketan Atul Bapat
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+Samparka Sanyal
+
+Area of Research:
+Signal Processing and Applications
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+INAE Chair Professor
+
+Chair, DSP TC,IEEE CAS Society
+
+Distinguished Lecturer(APSIPA)
+
+Fellow (INAE)
+
+Fellow (NASI)
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Achieving near-optimal oracle complexity in decentralized stochastic optimization with channel noise
+by
+Mukherjee S., Chakraborty M. IEEE Transactions on Control of Network Systems  - (Accepted/In-Press)
+
+Co-operative Base Line Interferometer for SWaP Optimized Direction Finding Receivers
+by
+Samanta S., Chakraborty M. IEEE Transactions on Aerospace and Electronic Systems 60 280-290 (2023)
+
+Deterministic and randomized diffusion   based iterative generalized hard thresholding (DiFIGHT) for distributed   recovery of sparse signals
+by
+Mukhopadhyay S., Chakraborty M. IEEE Transactions on Signal and   Information Processing over Networks 8 25-36 (2022)
+
+Deterministic and Randomized Diffusion based Iterative generalized Hard Thresholding (DifIght) for Distributed Sparse Signal Recovery
+by
+Mukhopadhyay S., Chakraborty M. IEEE Transactions on Signal and Information Processing over Networks 8 25-36 (2022)
+
+A two stage generalized block orthogonal   matching pursuit (TSGBOMP) algorithm
+by
+Mukhopadhyay S., Chakraborty M. IEEE Transactions on Signal   Processing 69 5846-5858 (2021)
+
+A  Two Stage Generalized Block Orthogonal Matching Pursuit (TSGBOMP) Algorithm
+by
+Mukhopadhyay S., Chakraborty M. IEEE Transactions on Signal Processing 69 5846-5858 (2021)
+
+A modified multiple OLS (m2OLS) algorithm for signal recovery in compressive sensing
+by
+Mukhopadhyay S., Satpathi S., Chakraborty M. Signal Processing 168 - (2020)
+
+``A Modified  Multiple OLS (m²OLS) Algorithm for Signal Recovery in Compressive  Sensing"
+by
+Mukhopadhyay S., Satpathi S. , Chakraborty M. Signal Processing 168 - (2020)
+
+Improving the Performance of Multitask Diffusion APA via Controlled Inter-Cluster Cooperation
+by
+Gogineni V.C., Chakraborty M. IEEE Transactions on Circuits and Systems I: Regular Papers 67 903-912 (2020)
+
+``Improving the Performance of Multitask Diffusion APA with Controlled Inter-cluster Cooperation"
+by
+Gogineni V. C., Chakraborty M. IEEE Transactions on Circuits and Systems, Part I 67 903-912 (2020)
+
+An Adaptive Convex Combination of APA and ZA-APA for Identifying Systems having Variable Sparsity and Correlated Input
+by
+Gogineni V. C., Das B.  K., Chakraborty M. Digital Signal Processing 82 118-132 (2018)
+
+An Improved L0-RLS Adaptive Filter
+by
+Das B. K., Chakraborty M. IET Electronic Letters 53 1650-1651 (2017)
+
+``On the Number of Iterations for Convergence of CoSaMP and Subspace Pursuit Algorithms"
+by
+Satpathi S., Chakraborty M. Journal of Applied and Computational  Harmonic Analysis 43 568-576 (2017)
+
+A Convex Combination of NLMS and ZA-NLMS for Identifying Systems with Variable Sparsity
+by
+Das B. K., Vinay Chakravarthi  V. , Chakraborty M. IEEE Transactions on Circuits and Systems, Part II 64 1112-1116 (2017)
+
+``Improving the Convergence of the PNLMS Algorithm via L1 Norm Regularization"
+by
+Das R. L., Chakraborty M. IEEE Trans. Audio, Speech and Language Processing 24 1280-1290 (2016)
+
+``Sparse Distributed Estimation via Heterogeneous Diffusion Adaptive Networks"
+by
+Das B. K., Chakraborty M. , Garcia J.  A. IEEE Transactions on Circuits and Systems, Part II 63 1079-1083 (2016)
+
+On Convergence of Proportionate-Type Normalized Least Mean Square Algorithms
+by
+Das R. L., Chakraborty M. IEEE Transactions on Circuits and Systems, Part II 62 491-495 (2015)
+
+Sparse Adaptive Filtering by an Adaptive Convex Combination of the LMS and the ZA-LMS Algorithms
+by
+Das B. K., Chakraborty M. IEEE Transactions on Circuits and Systems, Part I  1499-1507 (2014)
+
+A Block Floating Point realization of the Adaptive Decision Feedback Equalizer
+by
+Shaik R. A., Chakraborty M. Signal Processing  1162-1171 (2013)
+
+Improving the Bound on the RIP Constant in Generalized Orthogonal Matching Pursuit
+by
+Satpathi S., Das R.  L., Chakraborty M. IEEE  Signal Processing Letters  1074-1077 (2013)
+
+A SPT Treatment to the Realization of the Sign-LMS based Adaptive Filters
+by
+Choudhary S., Mukherjee P. , Chakraborty M. , Rath S.  S. IEEE Transactions on Circuits and Systems, Part I  2025-2033 (2012)
+
+A New Adaptive Filter for Estimating and Tracking the Delay and the Amplitude of a Sinusoid
+by
+Chakraborty M. IEEE Transactions on Instrumentation and Measurement  3049-3057 (2010)
+
+A New Adaptive Filter for Estimating and Tracking the Delay and the Amplitude of a Sinusoid
+by
+Chakraborty M. IEEE Transactions on Instrumentation and Measurement  3049-3057 (2010)
+
+A New Adaptive Filter for Estimating and Tracking the Delay and the Amplitude of a Sinusoid
+by
+Chakraborty M. IEEE Transactions on Instrumentation and Measurement  3049-3057 (2010)
+
+An Efficient  Implementation  of the Sign LMS Algorithm using Block Floating Point Format
+by
+Chakraborty M., Shaik R.  A., Lee M.  H. EURASIP Journal on Advances in Signal Processing  - (2007)
+
+New Adaptive Algorithm for Delay Estimation of Sinusoidal Signals
+by
+Chakraborty M., So H. , Zheng J. IEEE  Signal Processing Letters  984-987 (2007)
+
+A Block-Floating-Point-Based Realization of the Block LMS Algorithm
+by
+Chakraborty M., Shaik R.  A., Lee M.  H. IEEE Transactions on Circuits and Syst, Part II  812-816 (2006)
+
+A Block Floating-Point Realization of the Gradient Adaptive Lattice Filter
+by
+Chakraborty M., Mitra A. IEEE  Signal Processing Letters  265-268 (2005)
+
+A Block Floating-Point Treatment to the LMS Algorithm :  Efficient Realization and a Roundoff Error Analysis
+by
+Mitra A., Chakraborty M. , Sakai H. IEEE  Transactions on Signal Processing  4536-4544 (2005)
+
+A Trigonometric Formulation of the LMS Algorithm for Realization on Pipelined CORDIC
+by
+Chakraborty M., Dhar A.  S., Lee M.  H. IEEE Transactions on Circuits and Systems, part II  530-534 (2005)
+
+Convergence Analysis of a Complex LMS Algorithm with Tonal Reference Signals,  M. Chakraborty and H. Sakai
+by
+Chakraborty M., Sakai H. IEEE  Transactions on Speech and Audio Processing  286-292 (2005)
+
+The NLMS Algorithm in Block Floating-Point Format
+by
+Mitra A., Chakraborty M. IEEE  Signal  Processing Letters  301-304 (2004)
+
+Pipelining the Adaptive Decision Feedback Equalizer with Zero Latency
+by
+Chakraborty M., Pervin S. Signal Processing  2675-2681 (2003)
+
+A  Systolic Array  Realization of  the Adaptive  Decision Feedback Equalizer
+by
+Chakraborty M., Pervin S. Signal Processing  2633-2640 (2000)
+
+An Efficient Algorithm for Solving General Periodic Toeplitz Systems
+by
+Chakraborty M. IEEE Transactions on Signal Processing  784-787 (1998)
+
+The Role of Statistics in Signal Processing   A Review and Some Emerging Trends
+by
+Prasad S., Chakraborty M. , Parthasarathy H. Indian Journal of Pure and Applied Mathematics  - (1995)
+
+Computation of a Useful Cramer-Rao Bound for Multichannel ARMA Parameter Estimation
+by
+Chakraborty M., Prasad S. IEEE Transactions on Signal Processing  466-469 (1994)
+
+Multichannel ARMA Modeling By Least Squares Circular Lattice Filtering
+by
+Chakraborty M., Prasad S. IEEE Transactions on Signal Processing  2304-2318 (1994)
+
+Multivariate ARMA Modeling By Scalar Algorithms
+by
+Chakraborty M., Prasad S. IEEE Transactions on Signal Processing  1692-1697 (1993)
+
+Symposium
+
+Hard Thresholding Based Stochastic Robust Algorithm for Multiple Measurement Vectors
+by
+Bapat K. A., Shashank S. , Chakraborty M. IEEE International Symposium on Circuits and Systems  - (2024)
+
+Robust Adaptive Filtering via Convex Combination of L0-RLS Adaptive Filters
+by
+Das B. K., Mukhopadhyay S. , Chakraborty M. IEEE International Symposium on Circuits and Systems (ISCAS) - 2018  - (2018)
+
+A Block-Based Convex Combination of NLMS and ZA-NLMS for Identifying Sparse Systems with Variable Sparsity
+by
+Das B. K., Chakraborty M. IEEE International Symposium on Circuits and Systems (ISCAS) - 2017  - (2017)
+
+Sparse Distributed Learning via Heterogeneous Diffusion Adaptive Networks
+by
+Das B. K., Chakraborty M. , Garcia J.  A. IEEE International Symposium on Circuits and Systems (ISCAS) - 2015  - (2015)
+
+A Variable Step-Size Zero Attracting Proportionate Normalized Least Mean Square Algorithm
+by
+Das R. L., Chakraborty M. IEEE International Symposium on Circuits and Systems (ISCAS) - 2014  - (2014)
+
+Sparse Adaptive Filters   an Overview and Some New Results
+by
+Das R. L., Chakraborty M. IEEE International Symposium on Circuits and Systems (ISCAS) - 2012  - (2012)
+
+Adaptive Identification of Sparse Systems with Variable Sparsity
+by
+Das B. K., Chakraborty M. , Banerjee S. IEEE International Symposium on Circuits and Systems (ISCAS) - 2011  - (2011)
+
+A SPT Treatment to the Bit-Serial Realization of the Sign-LMS Based Adaptive Filter
+by
+Choudhary S., Mukherjee P. , Chakraborty M. IEEE International Symposium on Circuits and Systems (ISCAS) - 2010  - (2010)
+
+An Efficient Finite Precision Realization of the Block Adaptive Decision Feedback Equalizer
+by
+Shaik R. A., Chakraborty M. , Chattopadhyay S. IEEE International Symposium on Circuits and Systems (ISCAS) - 2008  - (2008)
+
+An Efficient, Finite Precision Realization of the Adaptive Decision Feedback Equalizer
+by
+Shaik R. A., Chakraborty M. IEEE International Symposium on Circuits and Systems (ISCAS) - 2007  - (2007)
+
+Educational Package
+
+Adaptive Signal Processing
+by
+Chakraborty M.   - (2023)
+
+Conferences
+
+Convex Combination of Compressed Sensing Algorithms
+by
+Bapat K. A., Chakraborty M. EUSIPCO-2023  - (2023)
+
+Heavy Ball Based Hard Thresholding Algorithms for Multiple Measurement Vectors
+by
+Bapat K. A., Chakraborty M. IEEE International Symposium on Circuits and Systems (ISCAS) - 2023  - (2023)
+
+Thresholding Based Stochastic Robust Algorithm for Distributed Compressed Sensing
+by
+Bapat K. A., Chakraborty M. IEEE International Symposium on Circuits and Systems (ISCAS) - 2023  - (2023)
+
+Regularized Hard Thesholding Pursuit (RHTP) for Sparse Signal Recovery
+by
+Mukhopadhyay S., Chakraborty M. SPCOM-2020  - (2020)
+
+``Block-Sparsity-Induced System Identification Using Efficient Adaptive Filtering"
+by
+Das B. K., Mukherjee A. , Chakraborty M. National Conference on Communication (NCC) - 2020  - (2020)
+
+``Partial Diffusion Affine Projection Algorithm over Clustered Multitask Networks"
+by
+Gogineni  V. C., Chakraborty M. IEEE International Symposium on Circuits and Systems  - (2019)
+
+``Sparsity Aware LMS Algorithms for 3D MIMO Radar Localization"
+by
+Saha R., Das B.  K., Chakraborty M. MSSND-2019  - (2019)
+
+A Low Complexity Orthogonal Least Squares Algorithm for Sparse Signal Recovery
+by
+Mukhopadhyay S., Satpathi S. , Chakraborty M. SPCOM-2018  - (2018)
+
+Diffusion Affine Projection Algorithm for Multitask Networks
+by
+Gogineni V. C., Chakraborty M. APSIPA ASC 2018  - (2018)
+
+``A New Diffusion Sparse RLS Algorithm with Improved Convergence Characteristics"
+by
+Das B. K., Chakraborty M. International Symposium on Circuits and Systems (ISCAS) - 2016  - (2016)
+
+Test set customization for improved fault diagnosis without sacrificing coverage
+by
+Nuthakki S. S., Chattopadhyay S. , Chakraborty M. ISCAS  1574-1577 (2015)
+
+On Steady State Tracking Performance of Adaptive Networks
+by
+Das B. K., Ruiz L.  A., Chakraborty M. , Garcia J.  A. DSP-15  - (2015)
+
+Sparse Adaptive Filtering by Iterative Hard Thresholding
+by
+Das R. L., Chakraborty M. APSIPA ASC 2013  - (2013)
+
+Gradient Comparator Least Mean Square Algorithm for Identification of Sparse Systems with Variable Sparsity
+by
+Das B. K., Chakraborty M. APSIPA ASC 2011  - (2011)
+
+A SPT Based Low Complexity Realization of  the Weight Update Loop of an Adaptive Filter
+by
+Choudhary S., Mukherjee P. , Chakraborty M. APSIPA ASC 2010  - (2010)
+
+An Algorithm for Bit-Serial Addition of SPT Numbers for Multiplierless Realization of Adaptive Equalizers
+by
+Choudhary S., Mukherjee P. , Chakraborty M. APSIPA ASC 2009  - (2009)
+
+Workshop
+
+Hard Thresholding Based Robust Algorithm for Multiple Measurement Vectors
+by
+Bapat K. A., Chakraborty M. IEEE Statistical Signal Processing Workshop (SSP) - 2023  - (2023)
+
+Monograph
+
+Low Complexity Adaptive Equalization: A Block Floating Point based approach
+by
+Shaik R. A., Chakraborty M.   - (2009)
+
+Patent
+
+Method of Designing An Equalizer
+by
+Boroujeny B. F., Bauli W. , Chakraborty M.   - (2002)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DESIGN OF HIGH SPEED AND/OR LOW POWER ADAPTIVE DECISION FEEDBACK EQUALIZERS ? AN ARCHITECTURAL OPTIMIZATION APPROACH
+EXTRACTION OF RADAR SIGNALS IN THE 70---------500 MHZ BAND BY SUPPRESSING INTERFERING COMMUNICATION SIGNALS
+Advanced adaptive filtering for sensor networks and sparse systems applications
+Algorithm and Architectures for FPGA Based Realization of Wide Open Receivers
+Advanced Adaptive Filtering for Estimation and Tracking of Saprse Signals and Systems
+Adaptive Filtering of Signals Defined Over Graphs and other Irregular Domains
+Adaptive Filtering of Signals Defined Over Graphs and other Irregular Domains
+New Algorithms for Distributed Recovery of Sparse Signals from Compressed Measurements
+New Algorithms for Distributed Recovery of Sparse Signals from Compressed Measurements
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Bijit Kumar Das (2018)
+
+Area of Research:
+Adaptive Signal Processing
+
+Thesis Title:
+Efficient Sparse Adaptive Filtering by Combination of Differently Parameterized Algorithms
+
+
+
+
+
+G Vinay Chakravarthi (2019)
+
+Area of Research:
+Adaptive Signal Processing
+
+Thesis Title:
+A Class of Cooperative Adaptive Estimation Algorithms based on Affine Projection
+
+
+
+
+
+Rajib Lochan Das (2015)
+
+Area of Research:
+Digital and Adaptive Signal Processing
+
+Thesis Title:
+NEW PROPORTIONATE TYPE ADAPTIVE ALGORITHMS FOR IDENTIFYING SPARSE SYSTEMS WITH VARIABLE SPARSITY
+
+
+
+
+
+Samrat Mukhopadhyay (2020)
+
+Area of Research:
+Signal Processing
+
+Thesis Title:
+New Greedy Algorithms with Efficient Recovery for Compressed Sensing
+
+
+
+
+
+Sounak Samanta (2024)
+
+Area of Research:
+VLSI Signal Processing
+
+Thesis Title:
+Algorithms and Architectures for Estimation of Radar Pulse Parameters in Modern Electronic Support Receivers
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

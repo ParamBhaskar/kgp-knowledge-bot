@@ -1,0 +1,114 @@
+EC60502Course name
+Pattern Recognition And Image UnderstandingOffered by
+Electronics & Electrical Communication EngineeringCredits
+4L-T-P
+3-1-0Previous Year Grade Distribution
+
+
+
+
+
+4
+
+
+
+
+
+
+
+
+
+12
+
+
+
+
+
+
+
+
+
+11
+
+
+
+
+
+
+
+
+
+14
+
+
+
+
+
+
+
+
+
+2
+
+
+
+
+
+
+
+
+
+3
+
+
+
+
+
+
+
+
+
+1
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Pre-requisites: EC61501Pattern Representation: features, feature vectors;
+Supervised classification: BayesÃ¢ÂÂ Rule, BayesÃ¢ÂÂ classifier, minimum risk
+classifier, minimum distance classifier, PDF estimation from samples, lLnear
+discriminator, Perceptron criterion, MSE criterion, Multi class classification,
+KeslerÃ¢ÂÂs construction, Ho-Kashyap procedure; Unsupervided classification:
+Nearest neighbor, KNN classifier, MSE clustering, k-means clustering, fuzzy kmeans clustering; Neural Pattern Recognition: Probabilistic neural network,
+multi-layer perceptron; Image understanding: Review of segmentation, Image
+component description Ã¢ÂÂ boundary representation, region representation;
+Image component representation: feature vector representation, graphical
+representation; Image Interpretation: Pattern recognition techniques, graphical
+techniques.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

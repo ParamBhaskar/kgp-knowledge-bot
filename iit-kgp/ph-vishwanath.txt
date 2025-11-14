@@ -1,0 +1,947 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Physics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Achintya Dhar
+
+
+
+
+
+Ajay Kumar Singh
+
+
+
+
+
+Amal Kumar Das
+
+
+
+
+
+Amar Nath Gupta
+
+
+
+
+
+Amreesh Chandra
+
+
+
+
+
+Anushree Roy
+
+
+
+
+
+Arghya Taraphder
+
+
+
+
+
+Debamalya Banerjee
+
+
+
+
+
+Debraj Choudhury
+
+
+
+
+
+Dipak Kumar Goswami
+
+
+
+
+
+Jyotirmoy Bhattacharya
+
+
+
+
+
+Kamal Lochan Panigrahi
+
+
+
+
+
+Krishna Kumar
+
+
+
+
+
+Maruthi Manoj Brundavanam
+
+
+
+
+
+Partha Roy Chaudhuri
+
+
+
+
+
+Pintu Patra
+
+
+
+
+
+Poornachandra Sekhar Burada
+
+
+
+
+
+Pragya Shukla
+
+
+
+
+
+Prasanta Kumar Datta
+
+
+
+
+
+Saikat Das
+
+
+
+
+
+Sajal Dhara
+
+
+
+
+
+Samit Kumar Ray
+
+
+
+
+
+Samudra Roy
+
+
+
+
+
+Sandipan Sengupta
+
+
+
+
+
+Sanjeev Kumar Srivastava
+
+
+
+
+
+Sayan Kar
+
+
+
+
+
+Shivakiran B N Bhaktha
+
+
+
+
+
+Sitikantha Dhurjati Das
+
+
+
+
+
+Somnath Bharadwaj
+
+
+
+
+
+Sonjoy Majumder
+
+
+
+
+
+Sudhansu Sekhar Mandal
+
+
+
+
+
+Sugata Pratik Khastgir
+
+
+
+
+
+Tamoghna Das
+
+
+
+
+
+Tapan Kumar Nath
+
+
+
+
+
+Tirtha Sankar Ray
+
+
+
+
+
+Vishwanath Shukla
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Vishwanath Shukla
+
+
+
+Assistant Professor Grade-I
+
+Physics
+
+
+
+
+vishwanath.shukla@phy.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Statistical Physics
+
+Quantum/classical turbulence
+
+Nonequilibrium quantum many-body systems
+
+Biological and active matter systems
+
+Theoretical Condensed Matter Physics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+For more information on our research activities please
+visit our lab website
+.
+https://vishwanathshukla.in/
+
+
+
+All Publications
+
+
+Nonequilibrium continuous transition in a fast rotating turbulence
+by
+Lohani C.S., Nayak S.K., Seshasayanan K., Shukla V.  EPL 149 - (2025)
+
+Phase transition in time-reversible Navier-Stokes equations
+by
+Shukla V., Dubrulle B., Nazarenko S., Krstulovic G., Thalabard S.  Physical Review E 100 - (2019)
+
+Prethermalization in the PXP model under continuous quasiperiodic driving
+by
+Dutta P., Choudhury S., Shukla V.  Physical Review B 111 - (2025)
+
+Poles, shocks, and tygers: The time-reversible Burgers equation
+by
+Das A., Dutta P., Shukla V.  Physical Review E 109 - (2024)
+
+Equivalence of nonequilibrium ensembles: Two-dimensional turbulence with a dual cascade
+by
+Maji M.,  Eswaran K.  S., Ghosh S. , Seshasayanan K. , Shukla V.  Physical Review E 108 015102- (2023)
+
+Inertial particles in superfluid turbulence: Coflow and counterflow
+by
+Shukla S., Verma A.K., Shukla V., Bhatnagar A., Pandit R.  Physics of Fluids 35 - (2023)
+
+Statistical properties of superfluid turbulence in 4He  from the Hall-Vinen-Bekharevich-Khalatnikov model
+by
+Verma A. K., Shukla S. , Shukla V. , Basu A. , Pandit R.  Physical Review 108 045103- (2023)
+
+Machine learning of Ising criticality with spin-shuffling
+by
+Basu P., Bhattacharya J. , Jakka D. , Mosomane C. , Shukla V.  Under review  - (2022)
+
+Nonequilibrium Bose-Einstein condensation
+by
+Shukla V., Nazarenko S.  Physical Review A 105 - (2022)
+
+Magnus-force model for active particles trapped on superfluid vortices
+by
+Griffin A., Shukla V., Brachet M.-E., Nazarenko S.  Physical Review A 101 - (2020)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arunava Das
+
+Area of Research:
+Statistical Physics
+
+
+
+
+
+Biswajit Biswas
+
+Area of Research:
+Statistical Physics and Theoretical Condensed Matter Physics
+
+
+
+
+
+Chandra Shekhar Lohani
+
+Area of Research:
+Statistical Physics
+
+
+
+
+
+Diganta Samanta
+
+Area of Research:
+Theoretical Condensed Matter Physics and Statistical Physics
+
+
+
+
+
+Gaurav Kumar Srivastava
+
+Area of Research:
+Statistical Physics and Theoretical Condensed Matter Physics
+
+
+
+
+
+Maheswar Maji
+
+Area of Research:
+Statistical Physics
+
+
+
+
+
+Pinaki Dutta
+
+Area of Research:
+String theory
+
+
+
+
+
+Sudip Das
+
+Area of Research:
+Statistical physics and turbulence
+
+
+
+
+
+Sudipto Bagchi
+
+Area of Research:
+Statistical Physics
+
+
+
+
+
+Suraj Kumar Nayak
+
+Area of Research:
+Statistical Physics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Nonequilibrium continuous transition in a fast rotating turbulence
+by
+Lohani C.S., Nayak S.K., Seshasayanan K., Shukla V. EPL 149 - (2025)
+
+Prethermalization in the PXP model under continuous quasiperiodic driving
+by
+Dutta P., Choudhury S., Shukla V. Physical Review B 111 - (2025)
+
+Poles, shocks, and tygers: The time-reversible Burgers equation
+by
+Das A., Dutta P., Shukla V. Physical Review E 109 - (2024)
+
+Statistical properties of superfluid turbulence in 4He  from the Hall-Vinen-Bekharevich-Khalatnikov model
+by
+Verma A. K., Shukla S. , Shukla V. , Basu A. , Pandit R. Physical Review 108 045103- (2023)
+
+Equivalence of nonequilibrium ensembles: Two-dimensional turbulence with a dual cascade
+by
+Maji M.,  Eswaran K.  S., Ghosh S. , Seshasayanan K. , Shukla V. Physical Review E 108 015102- (2023)
+
+Inertial particles in superfluid turbulence: Coflow and counterflow
+by
+Shukla S., Verma A.K., Shukla V., Bhatnagar A., Pandit R. Physics of Fluids 35 - (2023)
+
+Nonequilibrium Bose-Einstein condensation
+by
+Shukla V., Nazarenko S. Physical Review A 105 - (2022)
+
+Machine learning of Ising criticality with spin-shuffling
+by
+Basu P., Bhattacharya J. , Jakka D. , Mosomane C. , Shukla V. Under review  - (2022)
+
+Magnus-force model for active particles trapped on superfluid vortices
+by
+Griffin A., Shukla V., Brachet M.-E., Nazarenko S. Physical Review A 101 - (2020)
+
+Phase transition in time-reversible Navier-Stokes equations
+by
+Shukla V., Dubrulle B., Nazarenko S., Krstulovic G., Thalabard S. Physical Review E 100 - (2019)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Turbulence and Non-equilibrium Sates in Quantum Fluids
+Deciphering the Small-scale Structure of Turbulent Flows
+Meeting on Statistical Physics and Complex Systems (MeetStatPhysIndia) and A short summer school on Nonlinear Statistical Physics
+Statistical Characterization of the Time-Reversible Navier-Stokes Equation
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+3
+2
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

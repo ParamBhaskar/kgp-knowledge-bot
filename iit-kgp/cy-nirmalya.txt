@@ -1,0 +1,960 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Chemistry
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+
+
+
+
+Anoop Ayyappan
+
+
+
+
+
+Avik Samanta
+
+
+
+
+
+Biswarup Jash
+
+
+
+
+
+C Retna Raj
+
+
+
+
+
+Debashis Ray
+
+
+
+
+
+Dibakar Dhara
+
+
+
+
+
+Ganesan Mani
+
+
+
+
+
+Ganesh Venkataraman
+
+
+
+
+
+Joykrishna Dey
+
+
+
+
+
+Kiran Ramakant Gore
+
+
+
+
+
+Kumar Biradha
+
+
+
+
+
+Madhab Chandra Das
+
+
+
+
+
+Manish Bhattacharjee
+
+
+
+
+
+Mintu Halder
+
+
+
+
+
+Modhu Sudan Maji
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+
+
+
+
+Nilmoni Sarkar
+
+
+
+
+
+Nirmalya Bag
+
+
+
+
+
+Partha Pratim Jana
+
+
+
+
+
+Piyush Mishra
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+
+
+
+
+Rajarshi Samanta
+
+
+
+
+
+Rambabu Reddi
+
+
+
+
+
+Sabyashachi Mishra
+
+
+
+
+
+Samik Nanda
+
+
+
+
+
+Sanjib Kumar Patra
+
+
+
+
+
+Sanjoy Bandyopadhyay
+
+
+
+
+
+Santanu Panda
+
+
+
+
+
+Shubhendu Palei
+
+
+
+
+
+Srabani Taraphder
+
+
+
+
+
+Sukanta Mandal
+
+
+
+
+
+Suman Kalyan Samanta
+
+
+
+
+
+Swagata Dasgupta
+
+
+
+
+
+Tapas Debsharma
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Nirmalya Bag
+
+
+
+Assistant Professor Grade-I
+
+Chemistry
+
+
+
+
+nirmalya@chem.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Biomembrane phase separation
+
+Cellular signalling
+
+Fluorescence spectroscopy and imaging
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+We employ a multidisciplinary approach combining advanced chemical biology tools with high-resolution fluorescence microscopy and spectroscopy to establish functional relationship between
+biophysical organization of plasma membranes -
+driven collectively by protein-protein, protein-lipid, and lipid-lipid interactions - and cellular signaling in both healthy and disease (cancer and neurodegenerative) contexts. We specially focus on the physico-chemical and functional roles of membrane lipids in biological functions. We are currently investiigating he plasma membrane signaling systems such as those mediated through cell surface immunoreceptors and growth factor receptors.
+The biological processes of our interest occur at millisecods to minutes time-scale and nanoscopic spatial-scale. We use
+confocal and  total internal reflection fluorescence (TIRF) microscopy
+for live cell imaging to generate seconds to minutes time-scale data
+.
+We extract ultrahigh temporal resolution by implementing novel spectrosopic analysis procedures such fluorescence correlation spectroscopy (
+FCS
+), camera-based
+Imaging FCS
+using TIRF illumination, and fluorescence lifetime imaging (
+FLIM
+). We further employ super-resolution microscopy and
+FRET
+to gather nanoscale information from our experimental systems. Quantitative physiological parameters (such as
+
+lipid diffusion, membrane order and viscosity, and clustering) obtained from our high resolution (both temporal and spatial) experiments in live specimen can be further used by computational biologists to develop realistic models. This synergy will result a holistic picture of cellular signaling across the scales of time and space and ultimately help develop novel drug desing strategies targeing lipid dyamics and organization as well as novel precision medicine tools such as lipid-coated drug delivery systems. Finally, the current textbook level models of biochemical reactions at the plasma membrane, which are largely focussed on specific protein-based interactions, will be refined by incorporating more elaborate descriptions of membrane physical chemistry and their essential role in highly orchestrated signal processing.
+
+
+All Publications
+
+
+Lipid-based and protein-based interactions synergize transmembrane signaling stimulated by antigen-clustering of IgE receptors.
+by
+Bag N., Wagenknecht-wiesner A. , Lee A. , Shi S.  M., Holowka D.  A., Baird B.  A.  Proc. Natl. Acad. Sci., USA 118 e2026583118- (2021)
+
+Temperature Dependence of Diffusion in Model and Live Cell Membranes Characterized by Imaging Fluorescence Correlation Spectroscopy
+by
+Bag N., Yap D. , Wohland T.  Biochimica et Biophysica Acta   Biomembranes 1838 802-813 (2014)
+
+Calibration and Limits of Camera-Based Fluorescence Correlation Spectroscopy: A Supported Lipid Bilayer Study
+by
+Bag N., Sankaran J. , Paul A. , Kraut R. , Wohland T.  ChemPhysChem 108 2784-2794 (2012)
+
+Plasma Membrane Organization of Epidermal Growth Factor Receptor in Resting and Ligand-Bound States
+by
+Bag N., Huang S. , Wohland T.  Biophysical Journal 109 1925-1936 (2015)
+
+Membrane Destabilization by Monomeric hIAPP Observed by Imaging Fluorescence Correlation Spectroscopy
+by
+Bag N., Ali A. , Chauhan V. , Wohland T. , Mishra A.  Chemical Communications 49 9155-9157 (2013)
+
+Imaging FCS Delineates Subtle Heterogeneity in Plasma Membranes of Resting Mast Cells
+by
+Bag N., Holowka D.  A., Baird B.  A.  Molecular Biology of Cell 31 709-723 (2020)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+High Resolution Characterization of Plasma Membrane Biophysics and Its Impact on Cellular Signaling by Fluorescence Techniques
+Science and Engineering Research Board (SERB)
+High Resolution Characterization of Plasma Membrane Biophysics and its Impact on Cellular Signaling by Fluorescence Techniques
+SRIC, IIT KHARAGPUR
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arijit Maity
+
+Area of Research:
+Chemical Dynamics in Confined Media
+
+
+
+
+
+Arpita Tripathy
+
+Area of Research:
+Biophysical Chemistry
+
+
+
+
+
+Dishari Medda
+
+Area of Research:
+Biophysical Chemistry
+
+
+
+
+
+Saikat Sinha
+
+Area of Research:
+Biophysical Chemistry
+
+
+
+
+
+Soumili Dutta
+
+Area of Research:
+Biophysical Chemistry
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Crosstalk-Assisted Augmented Activity of Polyphenolic Molecules: A Study Using Fluorescence Lifetime Imaging Microscopy
+by
+Nandi P. K., Layek S. , Hazra R. , Bag N. , Sarkar N. J. Phys. Chem. Lett. 16 1802-1809 (2025)
+
+Overcoming Barriers Associated with Oral Delivery of Differently Sized Fluorescent Core Shell Silica Nanoparticles
+by
+Erstling J. A., Bag N. , Gardinier T.  C.,  Kohle F.  F., Domnwachukwu N. , Butler S.  D., Kao T. , Ma K. , Turker M.  Z., Feuer G.  B.,  Lee R. , Naguib N. , Tallman J.  F., Malarkey H.  F., Tsaur L. , Moore W.  L., Chapman D.  V.,  Aubert T. , Mehta S. , Cerione R.  A., Weiss R.  S., Baird B.  A., Wiesner U.  B. Advanced Materials  2305937-2305937 (2024)
+
+Lipid-driven interleaflet coupling of plasma membrane order regulates Fc RI signaling in mast cells
+by
+Yang G., Wagenknecht-wiesner A. ,  Yin B. , Suresh P. , London E. , Baird B.  A., Bag N. Biophysical Journal  - (2023)
+
+A palmitoylation code controls PI4KIII  complex formation and PI(4,5)P2 homeostasis at the plasma membrane
+by
+Batrouni A. G., Bag N. , Phan H.  T., Baird B.  A., Baskin J.  M. J. Cell Science 135 jcs2593- (2022)
+
+Transbilayer Coupling of Lipids in Cells Investigated by Imaging Fluorescence Correlation Spectroscopy
+by
+Bag N., London E. , Holowka D.  A., Baird B.  A. J. Phys. Chem. B 126 2325-2336 (2022)
+
+Lipid-based and protein-based interactions synergize transmembrane signaling stimulated by antigen-clustering of IgE receptors.
+by
+Bag N., Wagenknecht-wiesner A. , Lee A. , Shi S.  M., Holowka D.  A., Baird B.  A. Proc. Natl. Acad. Sci., USA 118 e2026583118- (2021)
+
+Ultrasmall, Bright, and Photostable Fluorescent Core-Shell Aluminosilicate Nanoparticles for Live-Cell Optical Super-Resolution Microscopy
+by
+Erstling J. A., Hinckley J.  A., Bag N. , Hersh J. , Feuer G.  B., Lee R. , Malarkey H.  F., Yu F. , Ma K. , Baird B.  A., Wiesner U.  B. Adv. Mater. 33 200682- (2021)
+
+Imaging FCS Delineates Subtle Heterogeneity in Plasma Membranes of Resting Mast Cells
+by
+Bag N., Holowka D.  A., Baird B.  A. Molecular Biology of Cell 31 709-723 (2020)
+
+Bringing light to ER contacts and a new phase in organelle communication
+by
+Bag N., Ramezani M. , Holowka D.  A., Baird B.  A. Proc. Natl. Acad. Sci., USA 117 9668-9670 (2020)
+
+A Funneled Conformational Landscape Governs Flavivirus Fusion Peptide Interaction with Lipid Membranes
+by
+Marzinek J. K., Bag N. , Huber R. , Holdbrook D. , Wohland T. , Verma C. , Bond P. Journal of Chemical Theory and Computation 14 3920-3932 (2018)
+
+Plasma Membrane Organization is Probe and Cell Line Dependent
+by
+Huang S., Lim S.  Y., Gupta A. , Bag N. , Wohland T. Biochimica et Biophysica Acta   Biomembranes 1859 1483-1892 (2017)
+
+Conformational changes in intact dengue virus reveal serotype-specific expansion
+by
+Lim X. X., Chandramohan A. , Lim  X. , Bag N. , Sharma K.  K., Wirawan M. , Wohland T. , Lok S. , Anand G. Nature Communications 8 14339- (2017)
+
+Spatiotemporal Mapping of Diffusion Dynamics and Organization in Plasma Membranes
+by
+Bag N., Ng X.  W., Sankaran J. , Wohland T. Methods and Applications of Fluorescence 4 034003- (2016)
+
+Practical guidelines for Imaging Fluorescence (Cross-) Correlation Spectroscopy in Live Cells and Organisms
+by
+Krieger J., Singh A.  P., Bag N. , Garbe C.  S., Saunders T. , Langowski J. , Wohland T. Nature Protocols 10 1948-1974 (2015)
+
+Characterization of Lipid and Cell Membrane Organization by the Fluorescence Correlation Spectroscopy Diffusion
+by
+Ng X. W., Bag N. , Wohland T. CHIMIA 69 112-117 (2015)
+
+Plasma Membrane Organization of Epidermal Growth Factor Receptor in Resting and Ligand-Bound States
+by
+Bag N., Huang S. , Wohland T. Biophysical Journal 109 1925-1936 (2015)
+
+Imaging Fluorescence Fluctuation Spectroscopy: New Tools for Quantitative Bioimaging
+by
+Bag N., Wohland T. Annual Review of Physical Chemistry 65 225-248 (2014)
+
+Bayesian Total Internal Reflection Fluorescence Correlation Spectroscopy Reveals hIAPP-Induced Plasma Membrane Domain Organization in Live Cells
+by
+Guo S., Bag N. , Mishra A. , Wohland T. , Bathe M. Biophysical Journal 106 190-200 (2014)
+
+Temperature Dependence of Diffusion in Model and Live Cell Membranes Characterized by Imaging Fluorescence Correlation Spectroscopy
+by
+Bag N., Yap D. , Wohland T. Biochimica et Biophysica Acta   Biomembranes 1838 802-813 (2014)
+
+Membrane Destabilization by Monomeric hIAPP Observed by Imaging Fluorescence Correlation Spectroscopy
+by
+Bag N., Ali A. , Chauhan V. , Wohland T. , Mishra A. Chemical Communications 49 9155-9157 (2013)
+
+Accuracy and Precision of Camera-Based Fluorescence Correlation Spectroscopy
+by
+Sankaran J., Bag N. , Kraut R. , Wohland T. Analytical Chemistry 85 3948-3954 (2013)
+
+Calibration and Limits of Camera-Based Fluorescence Correlation Spectroscopy: A Supported Lipid Bilayer Study
+by
+Bag N., Sankaran J. , Paul A. , Kraut R. , Wohland T. ChemPhysChem 108 2784-2794 (2012)
+
+Fluorescence Correlation Methods for Imaging Cellular Behavior of Sphingolipid-Interacting Probes
+by
+Kraut R. S., Bag N. , Wohland T. Methods in Cell Biology 108 395-427 (2012)
+
+Modulation of Fluorescence Properties of MMeAQ in Micelles and Cyclodextrins.
+by
+Burai T. N., Bag N. , Agarwal S. , Iyer E. , Datta A. Chemical Physics Letters 495 208-211 (2010)
+
+Book Chapter/Section
+
+Evaluation of functional transbilayer coupling in live cells by controlled lipid exchange and imaging fluorescence correlation spectroscopy
+by
+Tripathy A., Priyadarsinee S., Bag N. Methods in Enzymology  - (2024)
+
+Investigating the Dynamics and Organization of Membrane Proteins and Lipids by Imaging Fluorescence Correlation Spectroscopy
+by
+Bag N., Huang S. , Wohland T. Springer Biophysics Series: Membrane Organization and Dynamics  113-145 (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+3
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

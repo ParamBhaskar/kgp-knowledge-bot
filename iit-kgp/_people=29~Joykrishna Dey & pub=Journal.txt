@@ -1,0 +1,3794 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Joykrishna Dey
+
+
+Delivery of Chlorambucil to the Brain Using Surface Modified Solid Lipid Nanoparticles
+
+Authors :
+Swagata Patra, Joykrishna Dey*, Somnath Kar, and Avik Chakraborty
+
+Volumn :
+7,
+Pages :
+3403–3413
+
+Journal :
+ACS Appl. Bio Mater.,
+Year :
+2024,
+Post On :
+29-05-2024
+
+Link
+
+
+
+
+Impact of Linker Groups on Self-Assembly, Gene Transfection, Antibacterial Activity, and In Vitro Cytotoxicity of Cationic Bolaamphiphiles
+
+Authors :
+Pabitra Mondal, Sadhana Roy, Joykrishna Dey*, and Somdeb Bose Dasgupta
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Appl. Bio Mater.,
+Year :
+2024,
+Post On :
+06-03-2024
+
+
+
+
+Impact of the Hydrocarbon Chain Length of Biodegradable Ester-Bonded Cationic Gemini Surfactants on Self-Assembly, In Vitro Gene Transfection, Cytotoxicity, and Antimicrobial Activity
+
+Authors :
+Homen Dahal , Sadhana Roy, Joykrishna Dey*, and Somdeb Bose Dasgupta
+
+Volumn :
+40,
+Pages :
+2242–2253
+
+Journal :
+Langmuir,
+Year :
+2024,
+Post On :
+01-03-2024
+
+Link
+
+
+
+
+Physicochemical Characterization, Stability, and In Vitro Evaluation of Curcumin-Loaded Solid Lipid Nanoparticles Prepared Using Biocompatible Synthetic Lipids
+
+Authors :
+Swagata Patra, Joykrishna Dey*, and Avik Chakraborty
+
+Volumn :
+6,
+Pages :
+2785-2794
+
+Journal :
+ACS Appl. Bio Mater.,
+Year :
+2023,
+Post On :
+07-11-2023
+
+Link
+
+Download File
+
+
+
+
+Self-Assembly, In Vitro Gene Transfection, and Antimicrobial Activity of Biodegradable Cationic Bolaamphiphiles
+
+Authors :
+Pabitra Mondal, Joykrishna Dey*, Sadhana Roy, and Somdeb Bose Dasgupta
+
+Volumn :
+39,
+Pages :
+10021-10032
+
+Journal :
+Langmuir,
+Year :
+2023,
+Post On :
+07-11-2023
+
+Link
+
+Download File
+
+
+
+
+Thermodynamically stable vesicle formation of biodegradable double mPEG-tailed amphiphiles with sulfonate head group
+
+Authors :
+Rita Ghosh,‡a Joykrishna Dey *a and B.V.N.PhaniKumar b
+
+Volumn :
+10,
+Pages :
+32522-32531
+
+Journal :
+RSC Adv.,
+Year :
+2020,
+Post On :
+08-11-2023
+
+Link
+
+
+
+
+pH-Responsive Vesicle Formation by PEGylated Cholesterol Derivatives: Physicochemical Characterization, Stability, Encapsulation, and Release Study
+
+Authors :
+Rita Ghosh and Joykrishna Dey*
+
+Volumn :
+36,
+Pages :
+5829–5838
+
+Journal :
+Langmuir,
+Year :
+2020,
+Post On :
+08-11-2023
+
+Link
+
+
+
+
+Poly(vinyl alcohol)-induced Thixotropy of L-Carnosine-Based Cytocompatible Tripeptidic Hydrogel
+
+Authors :
+R. Das Mahapatra, J. Dey*, R. G. Weiss
+
+Volumn :
+15,
+Pages :
+433-441
+
+Journal :
+Soft matter,
+Year :
+2019,
+Post On :
+24-02-2020
+
+Download File
+
+
+
+
+Self-assembly of unconventional low-molecular-mass amphiphiles containing a PEG chain.
+
+Authors :
+J. Dey*, R. Ghosh and R. Das Mahapatra
+
+Volumn :
+35,
+Pages :
+848-861
+
+Journal :
+Langmuir,
+Year :
+2019,
+Post On :
+24-02-2020
+
+Link
+
+Download File
+
+
+
+
+A comparison of the self-assembly behavior of sodium N-lauroyl sarcosinate and sodium N-lauroyl glycinate surfactants in aqueous and aqueo-organic media.
+
+Authors :
+D. Bajani, D. Gharai and J. Dey
+
+Volumn :
+529,
+Pages :
+314-324
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2018,
+Post On :
+24-02-2020
+
+Download File
+
+
+
+
+Vesicle-to-Micelle Transition in Aqueous Solutions of L-Cysteine-derived Carboxylate Surfactants Containing Both Hydrocarbon and PEG Tails
+
+Authors :
+Ghosh R., Dey J.
+
+Volumn :
+33,
+Pages :
+543-552
+
+Journal :
+Langmuir 33 543-552 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Spontaneously Formed Redox- and pH-Sensitive Polymersomes by mPEG-based Cytocompatible Random Copolymers
+
+Authors :
+Laskar P., Dey J. , Banik P. , Ghosh S. K.
+
+Volumn :
+501,
+Pages :
+22-33
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+L-Carnosine-Derived Fmoc-Tripeptides Forming pH-Sensitive and Proteolytically Stable Supramolecular Hydrogels
+
+Authors :
+Das Mahapatra R., Dey J. , Weiss R. G.
+
+Volumn :
+33,
+Pages :
+12989-12999
+
+Journal :
+Langmuir,
+Year :
+2017,
+Post On :
+22-12-2018
+
+Download File
+
+
+
+
+In Vitro Drug and gene Delivery Using Random Cationic Copolymers Forming Stable and pH-Sensitive Polymersomes
+
+Authors :
+Laskar P., Dey J. , Banik P. , Ghosh S. K.
+
+Volumn :
+17,
+Pages :
+1600324
+
+Journal :
+Macromol. Biosci.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Curcumin-Loaded Gamma-Aminobutyric Acid Derived Steroidal Surfactant Vesicles: Cytotoxicity and Cellular Uptake Studies
+
+Authors :
+Bajani D., Dey J. , Rajesh Y. , Bandyopadhyay S. , Mandal M.
+
+Volumn :
+507,
+Pages :
+1-10
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+Download File
+
+
+
+
+An Unconventional Zwitterionic Bolaamphiphile Containing PEG as Spacer Chain: Surface Tension and Self-assembly Behavior
+
+Authors :
+Ghosh R., Dey J.
+
+Volumn :
+33,
+Pages :
+7741-7750
+
+Journal :
+Langmuir,
+Year :
+2017,
+Post On :
+22-12-2018
+
+Download File
+
+
+
+
+Instant gels from mixtures of amines and anhydrides at room temperature
+
+Authors :
+Das Mahapatra R., Dey J.
+
+Volumn :
+147,
+Pages :
+422-433
+
+Journal :
+Colloid Surf. B: Biointerfaces,
+Year :
+2016,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Evaluation of zwitterionic polymersomes spontaneously formed by pH-sensitive and biocompatible PEG based random copolymers as drug delivery systems
+
+Authors :
+P. Laskar, J. Dey, and S. K. Ghosh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Colloids    Surfaces B: Biointerfaces 139 107-116 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+PEG based random copolymer micelles as drug carriers: the effect of hydrophobe content on drug solubilization and cytotoxicity                                                                                                        Neutral Amphiphilic Random Copolymers as Drug Carriers: Characterization and in vitro Studies
+
+Authors :
+P. Laskar, B. Saha, S. K. Ghosh and J. Dey
+
+Volumn :
+5,
+Pages :
+6265 - 16276
+
+Journal :
+RSC Advances,
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Aggregation behavior of poly(ethylene glycol) chain-containing anionic amphiphiles: Thermodynamic, spectroscopic and microscopic studies
+
+Authors :
+R. Ghosh and J. Dey
+
+Volumn :
+451,
+Pages :
+53-62
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Binding of Fatty Acid Amide Amphiphiles to Bovine Serum Albumin: Role of Amide Hydrogen Bonding
+
+Authors :
+S. Ghosh and J. Dey
+
+Volumn :
+119,
+Pages :
+7804-7815
+
+Journal :
+J. Phys. Chem.B,
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Interactions of Bovine Serum Albumin with N-Acyl Amino Acid Based Anionic Surfactants: Effect of Head-group Hydrophobicity
+
+Authors :
+S. Ghosh and J. Dey
+
+Volumn :
+458,
+Pages :
+284-292
+
+Journal :
+J. Colloid Interface Sci. 458, 284â€“292 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Ultrasound-Induced Gelation of Organic Liquids by L-Cysteine-derived Amphiphile Containing Poly(ethylene glycol) Tail
+
+Authors :
+R. Das Mahapatra and J. Dey
+
+Volumn :
+31,
+Pages :
+8703?8709
+
+Journal :
+Langmuir,
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Solution Behavior of Pepsin and its Interactions with Cationic Surfactants: Spectroscopic and Calorimetric Investigation
+
+Authors :
+S. Ghosh, S. Dolai, T. Patra and J. Dey
+
+Volumn :
+119,
+Pages :
+12632-12643
+
+Journal :
+J. Phys. Chem. B,
+Year :
+2015,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Spontaneously Formed Robust Steroidal Vesicles: Physicochemical Characterization and Interaction with HAS.
+
+Authors :
+D. Bajani, P. Laskar and J. Dey
+
+Volumn :
+118,
+Pages :
+4561-4570
+
+Journal :
+J.Phys. Chem. B,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Comparison of the Gelation Behaviour of N-Substituted Tetradecan-amide Amphiphiles in Organic Liquids: Effect of Hydrogen-bonding Ability of the Head-group
+
+Authors :
+A. Pal, R. Das-Mahapatra and J. Dey
+
+Volumn :
+4,
+Pages :
+7760-7765
+
+Journal :
+RSC Advances,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Thermoreversible as well as Thermoirreversible Organogel Formation by L-Cysteine Based Amphiphiles with Poly(ethylene glycol) Tail
+
+Authors :
+S. Ghosh, R. Das Mahapatra and J. Dey
+
+Volumn :
+30,
+Pages :
+1677-1685
+
+Journal :
+Langmuir,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Effect of the Position of the Urea Group in the Hydrocarbon Tail of Fatty Acid Amphiphiles on the Physical Gelation of Organic Liquids
+
+Authors :
+A. Pal and J. Dey
+
+Volumn :
+4,
+Pages :
+17521-17525
+
+Journal :
+RSC Advances,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Gelation of Organic Solvents by N-(n-Tetradecylcarbamoyl)-L-amino Acids
+
+Authors :
+A. Pal and J. Dey
+
+Volumn :
+27,
+Pages :
+127-135
+
+Journal :
+Supramol. Chem.,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+In vitro Evaluation of pH-sensitive Cholesterol-Containing Copolymer Micelles for Delivery of Camptothecin
+
+Authors :
+P. Laskar, B. Saha, S. K. Ghosh and J. Dey
+
+Volumn :
+430,
+Pages :
+305-314
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Cationic Vesicles of Single-chain Carnitine-based Surfactant: Characterization and In Vitro Gene Transfection Studies
+
+Authors :
+T. Patra, S. Ghosh and J. Dey
+
+Volumn :
+436,
+Pages :
+138-145
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Organogelation by 4-(N-Tetradecanoyl)aminohydroxybutyric Acids: Effect of Hydrogen-Bonding Group in the Amphiphile Head
+
+Authors :
+A. Pal and J. Dey
+
+Volumn :
+118,
+Pages :
+12112-12120
+
+Journal :
+J. Phys. Chem. B,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Understanding the Role of H-Bonding in Self-Aggregation in Organic Liquids by Fatty Acid Amphiphiles with Hydrocarbon Tail Containing Different H-Bonding Linker Groups
+
+Authors :
+A. Pal, R. Das-Mahapatra and J. Dey
+
+Volumn :
+30,
+Pages :
+13791-13798
+
+Journal :
+Langmuir,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Vesicle Formation by L-Cysteine-Derived Unconventional Single-Tailed Amphiphiles in Water: A Fluorescence, Microscopy and Calorimetric Investigation
+
+Authors :
+R. Ghosh and J. Dey
+
+Volumn :
+30,
+Pages :
+13516-13524
+
+Journal :
+Langmuir,
+Year :
+2014,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Physical Gelation of Organic Liquids by Achiral Amino Acid Based Amphiphilic Gelators: Effect of Chirality
+
+Authors :
+A. Pal, T. Patra and J. Dey
+
+Volumn :
+556,
+Pages :
+245-250
+
+Journal :
+Chem. Phys. Lett.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+L-Cysteine-Derived Ambidextrous Gelators of Aromatic Solvents and Ethanol/Water Mixtures
+
+Authors :
+A. Pal and J. Dey
+
+Volumn :
+29,
+Pages :
+2120-2127
+
+Journal :
+Langmuir,
+Year :
+2013,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Comparison of Dipolar, H-Bonding, and Dispersive Interactions on Gelation Efficiency of Positional Isomers of Keto and Hydroxy Substituted Octadecanoic Acids
+
+Authors :
+A. Pal, S. Abraham, M. A. Rogers, J. Dey, and R. G. Weiss
+
+Volumn :
+29,
+Pages :
+6467-6475
+
+Journal :
+Langmuir,
+Year :
+2013,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Amyloid fibril formation by pepsin in neutral pH at room temperature
+
+Authors :
+S. Ghosh, S. Dolai, J. Dey
+
+Volumn :
+9,
+Pages :
+11457-11460
+
+Journal :
+Soft Matter,
+Year :
+2013,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Can Molecules with Anionic Head and Poly(ethylene glycol) methyl ether Tail Self-assemble in Water? A Surface tension, Fluorescence Probe, Light Scattering, and Transmission Electron Microscopic Investigation
+
+Authors :
+J. Dey and S. Shrivastava
+
+Volumn :
+8,
+Pages :
+1305-1308
+
+Journal :
+Soft Matter,
+Year :
+2012,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Physicochemical Characterization and Self-assembly Studies on Cationic Surfactants with mPEG Tail
+
+Authors :
+J. Dey and S. Srivastava
+
+Volumn :
+28,
+Pages :
+17247-17255
+
+Journal :
+Langmuir,
+Year :
+2012,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Water-Induced Physical Gelation of Organic Solvents by N-(n-Alkyl-carbamoyl)-L-alanine Amphiphiles
+
+Authors :
+A. Pal, and J. Dey
+
+Volumn :
+27,
+Pages :
+3401-3408
+
+Journal :
+Langmuir,
+Year :
+2011,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Amino Acid Based Amphiphilic Copolymer Micelles as Carriers of Non-steroidal Anti-Inflammatory Drugs: Solubilization, In vitro Release and Biological Evaluation.
+
+Authors :
+by P. Dutta, J. Dey, V. Perumal, and M. Mandal
+
+Volumn :
+407,
+Pages :
+207-216
+
+Journal :
+Intl. J. Pharm.,
+Year :
+2011,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Amino acid based low-molecular-weight tris(bis-amide) organogelators
+
+Authors :
+S. Samai, J. Dey, and K. Biradha
+
+Volumn :
+7,
+Pages :
+2121-2126
+
+Journal :
+Soft Matter,
+Year :
+2011,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Interaction of Sodium N-Lauroylsarcosinate with N-Alkylpyridinium Chloride Surfactants: Spontaneous Formation of pH-Responsive, Stable Vesicles in Aqueous Mixtures
+
+Authors :
+S. Ghosh, D. Khatua and J. Dey
+
+Volumn :
+358,
+Pages :
+208-216
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2011,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Interaction Between Zwitterionic and Anionic Surfactants: Spontaneous Formation of Zwitanionic Vesicles
+
+Authors :
+S. Ghosh, D. Khatua and J. Dey
+
+Volumn :
+27,
+Pages :
+5184-5192
+
+Journal :
+Langmuir,
+Year :
+2011,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Nanostructure Formation in Aqueous Solution of Amphiphilic Copolymers of 2-(N, N-dimethylaminoethyl)methacrylate and Alkylacrylate: Characterization, Antimicrobial Activity, DNA Binding, and Cytotoxicity Studies
+
+Authors :
+P. Dutta, J. Dey, A. Shome, P. K. Das
+
+Volumn :
+414,
+Pages :
+298-311
+
+Journal :
+Int. J. Pharm.,
+Year :
+2011,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Rheology and Thermal Stability of pH-Dependent Hydrogels of N-Acyl Carnosine Amphiphiles: Effect of Alkoxy Tail Length
+
+Authors :
+A. Pal, and J. Dey
+
+Volumn :
+7,
+Pages :
+10369-376
+
+Journal :
+Soft Matter,
+Year :
+2011,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Drug solubilization by amino acid based polymeric nanoparticles: characterization and biocompatiblity studies
+
+Authors :
+P. Dutta, and J. Dey
+
+Volumn :
+421,
+Pages :
+353-363
+
+Journal :
+Int. J. Pharm.,
+Year :
+2011,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Birefringent Physical Gels of N-(4-n-Alkyloxybenzoyl)-L-alanine Amphiphiles in Organic Solvents: The Role of Hydrogen Bonding
+
+Authors :
+T.Patra, A. Pal, and J. Dey
+
+Volumn :
+344,
+Pages :
+10-20
+
+Journal :
+J. Colloid and Interface Sci.,
+Year :
+2010,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Interaction of Anionic Surfactant with Polymeric Nanoparticles of Similar Charge
+
+Authors :
+S. Shrivastava and J. Dey
+
+Volumn :
+350,
+Pages :
+220-228
+
+Journal :
+J. Colloid and Interface Sci.,
+Year :
+2010,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Spontaneous Formation of pH-Sensitive, Stable Vesicles in Aqueous Solution of N-[4-n-Octyloxybenzoyl]-L-histidine
+
+Authors :
+T. Patra, S. Ghosh and J. Dey
+
+Volumn :
+6,
+Pages :
+3669-3679
+
+Journal :
+Soft Matter,
+Year :
+2010,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+Concentration and pH-Dependent Aggregation Behavior of an L-Histidine Based Amphiphile in Aqueous Solution.
+
+Authors :
+A. Ghosh, S. Shrivastava and J. Dey
+
+Volumn :
+163,
+Pages :
+561-568
+
+Journal :
+Chem. Phys. Lipids,
+Year :
+2010,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+A Smart Supramolecular Hydrogel of Nalpha-(4-n-Alkyloxybenzoyl)-L-histidine Exhibiting pH-Modulated Properties
+
+Authors :
+T. Patra, A. Pal and J. Dey
+
+Volumn :
+26,
+Pages :
+7761-7767
+
+Journal :
+Langmuir,
+Year :
+2010,
+Post On :
+22-12-2018
+
+Link
+
+Download File
+
+
+
+
+pH-Responsive and Thermoreversible Hydrogels of N-(2-hydroxyalkyl)-L-valine Amphiphiles
+
+Authors :
+A. Ghosh, and J. Dey
+
+Volumn :
+25,
+Pages :
+8466-8472
+
+Journal :
+Langmuir,
+Year :
+2009,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Self-Association and Microenvironment of Random Amphiphilic Copolymers of Sodium N-Acryloyl-L-valinate and N-Dodecylacrylamide in Aqueous Solution.
+
+Authors :
+P. Dutta, J. Dey, G. Ghosh, and R. R. Nayak
+
+Volumn :
+50,
+Pages :
+1516-1525
+
+Journal :
+Polymer,
+Year :
+2009,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Amphiphilic Polymer Nanoparticles: Characterization and Assessment as New Drug Carrier.
+
+Authors :
+P. Dutta, S. Shrivastava, and J. Dey
+
+Volumn :
+9,
+Pages :
+1116-1126.
+
+Journal :
+Macromol. Biosci.,
+Year :
+2009,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Salt, pH and Thermoresponsive Supramolecular Hydrogel of N-(4-n-Tetradecyloxybenzoyl)-L-Carnosine
+
+Authors :
+A. Pal, S. Shrivastava, and J. Dey
+
+Volumn :
+,
+Pages :
+6997-6999
+
+Journal :
+Chem. Commun.,
+Year :
+2009,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Physicochemical Characterization and Tube-like Structure Formation of a Novel Amino Acid-Based Zwitterionic Amphiphile N-(2-Hydroxy-dodecyl)-L-valine in Water.
+
+Authors :
+A. Ghosh, and J. Dey
+
+Volumn :
+112,
+Pages :
+6629-6635
+
+Journal :
+J. Phys. Chem. B,
+Year :
+2008,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Effect of Hydrogen Bonding on the Physicochemical Properties and Bilayer Self-Assembly Formation of N-(2-Hydroxydodecyl)-L-alanine in Aqueous Solution
+
+Authors :
+A. Ghosh, and J. Dey
+
+Volumn :
+24,
+Pages :
+6018-6026
+
+Journal :
+Langmuir,
+Year :
+2008,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Enantiomeric separations of binaphthyl derivatives by capillary electrophoresis using N-(2-hydroxydodecyl) -L-threonine as chiral selector: Effect of organic additives
+
+Authors :
+A. Ghosh, and J. Dey
+
+Volumn :
+29,
+Pages :
+1540-1547
+
+Journal :
+Electrophoresis,
+Year :
+2008,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Physicochemical Properties and Microstructure Formation of the Surfactant Mixtures of Sodium N-(2-n-Dodecylaminoethanoyl)-L-alaninate and SDS in Aqueous Solutions.
+
+Authors :
+D. Khatua, S. Ghosh, J. Dey, G. Ghosh, and V. K. Aswal
+
+Volumn :
+112,
+Pages :
+5374-5380
+
+Journal :
+J. Phys. Chem. B,
+Year :
+2008,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Effect of Hydrophobic Chain Length of the Chiral Surfactant on Enantiomeric Separations by Electrokinetic Chromatography: Comparison Between Micellar and Vesicular Pseudo-stationary Phases
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+71,
+Pages :
+1211-1218
+
+Journal :
+Talanta,
+Year :
+2007,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Effect of Hydrogen-Bonding Interaction of the Amino Acid Side Chain on Self-assembly Formation of Sodium N-(11-acrylamidoundecanoyl)-L-asparaginate, -L-glutaminate, and -L-serinate
+
+Authors :
+S. Roy and J. Dey
+
+Volumn :
+307,
+Pages :
+229-234
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2007,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Effects of Headgroup Structure on the Aggregation Behavior and Stability of Self-assemblies of Sodium N-(4-alkoxybenzoyl)-L-aminoacidates in Water.
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+23,
+Pages :
+1033-1040
+
+Journal :
+Langmuir,
+Year :
+2007,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Fluorescence, Circular Dichroism, Light Scattering, and Microscopic Characterization of Vesicles of the Sodium Salts of three N-Acyl Peptides
+
+Authors :
+D. Khatua and J. Dey
+
+Volumn :
+111,
+Pages :
+124-130
+
+Journal :
+J. Phys. Chem. B,
+Year :
+2007,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Salt-Induced Vesicle to Micelle Transition in Aqueous Solution of N-(4-octyloxybenzoyl)-L-valine
+
+Authors :
+A. Mohanty, T. Patra, and J. Dey
+
+Volumn :
+111,
+Pages :
+7155-7159
+
+Journal :
+J. Phys. Chem. B,
+Year :
+2007,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Self-Organization Properties and Microstructures of Sodium N-(11-Acrylamidoundecanoyl)-L -valinate, and L-threoninate in Water
+
+Authors :
+S. Roy, J. Dey
+
+Volumn :
+79,
+Pages :
+59-66
+
+Journal :
+Bull. Chem. Soc. Jpn.,
+Year :
+2006,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Taste sensing with polyacrylic acid grafted cellulose membrane
+
+Authors :
+S. Majumdar, J. Dey and B. Adhikari
+
+Volumn :
+69,
+Pages :
+131-139
+
+Journal :
+Talanta,
+Year :
+2006,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Characterization of Micelle Formation of Dodecyldimethyl-N-2-phenoxyethylammonium bromide in Aqueous Solution
+
+Authors :
+D. Khatua, A. Gupta and J. Dey
+
+Volumn :
+298,
+Pages :
+451-456
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2006,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Characterization of Polymeric Vesicles of Poly(Sodium 11-Acrylamidoundecanoate) in Water
+
+Authors :
+R. R. Nayak, S. Roy and J. Dey
+
+Volumn :
+285,
+Pages :
+219-224
+
+Journal :
+Colloid Polym. Sci.,
+Year :
+2006,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Enantioselectivity of vesicle-forming chiral surfactants in capillary electrophoresis. Role of the surfactant headgroup structure
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+1128,
+Pages :
+259-266
+
+Journal :
+J. Chromatogr. A,
+Year :
+2006,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Stable Vesicle Formation Through Intra- and Inter-chain Aggregation of Poly[sodium N-(11-acryl-amidoundecanoyl)-L-valinate] in Aqueous Solution.
+
+Authors :
+S. Roy, R. R. Nayak and J. Dey
+
+Volumn :
+290,
+Pages :
+62-69
+
+Journal :
+Colloid and Surf. A,
+Year :
+2006,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+A Supramolecular Hydrogel that Responds to Biologically Relevant Stimuli
+
+Authors :
+D. Khatua, R. Maiti, and J. Dey
+
+Volumn :
+,
+Pages :
+4903-4905
+
+Journal :
+Chem. Commun,
+Year :
+2006,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Spontaneous formation of gel emulsions in organic solvents and commercial fuels induced by a novel class of amino acid derivatized surfactants
+
+Authors :
+D. Khatua and J. Dey
+
+Volumn :
+21,
+Pages :
+109-114
+
+Journal :
+Langmuir,
+Year :
+2005,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Vesicles as pseudostationary phase for enantiomer separation by capillary electrophoresis
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+1070,
+Pages :
+185-192
+
+Journal :
+J. Chromatogr. A,
+Year :
+2005,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Effect of Urea on Self Organization of Sodium N-[11-acrylamido-undecanoyl]-L-valinate in Water
+
+Authors :
+S. Roy and J. Dey
+
+Volumn :
+290,
+Pages :
+526-532
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2005,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Giant Vesicles of a Single-tailed Chiral Cationic Surfactant, (1R, 2S)- (-)-N-dodecyl-N-methyl-ephedrinium Bromide in Water
+
+Authors :
+S. Roy, D. Khatua and J. Dey
+
+Volumn :
+292,
+Pages :
+255-264
+
+Journal :
+J. Colloid Interface Sci.,
+Year :
+2005,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Microviscosity of Bilayer Membranes of Some N-Acyl Amino Acid Surfactants Determined by Fluorescence Probe Method
+
+Authors :
+S. Roy, A. Mohanty and J. Dey
+
+Volumn :
+414,
+Pages :
+23-27
+
+Journal :
+Chem. Phys. Lett.,
+Year :
+2005,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Spontaneously Formed Vesicles of Sodium N-(11-Acrylamido-undecanoyl)-glycinate and L-alaninate in Water
+
+Authors :
+S. Roy and J. Dey
+
+Volumn :
+21,
+Pages :
+10362-10369
+
+Journal :
+Langmuir,
+Year :
+2005,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Characterization and self-assembly of poly[sodium N-(11-acrylamidoundecanoyl)-L-alaninate] in water
+
+Authors :
+R. R. Nayak, S. Roy, and J. Dey
+
+Volumn :
+46,
+Pages :
+12401-12409
+
+Journal :
+Polymer,
+Year :
+2005,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Cationic vesicles as chiral selector for enantioseparations of nonsteroidal anti-inflammatory drugs by micellar electrokinetic chromatography
+
+Authors :
+J. Dey, A. Mohanty, S. Roy and D. Khatua
+
+Volumn :
+1048,
+Pages :
+127-132
+
+Journal :
+J. Chromatogr. A,
+Year :
+2004,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Spontaneous formation of vesicles and chiral self-assemblies of sodium N(4-dodecyloxybenzoyl)-L-valinate in water
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+20,
+Pages :
+8452-8459
+
+Journal :
+Langmuir,
+Year :
+2004,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+A Giant Vesicle Forming Single Tailed Chiral Surfactant for Enantioseparation by Micellar  Electrokinetic Chromatography
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+,
+Pages :
+1384-1385
+
+Journal :
+Chem. Commun.,
+Year :
+2003,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Self-organization and Microstructures of Sodium 11-acrylamidoundecanoate in water
+
+Authors :
+S. Roy and J. Dey
+
+Volumn :
+19,
+Pages :
+9625-9629
+
+Journal :
+Langmuir,
+Year :
+2003,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Molecular Modeling of RecX Reveals its Mode of Interaction with RecA.
+
+Authors :
+S. Mishra, P.A. Mazumdar, J. Dey and A. K. Das
+
+Volumn :
+312,
+Pages :
+615-622
+
+Journal :
+Biochem. Biophys. Res. Commun.,
+Year :
+2003,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Equilibrium Constants for Dehydration of Water Adducts of Aromatic Carbon-Carbon Double Bonds
+
+Authors :
+J. Dey, A.C. O’Donoghue and R. A. More O’Ferrall
+
+Volumn :
+124,
+Pages :
+8561-8574
+
+Journal :
+J. Am. Chem. Soc.,
+Year :
+2002,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Ground and Excited-state Ionization Behavior of 9-Aminocamptothecin: An Absorption and Fluorescence Spectral study
+
+Authors :
+A. Biswas and J. Dey
+
+Volumn :
+40A,
+Pages :
+1143-1148
+
+Journal :
+Indian J. Chemistry,
+Year :
+2001,
+Post On :
+25-02-2020
+
+Download File
+
+
+
+
+Charge-Transfer Effects on the Fluorescence Spectra of an Anticancer Drug, 9-Aminocamptothecin
+
+Authors :
+J. Dey and I. M. Warner
+
+Volumn :
+116,
+Pages :
+27-37
+
+Journal :
+J. Photochem. Photobiol. A: Chemistry,
+Year :
+1998,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Effect of Sodium Perchlorate on the Binding of 2-(4’-Aminophenyl)- and 2-(4’-N,N-dimethylaminophenyl) benzo-thiazole with ?-Cyclodextrin in aqueous Solution
+
+Authors :
+J. Dey, E. L. Roberts and I. M. Warner
+
+Volumn :
+102,
+Pages :
+301-305
+
+Journal :
+J. Phys. Chem.,
+Year :
+1998,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Roles and Microenvironments of Tryptophenyl Residues of Spinach Phosphoribulokinase
+
+Authors :
+H.K. Brandes, F.W. Larimer, T-Y.S. Lu, J. Dey and F.C. Hartman
+
+Volumn :
+352,
+Pages :
+130-136
+
+Journal :
+Arch. Biochem. Biophys.,
+Year :
+1998,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Amphiphilic 6-S-alkyl-6-thiocyclodextrins: Unimolecular Micellar and reverse Micellar Behavior
+
+Authors :
+J. Dey, P. Schwinte, R. Darcy*, C.C. Ling, F. Sicoli and C. Ahern
+
+Volumn :
+,
+Pages :
+1513-1516.
+
+Journal :
+J. Chem. Soc. Perkin Trans. 2,
+Year :
+1998,
+Post On :
+25-02-2020
+
+
+
+
+Activation of Horse Liver Alcohol Dehydrogenase upon substitution of Tryptophan 314 at the Dimer Interface
+
+Authors :
+:  F. Starsser, J. Dey, M.R. Eftink, and B.V. Plapp
+
+Volumn :
+358,
+Pages :
+369-376
+
+Journal :
+Arch. Biochem. Biophys.,
+Year :
+1998,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Use of a New Diaminobutane Dendrimer in Electrokinetic Capillary Chromato-graphy
+
+Authors :
+J.L. Haynes III, S.A. Shamsi, J. Dey and I.M. Warner
+
+Volumn :
+21,
+Pages :
+611-624
+
+Journal :
+J. Liq.Chromatogr. Relat. Techol.,
+Year :
+1998,
+Post On :
+25-02-2020
+
+Download File
+
+
+
+
+Enhanced Separation of Anti-depressant Drugs using a polymeric Surfactant as a transient Capillary Coating
+
+Authors :
+C.W. Harwell, J. Dey, S.A. Shamsi, J.P. Foley, I. M. Warner
+
+Volumn :
+19,
+Pages :
+712-718
+
+Journal :
+Electrophoresis,
+Year :
+1998,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Fluorescence Spectral Studies of 9-Acridinecarboxylic Acid and its Methyl Ester. Understanding the Unusual Fluorescence Behavior of 9-Anthroic Acid.
+
+Authors :
+J. Dey, J. L. Haynes III and I. M. Warner*, and A. Chandra
+
+Volumn :
+101,
+Pages :
+2271-2278
+
+Journal :
+J. Phys. Chem.,
+Year :
+1997,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Dual Fluorescence of 9-N,N-Dimethylaminoanthracene: Effect of Solvent Polarity and Viscosity
+
+Authors :
+J. Dey and I.M. Warner
+
+Volumn :
+101,
+Pages :
+4872-4878
+
+Journal :
+J. Phys. Chem.,
+Year :
+1997,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Spectroscopic and Photophysical Studies of the Anticancer Drug: Camptothecin
+
+Authors :
+J. Dey and I.M. Warner
+
+Volumn :
+71,
+Pages :
+105-114
+
+Journal :
+J. Luminescence,
+Year :
+1997,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Spectroscopic Study of a Representative Polar Cap of Buckminster fullerene, Cyclopentacorannulene
+
+Authors :
+J. Dey, A.Y.Will, R.A. Agbaria, P.W. Rabideau, A.H. Abdourazak, R. Sygula and I.M. Warner
+
+Volumn :
+7,
+Pages :
+231-235
+
+Journal :
+J. Fluorescence,
+Year :
+1997,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Excited-State Intramolecular Proton Transfer of 2-(2’-Hydroxyphenyl)-benzothiazole in Cyclodextrins and Binary Solvent Mixtures
+
+Authors :
+E.L. Roberts, J. Dey, and I.M.  Warner
+
+Volumn :
+101,
+Pages :
+5296-5301
+
+Journal :
+J. Phys. Chem.,
+Year :
+1997,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Excited-State Tautomerization of Camptothecin in Aqueous Solution.
+
+Authors :
+:  J. Dey and I. M. Warner
+
+Volumn :
+101,
+Pages :
+21-27
+
+Journal :
+J. Photochem. Photobiol. A: Chemistry,
+Year :
+1996,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Ground and Excited-state Structural orientation of 2-(2’-Hydroxy-phenyl)benzazoles in Cyclodextrins
+
+Authors :
+E.L. Roberts, J. Dey and I.M. Warner
+
+Volumn :
+100,
+Pages :
+19681-19686
+
+Journal :
+J. Phys. Chem.,
+Year :
+1996,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Dual Fluorescence in 2-(4’-N,N-dimethylamino-phenyl)benzazole and its Benzimidazole Analog – Effect of Solvent and pH on Electronic Spectra
+
+Authors :
+J. Dey and S.K. Dogra
+
+Volumn :
+98,
+Pages :
+3638-3644
+
+Journal :
+J. Phys. Chem.,
+Year :
+1994,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Electronic Absorption and Fluorescence Spectral Characteristics and Prototropic Reactions of Some Hydroxy and Methoxy Substituted derivatives of 2-(2’-Hydroxyphenyl)benzo-thiazoles
+
+Authors :
+J. K. Dey and S. K. Dogra
+
+Volumn :
+66,
+Pages :
+15-31
+
+Journal :
+J. Photochem. Photobiol. A: Chemistry,
+Year :
+1992,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Electronic Absorption and Fluorescence Spectra of 2-Phenyl-Substituted benzothiazoles: Study of Excited State proton Transfer Reactions
+
+Authors :
+J. K. Dey and S. K. Dogra
+
+Volumn :
+69,
+Pages :
+1539-1547
+
+Journal :
+Can. J. Chem.,
+Year :
+1991,
+Post On :
+25-02-2020
+
+Download File
+
+
+
+
+Solvatochromism and Prototropism in 2-(3’-Hydroxy-phenyl)benzoxazoles and 2-(4’-Hydroxyphenyl)-benzoxazole in the Excited State.
+
+Authors :
+J. K. Dey and S. K. Dogra
+
+Volumn :
+59,
+Pages :
+307-321
+
+Journal :
+J. Photochem. Photobiol. A: Chemistry,
+Year :
+1991,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Solvatochromism and Prototropism in 2-(Aminophenyl)- benzothiazoles
+
+Authors :
+J. K. Dey and S. K. Dogra
+
+Volumn :
+64,
+Pages :
+3142-3152
+
+Journal :
+Bull.Chem. Soc. Jpn.,
+Year :
+1991,
+Post On :
+25-02-2020
+
+Download File
+
+
+
+
+Absorption and Fluorescence Characteristics of Some 2-Alkyl- and 2-Arylbenxazoles in different Solvents and at Various Acid Concentrations
+
+Authors :
+J. K. Dey and S. K. Dogra
+
+Volumn :
+29A,
+Pages :
+1153-1164
+
+Journal :
+Indian J. Chem.,
+Year :
+1990,
+Post On :
+25-02-2020
+
+Download File
+
+
+
+
+Luminescent Characteristics of benzoxazolinones and its Prototropic Species
+
+Authors :
+J. K. Dey and S. K. Dogra
+
+Volumn :
+53,
+Pages :
+211-222
+
+Journal :
+J. Photochem. Photobiol. A: Chemistry,
+Year :
+1990,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+
+Spectral Characteristics of three Different Isomeric 2-Aminophenylbenzothizoles: Effect of Solvents and Acid Concentrations
+
+Authors :
+J. K. Dey and S. K. Dogra
+
+Volumn :
+143,
+Pages :
+97-107
+
+Journal :
+Chem. Phys.,
+Year :
+1990,
+Post On :
+25-02-2020
+
+Link
+
+Download File
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

@@ -1,0 +1,42 @@
+KGP developer’s Meet
+On 18th March 2018, KGP witnessed its first ever developers meet. The initiative was taken up by Ksheera Sagar the UG Representative to the Senate. He got to know about the MetaKGP hack day, and he thought of a bigger version of it to bring all the developers in the campus on a single platform and also welcome students who are interested in becoming developers.
+
+Following were the goals he thought of :
+1. To give a brief idea of works done by MetaKGP and the open source community on campus
+2. Ongoing key projects and initiatives
+3. Discussing the potential projects for the upcoming and existing developers
+4. Explaining the necessity of ERP API
+5. Presentation of 2–3 student wellness projects by myself and Krushi (G.Sec Students Welfare TSG) which needs developers
+6. Encouraging women from STEM areas to start with dev
+7. Requesting the professors (like PPD, PDG, PPC….) to speak on this occasion
+8. Requesting office/ lab space for developers
+
+Metakgp, Lean In, Kharagpur Open Source Society, Institute Wellness Group came together to make the event a success.
+
+The event started with Naresh and Nishant giving an introduction of MetaKGP and its various projects. After that Kshitij gave a presentation about the initiatives of KOSS to promote the opensource culture in the campus. 
+Siddharth took the opportunity to bring to the notice of the administration on how providing some open endpoints to the data in ERP can help developer community build cool projects around the ERP and benefits of enabling an OAuth 2.0 authentication for the ERP to make it more developer friendly.
+One of the most frustrating and time-consuming thing for all the final and pre-final year students in building their CV on ERP. Ksheera Sagar pointed out the problems in the CV module and proposed a solution for the same. 
+We all know how bad the gender ratio is in IITs and it is worst in the tech community of the IITs, Ayushi Mrigen gave an introduction about Lean In and also an insight of the perspective of girls community on why they think this problem exists and what are their steps to improve this situation.
+Prof Sriman Kumar Bhattacharyya, Prof Pallab Dasgupta, Prof Adrijit Goswami shared their views on the open source movement currently prevailing in the campus and about the steps already taken by the administration and their plans of the future to help the developer community.
+Prof Sriman Kumar Bhattacharyya, Deputy Director, IIT Kharagpur briefed the students about the opportunities for the funding of projects and lab spaces from the administration side.
+Professor PDG of Computer Science and Technology Department, an alumnus of the batch of ’90, shared the story from his college time. Since we all know, it was the time of genesis of open source. He shared how they were just shifting to UNIX systems and how Donald Knuth developed Tex and open sourced it, but due to complications, no one was able to use it and later came Latex a more user-friendly version of Tex which was again open sourced. His talk was very insightful and inspired a lot of people sitting there.
+Prof Adrijit Goswami, ERP Chairman, talked about how the ERP functioning is different in Kharagpur than other IITs and the autonomous structure of ERP in our institute. He also told about the current problems faced in ERP and how students can help in overcoming them. Though, he didn’t talk much related to the presentation given by Siddharth on OAuth for ERP which was quite disheartening.
+Thanks to Himanshu, the whole event was video recorded, and the video for the same can be found here: https://www.youtube.com/watch?v=fI6FQjFzAco
+All the presentations from the event can be found here: https://archive.org/details/kgpdevmeet2018
+
+References and external links
+Refer here for the original article by Ayush Gupta: https://medium.com/@DefCon_007/kgp-developers-meet-73f2980b0c30
+
+https://www.youtube.com/watch?v=fI6FQjFzAco
+https://archive.org/details/kgpdevmeet2018
+https://www.facebook.com/events/181539055903174/
+https://www.facebook.com/metakgp/posts/1714405645479506
+https://www.facebook.com/metakgp/
+https://www.facebook.com/leaniniitkgp/
+https://www.facebook.com/kossiitkgp/
+https://www.facebook.com/iwg.iitkgp/
+See also
+Demo Days
+
+
+

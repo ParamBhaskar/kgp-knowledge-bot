@@ -1,0 +1,497 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="http://www.chemistry.iitkgp.ac.in/assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+CALLOUT
+
+
+
+
+Festivals @ IIT Kgp
+
+We organize the Largest Tech Fest of Asia, others like Spring Fest, Departmental Program, National Sports and much more..
+
+
+
+
+/CALLOUT
+
+
+
+
+
+
+Ksitij - The Techno Fest
+
+
+
+
+
+
+
+
+
+With over 40 events, encompassing varied fields of science, technology and management, Kshitij, the annual techno-management fest of IIT Kharagpur, invites students from all around the globe to put their ingenuity and aptitude to test at an unparalleled level of competition. The largest fest of its kind in all of Asia, offers its participants a wide spectrum of events to prove their mettle, while the huge amount of prize money is reflective of the grandeur of the same. Quality of our events was soon noticed by top notch international organizations like ASME, IMechE, ACM and IEEE and they continue their association with us. Gaining patronage from UNESCO for the third time consecutively reflects the kind of impact Kshitij has made on todayâ??s student community. Comprehensive workshops by industrial pioneers, gives inimitable insight to the practical realm. Pedagogic and inspirational guest lectures from renowned scientists and eminent personalities; phenomenal exhibitions from various parts of world makes young talents acquainted with latest technical advancements.
+
+
+
+
+Spring Fest
+
+
+
+Currently in its 55th edition, the annual social and cultural festival - Spring Fest has been celebrating the true spirit of youth for over five decades, growing bigger and better with every passing year.
+A perfect blend of fun and frolic, of excitement and ecstasy, of devotion and dedication, Spring Fest is a celebration with a responsibility. A splendid platform for the spectacular display of the diverse talents of today's youth, Spring Fest always has an underlying social theme.
+It includes cultural competitions in addition to stage shows (known asStar-nights) by singers and performers such asÂ Sunidhi Chauhan,Â Farhan Akhtar,Â Salim-Sulaiman,Â Vishal-Shekhar,Â K.K.,Â Pritam,Â Kailash Kher,Â Shaan, Breathe, Led Zepplica,Â Parikrama,Â Indian OceanÂ etc. The magnitude of Spring Fest is huge and attracts participation from more than 150 colleges across India.
+
+
+
+
+
+
+
+
+
+Society Events
+
+
+
+
+
+
+
+
+The various societies also conduct events round the year, to promote, practice and preach their culture. The society events are also aimed at encouraging students to do something different and to improve their skills in the areas of their interest.
+Some examples include Robosoccer conducted by the Technology Robotix Society, various plays conducted by the Dramatics Societies, shows conducted by the Music societies, etc. In January theÂ Entrepreneurship CellÂ organizes a Global Entrepreneurship Summit, which consists of guest lectures, workshops, a start-up camp and other events relating to entrepreneurshipÂ and startups.
+In October end, Space Technology Students' Society at IIT Kharagpur organized the National Students' Space Challenge, the first space-science and engineering series of national-level competitions for students in India.
+
+
+
+
+Department Fests
+
+
+
+The Department of Computer Science and Engineering organizesÂ Bitwise IIT Kharagpur, an online programing contest annually in February. Programing and algorithmic challenges are given in a span of 12 hours. In Bitwise 2011, 5000 teams participated from 80 countries. Bitwise 2012 was held on 12 February 2012.
+The Department of Ocean Engineering and Naval Architecture conducts its annual technical meet Samudramanthan in the month of March every year providing a platform for all the Naval Architects across the country to compete and share their knowledge in the field. There are also other department festivals likeÂ EsperanzaÂ (organized by department of Electronics and electrical communication engineering), Composit (Department of Chemistry), Great Step (Department of Mining Engineering), Prithvi (organized by department of geology)
+A petroleum themed technical fest 'Petrofiesta' is organized in the month of November by the Society of Petroleum Engineers IIT Kharagpur Chapter. This is a one of a kind fest which provides a platform for students from all over the country to compete and share their ideas and knowledge in the field of petroleum industry.
+
+
+
+
+
+
+
+
+
+Research Scholars Day
+
+
+
+
+
+
+
+
+Indian Institute of Technology, Kharagpur is committed to provide quality health care services to its faculty, employees, and students using modern and cost effective techniques and technologies, and through a dedicated and humane approach. In accordance with the above policy, B C Roy Technology Hospital, owned and managed by Indian Institute of Technology, Kharagpur, provides Primary Health Care comprising of curative, preventive and health promotion services. . At present, B C Roy Technology Hospital is located centrally within the IIT Kharagpur campus. The facility has 32 beds, including a 2 Bedded ICU, Cabins and Isolation Ward. Through its Out Patient Department (OPD), Indoor Wards and Emergency Unit, B C Roy Technology Hospital provides 24x7 uninterrupted health care services to the campus community.
+
+
+
+
+
+
+/
+
+/
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

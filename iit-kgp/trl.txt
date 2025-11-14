@@ -1,0 +1,803 @@
+html
+
+
+
+
+
+======= Header =======
+
+
+
+SRIC
+, IIT Kharagpur
+
+Uncomment below if you prefer to use an image logo
+
+<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>
+
+
+
+Home
+
+About
+
+
+Deans Message
+
+Administration
+
+Rules
+
+
+SRIC Rules
+
+Institute Overhead (Amendment) Rules
+
+
+
+Staff
+
+Project: Snapshot
+
+Committees
+
+
+
+News
+
+
+New Outcome
+
+Call for Proposal
+
+
+
+Projects
+
+
+Major Projects
+
+Research Projects
+
+Consultancy Projects
+
+All Projects
+
+
+
+Patent and IP
+
+
+IPR&IR
+
+Register a Patent
+
+
+
+<li><a class="nav-link scrollto" href="https://sric.iitkgp.ac.in/web4/tech">Patent and IP</a></li>
+
+Lab to Market
+
+
+Industry Tech Transfer Details
+
+Research Activities
+
+Available Technology & TRL
+
+
+
+li><a class="nav-link scrollto" href="#team">Downloads</a></li
+
+Career
+
+
+Project Positions
+
+Project Staff
+
+
+
+Contact us
+
+Others
+
+
+Gallery
+
+SRIC Forms
+
+
+
+li><a class="getstarted scrollto" href="#about">Contact</a></li
+
+
+
+
+
+End Header
+
+
+
+
+Technology Readiness Level (TRL)
+
+
+
+
+The projects under the ageis of SRIC, IIT Kharagpur are being marked with the following readiness as provided in the table. The image on the right would help in ascertaining the readiness of the projects.
+
+
+SLNO
+Technology Name
+Year Created
+TRL Level
+1
+PINAAT - Rapid Nucleic Acid Test
+2020-21
+TRL 9
+2
+Online fault detection using motor current signature
+2020-21
+TRL 9
+3
+Cost-effective hyperactive industrial enzymes production technology
+2020-21
+TRL 9
+4
+Night Illumination Survey and Mapping
+2021-22
+TRL 9
+5
+Integrated biofuel production through biorefinary approach
+2021-22
+TRL 9
+6
+Development and Implementation of an Artificial Intelligence enabled weld defect identification and classification system
+2022-23
+TRL 9
+7
+Bamboo reinforced concrete structures
+2020-21
+TRL 8
+8
+Manufacture of Micronutrient-Fortified Rice Kernels (FRK) using Extrusion Technology
+2020-21
+TRL 8
+9
+Bonobo Optimization Tool, an intelligent optimization tool
+2021-22
+TRL 8
+10
+Campus Modeller: A machine-integrated pandemic simulation system for university campuses
+2021-22
+TRL 8
+11
+HemoQR- Device free Anaemia diagnosis on a paper strip
+2022-23
+TRL 8
+12
+GlucoQR- Device free Plasma Glucose detection kit
+2022-23
+TRL 8
+13
+Bus service Planning and Operation Software (PUBBS TRANSIT V2.0 software)
+2022-23
+TRL 8
+14
+1st Fully-automatic Made in India Bicycle Smart Lock
+2022-23
+TRL 8
+15
+Jhoona Machine
+2020-21
+TRL 7
+16
+WiFi CT
+2020-21
+TRL 7
+17
+GNGS ( Go No Go Switch )
+2020-21
+TRL 7
+18
+Sleepdoc
+2020-21
+TRL 7
+19
+Multi-mode FMCW radar at 2.4 GHz and 24 GHz
+2020-21
+TRL 7
+20
+Fractional Order Capacitor
+2020-21
+TRL 7
+21
+Pehchan ( Smart attendance system )
+2021-22
+TRL 7
+22
+Geotagging of plantation
+2021-22
+TRL 7
+23
+Smart Spirometer
+2021-22
+TRL 7
+24
+LTCC based bandpass filters
+2021-22
+TRL 7
+25
+Porous Ti6Al4V cranial Burr hole implants
+2021-22
+TRL 7
+26
+App and cloud based analytics for Monitoring stressed students
+2022-23
+TRL 7
+27
+Development of machine learning based exhauster health monitoring and prediction system
+2022-23
+TRL 7
+28
+IN-SITU  Direct Shear Test Apparatus
+2022-23
+TRL 7
+29
+Multi-port Converter for Integration of Renewable Energy and Storage Systems
+2022-23
+TRL 7
+30
+Imaging radar at 24 GHz
+2022-23
+TRL 7
+31
+Polarization modulation and demodulation at microwave frequencies
+2022-23
+TRL 7
+32
+Wideband RF power amplifier
+2022-23
+TRL 7
+33
+Smart Aquaponics Systems for Urban Farming
+2022-23
+TRL 7
+34
+Teaching Doll for Good Touch and Bad Touch
+2022-23
+TRL 7
+35
+Tracked Mobile Manipulator as Agricultural Robot
+2022-23
+TRL 7
+36
+Development of Type 3 Hydrogen Cylinder
+2022-23
+TRL 7
+37
+SFT (Self Fluttering Flag)
+2022-23
+TRL 7
+38
+Spark Detection System
+2020-21
+TRL 6
+39
+Hygiene Monitor
+2020-21
+TRL 6
+40
+WGNGS (Wireless Go No Go Switch)
+2020-21
+TRL 6
+41
+Motor and smart controller for light duty low speed EVs
+2020-21
+TRL 6
+42
+Mastitis Detector
+2020-21
+TRL 6
+43
+Automated Flow Control-based Dispensing System
+2020-21
+TRL 6
+44
+Railway Track-inspecting Robot
+2020-21
+TRL 6
+45
+protective devices for airborn diseases
+2020-21
+TRL 6
+46
+Real time cognitive load assessor
+2021-22
+TRL 6
+47
+Smart spectacles with heart-rate and EOG sensor
+2021-22
+TRL 6
+48
+App for drive/transport quality monitoring
+2021-22
+TRL 6
+49
+Smart Fruit monitor (NIQUAM)
+2021-22
+TRL 6
+50
+Server Room Monitor
+2021-22
+TRL 6
+51
+PINAT- A Platform Technology Device for Infectious Disease Detection at Extreme Point of Care Settings
+2021-22
+TRL 6
+52
+Oroscan- Blood Perfusion Imaging (BPI) for screening of Oral Cancer and Pre-Cancer
+2021-22
+TRL 6
+53
+Transformer health monitor
+2021-22
+TRL 6
+54
+Low Cost Bamboo House
+2022-23
+TRL 6
+55
+Painless Drug Delivery System using Hollow Microneedles
+2022-23
+TRL 6
+56
+AI-enabled NDT software for auto-evaluation of industrial ToFD data
+2022-23
+TRL 6
+57
+Several lithium ion battery recycling technologies
+2022-23
+TRL 6
+58
+Sponge Iron Production in Rotary Hearth Furnace:                                       We have developed technology for producing 85% metallized sponge iron from lower grade iron ore fines (60% Iron) and coal at a pilot scale gas fired Rotary Hearth Furnace facility, erected at Industrial site, ASP, Durgapur from our MHRD sponsored UAY project partnered by Ministry of Steel and Alloy Steel Plant, Durgapur. The operational production capacity demonstrated at 2.0 tons inputs per day.
+2022-23
+TRL 6
+59
+Realtime Human Activity Recognition using TinyML
+2022-23
+TRL 6
+60
+Process Technology for Instant Soluble Milk Tablets
+2022-23
+TRL 6
+61
+Process Technology for Fortified Rice Noodles using Extrusion Processing
+2022-23
+TRL 6
+62
+Microbial intervention for food wastes to lactide and cost-effective PLA systhesis
+2022-23
+TRL 6
+63
+Fly ash based ceramic glazed tiles
+2022-23
+TRL 6
+64
+Air quality monitoring prototype
+2022-23
+TRL 6
+65
+Smart Yoga Mat
+2022-23
+TRL 6
+66
+RADAR fall sensor
+2020-21
+TRL 5
+67
+The Device for monitoring converter faults
+2020-21
+TRL 5
+68
+PrLP
+2020-21
+TRL 5
+69
+EEG inversion software
+2020-21
+TRL 5
+70
+Enzymatic polishing of brown rice and other related grains
+2020-21
+TRL 5
+71
+Milk Adulteration Detector
+2020-21
+TRL 5
+72
+Ruhzan
+2021-22
+TRL 5
+73
+Chowkidar
+2021-22
+TRL 5
+74
+Remote Monitoring and Real Time Control of Defects in Friction Stir Welding Process and Preventive Health Monitoring of Friction Stir Welding Machine
+2021-22
+TRL 5
+75
+Sleep Apnea Detection System
+2021-22
+TRL 5
+76
+Metamaterial based absorber
+2021-22
+TRL 5
+77
+Non-Invasive System for quality monitoring of perishable items in shipping containers/store houses
+2022-23
+TRL 5
+78
+Cement Asphalt Mortar for High Speed Rail Track System
+2022-23
+TRL 5
+79
+Solid Microneedle Technology For Thermostable Vaccine DeliveryDELIVERY
+2022-23
+TRL 5
+80
+Recycling of spent NdFeB rare earth magnets by aeration leaching
+2022-23
+TRL 5
+81
+India's First Hight Temperature Superconducting Power cable
+2022-23
+TRL 5
+82
+Remote overflow controller
+2020-21
+TRL 4
+83
+Dhyan
+2020-21
+TRL 4
+84
+Operator DDS
+2020-21
+TRL 4
+85
+Development of Low Glycemic Rice (LGR) using Extrusion Technology
+2020-21
+TRL 4
+86
+Detection of ships from Synthetic Aperture Radars ing Computational Fluid Dynamics
+2020-21
+TRL 4
+87
+Flexible polymer based pressure sensor for biomedical application
+2020-21
+TRL 4
+88
+A ‘Paper-And-Pencil’- Based Diagnostic Kit for Simultaneous Detection of One or Multiple Analytes
+2020-21
+TRL 4
+89
+Noninvasive Lie Detection
+2021-22
+TRL 4
+90
+Smart Mask CPAP/BiPAP system with automatic oxygen flow
+2021-22
+TRL 4
+91
+Shelf Life Extension of Sugarcane Juice using Ozone Assisted Cold Sterilization Technology
+2021-22
+TRL 4
+92
+Anti Theft Meter
+2021-22
+TRL 4
+93
+Method and apparatus for haze/fog removal from a single image with color correction
+2022-23
+TRL 4
+94
+Single images-based weather condition detection method and apparatus
+2022-23
+TRL 4
+95
+Single image-based rain affected image de-raining method and apparatus
+2022-23
+TRL 4
+96
+Method and apparatus for computer-aided detection of lung nodules in CT images
+2022-23
+TRL 4
+97
+Process Technology for The Manufacture of Mycelium Based Low Moisture Meat Analogue
+2022-23
+TRL 4
+98
+Multigrain Carbonated Beverage Premix Powder: Formulation, Processing and Storage Stability
+2022-23
+TRL 4
+99
+MUFA/PUFA And Omega6/9 Balanced Vegetable Oil Blend and vegetable oil powder, Double Emulsion Template Encapsulating Fat & Water Soluble Vitamins
+2022-23
+TRL 4
+100
+Process Technology for Preparation of Essential Amino Acids Balanced Nutri Dal
+2022-23
+TRL 4
+101
+Development of GABA Enriched Synbiotic Nutri-Bar
+2022-23
+TRL 4
+102
+Green Technology on cost-effective fibre extraction from Jute and Ramie
+2022-23
+TRL 4
+103
+Production of calorie-friendly meat analogue using alternative microbial protein sources
+2022-23
+TRL 4
+104
+Untrusted Hardware Module Identification and Reporting for Secure System Implementation on Field Programmable Gate Array Platform
+2022-23
+TRL 4
+105
+OASIS
+2020-21
+TRL 3
+106
+Fall Button
+2020-21
+TRL 3
+107
+Battery Monitoring System (BMS)
+2020-21
+TRL 3
+108
+Sprinkler
+2020-21
+TRL 3
+109
+Selectorless nanoscale Cross bar resistive memory cells
+2022-23
+TRL 3
+110
+Prototype Development for XGS-PON OLT and ONU
+2022-23
+TRL 3
+111
+Efficient purification of high-quality mRNA vaccines produced by in vitro transcription
+2022-23
+TRL 3
+112
+Self-cleaving solubility tag for expression of peptides and proteins in bacteria
+2022-23
+TRL 3
+113
+Synthesis of cyclic peptide inhibitor library
+2022-23
+TRL 3
+114
+Wearable Chemical Warfare Detection System
+2022-23
+TRL 3
+115
+Phyco-myco-bacto assisted 3G biofuel production technology
+2022-23
+TRL 3
+116
+Technology on microbial amorphos cellulose production and its applications in biotechnological sectors
+2022-23
+TRL 3
+117
+Garbage monitor of the cities through drones and hyperspectral cameras
+2020-21
+TRL 2
+118
+Container House for LIG and EWS
+2021-22
+TRL 2
+119
+Optmization of a swarm of Autonomous Underwater Vehicles
+2022-23
+TRL 2
+120
+Valorization of waste cotton stalk to production of organic products
+2022-23
+TRL 2
+
+
+
+
+TRL is determined during a technology readiness assessment (TRA) that examines program concepts, technology requirements, and demonstrated technology capabilities. TRLs are based on a scale from 1 to 9 with 9 being the most mature technology.
+
+
+
+
+Basic Concept/Experimentation
+: Labscale experimentation with scientific observations made and reported. Example may include the detail experiment
+            and methodologies adopted thereof.
+
+Basic concept and framing of technology
+: A validated labscale technology and its speculative applications.
+
+Proof of concept
+: Based on the obtained results, a confirmed framing of the research outcome in the form of technology. Example may include a validated analytical predictions with the framed measurements etc.
+
+Research to technology
+:  Bridging the gap of scientific research to technology and its proper deployment.
+
+Process validation under relevant environment
+: Reliability of technology significantly increases. Examples could involve validation of a semi-integrated system/model of technological and supporting elements in a simulated environment.
+
+Prototype/ System verification
+: Validation of prototype and validation of relevant model developed under simulated environment.
+
+Integration of pilot system/Process demonstration
+: This is an advance stage of the maturity of any technology where the validation of technology is studied where the techno-
+economical feasibility is also considered for the said technology.
+
+Proof of Commercial design, deployment and Beyond
+: It quantifies technology ready for implementation.
+
+Ready for commercialization and deployment
+: It represents the most mature technology which is successful under operational environment and ready for commercialization.
+
+
+
+
+
+
+
+
+
+
+
+======= Footer =======
+
+
+
+
+
+
+
+SRIC
+
+Indian Institute of Technology
+
+Kharagpur, WB
+721302, INDIA
+
+Phone:
++91 03222 282192
+
+Email:
+sricoffice@sric.iitkgp.ac.in
+
+
+
+
+
+
+a href="#" class="google-plus"><i class="bx bxl-skype"></i></a
+
+
+
+
+
+
+Useful Links
+
+
+
+Home
+
+
+Administration
+
+
+Staff
+
+
+Career
+
+
+Contact Us
+
+
+
+
+Our Services
+
+
+
+Research Projects
+
+
+Consultancy Projects
+
+
+Patent & IP
+
+
+Lab to Market
+
+
+Career
+
+
+
+
+Our Newsletter
+
+Coming Soon!!
+
+
+
+
+
+
+
+
+
+© Copyright
+SRIC, IIT Kharagpur
+. All Rights Reserved
+
+
+All the links in the footer should remain intact.
+
+You can delete the links only if you purchased the pro version.
+
+Licensing information: https://bootstrapmade.com/license/
+
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/multi-responsive-bootstrap-template/
+Designed by
+BootstrapMade
+
+
+
+End Footer
+
+
+
+
+
+
+Vendor JS Files
+
+
+
+
+
+
+
+
+<script type="text/javascript" src='https://sric.iitkgp.ac.in/web4/public/assets/vendor/pretty-photo/js/jquery.prettyPhoto.js' async></script>
+
+Template Main JS File
+
+
+
+
+
+
+
+Include DataTables Buttons library
+
+DataTables CSS
+
+
+
+jQuery and DataTables JS
+
+
+
+DataTables Buttons

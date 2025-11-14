@@ -1,0 +1,767 @@
+html
+
+
+
+
+Banner Section
+
+
+
+
+Left Column: Convocation Info
+
+
+
+
+71
+
+
+
+वाँ
+दीक्षांत समारोह
+
+st
+Convocation
+
+
+
+<h1 class="hindi noto">71<sup>वाँ</sup> दीक्षांत समारोह</h1>					
+					<h1>71<sup>st</sup> Convocation</h1>
+
+
+15 जुलाई 2025 | 15th July 2025
+
+
+
+भारतीय प्रौद्योगिकी संस्थान खड़गपुर
+
+Indian Institute of Technology Kharagpur
+
+
+Right Column: Chief Guest Info
+
+
+
+Chief Guest
+
+
+
+
+
+
+डॉ. श्रीधर पणिक्कर सोमनाथ
+
+डॉ. विक्रम साराभाई प्रतिष्ठित प्रोफेसर और
+पूर्व अध्यक्ष, भारतीय अंतरिक्ष अनुसंधान संगठन (इसरो)
+
+Dr. Sreedhara Panicker Somanath
+
+Dr. Vikram Sarabhai Distinguished Professor and
+Former Chairman, Indian Space Research Organization (ISRO)
+
+
+
+
+
+Guest of Honour
+
+
+
+
+
+
+डॉ. आनंद देशपांडे
+
+संस्थापक और अध्यक्ष, परसिस्टेंट सिस्टम्स प्राइवेट लिमिटेड
+
+Dr. Anand Deshpande
+
+Founder and Chairman, Persistent Systems Pvt Ltd
+
+
+
+
+
+Guest of Honour
+
+
+
+
+
+
+सुश्री अनुराधा आचार्य
+
+सीईओ, मैपमायजीनोम
+
+Ms. Anuradha Acharya
+
+CEO, Mapmygenome
+
+
+
+
+
+
+
+
+Sticky Menu
+
+
+
+
+
+
+
+
+<li class="nav-item"><a class="nav-link" href="#chief-guest">Chief Guest</a></li>
+
+Gold Medalists
+
+Silver Medalists
+
+<li class="nav-item"><a class="nav-link" href="#LFA">Life Fellow Awardees</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#LTA">Life Time Achievement Awardee</a></li>
+
+Distinguished Alumnus Awardees
+
+Notification
+
+Rehearsal Schedule
+
+<li class="nav-item"><a class="nav-link" href="/Convocation/DressCode.pdf" target="_blank">Dress Code</a></li>
+
+Guidelines
+
+
+
+
+
+
+
+
+YouTube Video Section
+
+
+
+
+Morning Session
+
+
+Photo Gallery
+
+
+
+
+
+
+
+Afternoon : Netaji Auditorium
+
+Photo Gallery :
+1
+
+2
+
+3
+
+
+
+
+
+
+
+Afternoon : Kalidas Auditorium
+
+Photo Gallery :
+1
+
+2
+
+3
+
+
+
+
+Image Gallery Section 
+				<div class="col-12 col-md-6"  style="display: none;">
+					<h3 class="text-center mb-4">Image Gallery</h3>
+					<div class="row g-2">						 
+						<div class="col-4 text-center">
+							<a href="/Convocation/Camera1/index.html" target="_blank" class="image-link btn btn-outline-danger">
+								Camera 1
+							</a>
+						</div>
+						
+						<div class="col-4 text-center">
+							<a href="/Convocation/Camera2_1/index.html" target="_blank" class="image-link btn btn-outline-danger">
+								Camera 2 (1/2)
+							</a>
+						</div>
+						
+						<div class="col-4 text-center">
+							<a href="/Convocation/Camera2_2/index.html" target="_blank" class="image-link btn btn-outline-danger">
+								Camera 2 (2/2)
+							</a>
+						</div>
+					</div>
+				</div>
+
+
+
+
+Gold Medalists Slider Section
+
+
+
+Gold Medalists
+
+
+
+
+
+
+
+President of India Gold Medal
+
+Bratin Mondal
+
+Computer Science & Engg.
+
+
+
+
+
+
+Prime Minister of India Gold Medal
+
+Anubhav Dhar
+
+Computer Science & Engg.
+
+
+
+
+
+
+Dr. Jnan Chandra Ghosh Memorial Gold Medal
+
+Piran Karkaria
+
+Industrial Engg.
+
+
+
+
+
+
+Dr. Bidhan Chandra Roy Memorial Gold Medal
+
+Sandra K Joseph
+
+Electronics & Electrical Comm. Engg.
+
+
+
+
+
+
+Prof. J. C. Bose Memorial Gold Medal
+
+Satyajit Pradhan
+
+Chemistry
+
+
+
+
+
+
+The Chairman Board of Governors Gold Medal (UG)
+
+Sandipan Hazra
+
+Physics
+
+
+
+
+
+
+ENDOWMENT GOLD MEDAL
+
+Anukul Chandra Sarkar Memorial Gold Medal
+
+Somshubhra Ghosh
+
+Civil Engineering
+
+
+
+
+
+
+ENDOWMENT GOLD MEDAL
+
+Prof. R. G. Chatterjee Memorial Gold Medal
+
+Mainak Roy
+
+Physics
+
+
+
+
+
+
+The Director’s Gold Medal
+
+Cheedella Venkata Sandeep Kumar
+
+Ocean Engineering and Naval Architecture
+
+
+
+
+
+
+The Chairman Board of Governors Gold Medal (PG)
+
+Rishabh Pandey
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+Dr. Shankar Dayal Sharma Gold Medal
+
+Karan Sharma
+
+Civil Engineering
+
+
+
+
+
+
+ENDOWMENT GOLD MEDAL
+
+Mrs. Shelu Sanyal Memorial Gold Medal
+
+Shreyashi Shome
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+ENDOWMENT GOLD MEDAL
+
+Raghupati Singhania Medal
+
+Prasenjit Kar
+
+Rubber Technology Centre
+
+
+
+
+
+
+ENDOWMENT GOLD MEDAL
+
+P C Bhattacharya Gold Medal
+
+Shreyashi Shome
+
+Vinod Gupta School of Management
+
+
+
+
+
+Silver Medalists Section
+
+
+
+Silver Medalists [4-Year B.Tech. (Hons) / 4-YEAR  B.S.(Hons.)]
+
+
+
+Tanish Jain
+
+Aerospace Engineering
+
+Prakhar Lohumi
+
+Agricultural & Food Engineering
+
+Senjuti Ghosh
+
+Biotechnology & Biochemical Engineering
+
+Krish Mahendra Khant
+
+Chemical Engineering
+
+Somshubhra Ghosh
+
+Civil Engineering
+
+Bratin Mondal
+
+Computer Science & Engineering
+
+Mukulita Som
+
+Electronics & Electrical Comm. Engg.
+
+Priyabrata Sahoo
+
+Electrical Engineering
+
+Shelly Aggarwal
+
+Instrumentation Engineering
+
+Sambit Stita Siri Sai Pradhan
+
+Industrial & Systems Engineering
+
+Debojyoti Roy
+
+Mechanical Engineering
+
+Vaibhav Chaudhary
+
+Manufacturing Science & Engineering
+
+Pratik Pranjal
+
+Mining Engineering
+
+Manisha Sahoo
+
+Metallurgical & Materials Engineering
+
+Somani Prathmesh Amit
+
+Ocean Engineering & Naval Architecture
+
+Manusreehasa Gangavamsam
+
+APPLIED GEOLOGY
+
+Manas Chandarana
+
+ECONOMICS
+
+Madhavarapu Lakshmi Jotsna
+
+MATHEMATICS & COMPUTING
+
+M Lokesh
+
+PHYSICS
+
+Akshara Shukla
+
+EXPLORATION GEOPHYSICS
+
+
+Silver Medalists [5-Year Dual Degree / B.Arch.(Hons) / Integrated M.Sc.]
+
+
+
+Harshita Hariharan
+
+Architecture
+
+Debayan Das
+
+Aerospace Engineering
+
+Angel Wilson
+
+Agricultural & Food Engineering
+
+Dhruv Ripudeman Singh Bhadoriya
+
+Biotechnology & Biochemical Engg.
+
+Prithvi Raj Suryavanshi
+
+Chemical Engineering
+
+Bhagyashree Sharma
+
+Civil Engineering
+
+Anubhav Dhar
+
+Computer Science & Engineering
+
+Sadana Hemkar Reddy
+
+Electronics & Electrical Comm. Engg.
+
+Shreya Gangopadhyay
+
+Electrical Engineering
+
+Pragna Moningi
+
+Instrumentation Engineering
+
+Mohammed Fayiz Parappan
+
+Industrial & Systems Engineering
+
+Pansuriya Kashyap Jagjivan Bhai
+
+Manufacturing Science & Engineering
+
+Arka Das
+
+Mechanical Engineering
+
+Sourabh Choudhary
+
+Mining Engineering
+
+Rudrajyoti Das
+
+Metallurgical & Materials Engineering
+
+Devkishan Khatri
+
+Ocean Engineering & Naval Architecture
+
+Ishan Daga
+
+Chemistry
+
+Dhanya Gelli
+
+Applied Geology
+
+Abhijna Choodi
+
+Economics
+
+Kattunga Lakshmana Sai Kumar
+
+Mathematics & Computing
+
+Mainak Roy
+
+Physics
+
+Arihant Shukla
+
+Exploration Geophysics
+
+
+Silver Medalists [M.Tech/M.Sc./MCP/ MHRM/MMST/M.Arch./MBA]
+
+
+
+Satyajit Pradhan
+
+Chemistry
+
+Jeevan Jyoti Acharya
+
+Geophysics
+
+Arkaprabha Bal
+
+Mathematics
+
+Sandipan Hazra
+
+Physics
+
+Abhinava Kundu
+
+Geology
+
+Parakbritta Hazra Dutta
+
+Chemical & Molecular Biology
+
+Milan Jana
+
+Nuclear Medicine
+
+Gourav Chauhan
+
+Medical Physics
+
+Salunkhe Mandar Ulhas
+
+Aerospace Engineering
+
+Spandana K
+
+Agricultural & Food Engineering
+
+Panchadarla Tejaswini
+
+Advanced Technology Development
+
+Tushita Basak
+
+Architecture and Regional Planning (MCP)
+
+Devarapalli Amelia Stesha
+
+Biotechnology
+
+Karan Sharma
+
+Civil Engineering
+
+Divyansh Chaturvedi
+
+Chemical Engineering
+
+Vivek Sharma
+
+Cryogenic Engineering
+
+Mishra Saurabh Rajesh Mridulata
+
+Computer Science & Engineering
+
+Amanpreet Singh Bhamra
+
+Electronics & Electrical Communication Engineering
+
+S Rajadurai
+
+Electrical Engineering
+
+Sourish Sarkar
+
+Energy Science and Engineering
+
+Arpan Das
+
+Geology & Geophysics
+
+Bhattagiri Lekhan Reddy
+
+G S Sanyal School  of Telecommunication
+
+Suchit E P
+
+Ranbir and Chitra Gupta School of Infrastructure Design & Management
+
+Siddharth Suman
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Prasenjit Kar
+
+Rubber Technology Centre
+
+Sagar Borole
+
+Industrial and Systems Engineering
+
+Sarwesh Kumar
+
+Mathematics
+
+Modi Rushit Atulkumar
+
+Mechanical Engineering
+
+Landage Imran Liyakat
+
+Mining Engineering
+
+Sri Medha Juloori
+
+Medical Science and Technology (MM)
+
+Jinu James
+
+Materials Science
+
+Koniki Divijendra Sampath Surya Teja
+
+Metallurgical and Materials Engineering
+
+Cheedella Venkata Sandeep Kumar
+
+Ocean Engineering and Naval Architecture
+
+Chirantan Ganguly
+
+Physics
+
+Parikh Vrajeshkumar Manojkumar
+
+Subir Chowdhury School of Quality and Reliability
+
+Priyanka S L
+
+Humanities and Social Sciences
+
+Shreyashi Shome
+
+Vinod Gupta School of Management
+
+J Maukthik Srivathsan
+
+School of Water Resources
+
+Nilanjana Chaudhuri
+
+Architecture and Regional Planning (M.Arch)
+
+Pooja P Jain
+
+MMST(SMST)
+
+
+
+
+
+<div class="container">
+			<h2></h2>			
+		</div>
+
+
+
+
+<div class="container">
+			<h2></h2>			
+		</div>
+
+
+
+
+<div class="container">
+			<h2></h2>			
+		</div>
+
+
+
+
+<div class="container">
+			<h2></h2>			
+		</div>
+
+
+
+Footer
+
+
+© 2025, IIT Kharagpur.

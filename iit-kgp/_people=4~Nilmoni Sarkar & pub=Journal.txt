@@ -1,0 +1,3770 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Nilmoni Sarkar
+
+
+Targeting genomic DNAs and oligonucleotide on base specificity: A comparative spectroscopic, computational and in vitro study
+
+Authors :
+Soumya Sundar Mati, Sourav Chowdhury , Soumen Sarkar , Nanigopal Bera , Nilmoni Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Journal of Biological Macromolecules,
+Year :
+2023,
+Post On :
+07-07-2023
+
+
+
+
+Excited State Photophysics of Curcumin and its Modulation in Alkaline Non-Aqueous Medium
+
+Authors :
+Meghna Ghosh, Sanjukta Parida, Huma Khatoon, Nanigopal Bera, Sabyashachi Mishra, Nilmoni Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ChemPhysChem,
+Year :
+2023,
+Post On :
+07-07-2023
+
+
+
+
+Insights into the Strong Emission Enhancement of Molecular Rotor Thioflavin T in Aqueous Cellulose Nanocrystal Dispersion: White Light Generation in Protein and Micellar Media
+
+Authors :
+Souvik Layek, Nanigopal Bera, Pratyush Kiran Nandi, and Nilmoni Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir,
+Year :
+2023,
+Post On :
+07-07-2023
+
+
+
+
+Aggregation induced emission of surface ligand controlled gold nanoclusters employing imidazolium surface active ionic liquid and pH sensitivity
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry and Photobiology A : Chemistry,
+Year :
+2023,
+Post On :
+07-07-2023
+
+
+
+
+Modulation of the Photophysics of Nucleotide-Functionalized Copper Nanoclusters Using Aqueous Binary Mixtures
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry C,
+Year :
+2022,
+Post On :
+07-07-2023
+
+
+
+
+Deciphering Dual Modes of Parkinsonian Biomolecules Derived Fluorescent Nanoparticles: Protein Specificity and White Light Generation
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry Letters,
+Year :
+2022,
+Post On :
+07-07-2023
+
+
+
+
+Amyloids Formed by Nonaromatic Amino Acid Methionine and Its Cross with Phenylalanine Significantly Affects Phospholipid Vesicle Membrane: An Insight into Hypermethioninemia Disorder
+
+Authors :
+Sourav Nandi, Anurup Mukhopadhyay, Pratyush Kiran Nandi, Nanigopal Bera, Ritwik Hazra, Jyotirmoy Chatterjee, and Nilmoni Sarkar*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir,
+Year :
+2022,
+Post On :
+30-06-2022
+
+Link
+
+Abstract
+
+
+
+
+Self-assembly of artificial sweetener aspartame adversely affect phospholipid membranes: plausible reason for its deleterious intake
+
+Authors :
+Sourav Nandi,   Souvik Layek,   Pratyush K Nandi,   Nanigopal Bera,   Ritwik Hazra  and  Nilmoni Sarkar
+
+Volumn :
+DOI	https://doi.org/10.1039/D1CC04482F,
+Pages :
+
+
+Journal :
+Chem. Commun.,
+Year :
+2021,
+Post On :
+13-09-2021
+
+
+
+
+Phenylalanine Interacts with Oleic Acid-Based Vesicle Membrane. Understanding the Molecular Role of Fibril–Vesicle Interaction under the Context of Phenylketonuria
+
+Authors :
+Sourav Nandi, Biswajoy Ghosh, Meghna Ghosh, Souvik Layek, Pratyush Kiran Nandi, and Nilmoni Sarkar
+
+Volumn :
+https://pubs.acs.org/doi/pdf/10.1021/acs.jpcb.1c05592,
+Pages :
+
+
+Journal :
+Journal of Physical Chemistry B,
+Year :
+2021,
+Post On :
+23-08-2021
+
+Link
+
+
+
+
+An insight into the dissolution of cellulose in 1-butyl-3-methylimidazolium chloride-DMSO binary Mixture: Exploring the dynamics of rhodamine 6G and fluorescein
+
+Authors :
+Souvik Layek, Pavel Banerjee, NilmoniSarkar
+
+Volumn :
+767,
+Pages :
+116817
+
+Journal :
+Journal of molecular liquids,
+Year :
+2021,
+Post On :
+23-08-2021
+
+Link
+
+
+
+
+Femtosecond solvation dynamics study of hydrophobic and hydrophilic probes in various room temperature ionic liquids (RTILs) containing microemulsions
+
+Authors :
+Nanigopal Bera, Meghna Ghosh, Sourav Nandi, NilmoniSarkar
+
+Volumn :
+767,
+Pages :
+138356
+
+Journal :
+Chemical physics letter,
+Year :
+2021,
+Post On :
+23-08-2021
+
+Link
+
+
+
+
+A comparative study on DMSO-induced modulation of the structural and dynamical properties of model bilayer membranes
+
+Authors :
+Sangita Kundu, Sheeba Malik, Meghna Ghosh, Sourav Nandi, Arghajit Pyne, Ananya Debnath, and Nilmoni Sarkar
+
+Volumn :
+37,
+Pages :
+2065-2078
+
+Journal :
+Langmuir,
+Year :
+2021,
+Post On :
+23-08-2021
+
+Link
+
+
+
+
+Modulation of Membrane Fluidity to Control Interfacial Water Structure and Dynamics in Saturated and Unsaturated Phospholipid Vesicles
+
+Authors :
+Dipankar Mondal, Sheeba Malik, Pavel Banerjee, Niloy Kundu, Ananya Debnath*, and Nilmoni Sarkar*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir,
+Year :
+2020,
+Post On :
+07-07-2023
+
+
+
+
+Aging-Dependent Morphological Crystallinity Determines Membrane Activity of l-Phenylalanine Self-Assembles
+
+Authors :
+Pavel Banerjee Pavel Banerjee Department of Chemistry, Indian Institute of Technology Kharagpur, Kharagpur 721302, WB, India More by Pavel Banerjee , Karunamoy Rajak, Pratyush Kiran Nandi, Siddhartha Pal, Meghna Ghosh, Sabyashachi Mishra*, and Nilmoni Sarkar*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry Letters,
+Year :
+2020,
+Post On :
+07-07-2023
+
+
+
+
+Denaturant-Mediated Modulation of the Formation and Drug Encapsulation Responses of Gold Nanoparticles
+
+Authors :
+Arghajit Pyne, Sourav Nandi, Meghna Ghosh, Trina Roy, Santanu Dhara, and Nilmoni Sarkar*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir,
+Year :
+2020,
+Post On :
+07-07-2023
+
+
+
+
+Surface Ligand-Controlled Wavelength-Tunable Luminescence of Gold Nanoclusters: Cellular Imaging and Smart Fluorescent Probes for Amyloid Detection
+
+Authors :
+Sangita Kundu, Biswajoy Ghosh, Sourav Nandi, Meghna Ghosh, Arghajit Pyne, Jyotirmoy Chatterjee, and Nilmoni Sarkar*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Appl. Bio Mater.,
+Year :
+2020,
+Post On :
+07-07-2023
+
+
+
+
+Graphene Oxide Functionalized with 5-Aminophenanthroline for Selective Detection of Adenine through Fluorescence “Turn-Off–On” Response
+
+Authors :
+Siddhartha Pal, Mayukh Chakraborty, and Nilmoni Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Appl. Nano Mater.,
+Year :
+2020,
+Post On :
+07-07-2023
+
+
+
+
+Understanding the Self-Assembling Behavior of Biological Building Block Molecules: A Spectroscopic and Microscopic Approach
+
+Authors :
+P. Banerjee, A. Pyne, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B (just accepted), https://doi.org/10.1021/acs.jpcb.9b09123,
+Year :
+2020,
+Post On :
+27-02-2020
+
+Link
+
+
+
+
+Unveiling the Behavior of Curcumin in Biocompatible Microemulsion and Its Differential Interaction with Gold and Silver Nanoparticles
+
+Authors :
+M. Ghosh, S. Kundu, A. Pyne, N. Sarkar
+
+Volumn :
+124,6,
+Pages :
+3905-3914
+
+Journal :
+J. Phys. Chem. C,
+Year :
+2020,
+Post On :
+27-02-2020
+
+Link
+
+
+
+
+Selective Self-assembly of 5-Fluorouracil through Non-linear Solvent Response Modulates Membrane Dynamics
+
+Authors :
+P. Banerjee, D. Mondal, M. Ghosh, D. Mukherjee, P. K. Nandi, T. K. Maiti, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir (just accepted), https://doi.org/10.1021/acs.langmuir.9b03544,
+Year :
+2020,
+Post On :
+27-02-2020
+
+Link
+
+
+
+
+Antagonist Effect of L- Phenylalanine and the Enantiomeric Mixture Containing D-Phenylalanine on Phospholipid Vesicle Membrane
+
+Authors :
+S. Nandi, A. Pyne, M. Ghosh, P. Banerjee, B. Ghosh, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir (just accepted), https://doi.org/10.1021/acs.langmuir.9b03543,
+Year :
+2020,
+Post On :
+27-02-2020
+
+Link
+
+
+
+
+Spectroscopic Investigation on Alteration of Dynamic Properties of Lipid Membrane in Presence of Gamma-Aminobutyric Acid (GABA)
+
+Authors :
+S. Nandi, S. Kundu, A. Pyne, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mol. Liq. 2020, 297,111877,
+Year :
+2019,
+Post On :
+10-10-2019
+
+Link
+
+
+
+
+Multi-stimuli responsive fabrication of supramolecular assemblies usingionic self-assembly approach
+
+Authors :
+R. Dutta, S. Sil, S. Kundu, S. Nandi, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mol. Liq. 2019, 286,110861,
+Year :
+2019,
+Post On :
+23-06-2019
+
+
+
+
+An Easy and Smart Way to Explore the Light Emitting Responses of Carbon Dot and Doxorubicin Hydrochloride Assembly: White Light Generation and pH Dependent Reversible Photoswitching
+
+Authors :
+A.Pyne, S. Layek, A. Patra, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem. C 2019, 7, 6414-6425.,
+Year :
+2019,
+Post On :
+24-04-2019
+
+
+
+
+Highly Luminescent Thermoresponsive Green Emitting Gold Nanoclusters for Intracellular Nanothermometry and Cellular Imaging: A Dual Function Optical Probe
+
+Authors :
+S. Kundu, D. Mukherjee,T. K. Maiti, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Appl. Bio Mater. 2019, 2, 2078-2091,
+Year :
+2019,
+Post On :
+24-04-2019
+
+
+
+
+Unveiling the Interaction between Carbon Nanodot and IR Light Emitting Fluorescent Dyes inside the Confined Micellar Environment
+
+Authors :
+R. Dutta, S. Bhattacharya, A. Pyne, P. K. Datta, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry and Photobiology A: Chemistry 2019, 377, 298-308,
+Year :
+2019,
+Post On :
+05-04-2019
+
+
+
+
+The  Role  of  Viscosity  on  Various  Dynamical  Processes  of  Different  Fluorophores  in  Ionic Liquid-Cosolvent Mixtures: A Femtosecond Fluorescence Upconversion Study.
+
+Authors :
+R. Dutta, G. Jana, D. Mondal, A. Pyne, S. Sil, P. K. Chattaraj, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Photochem. Photobiol. Sci. 2019,123, 117-129,
+Year :
+2019,
+Post On :
+05-04-2019
+
+
+
+
+Modulation of Membrane Fluidity Performed on ModelPhospholipid Membrane and Live Cell Membrane: Revealing through Spatiotemporal Approaches of FLIM, FAIM, and TRFS.
+
+Authors :
+D. Mondal, R. Dutta, P. Banerjee, D. Mukherjee, T. K. Maiti, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Anal.Chem. 2019, 91, 4337-4345,
+Year :
+2019,
+Post On :
+05-04-2019
+
+
+
+
+Insight into the Dynamics of Different Fluorophores in the Interior of Aerosol OT Lamellar Structures in Presence of Sugars: From Picosecond-to-Femtosecond Study
+
+Authors :
+R. Dutta, M. Ghosh, A. Pyne, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B. 2019,123, 117-129,
+Year :
+2019,
+Post On :
+15-01-2019
+
+
+
+
+Modification of fatty acid vesicle using an imidazolium-based surface active ionic liquid: a detailed study on its modified properties using spectroscopy and microscopy techniques
+
+Authors :
+S. Roy, S. Mandal, P. Banerjee, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J Chem Sci (2018) 130: 132. https://doi.org/10.1007/s12039-018-1532-2,
+Year :
+2018,
+Post On :
+15-01-2019
+
+
+
+
+A cell-penetrating peptide induces the self-reproduction of phospholipid vesicles: understanding the role of the bilayer rigidity
+
+Authors :
+P. Banerjee, S. Pal, N. Kundu, D. Mondal, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun., 2018, 54, 11451-11454,
+Year :
+2018,
+Post On :
+15-01-2019
+
+
+
+
+Light-induced morphological transition between unconjugated bilirubin photoisomers
+
+Authors :
+S. Pal, P. Banerjee, D. Mondal, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Soft Matter, 2018, 14, 8325-8332,
+Year :
+2018,
+Post On :
+15-01-2019
+
+
+
+
+Influence of water inside the HY zeolite on the photophysical properties of 2, 2`-Bipyridine3,3`-diol (BP(OH)2).
+
+Authors :
+R. K. Saini, P. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Luminescence 2018, 194, 713-717,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Effect of sugars on the dynamics of hydrophilic fluorophores confined inside the water pool of anionic reverse micelle: A spectroscopic approach.
+
+Authors :
+R. Dutta, A. Pyne, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mol. Liq. 2018, 252, 225-235,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Effect of Microheterogeneity of Different Aqueous Binary Mixtures on the Proton Transfer Dynamics of [2,2`-Bipyridyl]-3,3`-diol: A Femtosecond Fluorescence Upconversion Study.
+
+Authors :
+R. Dutta, A. Pyne, D. Mondal, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Omega 2018, 3, 314-328 ,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Anomalous Dynamics in tert-Butyl Alcohol-Water and Trimethylamine N-Oxide-Water Binary Mixtures: A Femtosecond Transient Absorption Study.
+
+Authors :
+D. Banik, S. Bhattacharya, P. K. Datta, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Omega 2018, 3, 383-392,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Ionic liquid-induced aggregate formation and their applications.
+
+Authors :
+R. Dutta, S. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Biophys. Rev. 2018, 10, 861-871,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Unveiling the Aggregation Behavior of Doxorubicin Hydrochloride in Aqueous Solution of 1-Octyl-3-methylimidazolium Chloride and the Effect of Bile Salt on These Aggregates: A Microscopic Study.
+
+Authors :
+A. Pyne, S. Kundu, P. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2018, 34, 3296-3306,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Unveiling the Interaction of Duplex DNA with Graphene Oxide in Presence of Two Diverse Binders: A Detailed Photophysical Study.
+
+Authors :
+S. Kundu, A. Pyne, R. Dutta, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. C. 2018,122, 6876-6888,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Self-Assembly of Amphiphiles into Vesicles and Fibrils: Investigation of Structure and Dynamics using Spectroscopic and Microscopic Techniques.
+
+Authors :
+N. Kundu, D. Banik, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2018,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Self-Assembling Behavior of Pyrimidine Analogues: Unveiling the Factors behind Morphological Diversity.
+
+Authors :
+P. Banerjee, A. Pyne, S. Pal, C. K. Karan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Colloid Interface Sci. 2018, 522, 63-73,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Plasma-Sprayed Titania and Alumina Coatings Obtained from Feedstocks Prepared by Heterocoagulation with 1 wt.% Carbon Nanotube.
+
+Authors :
+S. C. Jambagi, A. Agarwal, N. Sarkar, P. P. Bandyopadhyay.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Eng. Perform 2018,27,2364â€“2372,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Micelle-vesicle-micelle transition in aqueous solution of anionic surfactant and cationic imidazolium surfactants: Alteration of the location of different fluorophores.
+
+Authors :
+R. Dutta, S. Ghosh, P.Banerjee, S. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Colloid Interface Sci. 2017, 490, 762-773,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Investigation of Fibril Forming Mechanisms of L-Phenylalanine and L-Tyrosine: Microscopic Insight toward Phenylketonuria and Tyrosinemia Type II.
+
+Authors :
+D. Banik, S. Kundu, P. Banerjee, R. Dutta and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2017, 121,1533-1543,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+A new rhodamine derived fluorescent sensor: Detection of Hg2+ at cellular level.
+
+Authors :
+J. Kuchlyan, S. Basak, D. Dutta, A. K. Das, D. Mal, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Phys. Lett 2017, 673, 84-88,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Cholesterol Based Surface Active Ionic Liquid That Can Form Microemulsions and Spontaneous Vesicles.
+
+Authors :
+A. Pyne, J. Kuchlyan, C. Maiti, D. Dhara, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2017, 333, 5891-5899,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Protein-Guided Formation of Silver Nanoclusters and Their Assembly with Graphene Oxide as an Improved Bioimaging Agent with Reduced Toxicity.
+
+Authors :
+N. Kundu, D. Mukherjee, T. K. Maiti, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. Lett. 2017, 8, 2291-2297,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Inhibiting the Fibrillation of Serum Albumin Proteins in the Presence of Surface Active Ionic Liquids (SAILs) at Low pH: Spectroscopic and Microscopic Study.
+
+Authors :
+S. Kundu, C. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2017, 121, 7550-7560,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Unveiling the Interaction between Fatty-Acid-Modified Membrane and Hydrophilic Imidazolium-Based Ionic Liquid: Understanding the Mechanism of Ionic Liquid Cytotoxicity.
+
+Authors :
+N. Kundu, S. Roy, D. Mukherjee, T. K. Maiti, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2017, 121, 8162-8170,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Membrane perturbation though novel cell-penetrating peptides influences intracellular accumulation of imatinib mesylate in CML cells.
+
+Authors :
+D. Mukherjee, N. Kundu, L. Chakravarty, B. Behera, P. Chakrabarti, N. Sarkar, T. K. Maiti.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cell Biol Toxicol 2017, DOI: 10.1007/s10565-017-9414-9.,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Influence of bile salt on vitamin E derived vesicles involving a surface active ionic liquid and conventional cationic micelle.
+
+Authors :
+A. Roy, S. Kundu, R. Dutta, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Colloid Interface Sci. 2017, 501, 202-214,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Small Molecule Induced Fusion of a Model Protocell Membrane Composed of Fatty Acids: A New Insight into the Membrane Fusion Monitored through Fluorescence Lifetime Imaging Microscopy.
+
+Authors :
+N. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+253rd ACS National Meeting    Exposition, SaN Francisco, CA, United States. 2017, COLL-785,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Effects of a common worldwide drink (Beer) on L-Phenylalanine and L-Tyrosine fibrillar assemblies.
+
+Authors :
+D. Banik, P. Banerjee, G. Sabeehuddin, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Phys. Lett. 2017, 687, 44-53,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Concentration-Driven Fascinating Vesicle-Fibril Transition Employing Merocyanine 540 and 1-Octyl-3-methylimidazolium Chloride.
+
+Authors :
+R. Dutta, A. Pyne, S. Kundu, P. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2017, 33, 9811-9821 Correction: Langmuir 2017, 33, 14209,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Unveiling the Self-Assembling Behavior of 5-Fluorouracil and its N,N`-Dimethyl Derivative: A Spectroscopic and Microscopic Approach.
+
+Authors :
+P. Banerjee, D. Mukherjee, T. K. Maiti, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2017, 33, 10978-10988,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Effect of Vitamin E and a Long-Chain Alcohol n-Octanol on the Carbohydrate-Based NonionicAmphiphile Sucrose Monolaurateâ€“Formulation of Newly Developed Niosomes and Application in Cell Imaging.
+
+Authors :
+A. Roy, A. Pyne, P. Pal, S. Dhara, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Omega 2017, 2, 7637-7646,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Unveiling the Mode of Interaction of Berberine Alkaloid in Different Supramolecular Confined Environments: Interplay of Surface Charge between Nano-Confined Charged Layer and DNA.
+
+Authors :
+N. Kundu, A. Roy, D. Banik, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2016, 120, 1106-1120,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Comparative Fluorescence Resonance Energy-Transfer Study in Pluronic Triblock Copolymer Micelle and Niosome Composed of Biological Component Cholesterol: An Investigation of Effect of Cholesterol and Sucrose on the FRET Parameters.
+
+Authors :
+A. Roy, N. Kundu, D. Banik, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2016, 120, 131-142,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+A new strategy to prepare giant vesicles from surface active ionic liquids (SAILs): a study of protein dynamics in a crowded environment using a fluorescence correlation spectroscopic technique.
+
+Authors :
+C. Banerjee, A. Roy, N. Kundu, D. Banik and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys. 2016, 18, 14520-14530,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+A Comparative Study of the Influence of Sugars Sucrose, Trehalose, and Maltose on the Hydration and Diffusion of DMPC Lipid Bilayer at Complete Hydration: Investigation of Structural and Spectroscopic Aspect of Lipid-Sugar Interaction.
+
+Authors :
+A. Roy, R. Dutta, N. Kundu, D. Banik, and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2016, 32, 5124-5134,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Translational and Rotational Diffusion of Two Differently Charged Solutes in Ethylammonium Nitrate-Methanol Mixture: Does the Nanostructure of the Amphiphiles Influence the Motion of the Solute?
+
+Authors :
+N. Kundu, A. Roy, R. Dutta, and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2016, 120, 5481-5490,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Ionic liquids in microemulsions: Formulation and characterization.
+
+Authors :
+J. Kuchlyan, N. Kundu, N. sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Current Opinion in Colloid    Interface Science 2016, 25, 27-38,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+5-Methyl Salicylic Acid-Induced Thermo Responsive Reversible Transition in Surface Active Ionic Liquid Assemblies: A Spectroscopic Approach.
+
+Authors :
+A. Roy, R. Dutta, P. Banerjee, S. Kundu, and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2016, 32, 7127-7137,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Inhibition of Fibrillar Assemblies of L-Phenylalanine by Crown Ethers: A Potential Approach toward Phenylketonuria.
+
+Authors :
+D. Banik, R. Dutta, P. Banerjee, S. Kundu, and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2016, 120, 7662-7670,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Effect of the submicellar concentration of bile salts on structural alterations of beta-casein micelles.
+
+Authors :
+J. Kuchlyan, A. Roy, R. Dutta, S. Sen and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Adv. 2016, 6, 71989-71998,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Solvation, rotational relaxation and fluorescence correlation spectroscopic study on ionic liquid-in oil microemulsions containing triple-chain surface active ionic liquids (SAILs).
+
+Authors :
+C. Banerjee, N. Kundu, A. Roy, D. Banik, M. Halder and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Adv. 2016, 6, 74604  -74613,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Effect of viscosity on photoinduced electron transfer reaction: An observation of the Marcus inverted region in homogeneous solvents.
+
+Authors :
+R. K. Saini, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Phys. Lett. 2016, 660, 81-86,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Probing the Interaction between a DNA Nucleotide (Adenosine-5`-Monophosphate Disodium) and Surface Active Ionic Liquids by Rotational Relaxation Measurement and Fluorescence Correlation Spectroscopy.
+
+Authors :
+A. Roy, P. Banerjee, R. Dutta, S. Kundu, and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2016, 32, 10946-10956,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Modulation of the Excited-State Dynamics of 2,2`-Bipyridine-3,3`-diol in Crown Ethers: A Possible Way To Control the Morphology of a Glycine Fibril through Fluorescence Lifetime Imaging Microscopy.
+
+Authors :
+D. Banik, A. Roy, N. Kundu, and N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2016, 120, 11247-11255,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Influence of trehalose on the interaction of curcumin with surface active ionic liquid micelle and its vesicular aggregate composed of a non-ionic surfactant sorbitan stearate.
+
+Authors :
+A. Roy, R. Dutta, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Phys.Lett. 2016, 665, 14-21,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Proton Transfer Pathways of 2,2`-Bipyridine-3,3`-diol in pH Responsive Fatty Acid Self-Assemblies: Multiwavelength Fluorescence Lifetime Imaging in a Single Vesicle.
+
+Authors :
+N. Kundu, P. Banerjee, R. Dutta, S. Kundu, R. K. Saini, M. Halder, and N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2016, 32, 13284-13295,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Stimuli-Sensitive Breathing of Cucurbit[7]uril Cavity: Monitoring through the Environment Responsive Fluorescence of 1`-Hydroxy-2`-acetonaphthone (HAN).
+
+Authors :
+D. Banik, J. Kuchlyan, A. Roy, N. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2015, 119, 2310-2322,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Spectroscopy and Fluorescence Lifetime Imaging Microscopy To Probe the Interaction of Bovine Serum Albumin With Graphene Oxide.
+
+Authors :
+J. Kuchlyan, N. Kundu, D. Banik, A. Roy, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir, 2015, 31, 13793-13801,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Designing a New Strategy for the Formation of IL-In-Oil Microemulsions Containing Double Chain Surface Active Ionic Liquid.
+
+Authors :
+V . G. Rao, C.Banerjee, S. Ghosh, S. Mandal, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Ionic Liquid-Based Surfactant Science: Formulation, Characterization, and Applications 2015, DOI: 10.1002/9781118854501.ch15,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Graphene Oxide and Pluronic Copolymer Aggregates-PossibleRoute to Modulate the Adsorption of Fluorophores and Imaging of Live Cells.
+
+Authors :
+N. Kundu, A. Roy, D. Banik, , J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. C 2015, 119, 25023-25035,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Modulation of the Aggregation Properties of Sodium Deoxycholate in Presence of Hydrophilic Imidazoliumbased Ionic Liquid: Water Dynamics Study to probe thestructural alteration of the aggregates.
+
+Authors :
+N. Kundu, D. Banik, A. Roy, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys. 2015, 17, 25216-25227,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+How does Bile Salt Penetration Affect the Self-Assembled Architecture of Pluronic P123 Micelles? â€“ Llight Scattering and Spectroscopic Investigations.
+
+Authors :
+A. Roy, N. Kundu, D. Banik, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys. 2015, 17, 19977-19990,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Picosecond Solvation and Rotational Dynamics: An Attempt to Reinvestigate the Mystery of Alcohol-Water Binary Mixtures.
+
+Authors :
+D. Banik, A. Roy, N. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2015, 119, 9905-9919,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Vesicles Formation by Zwitterionic Micelle and Poly-L-lysine: Solvation and Rotational Relaxation Study.
+
+Authors :
+J. Kuchlyan, D. Banik, A. Roy, N. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2015, 119, 8285-8292,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+How Does the Surface Charge of Ionic Surfactant and Cholesterol Forming Vesicles Control Rotational and Translational Motion of Rhodamine 6G Perchlorate (R6G ClO4)?
+
+Authors :
+S. Ghosh, A. Roy, D. Banik, N. Kundu, J. Kuchlyan, A.Dhir, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir, 2015, 31, 2310-2320,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Picosecond Solvation Dynamicsâ€”A Potential Viewer of DMSOâ€”Water Binary Mixtures.
+
+Authors :
+D. Banik, N. Kundu, J. Kuchlyan, A. Roy, C. Banerjee, S. Ghosh, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Chem. Phys. 2015, 142, 054505(1) - 054505(10),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Preparation of Carbon Nanotube Doped Ceramic Powders for Plasma Spraying Using Heterocoagulation Method
+
+Authors :
+S. C. Jambagi, N. Sarkar, P.P. Bandyopadhyay
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Eur. Ceram. Soc. 2015, 35, 989-1000,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Excited-State Proton Transfer Dynamics of Firefly`s Chromophore D-Luciferin in DMSO-Water Binary Mixture.
+
+Authors :
+J. Kuchlyan, D. Banik, A. Roy, N. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2014, 118, 13946-13953,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Spectroscopic investigation of the binding interactions of a membrane potential molecule in various supramolecular confined environments: contrasting behavior of surfactant molecules in relocation or release of the probe between nanocarriers and DNA surface.
+
+Authors :
+Ghosh, S.; Banik, D.; Roy, A.; Kundu, N.; J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys. 2014, 16, 25024-25038,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Effect of Confinement on Excited-State Proton Transfer of Firefly`s Chromophore d-Luciferin in AOT Reverse Micelles.
+
+Authors :
+J. Kuchlyan, D. Banik, N. Kundu, S. Ghosh, C. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2014, 118, 3401-3408,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Exploring the Photophysics of Curcumin in Zwitterionic Micellar System: An Approach to Control ESIPT Process in Presence of Room Temperature Ionic Liquids (RTILs) and Anionic Surfactant.
+
+Authors :
+C. Banerjee, S. Ghosh, S. Mandal, J. Kuchlyan, N. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2014, 118, 3669-3681,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Vesicles Formed in Aqueous Mixtures of Cholesterol and Imidazolium Surface Active Ionic Liquid: A Comparison with Common Cationic Surfactant by Water Dynamics.
+
+Authors :
+S. Mandal, J. Kuchlyan, S. Ghosh, C. Banerjee, N. Kundu, D. Banik, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2014, 118, 5913-5923,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Interaction of gold nanoclusters with IR light emitting cyanine dyes: a systematic fluorescence quenching study.
+
+Authors :
+C. Banerjee, J.Kuchlyan, D. Banik, N. Kundu, A. Roy, S. Ghosh, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys. 2014, 16, 17272-17283,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Unique Influence of Cholesterol on Modifying the Aggregation Behavior of Surfactant Assemblies: Investigation of Photophysical and Dynamical Properties of 2,2`-Bipyridine-3,3`-diol, BP(OH)2 in Surfactant Micelles, and Surfactant/Cholesterol Forming Vesicles.
+
+Authors :
+S. Ghosh, J. Kuchlyan, S. Roychowdhury, D. Banik, N. Kundu, A. Roy, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2014, 31, 9329-9340,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Effect of Encapsulation of Curcumin in Polymeric Nanoparticles: How Efficient to Control ESIPT Process?
+
+Authors :
+C. Banerjee, S. Maiti, M. Mustafi, J. Kuchlyan, D. Banik, N. Kundu, D. Dhara, N. Sarkar,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2014, 30, 10834-10844,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Interaction of fluorescence dyes with 5-fluorouracil: A photoinduced electron transfer study in bulk and biologically relevant water.
+
+Authors :
+J. Kuchlyan, D. Banik, N. Kundu, A. Roy, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir 2014, 613, 115-121,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Organic Additive, 5-Methylsalicylic Acid Induces Spontaneous Structural Transformation of Aqueous Pluronic Triblock Copolymer Solution: A Spectroscopic Investigation of Interaction of Curcumin with Pluronic Micellar and Vesicular Aggregates.
+
+Authors :
+S. Ghosh, J. Kuchlyan, D. Banik, N. Kundu, A. Roy, C. Banerjee, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2014, 118, 11437-11448,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Ultrafast FRET to Study Spontaneous Micelle-to-Vesicle Transitions in an Aqueous Mixed Surface-Active Ionic-Liquid System.
+
+Authors :
+S. Mandal, J. Kuchlyan, D. Banik, S. Ghosh, C. Banerjee, V. Khorwal, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Phys. Chem. 2014, 15, 3544-3553,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Modulation of the Photophysical Properties of 2,2`-Bipyridine-3,3`- diol inside Bile Salt Aggregates: A Fluorescence-based Study for the Molecular Recognition of Bile Salts.
+
+Authors :
+S. Mandal, S. Ghosh, H. H. K. Aggala, C. Banerjee, V. G. Rao, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir, 2013, 29, 133-143.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Phase Boundaries, Structural Characteristics, and NMR Spectra of Ionic Liquid-in-Oil Microemulsions Containing Double Chain Surface Active Ionic Liquid: A Comparative Study.
+
+Authors :
+V. G. Rao, S. Mandal, S. Ghosh, C. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2013, 117, 1480-1493,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+A Novel Ionic Liquid-in-Oil Microemulsion Composed of Biologically Acceptable Components: An Excitation Wavelength Dependent Fluorescence Resonance Energy Transfer Study.
+
+Authors :
+S. Mandal, S. Ghosh, C. Banerjee, J. Kuchlyan, D. Banik, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 2013, 117, 3221-3231.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Unique Characteristics of Ionic Liquids Comprised of Long-Chain Cations and Anions: A New Physical Insight.
+
+Authors :
+C. Banerjee, S. Mandal, S. Ghosh, J. Kuchlyan, N. Kundu, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 2013, 117, 3927-3934,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Effect of Alkyl Chain of Room Temperature Ionic Liquid (RTILs) on the Phase Behavior of [C2mim][CnSO4]/TX-100/Cyclohexane Microemulsions: Solvent and Rotational Relaxation Study.
+
+Authors :
+S. Ghosh, C. Banerjee, S. Mandal, V. G. Rao, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 2013, 117, 5886-5897,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Roles of Viscosity, Polarity, and Hydrogen-Bonding Ability of a Pyrrolidinium Ionic Liquid and Its Binary Mixtures in the Photophysics and Rotational Dynamics of the Potent Excited-State Intramolecular Proton-Transfer Probe 2,2`-Bipyridine-3,3`-diol.
+
+Authors :
+S. Mandal, S, Ghosh, C. Banerjee, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 2013, 117, 6789-6800.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Modulation of the Photophysical Properties of Curcumin in Nonionic Surfactant (Tween-20) Forming Micelles and Niosomes: A Comparative Study of Different Microenvironments.
+
+Authors :
+S. Mandal, C. Banerjee, S. Ghosh, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 2013, 117, 6957-6968.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+A Step toward the Development of High-Temperature Stable Ionic Liquid-in-Oil Microemulsions Containing Double-Chain Anionic Surface Active Ionic Liquid.
+
+Authors :
+V. G. Rao, C. Banerjee, S. Ghosh, S. Mandal, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 2013, 117, 7472-7480,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Spontaneous Transition of Micelleâ€“Vesicleâ€“Micelle in a Mixture of Cationic Surfactant and Anionic Surfactant-like Ionic Liquid: A Pure Nonlipid Small Unilamellar Vesicular Template Used for Solvent and Rotational Relaxation Study.
+
+Authors :
+S. Ghosh, C. Ghatak, C. Banerjee, S. Mandal, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir, 2013, 29, 10066-10076.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Fluorescence Resonance Energy Transfer in Microemulsions Composed of Tripled-Chain Surface Active Ionic Liquids, RTILs and Biological Solvent: An Excitation Wavelength Dependence Study.
+
+Authors :
+C. Banerjee, N. Kundu, S. Ghosh, S. Mandal, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 2013, 117, 9508-9517.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+An Investigation into the Effect of the Structure of Bile Salt Aggregates on the Binding Interactions and ESIHT Dynamics of Curcumin: A Photophysical Approach to Probe Bile Salt Aggregates as a Potential Drug Carrier.
+
+Authors :
+S. Mandal, S. Ghosh. D. Banik, C, Banerjee, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 2013, 117, 13795-13807,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Zwitterionic micelles as a soft template for the extremely rapid synthesis of small hollow gold nanocontainers.
+
+Authors :
+V. G. Rao, C. Bnaerjee, S. Mandal, S. Ghosh, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 2013, 3, 14963-14969.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Is it possible to apply dynamics of solvent to locate metal nanoparticles inside an ionic liquids-containing microheterogeneous system? A comparative study.
+
+Authors :
+Banerjee, C. Mandal, S. Ghosh, J. Kuchlyan, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Phys. Lett. 2013, 580, 88-93.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+A joint experimental/theoretical study of the ultrafast excited state deactivation of deoxyadenosine and 9-methyladenine in water and acetonitrile.
+
+Authors :
+T. Gustavsson, N. Sarkar, I. VayÃ¡,  M. C. JimÃ©nez,  D. Markovitsia,   R. Improta.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Photochem. Photobiol. Sci., 2013, 12, 1375-1386.,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Photoinduced Electron Transfer in an Imidazolium Ionic Liquid and in Its Binary Mixtures with Water, Methanol, and 2-Propanol: Appearance of Marcus-Type of Inversion.
+
+Authors :
+S. Sarkar, S. Mandal, C. Ghatak, V. G. Rao, S. Ghosh, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 116 (2012) 1335.,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Pluronic Micellar Aggregates Loaded with Gold Nanoparticles (Au NPs) and Fluorescent Dyes: A Study of Controlled Nanometal Surface Energy Transfer.
+
+Authors :
+S. Mandal, C. Ghatak, V. G. Rao, S. Ghosh, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. C 116 (2012) 5585,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+An Understanding of the Modulation of Photophysical Properties of Curcumin inside a Micelle Formed by an Ionic Liquid: A New Possibility of Tunable Drug Delivery System.
+
+Authors :
+C. Ghatak, V. G. Rao, S. Mandal, S. Ghosh, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B 116 (2012) 3369,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Designing a New Strategy for the Formation of IL-in-Oil Microemulsions.
+
+Authors :
+V. G. Rao, S. Ghosh, C. Ghatak, S. Mandal, U. Brahmachari, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 116 (2012) 2850.,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Forster resonance energy transfer among a structural isomer of adenine and various Coumarins inside a nanosized reverse micelle.
+
+Authors :
+C. Ghatak, V. G. Rao, S. Mandal, R. Pramanik, S. Sarkar, P. K. Verma, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Spectrochimica Acta Part A 89 (2012) 67,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+The Chameleon-Like Nature of Zwitterionic Micelles: The Effect of Ionic Liquid Addition on the Properties of Aqueous Sulfobetaine Micelles.
+
+Authors :
+V. G. Rao, C. Ghatak, S. Ghosh, S. Mandal, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Phys. Chem. DOI: 10.1002/cphc.201100866,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Dynamics of Solvation and Rotational Relaxation of Coumarin 480 in Pure Aqueous-AOT Reverse Micelle and Reverse Micelles Containing Different Size Silver Nanoparticles Inside its Core: A Comparative Study.
+
+Authors :
+P. Setua, C. Ghatak, V. G. Rao, S. K. Das, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 116(2012), 3704.,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Ionic Liquid-Induced Changes in the Properties of Aqueous Zwitterionic Surfactant Solution: Solvent and Rotational Relaxation Studies.
+
+Authors :
+V. G. Rao, C. Ghatak, S. Ghosh, S. Mandal, N. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 116(2012), 3690,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Photoinduced electron transfer between various coumarin analogues and N,N-dimethylaniline inside niosome, a nonionic innocuous polyethylene glycol-based surfactant assembly.
+
+Authors :
+C. Ghatak, V. G. Rao, S. Mandal, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys, 14 (2012), 8925-8935,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Ionic Liquid-in-Oil Microemulsions Composed of Double Chain Surface Active Ionic Liquid as a Surfactant: Temperature Dependent Solvent and Rotational Relaxation Dynamics of Coumarin-153 in [Py][TF2N]/[C4mim][AOT]/Benzene Microemulsions.
+
+Authors :
+V. G. Rao, S. Mandal, S. Ghosh, C. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 116 (2012), 8210-8221,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Tuning the Probe Location on Zwitterionic Micellar System with Variation of pH and Addition of Surfactants with Different Alkyl Chains: Solvent and Rotational Relaxation Studies.
+
+Authors :
+C. Banerjee, S. Mandal, S. Ghosh, V. G. Rao, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B. 116 (2012), 11313-11322.,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Study of Fluorescence Resonance Energy Transfer in Zwitterionic Micelle: Ionic-Liquid-Induced Changes in FRET Parameters.
+
+Authors :
+V. G. Rao, S. Mandal, S. Ghosh, C. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 116 (2012), 12021-12029.,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Aggregation Behavior of Triton X-100 with a Mixture of Two Room Temperature Ionic Liquids: Can We Identify the Mutual Penetration of Ionic Liquids in Ionic Liquid Containing Micellar Aggregates?
+
+Authors :
+V. G. Rao, S. Mandal, S. Ghosh, C. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. B, 116 (2012), 13868-13877,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Protic ionic liquid-induced changes in the properties of aqueous triton TX-100-CTAB surfactant solution: Solvent and rotational relaxation studies.
+
+Authors :
+V. G. Rao, U. Brahmachari, S. Mandal, S. Ghosh, C. Banerjee, N. Sarkar.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Phys. Lett., 552 (2012) 38-43,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Modulation of the Photophysics of Nucleotide-Functionalized Copper Nanoclusters Using Aqueous Binary Mixtures
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry C,
+Year :
+,
+Post On :
+07-07-2023
+
+
+
+
+Modulation of the Photophysics of Nucleotide-Functionalized Copper Nanoclusters Using Aqueous Binary Mixtures
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry C,
+Year :
+,
+Post On :
+07-07-2023
+
+
+
+
+A review on recent application of proton transfer photophysics of bipyridine-3,3?-diol in organized assemblies
+
+Authors :
+Sourav Nandi, and Nilmoni Sarkar
+
+Volumn :
+100,
+Pages :
+134
+
+Journal :
+J. Chem. Sci.,
+Year :
+,
+Post On :
+15-10-2022
+
+Link
+
+Download File
+
+Abstract
+
+
+
+
+An insight into the dissolution of cellulose in 1-butyl-3-methylimidazolium chloride-DMSO binary Mixture: Exploring the dynamics of rhodamine 6G and fluorescein
+
+Authors :
+Souvik Layek, Pavel Banerjee, Nilmoni Sarkar
+
+Volumn :
+,
+Pages :
+116817
+
+Journal :
+Journal of molecular liquids,
+Year :
+,
+Post On :
+23-08-2021
+
+Link
+
+
+
+
+An insight into the dissolution of cellulose in 1-butyl-3-methylimidazolium chloride-DMSO binary Mixture: Exploring the dynamics of rhodamine 6G and fluorescein
+
+Authors :
+Souvik Layek, Pavel Banerjee, NilmoniSarkar
+
+Volumn :
+,
+Pages :
+116817
+
+Journal :
+Journal of molecular liquids,
+Year :
+,
+Post On :
+23-08-2021
+
+Link
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

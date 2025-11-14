@@ -1,0 +1,2081 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+Professor
+
+Computer Science and Engineering
+
+
++91-3222-282336
+
+
+ksrao@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Deep Learning
+
+Audio, Music and Multimedia
+
+Speech Processing
+
+Signal Processing
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+For the last 16 years I have been working on signal processing and machine learning aspects, targeted to mainly speech applications. In collaboration with Govt. of India (DIT, MCIT, DST) and other premium technological institutes of India, we have developed various speech systems in Indian languages. During the initial period of my career my focus was on acquisition and incorporation of prosody for developing various speech systems. Later my focus has been shifted to (i) expressive speech analysis/synthesis, (ii) development of robust speech systems, (iii) vocal folds activity analysis and syntheis in view of speecha nd biomedical applications, (iv) development of appropriate signal processing methods to extract the characteristic features from Hindustani music and (v) big-data analysis framework and audio and multimedia analytics.
+My current focus is on (i) development of robust speech interfaces in the context of Indian languages targeted to the objectives such as E-Governance, Digital India and Smart phones, (ii) Exploring signal processing and machine learning paradigms for automatic processing of Hindustani music and (iii) Exploring big-data analytics for speech, music, audio and video document representation, indexing and retrieval tasks.
+
+
+
+All Publications
+
+
+Prosody modification using instants of significant excitation
+by
+Sreenivasa Rao K., Yegnanarayana B.  Krothapalli Sreenivasa Rao 14 972-980 (2006)
+
+Voice/Non-voice Detection Using Phase of Zero Frequency Filtered Speech Signal
+by
+S. B. Sunil Kumar and K. Sreenivasa Rao  Speech Communication Vol. 81, Elsevier 90 - 103 (2016)
+
+Determination of instants of significant excitation in speech using Hilbert envelope and group delay function
+by
+K. Sreenivasa Rao, S. R. M. Prasanna and B. Yegnanarayana  IEEE Signal Processing Letters Vol. 14, IEEE 762 - 765 (2007)
+
+Duration modification using Glottal Closure Instants and Vowel Onset Points
+by
+Sreenivasa Rao K., Yegnanarayana B.  Speech communication 51 1263-1269 (2009)
+
+Voice Conversion by Mapping the Speaker-specific features using Pitch Synchronous Approach
+by
+K. Sreenivasa Rao  Computer Speech and Language Vol. 24, Elsevier 474 - 494 (2010)
+
+Vowel Onset Point Detection for Low Bit Rate Coded Speech
+by
+Anil Kumar Vuppala, Jainath Yadav, Saswat Chakrabarti and K. Sreenivasa Rao  IEEETransactions on Audio, Speech and Language Processing Vol. 20, No. 6, IEEE 1894 - 1903 (2012)
+
+Non -Uniform Time Scale Modification Using Instants of Significant Excitation and Vowel Onset Points
+by
+K. Sreenivasa Rao and Anil Kumar Vuppala  Speech Communication Vol. 55, No. 6, Elsevier 745 - 756 (2013)
+
+Two -Stage Intonation Modeling using Feedforward Neural Networks for syllable based Text -to-Speech Synthesis
+by
+V. Ramu Reddy and K. Sreenivasa Rao  Computer Speech and Language Vol. 27, Elsevier 1105 - 1126 (2013)
+
+Detection of Vowel Offset Point from Speech Signal
+by
+Jainath Yadav and K. Sreenivasa Rao  Signal Processing Letters Vol. 20, No. 4, IEEE 299 - 302 (2013)
+
+Time - Domain Deterministic Plus Noise Model based Hybrid Source Modeling for HMM - Based Speech Synthesis
+by
+N. P. Narendra and K. Sreenivasa Rao  Speech Communication Vol. 77, Elsevier 65 - 83 (2016)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Annepu. Sai Sriharsha
+
+Area of Research:
+Speech and Natural Language Processing
+
+
+
+
+
+Arup Kumar Dutta
+
+Area of Research:
+Speech and Audio Processing
+
+
+
+
+
+Rahul Pramanick
+
+Area of Research:
+Machine Learning
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Senior Member, IEEE
+
+Senior Member, ACM
+
+Globally Top 2% Researchers List 2021
+
+Globally Top 2% Researchers List 2020
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Detection of Neurogenic Voice Disorders Using the Fisher Vector Representation of Cepstral Features
+by
+Keerthana Y. M., Alku P. , Rao K.  S., Mitra P. Journal of Voice  - (Accepted/In-Press)
+
+Recurring spoken term discovery in the zero-resource constraint using diagonal patterns
+by
+P S., Rao K.  S., Mitra P. Data-Centric Engineering  - (2025)
+
+Self Supervised Prediction of Genetic Associations in Comorbid Diseases with Masked Autoencoder using Hypergraph Representations
+by
+Biswas S., Ranjan V. , Mitra P. , Rao K.  S. IEEE Transactions on Computational Biology and Bioinformatics (TCBB)  - (2025)
+
+Ontology in Dance Domain - A Survey
+by
+Paul S., Das P. , Rao K.  S. Journal on computing and Cultural Heritage 18 - (2025)
+
+Hierarchical emotion recognition from speech using source, power spectral and prosodic features
+by
+Haque A., Rao K.S. Multimedia Tools and Applications 83 19629-19661 (2024)
+
+Hierarchical speech emotion recognition using the valence-arousal model
+by
+Haque A., Rao K.S. Multimedia Tools and Applications  14029-14046 (2024)
+
+Automatic classification of neurological voice disorders using wavelet scattering features
+by
+Madhu Keerthana Y., Kiran Reddy M. , Alku P. , Rao K.  S., Mitra P. Speech Communication 157 - (2024)
+
+Speech emotion recognition with transfer learning and multi-condition training for noisy environments
+by
+Haque A., Rao K.S. International Journal of Speech Technology 27 353-365 (2024)
+
+Transfer Accent Identification Learning for Enhancing Speech Emotion Recognition
+by
+Priya Dharshini G., Sreenivasa Rao K. Circuits, Systems, and Signal Processing 43 5090-5120 (2024)
+
+Query-by-Example Spoken Term Detection for Zero- Resource Languages Using Heuristic Search
+by
+Sudhakar P., Rao K.  S., Mitra P. ACM Transactions on Asian and Low- Resource Language Information Processing  - (2023)
+
+Unsupervised spoken term discovery using pseudo lexical induction
+by
+Sudhakar P., Mitra P. , Rao K.  S. International Journal of Speech Technology 26 801-816 (2023)
+
+A Novel Zero-Resource Spoken Term Detection Using Affinity Kernel Propagation with Acoustic Feature Map
+by
+Sudhakar P., Rao K.  S., Mitra P. SN Computer Science  - (2023)
+
+Accent classification from an emotional speech in clean and noisy environments
+by
+Priyadarshini G., Rao K.  S. Multimedia Tools and Applications 82 3485-35 (2023)
+
+CycleGAN-Based Speech Mode Transformation Model for Robust Multilingual ASR
+by
+Tripathi K., Rao K.S. Circuits, Systems, and Signal Processing 41 5283-5305 (2022)
+
+Phoneme Segmentation-Based Unsupervised Pattern Discovery and Clustering of Speech Signals
+by
+Ravi K.K., Krothapalli S.R. Circuits, Systems, and Signal Processing 41 2088-2117 (2022)
+
+A novel approach to unsupervised pattern discovery in speech using Convolutional Neural Network
+by
+Kishore Kumar R., Sreenivasa Rao K. Computer Speech and Language 71 - (2022)
+
+Dysarthric speech detection from telephone quality speech using epoch-based pitch perturbation features
+by
+Keerthana Y. M., Rao K.  S., Mitra P. International Journal of Speech Technology 25 967-973 (2022)
+
+Multilingual Audio-Visual Smartphone Dataset and Evaluation
+by
+Mandalapu H., Reddy P.N.A., Ramachandra R., Rao K.S., Mitra P., Prasanna S.R.M., Busch C. IEEE Access 9 153240-153257 (2021)
+
+Robust vowel region detection method for multimode speech
+by
+Tripathi K., Rao K.S. Multimedia Tools and Applications 80 13615-13637 (2021)
+
+Audio-Visual Biometric Recognition and Presentation Attack Detection: A Comprehensive Survey
+by
+Mandalapu H., Reddy A.  P., Ramachandra R. , Rao K.  S., Mitra P. , S R M P. , Busch C. IEEE Access 9 37431-37455 (2021)
+
+Utterance partitioning for speaker recognition: an experimental review and analysis with new findings under GMM-SVM framework
+by
+Sen N., Sahidullah M., Patil H.A., Das Mandal S.K., Rao K.S., Basu T.K. International Journal of Speech Technology 24 1067-1088 (2021)
+
+VOP detection for read and conversation speech using CWT coefficients and phone boundaries
+by
+Tripathi K., Rao K.S. Journal of Ambient Intelligence and Humanized Computing  - (2021)
+
+Approaches for Multilingual Phone Recognition in Code-switched and Non-code-switched Scenarios Using Indian Languages
+by
+Manjunath K.E., Srinivasa Raghavan S.R.K., Rao K.S., Jayagopi D.B., Ramasubramanian V. ACM Transactions on Asian and Low-Resource Language Information Processing 20 - (2021)
+
+hf0: A Hybrid Pitch Extraction Method for Multimodal Voice
+by
+Rengaswamy P., M G.  R., Rao K.  S., Dasgupta P. Circuits, Systems, and Signal Processing 40 262-275 (2021)
+
+SongF0: A Spectrum-Based Fundamental Frequency Estimation for Monophonic Songs
+by
+Rengaswamy P., Rao K.  S., Dasgupta P. Circuits, Systems, and Signal Processing 40 772-797 (2021)
+
+Relation Prediction of Co-morbid Diseases Using Knowledge Graph Completion
+by
+Biswas S., Mitra P. , Sreenivasa Rao K. IEEE/ACM transactions on computational biology and bioinformatics 18 708-717 (2021)
+
+VEP Detection for Read, Extempore and Conversation Speech
+by
+Tripathi K., Rao K.S. IETE Journal of Research  2652-2660 (2020)
+
+Detection of Specific Language Impairment in Children Using Glottal Source Features
+by
+Reddy M.K., alku P., Rao K.S. IEEE Access 8 15273-15279 (2020)
+
+Articulatory feature based methods for performance improvement of multilingual phone recognition systems using Indian languages
+by
+E M. K., Jayagopi D. , Rao K.  S., V R. SADHANA 45 - (2020)
+
+Multilingual and multimode phone recognition system for Indian languages
+by
+Tripathi K., Reddy M.K., Rao K.S. Speech Communication 119 12-23 (2020)
+
+DNN-based cross-lingual voice conversion using Bottleneck Features
+by
+Kiran Reddy M., Rao K.  S. Neural Processing Letters 51 2029-2042 (2020)
+
+Excitation modelling using epoch features for statistical parametric speech synthesis
+by
+Reddy M.K., Rao K.S. Computer Speech and Language 60 - (2020)
+
+Identification of glottal instants using electroglottographic signal for vulnerable cases of voicing
+by
+Mandal T., Rao K.S., Gupta S.K. Healthcare Technology Letters 7 132-138 (2020)
+
+Robust f0 extraction from monophonic signals using adaptive sub-band filtering
+by
+Pradeep R., Kiran Reddy M. , Rao K.  S., Dasgupta P. Speech Communication 116 77-85 (2020)
+
+BOXREC: Recommending a Box of Preferred Outfits in Online Shopping
+by
+Banerjee D., Rao K.S., Sural S., Ganguly N. ACM Transactions on Intelligent Systems and Technology 11 1-28 (2020)
+
+"CWT-Based Approach for Epoch Extraction From Telephone Quality Speech
+by
+Keerthana Y., Kiran Reddy M. , Rao K.  S. IEEE Signal Processing Letters 26 1107-1111 (2019)
+
+LSTM-Based Robust Voicing Decision Applied to DNN-Based Speech Synthesis
+by
+Pradeep R., Reddy M.K., Rao K.S. Automatic Control and Computer Sciences 53 328-332 (2019)
+
+Development and Analysis of Multilingual Phone Recognition Systems using Indian Languages
+by
+K E M., Jayagopi D.  B., Rao K.  S., V R. International Journal of Speech Technology 22 157-168 (2019)
+
+Children Story Classification in Indian Languages using Linguistic and Keyword based Features
+by
+Hari Krishna D., Rao K.  S. ACM Transactions on Asian and Low-Resource Language Information Processing (TALLIP) 19 - (2019)
+
+Incorporation of Manner of Articulation Constraint in LSTM for Speech Recognition
+by
+Pradeep R., Rao K.S. Circuits, Systems, and Signal Processing 38 3482-3500 (2019)
+
+Inverse filter based excitation model for HMM-based speech synthesis system
+by
+Reddy M., Rao K.  S. IET Signal Processing  - (2018)
+
+Epoch detection from emotional speech signal using zero time windowing
+by
+Yadav J., Fahad M.S., Rao K.S. Speech Communication 96 142-149 (2018)
+
+A Robust Unsupervised Pattern Discovery and Clustering of Speech Signals
+by
+Ravi K. K., Birla L. , Rao K.  S. Pattern Recognition Letters 116 254-261 (2018)
+
+Predominant Melody Extraction from Vocal Polyphonic Music Signal by Time Domain Adaptive Filtering Based Method
+by
+Reddy M., Rao K.  S. Circuits, Systems and Signal Processing  2911-2933 (2018)
+
+Language identification using phase information
+by
+Datta A., Rao K.  S. International Journal of Speech Technology  509-519 (2018)
+
+Neural Network and GMM based Feature Mappings for Consonant-Vowel Recognition in Emotional Environment
+by
+Yadav J., Rao K.  S. International Journal of Speech Technology 21 421-433 (2018)
+
+Automatic note transcription system for Hindustani classical music
+by
+Dhara P., Rao K.S. International Journal of Speech Technology 21 987-1003 (2018)
+
+Improvement of Phone Recognition Accuracy using Articulatory Features
+by
+Manjunath K. E., Rao K.  S. Circuits, Systems and Signal Processing 37 704-722 (2018)
+
+Improvement of phone recognition accuracy using speech mode classification
+by
+Tripathi K., Rao K.  S. International Journal of Speech Technology  489-500 (2018)
+
+Implicit processing of LP residual for language identification
+by
+Nandi D., Pati D. , Rao K.  S. Computer Speech and Language 41 68-87 (2017)
+
+Modification of energy spectra, epoch parameters and prosody for emotion conversion in speech
+by
+Haque A., Rao K.  S. International Journal of Speech Technology 20 15-25 (2017)
+
+Raga and Tonic Identification in Carnatic Music
+by
+Manjabhat S., Koolagudi S.  G., Rao K.  S., Ramteke P.  B. Journal of New Music Research 46 229-245 (2017)
+
+Generation of creaky voice for improving the quality of HMM-based speech synthesis
+by
+N., Rao K.  S. Computer Speech and Language 42 38-58 (2017)
+
+Supervector-based approaches in discriminative freamework for speaker verification in noisy environments
+by
+Sarkar S., Rao K.  S. International Journal of Speech Technology 20 387-416 (2017)
+
+Robust Glottal Activity Detection using the Phase of an Electroglottographic Signal
+by
+S., Mandal T. , Rao K.  S. Biomedical Signal Processing and Control  - (2017)
+
+Robust pitch extraction method for HMM-based speech synthesis system
+by
+Reddy M., Rao K.  S. IEEE Signal Processing Letters 24 1133-1137 (2017)
+
+Parameterization of excitation signal for improving the quality of HMM-based speech synthesis system
+by
+Narendra N. P., Sreenivasa Rao K. Circuits, Systems and Signal Processing  - (2017)
+
+Parametric representation of excitation source information for language identification
+by
+Nandi D., Pati D. , Rao K.  S. Computer Speech and Language 41 88-115 (2017)
+
+Articulatory and Excitation Source Features for Speech Recognition in Read, Extempore and Conversation Modes
+by
+Manjunath K. E., Sreenivasa Rao K. International Journal of Speech Technology 19 121-134 (2016)
+
+Time - Domain Deterministic Plus Noise Model based Hybrid Source Modeling for HMM - Based Speech Synthesis
+by
+N. P. Narendra and K. Sreenivasa Rao Speech Communication Vol. 77, Elsevier 65 - 83 (2016)
+
+Prosodic Mapping using Neural Networks for Emotion Conversion in Hindi Language
+by
+Jainath  Y., Sreenivasa Rao K. Circuits, Systems and Signal Processing 35 139-162 (2016)
+
+Prosody modeling for syllable based text-to-speech synthesis using feedforward neural networks
+by
+Ramu Reddy V., Sreenivasa Rao K. Neurocomputing 171 1323-1334 (2016)
+
+Voice/Non-voice Detection Using Phase of Zero Frequency Filtered Speech Signal
+by
+S. B. Sunil Kumar and K. Sreenivasa Rao Speech Communication Vol. 81, Elsevier 90 - 103 (2016)
+
+Recognition of emotions from video using acoustic and facial features
+by
+Sreenivasa Rao K., Shashidhar K.  G. Signal Image and Video Processing 9 1029-1045 (2015)
+
+Implicit excitation source features for robust language identification
+by
+Nandi D., Pati D. , Sreenivasa Rao K. International Journal of Speech Technology 18 459-477 (2015)
+
+Robust  Voicing  Detection  and  F0  Estimation  for  HMM - Based  Speech  Synthesis
+by
+N. P. Narendra and K. Sreenivasa Rao Circuits, Systems and Signal Processing Vol. 34, Springer 2597 - 2619 (2015)
+
+Source and System Features for Phone Recognition
+by
+Manjunath K. E., Sreenivasa Rao K. International Journal of Speech Technology 18 257-270 (2015)
+
+Segmentation, indexing and retrieval of TV broadcast news bulletins using Gaussian mixture models and vector quantization codebooks
+by
+Sreenivasa Rao K., Pachpande K. International Journal of Speech Technology 17 259-269 (2014)
+
+Film segmentation and indexing using autoassociative neural networks
+by
+Sreenivasa Rao K., Nandi D. , Shashidhar K.  G. International Journal of Speech Technology 17 65-74 (2014)
+
+Stochastic feature compensation methods for speaker ver ification in noisy environments
+by
+Sourjya Sarkar and K. Sreenivasa Rao, Applied Soft Computing Vol. 19, Elsevier 198 - 214 (2014)
+
+Recognition of Indian languages using multi-level spectral and prosodic features
+by
+Ramu Reddy V., Maity S. , Sreenivasa Rao K. International Journal of Speech Technology  489-510 (2013)
+
+Classification of Infant Cries Using Dynamics of Epoch Features
+by
+Singh A. K., Mukhopadhyay J. , Rao K.  S., Viswanath K. Journal of Intelligent Systems 22 253-267 (2013)
+
+Vowel Onset Point Detection for Noisy Speech using Spectral Energy at Formant Frequencies
+by
+Anil Kumar V., Sreenivasa Rao K. International Journal of Speech Technology  229-235 (2013)
+
+Detection of Vowel Offset Point from Speech Signal
+by
+Jainath Yadav and K. Sreenivasa Rao Signal Processing Letters Vol. 20, No. 4, IEEE 299 - 302 (2013)
+
+Speaker Identification under Background Noise using Features Extracted from Steady Vowel Regions
+by
+Anil Kumar V., Sreenivasa Rao K. International Journal of Adaptive control and Signal processing 27 781-792 (2013)
+
+Non -Uniform Time Scale Modification Using Instants of Significant Excitation and Vowel Onset Points
+by
+K. Sreenivasa Rao and Anil Kumar Vuppala Speech Communication Vol. 55, No. 6, Elsevier 745 - 756 (2013)
+
+Optimal weight tuning method for unit selection cost functions in syllable based text -to-speech synthesis
+by
+N. P. Narendra and K. Sreenivasa Rao Applied Soft Computing Vol. 13, Elsevier 773 - 781 (2013)
+
+Improved Speaker Identification in Wireless Environment
+by
+Anil Kumar V., Sreenivasa Rao K. , Chakrabarti S. International Journal of Signal and Imaging Systems Engineering  130-137 (2013)
+
+Pitch Synchronous and Glottal Closure based Speech Analysis for Language Recognition
+by
+Sreenivasa Rao K., Maity S. , Ramu Reddy V. International Journal of Speech Technology  413-430 (2013)
+
+Emotion Recognition from Speech using global and local prosodic features
+by
+Sreenivasa Rao K., Shashidhar K.  G., Ramu Reddy V. International Journal of Speech Technology  143-160 (2013)
+
+Two -Stage Intonation Modeling using Feedforward Neural Networks for syllable based Text -to-Speech Synthesis
+by
+V. Ramu Reddy and K. Sreenivasa Rao Computer Speech and Language Vol. 27, Elsevier 1105 - 1126 (2013)
+
+Characterization and recognition of emotions from speech using excitation source information
+by
+Sreenivasa Rao K., Shashidhar K.  G. International Journal of Speech Technology  181-201 (2013)
+
+Improved consonant  vowel recognition for low bit-rate coded speech
+by
+Anil Kumar V., Sreenivasa Rao K. , Chakrabarti S. International Journal of Speech Technology  333-349 (2012)
+
+Improved Vowel Onset Point Detection using Epoch Intervals
+by
+Anil Kumar V., Sreenivasa Rao K. , Chakrabarti S. International Journal of Electronics and Communications 66 697-700 (2012)
+
+Unconstrained pitch contour modification using instants of significant excitation
+by
+Sreenivasa Rao K. Circuits, Systems and Signal Processing 31 2133-2152 (2012)
+
+Vowel Onset Point Detection for Low Bit Rate Coded Speech
+by
+Anil Kumar Vuppala, Jainath Yadav, Saswat Chakrabarti and K. Sreenivasa Rao IEEETransactions on Audio, Speech and Language Processing Vol. 20, No. 6, IEEE 1894 - 1903 (2012)
+
+A pitch synchronous approach to design voice conversion system using source-filter correlation
+by
+Laskar R. H., Banerjee K. , Talukdar F.  A., Sreenivasa Rao K. International Journal of Speech Technology  419-431 (2012)
+
+Emotion Recognition from Speech : A Review
+by
+Shashidhar K. G., Sreenivasa Rao K. International Journal of Speech Technology  99-117 (2012)
+
+Emotion Recognition from Speech using Source, System and Prosodic features
+by
+Shashidhar K. G., Sreenivasa Rao K. International Journal of Speech Technology  265-289 (2012)
+
+Emotion Recognition from Speech using subsyllabic and pitch synchronous spectral features
+by
+Shashidhar K. G., Sreenivasa Rao K. International Journal of Speech Technology  495-511 (2012)
+
+Spotting and Recognition of Consonant-Vowel Units from Continuous Speech using Accurate Vowel Onset Point
+by
+Anil Kumar V., Sreenivasa Rao K. , Chakrabarti S. Circuits, Systems and Signal Processing 31 1459-1474 (2012)
+
+Neural network based feature transformation for emotion independent speaker identification
+by
+Sreenivasa Rao K., Yadav J. , Sarkar S. , Shashidhar K.  G., Anil Kumar V. International Journal of Speech Technology  335-349 (2012)
+
+Syllable Specific Unit Selection Cost Functions for Text-to-Speech Syntheisis
+by
+N. P. Narendra and K. Sreenivasa Rao ACM Transactions on speech and language processing Vol. 9, ACM - (2012)
+
+Comparing ANN and GMM in a voice conversion framework
+by
+Laskar R. H., Chakraborty D. , Talukdar F.  A., Sreenivasa Rao K. , Banerjee K. Applied Soft Computing 12 3332-3342 (2012)
+
+Recognition of Consonant-Vowel (CV) Units under Background Noise using Combined Temporal and Spectral Preprocessing
+by
+Anil Kumar V., Sreenivasa Rao K. , Chakrabarti S. ,  Krishnamoorthy P. , Prasanna S.  R. International Journal of Speech Technology  259-272 (2011)
+
+Recognition of emotions from video using neural network models
+by
+Sreenivasa Rao K., Saroj V.  K., Maity S. , Shashidhar K.  G. Expert systems and applications 38 13181-13185 (2011)
+
+Identification of Hindi Dialects and Emotions using Spectral and Prosodic features of Speech
+by
+Sreenivasa Rao  K., Shashidhar K.  G. Journal of Systems, Cybernetics and Informatics  24-33 (2011)
+
+Role of Neural network models for developing speech systems
+by
+Sreenivasa Rao K. SADHANA 36 783-836 (2011)
+
+Development of Syllable-based Text-to-Speech Synthesis System in Bengali
+by
+Narendra N. P., Sreenivasa Rao K. , Ghosh K. , Ramu Reddy V. , Maity S. International Journal of Speech Technology  167-181 (2011)
+
+Two Stage Emotion Recognition Based on Speaking Rate
+by
+Shashidhar K. G., Sreenivasa Rao K. International Journal of Speech Technology  35-48 (2011)
+
+Application of Prosody models for Developing Speech systems in Indian languages
+by
+Sreenivasa Rao K. International Journal of Speech Technology  19-33 (2011)
+
+Voice Conversion by Mapping the Speaker-specific features using Pitch Synchronous Approach
+by
+K. Sreenivasa Rao Computer Speech and Language Vol. 24, Elsevier 474 - 494 (2010)
+
+Real time prosody modification
+by
+Sreenivasa Rao K. Journal of Signal and Information Processing  50-62 (2010)
+
+Selection of suitable features for modeling the durations of syllables
+by
+Sreenivasa Rao K., Shashidhar  K.  G. Journal of Software Engineering and Applications  1107-1117 (2010)
+
+Duration modification using Glottal Closure Instants and Vowel Onset Points
+by
+Sreenivasa Rao K., Yegnanarayana B. Speech communication 51 1263-1269 (2009)
+
+Intonation modeling for Indian languages
+by
+Sreenivasa Rao K., Yegnanarayana B. Computer Speech and Language 23 240-256 (2009)
+
+Determination of instants of significant excitation in speech using Hilbert envelope and group delay function
+by
+K. Sreenivasa Rao, S. R. M. Prasanna and B. Yegnanarayana IEEE Signal Processing Letters Vol. 14, IEEE 762 - 765 (2007)
+
+Modeling durations of syllables using neural networks
+by
+Sreenivasa Rao K., Yegnanarayana B. Computer Speech and Language 21 282-295 (2007)
+
+Prosody modification using instants of significant excitation
+by
+Sreenivasa Rao K., Yegnanarayana B. Krothapalli Sreenivasa Rao 14 972-980 (2006)
+
+Educational Package
+
+Comprehensive View of Speech Processing (40 Video Lectures, each of one hour duration)
+by
+Rao K. S.   - (2024)
+
+Patent
+
+NeurASM   A Content-Independent, Gender-Agnostic Speech Accent Similarity Metric-Based System
+by
+Sriharsha A. S., Rao K.  S.   - (2024)
+
+Conferences
+
+"MorCode: Face Morphing Attack Generation using Generative Codebooks"
+by
+Aravind Reddy P. N., Rao K.  S., Ramachandra R. , Mitra P. , Krishna R. 35th British Machine Vision Conference 2024  - (2024)
+
+Gumbel Rao Monte Carlo based Bi-Modal Neural Architecture Search for Audio-Visual Deepfake Detection
+by
+Aravind Reddy P. N., Rao K.  S., Ramachandra R. , Mitra P. , Rathod V. 35th British Machine Vision Conference 2024  - (2024)
+
+NeuralMultiling: A Novel Neural Architecture Search for Smartphone Based Multilingual Speaker Verification
+by
+Aravinda Reddy P.N., Ramachandra R., Rao K.S., Mitra P. Pattern Recognition: 27th International Conference, ICPR 2024, December 1 5, 2024 Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15314 LNCS 406-423 (2024)
+
+Straight Through Gumbel Softmax Estimator based Bimodal Neural Architecture Search for Audio-Visual Deepfake Detection
+by
+Aravinda Reddy P.N., Ramachandra R., Rao K.S., Mitra P., Rathod V. Proceedings - 2024 IEEE International Joint Conference on Biometrics, IJCB 2024  - (2024)
+
+Unsupervised Discovery of Recurring Spoken Terms Using Diagonal Patterns
+by
+Sudhakar P., Rao K.  S., Mitra P. 10th International Conference on Pattern Recognition and Machine Intelligence (PREMI-2023)  61-69 (2023)
+
+ExtSwap: Leveraging Extended Latent Mapper for Generating High Quality Face Swapping
+by
+Aravind Reddy P., Ramachandra R. , Rao K.  S., Mitra P. 8th International Conference on Computer Vision & Image Processing (CVIP-2023)  - (2023)
+
+MLSDGAN - Generating Strong and High Quality Face Morphing Attacks using Latent Semantic Disentanglement
+by
+Aravind Reddy P., Ramachandra R. , Rao K.  S., Mitra P. International Conference on Computer Vision and Machine Intelligence (ICCVMI-2023)  - (2023)
+
+Self-paced Pattern Augmentation for Spoken Term Detection in Zero-resource
+by
+Sudhakar P., Rao K.  S., Mitra P. INTERSPEECH - 2023  - (2023)
+
+NrityaManch: An Annotation and Retrieval System for Bharatanatyam Dance
+by
+Paul S., Saha R. , Padhi S. , Majumdar S. , Das P.  P., Rao K.  S. Forum for Information Retrieval Evaluation (FIRE  22)  - (2022)
+
+Knowledge distillation for singing voice detection
+by
+Paul S., Gurunath Reddy M., Sreenivasa Rao K., Das P.P. Proceedings of the Annual Conference of the International Speech Communication Association, INTERSPEECH - 2021 5 3671-3675 (2021)
+
+Improved HMM-Based Mixed-Language (Telugu - Hindi) Polyglot Speech Synthesis
+by
+Reddy M.K., Rao K.S. Advances in Communication, Signal Processing, VLSI and Embedded Systems Conference - 2020 (Lecture Notes in Electrical Engineering) 614 279-287 (2020)
+
+Multilingual speech mode classification model for indian languages
+by
+Tripathi K., Sreenivasa Rao K. 26th National Conference on Communications, NCC 2020  - (2020)
+
+Glottal closure instants detection from EGG signal by classification approach
+by
+Gurunath Reddy M., Sreenivasa Rao K., Das P.P. Proceedings of the Annual Conference of the International Speech Communication Association, INTERSPEECH - 2020 2020-October 4891-4895 (2020)
+
+Comparison of Common Multilingual Phone-set Based and LID-switched Monolingual Approaches for Multilingual Phone Recognition using Indian Languages
+by
+Manjunath K., Srinivasa Raghavan K. , Rao K.  S., Dinesh Babu J. , Ramasubramanyam V. International Conference on Electronics, Computing and Communication Technologies (IEEE CONECCT - 2019)  - (2019)
+
+Mel-scaled Wavelet-based Features for Spoofing Speech Detection
+by
+Kiran Reddy M., Rao K.  S. International Conference on Electrical, Control and Computer Engineering - 2019  - (2019)
+
+Modifying LSTM Posteriors with Manner of Articulation Knowledge to Improve Speech Recognition Performance
+by
+Pradeep R., Rao K.S. Proceedings - 17th IEEE International Conference on Machine Learning and Applications, ICMLA 2018  769-772 (2019)
+
+Glottal Closure Instants Detection from Speech Signal by Deep Features Extracted from Raw Speech and Linear Prediction Residual
+by
+Gurunath Reddy M., Rao K.  S., Das P.  P. INTERSPEECH-2019  - (2019)
+
+Note Transcription from Carnatic Music
+by
+Suma S. M., Koolagudi S.  G., Ramteke P.  B., Sreenivasa Rao K. International Conference on Advanced Computing Networking and Informatics (ICACNI-2018)  - (2018)
+
+Classification of disorders in vocal folds using Electroglottographic Signal
+by
+Mandal T., Sreenivasa Rao K. , Gupta S.  K. Proceedings of the Annual Conference of the International Speech Communication Association, INTERSPEECH - 2018  3002-3004 (2018)
+
+Analysis of sparse representation based feature on speech mode classification
+by
+Tripathi K., Rao K.  S. INTERSPEECH - 2018  - (2018)
+
+One for the Road: Recommendign Male Street Attire
+by
+Banerjee D., Ganguly N. , Sural S. , Sreenivasa Rao K. 26th Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD 2018)  571-582 (2018)
+
+Indian languages ASR: A multilingual phone recognition framework with IPA based common phone-set, predicted articulatory features and feature fusion
+by
+K E M., Rao K.  S., Jayagopi D.  B., V R. INTERSPEECH - 2018  - (2018)
+
+Manner of Articulation Based Split Lattices for Phoneme Recognition
+by
+Pradeep R., Rao K.  S. National Conference on Communications (NCC-2018)  - (2018)
+
+Audio Mining: Unsupervised Spoken Term Detection over an Audio Database
+by
+Kishore Kumar R., Sarkar S. , Rangaswamy P. , Sreenivasa Rao K. 7th International Conference on Advances in Computing, Communications and Informatics (ICACCI-2018)  514-518 (2018)
+
+Robust Detection of Glottal Activity using Unwrapped Phase Electroglottographic Signal
+by
+Mandal T., Sreenivasa Rao K. International Conference on Acoustics, Speech, and Signal Processing (ICASSP-2018)  5584-5588 (2018)
+
+Discriminative sparse representation for speech mode classification
+by
+Tripathi K., Sreenivasa Rao K. 7th International Conference on Advances in Computing, Communications and Informatics (ICACCI-2018)  655-659 (2018)
+
+Modifying LSTM Posteriors with Manner of Articulation Knowledge to Improve Speech Recognition Performance
+by
+Pradeep R., Rao K.  S. IEEE 17th International Conference on Machine Learning and Applications (ICMLA 2018)  - (2018)
+
+DNN-based Bilingual (Telugu-Hindi) Polyglot Speech Synthesis
+by
+Kiran Reddy M., Sreenivasa Rao K. 7th International Conference on Advances in Computing, Communications and Informatics (ICACCI-2018)  1808-1811 (2018)
+
+Harmonic-Percussive Source Separation of Polyphonic Music by Suppressing Impulsive Noise Events
+by
+Reddy M., Rao K.  S., Das P.  P. INTERSPEECH - 2018  - (2018)
+
+Accurate Synchronization of Speech and EGG signal using Phase Information
+by
+S., Rao K.  S., Mandal T. INTERSPEECH-2017  - (2017)
+
+Predominant vocal melody extraction from enhanced partial harmonic content
+by
+Reddy G., Rao K.  S. 25th European Signal Processing Conference (EUSIPCO-2017)  - (2017)
+
+Automatic Evaluation of Hindustani Learner s SARGAM Practice
+by
+Reddy G., Rao K.  S. 25th European Signal Processing Conference (EUSIPCO-2017)  - (2017)
+
+Split Acoustic Modeling in Decoder for Phoneme Recognition
+by
+Pradeep R., Sreenivasa Rao K. 14th IEEE India Council International Conference (INDICON)  - (2017)
+
+Neutral to Joyous Happy Emotion Conversion
+by
+Gurunath Reddy M., Sreenivasa Rao K. 14th IEEE India Council International Conference (INDICON)  - (2017)
+
+Speaker Identification in Emotional Environment using Trajectory-based Stochastic Feature Mapping
+by
+Yadav J., Fahad M. , Kumar R. , Rao K.  S. International Conference on Recent Advances and Innovations in Engineering (ICRAIE-2016)  - (2016)
+
+Excitation modeling for HMM-based speech synthesis based on principal component analysis
+by
+Narendra N. P., Kiran Reddy M. , Sreenivasa Rao K. National Conference on Communications (NCC-2016) (IEEE Explore)  - (2016)
+
+Deep Neural Networks for Kannada Phoneme recognition
+by
+R P., Rao K.  S. IEEE 9 th International Conference on Contemporary Computing (IC3)  67-72 (2016)
+
+Predominant melody extraction from vocal polyphonic music signal
+by
+Gurunath Reddy M., Sreenivasa Rao K. International Conference on Acoustics, Speech, and Signal Processing (ICASSP-2016) (IEEE Explore)  - (2016)
+
+Designing Automatic Note Transcription System for Hindustani Classical Music
+by
+Dhara P., Rengaswamy P. , Rao K.  S. IEEE 5th International Conference on Advances in Computing, Communications and Informatics (ICACCI)  - (2016)
+
+A deterministic plus noise model of excitation signal using principal component analysis for parametric speech synthesis
+by
+Narendra N. P., Sreenivasa Rao K. International Conference on Acoustics, Speech, and Signal Processing (ICASSP-2016) (IEEE Explore)  - (2016)
+
+Language Identification Using PLDA Based on I-Vector in Noisy Environment
+by
+Rai M., Yadav J. , Rao K.  S., Kumar N. , Fahad M. IEEE 5th International Conference on Advances in Computing, Communications and Informatics (ICACCI)  - (2016)
+
+Sentence Based Discourse Classification for Hindi Story Text-to-Speech (TTS) System
+by
+Tripathi K., Sarkar P. , Rao K.  S. 13th International Conference on Natural Language Processing (ICON)  - (2016)
+
+Emotion-specific features for classifying emotions in story text
+by
+Hari Krishna D. M., Sreenivasa Rao K. National Conference on Communications (NCC-2016) (IEEE Explore)  - (2016)
+
+Enhanced Harmonic Content and Vocal Note Based Predominant Melody Extraction from Vocal Polyphonic Music Signals
+by
+M G., Rao K.  S. INTERSPEECH  - (2016)
+
+A Robust Non-Parametric and Filtering Based Approach for Glottal Closure Instant Detection
+by
+Rangaswamy P., Reddy M. , Rao K.  S., Dasgupta P. INTERSPEECH  1795-1799 (2016)
+
+Data-driven pause prediction for synthesis of storytelling style speech based on discourse modes
+by
+Sarkar P., Sreenivasa Rao K. International Conference on Electronics, Computing and Communication Technologies (CONECCT-2015)  - (2015)
+
+Improved recognition rate of language identification system in noisy environment
+by
+Randheer  B., Yadav J. , Sreenivasa Rao K. IInternational Conference on Contemporary Computing (IC3-2015) (IEEE Explore)  - (2015)
+
+Modeling pauses for synthesis of storytelling style speech using unsupervised word features
+by
+Sarkar P., Sreenivasa Rao K. International Conference on Advances in Computing, Communications and Informatics (ICACCI-2015)  - (2015)
+
+Modification and incorporation of excitation source features for emotion conversion
+by
+Arijul H., Sreenivasa Rao K. International Conference on Computer, Communication and Control (IC4-2015) (IEEE Explore)  - (2015)
+
+Multi-stage children story speech synthesis for Hindi
+by
+Hari Krishna D., Sreenivasa Rao K. IInternational Conference on Contemporary Computing (IC3-2015) (IEEE Explore)  - (2015)
+
+Neutral to happy emotion conversion by blending prosody and laughter
+by
+Gurunath Reddy M., Sreenivasa Rao K. IInternational Conference on Contemporary Computing (IC3-2015) (IEEE Explore)  - (2015)
+
+Analysis and modeling pauses for synthesis of storytelling speech based on discourse modes
+by
+Sarkar P., Sreenivasa Rao K. IInternational Conference on Contemporary Computing (IC3-2015) (IEEE Explore)  - (2015)
+
+Analysis and modification of spectral energy for neutral to sad emotion conversion
+by
+Arijul H., Sreenivasa Rao K. International Conference on Contemporary Computing (IC3-2015)  - (2015)
+
+Analysis of linear prediction residual signal, its magnitude and phase for language identification on NIST LRE (2003) database
+by
+Dutta A. K., Sreenivasa Rao K. International Conference on Computer, Communication and Control (IC4-2015) (IEEE Explore)  - (2015)
+
+Analysis of perturbation in pitch period and contact quotient for classifying age groups
+by
+Mandal T., Sreenivasa Rao K. International Conference on Computer, Communication and Control (IC4-2015) (IEEE Explore)  - (2015)
+
+Raga identification based on normalized note histogram features
+by
+Pradeep R., Dhara P. , Sreenivasa Rao  K. , Dasgupta P. International Conference on Advances in Computing, Communications and Informatics (ICACCI-2015)  - (2015)
+
+Robust language identification using power normalized cepstral coefficients
+by
+Dutta A. K., Sreenivasa Rao K. IInternational Conference on Contemporary Computing (IC3-2015) (IEEE Explore)  - (2015)
+
+Automatic detection of creaky voice using epoch parameters
+by
+Narendra N., Sreenivasa Rao K. Interspeech - 2015  - (2015)
+
+Automatic pitch accent contour transcription for Indian languages
+by
+Gurunath Reddy M., Procheta S. , Manjunath K. , Dutta A.  K., Arijul H. , Sarkar P. , Sreenivasa Rao K. International Conference on Computer, Communication and Control (IC4-2015) (IEEE Explore)  - (2015)
+
+Children story classification based on structure of the story
+by
+Harikrishna  D., Sreenivasa Rao K. International Conference on Advances in Computing, Communications and Informatics (ICACCI-2015)  - (2015)
+
+Classification of children stories in Hindi using keywords and POS density
+by
+Hari Krishna D., Sreenivasa Rao K. International Conference on Computer, Communication and Control (IC4-2015) (IEEE Explore)  - (2015)
+
+Designing prosody rule-set for converting neutral TTS speech to storytelling style speech for Indian languages Bengali, Hindi and Telugu
+by
+Sarkar P., Arijul H. , Dutta A.  K., Gurunath Reddy M. , Hari Krishna D.  M., Dhara P. , Verma R. , Narendra N.  P., Sunil Kumar S.  B., Yadav J. , Sreenivasa Rao K. 7th International Conference on Contemporary Computing (IC3), (IEEE Explore)  - (2014)
+
+Duration Modeling by MultiModels based on Vowel Production characteristics
+by
+Ramu Reddy V., Sreenivasa Rao K. , Sarkar P. 11th International Conference on Natural Language Processing, (ICON 2014)  - (2014)
+
+Book Chapter/Section
+
+Relation Predictions in Comorbid Disease Centric Knowledge Graph Using Heterogeneous GNN Models
+by
+Biswas S., Chaudhuri K.D., Mitra P., Rao K.S. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13920 LNBI 343-356 (2023)
+
+Multilingual Phone Recognition: Comparison of Traditional versus Common Multilingual Phone-Set Approaches and Applications in Code-Switching
+by
+Manjunath K., Srinivasa Raghavan M. , Sreenivasa Rao K. , Dinesh Babu J. , Ramasubramanyam V. Advances in Signal Processing and Intelligent Recognition Systems  75-86 (2020)
+
+Infant Cry Recognition using Source, System, Prosody and Epoch features
+by
+Sreenivasa Rao K., Singh A.  K., Mukhopadhyay J. , Kumar S.  A., Kumar S.  S., Reddy R.  V. Acoustic analysis of Infant Cries, Toddler Vocalizations, and Yound Adult Dysarthria, Speech Technology in Medicine and Health Care  - (2019)
+
+Excitation modeling method based on inverse filtering for HMM-based speech synthesis
+by
+Kiran Reddy M., Sreenivasa Rao K. Machine Intelligence and Signal Processing  - (2017)
+
+Hybrid source modeling method utilizing optimal residual frames for HMM-based speech synthesis
+by
+Narendra N. P., Sreenivasa Rao K. Mining Intelligence and Knowledge Exploration  - (2015)
+
+Indexing and Retrieval of Speech Documents
+by
+Piyush Kumar P. S., Manjunath K.  E., Ravi Kiran R. , Jainath Y. , Sreenivasa Rao K. Advanced Computing, Networking and Informatics - Volume-1  - (2014)
+
+Corpus Based Emotional Speech Synthesis in Hindi
+by
+Ravi Kalyan B., Narendra N.  P., Sreenivasa Rao K. Pattern Recognition and Machine Intelligence (LNCS)  390-395 (2013)
+
+Duration Modeling Using Multi-model Based on Positional Information
+by
+Ramu Reddy V., Sreenivasa Rao K. Pattern Recognition and Machine Intelligence (LNCS)  404-409 (2013)
+
+Importance of Utterance Partitioning in SVM Classifier with GMM Supervectors for Text Independent Speaker Verification
+by
+Nirmalya S., Patil H.  A., Das Mandal S.  K., Sreenivasa Rao K. Mining Intelligence and Knowledge Exploration (LNCS)  780-789 (2013)
+
+Data-driven Phase break prediction for Bengali Text-to-Speech system
+by
+Krishnendu G., Sreenivasa Rao K. Communications in Computer and Information Science (CCIS): Contemporary Computing  118-129 (2012)
+
+Emotion Recognition from Semi Natural Speech using Artificial Neural Networks and Excitation Source Features
+by
+Shashidhar K. G., Swati D. , Anurag B. , Sreenivasa Rao K. Communications in Computer and Information Science (CCIS): Contemporary Computing  273-282 (2012)
+
+Intensity modeling for Syllable based Text-to-Speech synthesis
+by
+Ramu Reddy V., Sreenivasa Rao K. Communications in Computer and Information Science (CCIS): Contemporary Computing  106-117 (2012)
+
+Real Life Emotion Classification from speech using Gaussian Mixture Models
+by
+Shashidhar K. G., Anurag B. , Swati D. , Sreenivasa Rao K. Communications in Computer and Information Science (CCIS): Contemporary Computing  250-261 (2012)
+
+Speaker Recognition in Emotional Environment
+by
+Shashidhar K. G., Kritika S. , Sreenivasa Rao K. Communications in Computer and Information Science (CCIS) : Echofriendly computing and communication systems  117-124 (2012)
+
+Spoken language identification using spectral features
+by
+Shashidhar K. G., Deepika R. , Sreenivasa Rao K. Communications in Computer and Information Science (CCIS): Contemporary Computing  - (2012)
+
+Vowel Recognition from Telephonic Speech using MFCC features and Gaussian Mixture Models
+by
+Shashidhar K. G., Sujata Negi T. , Anurag B. , Manoj Kumar S. , Ramesh S R. , Sreenivasa Rao K. Communications in Computer and Information Science (CCIS) : Echo-friendly computing and communication systems  170-177 (2012)
+
+Effect of Noise on Recognition of Consonant-Vowel (CV) Units
+by
+Anil Kumar V., Sreenivasa Rao K. , Chakrabarti S. Communications in Computer and Information Science (CCIS): Contemporary Computing  191-200 (2011)
+
+Effect of Noise on Vowel Onset Point Detection
+by
+Anil Kumar V., Jainath  Y. , Sreenivasa Rao K. , Chakrabarti S. Communications in Computer and Information Science (CCIS): Contemporary Computing  201-211 (2011)
+
+Effect of speech coding on recognition of Consonant-Vowel (CV) units
+by
+Anil Kumar V., Sreenivasa Rao K. , Chakrabarti S. Communications in Computer and Information Science (CCIS): Contemporary Computing  284-294 (2011)
+
+Robust speaker recognition in noisy environments: Using dynamics of speaker-specific prosody
+by
+Shashidhar K. G., Sreenivasa Rao K. , Ramu Reddy V. , Anil Kumar V. , Chakrabarti S. Forensic speaker recognition  183-204 (2011)
+
+Segment Specific Concatenation Cost for Syllable Based Bengali TTS
+by
+Narendra N. P., Sreenivasa Rao K. Communications in Computer and Information Science (CCIS): Contemporary Computing  371-382 (2011)
+
+Text independent emotion recognition using spectral features
+by
+Rahul C., Jainath Y. , Shashidhar K.  G., Sreenivasa Rao K. Communications in Computer and Information Science (CCIS): Contemporary Computing  359-370 (2011)
+
+Emotion Classification Based on Speaking Rate
+by
+Shashidhar K. G., Sudhin R. , Sreenivasa Rao K. Communications in Computer and Information Science (CCIS): Contemporary Computing  316-327 (2010)
+
+Exploring Speech Features for Classifying Emotions along Valence Dimension
+by
+Shashidhar K. G., Sreenivasa Rao K. Pattern Recognition and Machine Intelligence (LNCS)  537-542 (2009)
+
+IITKGP-SESC : Speech database for emotion analysis
+by
+Shashidhar K. G., Anil Kumar V. , Chakrabarti S. , Sudhamay M. , Sreenivasa Rao K. Communications in Computer and Information Science (CCIS) : Contemporary Computing  485-492 (2009)
+
+Unit selection using linguistic, prosodic and spectral distance for developing text-to-speech system in Hindi
+by
+Sreenivasa Rao K., Shashidhar K.  G., Sudhamay M. , Amol T. Pattern Recognition and Machine Intelligence (LNCS)  531-536 (2009)
+
+Modeling supra-segmental features of syllables using neural networks
+by
+Sreenivasa Rao K. Biomedical signal processing using neural networks  71-95 (2008)
+
+Voice Transformation by Mapping the Features at Syllable Level
+by
+Sreenivasa Rao K., Laskar R.  H., Shashidhar K.  G. : Pattern Recognition and Machine Intelligence (LNCS)  479-486 (2007)
+
+Two-stage duration model for Indian languages using neural networks
+by
+Sreenivasa Rao K., Yegnanarayana B. Lecture Notes in Computer Science : Neural Information Processing  1179-1185 (2004)
+
+Book
+
+Source Modeling Techniques for Quality Enhancement in Statistical Parametric Speech Synthesis
+by
+Sreenivasa Rao K., Narendra N.  P.   1-136 (2019)
+
+Speech Recognition using Articulatory and Excitation Source Features
+by
+Sreenivasa Rao K., Manjunath K.  E.   1-92 (2017)
+
+Language Identification Using Excitation Source Features
+by
+Sreenivasa Rao K., Dipanjan  N.   1-119 (2015)
+
+Language Identification using Spectral and Prosodic Features
+by
+Sreenivasa Rao K., Ramu Reddy V. , Maity S.   1-98 (2015)
+
+Robust Speaker Recognition in Noisy Environments
+by
+Sreenivasa Rao K., Sarkar S.   1-139 (2014)
+
+Speech Processing in Mobile Environments
+by
+Sreenivasa Rao K., Anil Kumar V.   1-121 (2014)
+
+Emotion Recognition using Speech Features
+by
+Sreenivasa Rao K., Shashidhar G K.   1-124 (2013)
+
+Robust Emotion Recognition using Spectral and Prosodic Features
+by
+Sreenivasa Rao K., Shashidhar K.  G.   1-118 (2013)
+
+Predicting Prosody from Text for Text-to-Speech Synthesis
+by
+Sreenivasa Rao K.   1-130 (2012)
+
+Workshop
+
+Glottal Closure Instants Detection From Pathological Acoustic Speech Signal Using Deep Learning
+by
+Reddy M., Mandal T. , Rao K.  S. Machine Learning for Health (ML4H) Workshop -2018  - (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+CHARACTERIZATION AND INCORPORATION OF EMOTIONS IN SPEECH
+SPEAKER RECOGNITION SYSTEM FOR HANDLED DEVICES IN VARYING BACKGROUND ENVIRONMENTS
+DEVELOPMENT OF TEXT TO SPEECH SYSTEM IN INDIAN LANGUAGES
+Development of prosodically guided phonetic engine for searching speech databases in Indian languages
+Accurate analysis of vocal folds activity for speech and biomedical applications
+Speech based access of Agricultural commodity prices and weather information in 12 Indian languages / dialects. Automatic speech recognition (ASR) consortium - Phase II
+Development of Speech Interface for Form-Filling Application (SIFA) in Five Indian Languages (Project ID: 5283)
+Development of text to speech system in Indian languages (phase II)
+Development of Anti-spoofing Strategies for Unseen Audio-Visual Attacks in Handheld Devices
+National Language Translation Mission (NLTM): BHASHINI
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Centre of Excellence in robotics
+Decoding and exploring ancient classification of Indian music through machine learning method and audience response
+Robot as a social assistance and robotic framework for exploring rugged and potentially hazardous terrain
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Aravinda Reddy P N (2024)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Anti-Spoofing Strategies for Unseen Audio and Visual Attacks on Handheld Devices
+
+
+
+
+
+Debopriyo Banerjee (2021)
+
+Area of Research:
+Data Analytics
+
+Thesis Title:
+Modeling Aesthetics in Fashion Recommendation using Machine Learning
+
+
+
+
+
+Gurunath Reddy M (2022)
+
+Area of Research:
+Music Signal Processing
+
+Thesis Title:
+Exploring Signal Processing and Deep Learning Approaches towards Automatic Song Composition
+
+
+
+
+
+Haque Arijul (2025)
+
+Area of Research:
+Speech processing
+
+Thesis Title:
+Analysis and Recognition of Emotions from Clean and Noisy Speech
+
+
+
+
+
+Jainath Yadav (2018)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Emotion Transformation using Significant Events of Speech
+
+
+
+
+
+Kiran Reddy  M (2020)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Source Modeling and Cross-Lingual Voice Conversion for High-quality Polyglot Parametric Speech Synthesis
+
+
+
+
+
+Kishore Kumar R (2021)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Unsupervised Pattern Discovery and Clustering of Speech Utterances for Information Retrieval
+
+
+
+
+
+Kumud Tripathi (2021)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Speech Recognition in Multilingual and Multimode Environment
+
+
+
+
+
+Narendra N P (2016)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Source Modeling for Improvement of Quality of HMM-based Speech Synthesis
+
+
+
+
+
+Pradeep R (2021)
+
+Area of Research:
+Music Signal Processing
+
+Thesis Title:
+An Unified Framework for Accurate Pitch Estimation from Human voice
+
+
+
+
+
+Pradeep R (2020)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Incorporation of Manner of Articulation Knowledge to Improve the Performance of Automatic Speech Recognition System
+
+
+
+
+
+Priya Dharshini G (2025)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+A Comprehensive Strategy of Integrating Accent and Emotional Speech Analysis Towards Robust Speech Emotion Recognition
+
+
+
+
+
+Saikat Biswas (2024)
+
+Area of Research:
+Audio Data Analytics
+
+Thesis Title:
+Analysis of Co-morbid Diseases Using Deep Learning Algorithms
+
+
+
+
+
+Soumen Paul (2025)
+
+Area of Research:
+Human Computer Interactions - Computer Vision
+
+Thesis Title:
+Ontology Based Modeling, Annotation and Classification of Bharatanatyam Hasta Mudra
+
+
+
+
+
+Sudhakar P (2024)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Unsupervised Spoken Document Indexing and Retrieval for Zero Resource Languages
+
+
+
+
+
+Tanumay Mandal (2023)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Analysis of Glottal Activity for Noisy and Pathological Electroglottographic Signals
+
+
+
+
+
+Y Madhu Keerthana (2025)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Automatic Detection and Classification of Voice Disorders from Clinical Perspective using Speech Signals
+
+
+
+MS
+Students
+
+
+
+Arup Kumar Dutta (2018)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Robust Language Identification using Magnitude and Phase Information
+
+
+
+
+
+Dipanjan Nandi (2014)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Language Identification using Excitation Source Features
+
+
+
+
+
+Gurunath Reddy M (2016)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Predominant Melody Extraction from Vocal Polyphonic Music Signals
+
+
+
+
+
+Haque  Arijul (2017)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Emotion Conversion in Speech using Source, System and Prosody Modifications
+
+
+
+
+
+Harikrishna D M (2016)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Multi-stage Children Story Speech Synthesis
+
+
+
+
+
+Manjunath K E (2015)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Articulatory and Excitation Source Features for Phone Recognition
+
+
+
+
+
+Parakrant Sarkar (2017)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Prosody Modeling for Storytelling Style Speech Synthesis
+
+
+
+
+
+Prasenjit Dhara (2019)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Automatic Transcription of Hindustani Classical Music
+
+
+
+
+
+Sourjya Sarkar (2014)
+
+Area of Research:
+Speaker Recognition
+
+Thesis Title:
+Robust Speaker Recognition in Noisy Environments
+
+
+
+
+
+Sunil Kumar S B (2015)
+
+Area of Research:
+Speech Processing
+
+Thesis Title:
+Analysis and synthesis of vocal fold activity using an electroglottographic signal
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

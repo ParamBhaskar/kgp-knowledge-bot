@@ -1,0 +1,29 @@
+CS40024Course name
+Internet TechnologyOffered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Evolution of Internet, TCP/IP: addressing and routing. Internet applications:
+FTP, Telnet, Email, Chat. World Wide Web: HTTP protocol. Designing web pages:
+HTML, forms, CGI scripts and clickable maps, JAVA applets, JAVAscript, JAVA
+servlets, Perl. DHTML, XML. E-Commerce and security issues including symmetric
+and asymmetric key, encryption and digital signature, authentication. Emerging
+trends, Internet telephony, virtual reality over the web, etc. Intranet and
+extranet, firewall design issues.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

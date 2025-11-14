@@ -1,0 +1,971 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Ocean Engg and Naval Architecture
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Anirban Bhattacharyya
+
+
+
+
+
+Arunjyoti Sarkar
+
+
+
+
+
+Hari V Warrior
+
+
+
+
+
+Kiran Vijayan
+
+
+
+
+
+Kondeti Lakshmi Vasudev
+
+
+
+
+
+Mainak Chakraborty
+
+
+
+
+
+Om Prakash Sha
+
+
+
+
+
+Prasad Kumar Bhaskaran
+
+
+
+
+
+Ranadev Datta
+
+
+
+
+
+Ritwik Ghoshal
+
+
+
+
+
+Swapnadip De Chowdhury
+
+
+
+
+
+Trilochan Sahoo
+
+
+
+
+
+Vishwanath Nagarajan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ranadev Datta
+
+
+
+Associate Professor
+
+Ocean Engg and Naval Architecture
+
+
+
+
+ranadev@naval.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Head, Ocean Engg and Naval Architecture
+
+
+
+Research Areas
+
+
+
+Fluid Structure Interaction
+
+Hydroelasticity of Floating Structures & Ships
+
+Green Water Loading, Slamming
+
+Seakeeping of Offshore Structure & Ship
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+The primary research interest of Dr. Ranadev Datta is related to ship and offshore structure seakeeping. He developed a higher order 3D time domain panel method to solve ship motion problems during his graduation. Presently, his research area includes hydroelasticity, non linear fluid structure interaction problem, computational geometry etc.
+One of his research team is working on a project supported by the Naval Research Board where they are trying to solve hydroelasticity problem by coupling the boundary element method (BEM) and finite element method (FEM) in time domain.  Another group has been working on the non linear wave – structure interaction problem; the focus is to find an efficient way to couple the classical potential flow method with popular CFD solvers; so that the local phenomenon such as deck wetness/ slamming can be modelled using CFD.
+Dr. Ranadev Datta has worked on several industries related projects. He has helped IRS (International register for shipping) to develop their classification rule book. He developed stability software for jack up Rigs with Green Palm Marine Consultancy.
+Apart from his work related to numerical ship and offshore structure hydrodynamics, he is also keen in developing an automated meshing engine for ship like structure using the key concept of computational geometry.
+
+
+All Publications
+
+
+A simplified model for hydroelasticity of containerships
+by
+Sengupta D., Datta R. , Sen D.  Journal of Engineering Mathematics  - (2021)
+
+Study of the Motions of Fishing Vessels by a Time Domain Panel Method
+by
+6) Datta R, Rodrigues J. M and Guedes Soares C  Ocean Engineering 38 782-792 (2011)
+
+Hydroelasticity of a 3D floating body using a semi analytic approach in time domain
+by
+Sengupta D., Pal S.  K., Datta R.  Journal of Fluids and Structures 71 96-115 (2017)
+
+Fully coupled time domain solution for hydroelastic analysis of a floating body
+by
+Pal S. K., Datta R. , Sunny M.  R.  Ocean Engineering 153 173-184 (2018)
+
+Analysis of the hydroelastic effect on a container vessel using coupled BEM FEM method in the time domain
+by
+Datta R., Guedes Soares C.  Journal of Ships and Offshore Structures 15(4) 393-402 (2020)
+
+The interaction of flexural-gravity waves with a submerged rigid disc
+by
+Kundu S., Datta R. , Gayen R. , Islam N.  Applied Ocean Research 92 - (2019)
+
+A simplified approach for computation of nonlinear ship loads and motions using a 3D time-domain panel method
+by
+Sengupta D., Datta R. , Sen D.  Ocean Engineering 117 99-113 (2016)
+
+The simulation of ship motion using a B-spline based panel method in time domain
+by
+7) Datta R and Sen D  Journal of Ship Research 51(3) 267-284 (2007)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Analysis of a Pump Barge installed in River Bramhaputra
+CIVIL ENGINEERS ENTERPRISES PVT LTD
+Design and analysis of a Pump Barge on Dabru River
+CIVIL ENGINEERS ENTERPRISES PVT LTD
+Mathematical Model Study for Breakwater Layout and Design for Proposed Port Development
+KALINTH ADVISORS PRIVATE LIMITED
+Ship Design for Inland and Coastal Water Ways
+Ministry of Shipping
+Stability Check of a Self-Propelled Jetty in Jharkhand
+DAS AND KUMARS
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Ajijul Hoque
+
+Area of Research:
+Fluid-structure interaction
+
+
+
+
+
+Sayed Abul Hossain
+
+Area of Research:
+Fluid Structure Interaction
+
+
+
+
+
+Shubhojit Kumar Ghosh
+
+Area of Research:
+Fluid Structure Interaction
+
+
+
+
+
+Tushar Kanti Show
+
+Area of Research:
+Hydroelasticity
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+FCT (Post Doc) , Portugal
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Hydrodynamic response of a submerged elliptic disc to surface water waves
+by
+Hoque A., Farina L., Datta R., Gayen R. Applied Ocean Research 154 - (2025)
+
+Underwater vibro-acoustics analysis of plates with sharkskin inspired surface modifications
+by
+Pal A., Ghoshal R., Datta R. Journal of the Acoustical Society of America 157 2206-2220 (2025)
+
+Multiple moonpools within a vessel free to heave and pitch: An experimental study
+by
+Garad S., Kumar S., Bhattacharyya A., Datta R. Applied Ocean Research 147 - (2024)
+
+Numerical Investigations of Water Column Responses at Different Moonpool Locations Within a Fixed Vessel
+by
+Garad S., Bhattacharyya A., Datta R. Journal of Offshore Mechanics and Arctic Engineering 146 - (2024)
+
+Numerical investigation of bottom slamming using one and two way coupled methods of S175 hull
+by
+Acharya A., Chowdhury S.  D., Paloth F.  P., Datta R. Applied Ocean Research 139 1-23 (2023)
+
+Numerical investigations of water column responses at different moonpool locations within a fixed vessel
+by
+Garad S., Bhattacharyya A. , Datta R. J. Offshore Mech. Arct. Eng.  1-12 (2023)
+
+Resonant Oscillations within Multiple Moonpools for a Fixed Rectangular Vessel
+by
+Garad S., Bhattacharyya A. , Datta R. Journal of Ship Research 67(2) 120-130 (2023)
+
+A semi analytic method for the analysis of the symmetric hydroelastic response of a container ship under slamming and green water loads
+by
+Sengupta D., Show T.  K., Hirdaris S. , Datta R. Proc IMechE Part M  1-15 (2023)
+
+Modelling green water loads on ships using coupled impulse response function and CFD solution
+by
+Kudupudi R. B., Datta R. , Guedes Soares C. Ocean Engineering 281 1-13 (2023)
+
+A Fully Coupled Time-Domain BEM-FEM Method for the Prediction of Symmetric Hydroelastic Responses of Ships with Forward Speed
+by
+Show T. K., Hirdais S. , Datta R. Shock and Vibration  - (2022)
+
+Parametric study of bow slamming for a KRISO container ship
+by
+Acharya A., Datta R. Ocean Engineering 244 - (2022)
+
+Oscillating water column behaviour at forward, central, and aft locations within a fixed vessel
+by
+Garad S., Bhattacharyya A. , Datta R. Ocean Engineering 236 1-14 (2021)
+
+A simplified model for hydroelasticity of containerships
+by
+Sengupta D., Datta R. , Sen D. Journal of Engineering Mathematics  - (2021)
+
+Wave-induced responses of a floating structure near a wall in the presence of permeable plates
+by
+Vijay K., Sahoo T. , Datta R. Coastal Engineering Journal 62 35-52 (2020)
+
+Parametric Study of Green Water Impact on Container Vessel
+by
+Kudupudi R. B., Bhattacharyya A. , Datta R. Ships and Offshore Structures 15 318-324 (2020)
+
+Experimental and Numerical Investigation of Green Water Occurrence for KRISO Container Ship
+by
+Kudupudi R., Rayudu Nelli S. , Bhattacharyya A. , Datta R. Journal of Ship Research 66 54-72 (2020)
+
+Analysis of the hydroelastic effect on a container vessel using coupled BEM FEM method in the time domain
+by
+Datta R., Guedes Soares C. Journal of Ships and Offshore Structures 15(4) 393-402 (2020)
+
+Numerical Investigation of Heave and Pitch Motion Effects on Green Water Loading for a Floating Body
+by
+Kudupudi R. B., Datta R. , Bhattacharyya A. Journal of Marine Science and Application 18(4) 457-471 (2019)
+
+The interaction of flexural-gravity waves with a submerged rigid disc
+by
+Kundu S., Datta R. , Gayen R. , Islam N. Applied Ocean Research 92 - (2019)
+
+A Three Steps CFD-BEM-FEM Method to Study the Influence of Green Water Impact on a Large Containership in Time Domain
+by
+Kudupudi R. B., Pal S.  K., Datta R. Journal of Offshore Mechanics and Arctic Engineering 141 - (2019)
+
+Fully coupled time domain solution for hydroelastic analysis of a floating body
+by
+Pal S. K., Datta R. , Sunny M.  R. Ocean Engineering 153 173-184 (2018)
+
+Scattering of water waves by an inclined elastic plate in deep water
+by
+Kundu S., Gayen R. , Datta R. Ocean Engineering 167 221-228 (2018)
+
+Numerical Investigation of Green Water Loading on Flexible Structures Using Three-Step CFD-BEM-FEM Approach
+by
+Pal S. K., Kudupudi R.  B., Sunny M.  R., Datta R. Journal of Marine Science and Application  1-11 (2018)
+
+Hydroelasticity of a 3D floating body using a semi analytic approach in time domain
+by
+Sengupta D., Pal S.  K., Datta R. Journal of Fluids and Structures 71 96-115 (2017)
+
+A simplified approach for computation of nonlinear ship loads and motions using a 3D time-domain panel method
+by
+Sengupta D., Datta R. , Sen D. Ocean Engineering 117 99-113 (2016)
+
+Analysis of forward speed effects on the radiation forces on a Fast Ferry
+by
+2) Datta R, Fonseca N and Guedes Soares C Ocean Engineering 60 136-148 (2013)
+
+NURBS based scheme for automatic quadrilateral Mesh Generation for FE and BIEM analysis
+by
+3) Datta R, Guedes Soares C Marine Systems and Ocean Engineering 7(1) 29-35 (2012)
+
+Study of the Motions of Fishing Vessels by a Time Domain Panel Method
+by
+6) Datta R, Rodrigues J. M and Guedes Soares C Ocean Engineering 38 782-792 (2011)
+
+The simulation of ship motion using a B-spline based panel method in time domain
+by
+7) Datta R and Sen D Journal of Ship Research 51(3) 267-284 (2007)
+
+A B-spline based method for radiation and diffraction problems
+by
+Datta R and Sen D Ocean Engineering 33 2240-2259 (2006)
+
+A B-spline solver for the forward speed diffraction problem of a floating body in time domain
+by
+Datta R and Sen D Applied Ocean Research 28(2) 147-160 (2006)
+
+Conferences
+
+Coupled Impulse Response Function-CFD Based Method for Seakeeping Analysis Considering Slamming Load
+by
+Acharya A., Paloth F.P., Datta R. Proceedings of the International Offshore and Polar Engineering Conference 1 3900-3908 (2024)
+
+Radiation and scattering of water waves by a submerged elliptic disc
+by
+Gayen R., Farina L. , Hoque A. , Datta R. International Conference on Offshore Mechanics and Arctic Engineering  - (2024)
+
+Propagation of Water Waves in the Presence of a Horizontal Plate Submerged in a Two-Layer Fluid
+by
+Naskar S., Islam N., Gayen R., Datta R. Springer Proceedings in Mathematics and Statistics 410 427-441 (2023)
+
+EXPERIMENTAL STUDY OF GREEN WATER OCCURRENCE ON KCS
+by
+Kudupudi R., Bhattacharyya A. , Datta R. International Conference on Ship & Offshore Technology - India 2019  197-203 (2019)
+
+Hydroelastic Analysis of a 3D Floating Body Considering Uncoupled Flexural and Torsional Vibrations
+by
+Sengupta D., Datta R. , Sen D. 37th International Conference on Ocean, Offshore & Arctic Engineering  - (2018)
+
+NUMERICAL INVESTIGATION OF THE EFFECT DUE TO VESSEL MOTION ON GREEN WATER IMPACT ON DECK
+by
+Kudupudi R. B., Datta R. 36th International Conference on Ocean, Offshore and Arctic Engineering  - (2017)
+
+Study of green water impact on a floating body using CFD
+by
+Kudupudi R. B., Datta R. Computational and Experimental Marine Hydrodynamics  - (2016)
+
+Symposium
+
+Hydrodynamic interactions of vessel motions and resonant oscillations within multiple moonpools
+by
+Garad S., Bhattacharyya A. , Datta R. 35th Symposium on Naval Hydrodynamics  - (2024)
+
+Numerical Investigation of Green Water Impact on Flexible Barge
+by
+Sengupta D., Kudupudi R.  B., Datta R. 32nd Symposium on Naval Hydrodynamics  - (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of Goal Based Standards (Regarding few hydrodynamic forces) for IRS
+Hydrodynamic Analysis of the Flotilla Combination
+Model Making and Tank Testing for Survey Boat
+Experimental study of radiation / diffraction forces on ships and offshore structures
+Advancement of previously developed Rig Loader Software
+Development of 3D panel method to perform hydroelastic analysis of ships
+Hydrodynamic Load Analysis of 12M Pump Barge
+Structural and Hydrodynamic  Analysis of 8 Jetties
+Seakeeping and Other Performance of a Vessel for Passenger Comfort
+Analysis and Certification of floating Jetties
+Approval of Floating Jetty drawings with changing rooms and Puja Sthal for Prayagraj Mela Authority, Prayagraj
+Investigation of Safety of 15 Floating Jetties in West Bengal, Bihar and UP
+Verification of a Floating Jetty
+Checking the Layout of a floating Jetty
+Stability Check For Self Propelled Jetties
+Hydroelasticity of a Large and High Speed Ships Considering the Slamming and Green Water Impact on Regular and Ir-regular Waves
+Stability and Structural Analysis of 12 HDPE Floating Jetties
+Hydrostatic and structural analysis of a Gangway operated in River Basin
+Hydrostatic Analysis of two Rescue Pontoon
+Hydrostatic Analysis of Four Floating Jetties
+Analysis of L Shaped Jetty
+Design approval of steel framework
+Analysis of Seven HDPE Pontoon Bredge
+Hydrostatic Calculation of a Big Floating Jetty
+Structural and stability check for four hdpe pontoon in Delhi
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Acharya (2023)
+
+Area of Research:
+Structure and Motion Analysis of Floating Platforms
+
+Thesis Title:
+Parametric Study of Slamming using CFD based Methods
+
+
+
+
+
+Debasmit Sengupta (2021)
+
+Area of Research:
+Fluid Structure Interaction
+
+Thesis Title:
+Development of a Semi Analytic Approach to Perform Hydroelastic Analysis of Ships
+
+
+
+
+
+Ravindra Babu Kudupudi (2019)
+
+Area of Research:
+Numerical Ship Hydrodynamics
+
+Thesis Title:
+Study of Green Water Loading of a Floating Vessel with/without Forward Speed
+
+
+
+
+
+Suraj Kanchak Garad (2024)
+
+Area of Research:
+Fluid-Structure Interaction
+
+Thesis Title:
+Resonant Water Column Response within Moonpools for a Rectangular Vessel
+
+
+
+MS
+Students
+
+
+
+Sumit Kumar Pal (2018)
+
+Area of Research:
+Hydroelasticity
+
+Thesis Title:
+Fully Coupled Time Domain Solution for Hydroelastic Analysis of Ships
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+9
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

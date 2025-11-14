@@ -1,0 +1,1095 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bratin Ghosh
+
+
+
+Professor
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-283534
+
+
+bghosh@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Electromagnetics
+
+Antenna and Arrays
+
+RF and Microwave Circuits
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research contributions are primarily in the field of full-wave analysis and design of efficient antennas and guided systems, miniaturized antennas, numerical techniques and metamaterials. We had shown that it is possible to realize a high radiated power gain from an electrically small antenna and an electrically small antenna array using a metamaterial shell of reasonable thickness, which was earlier reported to be one of the primary design constraints for practical realization. We have also designed and fabricated novel electrically small antennas with Q-factor very near the Chu-limit, together with highly miniaturized planar antenna configurations. In addition, we have successfully designed an efficient metamaterial based superstrate for the significant performance enhancement of an electrically small antenna. We have also investigated new hybrid mode characteristics in a metamaterial loaded circular waveguide with a rigorous analysis of both isotropic and anisotropic metamaterial cases.
+In addition, we had been also engaged in the research on the acceleration of the full-wave Green’s function based technique for the analysis of the dielectric resonator antenna (DRA), resulting in a very significant improvement in the computational speed by a factor of 100 compared to that in the literature. Our research group has also for the first time characterized the modes of the multilayer DRA with arbitrary number of layers. We had also actively contributed in the efficient and full-wave analysis and design of the planar and non-planar feeds to the multilayer DRA, together with multiband/broadband DRA topologies.
+We had also developed the full-wave analysis and design of a system of conformal loop antennas around a conducting cone considering mutual coupling. The impedance match and cross-pol characteristics were significantly improved due to the presence of the cone. A three-loop director-reflector structure based on the above configuration was also investigated.
+
+
+All Publications
+
+
+TLM-based modal-extraction approach for the investigation of discontinuities in the rectangular waveguide and the NRD
+by
+B. Ghosh, N.R.S. Simons, L. Shafai, A. Ittipiboon and A. Petosa  IEEE Transactions on Microwave Theory and Techniques 50 2294-2304 (2002)
+
+Mode excitation in the microstrip slot-coupled three-layer hemispherical dielectric resonator antenna
+by
+Ghosh B., Kakade A.  B.  IET Microwaves, Antennas Propag. 10 1534-1540 (2016)
+
+Investigation of gain enhancement of electrically small antennas using double-negative, single-negative and double-positive materials
+by
+B. Ghosh, S. Ghosh and A.B. Kakade  Physical Review E 78 - (2008)
+
+Coplanar waveguide feed to the hemispherical DRA
+by
+B. Ghosh, K. Ghosh and C.S. Panda  IEEE Transactions on Antennas and Propagation 57 1566-1570 (2009)
+
+A loop loading technique for the miniaturization of non-planar and planar antennas
+by
+B. Ghosh, S.K. Moinul Haque, D. Mitra, and S. Ghosh  IEEE Transactions on Antennas and Propagation 58 2116-2121 (2010)
+
+Miniaturization of slot antennas using slit and strip loading
+by
+B. Ghosh, S.K. Moinul Haque and D. Mitra  IEEE Transactions on Antennas and Propagation 59 3922-3927 (2011)
+
+Mode excitation in the coaxial probe coupled three-layer hemispherical dielectric resonator antenna
+by
+A.B. Kakade and B. Ghosh  IEEE Transactions on Antennas and Propagation 59 4463-4469 (2011)
+
+Analysis of arbitrary multiple-loop antennas around a conducting cone, with rotational symmetry
+by
+B. Ghosh, S.K. Moinul Haque and P. Halder  IET Microwaves, Antennas and  Propagation 7 111-122 (2013)
+
+Miniaturization of slot antennas using wire loading
+by
+B. Ghosh, S.K. Moinul Haque and N.R. Yenduri  IEEE Antennas and Wireless Propagation Letters 12 488-491 (2013)
+
+A miniaturized ring slot antenna design with enhanced radiation characteristics
+by
+D. Mitra, B. Ghosh, A. Sarkhel and S.R. Bhadra Chaudhuri  IEEE Transactions on Antennas and Propagation 64 300-305 (2016)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Design and analysis of circular polarized DRA configurations using non planar waveguide feed
+Science and Engineering Research Board (SERB)
+Design and analysis of circular polarized DRA configurations using non planar waveguide feed
+Anusandhan National Research Foundation (ANRF)
+Design of efficient wearable textile antennas
+Ministry of Textile, GoI
+Wideband low profile and directive antennas for vehicular communication
+Telecom Centres of Excellence
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Manikant Sinha
+
+Area of Research:
+Efficient Antenna Design
+
+
+
+
+
+Priyanka Deb Sinha
+
+Area of Research:
+Efficient Techniques for Antenna Analysis
+
+
+
+
+
+Teena A J
+
+Area of Research:
+Design and analysis of efficient antennas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Prabhakar Pathak Award
+
+NTS Scholarship, 1984, NCERT
+
+U. of Man. Fellowship, 1997
+
+Medal of Hon., 2010, DEAL
+
+Medal of Hon., 2010, Ind. Navy
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Electromagnetic scattering by a rotationally symmetric gyrotropic-coated impedance sphere
+by
+Shaikh T., Ghosh B. , Sarabandi K. IEEE Transactions on Antennas and Propagation  1-11 (2025)
+
+Directivity enhancement and excitation of space wave, leaky wave, and creeping waves for a PEC cylinder coated with a uniaxial dielectric
+by
+Singh M., Ghosh B. , Sarabandi K. IEEE Transactions on Antennas and Propagation 72 926-931 (2024)
+
+Analysis of input impedance and radiation characteristics of a dipole embedded in and near a stratified uniaxial sphere
+by
+Shaikh T., Ghosh B. , Sarabandi K. IEEE Transactions on Antennas and Propagation 71 9533-9548 (2023)
+
+Analysis of hemispherical dielectric-resonator antenna with an imperfect concentric conductor
+by
+Singh M., Ghosh B. , Sarabandi K. IEEE Trans. Antennas Propag. 70 3173-3182 (2022)
+
+Schelkunoff formulation of the Sommerfeld integral for the Hertzian dipole located in the vicinity of cylindrical structures
+by
+Shaikh T., Ghosh B. , Bhattacharya D. , Sarabandi K. Radio Science 57 1-15 (2022)
+
+Characteristics of space-wave, leaky-wave and creeping-waves in a uniaxial dielectric rod
+by
+Ghosh B., Singh M. , Sarabandi K. IEEE Transactions on Antennas and Propagation 70 1824-1836 (2022)
+
+Directivity enhancement and characteristics of space wave, leaky wave and creeping waves for an impedance cylinder coated with dielectric
+by
+Singh M., Ghosh B. , Sarabandi K. IET Microwaves, Antennas Propag.  192-205 (2021)
+
+Design of circular waveguide annular slot-coupled two-layer DRA for linear and circular polarizations
+by
+Ghosh B., Bhattacharya D. , Sinha  P.  D.,  Werner D.  H. IEEE Antennas and Wireless Propagation Letters 19 1012-1016 (2020)
+
+Mode excitation and radiation characteristics of antennas in cylindrically stratified media
+by
+Bhattacharya  ., Ghosh B. , Sinha M. , Kishk A.  A. IET Microwaves, Antennas Propag. 14 1027-1037 (2020)
+
+Directivity enhancement and characteristics of space wave, leaky wave and creeping waves for an impedance cylinder coated with dielectric
+by
+Singh M., Ghosh B. , Sarabandi K. IET Microwaves, Antennas & Propagation  192-205 (2020)
+
+Loop antenna over a conducting cone with a spherical cap
+by
+Halder  ., Ghosh B. , Haque  S.  M., Sarabandi K. IET Microwaves, Antennas Propag. 13 2559-2568 (2019)
+
+Evaluation of efficient Green s functions for spherically stratified media
+by
+Bhattacharya D., Ghosh B. , Goswami  P.  K., Sarabandi K. IEEE Trans. Antennas Propag. 66 1613-1618 (2018)
+
+Excitation of space-wave, leaky-wave and creeping waves in cylindrical media
+by
+Singh M., Ghosh B. , Sarabandi K. IEEE Trans. Antennas Propag. 66 7100-7110 (2018)
+
+Loop excitation of a conical horn
+by
+Ghosh B., Chakraborty K. , Santra G. , Sarabandi K. IEEE Trans. Antennas Propag. 66 2727-2740 (2018)
+
+Evaluation of efficient closed form Green's function in a cylindrically stratified medium
+by
+Bhattacharya D., Ghosh B. , Sarabandi K. IEEE Trans. Antennas Propag. 65 1505-1510 (2017)
+
+A miniaturized ring slot antenna design with enhanced radiation characteristics
+by
+D. Mitra, B. Ghosh, A. Sarkhel and S.R. Bhadra Chaudhuri IEEE Transactions on Antennas and Propagation 64 300-305 (2016)
+
+Mode excitation in the microstrip slot-coupled three-layer hemispherical dielectric resonator antenna
+by
+Ghosh B., Kakade A.  B. IET Microwaves, Antennas Propag. 10 1534-1540 (2016)
+
+Arc-Monopole coupled DRA
+by
+Ghosh B., Kiranmayi  D. , Mandal R.  M. Progress in Electromagnetics Research B  1-14 (2015)
+
+Miniaturization of slot antennas using wire loading
+by
+B. Ghosh, S.K. Moinul Haque and N.R. Yenduri IEEE Antennas and Wireless Propagation Letters 12 488-491 (2013)
+
+Analysis of arbitrary multiple-loop antennas around a conducting cone, with rotational symmetry
+by
+B. Ghosh, S.K. Moinul Haque and P. Halder IET Microwaves, Antennas and  Propagation 7 111-122 (2013)
+
+Analysis of the rectangular waveguide slot coupled multilayer hemispherical dielectric resonator antenna
+by
+Kakade A. B., Ghosh B. IET Microwaves, Antennas Propag 6 338-347 (2012)
+
+Guided modes in a metamaterial-filled circular waveguide
+by
+Ghosh B., Kakade A.  B. Electromagnetics 32 465-480 (2012)
+
+Miniaturization of slot antennas using slit and strip loading
+by
+B. Ghosh, S.K. Moinul Haque and D. Mitra IEEE Transactions on Antennas and Propagation 59 3922-3927 (2011)
+
+Mode excitation in the coaxial probe coupled three-layer hemispherical dielectric resonator antenna
+by
+A.B. Kakade and B. Ghosh IEEE Transactions on Antennas and Propagation 59 4463-4469 (2011)
+
+Gain enhancement of an electrically small antenna array using metamaterials
+by
+Ghosh B., Ghosh S. Applied Physics A 102 345-351 (2011)
+
+A loop loading technique for the miniaturization of non-planar and planar antennas
+by
+B. Ghosh, S.K. Moinul Haque, D. Mitra, and S. Ghosh IEEE Transactions on Antennas and Propagation 58 2116-2121 (2010)
+
+Efficient technique for the analysis of coaxial-probe coupled hemispherical dielectric resonator antenna
+by
+Kakade A. B., Ghosh B. Microwave and Optical Technology Letters 52 1588-1591 (2010)
+
+Coplanar waveguide feed to the hemispherical DRA
+by
+B. Ghosh, K. Ghosh and C.S. Panda IEEE Transactions on Antennas and Propagation 57 1566-1570 (2009)
+
+Inclined slot coupled hemispherical dielectric resonator antenna
+by
+Kakade A. B., Ghosh B. Microwave and Optical Technology Letters 50 1527-1530 (2008)
+
+Investigation of gain enhancement of electrically small antennas using double-negative, single-negative and double-positive materials
+by
+B. Ghosh, S. Ghosh and A.B. Kakade Physical Review E 78 - (2008)
+
+Efficient technique for the analysis of microstrip slot coupled hemispherical dielectric resonator antenna
+by
+Kakade A. B., Ghosh B. IEEE Antennas and Wireless Propagation Letters, 7 332-336 (2008)
+
+Analysis of NRD waveguide-based components and transitions using the TLM based modal extraction approach
+by
+Ghosh B., Simons N. , Shafai L. , Ittipiboon A. , Petosa A. Canadian Journal of Electrical and Computer Engineering 31 15-24 (2006)
+
+CPW feed to rectangular DRA
+by
+Ghosh B., Antar Y. , Petosa A. , Ittipiboon A. Microwave and Optical Technology Letters 45 210-216 (2005)
+
+TLM-based modal-extraction approach for the investigation of discontinuities in the rectangular waveguide and the NRD
+by
+B. Ghosh, N.R.S. Simons, L. Shafai, A. Ittipiboon and A. Petosa IEEE Transactions on Microwave Theory and Techniques 50 2294-2304 (2002)
+
+Symposium
+
+Wideband High-Gain and Compact Cavity-Backed Patch Antenna array for X-Band
+by
+Ghosh B., Singh M. 2024 IEEE International Symposium on Antennas and Propagation  2733-2734 (2024)
+
+Design of a Cylindrical patch array with EBG
+by
+Ghosh B., Sinha P.  D. 2024 IEEE International Symposium on Antennas and Propagation  609-610 (2024)
+
+Theory of horizontal dipole over a dielectric-coated impedance surface
+by
+Singh M., Ghosh B. , Sarabandi K. 2019 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting  - (2019)
+
+Theory of vertical dipole over a dielectric-coated impedance surface
+by
+Ghosh B.,  Singh M. , Bhattacharya  D. , Sarabandi K. 2019 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting  - (2019)
+
+Conferences
+
+Design of Compact L/Ka-Band Shared Aperture Patch Antenna Array
+by
+Ghosh B., Singh  M. , Sarabandi K. 2022 IEEE International Symposium on Antennas and Propagation  2054-2055 (2022)
+
+Analysis of a slot-coupled two-layer hemispherical dielectric resonator antenna with air-gap
+by
+Shaikh T., Singh M. , Ghosh B. 2022 IEEE International Symposium on Antennas and Propagation  257-258 (2022)
+
+Widebandwide-angle polarization insensitive flexible inkjet printedabsorber
+by
+Shaikh T., Singh M. , Ghosh B. 2022 Asia-Pacific Microwave Conference (APMC 2022)  629-631 (2022)
+
+A phase-controlled beam-steering 2×2 patch antenna array covered with a partially reflecting surface
+by
+Ghosh B., Singh M. 2021 IEEE International Symposium on Antennas and Propagation  - (2021)
+
+Full-wave and exact analysis of space-wave in a two-layer cylindrical dielectric rod
+by
+Singh  M., Ghosh B. 2021 IEEE Indian Conference on Antennas and Propogation (InCAP)  - (2021)
+
+Gain Enhancement of Patch Antenna Array Using a Metamaterial Superstrate
+by
+Sinha P. D., Ghosh B. , G. D.  B. 2021 IEEE International Symposium on Antennas and Propagation  - (2021)
+
+Gain enhancement of patch antenna using superstrate
+by
+Shaikh T., Singh  M. , Ghosh B. 2021 IEEE Indian Conference on Antennasand Propogation (InCAP)  - (2021)
+
+Analysis of coaxial probe coupled wideband two-layer hemispherical dielectric resonator antenna with an air-gap
+by
+Singh M., Shaikh  T. , Ghosh B. 2021 Asia Pacific Microwave Conference (APMC 2021)  - (2021)
+
+Analysis of scattered fields by an impedance sphere coated with multilayered dielectric
+by
+Singh M., Ghosh B. , Sarabandi K. 2021 IEEE International Symposium on Antennas and Propagation  - (2021)
+
+Antenna pattern synthesis using phase mode for circular array with reduced side-lobe level
+by
+Singh M., Ghosh B. Asia-Pacific Microwave Conference (APMC)  - (2020)
+
+Full wave analysis of the wideband multilayer hemispherical DRA using the method of generalized reflection and transmission coefficients
+by
+Singh M., Ghosh B. 2019 IEEE Indian Conference on Antennas and Propogation (InCAP)  - (2019)
+
+Broadside gain enhancement of patch antenna using engineered superstrate
+by
+Singh  M., Sinha P.  D., Ghosh B. 2019 IEEE Indian Conference on Antennas and Propogation (InCAP)  - (2019)
+
+Characteristics of a monopole antenna in the vicinity of a grounded cylindrical stratified media
+by
+Bhatacharya D., Ghosh B. , Sarabandi K. 2018 IEEE International Symposium on Antennas and Propagation (APS) and USNC-URSI Radio Science Meeting  109-110 (2018)
+
+Mutual coupling of conformal slot array on a dielectric coated conducting cylinder
+by
+Bhattacharya D., Ghosh B. , Ghosh R. Applied Electromagnetics Conference  - (2017)
+
+Circular waveguide feed to the multilayer DRA
+by
+Ghosh B., Tiwari A.  K., Bhattacharya D. , Goswami P.  K. 2016 IEEE International Symposium on Antennas and Propagation  145-146 (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DESIGN AND DEVELOPMENT OF SPECIALIZED ANTENNA FOR REMOTE COMMUNICATION WITH SUBMERGED
+DUAL-BAND RECONFIGURABLE ANTENNA TUNABLE OVER A WIDE RANGE
+EXCITATION OF THE DIELECTRIC RESONATOR ANTENNA
+INVESRIGATION OF THE MICROSTRIP FEED TO THE DIELECTRIC RESONATOR ANTENNA (DRA)
+MODELING, SIMULATION & FABRICATION OF SPLIT RING RESONATORS
+DESIGN OF MONOPULSE KA-BAND ANTENNA AND WAVEGUIDE SYSTEM
+DESIGN AND FULL WAVE GREENS FUNCTION ANALYSIS OF A COAXFED TEO LAYER DIELECTRIC REJONATOR ANTENNA
+Physics formulation of a liquid dielectric characterization setup
+Specialized antenna for communication through metallic enclosure
+Design and Full-Wave Greens function analysis of the ultrawide-band multilayer dielectric resonator antenna
+Development of Miniaturized Tilted Beam Antenna
+Study on Efficient Conformal Array Antenna
+Design and Analysis of Broadband and Non-Planer Waveguide Feed to The DRA
+Design of Dual/Tri-Band Circulatory-Polarized Antennas with Reduced Ground Plane Size
+Efficient Waveguide Feed to the Dielectric Resonator Antenna
+Gain Enhancement / Miniaturization of Telemetry Antennas and Seeker Antennas
+Design of a Dual Band Antenna Arry for L/Ka-band Radar
+Design of Efficient Metamaterial based Radar Absorbing Materials for Stealth Applications using 3D Printing
+Design and Analysis of Cylindrical Conformal Antennas
+Efficient Conformal Antenna and Array
+Efficient Conformal Antenna and Array
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Dhrubajyoti Bhattacharya (2019)
+
+Area of Research:
+Design and analysis of efficient antennas
+
+Thesis Title:
+Evaluation of Efficient Full-Wave Green''s Function for Cylindrical and Spherical Stratified Media
+
+
+
+
+
+Mahesh Singh (2021)
+
+Area of Research:
+Design and analysis of efficient antennas
+
+Thesis Title:
+Characteristics and Excitation of Electromagnetic Waves in Cylindrical and Spherical Media
+
+
+
+
+
+Shaikh Tazeen Manzoor (2025)
+
+Area of Research:
+Efficient dielectric antennas
+
+Thesis Title:
+Analysis and Excitation of Electromagnetic Waves in Cylindrical and Stratified Spherical Anisotropic Media
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,2098 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Conference Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Joykrishna Dey
+
+
+pH-Sensitive D-Limonene-in-Water Nanoemulsion for Chlorambucil Delivery: Preparation, Process Optimization and Stability Studies
+
+Authors :
+D. Bajani, S. Pal and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+E-MRS 2018 Spring Meeting, European Materials Research Society (E-MRS), Strasbourg, France,,
+Year :
+2018,
+Post On :
+27-02-2020
+
+
+
+
+Self-assembly formation by unconventional amphiphiles with PEG tail in aqueous solution at room temperature
+
+Authors :
+J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+COMPFLU2017, IIT Madras,
+Year :
+2017,
+Post On :
+27-02-2020
+
+
+
+
+Gelation of vegetable and mineral oils by an efficient and versatile low-molecular-mass gelator
+
+Authors :
+D. Bajani, and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Symposium on Facets of Chemistry and Biology, St. Xavier’s College, Kolkata,
+Year :
+2017,
+Post On :
+27-02-2020
+
+
+
+
+Spontaneous aggregate formation vy Poly(ethylene glycon)-containing Zwitterionic Amphiphiles at room temperature: A fluorescence, microscopy, and calorimetric investigation
+
+Authors :
+R. Ghosh and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+252nd American Chemical Society National Meeting, ACS, USA,
+Year :
+2016,
+Post On :
+27-02-2020
+
+
+
+
+Instant Gelation via Mixing of Amines and Anhydrides at Room Temperature
+
+Authors :
+R. Das Mahapatra and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Challenges in Organic Materials and Supramolecular Chemistry (ISACS18); IISc Bangalore, India,
+Year :
+2015,
+Post On :
+27-02-2020
+
+
+
+
+Thermodynamically Stable Vesicle Formation by Poly(ethylene glycol)-Containing Bolaamphiphile in Water at Room Temperature
+
+Authors :
+R. Ghosh and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Challenges in Organic Materials and Supramolecular Chemistry (ISACS18); IISc Bangalore, India,
+Year :
+2015,
+Post On :
+27-02-2020
+
+
+
+
+Cholesterol-Based Amphiphiles with ?-Aminobutyric Acid as Head group: Self-Assembled Structures in Aqueous and Organic Media
+
+Authors :
+D. Bajani, S. Bandyopadhyay and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Challenges in Organic Materials and Supramolecular Chemistry (ISACS18); IISc Bangalore, India,
+Year :
+2015,
+Post On :
+27-02-2020
+
+
+
+
+Structuring edible oils by use of low-molecularweight amphiphilic gelators
+
+Authors :
+J. Dey and D. Bajani
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+60th Annual Convention of Oil Chemical Society, Jadavpur, Kolkata,
+Year :
+2015,
+Post On :
+27-02-2020
+
+
+
+
+pH-dependent fibril formation by pepsin at room temperature
+
+Authors :
+S. Ghosh, and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Indo-UK International Workshop on Advanced Materials and Their Applications in Nanotechnology (AMAN 2014) BITS Pilani, KK Birla Goa Campus; (BITS Pilani, KK Birla Goa, India    University of Leeds, UK.,
+Year :
+2014,
+Post On :
+27-02-2020
+
+
+
+
+pH-Responsive Random Copolymers Forming Unusual Polymersome in Aqueous Solution Having Different mPEG Contents as Hydrophobe
+
+Authors :
+P. Laskar, S. K. Ghosh, and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Indo-UK International Workshop on Advanced Materials and Their Applications in Nanotechnology (AMAN 2014) BITS Pilani, KK Birla Goa Campus; (BITS Pilani, KK Birla Goa, India    University of Leeds, UK.,
+Year :
+2014,
+Post On :
+27-02-2020
+
+
+
+
+Effect of hydrophobe content in PEG based polymeric micelles for delivery of S-(+)-camptothecin
+
+Authors :
+P. Laskar, B. Saha, S. K. Ghosh and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Conference on Rubber and Rubber-Like Materials (ICRRM 2013); Indian Institute of Technology, Kharagpur-721 302, India,
+Year :
+2013,
+Post On :
+27-02-2020
+
+
+
+
+A new One Component Organogelator Based on Amino Acridine: Effect of  Sonication on the Gel Morphology
+
+Authors :
+R. Das Mahapatra and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+5th Asian Conference on Colloid and Interface Science (ACCIS 2013); University of North Bengal, Darjeeling, India,
+Year :
+2013,
+Post On :
+27-02-2020
+
+
+
+
+Amino acid based low-molecular mass gelators forming organogelas as well as hydrogels: characterization and application in drug delivery
+
+Authors :
+R. Das Mahapatra and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Conference on Nanotechnology (ICNT – 2013); Haldia Institute of Technology, Haldia, West Bengal, India,
+Year :
+2013,
+Post On :
+27-02-2020
+
+
+
+
+Cysteine-Conjugated poly[GMA-co-mPEG300] copolymer forming  unusual polymersome in aqueous solution
+
+Authors :
+P. Laskar,  S. K. Ghosh, and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+5th Asian Conference on Colloid and Interface Science (ACCIS 2013); University of North Bengal, Darjeeling, India,
+Year :
+2013,
+Post On :
+27-02-2020
+
+
+
+
+Stable Vesicle Formation by Cysteine Based Surfactants Bearing mPEG Tail.
+
+Authors :
+R. Ghosh and J.Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+5th Asian Conference on Colloid and Interface Science (ACCIS 2013); University of North Bengal, Darjeeling, India,
+Year :
+2013,
+Post On :
+27-02-2020
+
+
+
+
+Amino acid based hydrophobically modified polyelectrolytes: Self-aggregation, Drug Solubilization, and Biocompatibility Studies
+
+Authors :
+J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Drug Delivery India – 2012,  IILS, Hyderabad,
+Year :
+2012,
+Post On :
+27-02-2020
+
+
+
+
+Hydrogen Bonding (HB) Versus Hydrophilic-Lipophilic Balance (HLB): Physical Gelation of Organic Solvents by Amphiphilic Gelators
+
+Authors :
+J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Indo-US Conference/ Workshop on Self-Assembled Fibrillar Gels, Trivandrum, India,
+Year :
+2011,
+Post On :
+27-02-2020
+
+
+
+
+Amino Acid Based Low-Molecular-Weight Amphiphilic Gelators for Organic Solvents: Microscopic and Spectroscopic Characterization.
+
+Authors :
+A. Pal and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Indo-US Conference/ Workshop on Self-Assembled Fibrillar Gels, Trivandrum, India,
+Year :
+2011,
+Post On :
+27-02-2020
+
+
+
+
+An in vitro Evaluation of Amphiphilic Copolymer Micelles Loaded with Camptothecin
+
+Authors :
+P. Laskar, S. Shrivastava and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Diamond Jubilee Symposium on Recent Trends in Chemistry, Indian Institute of Technology Kharagpur, India,
+Year :
+2011,
+Post On :
+27-02-2020
+
+
+
+
+A Supramolecular Hydrogel of N-(4-Alcoxybenzoyl)-carnosine Exhibiting pH and Salt Responsive Properties.
+
+Authors :
+A. Pal and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+12th National Symposium in Chemistry, CRSI,Hyderabad, India,
+Year :
+2010,
+Post On :
+27-02-2020
+
+
+
+
+Thermoreversible Gelation of Organic Solvents and Biocompatible Oils in the Presence of Amino Acid Based Amphiphilic Gelators: Design, Synthesis, Characterization, and In Vitro Drug Release Kinetics
+
+Authors :
+J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Frontiers in Chemical Sciences, 2010 (FICS-2010) IIT Guwahati, India,
+Year :
+2010,
+Post On :
+27-02-2020
+
+
+
+
+Characterization of the Catanionic Mixtures of Sodium N-acyl-L-alaninate and N-cetylpyridinium Chloride Surfactants: Spontaneous Formation of Stable Vesicles.
+
+Authors :
+S. Ghosh and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+11th National Symposium in Chemistry, CRSI, Pune. India,
+Year :
+2009,
+Post On :
+27-02-2020
+
+
+
+
+pH and Thermoresponsive Hydrogels of a Novel Class of N-Acyl Peptides: Characterization, Drug Encapsulation and Release Study
+
+Authors :
+A. Pal, S. Shrivastava, and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+11th International Congress on Amino Acids, Peptides, andProteins, Vienna, Austria,
+Year :
+2009,
+Post On :
+27-02-2020
+
+
+
+
+Interactions of Amino Acid-based Hydrophobically Modified Water-soluble Polymer with Oppositely Charged Surfactants: Fluorescence Probe, Dynamic Light Scattering, and Calorimetric Studies.
+
+Authors :
+S. Shrivastava and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+10th National Symposium in Chemistry, CRSI, Bangalore, India,
+Year :
+2008,
+Post On :
+27-02-2020
+
+
+
+
+pH and Temperature-Responsive Ampholytic Networks Formed by Zwitterionic Amphiphiles
+
+Authors :
+A. Ghosh, and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Conference on Soft Systems, CGCRI, Jadavpur, Kolkata, India,
+Year :
+2008,
+Post On :
+27-02-2020
+
+
+
+
+Stable Vesicles From Mixtures of N-Acylamino Acid-derived Surfactants and N-Cetylpyridinium Chloride.
+
+Authors :
+S. Ghosh, and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Conference on Soft Systems, CGCRI, Jadavpur, Kolkata, India,
+Year :
+2008,
+Post On :
+27-02-2020
+
+
+
+
+Formation of Organogels by N-(4-N-Alkyloxybenzoyl)-L-alanine Amphiphiles in Aromatic Solvents.
+
+Authors :
+T. Patra, and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Conference on Soft Systems, CGCRI, Jadavpur, Kolkata, India,
+Year :
+2008,
+Post On :
+27-02-2020
+
+
+
+
+Chiral Nematic Liquid-Crystalline Phases of Mixtures of L-Amino Acid-Derived Zwitterionic Surfactants with Sodium Dodecyl Sulfate in Water
+
+Authors :
+D. Khatua and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+9th National Symposium in Chemistry, CRSI, Delhi University, Delhi, India,
+Year :
+2007,
+Post On :
+27-02-2020
+
+
+
+
+pH-Responsive Vesicle Formation by Sodium Salt of N-(4-N-Dodecyloxybenzoyl)-L-histidine in Water.
+
+Authors :
+T. Patra and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Symposium on Recent Trends in Surface and Colloid Science, Indian Statistical Institute, Kolkata, India,
+Year :
+2007,
+Post On :
+27-02-2020
+
+
+
+
+Fluorescence, DLS, SANS, Electron Microscopic, and Rheological Characterization of Liquid-Crystal Structures in Dilute Solutions of Sodium N-(n-Dodecyl-2-aminoethanoyl)-glycinate, and L-alaninate in the Presence of SDS Surfactant.
+
+Authors :
+D. Khatua, S. Ghosh, J. Dey*, G. Ghosh, and V. K. Aswal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Symposium on Neutron Scattering, BARC, Mumbai, India,
+Year :
+2007,
+Post On :
+27-02-2020
+
+
+
+
+Characterization of Microdomain Formation of Hydrophobically Modified Poly(Sodium N-Acryloyl-L-valinate) in Water by Fluorescence, Light Scattering, and Microscopic Techniques
+
+Authors :
+P. Dutta and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+National Symposium on Emerging Trends in Polymer Science and Technology, Society for Polymer Science (Kharagpur), IIT, Kharagpur, India,
+Year :
+2006,
+Post On :
+27-02-2020
+
+
+
+
+Novel class of low molecular mass gelators for phase selective gelation of oil from oil/water mixtures.
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+6th  National Symposium in Chemistry, CRSI, IIT, Kanpur, India,
+Year :
+2004,
+Post On :
+27-02-2020
+
+
+
+
+Use of dendrimer for enantioseparation of chiral drugs by micellar electrokinetic chromatography.
+
+Authors :
+D. Khatua and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+6th  National Symposium in Chemistry, CRSI, IIT, Kanpur, India,
+Year :
+2004,
+Post On :
+27-02-2020
+
+
+
+
+Stable vesicles formed by polysoaps of single chail optically active N-acylaminoacid surfactants: synthesis and characterization of self-assemblies in water.
+
+Authors :
+S. Roy and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+6th  National Symposium in Chemistry, CRSI, IIT, Kanpur, India,
+Year :
+2004,
+Post On :
+27-02-2020
+
+
+
+
+Aggregation Behavior of Novel Chiral Surfactants in Aqueous Solutions: Surface tension and Fluorescence Spectroscopic Studies
+
+Authors :
+S. Roy and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+5th National Symposium in Chemistry, CRSI, Chennai, India,
+Year :
+2003,
+Post On :
+27-02-2020
+
+
+
+
+Enantiomeric Separation of Some Selected Basic Drugs by Micellar Electrokinetic Capillary Chromatography.
+
+Authors :
+A. Mohanty and J. Dey
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+5th National Symposium in Chemistry, CRSI, Chennai , India,
+Year :
+2003,
+Post On :
+27-02-2020
+
+
+
+
+Separation of Profen Enantiomers by Micellar Electrokinetic Capillary Chromatography
+
+Authors :
+J. Dey, and A. Biswas
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Conference on Chemistry    36th Annual Conventions of Chemists, Indian Chemical Society, Calcutta, India,
+Year :
+1999,
+Post On :
+27-02-2020
+
+
+
+
+Unfolding of Human Interleukin-1? induced by Guanidine-HCl and pH.
+
+Authors :
+J. Dey, Y. Wang, R. Ionescu, and M.R. Eftink,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Annual Biophysical Society Conference, 1998, Cansas City, KN, USA.,
+Year :
+1998,
+Post On :
+27-02-2020
+
+
+
+
+Unfolding of Human Interleukin-1b induced by Guanidine-HCl and pH.
+
+Authors :
+J. Dey, R. Ionescu, and M. R. Eftink
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+11th Annual Gibbs Conference on Biothermodynamics Southern Illinois University, Carbondale, IL, USA,
+Year :
+1997,
+Post On :
+27-02-2020
+
+
+
+
+Photophysical Properties of Camptothecin; Excited State Tautomerization in Aqueous Solution.
+
+Authors :
+J. Dey, and I. M. Warner
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+211th National Meeting, ACS, New Orleans, LA, USA,
+Year :
+1996,
+Post On :
+27-02-2020
+
+
+
+
+Comparison of Chiral Micelle Polymers for Chiral Separation by Micellar Electrokinetic Capillary Chromatography
+
+Authors :
+C.C. Williams, J. Dey, S. A. Shamsi, and I. M. Warner
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+211th National Meeting, ACS, New Orleans, LA, USA,
+Year :
+1996,
+Post On :
+27-02-2020
+
+
+
+
+Fluorescence Probe Studies of the Structure and Microenvironments of a PAMAM Dendrimer
+
+Authors :
+J. Dey, and I. M. Warner
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Pittcon’96, Chicago, IL, USA,
+Year :
+1996,
+Post On :
+27-02-2020
+
+
+
+
+Separation Using a Novel Poly(amidoamine) Dendrimer.
+
+Authors :
+J.L. Haynes III, J. Dey, and I. M. Warner
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Pittcon’96, Chicago, IL, USA,
+Year :
+1996,
+Post On :
+27-02-2020
+
+
+
+
+A Database of Organic Equilibrium Constants.
+
+Authors :
+J. Dey, R. A. More O’Ferrall
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+4th European Symposium on Organic Reactivity: Meeting on Molecular Mechanisms in Bioorganic Processes, Newcastle, UK,
+Year :
+1993,
+Post On :
+27-02-2020
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

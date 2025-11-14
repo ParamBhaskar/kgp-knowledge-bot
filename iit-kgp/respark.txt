@@ -1,0 +1,961 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+header start
+
+
+
+
+This div is  intentionally blank. It creates the transparent black overlay over the video which you can modify in the CSS
+
+
+The HTML5 video element that will create the background video on the header
+
+
+
+
+The header content
+
+<div class="container h-100">
+          <div class="d-flex h-100 text-left align-items-center">
+            <div class="w-100 text-white">
+
+                <h2 class="wow animate__fadeInUp display-3 mb-5">Video tagline</h2>
+      <p>We are team of talented designers making websites with Bootstrap</p>
+                
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
+
+
+Indian Institute of Technology Kharagpur Research Park
+
+
+
+
+
+banner slider end
+
+
+
+
+
+CREATE
+with IIT KGP Research Park
+
+Collaborate and Research for Entrepreneurial, Academic and Technological Excellence
+
+
+
+
+
+banner slider end
+
+------------Marquee----
+
+
+
+
+
+<div class="marquee__item">
+                        <p class="marquee__text"> Ecosystem to facilitate collaborative research, entrepreneurship, training programs, community engagement.</p>
+                    </div>
+                    <span class="marquee__separator">&#9679;</span>
+                    <div class="marquee__item">
+                        <p class="marquee__text">Dynamic and supportive environment that provide state-of-the-art laboratories and research facilities to foster interdisciplinary projects.</p>
+                    </div>
+                    <span class="marquee__separator">&#9679;</span>
+                    <div class="marquee__item">
+                        <p class="marquee__text">Leverage the expertise and excellence of IIT KGP along with the locational advantage of Kolkata as the business and educational hub of eastern </p>
+                    </div>
+                    <span class="marquee__separator">&#9679;</span>
+
+
+<div aria-hidden="true"
+                     class="marquee__row">
+                     <div class="marquee__item">
+                        <p class="marquee__text"> Ecosystem to facilitate collaborative research, entrepreneurship, training programs, community engagement.</p>
+                    </div>
+                    <span class="marquee__separator">&#9679;</span>
+                    <div class="marquee__item">
+                        <p class="marquee__text">Dynamic and supportive environment that provide state-of-the-art laboratories and research facilities to foster interdisciplinary projects.</p>
+                    </div>
+                    <span class="marquee__separator">&#9679;</span>
+                    <div class="marquee__item">
+                        <p class="marquee__text">Leverage the expertise and excellence of IIT KGP along with the locational advantage of Kolkata as the business and educational hub of eastern </p>
+                    </div>
+                    <span class="marquee__separator">&#9679;</span>
+                </div>
+
+
+
+
+work destination
+
+work destination
+
+
+
+
+
+
+
+<div class='home-slider-wrapper'>
+                            <div class='slider'>
+                              <div class='slide slide1'>
+                                <img alt='' src='./img/banners/slide1.jpg'>
+                              </div>
+                              <div class='slide slide2'>
+                                <img alt='' src='./img/banners/slide2.jpg'>
+                              </div>
+                              <div class='slide slide3'>
+                                <img alt='' src='./img/banners/slide3.jpg'>
+                              </div>
+                              <div class='slide slide4'>
+                                <img alt='' src='./img/banners/slide4.jpg'>
+                              </div>
+                            </div>
+                        </div>
+
+
+
+
+The IDEAL space
+
+
+Integrated
+ecosystem to facilitate collaborative research, entrepreneurship, training programs, community engagement.
+
+
+Dynamic
+and supportive environment that provide state-of-the-art laboratories and research facilities to foster interdisciplinary projects.
+
+
+Engagement
+with industry leaders and international research institutions for development and commercialization of innovative products and services.
+
+
+Advanced
+infrastructure to incubate technology-driven start-ups by providing mentorship, resources, and access to funding opportunities.
+
+
+Leverage
+the expertise and excellence of IIT KGP along with the locational advantage of Kolkata as the business and educational hub of eastern India.
+
+
+
+
+
+
+
+
+---- best-facilities ----
+
+
+
+
+
+
+
+Facility Highlights
+
+The Research Park has a built-up area of 1.8 lakh sq.ft. with facilities like centrally air conditioned buildings, auditorium, conference rooms, co-working spaces, cafeteria, and prototype labs for electronics, mechanical and biosciences verticals.
+
+
+
+
+
+
+
+
+
+
+State-of-the-art Conference rooms
+
+Book now
+
+
+
+
+
+
+
+
+
+
+Smart Office Solutions
+
+Book now
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Co working Space
+
+Book now
+
+
+
+
+
+
+
+
+
+
+Open spaces
+
+Book now
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Auditorium with 400+ seating arrangement
+
+Book now
+
+
+
+
+
+
+
+
+
+
+State-of-the-art Class rooms
+
+Book now
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Premium Rooms for Premium People
+
+Book now
+
+
+
+
+
+
+
+
+
+
+State-of-the-art laboratories, equipped for your innovations
+
+Book now
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---- best-facilities end ----
+
+work destination end
+
+administrative-backbone
+
+<div class="administrative-backbone">
+        <div class="inner-administrative-backbone">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-6">
+                        <div class="backbone_heading">
+                            <h2>
+                                An introduction<br> to our administrative<br> backbone
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4">
+                        <div class="backbone_main_card">
+                            <div class="prop_card">
+                                <div class="inner_prop_card">
+                                    <div class="card_img">
+                                        <img src='./img/VKTiwari.png' alt='VKTiwari' class="width-100">
+                                    </div>
+                                    <div class="prop_text">
+                                        <h4>
+                                            Prof. V K Tewari
+                                        </h4>
+                                        <p>Director, IIT Kharagpur</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4">
+                        <div class="backbone_main_card">
+                            <div class="prop_card">
+                                <div class="inner_prop_card">
+                                    <div class="card_img">
+                                        <img src='./img/rintu-banerjee.png' alt='rintu-banerjee' class="width-100">
+                                    </div>
+                                    <div class="prop_text">
+                                        <h4>
+                                            Rintu Banerjee
+                                        </h4>
+                                        <p>Deputy Director, IIT Kharagpur</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4">
+                        <div class="backbone_main_card">
+                            <div class="prop_card">
+                                <div class="inner_prop_card">
+                                    <div class="card_img">
+                                        <img src='./img/Amit_Jain.png' alt='Amit_Jain' class="width-100">
+                                    </div>
+                                    <div class="prop_text">
+                                        <h4>
+                                            Capt. Amit Jain (Retd).
+                                        </h4>
+                                        <p>Registrar,<br/> IIT Kharagpur</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4">
+                        <div class="backbone_main_card">
+                            <div class="prop_card">
+                                <div class="inner_prop_card">
+                                    <div class="card_img">
+                                        <img src='./img/khanindra_pathak.png' alt='Khanindra Pathak' class="width-100">
+                                    </div>
+                                    <div class="prop_text">
+                                        <h4>
+                                            Prof. Khanindra Pathak
+                                        </h4>
+                                        <p>Prof-in-Charge, <br/> Rajarhat Research Park
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4">
+                        <div class="backbone_main_card">
+                            <div class="prop_card">
+                                <div class="inner_prop_card">
+                                    <div class="card_img">
+                                        <img src='./img/kamal-lochan-panigrahi.png' alt='kamal-lochan-panigrahi' class="width-100">
+                                    </div>
+                                    <div class="prop_text">
+                                        <h4>
+                                            Prof. K L Panigrahi
+                                        </h4>
+                                        <p>Dean, Human Resources Professor, IIT Kharagpur</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-3 col-md-4">
+                        <div class="backbone_main_card">
+                            <div class="prop_card">
+                                <div class="inner_prop_card">
+                                    <div class="card_img">
+                                        <img src='./img/ndean.png' alt='prop' class="width-100">
+                                    </div>
+                                    <div class="prop_text">
+                                        <h4>
+                                            Prof. Goutam Saha
+                                        </h4>
+                                        <p>Dean,<br/> (R&D), IIT Kharagpur</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+administrative-backbone-end
+
+Collaborate with us pl-0
+
+
+
+<img src="./img/girl.png" alt="" srcset="" class="">
+
+
+
+
+
+
+
+
+
+
+Integrated Ecosystem – Key Areas
+
+
+---------------------Growth feature ---------------
+
+
+
+
+
+
+
+Collaborative R&D with Industry
+
+
+Work jointly with Industry on state-of-the-art problems
+
+Foster Innovation through collaboration
+
+
+
+
+
+
+
+Incubation Hub
+
+
+Promote engineering/social entrepreneurship in the region
+
+Foster Innovation and Product Development
+
+
+
+
+
+
+
+Research cum Academic Hub
+
+
+Pursue academic (teaching & research) activities leveraging the strengths of RP
+
+Promoting academic network and reinforcing skills
+
+
+
+
+
+
+
+Robust Infrastructure
+
+
+Provide various services to support the ecosystem
+
+Resource mobilization through effective utilization of facilities
+
+
+
+
+
+
+
+End of Growth feature
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Partners
+
+Our collaborations and partnership with various companies driving innovation
+
+
+
+
+
+
+
+
+
+
+end-best-facilities
+
+wonderful to see
+
+<div class="wonderful_areas">
+        <div class="inner_wonderful_areas">
+            <div class="container">
+                <div class="testimonial-slider">
+                    <div class="testimonial_slide_item">
+                        <div class="sl_item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-12">
+                                    <div class="wonderful_content">
+                                        <h2>
+                                            It’s wonderful to<br>see how our<br>collaborators<br>has been<br>impacted
+                                        </h2>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6  col-md-6 col-12">
+                                    <div class="testimonial_main_boxs">
+                                        <img src="./img/p1.png" alt="">
+                                        <div class="testimonial_boxs">
+                                            <div class="testimonial_contents">
+                                                <p>IIT KGP has propelled our growth and innovation, thanks to their unmatched expertise and support. Their collaboration has been a game-changer for our success.</p>
+                                            </div>
+                                            <div class="author">
+                                                <span class="author_name">John Doe</span> | <span class="degc">Founder SolvingDesign</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial_slide_item">
+                        <div class="sl_item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-12">
+                                    <div class="wonderful_content">
+                                        <h2>
+                                            It’s wonderful to<br>see how our<br>collaborators<br>has been<br>impacted
+                                        </h2>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6  col-md-6 col-12">
+                                    <div class="testimonial_main_boxs">
+                                        <img src="./img/p1.png" alt="">
+                                        <div class="testimonial_boxs">
+                                            <div class="testimonial_contents">
+                                                <p>IIT KGP has propelled our growth and innovation, thanks to their unmatched expertise and support. Their collaboration has been a game-changer for our success.</p>
+                                            </div>
+                                            <div class="author">
+                                                <span class="author_name">John Doe</span> | <span class="degc">Founder SolvingDesign</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial_slide_item">
+                        <div class="sl_item">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6 col-12">
+                                    <div class="wonderful_content">
+                                        <h2>
+                                            It’s wonderful to<br>see how our<br>collaborators<br>has been<br>impacted
+                                        </h2>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6  col-md-6 col-12">
+                                    <div class="testimonial_main_boxs">
+                                        <img src="./img/p1.png" alt="">
+                                        <div class="testimonial_boxs">
+                                            <div class="testimonial_contents">
+                                                <p>IIT KGP has propelled our growth and innovation, thanks to their unmatched expertise and support. Their collaboration has been a game-changer for our success.</p>
+                                            </div>
+                                            <div class="author">
+                                                <span class="author_name">John Doe</span> | <span class="degc">Founder SolvingDesign</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+wonderful to see End
+
+Upcoming Events
+
+
+
+
+
+
+
+
+Upcoming Events
+
+Get Involved
+
+
+
+
+
+
+
+
+
+
+
+Upcoming Events
+
+Get Involved
+
+
+
+
+
+
+
+
+Upcoming Events end
+
+News & Press Releases
+
+
+
+
+
+
+
+
+Announcements
+
+
+
+
+
+
+
+
+
+
+
+&nbsp;
+
+
+
+
+
+
+
+<p>
+                                                The IIT Kharagpur Research Park Foundation is inviting proposals from individual innovators or start-ups from IIT Kharagpur students, staff and faculties. The call is also open for any other innovators from anywhere in India.
+
+                                            </p>
+
+<a href="img/cfp.pdf " _target="blank " class="download_pdf "><i class="fa-regular fa-file-pdf " style="font-size:1.5em; "></i></a>
+
+
+
+
+
+<div class="card ">
+                                <div class="row no-gutters ">
+                                    <div class="col-md-3  bg_transparent_mobile" style="background-image: url(./img/banners/blog-3.jpg); background-size: cover; ">
+                                      
+                                        <img src="./img/banners/blog-3.jpg" alt="" class="desk_top_none">
+                                    </div>
+                                    <div class="col-md-9 ">
+                                        <div class="card-body ">
+                                            <span class="tag_new">
+                                                <img src="./img/new.gif" alt="">
+                                              </span>
+                                            <a href="img/results.pdf" _target="blank "><h5>Declaration of results for the call for Proposals from Innovators' and Start-ups for Category I (Proof of Concept/ Prototypes/ Models) and Category-II (Product Development)</h5></a>
+                                            <br>
+                                            <a href="img/results.pdf " _target="blank " class="download_pdf "><i class="fa-regular fa-file-pdf " style="font-size:1.5em; "></i></a> 
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+
+
+
+
+
+
+News & Press Releases end
+
+tenders
+
+<div class="tender_areas">
+        <div class="inner_tender_areas">
+            <div class="tender_headingss">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6 col-md-6 col-12">
+                            <div class="tender_head_wrapers">
+                                <span class="tenders">
+                                    <h2>
+                                        Tenders
+                                    </h2>
+                                </span>
+                                <span class="tender_active">
+                                    <h2>
+                                        Active
+                                    </h2>
+                                </span>
+                            </div>
+                        </div>
+                        <div class="col-lg-6  col-md-6 col-12">
+                            <div class="tender_rights">
+                                <span><a href="tender.html" class="border_black_btn">View all Tenders</a></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tender_content">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="tender_items">
+                                <h4>
+                                    Procurement of Televisions of IIT Kharagpur Research Park Foundation (Rhtrp)
+
+                                </h4>
+                                <div class="tender_btn_section">
+                                    <a class="tender_date">Tender Date: 06.06.2024  </a>
+                                    <a class="submission_ends">Submission Ends: on or before 01.07.2024, 03:00 pm</a>
+                                    <a href="img/docs/tenders_doc_1.pdf" target="_blank" class="download_pdf"><i class="fa-regular fa-file-pdf"></i></a>
+                                </div>
+                            </div>
+                            <div class="tender_items">
+                                <h4>
+                                    Housekeeping, reception, room services, catering, laundry services, general maintenance & facility management services of IIT Kharagpur Research Park Foundation, Rajarhat, Kolkata, (RhtRP)
+
+                                </h4>
+                                <div class="tender_btn_section">
+                                    <a class="tender_date">Tender Date: 19.06.2024</a>
+                                    <a class="submission_ends">Submission Ends:  on or before 20.07.2024, 12:30 pm</a>
+                                    <a href="img/docs/tenders_doc_2.pdf" target="_blank" class="download_pdf"><i class="fa-regular fa-file-pdf"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+tenders end
+
+blog-section
+
+<div class="blog-section">
+        <div class="inner-blog-section">
+            <div class="blog_headers">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xl-12">
+                            <div class="blog_heading_headings">
+                                <h2>
+                                    Blogs
+                                </h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="blog_content_wraper">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-4 col-md-6 col-12">
+                            <div class="blog_boxs">
+                                <div class="inner_blog_boxs">
+                                    <div class="blog_img">
+                                        <img src="./img/blog_img.png" alt="" srcset="">
+                                    </div>
+                                    <div class="blog_contents">
+                                        <h4>Seed Funding & Fellowship</h4>
+                                        <p>
+                                            The RhtRP, IITKGP is situated at Rajarhat, New Town, Kolkata.
+                                        </p>
+                                        <span>Source: IIT KGP</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4  col-md-6 col-12">
+                            <div class="blog_boxs">
+                                <div class="inner_blog_boxs">
+                                    <div class="blog_img">
+                                        <img src="./img/blog_img.png" alt="" srcset="">
+                                    </div>
+                                    <div class="blog_contents">
+                                        <h4>Seed Funding & Fellowship</h4>
+                                        <p>
+                                            The RhtRP, IITKGP is situated at Rajarhat, New Town, Kolkata.
+                                        </p>
+                                        <span>Source: IIT KGP</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4  col-md-6 col-12">
+                            <div class="blog_boxs">
+                                <div class="inner_blog_boxs">
+                                    <div class="blog_img">
+                                        <img src="./img/blog_img.png" alt="" srcset="">
+                                    </div>
+                                    <div class="blog_contents">
+                                        <h4>Seed Funding & Fellowship</h4>
+                                        <p>
+                                            The RhtRP, IITKGP is situated at Rajarhat, New Town, Kolkata.
+                                        </p>
+                                        <span>Source: IIT KGP</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="blog.html" class="view_all_btns">View all Blog</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+blog-section-end
+
+initial queries
+
+<div class="initial-queries">
+        <div class="inner-initial-queries">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6  col-md-6 col-12">
+                        <div class="init_queries_heading">
+                            <h2>
+                                Let us help you<br> with your<br> initial queries<br>
+                            </h2>
+                        </div>
+                    </div>
+                    <div class="col-lg-6  col-md-6 col-12">
+                        <div class="faq_sectionss">
+                            <div class="faq_items">
+                                <button class="accordion">This Privacy Policy endeavours to describe to you our practices 
+                                    regarding the personal information</button>
+                                <div class="panel">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                                        consequat.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="faq_items">
+                                <button class="accordion">This Privacy Policy endeavours to describe to you our practices 
+                                    regarding the personal information</button>
+                                <div class="panel">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                                        consequat.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="faq_items">
+                                <button class="accordion">This Privacy Policy endeavours to describe to you our practices 
+                                    regarding the personal information</button>
+                                <div class="panel">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                                        consequat.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="faq_items">
+                                <button class="accordion">This Privacy Policy endeavours to describe to you our practices 
+                                    regarding the personal information</button>
+                                <div class="panel">
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                                        consequat.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+initial queries end
+
+footer-section

@@ -1,0 +1,362 @@
+html
+
+
+
+
+menu
+
+
+Top Navigation
+
+
+
+
+Logo White Version
+
+
+Logo Dark Version
+
+
+
+
+
+
+
+
+Services
+
+
+Tele-Consultation
+
+Individual Consultation
+
+Crisis Intervention
+
+Group Counselling
+
+Psychiatric Services
+
+Outreach
+
+
+Gatekeepers' Training
+
+Help a Friend
+
+
+
+li><a href="?cciit=workshops">Workshop</a></li
+
+After Hour Services
+
+
+
+li><a href="?cciit=reach" style="color:#80FF00;font-weight:550;letter-spacing: 0.1em; text-shadow: -1px -1px 0 #008000, 1px -1px 0 #008000, -1px 1px 0 #008000, 1px 1px 0 #008000;">Reach Us</a></li
+
+li><a href="?cciit=freq" style="color:#00FFFF;font-weight:550;letter-spacing: 0.1em; Text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;">F.A.Q</a></li
+
+Reach Us
+
+F A Q
+
+Events
+
+
+Upcomimg
+
+li><a href="?cciit=register">Register</a></li
+
+Happenings
+
+
+
+Insta-Links
+
+
+
+<li><a href="http://www.swgiitkgp.in/" target="_blank"><img src="img/insta_swg.png" alt="Student Welfare Group"></a></li>
+
+
+
+<li><a href="http://www.mbhs.in/" target="_blank"><img src="img/insta_medall.png" alt="MEDALL"></a></li>
+
+
+
+
+
+
+Self Help
+
+Anecdotes
+
+
+Contemporary
+
+Theme of the Month
+
+Rejoice
+
+Get Involved
+
+Think Globally
+
+li><a href="?cciit=gallery">Gallery</a></li
+
+
+
+People
+
+Archives
+
+Gallery
+
+<li><a href="archives/ut_anxiety.pdf" target="_blank"><b><strong>Uncovering the Anxiety</a></li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+left side menu
+
+
+
+
+
+
+
+
+
+
+<li><a href="#" ><img src="img/Instalinks.png" alt="Insta- Links"></a></li>
+
+
+
+
+
+
+
+
+
+left menu trial
+
+left menu trial ends here
+
+
+
+<tr>
+		<td style="padding:0;width:35px;align:right"><img src="img/float_ToM.png" style="margin-left:3px"  alt="Theme of the Month"></td>
+	<td style="padding:0;align:left"><a href="?cciit=theme-of-the-month"><img src="img/monthly_theme/sep_2022.jpg?1763036217" width="50%" height="auto" alt="" ></a></td>
+</tr>
+
+
+
+
+
+
+Gallery
+
+<p class="margin-bottom-0 text-size-16">Archived Documents</p>
+
+
+
+
+
+
+
+
+
+
+
+
+FOOTER
+
+
+
+Contact Us
+
+
+Contact Us: +91 3222 281173
+
+
+Main Footer
+
+
+
+hr class="break-small background-primary break-center"
+
+
+
+Image - 1
+
+
+<table width="90%" cellspacing="0" cellpadding="0" class="my-table-reach1" border="0">
+<tr>
+	<td width="50px" align="right"><a href="https://www.google.com/maps?q=22.319605317437055,87.30316296130752" target="_blank" ><i class="text-size-20 icon-sli-location-pin text-primary"></i></a></td><td><b>Counselling Centre</b> <br>IIT Kharagpur<br>Kharagpur-721302<br>India</td>
+</tr>
+<tr>
+	<td align="right"><i class="icon-sli-envelope text-size-20 text-primary"></i></td><td>cc@adm.iitkgp.ac.in<br>counsellingcentreiitkgp@gmail.com</td>
+</tr>
+<tr>
+	<td align="right"><i class="icon-sli-phone text-size-20 text-primary"></i></td><td>+91 3222 281173</td>
+</tr>
+</table>
+
+i class="icon-sli-location-pin text-size-20 text-primary"></i
+SARTH
+IIT Kharagpur
+Kharagpur-721302
+India
+
+i class="icon-sli-envelope text-size-20 text-primary"></i
+E-MAIL
+cc@adm.iitkgp.ac.in
+sarth@iitkgp.ac.in
+
+i class="icon-sli-phone text-size-20 text-primary"></i
+PHONE NO.
++91 3222 281173
+
+
+
+
+<a><i class="icon-sli-social-twitter icon2x myTextHover" style="color:#1DA1F2"></i></a>&nbsp;
+
+
+<a><i class="icon-sli-social-linkedin icon2x myTextHover" style="color:#0077B5"></i></a>
+
+
+
+Image - 2 test
+
+
+Scan the Code or Click the Link – We're Here to Listen
+
+
+
+SARTH Website:
+
+
+
+
+
+Google map Location:
+
+
+
+
+
+
+
+
+
+Image - 2
+
+
+REACH US
+
+SERVICES
+
+
+Individual Consultation
+
+Crisis Intervention
+
+Group Counselling
+
+Psychiatric Services
+
+Gatekeepers’ Training
+
+Help a Friend
+
+li><a href="?cciit=workshops">Workshop</a></li
+
+After Hour Services
+
+
+HAPPENINGS
+
+
+Image - 3
+
+
+INSTA-LINKS
+
+
+
+
+
+<li><a href="https://medall.in/mbhs.html" target="_blank"><center><img src="img/insta_medall.png" alt="MEDALL"></center></a></li>
+
+
+
+
+
+
+
+Image - 4
+
+
+PEOPLE
+|
+F A Q
+
+THEME OF THE MONTH
+
+p class="foot-p margin-bottom-10  text-primary"><a href="?cciit=after-hour-services"><img src="img/24x7.png" alt="24X7 Service"></a></p
+
+
+
+
+Quick Response Team
+Call
+: +91 3222 281002 / 281003
+
+
+
+Medical Emergency / Mental Health Emergency: B. C. Roy Tech. Hospital Help Desk
+Call:
++91 3222 281008 / 282632
+
+
+
+Fire Emergency
+Call:
++91 3222 255709
+
+
+
+Security Control Room
+Call:
++91 3222 282751 / 281001 / 281004
+
+
+
+
+
+Image - 5 
+                <div class="s-12 m-6 l-3" style="border:solid 0px #ff0000">
+
+
+              <div id="fb-root"></div>
+              <p class="foot-p text-primary" style="text-align:right;margin-right:20px"><b>FACEBOOK</b></p>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v3.3"></script>
+                <div style="text-align:right;margin-right:20px"><div class="fb-page margin-bottom-10" data-href="https://www.facebook.com/CounsellingCentreIITKharagpur2016/?ref=aymt_homepage_panel" data-tabs="timeline" data-width="320" data-height="240" data-small-header="true" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="false"><blockquote cite="https://www.facebook.com/CounsellingCentreIITKharagpur2016/?ref=aymt_homepage_panel" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/CounsellingCentreIITKharagpur2016/?ref=aymt_homepage_panel">SARTH, IIT Kharagpur</a></blockquote></div></div>
+            Image - 5
+
+4197

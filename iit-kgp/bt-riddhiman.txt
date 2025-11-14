@@ -1,0 +1,989 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Bioscience and Biotechnology
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Agneyo Ganguly
+
+
+
+
+
+Amit Kumar Das
+
+
+
+
+
+Anindya Sundar Ghosh
+
+
+
+
+
+Arindam Mondal
+
+
+
+
+
+Dibyendu Samanta
+
+
+
+
+
+Mainak Bose
+
+
+
+
+
+Mrinal Kumar Maiti
+
+
+
+
+
+Nihar Ranjan Jana
+
+
+
+
+
+Pinaki Sar
+
+
+
+
+
+Ramkrishna Sen
+
+
+
+
+
+Ranjit Prasad Bahadur
+
+
+
+
+
+Riddhiman Dhar
+
+
+
+
+
+Ritesh Ghosh
+
+
+
+
+
+Ritobrata Goswami
+
+
+
+
+
+Somdeb Bose Dasgupta
+
+
+
+
+
+Soumya De
+
+
+
+
+
+Sudip Kumar Ghosh
+
+
+
+
+
+Vinay Patel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Riddhiman Dhar
+
+Ph.D., University of Zurich, Switzerland
+
+Assistant Professor Grade-I
+
+Bioscience and Biotechnology
+
+
++91-3222-284562
+
+
+riddhiman.dhar@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Drug resistance evolution
+
+Genotype-phenotype mapping
+
+Phenotypic heterogeneity
+
+Artificial Intelligence
+
+Microfluidics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Biological systems are complex with thousands of cellular components and are dynamic in nature. Our lab is excited about exploring and understanding the inner workings of complex biological systems and evolution of such systems. We are also interested in applying our understanding for betterment of human health. A major interest of the lab is to understand the causes of phenotypic heterogeneity in isogenic populations. Genetically identical cells in a population, be it a microbial population or a tumor, in identical environment often exhibit a wide variety of phenotypes. Our goal is to elucidate the molecular mechanisms underlying such phenotypic heterogeneity. Phenotypic heterogeneity has important implications for persistence of bacteria in antibiotics, cancer progression, therapy resistance and relapse. Thus, our aim is to identify potential strategies to reduce heterogeneity which could have important implications for disease treatments. Our work is highly interdisciplinary in nature. In addition to basic microbiology and molecular biology techniques, we use FACS, fluorescence microscopy, Next Generation Sequencing, computational techniques and mathematical modelling to address our research questions.
+Open positions
+: I am looking for talented and motivated Postdocs and PhD students in computational domains. Applicants with backgrounds in Biological Sciences, Bioinformatics, Physics, Mathematics, Computer Science, Mechanical Engineering and Microfluidics with an interest in understanding complexity of biological systems are welcome to apply. If you are interested in joining the lab, please email me your CV along with a brief statement of your research interest. We are also happy to support applications for diverse fellowships for PhD students and postdocs.
+
+
+All Publications
+
+
+Metabolic remodeling and de novo mutations transcend cryptic variation as drivers of adaptation in yeast
+by
+Routh S., Lindsay R.  J., Gudelj I. , Dhar R.  Evolution 79 650-664 (2025)
+
+Slow growing cells within isogenic populations have increased RNA polymerase error rates and DNA damage.
+by
+David van Dijk, Riddhiman Dhar, Alsu Missarova, Lorena Espinar, Will Blevins, Ben Lehner, and Lucas Carey.  Nature Communications 6 - (2015)
+
+Increased heterogeneity in expression of genes associated with cancer progression and drug resistance
+by
+Bose A., Datta S. , Mandal R. , Ray U. , Dhar R.  Translational Oncology 41 101879-101879 (2024)
+
+Living in a noisy world: origins of gene expression noise and its role in cellular decision-making
+by
+Pal S., Dhar R.  FEBS Letters 598 1673-1691 (2024)
+
+EpICC: A Bayesian neural network model with uncertainty correction for a more accurate classification of cancer
+by
+Joshi P., Dhar R.  Scientific Reports 12 - (2022)
+
+Transcription factor binding process is the primary driver of noise in gene expression
+by
+Parab L., Pal S. , Dhar R.  PLoS Genetics 18 e10105-e10105 (2022)
+
+A large-scale computational screen identifies strong potential inhibitors for disrupting SARS-CoV-2 S-protein and human ACE2 interaction
+by
+Singh A., Dhar R.  Journal of Biomolecular Structure and Dynamics  - (2021)
+
+A two-step PCR assembly for construction of gene variants across large mutational distances
+by
+Routh S., Acharyya A., Dhar R.  Biology Methods and Protocols 6 - (2021)
+
+Changes in gene expression predictably shift and switch genetic interactions.
+by
+Li X., Lalic J. , Baeza-centurion P. , Dhar R. , Lehner B.  Nature Communications 10 3886- (2019)
+
+Single cell functional genomics reveals the importance of mitochondria in cell-to-cell phenotypic variation
+by
+Dhar R., Missarova A.  M., Lehner B. , Carey L.  B.  eLife 8 - (2019)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Targeting regulators of phenotypic plasticity to inhibit
+cancer progression.
+Ignite Life Science Foundation
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+CRISPR/Ca9 mediated genome engineering in industrially relevant non-conventional yeast Kluyveromyces marxianus for enhanced fatty alcohol production
+DBT, NEW DELHI
+National Network Project of Department of Biotechnology, IIT Kharagpur
+Department of Biotechnology
+Understanding Structure Function and Evolution of Regulatory Networks with a Special Emphasis on Human Diseases-BIC at Department of Biotechnology, IIT-Kharagpur
+DBT, NEW DELHI
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Anamika Acharyya
+
+Area of Research:
+Epistatic interactions
+
+
+
+
+
+Anirban Biswas
+
+Area of Research:
+Computational Systems Biology
+
+
+
+
+
+Aparna Ganguly
+
+Area of Research:
+Disease Systems Biology
+
+
+
+
+
+Debasmita Sarma Chaudhuri
+
+Area of Research:
+Machine learning
+
+
+
+
+
+Rakesh Mandal
+
+Area of Research:
+Systems Biology
+
+
+
+
+
+Sangay Sarap Sherpa
+
+Area of Research:
+Computational Systems Biology
+
+
+
+
+
+Satyaki Pahari
+
+Area of Research:
+Cancer Systems Biology
+
+
+
+
+
+Sayak Mitra
+
+Area of Research:
+Gene and Process Scale Engineering
+
+
+
+
+
+Sneha Majumder
+
+Area of Research:
+Drug resistance
+
+
+
+
+
+Subhasis Datta
+
+Area of Research:
+Gene Regulation
+
+
+
+
+
+Swarnava Garai
+
+Area of Research:
+Bioinformatics and Computational Biology
+
+
+
+
+
+Upasana Ray
+
+Area of Research:
+Computational Systems Biology
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Institute Silver Medal, IITKgp
+
+SNF postdoctoral fellowship
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Metabolic remodeling and de novo mutations transcend cryptic variation as drivers of adaptation in yeast
+by
+Routh S., Lindsay R.  J., Gudelj I. , Dhar R. Evolution 79 650-664 (2025)
+
+Living in a noisy world: origins of gene expression noise and its role in cellular decision-making
+by
+Pal S., Dhar R. FEBS Letters 598 1673-1691 (2024)
+
+Increased heterogeneity in expression of genes associated with cancer progression and drug resistance
+by
+Bose A., Datta S. , Mandal R. , Ray U. , Dhar R. Translational Oncology 41 101879-101879 (2024)
+
+Design and development of a piezoelectric driven micropump integrated with hollow microneedles for precise insulin delivery.
+by
+A.,  S. , Dhar R. , Bhattacharyya T.  K. Journal of Micromechanics and Microengineering  - (2023)
+
+Design and Development of a Piezoelectric Driven Micropump Integrated with Hollow Microneedles for Precise Insulin Delivery.
+by
+Datta A., Biswas S. , Dhar R. , Bhattacharyya T.  K. Journal of Micromechanics and Microengineering  - (2023)
+
+Transcriptome analysis for the screening of hub genes and potential drugs in hypersensitivity pneumonitis
+by
+Dasgupta S., Das S.  S., Kar A. , Choudhury P. , Mitra I. , Mukherjee G. , Sarkar S. , Chakraborty P. , Dhar R. , Chaudhury K. Human Gene 37 1-9 (2023)
+
+Chlorophyll interpolated nafion-membrane for flexible supercapacitor with methanol and ethanol oxidation reaction.
+by
+A.,  M. , Dhar R. , Bhattacharyya T.  K. Journal of Applied Electrochemistry  - (2023)
+
+Designer bacterial cell factories for improved production of  commercially valuable non-ribosomal peptides
+by
+Mitra S., Dhar R. , Sen R. Biotechnology Advances 60 108023-108044 (2022)
+
+EpICC: A Bayesian neural network model with uncertainty correction for a more accurate classification of cancer
+by
+Joshi P., Dhar R. Scientific Reports 12 - (2022)
+
+Transcription factor binding process is the primary driver of noise in gene expression
+by
+Parab L., Pal S. , Dhar R. PLoS Genetics 18 e10105-e10105 (2022)
+
+A large-scale computational screen identifies strong potential inhibitors for disrupting SARS-CoV-2 S-protein and human ACE2 interaction
+by
+Singh A., Dhar R. Journal of Biomolecular Structure and Dynamics  - (2021)
+
+A two-step PCR assembly for construction of gene variants across large mutational distances
+by
+Routh S., Acharyya A., Dhar R. Biology Methods and Protocols 6 - (2021)
+
+Inexpensive and Versatile Paper-Based Platform for 3D Culture of Liver Cells and Related Bioassays
+by
+Agarwal T., Biswas P., Pal S., Maiti T.K., Chakraborty S., Ghosh S.K., Dhar R. ACS Applied Bio Materials 3 2522-2533 (2020)
+
+Role of Mitochondria in Generation of Phenotypic Heterogeneity in Yeast.
+by
+Dhar R. Journal of the Indian Institute of Science 100 497-514 (2020)
+
+Changes in gene expression predictably shift and switch genetic interactions.
+by
+Li X., Lalic J. , Baeza-centurion P. , Dhar R. , Lehner B. Nature Communications 10 3886- (2019)
+
+Single cell functional genomics reveals the importance of mitochondria in cell-to-cell phenotypic variation
+by
+Dhar R., Missarova A.  M., Lehner B. , Carey L.  B. eLife 8 - (2019)
+
+A Concentration-Dependent Liquid Phase Separation Can Cause Toxicity upon Increased Protein Expression
+by
+Bolognesi B., Gotor N.  L., Dhar R. , Cirillo D. , Baldrighi M. , Tartaglia G.  G., Lehner B. Cell Reports 16 222-231 (2016)
+
+Slow growing cells within isogenic populations have increased RNA polymerase error rates and DNA damage.
+by
+David van Dijk, Riddhiman Dhar, Alsu Missarova, Lorena Espinar, Will Blevins, Ben Lehner, and Lucas Carey. Nature Communications 6 - (2015)
+
+Increased gene dosage plays a predominant role in the initial stages of evolution of duplicate TEM-1 beta lactamase genes.
+by
+Riddhiman Dhar, Tobias Bergmiller, and Andreas Wagner. Evolution 68 1775-1791 (2014)
+
+Yeast adapts to a changing stressful environment by evolving cross-protection and anticipatory gene regulation.
+by
+Riddhiman Dhar, Rudolf Sägesser, Christian Weikert and Andreas Wagner. Molecular Biology and Evolution 30 573-588 (2013)
+
+Adaptation of Saccharomyces cerevisiae to saline stress through laboratory evolution.
+by
+Riddhiman Dhar, Rudolf Sägesser, Christian Weikert, Ju Yuan and Andreas Wagner. Journal of Evolutionary Biology 24 1135-1153 (2011)
+
+Interface of apoptotic protein complexes has distinct properties
+by
+Mitra P., Dhar R. , Pal D. In Silico Biology 9 365-378 (2010)
+
+Analyzing the catalytic mechanism of protein tyrosine phosphatase PtpB from Staphylococcus aureus through site-directed mutagenesis.
+by
+Somnath Mukherjee*, Riddhiman Dhar*, and Amit Kumar Das. International Journal of Biological Macromolecules 45 463-469 (2009)
+
+Book Chapter/Section
+
+Metabolomics and Transcriptomic Approach to Understand the Pathophysiology of Interstitial Lung Disease
+by
+Dasgupta S., Bhattacharya A. , Choudhury P. , Ghosh  . , Das T. , Roychowdhury S. , Dhar R. , Chaudhury K. Clinical Metabolomics Applications in Genetic Diseases  301-326 (2023)
+
+Others
+
+Corrigendum to â  Transcriptome analysis for the screening of hub genes and potential drugs in hypersensitivity pneumonitisâ   <[Human Gene; Volume 37, September 2023, 201208; Article Number: HUMGEN_201208]> (Human Gene (2023) 37, (S2773044123000670), (10.1016/j.humgen.2023.201208))
+by
+Dasgupta S., Das S.S., Kar A., Choudhury P., Mitra I., Mukherjee G., Sarkar S., Chakraborty P., Dhar R., Chaudhury K. Human Gene 37 - (2023)
+
+Conferences
+
+Systems Metabolic Engineering Approaches for Non-Ribosomal Peptide Production
+by
+Mitra S., Dhar R. , Sen R. 4th Biological Engineering Society Conference (BESCON 2022)  - (2022)
+
+Protein-Protein Interaction in Apoptosis Process
+by
+Dhar R., Mitra P. , Pal D. International Conference on Bioinformatics (InCoB 2006)  287- (2006)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Causes and Consequences of Phenotypic Plasticity in Microbial Populations
+Emergence of Resistance to New Antibiotics through Mutations and Higher Order Epistatic Interactions
+Newton Bhaba fellowship
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Hollow microneedle-based drug delivery and solid dissolvable microneedle-based vaccine delivery devices
+Microbial Cell Factories for Isobutanol Production using Metabolic Engineering
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Arkaprava Datta (2025)
+
+Area of Research:
+MEMS based micro-fluidic systems for drug delivery
+
+Thesis Title:
+Development of Nanocomposite Ionic Polymer Membrane for Micro Dosing Drug Delivery System and Energy Storage
+
+
+
+
+
+Sampriti Pal (2024)
+
+Area of Research:
+Systems Biology
+
+Thesis Title:
+Transcriptional and Translational Regulation of Gene Expression Noise
+
+
+
+
+
+Shreya Routh (2024)
+
+Area of Research:
+Systems Biology
+
+Thesis Title:
+Investigating the Role of Genetic Variations in Stress Response and Drug Resistance
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+5
+9
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

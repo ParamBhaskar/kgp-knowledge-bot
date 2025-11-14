@@ -1,0 +1,1408 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+School of Water Resources
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Bhabagrahi Sahoo
+
+
+
+
+
+Partha Sarathi Ghosal
+
+
+
+
+
+Renji Remesan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bhabagrahi Sahoo
+
+
+
+Associate Professor
+
+School of Water Resources
+
+
++91-3222-281884
+
+
+bsahoo@swr.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Real-time flood modeling and forecasting
+
+Integrated River Basin Management
+
+Surface water - Groundwater Interaction
+
+Meso-scale Solute Transport Dynamics
+
+GIS & Remote Sensing in Water Resources
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research involves: Real-time Flood Modeling and Forecasting, Integrated River Basin Management, Surface water - Groundwater – Climate interaction, Meso-scale Solute Transport Dynamics, and Application of GIS & Remote Sensing in Water Resources for Predictions in Ungauged Basins.
+The nature of research involves Real-time mapping of riverine heavy-metal pollution, source-identification and vulnerability assessment: Developed novel spectral fusion models using LANDSAT/MODIS Remote-Sensing (RS) imageries to assess concentrations of non-reactive pollutants at 30-m×1-day spatiotemporal resolutions along the Brahmani (Odisha) and Hooghly (West Bengal) Rivers. Developed hydrodynamic-based VPMM-AD-RS embedded-model framework and MIKE11-AD model for real-time assessment of these pollutant concentrations and river flows in ungauged river reaches to aid for river cleaning and pollutant-source management.
+Runoff estimation using deterministic, conceptual and Remote-Sensing-based approaches: Since many river basins worldwide are ungauged, I have contributed significantly in developing simplified hydrodynamic models for runoff estimation under data-scarce conditions without compromising model accuracy, viz., VPMS, VPMD, VPMM, MMS, MMD, diffusion-analogy, RSR (reverse routing), and satellite image-based fusion models; and GIUH-Clark/GIUH-Nash models for catchment-scale flood estimation.
+Real-time flood and groundwater level forecasting: For river basin management, developed VPMS-AR2 model for river flow-depth forecasting; and ANN, WAN, NARX, WNARX, VIC-WNARX, MIKE11-NAM-HD-WNARX, MIKE11-NAM-HD-LSTM, SWAT-LSTM, SWAT-WBiLSTM hybrid models for short-to-medium range streamflow forecasting; and integrated hsB-WNARX model for groundwater forecasting under climate change.
+River basin management: Developed ehsB-VPMM surface water-groundwater interaction model for real-time groundwater level estimation; Assessed environmental flow requirement in the Tel River (Odisha), and Dri/Tangon Rivers (Arunachal Pradesh) for hydro-electrical projects; Developed MIKE-FLOOD model based flood inundations in Mahanadi River delta and SWMM-RRI based urban flood inundation model for Bhubaneswar city for flood hazard assessment and management. Developed KSOM-based methods for estimating missing hydro-meteorological timeseries data, Techniques for improving direct/indirect (MODIS-Terra/VIC) evapotranspiration estimates, HYDRUS-1D modelling for water-Nitrogen transports in soil-paddy-atmosphere system; and Low-cost rainwater harvesting and integrated water management technologies for climate resilient hilly-agriculture.
+
+
+All Publications
+
+
+A hybrid model enhancing streamflow forecasts in paddy land use-dominated catchments with numerical weather prediction model-based meteorological forcings
+by
+Mohanty A., Sahoo B., Kale R.V.  Journal of Hydrology 635 - (2024)
+
+A copula model of extracting DEM-based cross-sections for estimating ecological flow regimes in data-limited deltaic-branched river systems
+by
+Biswal S., Sahoo B. , Jha M.  K., Bhuyan M.  K.  Journal of Environmental Management 342 - (2023)
+
+A physically-based reverse-stage routing model considering lateral flow for establishing normal rating curves at ungauged upstream river sections
+by
+Pati A., Sahoo B. , Perumal M.  Water Resources Research 59 1-25 (2023)
+
+An integrated reservoir operation framework for enhanced water resources management
+by
+Dash S. S., Sahoo B. , Raghuwanshi N.  S.  Scientific Reports 13 - (2023)
+
+MODIS-Landsat fusion-based single-band algorithms for TSS and turbidity estimation in an urban-waste-dominated river reach
+by
+Sahoo D.P., Sahoo B., Tiwari M.K.  Water Research 224 - (2022)
+
+Copula-based probabilistic spectral algorithms for high-frequent streamflow estimation
+by
+Sahoo D. P., Sahoo B. , Tiwari M.  K.  Remote Sensing of Environment 251 112092- (2020)
+
+A simplified modelling framework for real-time assessment of conservative pollutants in ungauged rivers during cloudy periods
+by
+Swain R., Sahoo B.  Journal of Environmental Management 293 - (2021)
+
+An embedded VPMM-AD model for riverine transient flow and non-reactive contaminant transports
+by
+Swain R., Sahoo B. , Perumal M.  Journal of Hydrology 563 711-725 (2018)
+
+Hillslope-storage Boussinesq model for simulating subsurface water storage dynamics in scantily-gauged catchments
+by
+Sahoo S., Sahoo B. , Panda S.  N.  Advances in Water Resources 121 219-234 (2018)
+
+Integrated remote sensing and machine learning tools for estimating ecological flow regimes in tropical river reaches
+by
+Sahoo D.P., Sahoo B., Tiwari M.K., Behera G.K.  Journal of Environmental Management 322 - (2022)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Assessing the influence of saline water dynamics and seawater intrusion on the aquatic ecosystem of Gosaba islands, Sundarbans delta
+Scheme for Transformational and Advanced Research in Sciences (STARS), Ministry of Education (MoE)
+Development and Management of Surface Water Resources and Soil Moisture in Different Agro-Ecological Regions of India using Geoinformatics and Nano Technology
+ICAR - Indian Institute of Water Management (Formerly ICAR-Directorate of Water Management)
+Development and Management of Surface Water Resources and Soil Moisture in Different Agro-Ecological Regions of India using Geoinformatics and Nano Technology
+ICAR - Indian Institute of Water Management (Formerly ICAR-Directorate of Water Management)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Ashrumochan Mohanty
+
+Area of Research:
+Reservoir operation
+
+
+
+
+
+Krishna Rawat
+
+Area of Research:
+Hydrologic Modeling
+
+
+
+
+
+Kunwar Abhishek Singh
+
+Area of Research:
+Water Quality Monitoring and Management
+
+
+
+
+
+Md Kamruzzaman
+
+Area of Research:
+Water Resource Recovery in an Industrial Setting
+
+
+
+
+
+Roshan Suryakant Mohanty
+
+Area of Research:
+Hydrological Modeling
+
+
+
+
+
+Sabinaya Biswal
+
+Area of Research:
+Groundwater and Climate Change
+
+
+
+
+
+Saidutta Mohanty
+
+Area of Research:
+Hydrological modeling
+
+
+
+
+
+Shasanka Sekhar Barik
+
+Area of Research:
+Hydrologic Modeling
+
+
+
+
+
+Subhadeep Mandal
+
+Area of Research:
+Climate Change Impact on River Baseflow and its Feedback
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+National Scholarship- BTech
+
+MHRD Fellowship during MTech
+
+MHRD Fellowship during PhD
+
+Associate Editor, IAEJ
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Real-time forecasting of coastal flood inundations under regulated reservoir and storm-tide influences
+by
+Mohanty A., Sahoo B., Kale R.V. Advances in Water Resources 199 - (2025)
+
+A Coupled Boussinesq-McCarthy-Muskingum Modelling Framework for Assessing Stream-Aquifer Dynamics Under Synergistic Impacts of Land Use and Climate Change
+by
+Sahoo S., Sahoo B. Environmental Modeling and Assessment 30 21-35 (2025)
+
+A coupled modeling approach for urban flood inundation mapping under data-limited conditions
+by
+Pati A., Sahoo B. , Kale R.  V. Journal of Hydrology 661 133573- (2025)
+
+A coupled optimized hedging rule-based reservoir operation and hydrodynamic model framework for riverine flood risk management
+by
+Mohanty A., Sahoo B., Kale R.V. Water Research 279 - (2025)
+
+A method for simulating coastal inundation and inland flooding by integrating inland hydrology with ocean hydrodynamics
+by
+Tejaswi A., Sahoo B., Kale R.V., Murty P.L.N., Mohanty A. Natural Hazards  - (2025)
+
+Forecasting flood inundations in the dam-regulated Mahanadi River Delta using integrated hydrologic-hydrodynamic-deep learning model
+by
+Khatun A., Jena P.  P., Sahoo B. , Chatterjee C. Environmental Modelling and Software 191 106523- (2025)
+
+A hybrid model enhancing streamflow forecasts in paddy land use-dominated catchments with numerical weather prediction model-based meteorological forcings
+by
+Mohanty A., Sahoo B., Kale R.V. Journal of Hydrology 635 - (2024)
+
+Multi-mission virtual monitoring station for streamflow monitoring and hydrodynamic model calibration
+by
+Sahoo D.P., Sahoo B., Tiwari M.K., Singh K.A., Tarpanelli A. Remote Sensing Applications: Society and Environment 36 - (2024)
+
+Comparative assessment of WRF s parameterization scheme combinations in assessing land-surface feedback flux and its drivers: a case study of Phailin tropical cyclone
+by
+Mandal S., Sahoo B. , Mishra A. Theoretical and Applied Climatology 155 6637-6659 (2024)
+
+A hybrid machine learning-based multi-DEM ensemble model of river cross-section extraction: implications on streamflow routing
+by
+Biswal S., Sahoo B. , Jha M.  K., Bhuyan M.  K. Journal of Hydrology 625 - (2023)
+
+Two novel error-updating model frameworks for short-to-medium range streamflow forecasting using bias-corrected rainfall inputs: Development and comparative assessment
+by
+Khatun A., Sahoo B., Chatterjee C. Journal of Hydrology 618 - (2023)
+
+An integrated reservoir operation framework for enhanced water resources management
+by
+Dash S. S., Sahoo B. , Raghuwanshi N.  S. Scientific Reports 13 - (2023)
+
+SWAT model calibration approaches in an integrated paddy-dominated catchment-command
+by
+Dash S.S., Sahoo B., Raghuwanshi N.S. Agricultural Water Management 278 - (2023)
+
+A novel smoothing-based long short-term memory framework for short-to medium-range flood forecasting
+by
+Khatun A., Chatterjee C., Sahu G., Sahoo B. Hydrological Sciences Journal 68 488-506 (2023)
+
+A physically-based reverse-stage routing model considering lateral flow for establishing normal rating curves at ungauged upstream river sections
+by
+Pati A., Sahoo B. , Perumal M. Water Resources Research 59 1-25 (2023)
+
+Improved drought monitoring in teleconnection to the climatic escalations: A hydrological modeling based approach
+by
+Dash S.S., Sahoo B., Raghuwanshi N.S. Science of the Total Environment 857 - (2023)
+
+A copula model of extracting DEM-based cross-sections for estimating ecological flow regimes in data-limited deltaic-branched river systems
+by
+Biswal S., Sahoo B. , Jha M.  K., Bhuyan M.  K. Journal of Environmental Management 342 - (2023)
+
+Addressing effective real-time forecasting inflows to dams through predictive uncertainty estimate
+by
+Barbetta S., Sahoo B. , Bonaccorsi B. , Nanda T. , Chatterjee C. , Moramarco T. , Todini E. Journal of Hydrology 620 - (2023)
+
+Effect of Low-Impact Development Scenarios on Pluvial Flood Susceptibility in a Scantily Gauged Urban-Peri-Urban Catchment
+by
+Pati A., Sahoo B. Journal of Hydrologic Engineering 27 - (2022)
+
+Understanding the impacts of predecessor rain events on flood hazard in a changing climate.
+by
+Khatun A., Ganguli P. , Bisht D.  S., Chatterjee C. , Sahoo B. Hydrological Processes 36 1-9 (2022)
+
+An adaptive multi-objective reservoir operation scheme for improved supply-demand management
+by
+Dash S.S., Sahoo B., Raghuwanshi N.S. Journal of Hydrology 615 - (2022)
+
+MODIS-Landsat fusion-based single-band algorithms for TSS and turbidity estimation in an urban-waste-dominated river reach
+by
+Sahoo D.P., Sahoo B., Tiwari M.K. Water Research 224 - (2022)
+
+MODIS-Landsat fusion-based single-band algorithms for TSS and turbidity estimation in an urban-waste-dominated river reach
+by
+D., Sahoo B. , Tiwari M.  K. Water Research 224 119082- (2022)
+
+Integrated remote sensing and machine learning tools for estimating ecological flow regimes in tropical river reaches
+by
+Sahoo D.P., Sahoo B., Tiwari M.K., Behera G.K. Journal of Environmental Management 322 - (2022)
+
+Assessment of enhanced Kohonen self-organizing map, quantile mapping and copula-based bias-correction approaches for constructing basin-scale rainfall forecasts
+by
+Khatun A., Sahoo B., Chatterjee C. Hydrological Sciences Journal 67 1860-1875 (2022)
+
+Evaluation of Spatio-Temporal Evapotranspiration Using Satellite-Based Approach and Lysimeter in the Agriculture Dominated Catchment
+by
+Kumar U., Srivastava A., Kumari N., Rashmi, Sahoo B., Chatterjee C., Raghuwanshi N.S. Journal of the Indian Society of Remote Sensing  1-12 (2021)
+
+How reliable are the evapotranspiration estimates by Soil and Water Assessment Tool (SWAT) and Variable Infiltration Capacity (VIC) models for catchment-scale drought assessment and irrigation planning?
+by
+Dash S.S., Sahoo B., Raghuwanshi N.S. Journal of Hydrology 592 - (2021)
+
+Identification of Suitable Hydrological Models for Streamflow Assessment in the Kangsabati River Basin, India, by Using Different Model Selection Scores
+by
+Kumari N., Srivastava A., Sahoo B., Raghuwanshi N.S., Bretreger D. Natural Resources Research 30 4187-4205 (2021)
+
+Climate-changed versus land-use altered streamflow: A relative contribution assessment using three complementary approaches at a decadal time-spell
+by
+Swain S.S., Mishra A., Chatterjee C., Sahoo B. Journal of Hydrology 596 1-15 (2021)
+
+A simplified modelling framework for real-time assessment of conservative pollutants in ungauged rivers during cloudy periods
+by
+Swain R., Sahoo B. Journal of Environmental Management 293 - (2021)
+
+Water scarcity-risk assessment in data-scarce river basins under decadal climate change using a hydrological modelling approach
+by
+Swain S. S., Mishra A. , Sahoo B. , Chatterjee C. Journal of Hydrology 590 - (2020)
+
+Evaluation of nexus-sustainability and conventional approaches for optimal water-energy-land-crop planning in an irrigated canal command
+by
+Das A., Sahoo B. , Panda S.  N. Water Resources Management 34 2329-2351 (2020)
+
+Evaluation of Simplified Surface Energy Balance Index (S-SEBI) method for estimating actual evapotranspiration in Kangasabati reservoir command using Landsat-8 imagery
+by
+Kumar U., Sahoo B. , Chatterjee C. , Raghuwanshi N.  S. Journal of the Indian Society of Remote Sensing 48 1421-1432 (2020)
+
+Evaluation of Simplified Surface Energy Balance Index (S-SEBI) method for estimating actual evapotranspiration in Kangasabati reservoir command using Landsat-8 imagery
+by
+Kumar U., Sahoo B. , Chatterjee C. , Raghuwanshi N.  S. Journal of the Indian Society of Remote Sensing 48 1421-1432 (2020)
+
+Is hillslope-based catchment decomposition approach superior to hydrologic response unit (HRU) for stream-aquifer interaction modelling: Inference from two process-based coupled models
+by
+Sahoo S., Sahoo B. Journal of Hydrology 591 - (2020)
+
+A multilinear discrete Nash-cascade model for stage-hydrograph routing in compound river channels
+by
+Sahoo B., Perumal M. , Moramarco T. , Barbetta S. , Sahoo S. Hydrological Sciences Journal 65 335-347 (2020)
+
+Copula-based probabilistic spectral algorithms for high-frequent streamflow estimation
+by
+Sahoo D. P., Sahoo B. , Tiwari M.  K. Remote Sensing of Environment 251 112092- (2020)
+
+Impact of climate change on streamflow regime of a large Indian river basin using a novel monthly hybrid bias correction technique and a conceptual modeling framework
+by
+Bisht D. S., Mohite A.  R., Jena P.  P., Khatun A. , Chatterjee C. , Raghuwanshi N.  S., Singh R. , Sahoo B. Journal of Hydrology 590 - (2020)
+
+A novel embedded pothole module for Soil and Water Assessment Tool (SWAT) improving streamflow estimation in paddy-dominated catchments
+by
+Dash S. S., Sahoo B. , Raghuwanshi N.  S. Journal of Hydrology 588 125103- (2020)
+
+Modelling the variability of hillslope drainage using grid-based hillslope width function estimation algorithm
+by
+Sahoo S., Sahoo B. ISH J. Hydraulic Engineering 25 71-78 (2019)
+
+A geomorphology-based integrated stream-aquifer interaction model for semi-gauged catchments
+by
+Sahoo S., Sahoo B. Hydrological Processes 33 1362-1377 (2019)
+
+Enhancing real-time streamflow forecasts with wavelet-neural network based error-updating schemes and ECMWF meteorological predictions in Variable Infiltration Capacity model
+by
+Nanda T., Sahoo B. , Chatterjee C. Journal of Hydrology 575 890-910 (2019)
+
+A SWAT-Copula based approach for monitoring and assessment of drought propagation in an irrigation command
+by
+Dash S. S., Sahoo B. , Raghuwanshi N.  S. Ecological Engineering 127 417-430 (2019)
+
+Modelling the dynamics of  evapotranspiration using Variable Infiltration Capacity model and regionally-calibrated Hargreaves approach
+by
+Srivastava A., Sahoo B. , Raghuwanshi N.  S., Chatterjee C. Irrigation Science 36 289-300 (2018)
+
+Hillslope-storage Boussinesq model for simulating subsurface water storage dynamics in scantily-gauged catchments
+by
+Sahoo S., Sahoo B. , Panda S.  N. Advances in Water Resources 121 219-234 (2018)
+
+An embedded VPMM-AD model for riverine transient flow and non-reactive contaminant transports
+by
+Swain R., Sahoo B. , Perumal M. Journal of Hydrology 563 711-725 (2018)
+
+Impact of LULC change on the runoff, baseflow and evapotranspiration dynamics in eastern Indian River basins during 1985-2005 using Variable Infiltration Capacity Approach
+by
+Das P., Behera M. , Patidar N. , Sahoo B. ,  E. J. Earth System Science 127 1-19 (2018)
+
+Improving river water quality monitoring using satellite data products and a genetic algorithm processing approach
+by
+Swain R., Sahoo B. Sustainability of Water Quality and Ecology 9-10 88-114 (2017)
+
+Modeling the water and Nitrogen transports in a soil-paddy-atmosphere system using HYDRUS-1D and lysimeter experiment
+by
+Jha R., Sahoo B. , Panda R. Paddy and Water Environment 15 831-846 (2017)
+
+Mapping of heavy metal pollution in river water at daily time-scale using spatio-temporal fusion of MODIS-Aqua and Landsat satellite imageries
+by
+Swain R., Sahoo B. J. Environ. Manage. 192 1-14 (2017)
+
+Enhancing the applicability of Kohonen Self-Organizing Map (KSOM) estimator for gap-filling in hydrometeorological timeseries data
+by
+Nanda T., Sahoo B. , Chatterjee C. Journal of Hydrology 549 133-147 (2017)
+
+Evaluation of Variable Infiltration Capacity model and MODIS-Terra satellite-derived grid-scale evapotranspiration estimates in a river basin with tropical monsoon-type climatology
+by
+Srivastava A., Sahoo B. , Raghuwanshi N.  S., Singh R. J. Irrigation and Drainage Engineering 143 04017028- (2017)
+
+A wavelet-based non-linear autoregressive with exogenous inputs (WNARX) dynamic neural network model for real-time flood forecasting using satellite-based rainfall products
+by
+Nanda T., Sahoo B. , Beria H. , Chatterjee C. Journal of Hydrology 539 57-73 (2016)
+
+A wavelet-based non-linear autoregressive with exogenous inputs (WNARX) dynamic neural network model for real-time flood forecasting using satellite-based rainfall products
+by
+Nanda, T., Sahoo, B., Beria, H., and Chatterjee, C. J. Hydrology 539, http://dx.doi.org/10.1016/j.jhydrol.2016.05.014 57-73 (2016)
+
+Environmental flow under climate change
+by
+Sahoo, A.K. and Sahoo, B. Current Science 109(9) - (2015)
+
+Variable parameter McCarthy-Muskingum flow transport model for compound channels accounting for distributed non-uniform lateral flow
+by
+Swain, R., and Sahoo, B. J. Hydrology 530, http://dx.doi.org/10.1016/j.jhydrol.2015.10.030 698-715 (2015)
+
+Rating curve development at ungauged river sites using variable parameter Muskingum discharge routing method
+by
+Sahoo, B., Perumal, M., Moramarco, T., and Barbetta, S. Water Resources Management 28(11), http://dx.doi.org/10.1007/s11269-014-0709-9 3783-3800 (2014)
+
+Closure to: Standardization of reference evapotranspiration models for a sub-humid valley rangeland in the Eastern Himalayas
+by
+Sahoo, B. J. Irrigation and Drainage Engineering, ASCE 139(9), http://dx.doi.org/10.1061/(ASCE)IR.1943-4774.0000594 795-796 (2013)
+
+Field application of the multilinear Muskingum discharge routing method
+by
+Sahoo, B. Water Resources Management 27(5), http://dx.doi.org/10.1007/s11269-012-0228-5 1193-1205 (2013)
+
+Standardization of reference evapotranspiration models for a sub-humid valley rangeland in the Eastern Himalayas
+by
+Sahoo, B., Walling, I., Deka, B.C., and Bhatt, B.P. J. Irrigation and Drainage Engineering, ASCE 138(10), http://dx.doi.org/10.1061/(ASCE)IR.1943-4774.0000476 880-895 (2012)
+
+Real-time flood-stage forecasting by variable parameter Muskingum stage hydrograph routing method
+by
+Perumal, M., Moramarco, T., Barbetta, S., Melone, F., and Sahoo, B. Hydrology Research (Formerly Nordic Hydrology) 42(2-3), http://dx.doi.org/10.2166/nh.2011.063 150-161 (2011)
+
+A variant of Van der Molens model for leaching in saline soils
+by
+Mahanta, K.K, Sahoo, B., and Sarangi, S.K. J. Indian Society of Coastal Agricultural Research 29(2) 69-72 (2011)
+
+Green-Ampt infiltration models for varied field conditions: A revisit
+by
+Kale, R.V. and Sahoo, B. Water Resources Management 25(14), http://dx.doi.org/10.1007/s11269-011-9868-0 3505-3536 (2011)
+
+On the practical applicability of the VPMS routing method for rating curve development at ungauged river sites
+by
+Perumal, M., Moramarco, T., Sahoo, B., and Barbetta, S Water Resources Research 46(3), W03522, http://dx.doi.org/10.1029/2009WR008103 1-9 (2010)
+
+Multilinear Muskingum method for stage-hydrograph routing in compound channels
+by
+Perumal, M., Sahoo, B., Moramarco, T., and Barbetta, S. J. Hydrologic Engineering, ASCE 14(7), http://dx.doi.org/10.1061/(ASCE)HE.1943-5584.0000029 663-670 (2009)
+
+Simplified flood routing methods in applied hydrology
+by
+Perumal, M., and Sahoo, B. J. Hydrological Research and Development, INCOH 24 37-88 (2009)
+
+Volume conservation controversy of the variable parameter MuskingumCunge method
+by
+Perumal, M., and Sahoo, B. J. Hydraulic Engineering, ASCE 134(4), http://dx.doi.org/10.1061/(ASCE)0733-9429(2008)134:4(475) 475-485 (2008)
+
+Krishak Bandhu pump in the rainfed farming system of rural India
+by
+Mahanta, K.K. and Sahoo, B. J. Agricultural Engineering Today, ISAE, ISSN: 0970-2962 31(1) 10-14 (2007)
+
+A methodology for discharge estimation and rating curve development at ungaged river sites
+by
+Perumal, M., Moramarco, T., Sahoo, B., and Barbetta, S. Water Resources Research 43(2), W02412, http://dx.doi.org/10.1029/2005WR004609 1-22 (2007)
+
+Limitations of real-time models for forecasting river flooding from monsoon rainfall
+by
+Perumal, M. and Sahoo, B. Natural Hazards 42(2), http://dx.doi.org/10.1007/s11069-006-9082-1 415-422 (2007)
+
+Applicability criteria of the variable parameter Muskingum stage and discharge routing methods
+by
+Perumal, M., and Sahoo, B. Water Resources Research 43(5), W05409, http://dx.doi.org/10.1029/2006WR004909 1-20 (2007)
+
+Flood estimation by GIUH based Clark and Nash models
+by
+Sahoo, B., Chatterjee, C., Raghuwanshi, N. S., Singh, R. and Kumar, R. J. Hydrologic Engineering, ASCE 11(6), http://dx.doi.org/10.1061/(ASCE)1084-0699(2006)11:6(515) 515-525 (2006)
+
+Flood estimation by GIUH based Clark and Nash models
+by
+Sahoo B., Chatterjee C. , Raghuwanshi N.  S., Singh R. , Kumar R. Journal of Hydrologic Engineering 11 515-525 (2006)
+
+A fuzzy multiobjective and linear programming based management model for optimal land-water-plant system planning
+by
+Sahoo, B., Lohani, A.K., and Sahu, R.K. Water Resources Management 20(6), http://dx.doi.org/10.1007/s11269-005-9015-x 931-948 (2006)
+
+A grey-rule based system approach for simulating the catchment response
+by
+Sahoo, B., and Trivedi, H.V. Hydrology Journal, IAH 29(3-4) 101-112 (2006)
+
+Runoff prediction in ungauged basins at different basin map scales
+by
+Sahoo, B., Chatterjee, C., and Raghuwanshi, N.S. Hydrology Journal, IAH 28(3-4) 45-58 (2005)
+
+Runoff prediction in ungauged basins at different basin map scales
+by
+Sahoo B., Chatterjee C. , Raghuwanshi N.  S. Hydrology Journal of IAH 28 45-58 (2005)
+
+Conferences
+
+An integrated framework for coastal flood inundation forecasting: advancing early warning systems in vulnerable deltaic regions
+by
+Mohanty A., Sahoo B. , Kale R.  V. EGU-2025  - (2025)
+
+Simulating daily flood inundation forecasts for a large flood-prone river delta in eastern India
+by
+Chatterjee C., Khatun A. , Sahoo B. EGU General Assembly 2025  - (2025)
+
+Enhancing accuracy of IMERG-E satellite rainfall products for Mahanadi River Basin using bias-correction methods
+by
+Mohanty R. S., Chatterjee C. , Sahoo B. EGU General Assembly 2025, Copernicus Meetings  - (2025)
+
+A feature-enhanced Long-Short Term Memory error-updating model for daily streamflow forecasting
+by
+Khatun A., Chatterjee C. , Sahoo B. Roorkee Water Conclave  - (2024)
+
+A hybrid framework for improving flood management through medium-range streamflow forecasting model
+by
+Mohanty A., Sahoo B. , Kale R.  V. 8th India Water Week  - (2024)
+
+Extending medium-range streamflow prediction accuracy in paddy-dominated agricultural catchments: A PSWAT-WBiLSTM hybrid modeling approach
+by
+Mohanty A., Sahoo B. , Kale R.  V. American Geophysical Union, Fall Meeting 2024  https://agu.confex.com/agu/agu24/meetingapp.cgi/Paper/16665- (2024)
+
+Development of a System Dynamics based irrigation demand model
+by
+Das A., Sahoo B. , Panda S.  N. EGU2024, Online  DOI: 10.5194/egusphere-egu24-19498, Bibcode: 2024EGUGA..261949-Bibcode: 2024EGUGA..261949 (2024)
+
+Integrated assessment of surface water and groundwater availability of a coastal river basin under climate change
+by
+Sahoo S., Lohani A.  K., Sahoo B. Int. Conf. on Future of Water Resources (ICFWRS)  - (2024)
+
+A comparative analysis of the variable parameter Muskingum-Cunge (VPMC) and reverse stage routing (RSR) models for estimating discharge in upstream ungauged sections
+by
+Pati A., Sahoo B. , Perumal M. American Geophysical Union, Fall Meeting 2024  https://agu.confex.com/agu/agu24/meetingapp.cgi/Paper/17260- (2024)
+
+Evaluating hydrological responses to climate change in the Mahanadi Basin
+by
+Mohanty R. S., Chatterjee C. , Sahoo B. AGU Fall Meeting 2024  - (2024)
+
+Daily streamflow forecasting in the Mahanadi River Basin using a novel deep learning-based model
+by
+Khatun A., Chatterjee C. , Sahoo B. EGU General Assembly 2023  EGU23-48- (2023)
+
+Development of a deep learning-based error-updating model for improved streamflow forecasting accuracy of a hydrological model
+by
+Khatun A., Sahoo B. , Chatterjee C. AGU Fall Meeting 2023  - (2023)
+
+Development of a hybrid ensemble rainfall bias-correction technique using copulas and enhanced Kohonen Self-Organizing Maps
+by
+Khatun A., Sahoo B. , Chatterjee C. AGU Fall Meeting 2023  - (2023)
+
+Calibrating Variable parameter McCarthy-Muskingum streamflow routing model using satellite signals along a scantily gauged river section
+by
+Sahoo D. P., Sahoo B. , Tiwari M.  K. AGU Fall Meeting 2022  H24M-- (2022)
+
+Forecasting flood inundations in the delta region of a highly flood-prone tropical river basin
+by
+Khatun A., Chatterjee C. , Sahoo B. AGU Fall Meeting 2022  167326700.08820804/- (2022)
+
+ddressing effective real-time flood forecasting for upstream artificial reservoirs through predictive uncertainty
+by
+Barbetta S., Sahoo B. , Bonaccorsi B. , Moramarco T. , Chatterjee C. , Nanda T. , Todini E. EGU General Assembly 2022  #EGU22-44- (2022)
+
+Assessment and ranking of CMIP6 GCMs based on observed statistics over the eastern Indian River basin
+by
+Sahoo D., Ramakrishnan  . , Dey A. , Sahoo B. , Remesan R. AGU Fall Meeting 2022  - (2022)
+
+Short-to-medium range flood forecasting at a downstream location of a reservoir using Long-Short Term Memory Networks
+by
+Khatun A., Chatterjee C. , Sahoo B. International Conference on Climate and Weather-Related Extremes  - (2022)
+
+An integrated hydrological modeling based approach for quantification of agricultural drought, In: H45ZA - Hydrometeorologic Extremes: Prediction, Simulation, and Change
+by
+Dash S. S., Sahoo B. , Raghuwanshi N.  S. AGU Fall Meeting 2021  - (2021)
+
+A novel remote sensing-based framework for water depth estimation in a narrow-width Brahmani River reach, India, In: H42G - Remote Sensing of Rivers, Lakes, Reservoirs, and Wetlands
+by
+Sahoo D., Sahoo B. , Tiwari M.  K. AGU Fall Meeting 2021  https://agu.confex.com/agu/fm21/meetingapp.cgi/Paper/9293- (2021)
+
+Applicability of variable parameter McCarthy-Muskingum (VPMM) model for reverse flow routing
+by
+Pati A., Sahoo B. HYDRO 2020- International Conference (Hydraulics, Water Resources and Coastal Engineering)  - (2021)
+
+Assessing compound floods in a large tropical river basin under changing climate.
+by
+Khatun A., Ganguli P. , Chatterjee C. , Sahoo B. AGU Fall Meeting  - (2021)
+
+Identification of hydrogeological hotspots for mitigating the future water scarcity due to land use and climate change in a river basin prone to mining activities, In: EP41C - Responding to the Present and Preparing for the Future: Bridging the Gap Between Physical, Chemical, and Biological Processes to Create Transformative Approaches in Critical Zone and Soil Science
+by
+Sahoo S., Aryan M.  K., Sahoo B. AGU Fall Meeting 2021  - (2021)
+
+Climate change or land-use dominated streamflow variations: An empirical model-based contribution analysis of the Baitarani River Basin, India
+by
+Swain S. S., Mishra A. , Chatterjee C. , Sahoo B. HYDRO 2020- International Conference (Hydraulics, Water Resources and Coastal Engineering)  - (2021)
+
+Investigating the role of streamflow forecasts to mitigate floods in the delta region of Mahanadi River basin
+by
+Khatun A., Chatterjee C. , Sahoo B. HYDRO 2020- International Conference (Hydraulics, Water Resources and Coastal Engineering)  - (2021)
+
+Decadal-scale assessment of blue and green water resources in the Brahmani river basin, Odisha
+by
+Swain S. S., Mishra A. , Chatterjee C. , Sahoo B. EGU General Assembly 2021  - (2021)
+
+Decoding the feedback relationship between recurrent flood and land use-land cover change in a deltaic river basin using remote sensing approach, In: H43B - Advances in Quantifying Impacts and Extent of Land-Use/Land-Cover Change on Hydrology and Climate Change
+by
+Mohanty A., Sahoo S. , Kale R.  V., Sahoo B. AGU Fall Meeting 2021  H43B--https://agu.confex.com/agu/fm21/meetingapp.cgi/Paper/9603 (2021)
+
+Disaggregation of daily rainfall into hourly rainfall in an Ungauged Urban Catchment, E
+by
+Pati A., Kale R.  V., Sahoo B. EGU General Assembly 2021  - (2021)
+
+Comparative impact assessment of climate change and land-use alteration on decadal water balance components: a case study on the Baitarani river basin, Odisha
+by
+Swain S. S., Mishra A. , Sahoo B. , Chatterjee C. AGU Fall Meeting  - (2020)
+
+Addressing effective real-time flood forecasting through predictive uncertainty estimate in Indian rivers
+by
+Barbetta S., Sahoo B. , Chatterjee C. , Nanda T. , Todini E. , Moramarco T. Roorkee Water Conclave 2020  - (2020)
+
+Addressing real-time dam inflow forecasting through predictive uncertainty estimate
+by
+Barbetta S., Sahoo B. , Chatterjee C. , Nanda T. , Todini E. , Moramarco T. XXXVII Convegno Nazionale di Idraulica - IDRA2020  - (2020)
+
+Adequacy of HRU and grid-based hydrological models for streamflow simulation in a paddy-dominated agricultural catchment
+by
+Dash S. S., Sahoo B. , Raghuwanshi N.  S. American Geophysical Union, Fall Meeting 2020  - (2020)
+
+A hydrodynamics and remote sensing based framework for establishing virtual streamflow measurement stations in scantily-gauged river reaches
+by
+Sahoo B., Sahoo D. , Tiwari M.  K. EGU General Assembly 2020  - (2020)
+
+Analyzing the impact of bias correction of ensemble rainfall forecasts on streamflow prediction skill of a hydrodynamic model
+by
+Khatun A., Sahoo B. , Chatterjee C. AGU Fall Meeting  - (2020)
+
+Effect of Catchment Wetness in Flood Generation of a Medium-sized Catchment with Tropical Pluvial Regime
+by
+Khatun A., Ganguli P. , Chatterjee C. , Sahoo B. Roorkee Water Conclave  - (2020)
+
+Enhancing the prediction accuracy of reservoir inflow under ungauged catchment-command scenario using SWAT-SVM coupled model
+by
+S. D. S., Sahoo B. , Raghuwanshi N.  S. HYDRO 2020 International  - (2020)
+
+Travel time distribution-based river basin management plan for sustained dry season flow
+by
+Sahoo S., Sahoo B. American Geophysical Union, Fall Meeting 2020 online  H090-00- (2020)
+
+Assessment of channel flow depth in a data-scarce urban catchment of eastern India
+by
+Pati A., Sahoo B. American Geophysical Union, Fall Meeting 2020  H162-00- (2020)
+
+Performance evaluation of remote sensing-based high frequent streamflow estimation models at the Bramhani River basin outlet (DOI: 10.1002/essoar.10506152.1)
+by
+Sahoo D. P., Sahoo B. , Tiwari M.  K. American Geophysical Union, Fall Meeting 2020  H011-00- (2020)
+
+WRF model-based regional rainfall prediction over a river basin with tropical hydro-climatology
+by
+Mandal S., Sahoo B. , Mishra A. American Geophysical Union, Fall Meeting 2020  Abstract #H102-17, Bibcode: 2020AGUFMH102...1- (2020)
+
+Modeling river flow dynamics in a complex distributary system of river deltaic plain (Bibcode: 2019AGUFM.H13N1911B)
+by
+Biswal S., Sahoo B. , Jha M.  K. American Geophysical Union, Fall Meeting 2019  Abstract #H13N-191- (2019)
+
+Remote Sensing & Machine Learning Tool-based Ensemble Algorithm for high-frequent Discharge Estimation in Scantily Gauged Rivers
+by
+Sahoo D. P., Sahoo B. , Tiwari M.  K. National Conference on Infrastructure Development and Environmental Assessment (IDEA-2019)  - (2019)
+
+Comparative Assessment of Model Uncertainties in Streamflow Estimation from a Paddy-Dominated Integrated Catchment-Reservoir Command
+by
+Dash S. S., Sahoo B. , Raghuwanshi N.  S. AGU s Fall Meeting 2018  - (2018)
+
+A Bivariate SWAT-Copulas-based approach for detection of agricultural drought year in a tropical canal command
+by
+Dash S., Sahoo B. , Raghuwanshi N.  S. 2018 International SWAT Conference  - (2018)
+
+Bivariate analysis of flood characteristics of upper Mahanadi basin, India
+by
+Khatun A., Chatterjee C. , Sahoo B. First International Conference on Sustainable Water Management  - (2018)
+
+Bivariate analysis of flood characteristics of upper Mahanadi basin, India
+by
+Khatun A., Chatterjee C. , Sahoo B. Sustainable Water Management  - (2018)
+
+Modelling the hillslope storage-discharge dynamics under changing climate
+by
+Sahoo S., Sahoo B. AGU s Fall Meeting 2018  - (2018)
+
+Impact of HADCM3 climate change scenario on the streamflow generation potential of the Kangsabati River basin
+by
+Saha A., Sahoo B. , Tiwari M.  K. Int. Symposium on Water Urbanism and Infrastructure Development in Eco-sensitive Zones  - (2017)
+
+Evaluation of satellite-based rainfall estimates for flood forecasting
+by
+Nanda T., Beria H. , Sahoo B. , Chatterjee C. International Perspective on Water Resources and the Environment  - (2016)
+
+Inter-comparison of grid-based stream-network delineation algorithms for hillslope width function determination
+by
+Sahoo S., Sahoo B. HYDRO-2016 International Conference on Hydraulics, Water Resources and Coastal Engineering  - (2016)
+
+Application of satellite-based rainfall and medium range meteorological forecast in real-time flood forecasting in the Mahanadi River basin
+by
+Nanda T., Beria H. , Sahoo B. , Chatterjee C. European Geosciences Union (EGU) General Assembly 2016  - (2016)
+
+Application of satellite-based rainfall and medium range meteorological forecast in real-time flood forecasting in the Mahanadi River basin
+by
+Nanda T., H B. , Sahoo B. , Chatterjee C. European Geosciences Union (EGU) General Assembly 2016  - (2016)
+
+Evaluation of basin-scale evapotranspiration estimates using the Variable Infiltration Capacity model
+by
+Srivastava A., Sahoo B. , Raghuwanshi N.  S. International Conference on ETAE 2016  - (2016)
+
+A comparative study of rainfall-runoff modeling using ANN, WANN and NAM models
+by
+Nanda T., Mohite A.  R., Sahoo B. , Chatterjee C. , Singh R. Emerging Technology Trends in Agricultural Engineering  446-454 (2014)
+
+Basin map scale effect on GIUH based Clark and Nash models
+by
+Sahoo B., Chatterjee C. , Raghuwanshi N.  S., Singh R. , Kumar R. International Conference on Water and Environment  73-85 (2003)
+
+Book Chapter/Section
+
+Assessing Spatially-Distributed Soil Moisture Under Changing Land Uses and Climate
+by
+Sahoo S., Sahoo B. Advances in Global Change Research 78 209-228 (2024)
+
+Flood Forecasting using Simple and Ensemble Artificial Neural Networks
+by
+Sahoo B., Nanda T. , Chatterjee C. Geospatial Technologies for Land and Water Resources Management (https://link.springer.com/book/10.1007/978-3-030-90479-1)  429-456 (2022)
+
+Report
+
+Water-Energy-Food-Ecosystem (WEFE) Nexus Security: NAAS Research Road Map For Amrit Kaal
+by
+Tyagi N. K., Srivastava R.  C., Brahmanand P.  S., Sena D. , Srivastava S.  K., Ramana Rao K.  V., Sahoo B. , Saxena C.  K.   - (2024)
+
+Congress
+
+Enhanced LULC mapping tool for change detection and temporal analysis
+by
+Jeganathan M. S., Sahoo B. , Kale R.  V. 5th IAHR Young Professionals Congress, Online  - (2024)
+
+Effect of evapotranspiration on the discharge estimation in Baitarani watershed, India
+by
+Padiyedath S., Kawamura A. , Sahoo B. , Amaguchi H. ASCE-EWRI Word Environmental and Water Resources Congress  - (2017)
+
+Others
+
+Correction to: Evaluation of Nexus-Sustainability and Conventional Approaches for Optimal Water-Energy-Land-Crop Planning in an Irrigated Canal Command (Water Resources Management, (2020), 34, 8, (2329-2351), 10.1007/s11269-020-02547-y)
+by
+Das A., Sahoo B., Panda S.N. Water Resources Management 34 3425- (2020)
+
+Educational Package
+
+Soil & Water Conservation Engineering (in part, shared with other faculty members)
+by
+Sahoo B.   - (2018)
+
+Workshop
+
+Modeling the river-aquifer flow-interaction using a coupled hsB-VPMM approach
+by
+Sahoo B., Sahoo S. , Swain R. ASCE-EWRI Word Envirinmental and Water Resources Congress  - (2017)
+
+
+Evaluation of satellite-based rainfall estimates for flood forecasting
+by
+Nanda, T, Beria, H., Sahoo, B., and Chetterjee, C. 8th International Perspective on Water Resources and the Environment  - (2016)
+
+Groundwater table prediction in a data-scarce unconfined aquifer using watershed-surficial features
+by
+Sahoo, S., Sahoo, B., and Panda, S.N. The 50th Annual Convention of ISAE and Symposium on Agricultural Engineering in Nation Building: Contributions and Challenges  - (2016)
+
+Evaluation of basin-scale evapotranspiration estimates using the Variable Infiltration Capacity model
+by
+Srivastava, A., Sahoo, B., and Raghuwanshi, N.S. International Conference on ETAE 2016  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Hydrological Data Analysis for Estimation of Monsoon and Lean Flows of the Dri and Tangon Rivers in Arunachal Pradesh
+Development of a 1-D transient conservative pollutant model for meso-scale application
+Hydrological Analysis for Estimation of Monsoon and Lean E-flows of the Teesta River
+Real Time Monitoring of Water Quality in the Lower Ganga River at Daily Time-Scale Using Remote Sensing Observations
+Potential Implications of Climate and Human Interferences on River Baseflow and its Feedbacks to the Regional Climate System
+Integrated Urban Water Management for Enhanced Water Security
+Operational Coastal Flood Management through Short-to-Medium Range (Real-time) Flood Vulnerability Mapping in the Brahmani-Baitarani River Basin Integrating Human and Climate Induced Impacts
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AI - based prediction of storm and inundation from doppler weather radar
+Development and Evaluation of Real-Time River-Reservoir Water Quality Advisory System WAQAS-IMPRINT-2
+Hydro Geological investigation about water evaluation, availability and quality parameter for both Ground and surface sources at Lankapara Central Dooars Tea Estates within Alipurduar District
+LAND USE LAND COVER (LULC) DYNAMICS IN RELATION TO HUMAN DIMENSION & CLIMATE IN MAHANADI RIVER BASIN, ORISSA
+Morphological Studies of Rivers Mahanadi, Mahananda and Hooghly
+Vulnerability and Risk Assessment due to Various Environmental Drivers in a Climate Change Scenario over Eastern India
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Amina Khatun (2023)
+
+Area of Research:
+Impact of Climate Change on Floods
+
+Thesis Title:
+Flood Forecasting and Risk Assessment in Mahanadi River Basin considering Climate Change
+
+
+
+
+
+Ashutosh  Pati (2024)
+
+Area of Research:
+Urban flood management
+
+Thesis Title:
+A Novel Modeling Framework for Assessing Low Impact Development Strategies in Urban Flood Management under Scantily-gauged Scenarios
+
+
+
+
+
+Aurobrata Das (2025)
+
+Area of Research:
+Impact of climate change on water resources
+
+Thesis Title:
+Ensuring Sustainability in Water-Energy-Food-Society-Environment Nexus of a Multi-Purpose Reservoir Command
+
+
+
+
+
+Debi Prasad Sahoo (2023)
+
+Area of Research:
+Riverine Water Quality Monitoring using Remote Sensing
+
+Thesis Title:
+Coupled Remote Sensing-Hydrodynamics based Frameworks for High-frequent Streamflow and Suspended Sediment Monitoring
+
+
+
+
+
+Ratnakar Swain (2017)
+
+Area of Research:
+Physically-based Solute Transport Model for Meso-scale Application in a River System
+
+Thesis Title:
+A Coupled Flow and Solute Transport Model for Real-time Monitoring of Conservative River Pollutants using Remote Sensing Observations
+
+
+
+
+
+Sonam Sandeep Dash (2022)
+
+Area of Research:
+Hydrological modeling
+
+Thesis Title:
+Enhanced SWAT-Pothole Model for Hydrological Analyses of Kangsabati Reservoir Catchment-Command under Changing Climate
+
+
+
+
+
+Soumyaranjan Sahoo (2021)
+
+Area of Research:
+Impact of climate change on surface water-groundwater interaction
+
+Thesis Title:
+Hillslope-based Surface Water-Groundwater Interaction Modelling for Land Use and Climate Change Impact Assessment
+
+
+
+
+
+Trushnamayee Nanda (2018)
+
+Area of Research:
+Hydrological Modeling
+
+Thesis Title:
+Real-time Flood Forecasting using Variable Infiltration Capacity Model and Neural Networks
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+8
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

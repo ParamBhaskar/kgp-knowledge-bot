@@ -1,0 +1,782 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+About
+
+Administration
+
+
+Students
+
+Faculty and Staff
+
+
+Visitors
+
+
+Outreach and Alumni Affairs
+
+Platinum Jubilee
+
+Jobs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<button class="d-xl-none secondary-menu-btn order-xl-3" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false"><i class="fas fa-ellipsis-v"></i></button>
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+
+<div class="d-flex align-items-center order-4 ms-md-auto menu2">
+
+
+Celebrating
+Platinum Jubilee
+
+<a href="https://www.iitkgp.ac.in/abhijnana">
+								<img src="https://www.iitkgp.ac.in//assets/pages/images/abhijnana-logo.png" class="img-fluid me-3" alt="Abhijnana Logo">
+							</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Honour 75 teachers : past and present | Honour 75 top Innovation-Driven Entrepreneurs from all IITs
+
+
+
+
+<img src="/pj/assets/images/logo_white.png" class="img-fluid img-size-mobile" style="width : 30%">
+
+<h4>Indian Institute of Technology Kharagpur</h4>
+
+Celebrating
+
+Platinum Jubilee
+
+
+August 18 2025 - August 18 2027
+
+
+<marquee class="marq" behavior="scroll" direction="up" scrollamount="2" height="300px" onmouseover="this.stop()" onmouseout="this.start()">
+
+
+IIT Kharagpur, founded on 18th August 1951, will complete 75 years on 18th August 2026
+
+To mark this occasion the Institute has decided on a two year long celebration starting in August 2025 and ending in August 2027
+
+This is an occasion to recall the contributions of generations of teachers and students who have made the Institute what it is
+
+It is a time for nostalgia, but also a time to rededicate and build, in the  hope of keeping the dream alive for future generations of students
+
+
+</marquee>
+
+
+
+<div class="palette">
+			<div class="color-option" style="background-color: #D77284;" data-theme="pink"></div>
+			<div class="color-option" style="background-color: #2D72B9;" data-theme="blue"></div>
+			<div class="color-option" style="background-color: #db5903;" data-theme="orange"></div>
+		</div>
+
+
+
+
+
+<div class="carousel-item">
+      <div class="carousel-slide-content slide2"></div>
+    </div>
+    <div class="carousel-item">
+      <div class="carousel-slide-content slide3"></div>
+    </div>
+
+
+
+
+Previous
+
+
+
+
+Next
+
+
+
+Sticky Menu
+
+
+
+
+
+
+
+
+
+
+
+
+
+Events and Programmes
+
+Infrastructure Development
+
+Alumni Initiatives
+
+
+
+
+
+Guest of Honour Section 
+    <section class="section-one">
+        <div class="container" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+			<div class="row p-2 p-md-5 justify-content-center align-items-center">
+				<div class="col-12 col-md-6 mx-auto">
+					
+					<h1>Commemoration</h1>
+					
+					<div class="row justify-content-center">
+						<div class="col-12 col-md-6 justify-content-center align-items-center">
+							<img src="/pj/assets/images/logo-1.png" style="border: none; ">
+						</div>
+												
+						<div class="col-12 col-md-6 justify-content-center align-items-center text-center">
+							
+						</div>
+						
+					</div>
+					<marquee behavior=alternate style="margin:0px; height: 30px; line-height: 30px; font-size:15px; scrolldelay=60; background: #E5E5E5; color: #5050B6; border-top: 1px solid #BFBFBF; border-bottom: 1px solid #BFBFBF;" onmouseover="this.stop()" onmouseout="this.start()">
+						<p>Honour 75 teachers : past and preset</p> 
+					</marquee>
+					
+				</div>
+			</div>            
+        </div>
+    </section>
+
+
+
+
+
+Events : Celebratory
+
+
+Curtain Raiser and Cultural Programme on 18 August 2025
+
+Folk Music Festival – January - February 2026
+
+Spic Macay International Convention – May 2026
+
+
+
+
+Events : Commemorative
+
+Release of Postage Stamps
+
+
+Release of Commemorative Coin
+
+
+
+
+
+
+Events : Academic
+
+
+Platinum Jubilee Product Development Challenge
+- to encourage commercialization of 5 products by Institute researchers that can be of broad use to the community
+
+Platinum Jubilee Institute Lecture Series:
+Invite distinguished visitors from India and abroad to speak on topics of wide research interest
+
+Platinum Jubilee International Symposiums in five Interdisciplinary areas
+
+
+
+
+(A) Electrical Sciences
+
+
+
+
+
+
+
+
+Symposium
+
+Name
+
+Tentative Dates and Locations
+
+Lead Convener
+
+
+
+
+
+Electrical Sciences-I
+
+Towards sustainable future through renewable energy and E-mobility: Challenges, Solutions & Opportunities
+
+May 17-26, 2026 / December 11-20, 2026, Kharagpur
+
+Prof. Dipankar Debnath
+
+
+
+Electrical Sciences II
+
+Responsible AI in the age of innovation
+
+August 2026, Kharagpur
+
+Prof. Animesh Mukherjee
+
+
+
+Electrical Sciences III
+
+Intelligent Information Systems in the Era of AI and Big Data
+
+January 9-10, 2026, Kharagpur
+
+Prof. Subhadip Mukherjee
+
+
+
+
+
+
+
+
+
+
+(B) Mechanical Sciences
+
+
+
+
+
+
+Symposium
+Name
+Tentative Dates and Locations
+Lead Convener
+
+
+Mechanical Sciences-I
+Future Mobility Systems
+Dec-26 (Kolkata)
+Prof. Arkopal Goswami
+
+Mechanical Sciences II
+Multiphysics, Multifunctional and Multiscale Phenomena in Mechanics
+December 17-20, 2026 (Kolkata)
+Prof. Sanjay Gupta
+
+Mechanical Sciences III
+Advanced Materials and Manufacturing, Energy and Sustainability
+January, 2026 (Kharagpur)
+Prof. Subhasis Basu Majumdar
+
+
+
+
+
+
+
+
+
+(C) Bio Sciences
+
+
+
+
+
+
+
+
+Symposium
+Name
+Tentative Dates and Locations
+Lead Convener
+
+
+Biological Sciences-I
+Recent Advances in Medical Science and Technology
+17-19th  December 2025, Kharagpur
+Prof. Sudip Ghosh
+
+Biological Sciences II
+Emerging Trends in Disease Biology: Mechanisms to Medicine
+20th -22nd February 2026, Kharagpur
+Prof. Sudip Ghosh
+
+
+
+
+
+
+
+
+
+
+
+(D) Natural Sciences
+
+
+
+
+
+
+
+
+Symposium
+Name
+Tentative Dates and Locations
+Lead Convener
+
+
+Natural l Sciences-I
+Science for the Sustainable Earth
+
+Prof. Santanu Bhowmik
+
+Natural Sciences II
+Quantum Science and Technology
+December, 2025, Kharagpur
+Prof. P. K. Datta
+
+Natural Sciences III
+Data Driven Computations to Innovation in Natural Sciences
+
+Prof. Somesh Kumar
+
+
+
+
+
+
+
+
+
+
+
+(E) Social Sciences
+
+
+
+
+
+
+
+
+Symposium
+Name
+Tentative Dates and Locations
+Lead Convener
+
+
+Social Sciences-I
+Humanities in Flux: Shaping Tomorrow's World
+26-28 February 2027, Kharagpur
+Prof. H. S. Komalesha
+
+Social Sciences II
+Envisioning Leadership and Management for Economic Development in 21st Century
+6-8 November 2026, Kharagpur
+Prof. C. S. Mishra
+
+Social Sciences III
+Law, Governance and Society
+9-11 October, 2026, Kharagpur
+Prof. Dipa Dube
+
+
+
+
+
+
+
+
+
+
+
+
+<li>The symposiums will take place over a two-year period, February 2025 – February 2027</li>
+						<li>Symposiums will be held in the following five areas: Mechanical Science, Electrical Science, Biological Science, Natural Science and Social Science</li>
+						<li>In each of the above five areas, symposiums on two to three broad themes will be held.</li>
+						<li>All Departments/Centres/Schools of the Institute have been assigned one of the five areas.</li>
+
+<div class="col-12">
+						<h1>Interdisciplinary areas</h1>
+						<div class="parent-div">
+						<div class="table-wrapper">
+							<table class="styled-table">
+							<thead><tr><th>Area</th><th>Mechanical Sciences</th><th>Electrical Sciences</th><th>Biological Sciences</th><th>Natural Sciences</th><th>Social Sciences</th></tr></thead>
+							<tbody>					
+							<tr><th>Coordinator</th><td>Head, Mechanical Engg.</td><td>Head, Electrical Engg.</td><td>Head, Bioscience & Biotechnology,Head, SMST</td><td>Head, Mathematics</td><td>Head, HSS</td></tr>
+							<tr><th>Departments</th><td>Aerospace Engg., Ag. & FE, ARP, Chem. Engg.,  Civil Engg.,  Energy Sc. & Engg., Mechanical Engg., , MME, Mining Engg., OENA, Industrial Engg. </td><td>Computer Sc. & Engg., Electrical Engg., Electronics & Comm. Engg.</td><td>Bioscience & Biotechnology	</td><td>Chemistry, Education, Geology & Geophysics, Mathematics, Physics</td><td>HSS</td></tr>
+							<tr><th>Centres</th><td>CRR, CoEAMT, CoEAT, CoEPAFN, CORAL, DIYL, DIA-CoE, Rubber Technology, Steel Technology, CoE-SEA, Cryogenic Engg., Petroleum Engg.,	Material Sc.</td><td>CCDS, CoAI, ATDC,	KCSTC</td><td>CoEAH, BCRMSMRC, PKSCBR</td><td>CORAL</td><td>IKS, RDIST, CTLET, RCESH</td></tr>
+							<tr><th>Schools</th><td>Env. Sc. & Engg., Water Resources, RCGSIDM,	Nano Sc., RMSEE</td><td>GSSST, SCSQR</td><td>SMST</td><td></td><td>RGSOIPL, VGSOM</td></tr>
+							<tr><th>Academies</th><td></td><td></td><td></td><td></td><td>Classical & Folk Arts, PGAL</td></tr>
+							</tbody>
+							</table>
+							
+						</div>
+						</div>
+						
+					</div>
+
+
+
+
+Events : Outreach
+
+
+Platinum Jubilee CSR Fund to support
+various welfare initiatives and minor development activities through NSS etc.
+
+Platinum Jubilee International Mobility Fund for students
+: to fund travel for the Semester Away Programme for UG  students as well as travel grants for PG and Research Scholars.
+
+Platinum Jubilee Welfare Fund
+to assist staff and faculty with payment of medical bills where bills far exceed reimbursible amount
+
+Platinum Jubilee Scholarship Fund
+for post doctoral fellowships and internships
+
+Platinum Jubilee UG/PG Teaching Laboratory Fund
+for upgradation of UG and PG teaching Laboratories
+
+
+
+
+
+
+
+
+Infrastructure Development
+
+
+Commercial complex, short term visitor and student accommodation in PPP mode | Upgradation of student facilities | New Student Activity Centre | Wellness Centre | Student entertainment hub.
+
+
+
+
+
+Residential and Commercial Development in PPP mode
+
+
+
+
+
+
+Use Bootstrap's grid structure
+
+
+
+Location and Layout
+
+
+
+
+Notional 3D Representation
+
+
+
+
+
+
+
+
+Location of Student Activity Centers (SACs) and Wellness Center
+
+
+
+
+Ensure a line break
+
+
+
+
+
+
+
+
+Nalanda Teaching-Learning and Entertainment Hub
+
+
+
+
+Ensure a line break
+
+
+
+Use Bootstrap's grid structure
+
+
+
+Location and Layout
+
+
+
+
+Planned Features
+
+
+
+
+
+
+
+
+
+
+
+
+
+Alumni Life Membership Campaign
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Guru Dakshina: Platinum Jubilee Special  Appeal
+
+
+
+
+
+
+
+
+
+
+
+Alumni will offer Guru Dakshina in the form of a month’s salary or equivalent (subject to a minimum of one lakh Indian rupees).
+
+One can offer Guru Dakshina as a lump sum amount, or spread it out over several consecutive months.
+
+The Institute will recognize this generous gesture through a certificate of appreciation.
+
+The aim of Guru Dakshina is to make the Institute self-reliant through the creation of a dynamic corpus. 50% of the funds will be dedicated for this purpose.
+
+The rest 50% will sustain activities which had a direct impact on alumni’s life at IIT Kgp.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+Academic Calendar
+
+Announcements
+
+Anti-Ragging Measures
+
+Apna IIT KGP
+
+BIS Corner
+
+Central Library
+
+Communication Directory
+
+Contact Academic Section
+
+
+
+
+
+Counselling Centre
+
+Degree Verification/ Transcripts/ Certificates
+
+ERP
+
+Fee Payment (passed-out students)
+
+For Parents/Guardians
+
+Former Employees
+Holidays
+
+Internal Complaints Committee
+
+
+
+
+
+Prime Minister's Research Fellowship (PMRF)
+
+Rajbhasha Vibhag
+
+Right to Information
+
+Sustainability@IIT Kharagpur
+
+Tenders
+|
+Vendor
+
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+
+
+
+Footer Bottom Right Side Menus
+
+
+
+
+
+
+
+NMEICT

@@ -1,0 +1,481 @@
+Anirban Mukherjee
+
+
+
+
+Anirban Mukherjee
+
+Professor,
+
+Information Processing and Machine Learning
+Research Group
+
+Department of Electrical Engineering
+
+
+
+
+
+
+Brief Biography and Professional Activities
+
+
+Dr. Anirban Mukherjee completed his undergraduate studies in Electrical Engineering from
+Jadavpur University
+,
+ Kolkata in 1998. He did his post-graduate and doctoral studies in the 
+area of Image Processing at Indian Institute of Technology (IIT) Kharagpur in 2000 and 2005 respectively. He accepted the offer of
+Tata Consultancy Services
+, India and worked in their Embedded 
+Systems Group during 2004-2005 in Kolkata, India. He has been with the Department of Electrical Engineering, 
+Indian Institute of Technology Kharagpur since 2005 and is the co-ordinator of
+Information Processing and Machine Learning
+group. He is a member of IEEE 
+and was an Associate Editor-in-Chief of the IEEE Transactions on Instrumentation and Measurement during 2021-2023.
+His detailed biodata is available
+here
+.
+
+Research Interests
+
+(a) Sensor Signal Processing,
+(b) Machine Learning on Edge and IoT Devices.
+Welcome to
+Information Processing and Machine Learning
+research group,
+Software Download Centre
+(SDC).
+
+<BR> <fieldset align=left><legend><b>News and Announcement</b></legend>
+
+<fieldset align=left><legend><b>News</b></legend>
+<p align="justify"> A new M. Tech programme is launched in <a href="http://www.ee.iitkgp.ac.in/coursesSPML"  target="_BLANK">Signal Processing and Machine Learning</a> from 2022. The programme is hosted from the department of electrial engineering. </font>
+
+</fieldset>
+
+
+
+
+
+<fieldset align=left><legend><b>Announcement</b></legend>
+<p align="justify"> Application is invited from the prospective students for the position of 
+Junior Technical Officer. </font>
+<br><br>
+
+Position: Junior Technical Officer  <br><BR>
+Title of Project: Long-term ECG Recording with Episode Detection and Classification  <br><BR>
+Domain: Medical Signal Processing and Machine Learning  <br><BR>
+Mandatory Qualification: B.E/B. Tech in Electrical or Electronics & Communication Engineering (from reputed NITs, state and central universities) with GATE score in EE/EC paper.  <br><BR>
+Additional Benefit: Candidate may register to MS programme in Signal Processing and Machine Learning in the Department of Electrical Engineering, IIT Kharagpur <BR><BR>
+About the Project: Effective monitoring of heart patients according to heart signals can save a huge amount of life. In the last decade, the classification and prediction of heart diseases according to ECG signals has gained great importance for patients and doctors. This proposal is about the development of Holter Monitor equipped with an Android App with Machine Learning Software for episode detection and classification. The holter monitor system will have a SD card for 12-24 hour storage. An android app will transfer the data from microcontroller to mobile handset for plotting. The app may be improved to transfer the data from mobile handset to server. An extended Machine Learning analysis software will be developed for detection of episodes and classification of Normal Sinus Rhythm, Abnormal Arrhythmia. Initially raw data from physionet will be used for evaluation of performance of ML algorithms. The classification accuracy of this feature engineering followed by classification framework  may be insufficient. In order to circumvent the problem, Deep learning methods may be applied. These methods generally offer more accuracy.
+</fieldset>
+
+
+<p align="justify"><font color="blue"> The <a href="http://www.ee.iitkgp.ac.in/ispschool"  target="_BLANK">Signal Processing Spring School 2017 (SPSS-2017)</a> will be organized on 17-19 March 2017 in the Department of Electrical Engineering, IIT Kharagpur.</font>
+
+
+Contact Addresses
+
+
+Office
+N-243, Department of Electrical Engineering, IIT Kharagpur, 721302, WB, INDIA.
+
+
+
+
+Phone No.
++91 - 3222 - 283050
+
+E-mail
+anirban [AT] ee [DOT] iitkgp [DOT] ac [DOT] in
+
+Residence
+C
+1
+-94, IIT Kharagpur Campus, Kharagpur, West Bengal, 721302, INDIA.
+
+Alternative E-mail
+manirban [AT] ieee [DOT] org
+
+
+
+Identification Numbers
+
+
+
+ORCID
+ResearcherID
+Scopus Author ID
+Google Scholar ID
+Vidyan ID
+
+
+0000-0002-8463-4347
+
+
+
+AAI-2378-2019
+
+
+
+55796079000
+
+
+GfTZoYEAAAAJ
+
+
+158139
+
+
+
+
+<br><fieldset align="left"><legend><b>Awards &amp; Honours</b></legend>
+<br><p align="justify"><a href="http://www.daad.org/" target="_BLANK">DAAD</a> Fellow, visited <a href="http://www.etit.tu-darmstadt.de/fachbereich/home.de.jsp" target="_BLANK">Department of Electrical Engineering and Information Technology</a>, Technical University Darmstadt, Germany, during May 1999 - Feb. 2000.
+<br></p><p align="justify"><a href="http://www.serc-dst.org/boyscast1.htm" target="_BLANK"> BOYSCAST</a> Fellow, visited Technical University Darmstadt, Germany, during Jan. 2012 - Dec. 2012.
+</p></fieldset>
+
+Teaching
+
+<p align="justify">Electrical Technology
+
+Signals and Systems [
+Subject Website
+] Jul-Dec 2023.
+<p align="justify">Digital Image Processing [<a href="subjects/DIP.html" target="_blank">Subject Website</a>]
+
+<p align="justify"><font color="gray">Digital Signal Processing [<a href="subjects/DSP.html" target="_blank">Subject Website</a>] </font>
+
+<p align="justify">EE60032 : Statistical Signal Processing [<a href="subjects/SSP.html" target="_blank">Subject Website</a>] Jan-May 2017.
+
+<p align="justify">EE60052 : Advanced Estimation Theory [<a href="subjects/AET.html" target="_blank">Subject Website</a>] Jan-May 2020.
+
+<p align="justify">Biomedical Signal Processing [<a href="subjects/BSP.html" target="_blank">Subject Website</a>]
+
+<p align="justify"><font color="black">Data Communication Systems  </font>
+
+<p align="justify"><font color="gray">Advanced Digital Signal Processing [<a href="subjects/ADSP.html" target="_blank">Subject Website</a>] </font>
+
+<p align="justify">Computational Methods and Algorithms in Signal Processing [<a href="subjects/CMASP.html" target="_blank">Subject Website</a>] Jul-Dec 2015.
+
+</p>
+
+
+<br><fieldset align="left"><legend><b>On-going Research Projects</b></legend>
+<p align="justify">Personalized Lung Function Test through Smartphone-based Spirometer, <a href="https://www.sunpharma.com/" target="_blank">
+Sun Pharmaceutical Industries Ltd.</a>, India, 2019-2021.</p>
+
+
+</fieldset>
+
+Completed Research Projects
+
+Personalized Lung Function Test through Smartphone-based Spirometer,
+Sun Pharmaceutical Industries Ltd.
+, India, 2019-2021.
+
+Classification and Progression Modelling of Cardiovascular and Pulmonary Diseases using Advanced Data Analytics and 
+Machine Learning techniques,
+IoTimize LLC
+, USA, 2016-2021.
+
+Smart Phone enabled Spirometer and Respiratory Sound based Point of Care Systems, ICMR, 2017-2020.
+
+Compressed Sensing-based Fetal ECG (FECG) monitoring for Point-of Care Applications, MHRD, 2015-2018.
+
+Design of Robust Biochemical Networks, CSIR, 2012-2015.
+Identification of Motifs in Integrated Cellular Networks,
+CSIR
+, 2011-2014.
+A New Gene Selection and Maximal Margin Cancer Classification Scheme for High Throughput Microarray Data,
+SERC, DST
+, 2009-2013.
+
+Research Students
+
+Present Members
+
+
+
+
+Dipdisha Bose
+, PhD candidate, "Parkinson's Detection from Speech", 2024-202x.
+(Joint-Supervisor:
+Dr. Nirmalya Ghosh
+, EE).
+
+
+
+
+
+Shamit Chatterjee
+, M. Tech candidate, "FPGA-based Signal Processing", 2024-202x.
+
+
+
+Anchal K. Chaubey
+, M. Tech candidate, "Deep Learning on Edge Devices", 2024-202x.
+
+
+
+Rinkesh M Behera
+, M. Tech candidate, "Cough Sound Detaection on Edge AI Devices", 2024-202x.
+
+
+
+
+Previous Members
+
+
+
+Dr. Jessy Rimaya Khonglah
+, PhD, "Multiview and Multilayer Graph Signal Processing", 2016-2024.
+
+
+Dr. Venkatesh Vakamullu
+, PhD, "Phonocardiogram Signal Analysis and Learning", 2014-2024.
+
+
+
+Dr. MD. Afaque Azam
+, PhD, "Signal Processing for Massive MIMO", 2017-2022.
+(Joint-Supervisor:
+Dr. Amit K. Dutta
+, G. S. Sanyal School of Telecommunication).
+
+
+Dr. Maitreya Maity
+, PhD, "Integrated Malaria Diagnosis on Edge Devices", 2016-2022.
+(Joint-Supervisor: Dr. Jyotirmoy Chatterjee, School of Medical Science and Technology).
+
+
+Dr. Madhusudhan Mishra
+, PhD, "Phonocardiogram Signal Analysis for Well-being Assessment", 2014-2020.
+
+
+Dr. Priya Ranjan Muduli
+, PhD, "Sparsity-Driven Signal Recovery Methods", 2013-2019.
+
+
+Dr. Arpan Guha Mazumder
+, PhD, "Imaging Attributes and Spectropathological Signatures for Early Stage Diabetic Retinopathy Diagnosis", 2012-2018.
+(Joint Supervisor: Dr. Jyotirmoy Chatterjee, School of Medical Science and Technology).
+
+
+Dr. Surajit Panja
+, PhD, "Regulation and Robustness of Synergism and Saturation System of a Class of Metabolic Pathways", 2009-2015.
+(Joint Supervisor:
+Dr. Pranab K. Dutta
+, Department of Electrical Engineering).
+
+
+Dr. Supratim Gupta
+, PhD, "Eye Image-based 
+Algorithms to Estimate Percentage Closure of Eye and Saccadic Ratio for Alertness Detection", 2006-2013. 
+(Joint Supervisor:
+Dr. A. Routray
+, Department of Electrical Engineering).
+
+
+Dr. Santanu Ghorai
+, PhD, "Learning with Proximal Kernel Classifiers", 2006-2011.
+(Joint Supervisor:
+Dr. Pranab K. Dutta
+, Department of Electrical Engineering).
+
+
+
+
+
+Supratim Manna
+, MS, "Graph-based Learning using Multiple Views", 2017-2021.
+
+
+Sudipto Trivedy
+, MS, "Spirometry Classification for Point-of-Care Applications", 2017-2021.
+
+
+Akhilesh Kumar
+, M. Tech, "Tracking of Vehicles and Estimation of Speed using Radar Duet", 2017-2019.
+
+
+Atindra Kanti Mandal
+, M. Tech, "Respiratory Signal Acquisition for Point-of-Care Applications", 2016-2017.
+
+
+Sachin Tom John
+, M. Tech, "Fetal Electrocardiography Monitoring for Point-of-Care Applications", 2015-2016.
+
+
+Ramakanth Reddy
+, Dual Degree M. Tech, "Respiratory Signal Storage via Compressed Sensing", 2014-2015.
+
+
+Aniruddha Maiti
+, MS, "Mining Motifs in Genomic and Proteomic Networks", 2012-2014.
+(Joint Supervisor:
+Dr. Niloy Ganguly
+, Department of Computer Science and Engineering).
+
+
+Shivashanker Reddy
+, M. Tech, "Segmentation of Microscopic Images under Varying Degree of Staining", 2005-2007.
+
+
+
+
+
+Hrishikesh Menon
+, B. Tech, "Iris Biometrics using Deep Convolutional Networks", 2019.
+
+
+Sanmitra Banerjee
+, B. Tech, "Signal Processing of Cardio-Pulmonary Sound", 2018.
+
+
+Rakesh Reddy Gunukula
+, B. Tech, "Fetal ECG Signal Processing", 2016.
+
+
+
+
+
+Publications
+
+
+Statistics
+[
+Citation
+]
+
+
+
+
+
+Research Monographs
+Journal Papers
+Conference Papers
+
+01
+
+44
+
+36
+
+
+
+
+Doctoral Thesis
+
+Two Dimensional Object-based Representation and Coding of Shape, Motion and Texture; IIT Kharagpur, 2005.
+
+Books and Research Monographs
+
+
+
+
+
+
+
+Santanu Ghorai
+, Anirban Mukherjee and 
+Pranab K Dutta;
+Advances in Proximal Kernel Classifiers
+, Lambert 
+Academic Publishing, Germany, 2012, ISBN 978-3-659-27836-5.
+
+
+
+Selected Journal Papers
+
+
+Complete List
+
+
+Jessy Rimaya Khonglah
+and Anirban Mukherjee; Kernel-Based Multilayer Graph Signal Recovery via Median Truncation of Gradient Descent, IEEE Trans. Signal and Information Processing over Networks, vol. 9, pp. 268-279, 2023.
+
+MD Afaque Azam
+, Amit Kumar Dutta and Anirban Mukherjee; Downlink Precoding for Hybrid Fully Connected Linear Subarrays in mmWave With Rainfall Scattering and Hardware Impairments, IEEE Trans. Vehicular Technology, vol. 71, no. 5, pp. 5143 - 5155, 2022.
+
+MD Afaque Azam
+, Amit Kumar Dutta and Anirban Mukherjee; Performance Analysis of Dipole Antenna-based Planar Arrays With Mutual Coupling and Antenna Position Error in mmWave Hybrid System, IEEE Trans. Vehicular Technology, vol. 70, no. 10, pp. 10209-10221, 2021.
+
+Supratim Manna
+, Jessy Rimaya Khonglah, Anirban Mukherjee, and Goutam Saha; Robust Kernelized Graph-based Learning, Pattern Recognition, Elsevier, vol. 110, 2021.
+
+MD Afaque Azam
+, Amit Kumar Dutta and Anirban Mukherjee; Uplink Channel Estimation with Hardware Imperfections, Antenna Position Error and Channel Correlation for Nested and Linear Array Antennas, IEEE Trans. Vehicular Technology, vol. 69, no. 12, pp. 15412-15426, 2020.
+
+Sudipto Trivedy
+, Manish Goyal, Prasanta R. Mohapatra, and Anirban Mukherjee; Design and Development of Smartphone-enabled Spirometer with a Disease Classification System Using Convolutional Neural Network, IEEE Trans. Instrumentation and Measurement, vol. 69, no. 9, pp. 7125-7135, 2020.
+
+
+Maitreya Maity
+, Ayush Jaiswal, Kripasindhu Gantait, Jyotirmoy Chatterjee, and Anirban Mukherjee; Quantification of Malaria Parasitaemia using Trainable Semantic Segmentation and Capsnet, Pattern Recognition Letters, Elsevier, vol. 138, pp 88-94, 2020.
+
+Madhusudhan Mishra
+, Sawon Pratiher,
+Hrishikesh Menon
+, and Anirban Mukherjee; Identification of S1 and S2 Heart Sounds using Spectral and Convex Hull Features, IEEE Sensors Journal, vol. 20, no. 8, pp. 4311-4320, 2020.
+
+
+Priya Ranjan Muduli
+, and Anirban Mukherjee; A Moreau Envelope-based Nonlinear Filtering Approach to Denoising Physiological Signals, IEEE Trans. Instrumentation and Measurement, vol. 69, no. 4, pp. 1041-1050, 2020.
+
+
+Priya Ranjan Muduli
+, and Anirban Mukherjee; A Robust Estimator-Based Nonlinear Filtering Approach to Piecewise Biosignal Reconstruction, IEEE Trans. Instrumentation and Measurement, vol. 69, no. 2, pp. 362-370, 2020.
+
+
+Madhusudhan Mishra
+,
+Hrishikesh Menon
+, and Anirban Mukherjee; Characterization of S1 and S2 Heart Sounds Using Stacked Autoencoder and Convolutional Neural Network, IEEE Trans. Instrumentation and Measurement, vol. 68, no. 9, pp. 3211-3220, 2019.
+
+
+Madhusudhan Mishra
+,
+Sanmitra Banerjee
+, Dennis Thomas, Sagnik Dutta, and Anirban Mukherjee; Detection of Third Heart Sound using Variational Mode Decomposition, IEEE Trans. Instrumentation and Measurement, vol. 67, no. 7, pp. 1713-1721, 2018.
+
+Biswajit Kar, Anirban Mukherjee, and Pranab K. Dutta; Stroke Point Warping based Reference Selection and Verification of Online Signature, IEEE Trans. Instrumentation and Measurement, vol. 67, no. 1, pp. 2-11, 2018.
+
+
+Priya Ranjan Muduli
+,
+Atindra Kanti Mandal
+, and Anirban Mukherjee; An Anti-Noise-Folding Algorithm for the Recovery of Biomedical Signals from Noisy Measurements, IEEE Trans. Instrumentation and Measurement, vol. 66, no. 11, pp. 2909-2916, 2017.
+
+
+Priya Ranjan Muduli
+and Anirban Mukherjee; A Subspace Projection-based Joint Sparse Recovery Method for Structured Biomedical Signals, IEEE Trans. Instrumentation and Measurement, vol. 66, no. 2, pp. 234-242, 2017.
+
+
+
+Selected Conference Papers
+
+Complete List
+
+V Vakamullu, S Trivedy, M Mishra, A Mukherjee; Real-Time Heart Murmur Classification using Attention Based Deep Learning Approach, 2022 IEEE International Instrumentation and Measurement Technology Conference (I2MTC), 16-19 May, 2022, Ottawa, Canada.
+V Vakamullu, S Trivedy, M Mishra, A Mukherjee; Convolutional Neural Network Based Heart Sounds Recognition on Edge Computing Platform, 2022 IEEE International Instrumentation and Measurement Technology Conference (I2MTC), 16-19 May, 2022, Ottawa, Canada.
+V Vakamullu, S Trivedy, M Mishra, A Mukherjee; Convolutional Neural Network Based Heart Sounds Recognition on Edge Computing Platform, 2022 IEEE International Instrumentation and Measurement Technology Conference (I2MTC), 16-19 May, 2022, Ottawa, Canada.
+Akhilesh Kumar, and Anirban Mukherjee; Improvement in Localization of a Moving Vehicle using K-means Clustering, accepted in  2020 IEEE International Instrumentation and Measurement Technology Conference (I2MTC 2020), 25-28 May, 2020, Dubrovnik, Croatia.
+Sudipto Trivedy, Manish Goyal, and Anirban Mukherjee; Microphone based Smartphone enabled Spirometry Data Augmentation using Information Maximizing Generative Adversarial Network, accepted in  2020 IEEE International Instrumentation and Measurement Technology Conference (I2MTC 2020), 25-28 May, 2020, Dubrovnik, Croatia.
+Supratim Manna, Jessy R. Khonglah, Anirban Mukherjee and Goutam Saha; Kernelized Graph-based Multi-view Clustering on High Dimensional Data, accepted in National Conference on Communications 2020, (NCC 2020),  21-23 February, 2020, IIT Kharagpur, India.
+Supratim Manna, Jessy R. Khonglah, Anirban Mukherjee and Goutam Saha; Low-Rank Kernelized Graph-based Clustering Using Multiple Views, accepted in National Conference on Communications 2020, (NCC 2020),  21-23 February, 2020, IIT Kharagpur, India.
+MD. Afaque Azam, Anirban Mukherjee and Amit Dutta; Effect of Gaussian Correlated Channel on Uplink Channel Estimation for Massive MIMO with Nested Array at the Base Station, accepted in National Conference on Communications 2020, (NCC 2020),  21-23 February, 2020, IIT Kharagpur, India.
+Sudipto Trivedy, Manish Goyal, Madhusudhan Mishra, Narsingh Verma and Anirban Mukherjee;
+Classification of Spirometry Using Stacked Autoencoder based Neural Network, 2019 IEEE International Instrumentation and Measurement Technology Conference (I2MTC 2019), 20 - 23 May, 2019, Auckland, New Zealand.
+Akhilesh Kumar, Anirban Mukherjee and Mahendra Mandava; Estimation of Speed and Tracking of Vehicles using Radar Duet, 2019 IEEE International Instrumentation and Measurement Technology Conference (I2MTC 2019), 20 - 23 May, 2019, Auckland, New Zealand.
+Maitreya Maity, Kripasindhu Gantait, Anirban Mukherjee and Jyotirmoy Chatterjee; Visible
+Spectrum-based Classification of Malaria Blood Samples on Handheld Spectrometer, 2019 IEEE International Instrumentation and Measurement Technology Conference (I2MTC 2019), 20 - 23 May, 2019, Auckland, New Zealand.
+Madhusudhan Mishra and Anirban Mukherjee; Detection of Heart Murmurs for Imbalanced
+Dataset Using Adaptive Synthetic Sampling Approach, 2019 IEEE International Instrumentation and Measurement
+Technology Conference (I2MTC 2019), 20 - 23 May, 2019, Auckland, New Zealand.
+Madhusudhan Mishra, Sanmitra Banerjee, Anirban Mukherjee, Dennis Thomas and Sagnik Dutta; Detection of Third Heart Sound Using Variational Mode Decomposition, 2019 IEEE International Instrumentation and Measurement Technology Conference (I2MTC 2019), 20 - 23 May, 2019, Auckland, New Zealand.
+Madhusudhan Mishra, Sawon Pratiher, Sanmitra Banerjee and Anirban Mukherjee; Grading Heart Sounds through Variational Mode Decomposition and Higher Order Spectral Features, 2018 IEEE International Instrumentation and Measurement Technology Conference (I
+2
+MTC 2018), 14-17 May, 2018, Houston, USA.
+Hrishikesh Menon and Anirban Mukherjee; Iris Biometrics using Deep Convolutional Networks, 2018 IEEE International Instrumentation and Measurement Technology Conference (I
+2
+MTC 2018), 14-17 May, 2018, Houston, USA.

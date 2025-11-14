@@ -1,0 +1,154 @@
+html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"
+
+
+
+
+
+Free Web Templates by TemplateMo.com
+
+
+
+
+
+
+Home
+
+Services
+
+li><a href="http://www.templatemo.com/page/2">Gallery</a></li
+
+Team
+
+FAQ
+
+Contact
+
+
+
+end of menu
+
+
+end of header
+
+
+end of header wrapper
+
+
+
+
+
+
+
+
+
+
+Meghamala - a one stop solution to your computational needs.
+
+The IIT Kharagpur cloud gives you compute and storage with one click.
+
+Know more
+
+
+
+
+end of banner
+
+
+end of banner wrapper
+
+
+
+
+Welcome to Meghamala!
+
+Meghamala is an initiative by the Indian Institute of Technology, Kharagpur to provide on demand computational and storage resources to the institute research community. It is built using OpenStack Cloud Computing platform.
+
+Meghamala has been set up in the Computer and Informatics Centre, IIT Kharagpur. The hardware of the system includes :
+
+
+Blade Servers
+
+Rack Servers
+
+SAN Storage
+
+
+
+Please visit the various sections of this website to know more about Meghamala.
+
+
+
+
+
+
+
+
+end of content wrapper
+
+
+end of content wrapper
+
+Footer begins here
+
+
+
+
+Services
+
+
+
+Compute
+
+Storage
+
+
+
+
+
+Important links
+
+
+
+IIT Kharagpur
+
+School of IT
+
+Department of CSE
+
+Computer and Informatics Centre
+
+
+
+
+
+Contact
+
+
+
+li><a href="http://www.iitkgp.ac.in/fac-profiles/showprofile.php?empcode=aamUU&depts_name=IT">Dr. Soumya K. Ghosh</a></li>
+                    <li><a href="http://www.iitkgp.ac.in/fac-profiles/showprofile.php?empcode=bTmVS&depts_name=IT">Dr. Shamik Sural</a></li
+
+Email Meghamala
+
+
+
+
+div class="section_w180">
+			<div class="header_05">Partners</div>  
+            <div class="section_w180_content">      
+                <ul class="footer_menu_list">
+                    <li><a href="http://www.iitkgp.ac.in/" target="_parent">IIT Kharagpur</a></li>
+                    <li><a href="http://www.iitkgp.ac.in/academics/?page=acadunits&&dept=IT" target="_parent">School of Information Technology, <br> IIT Kharagpur</a></li>
+                    <li><a href="http://cse.iitkgp.ac.in/" target="_parent">Dept. of Computer Science and Engineering, <br> IIT Kharagpur</a></li>
+                </ul>
+			</div>
+        </div
+
+
+
+end of footer
+
+Free CSS Templates by TemplateMo.com
+
+
+end of footer

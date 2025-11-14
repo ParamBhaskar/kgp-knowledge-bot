@@ -1,0 +1,6 @@
+A page like this would benefit from verifications (with timestamps), otherwise it becomes difficult to know whether this information is up to date. See Yellow Pages for an example of how to verify with just your username and date. -- Amrav (talk)
+Also, instead of just saying "Yes", it would be good to explain where the facility can be found (eg. "Near main staircase next to XYZ department"). You can use {{yes|write directions here}} for this. -- Amrav (talk) 06:44, 26 December 2017 (IST)
+
+
+
+

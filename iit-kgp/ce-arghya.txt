@@ -1,0 +1,1266 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Civil Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Ghosh Dastider
+
+
+
+
+
+Amit Shaw
+
+
+
+
+
+Anirban Dhar
+
+
+
+
+
+Arghya Deb
+
+
+
+
+
+Aritra Chatterjee
+
+
+
+
+
+Ashok Kumar Gupta
+
+
+
+
+
+Bhargab Maitra
+
+
+
+
+
+Biswanath Banerjee
+
+
+
+
+
+Brajesh Kumar Dubey
+
+
+
+
+
+Damodar Maity
+
+
+
+
+
+Debarghya Chakraborty
+
+
+
+
+
+Debasis Roy
+
+
+
+
+
+Dhrubajyoti Sen
+
+
+
+
+
+Dilip Kumar Baidya
+
+
+
+
+
+Kousik Deb
+
+
+
+
+
+Kranthi Kumar Kuna
+
+
+
+
+
+Kusam Sudhakar Reddy
+
+
+
+
+
+Lingadahally S Ramachandra
+
+
+
+
+
+M Amaranatha Reddy
+
+
+
+
+
+Madhumita Paul
+
+
+
+
+
+Makarand Madhao Ghangrekar
+
+
+
+
+
+Manish Pandey
+
+
+
+
+
+Mohammad Saud Afzal
+
+
+
+
+
+Nirjhar Dhang
+
+
+
+
+
+Paramita Bhattacharya
+
+
+
+
+
+Prashanth Reddy Hanmaiahgari
+
+
+
+
+
+Puneet Kumar Patra
+
+
+
+
+
+Rajib Maity
+
+
+
+
+
+Shaikh Jahangir Hossain
+
+
+
+
+
+Shubha Verma
+
+
+
+
+
+Sudha Goel
+
+
+
+
+
+Sudhir Kumar Barai
+
+
+
+
+
+Sujit Kumar Dash
+
+
+
+
+
+Sushanta Chakraborty
+
+
+
+
+
+Troyee Tanu Dutta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Arghya Deb
+
+
+
+Professor
+
+Civil Engineering
+
+
+
+
+arghya@civil.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Discrete Elements
+
+Size  effect in concrete
+
+Micromechanics of Concrete
+
+Bio Mechanics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research is mainly on understanding concrete behaviour. Concrete, probably the most widely used structural material, can be studied at several scales. At the structural scale (meters) concrete can be regarded as an isotropic homogeneous material with material properties that represent the average properties of the heterogeneous medium. At the meso (mm) or micro (scales) however the properties are highly heterogeneous because the constituents of concrete such as sand, cement and aggregate are not uniform at these scales. How does this heterogeneity influence the strength of concrete structures, their modes of damage and failure, and their short term and long term (creep) response to loading? How does heterogeneity affect the “size effect” in concrete: the fact that a cylinder of diameter 0.15 m and height 0.3 m has considerably higher compressive strength than a concrete column of diameter 1.5 m and height 3.0 m, even when the composition of the concrete used is identical in both specimens? We try to use a variety of numerical and analytical tools to try to answer these questions. My research interests also include fatigue behaviour of concrete and steel, the impact response of structures and developing efficient computer programs to model multi-scale behaviour.
+
+
+All Publications
+
+
+Effect of material fabric on gravity flow in fresh concrete
+by
+Anjneya K., Deb A.  International Journal of Solids and Structures 316 1-25 (2025)
+
+A discrete element implementation for concrete: particle generation, contact calculations, packing under gravity and modeling material response
+by
+Dandapat R., Ghosh S. , Deb A.  Granular Matter 20 1-37 (2018)
+
+A meso structure based yield stress for fresh concrete
+by
+Anjneya K., Deb A.  International Journal of Mechanical Sciences 288 - (2025)
+
+A fast and accurate adaptive dynamic relaxation technique for discrete element analysis of granular media
+by
+Mukherjee S., Deb A.  Powder Technology 457 - (2025)
+
+Multi-surface Plasticity for Concrete Subjected to Fire: A Spectral Decomposition-Based Approach
+by
+Sahabhaumik A., Varkey G. , Deb A.  Journal of Engineering Mechanics, ASCE 150 1-15 (2024)
+
+Moisture-insensitive procedure for determining the air void distribution in concrete
+by
+Chatterjee S., Deb A.  Journal of Materials in Civil Engineering, ASCE 37 1-18 (2024)
+
+The role of material fabric in confined concrete
+by
+Ghosh S., Deb A.  International Journal for Numerical and Analytical Methods in Geomechanics 46 1-35 (2022)
+
+Role of material fabric in flexural failure in concrete
+by
+Ghosh S., Deb A.  Journal of Engineering Mechanics, ASCE 149 1-21 (2021)
+
+The role of material fabric in concrete under uniaxial compression
+by
+Ghosh S., Deb A.  International Journal of Solids and Structures 226-227 - (2021)
+
+Influence of aggregate geometry and material fabric on tensile cracking in concrete
+by
+Ghosh S., Deb A. , Dhang N.  Engineering Fracture Mechanics 239 1-32 (2020)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of a rehabilitation scheme for foundation of a 2650t forging press at NGF section of Metal and Steel Factory, Ishapore.
+YANTRA INDIA LIMITED
+Review and Update of the Master Plan for the IIT Kharagpur campus
+IIT KHARAGPUR
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Fabrication and Modelling of a Composite Antenna Reflector
+ISRO, IIT KHARAGPUR CELL
+Optimization of High-Speed Railway viaduct design
+HSR INNOVATION CENTRE
+Quality Investigation of Materials
+Various Government and Non-Government Organisations
+Vetting of remediation measures for disstrssed KMRC tunnels at Bowbazar, Kolkata
+KOLKATA METRO RAIL CORPORATION LIMITED
+Waste fiber or textile fiber reinforced greener engineered cementitious composites - A replacement of conventional concrete for sustainable infrastructure
+Ministry of Textile, GoI
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Arjun P V
+
+Area of Research:
+Pavement Engineering
+
+
+
+
+
+Avishek Sahabhaumik
+
+Area of Research:
+Concrete behaviour under Fire
+
+
+
+
+
+Galipelli Rajkumar
+
+Area of Research:
+Pavement Engineering
+
+
+
+
+
+Jayashree Sengupta
+
+Area of Research:
+Concrete
+
+
+
+
+
+Kumar Anjneya
+
+Area of Research:
+Concrete Behaviour
+
+
+
+
+
+Majji Swathi Sudharsini
+
+Area of Research:
+Pavement Engineering
+
+
+
+
+
+Prithwish Bhandari
+
+Area of Research:
+Concrete FRP Interface Study
+
+
+
+
+
+Sangeerth K Babu
+
+Area of Research:
+Flowability of concrete
+
+
+
+
+
+Shashwati Sen
+
+Area of Research:
+Mechanical Imaging
+
+
+
+
+
+Shaunak Chatterjee
+
+Area of Research:
+Concrete Behaviour
+
+
+
+
+
+Subham Mukherjee
+
+Area of Research:
+Concrete Behaviour
+
+
+
+
+
+Sushant Saurabh
+
+Area of Research:
+Composites Fabrication
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Effect of material fabric on gravity flow in fresh concrete
+by
+Anjneya K., Deb A. International Journal of Solids and Structures 316 1-25 (2025)
+
+Nanoindentation fatigue response of surface grinding-induced ultrafine grains in low-carbon ferritic steel
+by
+Bhandari K. K., Rai G.  J., Mandal A. , Deb A. , Paul S. , Chakrabarti D. Materials Today Communication 43 111573- (2025)
+
+A fast and accurate adaptive dynamic relaxation technique for discrete element analysis of granular media
+by
+Mukherjee S., Deb A. Powder Technology 457 - (2025)
+
+A meso structure based yield stress for fresh concrete
+by
+Anjneya K., Deb A. International Journal of Mechanical Sciences 288 - (2025)
+
+Crack-tip gradient microstructure: Formation and influence on impact toughness behavior of low-carbon ferritic steel
+by
+Bhandari K.K., Mandal A., Sk M.B., Karani A., Gandhi D., Deb A., Chakrabarti D. Materials Science and Engineering: A 930 - (2025)
+
+Moisture-insensitive procedure for determining the air void distribution in concrete
+by
+Chatterjee S., Deb A. Journal of Materials in Civil Engineering, ASCE 37 1-18 (2024)
+
+Multiscale modeling of multiwalled carbon nanotube-reinforced polymer matrix nanocomposites and experimental validation
+by
+Saurabh S., Chakladar N.D., Deb A., Sharma N.K. Polymer Composites  - (2024)
+
+Multi-surface Plasticity for Concrete Subjected to Fire: A Spectral Decomposition-Based Approach
+by
+Sahabhaumik A., Varkey G. , Deb A. Journal of Engineering Mechanics, ASCE 150 1-15 (2024)
+
+Effect of polymer dispersion characteristics and incorporation methodology on properties of cement asphalt mortar for high-speed rail slab track system
+by
+Reddy M. A., Kuna K.  K., Deb A. , Reddy B.  R. Construction and Building Materials, 449 - (2024)
+
+Efficient mix design of one-part alkali-activated concrete using packing density method and its optimization through Taguchi-GRA
+by
+Sengupta J., Dhang N., Deb A. Construction and Building Materials 438 - (2024)
+
+Influence of Asphalt Emulsion Formulation Parameters on the Fluidity of Cement Asphalt Mortar for High-Speed Rail Tracks
+by
+Banapuram R.R., Andiyappan T., Kuna K.K., Reddy M.A., Deb A. Transportation Research Record  - (2024)
+
+A cost-effective slag-based mix activated with soda ash and hydrated lime: A pilot study
+by
+Sengupta J., Dhang N., Deb A. Practice Periodical on Structural Design and Construction 29 - (2024)
+
+Uncertainty propagation in discrete element models using PDEM
+by
+Anjneya K., Deb A. Structures 57 (1) 1-10 (2023)
+
+The role of material fabric in confined concrete
+by
+Ghosh S., Deb A. International Journal for Numerical and Analytical Methods in Geomechanics 46 1-35 (2022)
+
+Computational fluid dynamics modeling of multicomponent elastomeric complex profile while flowing through extrusion die
+by
+Sharma S., Goswami D. , Goswami M. , Deb A. , Pradhan B. , Chattopadhyay S. Chemical Engineering Journal 451 1-17 (2022)
+
+Structural deformation/instability of the co-extrudate rubber profiles due to die swell: Experimental and CFD studies with 3D models
+by
+Sharma S., Goswami M., Deb A., Padhan B., Chattopadhyay S. Chemical Engineering Journal 424 - (2021)
+
+Role of material fabric in flexural failure in concrete
+by
+Ghosh S., Deb A. Journal of Engineering Mechanics, ASCE 149 1-21 (2021)
+
+Probability of Fire During Rapid Opening of a StuckClose Ball Valve in Gaseous Oxygen System , Flammability and Sensitivity of Materials in OxygenEnriched Atmospheres,
+by
+Chowdhury K., Deb A. , Saha A. 15th Volume, ASTM STP 1626, ASTM International, PA, USA 15 - (2021)
+
+The role of material fabric in concrete under uniaxial compression
+by
+Ghosh S., Deb A. International Journal of Solids and Structures 226-227 - (2021)
+
+FRP Confined Hollow Concrete Columns under Axial Compression: a comparative assessment
+by
+Jamatia R., Deb A. Composite Structures 236 1-11 (2020)
+
+Influence of aggregate geometry and material fabric on tensile cracking in concrete
+by
+Ghosh S., Deb A. , Dhang N. Engineering Fracture Mechanics 239 1-32 (2020)
+
+An approach to design extrusion dies for complex shaped rubber profiles using finite element analysis
+by
+Sharma S., Sarkar K. , Goswami M. , Deb A. , Dcunha S. , Chattopadhyay S. Journal of Manufacturing Processes 57 700-711 (2020)
+
+Bending induced anisotropy in properties: A mechanistic study
+by
+Mandal A., Syed B., Bhandari K.K., Bhattacharya B., Deb A., Singh S.B., Chakrabarti D. Materials Science and Engineering A 788 - (2020)
+
+Mesoscale Model for FRP-Confined Concrete
+by
+Ghosh S., Deb A. ASCE Journal of Materials in Civil Engineering 32 1-19 (2020)
+
+Numerical investigation of ballistic performance of shear thickening fluid (STF)-Kevlar composite
+by
+Sen S., Jamal M.  B., Shaw A. , Deb A. International Journal of Mechanical Sciences 164 105174- (2019)
+
+Cold-bending of linepipe steel plate to pipe, detrimental or beneficial?
+by
+Mandal A., Badirujjaman S. , Bhandari K. , Bhattacharya B. , Deb A. , Singh S.  B., Chakrabarti D. Materials Science and Engineering A 746 58-72 (2019)
+
+Tailoring the crack-tip microstructure: A novel approach
+by
+Bhandari K. K., Mandal A. , Sk M.  B., Deb A. , Chakrabarti D. Philosophical Magazine Letters 99 58-72 (2019)
+
+Optimum rib design in TMT rebars to enhance fatigue life while retaining bond strength
+by
+Majumdar S., Ali R., Kumar A., Deb A. Journal of Materials in Civil Engineering 30 - (2018)
+
+A discrete element implementation for concrete: particle generation, contact calculations, packing under gravity and modeling material response
+by
+Dandapat R., Ghosh S. , Deb A. Granular Matter 20 1-37 (2018)
+
+Effect of meso-structure on strength and size effect in concrete under compression
+by
+Rangari S., Murali K., Deb A. Engineering Fracture Mechanics 195 162-185 (2018)
+
+Effect of meso-structure on strength and size effect in concrete under tension
+by
+Murali K., Deb A. International Journal for Numerical and Analytical Methods in Geomechanics 42 181-207 (2018)
+
+Size Effect in FRP-Confined Concrete under Axial Compression
+by
+Jamatia R., Deb A. ASCE Journal of Composites for Construction 21 1-15 (2017)
+
+Optimum Rib Design in TMT Rebars to Enhance Fatigue Life While Retaining Bond Strength
+by
+Majumdar S., Ali R. , Kumar A. , Deb A. ASCE Journal of Materials in Civil Engieering 30 1-15 (2017)
+
+Conferences
+
+An Inverse Approach for Characterization of Concrete-FRP Interface Using Surface Measurement
+by
+Bhandari P., Banerjee B., Deb A. Lecture Notes in Civil Engineering 543 LNCE 561-570 (2025)
+
+Adaptive Dynamic Relaxation for Discrete Element Modelling of Concrete
+by
+Mukherjee S., Deb A., Anjneya K. Lecture Notes in Civil Engineering 550 LNCE 239-247 (2025)
+
+Investigating the structural deformation of the extrudate during the processing and simulation of an extrusion die for polymeric products
+by
+Sharma S., Deb A. , Chattopadhyay S. APM 2022  - (2022)
+
+A Review of the Discrete Element Method for Modelling the Rheology of Fresh Concrete
+by
+Anjneya K., Deb A. Lecture Notes in Mechanical Engineering  81-95 (2022)
+
+An investigation of polymeric extrudate rheological behaviour using a computational method
+by
+Sharma S., Deb A. , Chattopadhyay S. 7th Edition of International Conference on Polymer Science and Technology  - (2021)
+
+An investigation of structural deformation on elastomeric profiles during extrusion process using finite element analysis
+by
+Sharma S., Deb A. , Chattopadhyay S. Global conference on advances in polymer science & nanotechnology  - (2021)
+
+Investigation of Structural Instability of Polymeric Extrudate During Processing Using Computational Method
+by
+Sharma S., Deb A. , Chattopadhyay S. International elastomer conference  - (2021)
+
+Design and development of polymeric extrusion die
+by
+Sharma S., Deb A. , Chattopadhyay S. 12th Asia Pacific Conference on Polymer Science and Engineering  - (2021)
+
+Study the effects of die swell on shape and dimension of the co- extrudate elastomeric profile using a computational method
+by
+Sharma S., Deb A. , Chattopadhyay S. Advancements in Polymeric Materials (APM)  - (2021)
+
+An Approach to investigate the effect of rheology during polymer extrusion using computational method
+by
+Sharma S., Deb A. , Chattopadhyay S. Complex Fluid 2021  - (2021)
+
+An Investigation of Overall Deformation due to Die-swell during Manufacturing of Extrudate Rubber Product Using Finite Element Analysis
+by
+Sharma S., Deb A. , Chattopadhyay S. APM 20  - (2020)
+
+Predicting the Effect of Rheology in Rubber Extrusion using Finite Element Method (Awarded First Position)
+by
+Sharma S., Deb A. , Chattopadhyay S. NRC 2019, Kolkata  - (2019)
+
+Article in Periodical
+
+An Approach to Design Extrusion Dies for Complex Shaped Rubber Profiles Using Finite Element Analysis
+by
+Sharma S., Deb A. , Chattopadhyay S. Rubber India - Sept 2020 Issue  - (2020)
+
+Symposium
+
+Predicting the Deformation Behaviour of the Extrudate during manufacturing of Complex Rubber Profiles using Finite Element Analysis
+by
+Sharma S., Deb A. , Chattopadhyay S. e-poster conference on COMSE  - (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+STUDY OF FAILURE AND DEBONDING IN CONCRETE
+COUPLED TEMPERATURE DISPLACEMENT ANALYSIS OF GLASS MELTING IN A PLATINUM POT
+A NUMERICAL AND EXPERIMENTAL STUDY OF FRP ENHANCED CONCRETE
+Optimization of RIB pattern on steel rebars to achieve enhanced fatigue-Life and good bond-strength
+Empowerment of village youth through mud block making (SGFSS)
+Assessment for Rail Bridge Pier Damage
+Safety Assessment of Science Centre Building
+Size effect in unconfined and weekly confined cylindrical concrete columns
+Structural Soundness of Hospital Building, Purulia
+Strength Test of Materials used in the Girder including its In-situ Strength R.C.C. Bridge Over Kalnagini Branch Canal Near Narsingh Ashram, Kakdwip and South 24-Parganas
+Comparative Strength Evaluation of New Cement
+Bond Strength Testing of TMT Rebar
+Effect of Rib Profile on Fatigue and Bond Strength of TMT Bars Produced at Tata Steel Ltd., Jamshedpur
+Finite element analysis of haunched foundation for power transmission towers
+Assessment of concrete durability requirements at transmission tower locations of Kerala State Electricity Board along coastline in Palakkad District
+Investigation of Concrete in Pier Cap of Pier P-142 in the New Garia-Airport Corridor of Kolkata Metro Railway Line; Proposal of Retrofitting Scheme for the Pier Cap, and Vetting the Design thereof
+Indigenous Development of Cement Asphalt Mortar (CAM) for High Speed Railway Track
+Developing Swarm Robotic System and Hybrid Construction Method to Facilitate Concrete 3D Printing for Building Construction
+Design and Evaluation of Mixes Containing Steel Slag of TATA Aggreto and TATA Nirman for Lean and Previous Concrete Blocks
+Quality Investigation of Material
+Review and Technical approval of corrugated web beam structure
+A finite element tool for temperature control during mass concreting
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Advice on Rehabilitation-Refurbishment of Brick Sewer from Moulali to Palmers Bridge Pumping Station, Kolkata
+ASSESSMENT OF TUNNEL DISTRESS
+Bogie Design, Vehicle Dynamics & Rail - Wheel Traction Control Towards Improved Safety and Comfort and Reduction in Running Costs for Metro Coaches (UAY_I_IITKGP_004)
+Centre of Railway Research At IIT Kharagpur
+CHECKING THE SOUNDNESS OF CIVIL FOUNDATION OF LRP CRUSHER OF NOAMUNDI
+Creep and warping (including gauge widening) analysis of hot-running loco wheels towards development of design guidelines against gauge widening
+Development of provisions for design of steel concrete railway bridge for normal speed and special provision for high speed passenger traffic
+Effect of Interfacial Gaps in FRP Strengthened Structural Components: An Experimental/Numerical Study
+Evaluation of Design and Drawing of RCC Platform Shelter for Platform No. 2 and 3 of Shalimar Station in Connection with Proposed Development of Coaching Terminal and Provision of Essential Passenger Amenities Work at Shalimar Station
+Feasibility Study for Removal of the Existing Lock Gate and Dredging for Optimal Utilization of Haldia Port Cargo Handling Facilities
+Health Assessment of Existing OHRs of Sarenga Block under Bankura District
+Low Cost Housing, Solar Cooking and Toilet Block Development
+Proof Check of Bridge (Br. 89-Jharsuguda Project Rectification Proposal
+Proof Checking of Structural Design and Drawings of ROB at Bandel Carshed and Adi-Saptagram on GT Road
+Proof Checking of Structural Design for Proposed Construction of 2400 Seater Capacity Auditorium Under Dhana Dhanye Project at Alipore, Kolkata - 700 027
+Quality investigation of material
+Seismic Vulnerability Assessment of building types in India
+Slope stabilization at km65.68 of NH44A near Tlakshi village in northern Tripura
+Static and Fatigue Analysis of Bogie Frame
+Survey Study about the health condition of Main Building of West Bengal Legislative Assembly House
+Technical Assistance with Respect to Different Type of Testing on Concrete, TMT Bar Sample and Checking of Design Aspect of Collapse Overhead Reservoir at Gargoria Mouza, Sarenga Block, Bankura District
+Third Party Inspection of retrofitting, re-structuring & Interior Decoration works of KGB, New Delhi
+Third Party Inspection of the construction of Pravasi Bharatiya Kendra
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Khilesh Kumar Bhandari (2024)
+
+Area of Research:
+Effect of local microstructure on the mechanical properties of steel
+
+Thesis Title:
+Exploring the Role of Local Microstructures on the Mechanical Behavior of Low-Carbon Ferritic Steel
+
+
+
+
+
+Ramkrishna Dandapat (2015)
+
+Area of Research:
+Structural Engineering
+
+Thesis Title:
+A meso-mechanics based study of concrete:modelling static and erosive failure
+
+
+
+
+
+Rimen Jamatia (2018)
+
+Area of Research:
+STRUCTURAL ENGINEERING
+
+Thesis Title:
+Effect of Specimen Size and Interfacial Imperfections on Strength in FRP Confined Concrete Columns
+
+
+
+
+
+Sabita Dash (2024)
+
+Area of Research:
+Characterisation of Concrete structural elements
+
+Thesis Title:
+Evaluation of Sea Sand as an Alternative Natural Fine Aggregate in Concrete
+
+
+
+
+
+Saubhagya Kumar Panigrahi (2015)
+
+Area of Research:
+Structural Engineering
+
+Thesis Title:
+BEHAVIOUR OF SHEAR DEFICIENT REINFORCED CONCRETE BEAMS STRENGTHENED WITH FIBRE REINFORCED PLASTIC
+
+
+
+
+
+Subha Ghosh (2021)
+
+Area of Research:
+Mechanics of Concrete
+
+Thesis Title:
+The Effect of Meso-Geometry and Material Fabric on Macro Response in Concrete
+
+
+
+
+
+Sujit Sharma (2022)
+
+Area of Research:
+Design and Simulation of Molds and Dies for Rubber Products
+
+Thesis Title:
+CFD Modeling for Predicting the Flow Behavior of Filled EPDM Rubber Compound during Extrusion: An Approach to Optimize the Die Design for Complex Automotive Profiles
+
+
+
+MS
+Students
+
+
+
+Rudroneel Manna (2021)
+
+Area of Research:
+FRP Concrete Composite Systems
+
+Thesis Title:
+Investigation of Interfacial and Inter-Laminar Air Voids in FRP Wrapped Concrete Structures using Infra-Red Thermography
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+7
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

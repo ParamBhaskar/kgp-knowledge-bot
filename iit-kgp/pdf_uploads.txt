@@ -1,0 +1,120 @@
+DEBUG-VIEW START 3 APPPATH/Views/vw_pdfview.php
+
+DEBUG-VIEW START 1 APPPATH/Views/header.php
+
+html
+
+
+
+
+
+
+Technology Co-operative Credit Society Limited, IIT Kharagpur-721302
+
+
+
+
+
+
+
+
+
+Home
+
+Team
+
+About
+
+Rules Regulations
+
+Gallery
+
+Downloads
+
+
+
+
+Night Mode
+
+
+
+
+
+
+DEBUG-VIEW ENDED 1 APPPATH/Views/header.php
+
+
+
+Document Viewer
+
+
+
+Select PDF file
+
+
+Emergency-Loan.pdf
+
+FestAdv-2025.pdf
+
+LongTerm-Loan.pdf
+
+NewMembership.pdf
+
+Share-Purchase.pdf
+
+
+
+
+Document 1
+
+Selected PDF Name
+
+
+
+
+
+Previous
+
+
+
+Page:
+1
+/
+
+
+
+Download
+
+Next
+
+
+
+
+
+
+
+
+
+DEBUG-VIEW START 2 APPPATH/Views/footer.php
+
+
+
+Disclaimer
+:  Information on this website is provided for immediate reference only. For accurate and up-to-date details, please verify directly at our office.
+
+© Technology Co-operative Credit Society, IIT Kharagpur
+This website is
+currently
+maintained & administered by
+D Durga Prasad
+, email: ddprasad@gmail.com
+
+
+
+
+
+-------------------------------------------------------------
+
+DEBUG-VIEW ENDED 2 APPPATH/Views/footer.php
+
+DEBUG-VIEW ENDED 3 APPPATH/Views/vw_pdfview.php

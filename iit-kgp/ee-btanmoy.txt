@@ -1,0 +1,1257 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+Associate Professor
+
+Electrical Engineering
+
+
++91-3222-283052
+
+
+btanmoy@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Modular Multilevel Converters
+
+Power Converters for HVDC and FACTS
+
+Traction Propulsion System
+
+Grid Integration of Offshore Wind Farm
+
+Hybrid Power Plant
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+We work in the field of synchronized pulse width modulation techniques for voltage source inverter with the target areas of traction drives and medium voltage drives. Also, we are working towards topology and control of Modular Multilevel Converter for High Voltage DC Transmission and motor drives application.
+
+
+
+All Publications
+
+
+Capacitor Voltage Ripple Optimization in Modular Multilevel Converter Using Synchronous Reference Frame Energy Ripple Controller
+by
+Samajdar D., Bhattacharya T.  IEEE Transactions on Power Electronics 37 7883-7895 (2022)
+
+Improved flux estimation and stator-resistance adaptation scheme for sensorless control of induction motor
+by
+T. Bhattacharya and L. Umanand  IEE Proceedings Electric Power Applications vol. 153, no. 6 911-920 (2006)
+
+A Transformerless DC DC Modular Multilevel Converter for Hybrid Interconnections in HVDC
+by
+Dey S., Bhattacharya T.  IEEE Transactions on Industrial Electronics 68 5527-5536 (2021)
+
+Submodule Capacitor Voltage Regulation of Modular Multilevel Converter Based Traction Propulsion System With Medium Frequency Isolation
+by
+Purkayastha B., Bhattacharya T.  IEEE Transactions on Industry Applications 57 904-914 (2021)
+
+Optimum Injection of Second Harmonic Circulating Currents for Balancing Capacitor Voltages in Hybrid MMC during Reduced DC Voltage Conditions
+by
+Bandaru T., Samajdar D. , Varma  .  S., Bhattacharya T. , Chatterjee D.  IEEE Transactions on Industry Applications 56 1649-1660 (2020)
+
+Phase-Shifted Carrier-Based Synchronized Sinusoidal PWM Techniques for a Cascaded H-Bridge Multilevel Inverter
+by
+Sahoo S. K., Bhattacharya T.  IEEE Transactions on Power Electronics 33 513-524 (2018)
+
+Field Weakening Strategy for a Vector-Controlled Induction Motor Drive Near the Six-Step Mode of Operation
+by
+S. K. Sahoo and T. Bhattacharya  IEEE Transactions on Power Electronics vol. 31, no. 4 3043-3051 (2016)
+
+Rotor Flux-Oriented Control of Induction Motor With Synchronized Sinusoidal PWM for Traction Application
+by
+S. K. Sahoo and T. Bhattacharya  IEEE Transactions on Power Electronics vol. 31, no. 6 4429-4439 (2016)
+
+Composite Energy Storage SyHaihua Zhou, Tanmoy Bhattacharya, Duong Tran, Tuck Sing Terence Siew, and Ashwstem Involving Battery and Ultracapacitor With Dynamic Energy Management in Microgrid Applications
+by
+Haihua Zhou, Tanmoy Bhattacharya, Duong Tran, Tuck Sing Terence Siew, and Ashwin M. Khambadkone  IEEE Transactions on Power Electronics vol. 26, no.3 923-930 (2011)
+
+Rotor position estimator for stator flux oriented sensorless control of slip ring induction machine
+by
+T. Bhattacharya and L. Umanand  IET Proceedings Electric Power Applications vol. 3, no. 1 67-76 (2009)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Controller Development for MMC based Power Supply for Nuclear Fusion Experiments
+Department of Atomic Energy (DAE)
+Design and Implementation of DC-DC Chopper Based Traction Motor Drive
+INDIAN RAILWAY, Ministry of Railways
+Development of the controller for back-to-back converter system
+Veeral Controls P. Ltd.,
+Prototype Development of a Portable DC Hipot Tester Emphasizing Precision High-Voltage DC Generation (40kV-80kV)
+MEGGER INSTRUMENTS INDIA PRIVATE LIMITED
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Design and Development of Control Software for IGBT based Three Phase Traction Drive for Kolkata Metro
+Bharat Heavy Electricals Limited (BHEL)
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Deepak Verma
+
+Area of Research:
+Power Electronic Converter for Hybrid Electric Vehicle
+
+
+
+
+
+Kumar Saurabh
+
+Area of Research:
+MMC based High-Power, Medium Voltage Converter
+
+
+
+
+
+Rydham Agarwal
+
+Area of Research:
+Modular Multilevel Converter
+
+
+
+
+
+Sakshi Singh
+
+Area of Research:
+HVDC Collection System for Offshore Wind Farm
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+A Reliable Scheme for Full-Range of Reduced DC-Link Voltage Operation of Hybrid MMC With Zero Voltage Ride Through
+by
+Samajdar D., Bhattacharya T. IEEE Transactions on Power Delivery 40 558-569 (2025)
+
+AC and DC Fault Ride-Through Strategies for Hybrid MMC Based HVDC Link and Interaction With Multimachine Power System Dynamics
+by
+Bandaru T., Bhattacharya T. , Chatterjee D. IEEE Transactions on Industry Applications 60 5790-5802 (2024)
+
+Increase of Effective Switching Frequency of Parallel Connected Two-level Inverters in High Voltage STATCOM Application Using A Current Based Reduced Sorting Algorithm
+by
+Roy C., Bhattacharya T. , Chatterjee D. IEEE Transactions on Industry Applications 60 719-729 (2024)
+
+A Modular DC-DC Converter as a Hybrid Interlink between Monopolar VSC and Bipolar LCC-based HVDC Links and Fault Management
+by
+Dey S., Bhattacharya T. , Samajdar D. IEEE Transactions on Industry Applications 59 4342-4352 (2023)
+
+An Economic Hybrid Shunt Compensator for Power Factor Correction and Mitigation of Large Unbalance as in HV Traction Distribution System
+by
+Roy C., Chatterjee D. , Bhattacharya T. IEEE Transactions on Industry Applications 59 5989-5999 (2023)
+
+Control of a Hybrid Shunt FACTS Compensator for Voltage Collapse Prevention in Interconnected EHV Power Transmission Systems
+by
+Roy C., Chatterjee D. , Bhattacharya T. IEEE Journal of Emerging and Selected Topics in Industrial Electronics 4 538-548 (2023)
+
+Operation of a Modular DC-DC Converter for Hybrid interconnection of monopolar and bipolar HVDC Link
+by
+Dey S., Bhattacharya T. IEEE Transactions on Industry Applications 58 4943-4954 (2022)
+
+Capacitor Voltage Ripple Optimization in Modular Multilevel Converter Using Synchronous Reference Frame Energy Ripple Controller
+by
+Samajdar D., Bhattacharya T. IEEE Transactions on Power Electronics 37 7883-7895 (2022)
+
+Simplified Approach for Acquisition of Submodule Capacitor Voltages of Modular Multilevel Converter using Low Sampling Rate Sensing and Estimation
+by
+Purkayastha B., Bhattacharya T. IEEE Transactions on Power Electronics 37 13428-13438 (2022)
+
+A Transformerless DC DC Modular Multilevel Converter for Hybrid Interconnections in HVDC
+by
+Dey S., Bhattacharya T. IEEE Transactions on Industrial Electronics 68 5527-5536 (2021)
+
+Submodule Capacitor Voltage Regulation of Modular Multilevel Converter Based Traction Propulsion System With Medium Frequency Isolation
+by
+Purkayastha B., Bhattacharya T. IEEE Transactions on Industry Applications 57 904-914 (2021)
+
+Optimum Injection of Second Harmonic Circulating Currents for Balancing Capacitor Voltages in Hybrid MMC during Reduced DC Voltage Conditions
+by
+Bandaru T., Samajdar D. , Varma  .  S., Bhattacharya T. , Chatterjee D. IEEE Transactions on Industry Applications 56 1649-1660 (2020)
+
+A Reduced Switching Frequency Sorting Algorithm for Modular Multilevel Converter With Circulating Current Suppression Feature
+by
+Samajdar D., Bhattacharya T. , Dey S. IEEE Transactions on Power Electronics 34 10480-10491 (2019)
+
+Phase-Shifted Carrier-Based Synchronized Sinusoidal PWM Techniques for a Cascaded H-Bridge Multilevel Inverter
+by
+Sahoo S. K., Bhattacharya T. IEEE Transactions on Power Electronics 33 513-524 (2018)
+
+Rotor Flux-Oriented Control of Induction Motor With Synchronized Sinusoidal PWM for Traction Application
+by
+S. K. Sahoo and T. Bhattacharya IEEE Transactions on Power Electronics vol. 31, no. 6 4429-4439 (2016)
+
+Field Weakening Strategy for a Vector-Controlled Induction Motor Drive Near the Six-Step Mode of Operation
+by
+S. K. Sahoo and T. Bhattacharya IEEE Transactions on Power Electronics vol. 31, no. 4 3043-3051 (2016)
+
+Composite Energy Storage SyHaihua Zhou, Tanmoy Bhattacharya, Duong Tran, Tuck Sing Terence Siew, and Ashwstem Involving Battery and Ultracapacitor With Dynamic Energy Management in Microgrid Applications
+by
+Haihua Zhou, Tanmoy Bhattacharya, Duong Tran, Tuck Sing Terence Siew, and Ashwin M. Khambadkone IEEE Transactions on Power Electronics vol. 26, no.3 923-930 (2011)
+
+Multi Phase Bidirectional Fly-Back Converter Topology for Hybrid Electric Vehicles
+by
+T. Bhattacharya, V. Shriganesh Giri, K. Mathew and L. Umanand IEEE Transactions Indusrial Electronics vol. 56, no. 1 78-84 (2009)
+
+Negative sequence compensation within fundamental positive sequence reference frame for a stiff micro grid generation in a wind power system using slip ring induction machine
+by
+T. Bhattacharya and L. Umanand IET Proceedings Electric Power Applications vol. 3, no. 6 520-530 (2009)
+
+Rotor position estimator for stator flux oriented sensorless control of slip ring induction machine
+by
+T. Bhattacharya and L. Umanand IET Proceedings Electric Power Applications vol. 3, no. 1 67-76 (2009)
+
+Three-level inverter scheme with reduced power device count for an induction motor drive with common-mode voltage elimination
+by
+S. Figarado, T. Bhattacharya, G. Mondal and K. Gopakumar IET Proceedings Power Electronics vol. 1, no. 1 84-92 (2008)
+
+Improved flux estimation and stator-resistance adaptation scheme for sensorless control of induction motor
+by
+T. Bhattacharya and L. Umanand IEE Proceedings Electric Power Applications vol. 153, no. 6 911-920 (2006)
+
+Conferences
+
+A Modified HVAC Wind Energy Collection System Without Offshore Substation
+by
+Singh S., Chatterjee D. , Bhattacharya T. 2024 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2024)
+
+A Platform-less Voltage Sourced HVDC Collection System for Offshore Windfarms using Series-Connected Distributed Diode Rectifiers
+by
+Singh S., Chatterjee D. , Bhattacharya T. 2024 IEEE Energy Conversion Congress and Exposition (ECCE)  501-507 (2024)
+
+Hexverter Based Medium Voltage Fast-Charger with Medium Frequency Isolation
+by
+Agarwal R., Bhattacharya T. 2024 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2024)
+
+A Platform-less Voltage-Sourced Wind Energy Collection System for Offshore Wind Farms Using Single Active Bridge (SAB) Converters
+by
+Singh S., Chatterjee D. , Bhattacharya T. 2024 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2024)
+
+Reduced Switching Frequency Operation of Parallel Connected Two-level Inverters with Isolated DC-links for STATCOM Application
+by
+Roy C., Bhattacharya T. , Chatterjee D. 2023 IEEE IAS Global Conference on Renewable Energy and Hydrogen Technologies (GlobConHT)  1-6 (2023)
+
+A Communication-less Voltage Balancing Strategy for Modular Isolated DC-DC Converter Based Platform-less Offshore Windfarm
+by
+Singh S., Chatterjee D. , Bhattacharya T. 2023 IEEE IAS Global Conference on Renewable Energy and Hydrogen Technologies (GlobConHT)  1-7 (2023)
+
+Fault Ride-through Operation Using an MMC based 12-Pulse DAB in Platform-less DC Collection System for Offshore Wind Farms
+by
+Singh S., Chatterjee D. , Bhattacharya T. 2023 IEEE Energy Conversion Congress and Exposition (ECCE)  280-287 (2023)
+
+Hierarchical Control for Energy Management in a Wind-Solar-Battery Based Hybrid Power Plant
+by
+Kumar D., Shadab M. , Bhattacharya T. , Chatterjee D. , Singh S. 2023 IEEE Energy Conversion Congress and Exposition (ECCE)  237-244 (2023)
+
+Strategies for AC and DC Faults Ride-through Operation of Hybrid MMC based HVDC Link without using Fast Communication
+by
+Bandaru T., Bhattacharya T. , Chatterjee D. 022 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2022)
+
+Synchronous Space Vector PWM Method for Field Oriented Vector Controlled Induction Motor Drive for Railway Traction Application
+by
+Singh A., Verma D. , Bhattacharya T. , Debnath D. 2022 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2022)
+
+Operation of A Platform-less DC Collection System for Offshore Wind Farms with Reduced Curtailment Using Energy Storage
+by
+Singh S., Chatterjee D. , Bhattacharya T. 2022 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2022)
+
+A Hybrid Shunt FACTS Topology for Unbalance Mitigation and Reactive Power support in Traction Load Systems
+by
+Roy C., Bhattacharya T. , Chatterjee D. 2022 IEEE International Conference on Power Electronics, Smart Grid, and Renewable Energy (PESGRE)  1-6 (2022)
+
+Voltage and Frequency control of the AC grid at offshore wind farms During Disturbances in the HVDC Link to Onshore Grid
+by
+Singh P., Bhattacharya T. , Chatterjee D. 2022 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2022)
+
+Splitting of Voltage Reference Between Half-Bridge and Full Bridge Sub-modules in Hybrid MMC
+by
+Sarangi R., Bhattacharya T. , Chatterjee D. 2021 IEEE Energy Conversion Congress and Exposition (ECCE)  2640-2644 (2021)
+
+A Hybrid Modular DC-DC Converter Topology for Hybrid Interlink in HVDC
+by
+Dey S., Bhattacharya T. 2021 IEEE Applied Power Electronics Conference and Exposition (APEC)  1681-1687 (2021)
+
+Monopolar operation of Modular Multilevel DC-DC Converter Based Hybrid Bipolar HVDC Links
+by
+Dey S., Bhattacharya T. 2021 IEEE Texas Power and Energy Conference (TPEC)  1-6 (2021)
+
+Multilevel Traction Converter Topology With Medium Frequency Isolation
+by
+Purkayastha B., Bhattacharya T. 2021 IEEE Energy Conversion Congress and Exposition (ECCE)  1613-1619 (2021)
+
+Estimation Scheme for Instantaneous Sub-Module Capacitor Voltage of Modular Multilevel Converter Sensed at Low Sampling Rate
+by
+Purkayastha B., Bhattacharya T. National Power Electronics Conference (NPEC2019)  1-6 (2019)
+
+Deadbeat Power Control of Modular Multilevel Converter in Synchronous Reference Frame
+by
+Samajdar D., Bhattacharya T. National Power Electronics Conference (NPEC2019)  1-6 (2019)
+
+Independent Energy Management of Upper and Lower Bridges of Double Star Configured Modular Multilevel Converter
+by
+Sarangi R., Bandaru T. , Bhattacharya T. , Chatterjee D. National Power Electronics Conference (NPEC 2019)  1-6 (2019)
+
+A Hybrid FACTS Topology for Reactive Power Support in High Voltage Transmission Systems
+by
+Roy C., Chatterjee D. , Bhattacharya T. IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  65-70 (2018)
+
+A modular multilevel traction converter configuration with reduced conversion stage
+by
+Purkayastha B., Bhattacharya T. 2018 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2018)
+
+Improving the Transient Stability by Modifying the Power Exchange by the HVDC Transmission
+by
+Bandaru T., Dhawa U. , Chatterjee D. , Bhattacharya T. 2018 20th National Power Systems Conference (NPSC)  1-6 (2018)
+
+Minimization of the Number of Full-Bridge Submodules in Hybrid Modular Multilevel Converter
+by
+Bandaru T., Bhattacharya T. , Chatterjee D. 2018 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES  1-5 (2018)
+
+Modular multilevel converter based topology for electric locomotive with medium frequency step-down transformer
+by
+Purkayastha B., Bhattacharya T. IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  2091-2096 (2018)
+
+Modular Multilevel DC-DC Converter Configuration for Bipolar HVDC Links
+by
+Dey S., Bhattacharya T. IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  1339-1344 (2018)
+
+Control of hybrid modular multilevel converter based HVDC system under DC short circuit faults
+by
+Shahu V., Bandaru T. , Bhattacharya T. , Chatterjee D. IECON 2017 - 43rd Annual Conference of the IEEE Industrial Electronics Society  171-176 (2017)
+
+A modular DC-DC converter topology for HVDC applications
+by
+Dey S., Samajdar D. , Bhattacharya T. , Chatterjee D. IECON 2017 - 43rd Annual Conference of the IEEE Industrial Electronics Society  595-600 (2017)
+
+Hybrid modulation method for low-switching frequency operation of modular multilevel converter
+by
+Samajdar D., Dey S. , Bhattacharya T. IECON 2017 - 43rd Annual Conference of the IEEE Industrial Electronics Society  1226-1231 (2017)
+
+Unequal Damping of the Average Submodule Capacitor Voltages in Modular Multilevel Converters
+by
+Bandaru T., Bhattacharya T. , Chatterjee D. 2017 IEEE Applied Power Electronics Conference and Exposition (APEC)  1843-1850 (2017)
+
+Modified predictive sorting algorithm for full-bridge MMC in HVDC application
+by
+Bandaru T., Bhattacharya T. , Chatterjee D. 8th National Power Electronics Conference (NPEC) 2017  178-184 (2017)
+
+Synchronization strategies in cascaded H-Bridge multilevel inverters for carrier based sinusoidal PWM techniques
+by
+Sahoo S. K., Bhattacharya T. 2016 IEEE Applied Power Electronics Conference and Exposition (APEC)  199-206 (2016)
+
+Capacitor voltage regulation of modular multi-level converter using variable DC off-set for the arm voltages
+by
+Bandaru T., Bhattacharya T. , Chatterjee D. IECON 2016 - 42nd Annual Conference of the IEEE Industrial Electronics Society  2532-2537 (2016)
+
+HVDC collection system for offshore wind farm
+by
+Chatterjee D., Bhattacharya T. , Patari N. IECON 2016 - 42nd Annual Conference of the IEEE Industrial Electronics Society  4145-4150 (2016)
+
+Synchronization Strategies in Cascaded H-Bridge Multi Level Inverters for Phase Shifted Carrier Based Sinusoidal PWM Technique
+by
+Sahoo S. K., Bhattacharya T. National Power Electronics Conference (NPEC) 2015  1-6 (2015)
+
+A synchronized sinusoidal PWM based rotor flux oriented controlled induction motor drive for traction application
+by
+Sahoo S. K., Bhattacharya T. , Aravind M. 2013 Twenty-Eighth Annual IEEE Applied Power Electronics Conference and Exposition (APEC)  797-804 (2013)
+
+FPGA based Synchronized Sinusoidal Pulse Width Modulation with smooth transition into overmodulation and six step modes of operation for three phase AC motor drives
+by
+Aravind M., Bhattacharya T. 2012 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2012)
+
+Composite Energy Storage System using dynamic energy management in microgrid applications
+by
+Zhou H., Bhattacharya T. , Khambadkone A.  M. The 2010 International Power Electronics Conference - ECCE ASIA -  1163-1168 (2010)
+
+Composite energy storage system with flexible energy management capability for micro-grid applications
+by
+Zhou H., Bhattacharya T. , Tran D. , Siew T.  S., Khambadkone  .  M. 2010 IEEE Energy Conversion Congress and Exposition  2558-2563 (2010)
+
+Multi Power Port Converter for Hybrid Electric Vehicles Using Multi Phase Bidirectional Fly-Back Topology
+by
+Bhattacharya T., V  .  G., K.  . , Umanand L. 2006 IEEE International Conference on Industrial Technology  1201-1205 (2006)
+
+A Stator Resistance Independent Flux Estimation Scheme Using Stator Voltage Model of Induction Motor
+by
+Bhattacharya T., Umanand L. 2005 National Power Electronics Conference (NPEC)  - (2005)
+
+Patent
+
+Energy Storage System
+by
+Zhou H., Bhattacharya T. , Khambadkone A.  M. US Patent  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+SPEED SENSORS CONTROL OF INDUCTION MOTOR WITH LIMITED SWITCHING FREQUENCY & OPERATION INTO THE FIELD WEAKENING REGION FOR TRACTION APPLICATION.
+A study of hybrid facts controllers for transmission and high voltage distribution application
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A study of the operation and control of a proposed voltage source converter based HVDC transmission highway with offshore wind power integration
+A Study towards Setting up of a Fault Tolerant High Voltage DC Collection System for Interfacing Multiple Offshore Wind Farms with the Grid
+Design & Development of 120 KW Single Phase Static Bi-directional Converter
+Design of 4 MW converter and development of scaled down unit of 100 KW converter
+Development of a Laboratory on Novel Electronics Control and Software for Transport by EV (NECST-EV)
+Feasibility study of IGBT based 4MW, 6.6 KV Medium Voltage VFD
+HIGH VOLTAGE POWER SUPPLY
+Medium voltage drive with selective natural harmonic compensation
+Opened & Intelligent Plug-in Hybrid Electric Vehicle (PHEV) Technologies for Smart Indian Cities  (UAY_I_IITKGP_019)
+Optimized Design and Operation of Hybrid Power Plant (HYBRIDize)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Bishwajyoti Purkayastha (2025)
+
+Area of Research:
+Medium voltage converter and drives
+
+Thesis Title:
+Medium Frequency Transformer-based Topologies and Control Methodologies for Railway Traction Propulsion System
+
+
+
+
+
+Chandrasekhar Roy (2024)
+
+Area of Research:
+Application of Hybrid Flexible AC Transmission System for voltage support and unbalance mitigation
+
+Thesis Title:
+Hybrid Shunt FACTS Compensators for Voltage Support and Unbalance Mitigation in High Voltage Transmission and Distribution Systems
+
+
+
+
+
+Debdeep Samajdar (2023)
+
+Area of Research:
+Modular Multilevel Converter
+
+Thesis Title:
+Optimal Circulating Current Control Techniques in Modular Multilevel Converters for High-voltage Direct Current Transmission Applications
+
+
+
+
+
+Saroj Kumar Sahoo (2017)
+
+Area of Research:
+AC Drives
+
+Thesis Title:
+Synchronous PWM Strategies for Low Switching Frequency Operation of Vector Controlled Induction Motor Drives
+
+
+
+
+
+Saurav Dey (2023)
+
+Area of Research:
+Power electronic converter for HVDC
+
+Thesis Title:
+Modular Multilevel DC-DC converter for HVDC Interconnections
+
+
+
+
+
+Teja Bandaru (2020)
+
+Area of Research:
+A Study of the Operation and Control of Modular Multilevel Converter based VSC-HVDC transmission
+
+Thesis Title:
+Operation and Control of Hybrid Modular Multilevel Converter Based HVDC Transmission Systems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

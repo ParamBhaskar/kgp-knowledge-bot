@@ -1,0 +1,798 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Civil Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Ghosh Dastider
+
+
+
+
+
+Amit Shaw
+
+
+
+
+
+Anirban Dhar
+
+
+
+
+
+Arghya Deb
+
+
+
+
+
+Aritra Chatterjee
+
+
+
+
+
+Ashok Kumar Gupta
+
+
+
+
+
+Bhargab Maitra
+
+
+
+
+
+Biswanath Banerjee
+
+
+
+
+
+Brajesh Kumar Dubey
+
+
+
+
+
+Damodar Maity
+
+
+
+
+
+Debarghya Chakraborty
+
+
+
+
+
+Debasis Roy
+
+
+
+
+
+Dhrubajyoti Sen
+
+
+
+
+
+Dilip Kumar Baidya
+
+
+
+
+
+Kousik Deb
+
+
+
+
+
+Kranthi Kumar Kuna
+
+
+
+
+
+Kusam Sudhakar Reddy
+
+
+
+
+
+Lingadahally S Ramachandra
+
+
+
+
+
+M Amaranatha Reddy
+
+
+
+
+
+Madhumita Paul
+
+
+
+
+
+Makarand Madhao Ghangrekar
+
+
+
+
+
+Manish Pandey
+
+
+
+
+
+Mohammad Saud Afzal
+
+
+
+
+
+Nirjhar Dhang
+
+
+
+
+
+Paramita Bhattacharya
+
+
+
+
+
+Prashanth Reddy Hanmaiahgari
+
+
+
+
+
+Puneet Kumar Patra
+
+
+
+
+
+Rajib Maity
+
+
+
+
+
+Shaikh Jahangir Hossain
+
+
+
+
+
+Shubha Verma
+
+
+
+
+
+Sudha Goel
+
+
+
+
+
+Sudhir Kumar Barai
+
+
+
+
+
+Sujit Kumar Dash
+
+
+
+
+
+Sushanta Chakraborty
+
+
+
+
+
+Troyee Tanu Dutta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Abhishek Ghosh Dastider
+
+
+
+Assistant Professor Grade-I
+
+Civil Engineering
+
+
++91-3222-283430
+
+
+abhishek.dastider@civil.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research experience and interests are primarily focused on solving fundamental and challenging problems pertaining to the field of computational geomechanics. The motivation is to account for the geometric and material non-linearities involved in different geotechnical boundary value problems. This enabled me to engage in the learning and employment of advanced numerical techniques particularly designed to analyse large deformation problems. Appropriate utilization of such techniques can be instrumental in capturing the continuously evolving stress and displacement fields within the zone of influence. Furthermore, I have experience in the development, calibration and implementation of sophisticated soil constitutive models which can be a prerequisite in the precise modelling of complex soil mechanical response. I hold a specific interest in the analysis and design of offshore geosystems. Consequently, such modelling techniques and methodologies possess an immense potential in realising the associated complexities.
+
+My research interest also includes exploring the fundamentals behind temperature induced alterations on soil mechanical behaviour. These geotechnical problems involve complicated thermal, hydraulic and mechanical processes that have significant mutual interactions. Inclusion of the phase changes for the pore fluid caused by temperature variations extends the multiphysical nature of these problems. Extensive investigation on such coupled aspects of soil response is crucial to comprehend as well as to provide solutions for various complex real-world challenges such as design of energy foundations, modern infrastructure development, and the impact of global climate change in cold regions.
+
+I wish to continue my pursuit in performing exciting research in the aforementioned directions. Please feel free to contact me if you are interested to participate and contribute in these research directions.
+
+
+All Publications
+
+
+A thermoplastic clay constitutive model with temperature dependent evolution of stress anisotropy
+by
+Shah I. A., Ghosh Dastider A. , Basu P. , Chatterjee S.  Geomechanics for Energy and the Environment 38 100568- (2024)
+
+Effect of Aspect Ratio on Bearing Capacity of Footings in Structured Clay
+by
+Ghosh Dastider A., Basu P. , Chatterjee S.  Journal of Geotechnical and Geoenvironmental Engineering 149 06023004- (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+A comprehensive study on the pile response under cyclic lateral loads Ã¢Â?Â? advanced finite element analysis to the development of a new design model
+Anusandhan National Research Foundation (ANRF)
+Unlocking the fundamentals behind the consolidation of saturated clays subjected to thermomechanical loading by accounting for the spatial and temporal variation of temperature
+SRIC, IIT KHARAGPUR
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Deepa Das
+
+Area of Research:
+Computational Geomechanics
+
+
+
+
+
+Kuldeep Khichar
+
+Area of Research:
+soil dynamics and earthquake engineering
+
+
+
+
+
+Sumarta Biswas
+
+Area of Research:
+Computational Geomechanics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+A thermoplastic clay constitutive model with temperature dependent evolution of stress anisotropy
+by
+Shah I. A., Ghosh Dastider A. , Basu P. , Chatterjee S. Geomechanics for Energy and the Environment 38 100568- (2024)
+
+Effect of Aspect Ratio on Bearing Capacity of Footings in Structured Clay
+by
+Ghosh Dastider A., Basu P. , Chatterjee S. Journal of Geotechnical and Geoenvironmental Engineering 149 06023004- (2023)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+7
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,996 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mathematics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adrijit Goswami
+
+
+
+
+
+Apurba Das
+
+
+
+
+
+Arindam Banerjee
+
+
+
+
+
+Bappaditya Bhowmik
+
+
+
+
+
+Bodhayan Roy
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+
+
+Chandal Nahak
+
+
+
+
+
+Debapriya Biswas
+
+
+
+
+
+Debjani Chakraborty
+
+
+
+
+
+Dipankar Ghosh
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+
+
+Geetanjali Panda
+
+
+
+
+
+Gnaneshwar Nelakanti
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+
+
+Kamalakshya Mahatab
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+
+
+Mithun Bhowmik
+
+
+
+
+
+Mousumi Mandal
+
+
+
+
+
+Naveen Kumar Garg
+
+
+
+
+
+Nitin Gupta
+
+
+
+
+
+P V S N Murthy
+
+
+
+
+
+Pawan Kumar
+
+
+
+
+
+Prateep Chakraborty
+
+
+
+
+
+Pratima Panigrahi
+
+
+
+
+
+Rajni Kant Pandey
+
+
+
+
+
+Ramakrishna Nanduri
+
+
+
+
+
+Ratna Dutta
+
+
+
+
+
+Rupanwita Gayen
+
+
+
+
+
+Somesh Kumar
+
+
+
+
+
+Somnath Bhattacharyya
+
+
+
+
+
+Soumitra Ghara
+
+
+
+
+
+Soumyarup Banerjee
+
+
+
+
+
+Sourav Mukhopadhyay
+
+
+
+
+
+Swanand Ravindra Khare
+
+
+
+
+
+Swarup Kumar Panda
+
+
+
+
+
+T Raja Sekhar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+Associate Professor
+
+Mathematics
+
+
++91-3222-283674
+
+
+hsmahato@maths.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+I am looking for a Postdoc to work on a project with an expertise in PDEs, applied analysis and homogenisation theory. The details of the job can be found here: https://hsmahato.wordpress.com |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Partial Differential Equations
+
+Applied Analysis
+
+Theoretical & Computational Differential Equations
+
+Modelling and Simulation of Particulate Systems
+
+Homogenisation Theory
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Broadly, my field of research is partial differential equations. My research interests concern with the transport processes inside a porous medium, analysis of linear and nonlinear parabolic partial differential equations (PDEs) and homogenization theory. Several problems in the fields of physics, chemistry, biology and engineering sciences are governed by ordinary and partial differential equations, for example flow inside a porous medium. Transport processes in a porous medium (concrete carbonation, groundwater flow, leaching of saline soil, waste water treatment, e.g.) have been extensively studied by mathematician, hydrologist, geologist and others, and they intrigue my curiosity too. Below are my research areas
+:
+
+
+1. Applied Analysis
+a. Partial Differential Equations
+b. Homogenization Theory (Periodic & Stochastic)
+c. Variational Methods
+d. Transport Processes in Heterogeneous Medium
+e. Plasticity
+
+2. Mathematical Biology
+a. PK/PD Modeling
+b. Mathematical Modelling of Renal Physiology
+c. Diabetic Nephropathy
+d. Cardiovascular Modeling
+e. Micro-Pore Tissue Modeling
+
+
+
+All Publications
+
+
+Global existence and uniqueness of a system of nonlinear multi-species diffusion-reaction equations in the presence of homogeneous Neumann boundary conditions in an H^{1,p} setting
+by
+Mahato H. S., Boehm M.  Journal of Applied Analysis and Computation 3 357-376 (2013)
+
+Homogenization    of  a   system   of multi-species  diffusion-reaction-dissolution-precipitation equations in the presence of  inflow-outflow  boundary conditions
+by
+Mahato H. S., Boehm M. , Knabner P. , Kraeutle S.  Advances in Mathematical Sciences and Applications 26 39-81 (2017)
+
+Homogenization of a system of semilinear diffusion-reaction equations in an H^{1,p} setting
+by
+Mahato H. S., Boehm M.  Electronic Journal of Differential Equations  1-22 (2013)
+
+An existence result for a system of coupled semilinear diffusion-reaction equations with flux boundary conditions
+by
+Mahato H. S., Boehm M.  European Journal of Applied Mathematics  1-22 (2014)
+
+Existence and averaging of a system of nonlinear parabolic equations with mixed Neumann-Robin interface conditions
+by
+Mahato H. S.  Advances and Applications in Fluid Mechanics 19 473-488 (2016)
+
+Strong solvability up to clogging of an effective diffusion--precipitation model in an evolving porous medium
+by
+Mahato H. S., Knabner P. , Schulz R. , Ray N. , Frank F.  European Journal of Applied Mathematics  1-29 (2016)
+
+Upscaling of Helmholtz equation originating in transmission through metallic gratings in meta-materials
+by
+Mahato H. S.  The Scientific World Journal  1-14 (2016)
+
+Homogenization of Cahn-Hilliard type equations in a perforated porous medium
+by
+Mahato H. S., Banas L.  Asymptotic Analysis 105 77-95 (2017)
+
+A note on extension type theorems in homogenization of periodic domains
+by
+Mahato H. S.  N-W European Journal of Mathematics 3 107-122 (2017)
+
+Numerical simulations for a two scale model in a porous medium
+by
+Mahato H. S.  Numerical Analysis and Applications 10 - (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Phase Field Models and Mixture of Fluids in a Multiphase Porous Medium: Modelling, Analysis and Homogenization Techniques
+Science and Engineering Research Board (SERB)
+Phase Field Models and Mixture of Fluids in a Multiphase PorousMedium: Modelling, Analysis and Homogenization Techniques
+Anusandhan National Research Foundation (ANRF)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Haradhan Dutta
+
+Area of Research:
+Partial Differential Equations, Applied Analysis, Homogenization Theory
+
+
+
+
+
+Sagun Hansda
+
+Area of Research:
+Partial Differential Equations, Applied Analysis, Flow in porous media, Homogenization Theory
+
+
+
+
+
+Swarupananda Banerjee
+
+Area of Research:
+Partial Differential Equations, Applied Analysis, Poro-elastic and Poro-visco-elastic problems
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+I am looking for a Postdoc to work on a project with an expertise in PDEs, applied analysis and homogenisation theory. The details of the job can be found here: https://hsmahato.wordpress.com |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Analysis of a Cahn Hilliard model for a three-phase flow problem
+by
+Lakhmara N., Mahato H.S. Journal of Engineering Mathematics 150 - (2025)
+
+Corrector estimates and numerical simulations of a system of diffusionâ  reactionâ  dissolutionâ  precipitation model in a porous medium
+by
+Ghosh N., Mahato H.S. Journal of Computational and Applied Mathematics 440 - (2024)
+
+Existence of solution for an optimal control problem in a heterogeneous porous medium
+by
+Mahato H. S., Kundu A. IMA Journal of Mathematical Control and Information 00 1-28 (2024)
+
+Analysis of reflection of wave propagation in magneto-thermoelastic nonlocal micropolar orthotropic medium at impedance boundary
+by
+Yadav A.K., Mahato H.S., Kumari S., Jurczak P. International Journal of Numerical Methods for Heat and Fluid Flow 34 3416-3437 (2024)
+
+An Optimal Control Problem For Diffusion-precipitation Model
+by
+Mahato H. S., Kundu A. Asymptotic Analysis  1-23 (2024)
+
+Global solution for a system of semilinear diffusion-reaction equations with distinct diffusion coefficients
+by
+Böhm M., Mahato H.S., Ghosh N. Electronic Journal of Qualitative Theory of Differential Equations 2024 - (2024)
+
+A homogenization approach to the effect of surfactant concentration and interfacial slip on the flow past viscous drops
+by
+Mahato H., Raja Sekhar G. Applicable Analysis 1 1-25 (2023)
+
+Diffusion-reaction-dissolution-precipitation model in a heterogeneous porous medium with nonidentical diffusion coefficients: analysis and homogenisation
+by
+Mahato H., Ghosh N. Asymptotic Analysis  1-35 (2022)
+
+Homogenization of a coupled incompressible Stokes Cahn Hilliard system modeling binary fluid mixture in a porous medium
+by
+Lakhmara N., Mahato H.S. Nonlinear Analysis, Theory, Methods and Applications 222 - (2022)
+
+Homogenization of a poroelasticity model for fiber-reinforced hydrogels
+by
+Eden M., Mahato H.S. Mathematical Methods in the Applied Sciences 45 11562-11580 (2022)
+
+Upscaling of evolving microstructures in a porous medium
+by
+Mahato H.S. Physics of Fluids 32 - (2020)
+
+Mathematical model of hemodynamic mechanisms and consequences of glomerular hypertension in diabetic mice
+by
+Mahato H. S. Nature Systems Biology and Applications 5 - (2018)
+
+A note on extension type theorems in homogenization of periodic domains
+by
+Mahato H. S. N-W European Journal of Mathematics 3 107-122 (2017)
+
+Numerical simulations for a two scale model in a porous medium
+by
+Mahato H. S. Numerical Analysis and Applications 10 - (2017)
+
+Homogenization    of  a   system   of multi-species  diffusion-reaction-dissolution-precipitation equations in the presence of  inflow-outflow  boundary conditions
+by
+Mahato H. S., Boehm M. , Knabner P. , Kraeutle S. Advances in Mathematical Sciences and Applications 26 39-81 (2017)
+
+Homogenization of Cahn-Hilliard type equations in a perforated porous medium
+by
+Mahato H. S., Banas L. Asymptotic Analysis 105 77-95 (2017)
+
+Existence and averaging of a system of nonlinear parabolic equations with mixed Neumann-Robin interface conditions
+by
+Mahato H. S. Advances and Applications in Fluid Mechanics 19 473-488 (2016)
+
+Upscaling of Helmholtz equation originating in transmission through metallic gratings in meta-materials
+by
+Mahato H. S. The Scientific World Journal  1-14 (2016)
+
+Strong solvability up to clogging of an effective diffusion--precipitation model in an evolving porous medium
+by
+Mahato H. S., Knabner P. , Schulz R. , Ray N. , Frank F. European Journal of Applied Mathematics  1-29 (2016)
+
+An existence result for a system of coupled semilinear diffusion-reaction equations with flux boundary conditions
+by
+Mahato H. S., Boehm M. European Journal of Applied Mathematics  1-22 (2014)
+
+Global existence and uniqueness of a system of nonlinear multi-species diffusion-reaction equations in the presence of homogeneous Neumann boundary conditions in an H^{1,p} setting
+by
+Mahato H. S., Boehm M. Journal of Applied Analysis and Computation 3 357-376 (2013)
+
+Homogenization of a system of semilinear diffusion-reaction equations in an H^{1,p} setting
+by
+Mahato H. S., Boehm M. Electronic Journal of Differential Equations  1-22 (2013)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Generalization of Homogenization Techniques for Moving Interface Problems in Heterogeneous Mediums
+A System of Multi-Species Diffusion-Reaction Equations in a Heterogeneous Medium: Analysis, Homogenization and Optimal Control Approach
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Arghya Kundu (2025)
+
+Area of Research:
+Partial Differential Equations, Applied Analysis, Homogenization Theory
+
+Thesis Title:
+A Study of Optimal Control Problems for Transport Processes in Porous Media: Analysis and Homogenization
+
+
+
+
+
+Nibedita Ghosh (2024)
+
+Area of Research:
+Partial Differential Equations, Applied Analysis, Homogenization Theory
+
+Thesis Title:
+A Study of Different Transport Processes in a Porous Medium: Analysis, Homogenization and Numerical Simulation
+
+
+
+
+
+Nitu (2025)
+
+Area of Research:
+Partial Differential Equations, Applied Analysis, Homogenization Theory
+
+Thesis Title:
+Mathematical Analysis of Diffuse Interface Models for Immiscible Fluids in Porous Media: Existence and Homogenization
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+9
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

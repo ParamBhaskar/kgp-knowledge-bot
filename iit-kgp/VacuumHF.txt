@@ -1,0 +1,174 @@
+html
+
+
+
+
+
+
+
+
+
+
+Toggle navigation
+
+
+
+
+
+
+
+
+
+
+
+Home
+
+Program
+
+
+People
+
+
+Faculty
+
+Student
+
+Staff
+
+Alumni
+
+
+
+Research
+
+
+Facilities
+
+
+Liquid Nitrogen Plant
+
+Cryogen Free Superconducting Magnet (FIST)
+
+Vacuum hot furnace
+
+Vacuum Technology Lab
+
+Workshop
+
+Other Facilities
+
+
+
+Publication
+
+Contact Us
+
+
+
+
+
+
+
+
+
+Vaccum Hot Furnace
+
+Vaccum Hot Furnace at Cryogenic Engineering Centre
+
+
+
+
+
+
+Home
+
+
+
+Facility
+
+
+Vacuum Hot Furnace
+
+
+
+
+
+
+
+Vaccum Hot Furnace
+
+Name of the equipment: 5 Tonne vacuum hot press unit (chamber size 17 cm x 17 x cm 17 cm approximately)
+
+Utility: It is used for heating an object up to a maximum temperature of 1000 0C in a vacuum environment of 10-6 milibar. Provision is also there for applying a load of maximum 5 tonne with or without heating as well as with or without vacuum condition. The equipment has several applications including sample preparation for the purpose of material characterisation and doing intermetallic diffusion bonding for fabrication purposes.
+
+Faculty-In-charge:
+
+Prof. T. K. Nandi
+
+Vaccum Hot Furnace Gallery
+
+
+
+
+
+
+Vacuum Hot Furnace Unit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+© 2025
+Cryogenic Engineering Centre
+. All Rights Reserved.
+
+
+
+Home
+
+About Us
+
+Feedback
+
+Contact Us
+
+#gototop
+
+
+
+
+
+/#footer
+
+js
+
+HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries
+
+WARNING: Respond.js doesn't work if you view the page via file://
+
+[if lt IE 9]>
+		<script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+			<![endif]
+
+JavaScript File
+
+
+
+
+
+
+<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.prettyPhoto.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/wow.min.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.bootstrap.newsbox.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/jquery.shorten.js"></script>
+		<script src="http://cryo.iitkgp.ac.in/../resources/assets/js/main.js"></script>

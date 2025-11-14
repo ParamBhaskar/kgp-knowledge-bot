@@ -1,0 +1,772 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Industrial and Systems Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Sharma
+
+
+
+
+
+Akhilesh Kumar
+
+
+
+
+
+Anand Jacob Abraham
+
+
+
+
+
+Balagopal G Menon
+
+
+
+
+
+Biswajit Mahanty
+
+
+
+
+
+Goutam Sen
+
+
+
+
+
+Jhareswar Maiti
+
+
+
+
+
+Jitendra Kumar Jha
+
+
+
+
+
+Mamata Jenamani
+
+
+
+
+
+Manoj Kumar Tiwari
+
+
+
+
+
+Sarada Prasad Sarmah
+
+
+
+
+
+Sayak Roychowdhury
+
+
+
+
+
+Sri Krishna Kumar
+
+
+
+
+
+Subhajit Sidhanta
+
+
+
+
+
+V N Achutha Naikan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sayak Roychowdhury
+
+
+
+Assistant Professor Grade-I
+
+Industrial and Systems Engineering
+
+
+
+
+sroychowdhury@iem.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Quality and Reliability
+
+Game Theory
+
+Decision Modeling and Analytics
+
+Reinforcement Learning
+
+Process Simulation, Optimization & Control
+
+Statistical Decision Modeling
+
+Statistical Learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My academic interest lies in the area of operations research, more particularly in simulation and stochastic optimization methods involving Markov models. At present I am focusing on using reinforcement learning methods such as POMDP, BAMDP, Monte-Carlo Bayesian Reinforcement Learning in problems related to cybersecurity. I am also interested in multivariate statistical models e.g. Generalized Linear Models and its applications.
+
+
+All Publications
+
+
+CPAN chart: A Novel Customer Perception Analysis System Using Natural Language Processing and Attribute Control Charting
+by
+Kakde S. T., Roychowdhury S. , Bhosale A.  T., Maiti J.  IEEE Transactions on Engineering Management 71 7609-7622 (2024)
+
+Practical optimal scheduling for surgery
+by
+Allen T. T., Hernandez O.  K., Roychowdhury S. , Patterson E.  S.  International Symposium on Human Factors and Ergonomics in Health Care 2020  - (2020)
+
+BWM Integrated VIKOR method using Neutrosophic fuzzy sets for cybersecurity risk assessment of connected and autonomous vehicles
+by
+Tanaji B.A., Roychowdhury S.  Applied Soft Computing 159 - (2024)
+
+A data-driven penalty-reward methodology for performance assessment of risk control systems
+by
+Singh K., Maiti J., Roychowdhury S.  Journal of Loss Prevention in the Process Industries 77 - (2022)
+
+Cyber Vulnerability Maintenance Policies That Address the Incomplete Nature of Inspection
+by
+Liu E., Allen T.  T., Roychowdhury S.  Applied Stochastic Models in Business and Industry  - (2019)
+
+Reward-based Monte Carlo-Bayesian reinforcement learning for cyber preventive maintenance
+by
+Allen T. T., Roychowdhury S. , Liu E.  Computers & Industrial Engineering 126 578-594 (2018)
+
+A genetic algorithm with an earliest due date encoding for scheduling automotive stamping operations
+by
+Roychowdhury S., Allen T.  T., Allen N.  B.  Computers & Industrial Engineering 105 201-209 (2017)
+
+Cyber-Defense Mechanism Considering Incomplete Information Using POMDP
+by
+Pisal K., Roychowdhury S.  ICNSBT 2021 481 LNNS 3-17 (2022)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Imran Khan
+
+Area of Research:
+Machine Learning and Optimization
+
+
+
+
+
+Saptarshi Das
+
+Area of Research:
+Quality engineering and management
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+A Survey of Cybersecurity Challenges and Mitigation Techniques for Connected and Autonomous Vehicles (accepted)
+by
+Bhosale A. T., Roychowdhury S. IEEE Transactions on Intelligent Vehicles  - (2024)
+
+CPAN chart: A Novel Customer Perception Analysis System Using Natural Language Processing and Attribute Control Charting
+by
+Kakde S. T., Roychowdhury S. , Bhosale A.  T., Maiti J. IEEE Transactions on Engineering Management 71 7609-7622 (2024)
+
+BWM Integrated VIKOR method using Neutrosophic fuzzy sets for cybersecurity risk assessment of connected and autonomous vehicles
+by
+Tanaji B.A., Roychowdhury S. Applied Soft Computing 159 - (2024)
+
+A data-driven penalty-reward methodology for performance assessment of risk control systems
+by
+Singh K., Maiti J., Roychowdhury S. Journal of Loss Prevention in the Process Industries 77 - (2022)
+
+Cyber Vulnerability Maintenance Policies That Address the Incomplete Nature of Inspection
+by
+Liu E., Allen T.  T., Roychowdhury S. Applied Stochastic Models in Business and Industry  - (2019)
+
+Reward-based Monte Carlo-Bayesian reinforcement learning for cyber preventive maintenance
+by
+Allen T. T., Roychowdhury S. , Liu E. Computers & Industrial Engineering 126 578-594 (2018)
+
+A genetic algorithm with an earliest due date encoding for scheduling automotive stamping operations
+by
+Roychowdhury S., Allen T.  T., Allen N.  B. Computers & Industrial Engineering 105 201-209 (2017)
+
+Conferences
+
+Convergent Technologies Empowering Human-Computer Interaction in Programmable Logic Controllers for an affordable industry 4.0 integration (accepted)
+by
+Das S., Roychowdhury S. , Ghosh S. International Conference on Industrial Systems and Analytics  - (2024)
+
+Customer Feedback Analysis Using Aspect Based Sentiment Analysis and Fuzzy Analytic Hierarchy Process
+by
+Sinha P., Roychowdhury S., Tanaji B.A. 2024 IEEE 9th International Conference for Convergence in Technology, I2CT 2024  - (2024)
+
+Optimal Resource Allocation for Multi-target Attacker-Defender Game against Cyber-Attack in Connected and Autonomous Vehicles (accepted)
+by
+Bhosale A. T., Roychowdhury S. , Abraham A.  J. International Conference on Industrial Engineering and Analytics  - (2024)
+
+Cyber-Defense Mechanism Considering Incomplete Information Using POMDP
+by
+Pisal K., Roychowdhury S. ICNSBT 2021 481 LNNS 3-17 (2022)
+
+Risk Assessment in the Calibration of Medical Equipment
+by
+Das S., Roychowdhury S., Maiti J. 2021 International Conference on Maintenance and Intelligent Asset Management, ICMIAM 2021  - (2021)
+
+Network Intrusion Detection using Principal Component-Mahalanobis Taguchi System (PC-MTS) Approach
+by
+Bhallavi T., Roychowdhury S., Bhosale A., Tiwari A. 2021 International Conference on Maintenance and Intelligent Asset Management, ICMIAM 2021  - (2021)
+
+Practical optimal scheduling for surgery
+by
+Allen T. T., Hernandez O.  K., Roychowdhury S. , Patterson E.  S. International Symposium on Human Factors and Ergonomics in Health Care 2020  - (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of Reinforcement Learning Methods for Cyber-security and Reliability for a Fleet of Remote Unmanned Mobile Units
+Socio-economic Impact of Migration during COVID-19 Crisis in the Sundarbans Region: A Study of Sustainable Solutions using Geo-spatial Analytics
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AI and Virtual Reality Modelling and Collaborative Learning of Risk and Situational Awareness in the Socio-Technical System Under Disruptions
+Development of Approaches for Air Transport Loading and Scheduling
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Bhosale Akshay Tanaji (2025)
+
+Area of Research:
+Decision models for cybersecurity
+
+Thesis Title:
+Cybersecurity Risk Analysis and Decision Models for Connected and Autonomous Vehicles
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,474 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+Central Library
+
+
+
+
+
+
+
+
+Central Library
+
+
+
+
+
+
+
+Academic Calendar
+
+Announcements
+
+Anti-Ragging Measures
+
+Apna IIT KGP
+
+Central Library
+
+Communication Directory
+
+Contact Academic Section
+
+Counselling Centre
+
+Degree Verification/ Transcripts/ Certificates
+
+Fee Payment (passed-out students)
+
+Rajbhasha Vibhag
+
+Right to Information
+
+Tenders
+
+Vendor
+
+
+
+
+
+
+
+
+
+
+Visit Library Portal
+
+Take your dreams off the shelf
+
+The Central Library of IIT Kharagpur started in a small room of the Institute old Building (Shahid Bhavan) in the year 1951, and moved to its present premises in 1956. Since then, it has grown in size and content to take the present shape. With the developments in computers, microelectronics and communication technologies, the behavioral characteristics of the information seekers have been changing rapidly and the library is trying its best to adapt with the technological advancement. For the last six decades, the library has been the lifeline of the academic activities of the Institute. It is no exaggeration to state that the Central Library of IIT Kharagpur is one of the largest and finest technical libraries in Asia. It has been catering to the needs of our students of undergraduates, postgraduates, research scholar, faculty members and staff members of the various departments, centers, schools and research facilities.
+
+Library Collections
+
+Library Collection (print and e-resources): The Library is having a collection of more than 2.7 Lakh Books, providing access to over 24,700+ online full- text journals and several abstracting databases and besides, there are 2 Lakh+ e-books. The collection consists of Books, Back-volumes of Periodicals, Theses, Conference Proceedings, Standards, Reports, Microforms, and CD-ROM/DVD-ROM Databases and Audio-visual materials. The Library has two buildings, the Main Building and the Annex Building. Books, Theses and Standards are kept in the Main Building. Current Periodicals, Bound Journals, CD-ROM/DVD-ROM Databases and lecture of various video courses are kept in the Annexe Building.
+
+Library Sections:
+
+Acquisition Section: The Acquisition Section collects requests for books from the faculty, interacts and places orders with the suppliers.
+
+Circulation Section: The issue & return of books are done in the circulation section. All the IIT employees, students and faculties are eligible for library membership.
+
+Console Room: Library Servers: The Console Room hosts all the servers 1. Library Automation Server 2. Library Web Server 3. Institutional Digital Repository Server 4. CCTV DVR Servers 5. Backup Servers
+
+Current Periodical Section: The Current Periodical Section maintains a large collection of over 24,700+ journals and periodicals including print and digital versions. Now it is venturing into Open Access Journals. It also has access to various e-journal archives.
+
+Digital Library: Digital Library provides a wide array of services to assist the members of the library with accessing the subscribed e-journal, e-database and other software. DL staff members provides online research services allowing patrons to pose questions and get answers. Database support for Turnitin, Grammarly, CMIE and other available databases.
+
+Technical Processing Section: Technical Processing Section plays a key role to function the library. It makes a bridge between the acquisitions of documents to the Circulation. The Technical Processing Section involves to classify & catalogue the resources acquired in the central library.
+
+Electronic Thesis & Dissertation Section: It makes a bridge between the research scholars who will submit their PhD thesis in the central library. The ETD section is located in the "Technical Processing Section" of the Central Library. The section plays a vital role in running the thesis submission process smoothly.
+
+Library Infrastructure/ Facilities:
+
+AR/VR Facility:
+VR facility enables the students to access a wide range of virtual reality educational content, including videos, interactive activities, simulations, and more. Students may develop their own VR content and test them.
+
+Document delivery (DDS):
+It is a library service which collects soft-copy of the book chapters or journal articles as required by our users and then emails them to the concerned user.
+
+Faculty publications (Books) Gallery:
+The published books are showcased in gallery demonstrating the breadth of expertise and research in the various subject areas.
+
+Audio Visual Lounge:
+The AV lounge has surround sound speakers, two HD televisions, as well as a variety of media players. This facility is used for video conferencing and online presentation.
+
+National Digital Library of India (NDLI)
+:
+National Digital Library of India (NDLI) is a virtual repository of learning resources which is not just a repository with search/browse facilities but provides a host of services for the learner community. It is sponsored and mentored by Ministry of Education, Government of India, through its National Mission on Education through Information and Communication Technology (NMEICT).
+
+
+
+Library Menu
+
+
+Chairman
+
+Ask a Librarian
+
+Our Team
+
+E-Resources
+
+VPN Settings
+
+
+
+
+Search E-Resources
+
+
+e-Search
+
+Institutional Digital Repository
+
+OPAC Search
+(accessible within IIT Kharagpur LAN)
+
+NDLI
+
+ESS Subscribed e-Resources
+
+Discover using JGate Plus (JCCC)
+
+More details Visit Library Portal
+
+
+
+<div class="col-sm-12 bxcon01 my-5">
+<h4 class="mt-0">Search E-Resources</h4>
+
+<ul class="ch_cir_l cl3">
+	<li><a href="http://www.library.iitkgp.ac.in/vufind/">Search E Resources</a></li>
+	<li><a href="http://iitkgp.summon.serialssolutions.com/">Summon Discovery Solutions</a></li>
+	<li><a href="http://10.17.32.5:8380/opac/">OPAC Search</a></li>
+	<li><a href="http://www.idr.iitkgp.ac.in/xmlui/">Institutional Digital Repository</a></li>
+</ul>
+</div>
+</div>
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+5
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

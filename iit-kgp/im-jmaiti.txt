@@ -1,0 +1,1896 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Industrial and Systems Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Sharma
+
+
+
+
+
+Akhilesh Kumar
+
+
+
+
+
+Anand Jacob Abraham
+
+
+
+
+
+Balagopal G Menon
+
+
+
+
+
+Biswajit Mahanty
+
+
+
+
+
+Goutam Sen
+
+
+
+
+
+Jhareswar Maiti
+
+
+
+
+
+Jitendra Kumar Jha
+
+
+
+
+
+Mamata Jenamani
+
+
+
+
+
+Manoj Kumar Tiwari
+
+
+
+
+
+Sarada Prasad Sarmah
+
+
+
+
+
+Sayak Roychowdhury
+
+
+
+
+
+Sri Krishna Kumar
+
+
+
+
+
+Subhajit Sidhanta
+
+
+
+
+
+V N Achutha Naikan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Jhareswar Maiti
+
+
+
+Professor
+
+Industrial and Systems Engineering
+
+
++91-3222-283750
+
+
+jmaiti@iem.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Centre of Excellence in Safety Engineering and Analytics (CoE-SEA) is looking for bright young PDF, student interns, academic leaders and industry professionals (world-wide) for conducting cutting edge research and outreach programs in all domains of safety engineering, occupational health, safety analytics, risk assessment, ergonomics and human factors. Interested candidates may send the complete CV to Prof J Maiti, Chairman (CoE-SEA) at jmaiti@iem.iitkgp.ac.in and jhareswar.maiti@gmail.com. |
+
+Safety Analytics and Virtual Reality Lab of ISE, IIT Kharagpur invites applications from interested students for doing research with us in the areas of data analytics, safety analytics, quality analytics and virtual reality. Please write an email to jmaiti@iem.iitkgp.ernet.in |
+
+The CoE in Safety Engineering and Analytics, IIT Kharagpur launches a new 2-year MTech Program on Safety Engineering and Analytics from Autumn 2024. |
+
+Department of ISE, IIT Kharagpur launches a new 2-year MTech Program on Operations Research and Data Analytics from Autumn 2024. |
+
+4-day Short-term Course (STC) on Multivariate Data Analysis using R and Python (MDA2024) will be held during July 25 - 28, 2024.
+
+Link to register: https://erp.iitkgp.ac.in/CEP/courses.htm |
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Chairman, Centre of Excellence on Safety Engineering & Analytics
+
+
+
+Research Areas
+
+
+
+Safety Engineering and Analytics
+
+AI, ML/DL, VR, Data Science, Statistics
+
+Safety Eng, Mgmt, & Analytics
+
+Quality Eng, Mgmt & Process Excellence
+
+Ergonomics, Human Factors, Work System
+
+Risk, Maintenance, Uncertainty Modeling
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research contributions primarily fall under the empirical research in the fields of safety analytics, quality analytics, and engineering ergonomics. A few of the contributions are mentioned hereunder based on the publications, theses supervised, and research projects executed. From the research conducted so far on
+safety analytics
+, the contributions made so far are: (i) development of sustainable safety management system, (ii) innovative use of Weibul control charts for monitoring hazards, (iii) development of key indices for safety assessment, (iv) development of a new concept called work system safety capability, (v) evaluation of interactions during accident occurrences, (vi) estimation of loss of accidents, (vii) evaluation of intervention effectiveness in accident/injury prevention, (viii) testing the generation five theory of accident causation, (ix) empirically validating work compatibility theory, and (x) development of safety function deployment. In
+quality analytics
+, the contributions made so far are: (i) a scheme for integrated data analysis in supply chain, (ii) an empirical evaluation of Multiblock partial least squares (MBPLS) and Mahalanobis Taguchi System (MTS), (iii) development of fault diagnostic statistics for stage-wise and variable-wise contribution in process monitoring, and (iv) measuring robustness in serial multistage manufacturing system. From engineering ergonomics point of view the contributions made so far are: (i) development of modified CUBE model for ergonomic exposure assessment for MMH workers, and (ii) experimental evaluation of muscle effect model for MMH workers.
+My present research interests include occupational safety and health analytics, quality analytics and virtual reality based accident modeling and simulation. Our current major project entitled "Safety Analytics: Save people at work from accidents/injuries" deals with predictive analytics of occupational accidents, assessment of occupational health and virtual reality based accident modeling and simulation for Tata Steel Jamshedpur.
+
+
+All Publications
+
+
+A real-time video surveillance system for traffic pre-events detection
+by
+Pramanik A., Sarkar S., Maiti J.  Accident Analysis and Prevention 154 - (2021)
+
+A novel data mining approach for analysis of accident paths and performance assessment of risk control systems
+by
+Singh K., Maiti J.  Reliability Engineering and System Safety 202 - (2020)
+
+A Weighted Similarity Measure Between Z-numbers and Bow-Tie Quantification
+by
+Das S., Garg A. , Pal S.  K., Maiti J.  IEEE Trans on Fuzzy Systems 20 2131-2142 (2020)
+
+Granulized Z-VIKOR model for failure mode and effect analysis
+by
+Garg A., Das S., Maiti J., Pal S.K.  IEEE Transactions on Fuzzy Systems 30 297-309 (2020)
+
+Modeling uncertainty in risk assessment: An integrated approach with fuzzy set theory and Monte Carlo simulation
+by
+NS Arunraj, S Mandal, J Maiti  Accident Analysis & Prevention 55 242-255 (2013)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Centre of Excellence on Energy Aware Urban Infrastructure
+Science and Engineering Research Board (SERB)
+National Initiative for Design Innovation
+MHRD
+Slime Management, Risk Assessment and Disaster Management Plan of 10BP of M/s Rungta Mines Ltd.
+Rungta Mines Limited
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Abhijit Kumar Das
+
+Area of Research:
+OR & Analytics
+
+
+
+
+
+Adivi B S Srikanth
+
+Area of Research:
+Safety Engineering and Analytics
+
+
+
+
+
+Anjali Ghosh
+
+Area of Research:
+Electrical safety
+
+
+
+
+
+Ashish Kumar
+
+Area of Research:
+Public Economics and Policy Analysis
+
+
+
+
+
+Baneswar Sarker
+
+Area of Research:
+Safety engineering and analytics
+
+
+
+
+
+Madhwika
+
+Area of Research:
+Quality Analytics
+
+
+
+
+
+Priya Ranjan Mallick
+
+Area of Research:
+Risk Optimization in Supply Chain
+
+
+
+
+
+Sankhadeep Pramanik
+
+Area of Research:
+Traffic Safety
+
+
+
+
+
+Saptarshi Das
+
+Area of Research:
+Quality engineering and management
+
+
+
+
+
+Satyajeet Sahoo
+
+Area of Research:
+Safety engineering and analytics
+
+
+
+
+
+Sinjana Choudhuri
+
+Area of Research:
+Happiness, well being and safety of technology intervention using VR
+
+
+
+
+
+Suraj Gupta
+
+Area of Research:
+Supply Chain 4.0
+
+
+
+
+
+Swarna Kamal Pradhan
+
+Area of Research:
+Safety Engineering and Analytics
+
+
+
+
+
+Yogesh Kumar Singh
+
+Area of Research:
+Cognitive science and safety
+
+
+
+MS
+Students
+
+
+
+Gourab Kumar Bagchi
+
+Area of Research:
+Safety analytics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+World’s Top 2% Scientists
+
+P C Mahalanobis Distinguished Educator Award in Management Science for the year 2020
+
+Outstanding Professor in Occupational Safety and Health
+
+Suresh and Vidya Nair Chair Professor
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Centre of Excellence in Safety Engineering and Analytics (CoE-SEA) is looking for bright young PDF, student interns, academic leaders and industry professionals (world-wide) for conducting cutting edge research and outreach programs in all domains of safety engineering, occupational health, safety analytics, risk assessment, ergonomics and human factors. Interested candidates may send the complete CV to Prof J Maiti, Chairman (CoE-SEA) at jmaiti@iem.iitkgp.ac.in and jhareswar.maiti@gmail.com. |
+
+Safety Analytics and Virtual Reality Lab of ISE, IIT Kharagpur invites applications from interested students for doing research with us in the areas of data analytics, safety analytics, quality analytics and virtual reality. Please write an email to jmaiti@iem.iitkgp.ernet.in |
+
+The CoE in Safety Engineering and Analytics, IIT Kharagpur launches a new 2-year MTech Program on Safety Engineering and Analytics from Autumn 2024. |
+
+Department of ISE, IIT Kharagpur launches a new 2-year MTech Program on Operations Research and Data Analytics from Autumn 2024. |
+
+4-day Short-term Course (STC) on Multivariate Data Analysis using R and Python (MDA2024) will be held during July 25 - 28, 2024.
+
+Link to register: https://erp.iitkgp.ac.in/CEP/courses.htm |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Book Chapter/Section
+
+Recent Advances in Industrial and Systems Engineering
+by
+Maiti J., Jenamani M. , Kumar S.  K., Menon B.  G., Abraham A.  J., Sharma A. Recent Advances in Industrial and Systems Engineering  - (Accepted/In-Press)
+
+Understanding Cognitive Behavior in Collaborative Control Rooms through Eye Tracking
+by
+Altaf H., Maiti J., Srinivasan B., Srinivasan R. Computer Aided Chemical Engineering 53 3079-3084 (2024)
+
+Assessing Mental Workload Using Eye Tracking Technology and Deep Learning Models
+by
+Das S., Prudhvi K. , Maiti J. Handbook of Intelligent Computing and Optimization for Sustainable Development  1-11 (2022)
+
+Image Processing-Based Fire Detection Using IoT Devices
+by
+Das S., Das J. , Krishna O.  B., Maiti J. Machine Vision for Industry 4.0  207-224 (2022)
+
+IoT-Based Laser Trip Wire System for Safety and Security in Industries
+by
+Das S., Sarkar A. , Krishna O.  B., Maiti J. Internet of Things: Robotic and Drone Technology  61-68 (2022)
+
+Machine Learning and Data Analysis Based Breast Cancer Classification
+by
+Das S.,  Karanam R.   ., Krishna O.  B., Maiti J. Machine Learning Algorithms and Applications in Engineering  117-128 (2022)
+
+Saccadic scan path predicting using convolutional auto encoders
+by
+Das S., Anwar S., Maiti J. Internet of Things: Energy, Industry, and Healthcare  85-99 (2021)
+
+Semi-automated ontology creation and upgradation for rail-road incidents: A case of a steel plant in India
+by
+Pramanik A., Sarkar S. , S S.  V., Maiti J. , Mitra P. Emerging Technologies in Data Mining and Information Security  285-294 (2021)
+
+Dynamic Functional Bandwidth Kernel-Based SVM: An Efficient Approach for Functional Data Analysis
+by
+Pramanik A., V N. , S P.  A., Sarkar S. , Maiti J. Emerging Technologies in Data Mining and Information Security  673-681 (2021)
+
+Data Engineering and Communication Technology
+by
+Sarkar S., Pramanik A. , Khatedi N. , Maiti J. An Investigation of the Effects of Missing Data Handling Using  R -Packages  275-284 (2020)
+
+Data Engineering and Communication Technology
+by
+Sarkar S., Gaine S. , Deshmukh A. , Khatedi N. , Maiti J. A Structural Topic Modeling-Based Machine Learning Approach for Pattern Extraction from Accident Data  555-564 (2020)
+
+Proceedings of ICETIT 2019
+by
+Singh K., Maiti J. Mining Frequent Patterns with Temporal Effect: A Case of Accident Path Analysis  596-603 (2020)
+
+Proceedings of ICETIT 2019
+by
+Sarkar S., Pramanik A. , Khatedi N. , Balu A.  S., Maiti J. A Genetic Stacking-Based Ensemble Learning Approach for Incident Classification  719-730 (2020)
+
+Proceedings of ICETIT 2019
+by
+Sarkar S., Ejaz N. , Promod C.  S., Maiti J. Pattern Extraction Using Proactive and Reactive Data: A Case Study of Contractors  Safety in a Steel Plant  731-742 (2020)
+
+Proceedings of ICETIT 2019
+by
+Sarkar S., Khatedi N. , Pramanik A. , Maiti J. An Ensemble Learning-Based Undersampling Technique for Handling Class-Imbalance Problem  586-595 (2020)
+
+Proceedings of ICETIT 2019
+by
+Sarkar S., Ejaz N. , Kumar M. , Maiti J. Root Cause Analysis of Incidents Using Text Clustering and Classification Algorithms  707-718 (2020)
+
+Emerging Technologies in Data Mining and Information Security
+by
+Pramanik A., Sarkar S. , Maiti J. Oil spill detection using image processing technique: An occupational safety perspective of a steel plant  247-257 (2019)
+
+Emerging Technologies in Data Mining and Information Security
+by
+Sarkar S., Chain M. , Nayak S. , Maiti J. Decision support system for prediction of occupational accident: A case study from a steel plant  787-796 (2019)
+
+Information and Communication Technology for Intelligent Systems
+by
+Dhalmahapatra K., Singh K. , Jain Y. , Maiti J. Exploring Causes of Crane Accidents from Incident Reports Using Decision Tree  175-183 (2019)
+
+Industrial Safety Management
+by
+Sarkar S., Verma A. , Maiti J. Prediction of occupational incidents using proactive and reactive data: A data mining approach  65-79 (2018)
+
+Industrial Safety Management- 21st Century Perspective of Asia
+by
+Dhalmahapatra K., Das S. , Kalbande S. , Maiti J. Virtual Prototype based Simulator for EOT Crane.  53-63 (2018)
+
+Industrial Safety Management: 21st Century Perspectives of Asia
+by
+Verma A., Chatterjee S. , Sarkar S. , Maiti J. Data-driven Mapping Between Proactive and Reactive Measures of Occupational Safety Performance  53-64 (2018)
+
+Ergonomic Design of Products and Worksystems - 21st Century Perspectives of Asia.
+by
+Rajesh R., Reena M. , Maiti J. Decision Tree for Manual Material Handling Tasks Using WEKA  13-24 (2018)
+
+Ergonomic Design of Products and Worksystems - 21st Century Perspectives of Asia.
+by
+Rajesh R., Maiti J. Interventions for Combined Manual Material Handling Tasks Based on Biomechanical and Physiological Responses  25-36 (2018)
+
+Computational Intelligence, Communications, and Business Analytics
+by
+Sarkar S., Lohani A. , Maiti J. Genetic Algorithm-Based Association Rule Mining Approach Towards Rule Generation of Occupational Accidents  517-530 (2017)
+
+Proceedings of the First International Conference on Intelligent Computing and Communication
+by
+Sarkar S., Lakha V. , Ansari I. , Maiti J. Supplier Selection in Uncertain Environment: A Fuzzy MCDM Approach  257-266 (2016)
+
+Journal
+
+Natural language processing-based ensemble technique to predict potential accident severity
+by
+Sarker B., Barman A. , Garg A. , Maiti J. Int J Syst Assur Eng Manag 16, 1975 1991 (2025). https://doi.org/10.1007/s13198-025-02786-5.  1975-1991 (2025)
+
+Evaluating risk of lumbar injury among dumper operators from occupational exposure to low-frequency seat vibration
+by
+Sharma A., Kumar A., Mandal B.B., Maiti J. International Journal of System Assurance Engineering and Management  - (2025)
+
+A Novel Cholesky Kernel based Support Vector Classifier
+by
+Sahoo S., Maiti J. arXiv:2504.04371 (2025)  - (2025)
+
+Prognostic modeling of Li-ion battery using convolutional long short term memory (Convo-LSTM)
+by
+Gupta S., Maiti J., Kumar A. International Journal of System Assurance Engineering and Management  - (2025)
+
+CPAN chart: A Novel Customer Perception Analysis System Using Natural Language Processing and Attribute Control Charting
+by
+Kakde S.T., Roychowdhury S., Bhosale A.T., Maiti J. IEEE Transactions on Engineering Management  1-15 (2024)
+
+CPAN chart: A Novel Customer Perception Analysis System Using Natural Language Processing and Attribute Control Charting
+by
+Kakde S. T., Roychowdhury S. , Bhosale A.  T., Maiti J. IEEE Transactions on Engineering Management 71 7609-7622 (2024)
+
+State-of-the-art radar technology for remote human fall detection: a systematic review of techniques, trends, and challenges
+by
+Tewari R.C., Routray A., Maiti J. Multimedia Tools and Applications 83 73717-73775 (2024)
+
+A critical review on system architecture, techniques, trends and challenges in intelligent predictive maintenance
+by
+Gupta S., Kumar A., Maiti J. Safety Science 177 - (2024)
+
+A semi-automated coding scheme for occupational injury data: An approach using Bayesian decision support system
+by
+Das S., Khanwelkar D.R., Maiti J. Expert Systems with Applications 237 - (2024)
+
+Optimization of operating parameters of a drum-type feed metering unit developed for a human-powered floating fish feeder
+by
+Prem R., Tewari V.  K., Das S. , Maiti J. , P J. , Pareek C.  M. Discover Agriculture 2 34- (2024)
+
+A framework for process risk assessment incorporating prior hazard information in text mining models using chunking
+by
+Sahoo S., Mukane P., Maiti J., Tewari V.K. Process Safety and Environmental Protection 189 486-504 (2024)
+
+A framework to model contractorsâ   hazard and risk exposure at process plants using unsupervised text mining
+by
+Sahoo S., Maiti J., Tewari V.K. Process Safety and Environmental Protection 183 24-45 (2024)
+
+Assessment of cognitive workload based on information theory enabled eye metrics
+by
+Das S., Maiti J. Safety Science 176 - (2024)
+
+Forecasting occupational safety performance and mining text-based association rules for incident occurrences
+by
+Verma A., Dhalmahapatra K., Maiti J. Safety Science 159 - (2023)
+
+An integrated approach using rough set theory, ANFIS, and Z-number in occupational risk prediction
+by
+Sarkar S., Pramanik A. , Maiti J. Engineering Applications of Artificial Intelligence 117 - (2023)
+
+Effective fall detection and post-fall breath rate tracking using a low-cost CW Doppler radar sensor
+by
+Tewari R. C., Sharma S. , Routray A. , Maiti J. Computers in biology and medicine 164 - (2023)
+
+Industrial Internet of Things for Safety Management Applications: A Survey
+by
+Misra S., Roy C., Sauter T., Mukherjee A., Maiti J. IEEE Access 10 83415-83439 (2022)
+
+D2C: Dynamic Decision Caching Mechanism for Provisioning Safety-as-a-Service in Road Transportation
+by
+Roy C., Misra S., Maiti J. IEEE Systems Journal  1-8 (2022)
+
+Granulized Z-OWA aggregation operator and its application in fuzzy risk assessment
+by
+Garg A., Maiti J., Kumar A. International Journal of Intelligent Systems 37 1479-1508 (2022)
+
+An integrated approach using growing self-organizing map-based genetic K-means clustering and tolerance rough set in occupational risk analysis
+by
+Sarkar S., Ejaz N., Maiti J., Pramanik A. Neural Computing and Applications 34 9661-9687 (2022)
+
+An integrated RFUCOM   RTOPSIS approach for failure modes and effects analysis: A case of manufacturing industry
+by
+Dhalmahapatra K., Garg A., Singh K., Xavier N.F., Maiti J. Reliability Engineering and System Safety 221 - (2022)
+
+An integrated TRIZ coupled safety function deployment and capital budgeting methodology for occupational safety improvement: A case of manufacturing industry
+by
+Dhalmahapatra K., Verma A., Maiti J. Process Safety and Environmental Protection 165 31-45 (2022)
+
+Diff-Price: Differential Pricing Scheme for Provisioning Safety-as-a-Service in Vehicular IoT Applications
+by
+Roy C., Misra S., Maiti J., Nait-Abdesselam F. IEEE Transactions on Vehicular Technology 71 8189-8198 (2022)
+
+A novel classification approach based on context connotative network (CCNet): A case of construction site accidents
+by
+Gupta A. K., Pardheev C. , Choudhuri S. , Das S. , Garg A. , Maiti J. Expert Systems with Applications 202 - (2022)
+
+Classification and pattern extraction of incidents: a deep learning-based approach
+by
+Sarkar S., Vinay S., Djeddi C., Maiti J. Neural Computing and Applications 34 - (2022)
+
+DQ-Map: Dynamic Decision Query Mapping for Provisioning Safety-as-a-Service in IoT
+by
+Roy C., Chowdhury C.R., Misra S., Maiti J. IEEE Internet of Things Journal 9 3150-3157 (2022)
+
+Dual hesitant Z-number (DHZN), correlated distance, and risk quantification
+by
+Das S., Garg A., Khorania Y., Maiti J. International Journal of Intelligent Systems 37 625-660 (2022)
+
+Traffic Anomaly Detection and Video Summarization Using Spatio-Temporal Rough Fuzzy Granulation With Z-Numbers
+by
+Pramanik A., Pal S.K., Maiti J., Mitra P. IEEE Transactions on Intelligent Transportation Systems 23 24116-24125 (2022)
+
+A data-driven penalty-reward methodology for performance assessment of risk control systems
+by
+Singh K., Maiti J., Roychowdhury S. Journal of Loss Prevention in the Process Industries 77 - (2022)
+
+Assessment of virtual reality based safety training simulator for electric overhead crane operations
+by
+Dhalmahapatra K., Maiti J., Krishna O.B. Safety Science 139 - (2021)
+
+EdgeSafe: Dynamic Load Balancing Among Edge Devices for Provisioning Safety-as-a-Service in Vehicular IoT Applications
+by
+Roy C., Misra S. , Maiti J. IEEE Transactions on Vehicular Technology 70 9320-9329 (2021)
+
+EdgeSafe: Dynamic Load Balancing among Edge Nodes for Provisioning Safety-as-a-Service in Vehicular IoT Applications
+by
+Roy C., Misra S., Maiti J., Nag S. IEEE Transactions on Vehicular Technology 70 9320-9329 (2021)
+
+COVID-19 outbreak: A data-driven optimization model for allocation of patients
+by
+Sarkar S., Pramanik A., Maiti J., Reniers G. Computers and Industrial Engineering 161 - (2021)
+
+RT-GSOM: Rough tolerance growing self-organizing map
+by
+Pramanik A., Sarkar S., Maiti J., Mitra P. Information Sciences 566 19-37 (2021)
+
+Deep learning in multi-object detection and tracking: state of the art
+by
+Pal S.K., Pramanik A., Maiti J., Mitra P. Applied Intelligence 51 6400-6429 (2021)
+
+Mobility-Aware Controller Orchestration in Multi-Tier Service-Oriented Architecture for IoT
+by
+Chakraborty A., Misra S., Maiti J. IEEE Transactions on Vehicular Technology 71 1820-1831 (2021)
+
+A comprehensive methodology for quantification of Bow-tie under type II fuzzy data
+by
+Das S., Garg A., Maiti J., Krishna O.B., Thakkar J.J., Gangwar R.K. Applied Soft Computing 103 - (2021)
+
+Granulated RCNN and Multi-Class Deep SORT for Multi-Object Detection and Tracking
+by
+Pramanik A., Pal S.K., Maiti J., Mitra P. IEEE Transactions on Emerging Topics in Computational Intelligence 6 171-181 (2021)
+
+A real-time video surveillance system for traffic pre-events detection
+by
+Pramanik A., Sarkar S., Maiti J. Accident Analysis and Prevention 154 - (2021)
+
+Granulized Z-VIKOR model for failure mode and effect analysis
+by
+Garg A., Das S., Maiti J., Pal S.K. IEEE Transactions on Fuzzy Systems 30 297-309 (2020)
+
+Z-number integrated weighted VIKOR technique for hazard prioritization and its application in virtual prototype based EOT crane operations
+by
+Das S., Dhalmahapatra K. , Maiti J. Applied Soft Computing 94 - (2020)
+
+Modelling management response and online reviews for improved financial performance of hospitals
+by
+Saha M., Jha J.  K., Maiti J. International Journal of Evidence-Based Healthcare (Now known as JBI Evidence Implementation) 18 138-154 (2020)
+
+Assessing mental workload in virtual reality based EOT crane operations: A multi-measure approach
+by
+Das S., Maiti J., Krishna O.B. International Journal of Industrial Ergonomics 80 - (2020)
+
+Analysis of categorical incident data and design for safety interventions using axiomatic design framework
+by
+Verma A., Maiti J., Boustras G. Safety Science 123 - (2020)
+
+A Weighted Similarity Measure Between Z-numbers and Bow-Tie Quantification
+by
+Das S., Garg A. , Pal S.  K., Maiti J. IEEE Trans on Fuzzy Systems 20 2131-2142 (2020)
+
+Machine learning in occupational accident analysis: A review using science mapping approach with citation network analysis
+by
+Sarkar S., Maiti J. Safety Science 131 - (2020)
+
+An innovative integrated modelling of safety data using multiple correspondence analysis and fuzzy discretization techniques
+by
+Dhalmahapatra K., Shingade R., Maiti J. Safety Science 130 - (2020)
+
+A novel data mining approach for analysis of accident paths and performance assessment of risk control systems
+by
+Singh K., Maiti J. Reliability Engineering and System Safety 202 - (2020)
+
+On accident causation models, safety training and virtual reality
+by
+Dhalmahapatra K., Das S., Maiti J. International Journal of Occupational Safety and Ergonomics  1-17 (2020)
+
+Predicting and analyzing injury severity: A machine learning-based approach using class-imbalanced proactive and reactive data
+by
+Sarkar S., Pramanik A. , Maiti J. , Reniers G. Safety Science 125 - (2020)
+
+An optimization-based decision tree approach for predicting slip-trip-fall accidents at work
+by
+Sarkar S., Raj R. , Vinay S. , Maiti J. , Pratihar D.  K. Safety Science 118 57-69 (2019)
+
+Decision support system for safety improvement: An approach using multiple correspondence analysis, t-SNE algorithm and K-means clustering
+by
+Dhalmahapatra K., Shingade R. , Mahajan H. , Maiti J. Computers & Industrial Engineering 128 277-289 (2019)
+
+Application of Optimized Machine Learning Techniques for Prediction of Occupational Accidents
+by
+Sarkar S., Vinay S. , Raj R. , Maiti J. , Mitra P. Computers & Operations Research 106 210-224 (2019)
+
+Chain of events model for safety management: Data analytics approach
+by
+Singh K., Maiti J. , Dhalmahapatra K. Safety Science 118 568-582 (2019)
+
+Maintenance strategy selection for multi-component systems using a combined analytic network process and cost-risk criticality model
+by
+Shafiee M.,  Labib A. , Maiti J. , Starr  . Proceedings of the Institution of Mechanical Engineers, Part O: Journal of Risk and Reliability 233 89-104 (2019)
+
+Safe-aaS: Decision Virtualization for Effecting Safety-as-a-Service
+by
+Roy C., Roy A. , Misra S. , Maiti J. IEEE Internet of Things Journal 5 1690-1697 (2018)
+
+A preliminary analysis of incident investigation reports of an integrated steel plant: some reflection
+by
+Verma A., Maiti J. , Gaikwad V.  N. International journal of injury control and safety promotion 25 180-194 (2018)
+
+Selection of the most suitable life extension strategy for ageing offshore assets using a life-cycle cost-benefit analysis approach
+by
+Animah I., Shafiee M. , Simms N. , Erkoyuncu J.  A., Maiti J. Journal of Quality in Maintenance Engineering 24 311-330 (2018)
+
+A statistical monitoring strategy for a pulp and paper industry
+by
+Rana P., Das A. , Suman S. , Maiti J. International Journal of Industrial and Systems Engineering (IJISE) 28 530-545 (2018)
+
+Text-document clustering-based cause and effect analysis methodology for steel plant incident data
+by
+Verma A., Maiti J. International Journal of Injury Control and Safety Promotion 25 416-426 (2018)
+
+Productivity Changes in Indian Steel Plants: DEA Approach
+by
+Kumar P., Maiti J. International Journal of Quality & Reliability Management 35 1093-1114 (2018)
+
+Impact of Quality Management systems on firm performance
+by
+Kumar P., Maiti J. , Gunasekaran A. International Journal of Quality & Reliability Management 35 1034-1059 (2018)
+
+Reduction of life cycle costs for a contemporary helicopter through improvement of reliability and maintainability parameters
+by
+Ghosh C., Maiti J. , Shafiee M. , Kumaraswamy K.  G. International Journal of Quality & Reliability Management 35 545-567 (2018)
+
+Modelling critical risk factors for Indian construction project using Interpretive Ranking Process (IRP) and System Dynamics (SD)
+by
+Tanmay M., Thakkar J.  J., Maiti J. International Journal of Quality and Reliability Management 34 1451-1473 (2017)
+
+Modelling process robustness: a case study of centrifugal casting
+by
+Mondal S. C., Maiti J. , Ray P.  K., Shafiee M. Production Planning & Control 27 169-182 (2017)
+
+Modelling safety of gantry crane operations using Petri nets
+by
+Singh K., Raj N. , Sahu S.  K., Behera R.  K., Sarkar S. , Maiti J. International journal of injury control and safety promotion 24 32-43 (2017)
+
+Assessment of work compatibility across employees  demographics: a case study
+by
+Basha S. A., Maiti J. International Journal of Injury Control and Safety Promotion 24 106-119 (2017)
+
+Segmented point process models for work system safety analysis
+by
+Gautam S., Maiti J. , Syamsundar A. , Sarkar S. Safety Science 95 15-27 (2017)
+
+Human error identification and risk prioritization in overhead crane operations using HTA, SHERPA and fuzzy VIKOR method
+by
+Mandal S., Singh K. , Behera R.  K., Sahu S.  K., Raj N. , Maiti J. Expert Systems with Applications 42 7195-7206 (2015)
+
+A methodology for modeling and monitoring of centrifugal casting process
+by
+Das A., Mondal S.  C., Thakkar J.  J., Maiti J. International Journal of Quality & Reliability Management 32 718-735 (2015)
+
+Ergonomic evaluation of billet mould maintenance using hierarchical task analysis, biomechanical modeling and digital human modeling
+by
+Tripathi B., Rajesh R. , Maiti J. Computer-Aided Design and Applications 12 256-269 (2015)
+
+Design and selection of agricultural machinery using a quality function deployment technique
+by
+Kumar A.  ., Tewari V.  K., Maiti J. Agricultural Engineering International: CIGR Journal 17 91-99 (2015)
+
+Measurement and modeling of job stress of electric overhead traveling crane operators
+by
+Krishna O. B., Maiti J. , Ray P.  K., Samanta B. , Mandal S. Safety and health at work 6 279-288 (2015)
+
+Assessment of risk of musculoskeletal disorders among crane operators in a steel plant: A data mining based Analysis
+by
+Krishna O. B., Maiti J. , Ray P.  K., Mandal S. Human Factors and Ergonomics in Manufacturing & Service Industries 25 559-572 (2015)
+
+Risk analysis using FMEA: Fuzzy similarity value and possibility theory based approach
+by
+Mandal S., Maiti J. Expert Systems with Applications 41(7) 3527-3537 (2014)
+
+Data mining driven DMAIC framework for improving foundry quality a case study
+by
+Ghosh S., Maiti J. Production Planning & Control 25 478-493 (2014)
+
+Mining safety rules for derailments in a steel plant using correspondence analysis
+by
+Mandal S., Maiti J. Safety Science 68 24-33 (2014)
+
+Modelling robustness for manufacturing processes: a critical review
+by
+Mondal S. C., Ray P.  K., Maiti J. International Journal of Production Research 52 521-538 (2014)
+
+Application of the Cube Model for Biomechanical Exposure Assessment of Combined Manual Material Handling Tasks in a Manufacturing Plant in India
+by
+Raghunathan R., Maiti J. , Samanta B. IISE Transactions on Occupational Ergonomics and Human Factors 2 39-51 (2014)
+
+Identifying patterns of safety related incidents in a steel plant using association rule mining of incident investigation reports
+by
+Verma A., Khan S.  D., Maiti J. , Krishna O.  B. Safety science 70 89-98 (2014)
+
+Relationships of demographic factors, job risk perception and work injury in a steel plant in India
+by
+Basha S. A., Maiti J. Safety Science 51 374-381 (2013)
+
+Modeling uncertainty in risk assessment: An integrated approach with fuzzy set theory and Monte Carlo simulation
+by
+NS Arunraj, S Mandal, J Maiti Accident Analysis & Prevention 55 242-255 (2013)
+
+Modelling robustness in serial multi-stage manufacturing processes
+by
+Mondal S. C., Maiti J. , Ray P.  K. International Journal of Production Research 51 6359-6377 (2013)
+
+A framework for inegrated analysis of quality defects in supply chain
+by
+Aravindan S., Maiti J. Quality control and applied statistics 58 341-342 (2013)
+
+An Approach to Build Process Oriented Basis for Causation Based Multivariate SPC and Process Capability Analysis
+by
+Ranjan C., Maiti J. Quality and Reliability Engineering International 29 1221-1234 (2013)
+
+Design for worksystem safety using employees  perception about safety
+by
+Maiti J. Work 41 3117-3122 (2012)
+
+Process monitoring and fault detection strategies: a review
+by
+Das A., Maiti J. , Banerjee R.  N. International Journal of Quality & Reliability Management 29 720-752 (2012)
+
+A review on dimensional tolerance synthesis: paradigm shift from product to process
+by
+Karmakar S., Maiti J. Assembly Automation 32 373-388 (2012)
+
+Modeling risk based maintenance using fuzzy analytic network process
+by
+Kumar G., Maiti J. Expert Systems with Applications 39 9946-9954 (2012)
+
+Occupational injury and accident research: A comprehensive review
+by
+VV Khanzode, J Maiti, PK Ray Safety Science 50(5) 1355-1367 (2012)
+
+Injury count model for quantification of risk of occupational injury
+by
+Khanzode V. K., Maiti J. , Ray P.  K. International journal of injury control and safety promotion 18 151-162 (2011)
+
+A methodology for evaluation and monitoring of recurring hazards in underground coal mining
+by
+VV Khanzode, J Maiti, PK Ray Safety science 49(8) 1172-1179 (2011)
+
+An observational approach for assessment of dynamic loading during underground coal pillar extraction
+by
+Singh R., Singh A.  K., Maiti J. , Mandal P.  K., Singh R. , Kumar R. International Journal of Rock Mechanics and Mining Sciences 48 794-804 (2011)
+
+Assessment of mining induced stress development over coal pillars during depillaring
+by
+Singh A. K., Singh R. , Maiti J. , Kumar R. , Mandal P.  K. International Journal of Rock Mechanics and Mining Sciences 48 805-818 (2011)
+
+Process control strategies for a steel making furnace using ANN with bayesian regularization and ANFIS
+by
+Das A., Maiti J. , Banerjee R.  N. Expert Systems with Applications 37 1075-1085 (2010)
+
+Risk-based maintenance policy selection using AHP and goal programming
+by
+Arunraj N. S., Maiti J. Safety Science 48 238-247 (2010)
+
+Injury severity assessment for underground coalmine workers
+by
+Khanzode V. V., Maiti J. , Ray P.  K., Tewari V.  K. Applied ergonomics 41 242-250 (2010)
+
+Development of a hybrid methodology for dimensionality reduction in Mahalanobis Taguchi system using Mahalanobis distance and binary particle swarm optimization
+by
+Pal A., Maiti J. Expert Systems with Applications 37 1286-1293 (2010)
+
+Development of a measurement metric for manufacturing process robustness
+by
+Mondal S. C., Maiti J. , Ray P.  K. International Journal of Productivity and Quality Management 6 156-181 (2010)
+
+Development of worksystem safety capability index (WSCI)
+by
+Maiti J. Safety Science 48 1369-1379 (2010)
+
+A hierarchical process monitoring strategy for a serial multi-stage manufacturing system
+by
+Das A., Maiti J. , Banerjee R.  N. International Journal of Production Research 48 2459-2479 (2010)
+
+Environmental risk management and decision making
+by
+Arunraj N. S., Maiti J. International Journal of Environmental Pollution Control and Management 1 25-40 (2009)
+
+A control chart guided maintenance policy selection.
+by
+Gupta S., Maiti J. , Kumar R. , Kumar U. International Journal of Mining, Reclamation and Environment 23 216-226 (2009)
+
+A methodology for overall consequence modeling in chemical industry.
+by
+Arunraj N. S., Maiti J. Journal of hazardous materials 169 556-574 (2009)
+
+Severity analysis of Indian coal mine accidents a retrospective study for 100 years
+by
+Maiti J., Khanzode V.  V., Ray P.  K. Safety science 47 1033-1042 (2009)
+
+Development of a relative risk model for roof and side fall fatal accidents in underground coal mines in India
+by
+Maiti J., Khanzode V.  V. Safety Science 47 1068-1076 (2009)
+
+Development of environmental consequence index (ECI) using fuzzy composite programming
+by
+Arunraj N. S., Maiti J. Journal of hazardous materials 162 29-43 (2009)
+
+Risk-based maintenance of gas expansion turbines in steel plant.
+by
+Ananda N., Maiti J. International Journal of Risk Assessment and Management 10 147-159 (2008)
+
+The synergic role of sociotechnical and personal characteristics on work injuries in mines
+by
+PS Paul, J Maiti Ergonomics 51(5) 737-767 (2008)
+
+Underpinning-based simultaneous extraction of contiguous sections of a thick coal seam under weak and laminated parting
+by
+Mandal P. K., Singh R. , Maiti J. , Singh A.  K., Kumar R. , Sinha A. International Journal of Rock Mechanics and Mining Sciences 45 11-28 (2008)
+
+Upshot of strata movement during underground mining of a thick coal seam below hilly terrain
+by
+Signh R., Mandal P.  K., Singh A.  K., Kumar R. , Maiti J. , Ghosh A.  K. International Journal of Rock Mechanics and Mining Sciences 45 29-46 (2008)
+
+The role of behavioral factors on safety management in underground mines
+by
+PS Paul, J Maiti Safety Science 45(4) 449-471 (2007)
+
+Conferences
+
+Health States Estimation and Prediction of Failure Occurrence Time of Rolling Element Bearing Using Hidden Markov Model
+by
+Gupta S., Vasu K., Maiti J., Kumar A. Lecture Notes in Networks and Systems 1076 LNNS 302-315 (2024)
+
+Intelligent Risk Analysis in Petrochemical Processes: A Text Data Mining  Approach for HAZOP Studies
+by
+Bagchi G., Shrigondekar H.  H., Maiti J. International Conference on Safety, Health and Analytics-Driven Governance  - (2024)
+
+Enhanced Robustness in Low-Cost Doppler Radar Based Fall Detection System via Kalman Filter Tracking and Transition Activity Analysis
+by
+Tewari R.C., Routray A., Maiti J. 2023 IEEE 20th India Council International Conference, INDICON 2023  1446-1451 (2023)
+
+A Comparative Study of Distance-Based Clustering Algorithms in Fuzzy Failure Modes and Effects Analysis
+by
+Sai N.D., Sarker B., Garg A., Maiti J. Lecture Notes in Networks and Systems 662 LNNS 605-624 (2023)
+
+A Novel Graph Neural Network based Approach for Human Activity Recognition
+by
+Tewari R.C., Palo P., Routray A., Maiti J. European Signal Processing Conference  780-784 (2023)
+
+Multivariate Deep Learning Model with Ensemble Pruning for Time Series Forecasting
+by
+Kosuri M., Tandu C. , Sarkar S. , Maiti J. Proceedings of the Seventh International Conference on Mathematics and Computing  321-334 (2022)
+
+GAN-based Radar Micro-Doppler Augmentation for High Accuracy Fall Detection System
+by
+Tewari R.C., Palo P., Maiti J., Routray A. IECON Proceedings (Industrial Electronics Conference) 2022-October - (2022)
+
+Identification of Accident Path Elements using Supervised Learning: Observation of Diminishing Marginal Accuracy while using Cosine Similarity
+by
+Sahoo S., Maiti J. International Conference on Data Analytics for Business and Industry (ICDABI)  135-139 (2022)
+
+Predicting and Analysing Pedestrian Injury Severity: A Machine Learning-Based Approach
+by
+Rao A., Sarkar S. , Pramanik A. , Maiti J. Proceedings of the Seventh International Conference on Mathematics and Computing  485-497 (2022)
+
+Z-number based Improved Sustainability Index for the Selection of Suitable Suppliers
+by
+Garg A., Das S. , Dubey S.  K., Maiti J. International Conference on Data Analytics for Business and Industry (ICDABI)  397-401 (2022)
+
+A Novel Optimized Method for Feature Selection Using Non-linear Kernel-Free Twin Quadratic Surface Support Vector Machine
+by
+Maity S., Rastogi A., Djeddi C., Sarkar S., Maiti J. Communications in Computer and Information Science 1543 CCIS 339-353 (2022)
+
+Real-Time Detection of Traffic Anomalies Near Roundabouts
+by
+Pramanik A., Sarkar S., Djeddi C., Maiti J. Communications in Computer and Information Science 1543 CCIS 253-264 (2022)
+
+A safety function deployment model for improvement in safety related decision making: A case of transportation system
+by
+Bagchi G. K., Das S. , Garg A. , Maiti J. International Conference on Data Analytics for Business and Industry (ICDABI)  371-375 (2022)
+
+A system thinking approach for evacuation during fire incidents considering systems dynamics
+by
+Kumar P., Pradhan S. , Das S. , Garg A. , Maiti J. International Conference on Data Analytics for Business and Industry (ICDABI)  376-380 (2022)
+
+A Two-Fold Multi-objective Multi-verse Optimization-Based Time Series Forecasting
+by
+Tandu C., Kosuri M. , Sarkar S. , Maiti J. Proceedings of the Seventh International Conference on Mathematics and Computing  743-754 (2022)
+
+Risk Assessment in the Calibration of Medical Equipment
+by
+Das S., Roychowdhury S., Maiti J. 2021 International Conference on Maintenance and Intelligent Asset Management, ICMIAM 2021  - (2021)
+
+Semi-automated Ontology Creation and Upgradation for Rail-Road Incidents: A Case of a Steel Plant in India
+by
+Pramanik A., Sarkar S. , Siddharth V.  S., Maiti J. , Mitra P. Emerging Technologies in Data Mining and Information Security  285-294 (2021)
+
+A kernel-free support vector machine with Q-margin
+by
+Pradhan S., Kumar S., Sarkar S., Maiti J. 2021 International Conference on Data Analytics for Business and Industry, ICDABI 2021  443-447 (2021)
+
+DiPSVM: A Polynomial Kernel-free Support Vector Machine
+by
+Saha S., Das M., Mondal B.S., Sarkar S., Maiti J. 2021 International Conference on Data Analytics for Business and Industry, ICDABI 2021  448-452 (2021)
+
+Text Mining-Based Association Rule Mining for Incident Analysis: A Case Study of a Steel Plant in India
+by
+Sarkar S., Vinay S., Djeddi C., Maiti J. Communications in Computer and Information Science 1322 CCIS 257-273 (2021)
+
+Dynamic functional bandwidth kernel-based svm: An efficient approach for functional data analysis
+by
+Pramanik A., Nande V. , Pradhan A.  S., Sarkar S. , Maiti J. Emerging Technologies in Data Mining and Information Security  673-681 (2021)
+
+Region proposal and object detection using HoG-based CNN feature map
+by
+Pramanik A., Harshvardhan, Djeddi C., Sarkar S., Maiti J. 2020 International Conference on Data Analytics for Business and Industry: Way Towards a Sustainable Economy, ICDABI 2020  - (2020)
+
+Root Cause Analysis of Incidents Using Text Clustering and Classification Algorithms
+by
+Sarkar S., Ejaz N., Kumar M., Maiti J. Lecture Notes in Electrical Engineering 605 707-718 (2020)
+
+Development of a virtual reality based fire training simulator and machine learning based path guidance system: A case of hospital fire breakouts
+by
+Maiti J., Dhalmahapatra K. , Gupta S. , Singh U. International Conference on Human Interaction and Emerging Technologies (IHIET 2020)  - (2020)
+
+Mining Frequent Patterns with Temporal Effect: A Case of Accident Path Analysis
+by
+Singh K., Maiti J. Lecture Notes in Electrical Engineering 605 596-603 (2020)
+
+An Ensemble Learning-Based Undersampling Technique for Handling Class-Imbalance Problem
+by
+Sarkar S., Khatedi N., Pramanik A., Maiti J. Lecture Notes in Electrical Engineering 605 586-595 (2020)
+
+An Investigation of the Effects of Missing Data Handling Using  R -Packages
+by
+Sarkar S., Pramanik A., Khatedi N., Maiti J. Advances in Intelligent Systems and Computing 1079 275-284 (2020)
+
+A Structural Topic Modeling-Based Machine Learning Approach for Pattern Extraction from Accident Data
+by
+Sarkar S., Gaine S., Deshmukh A., Khatedi N., Maiti J. Advances in Intelligent Systems and Computing 1079 555-564 (2020)
+
+Pattern Extraction Using Proactive and Reactive Data: A Case Study of Contractors  Safety in a Steel Plant
+by
+Sarkar S., Ejaz N., Promod C.S., Maiti J. Lecture Notes in Electrical Engineering 605 731-742 (2020)
+
+Potential Threat Detection from Industrial Accident Reports Using Text Mining
+by
+Ghosh S., Mondal A., Singh K., Maiti J., Mitra P. Advances in Intelligent Systems and Computing 1034 109-123 (2020)
+
+GSEL: A Genetic Stacking-Based Ensemble Learning Approach for Incident Classification
+by
+Sarkar S., Pramanik A., Khatedi N., Balu A.S.M., Maiti J. Lecture Notes in Electrical Engineering 605 719-730 (2020)
+
+Decision support system for prediction of occupational accident: A case study from a steel plant
+by
+Sarkar S., Chain M., Nayak S., Maiti J. Advances in Intelligent Systems and Computing 813 787-796 (2019)
+
+Exploring causes of crane accidents from incident reports using decision tree
+by
+Dhalmahapatra K., Singh K., Jain Y., Maiti J. Smart Innovation, Systems and Technologies 106 175-183 (2019)
+
+DENSE: Dynamic edge node selection for safety-as-a-service
+by
+Roy C., Misra S., Maiti J., Obaidat M.S. 2019 IEEE Global Communications Conference, GLOBECOM 2019 - Proceedings  - (2019)
+
+Modelling for Hospital Rating improvements on Peer review sites considering region-specific factors
+by
+Saha M., Jha J.K., Maiti J. Proceedings of the International Conference on Industrial Engineering and Operations Management 2019 172-173 (2019)
+
+Oil spill detection using image processing technique: An occupational safety perspective of a steel plant
+by
+Pramanik A., Sarkar S., Maiti J. Advances in Intelligent Systems and Computing 814 247-257 (2019)
+
+Data-driven Decision Support System for Prediction of Occupational Accidents (Abstract only)
+by
+Sarkar S., Maiti J. , Nayek S. , Chain M. In Institution of Industrial and Systems Engineering (IISE) Annual Conference & Expo 2018  - (2018)
+
+Application of hybrid clustering technique for pattern extraction of accident at work: A case study of a steel industry
+by
+Sarkar S., Ejaz N., Maiti J. Proceedings of the 4th IEEE International Conference on Recent Advances in Information Technology, RAIT 2018  1-6 (2018)
+
+A self-tuning neuromorphic controller to minimize swing angle for overhead cranes
+by
+Das S., Dhalmahapatra K., Maroo P., Maiti J. Proceedings of the 4th IEEE International Conference on Recent Advances in Information Technology, RAIT 2018  1-6 (2018)
+
+Prioritization of human errors in EOT crane operations and its visualisation using virtual simulation
+by
+Dhalmahapatra K., Pradhan O., Das S., Singh K., Maiti J. Proceedings of the 4th IEEE International Conference on Recent Advances in Information Technology, RAIT 2018  1-6 (2018)
+
+Predictive model for incident occurrences in steel plant in India
+by
+Sarkar S., Pateshwari V. , Maiti J. Computing, Communication and Networking Technologies (ICCCNT), 2017 8th International Conference  - (2017)
+
+Application of Bayesian network model in explaining occupational accidents in a steel industry
+by
+Sarkar S., Kumar A. , Mohanpuria S.  K., Maiti J. Research in Computational Intelligence and Communication Networks (ICRCICN), 2017 Third International Conference  337-342 (2017)
+
+Application of rough set theory in accident analysis at work: A case study.
+by
+Sarkar S., Baidya S. , Maiti J. Research in Computational Intelligence and Communication Networks (ICRCICN), 2017 Third International Conference  245-250 (2017)
+
+Study of optimized SVM for incident prediction of a steel plant in India
+by
+Sarkar S., Vinay S. , Pateswari V. , Maiti J. India Conference (INDICON), 2016 IEEE Annual  - (2016)
+
+Text Mining Based Prediction Model for Incident Occurrences in Steel Plant (Abstract only)
+by
+Sarkar S., Lakha V. , Ansari I. , Maiti J. INFORMS 2016 Annual Meeting  - (2016)
+
+Text mining based safety risk assessment and prediction of occupational accidents in a steel plant
+by
+Sarkar S., Vinay S. , Maiti J. Computational Techniques in Information and Communication Technologies (ICCTICT), 2016 International Conference  439-444 (2016)
+
+A Bayesian LASSO Algorithm for Simultaneous Variation Fault Diagnosis in Ill Conditioned Multistage Manufacturing Processes
+by
+Karmakar S., Maiti J. International Conference on Industrial Engineering and Operations Management (IEOM)  671-681 (2016)
+
+Prediction of occupational accidents using decision tree approach
+by
+Sarkar S., Patel A. , Madaan S. , Maiti J. India Conference (INDICON), 2016 IEEE Annual  - (2016)
+
+Prioritization of Near-Miss Incidents Using Text Mining and Bayesian Network
+by
+Verma A., Maiti J. International Conference on Advances in Computing and Data Sciences  183-191 (2016)
+
+Proactive Data: A Rich Source of Occupational Accident Prediction (Abstract only).
+by
+Maiti J., Sarkar S. , Pardhu S. , Ayi R. INFORMS 2016 Annual Meeting  - (2016)
+
+Categorization and mitigation of human error to enhance safety in underground mines
+by
+Gupta S., Palei S.  K., Karmakar N.  C., Maiti J. 34th International Conference of safety in Mines Research Institutes  - (2012)
+
+Design for work-system safety using employees' perception about safety
+by
+Maiti J. 18th World Congress on Ergonomics  - (2012)
+
+Implication of poor-container clearance on material handling by hand pallet truck
+by
+Rajesh R., Maiti J. International Conference on Humanizing Work and Work Environment (HWWE 2011)  - (2011)
+
+Process capability analysis of a centrifugal casting process
+by
+Mondal S. C., Maiti J. , Ray P.  K. International Conference on Industrial Engineering and Operations Management  9-10 (2010)
+
+Book
+
+Multivariate Statistical Modeling in Engineering and Management
+by
+Maiti J. Multivariate Statistical Modeling in Engineering and Management  1-636 (2022)
+
+Edited Volume
+
+Editorial on Harmonising Occupational and Process Safety: a myth or a good safety management practice?
+by
+Paltrinieri N., Maiti J., Stefana E., Patriarca R. Journal of Loss Prevention in the Process Industries 81 - (2022)
+
+Safety science new scope
+by
+Boustras G., Grote G., Reniers G., Maiti J., Cozzani V., Jain A., Newnam S., Aneziri O., Le-Coze J.C., Kenneth Arne P.G. Safety Science 121 651-651 (2020)
+
+Ergonomic Design of Products and Worksystems-21st Century Perspectives of Asia.
+by
+Ray P. K., Maiti J. Ergonomic Design of Products and Worksystems-21st Century Perspectives of Asia.  1-181 (2019)
+
+Healthcare Systems Management: Methodologies and Applications: 21st Century Perspectives of Asia
+by
+Ray P. K., Maiti J. Healthcare Systems Management: Methodologies and Applications: 21st Century Perspectives of Asia  1-137 (2019)
+
+Industrial Safety Management: 21st Century Perspectives of Asia
+by
+Maiti J., Ray P.  K. Industrial Safety Management: 21st Century Perspectives of Asia.  1-154 (2018)
+
+Others
+
+Correction to: An integrated approach using growing self-organizing map-based genetic K-means clustering and tolerance rough set in occupational risk analysis (Neural Computing and Applications, (2022), 34, 12, (9661-9687), 10.1007/s00521-022-06956-5)
+by
+Sarkar S., Ejaz N., Maiti J., Pramanik A. Neural Computing and Applications 34 21413- (2022)
+
+Symposium
+
+Text-clustering based deep neural network for prediction of occupational accident risk: A case study
+by
+Sarkar S., Lodhi V. , Maiti J. 2018 International Joint Symposium on Artificial Intelligence and Natural Language Processing  1-6 (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+MANAGEMENT OF ROOF FALL RISKS IN UNDERGROUND COAL MINES OF INDIA
+DEVELOPMENT AND TEST OF A SOCIO TECHNICAL MODEL FOR ASSESSING OCCUPATIONAL RISK OF INJURIES AND ILLNESSES TO MINE WORKERS
+HAZARD EVALUATION, RISK ASSESSMENT AND ACCIDENT CAUSATION IN MINES AN APPLICATION OF MULTIVARIATE STATISTICAL MODELS, AND NEURAL NETWORKS
+Data Analytics Based Axiomatic Design of Interventions for Job stress management
+Hazard Identification and Risk Assessment of Industrial Activities in the ITR, Chandipur
+Development of Diesel Price Escalation Formulae for HEMM Contract
+Study for development of new normative rates of loading & transportation of Coal done by Ex-Service men Transport Companies for Coal India Limited
+Hazard Identification, Risk Assessment and Risk Control for Ammunition Storage and Preparation in PXE Chandipur
+Addressing Safety Needs at Design and Redesign Stage using Prevention through Design (PtD) Methodology
+Safety Analytics: Save People at Work from Accident and Injuries
+Safety Analytics: Save People at Work from Accident and Injuries
+Data driven sustainable and resilient safety management system for Tata Steel, Jamshedpur
+Safety Analytics: Save People at Work from Accident and Injuries (UAY_I_IITKGP_022)
+Implementation of Integrated Safety Management System at Aarti Steels Ltd., Cuttack, (Odisha)
+Revisit of Normative Rates Derived by IIT Kharagpur in Respect of Loading and Transportation of Coal by Ex-Serviceman Transport Companies for CIL
+Evaluation of Human Factors and Safety in Submersible Platform for Acoustic Characterisation and Evaluation
+AI and Virtual Reality Modelling and Collaborative Learning of Risk and Situational Awareness in the Socio-Technical System Under Disruptions
+Evaluation of District Skill Development Planning (DSDP) Awards under SANKALP Programme of MSDE
+Development of prediction based occupational safety management systems (OSMS) & virtual accident models
+QRAMS Modelling and Analysis for Futuristic UAV Systems
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A STUDY ON ORE LOSS DURING MATERIALS HANDLING IN THE OUT BOUND LIGISTICS
+Assessment and Implementation of Complex Image Co-registration and Phase unwrapping and Wavelet Based Phase Noise Reduction for Interferometric SAR Processing
+Deriving new normative rates for loading and transportation of coal by ESM transport companies of CIL subsidiaries
+Geo environmental study of 4X250 MW super thermal power plant of JPL
+Hazard Identification and Risk Assessment (HIRA), Emergency Plan and Disaster Management Plan for Dhenkanal Steel Plant
+Pilot project for introduction of lean engineering practices at 11 BRD, AF
+Preparation of Human Resources (HR) Plan of SECL Including Executives for Next Five Years taking into Consideration the Man-Machine Combination, Training Needs for Different Disciplines to Augment the Production and Productivity for the Next 05 (five) Years
+Preparation of Part of EIA/EMP Report for Parasi Gold Deposit of M/s Rungta Mines Ltd.
+Safety Consultancy for Construction of New Bridge/Structure, Repair of Existing Four Lane Highway from Baleshwar to Kharagpur Section of NH-60 (km 0.00 to km 119.300) in the State of Orissa and West Bengal and its Operation and Maintenance Under NHDP Phase - I
+Safety consultancy service for the stretch of four laning of Sambalpur-Baragarh-Chattisgarh/Odisha Border section of NH-6 from km 0.00 to km 88.00 in the State of Odisha
+Safety consultancy services for six laning of Dankuni-Kharagpur section of NH-6 from Km 17.6 to Km 129 in West Bengal
+Safety consultancy services for the project six-laning of Barwa Adda-Panagrah section on NH-2 from km 398.240 to km 521.120 including Panagrah by pass in the state of Jharkhand and West Bengal under NHDP Phase -V on BOT (toll) on DBFOT pattern.
+Study of Pollution Caused by Coal Based Thermal Power Plant (CBTPP) in Janjgir - Champa Region
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Verma (2020)
+
+Area of Research:
+Analytics to handle big data with reference to safety and quality management
+
+Thesis Title:
+Data Analytics-based Decision Support Methodologies for Safety Management in a Steel Plant
+
+
+
+
+
+Aishwariya Chakraborty (2023)
+
+Area of Research:
+Network applications
+
+Thesis Title:
+Resource Management in Democratized Edge-Cloud Networks for IoT Services
+
+
+
+
+
+Amit Sharma (2025)
+
+Area of Research:
+Vibration signal dynamics in human body
+
+Thesis Title:
+Biomechanical Response Analysis of Lumbar Spine of Dumper Operators Subjected to Multiple Shocks with an Epidemiological Validation
+
+
+
+
+
+Anima Pramanik (2024)
+
+Area of Research:
+Analytics
+
+Thesis Title:
+Learning Algorithms for Events Detection from Traffic Surveillance Videos
+
+
+
+
+
+Ashish Garg (2023)
+
+Area of Research:
+Risk and uncertainty analysis
+
+Thesis Title:
+Modeling Uncertainty in Risk Assessment with Subjective and Imprecise Information
+
+
+
+
+
+Chanchal Ghosh (2020)
+
+Area of Research:
+Reliability and Maintenability Optimization
+
+Thesis Title:
+Some Studies on Life cycle cost, Risk and Reliability based Maintenance for Helicopter Components
+
+
+
+
+
+Chandana Roy (2020)
+
+Area of Research:
+Industrial IoT
+
+Thesis Title:
+Safety-as-a-Service for IoT applications in Road Transportation
+
+
+
+
+
+Krantiraditya Dhalmahapatra (2021)
+
+Area of Research:
+Analytics
+
+Thesis Title:
+Data Analytics and Virtual Reality-Based Modelling for Accident Causation and Safety Training for Electric Overhead Travelling Crane Operations
+
+
+
+
+
+Pankaj Kumar (2019)
+
+Area of Research:
+Quality Management
+
+Thesis Title:
+Study of Quality Management Systems and Predictive Analytics for an Integrated Steel Plant in India
+
+
+
+
+
+Ritesh Chandra Tewari (2024)
+
+Area of Research:
+Human Computer Interface
+
+Thesis Title:
+Non-Invasive Human Activity Recognition Using Low Power Radars
+
+
+
+
+
+Sandipan Karmakar (2018)
+
+Area of Research:
+Quality Design and Control
+
+Thesis Title:
+Data Driven Design, Diagnosis and Prognosis for Quality Improvement in Partially Diagnosable Multistage Manufacturing Processes
+
+
+
+
+
+Shaik Ahammad Basha (2016)
+
+Area of Research:
+Ergonomic design of work system related to manufacturing
+
+Thesis Title:
+Modeling work compatibility and its relationship with employee safety performance
+
+
+
+
+
+Sobhan Sarkar (2019)
+
+Area of Research:
+Data analytics
+
+Thesis Title:
+Predictive Modeling of Occupational Incidents using Machine Learning Techniques
+
+
+
+
+
+Souvik Das (2023)
+
+Area of Research:
+Virtual reality and safety studies
+
+Thesis Title:
+Data Driven Modeling of Cognitive Workload using Eye Tracking Metrics
+
+
+
+MS
+Students
+
+
+
+Kritika Singh (2021)
+
+Area of Research:
+Analytics
+
+Thesis Title:
+Safety Analytics: Domain Ontology, Evaluation and Prediction of Performance of Risk Control Systems
+
+
+
+
+
+Moitrayee Gupta (2024)
+
+Area of Research:
+Situational Awareness
+
+Thesis Title:
+Computer Vision and Virtual Reality-Based Modelling of Accident Scenarios in Construction Sites
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

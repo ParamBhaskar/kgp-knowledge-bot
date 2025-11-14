@@ -1,0 +1,357 @@
+html
+
+
+
+
+
+======= Header =======
+
+
+
+SRIC
+, IIT Kharagpur
+
+Uncomment below if you prefer to use an image logo
+
+<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>
+
+
+
+Home
+
+About
+
+
+Deans Message
+
+Administration
+
+Rules
+
+
+SRIC Rules
+
+Institute Overhead (Amendment) Rules
+
+
+
+Staff
+
+Project: Snapshot
+
+Committees
+
+
+
+News
+
+
+New Outcome
+
+Call for Proposal
+
+
+
+Projects
+
+
+Major Projects
+
+Research Projects
+
+Consultancy Projects
+
+All Projects
+
+
+
+Patent and IP
+
+
+IPR&IR
+
+Register a Patent
+
+
+
+<li><a class="nav-link scrollto" href="https://sric.iitkgp.ac.in/web4/tech">Patent and IP</a></li>
+
+Lab to Market
+
+
+Industry Tech Transfer Details
+
+Research Activities
+
+Available Technology & TRL
+
+
+
+li><a class="nav-link scrollto" href="#team">Downloads</a></li
+
+Career
+
+
+Project Positions
+
+Project Staff
+
+
+
+Contact us
+
+Others
+
+
+Gallery
+
+SRIC Forms
+
+
+
+li><a class="getstarted scrollto" href="#about">Contact</a></li
+
+
+
+
+
+End Header
+
+
+
+
+
+
+Committee
+
+
+
+Institutional Ethics Committee (IEC):
+
+IEC reviews and approves all types of research proposals involving human participants with a view to safeguard the dignity, rights, safety and wellbeing of all actual and potential research participants. The goal of research, however important will never be permitted to override the health and wellbeing of the research subjects.
+
+The IEC ensures that all the cardinal principles of research ethics viz. Autonomy, Beneficence, Non-malfeasance and justice are taken care of in the planning, conduct and reporting of the proposed research. For this purpose, IEC look into the aspects of informed consent process, risk benefit ratio, distribution of burden and benefits and provision for appropriate compensations wherever required.
+
+It reviews the proposals before start of the study as well as monitor the research throughout the study until and after completion of the study through appropriate well documented procedures. The committee also examines compliance with all applicable regulatory requirements, applicable guidelines and laws.
+
+Members
+
+
+Dr.Debasish Basu, Senior Consultant, Appollo Multispeciality Hospital, Kolkata
+Chairperson
+
+Dean (Research & Development)
+Ex-officio Member- Secretary
+
+Dr. Ramnarayan Maity, Dean (Midnapore Medical College and Hospital)
+Basic Medical Scientist
+
+Prof. Kalyan K Roy, Retired Professor, IIT Kharagpur
+Lay Person
+
+Mrs. Subha Raj, Practicing Law, Midnapore Court
+Social Scientist
+
+Prof. Dipa Dube, Dean (RGSoIPL)
+Legal Expert
+
+Prof. Soumen Das, Head (School of Medical Science and Technology)
+Technology Expert
+
+Dr. Prasanta Kumar Shannigrahi, Head (B C Roy Technology Hospital)
+Clinician
+
+Dr. Nirmal Kumar Som, Senior Medical Officer, B C Roy Technology Hospital
+Clinician
+
+
+
+Institutional committee for Stem Cell Research (IC-SCR):
+
+This is a multi disciplinary self regulatory, independently functioning body at the institutional level that oversees all stem cell related research activities and/or clinical trials. The committee includes representatives of the public and persons with expertise in clinical medicine, hematology, immunology, developmental biology, stem cell research, molecular biology, assisted reproduction technology, toxicology, other related disciplines (as per the institutional research mandate), and ethics, social sciences and law.
+
+MEMBERS:
+
+
+Dr. Debasish Basu, Senior Consultant, Apollo Multispeciality Hospital, Kolkata
+Chairperson
+
+PIC, IPR & IR
+Ex-officio Member- Secretary
+
+Prof. Santanu Dhara, School of Medical Science and Technology
+Medical Expert and Technologist
+
+Dr. Ramnarayan Maity, Dean, Midnapore Medical College and Hospital
+Basic Medical Scientist
+
+Dr. Amitava Sengupta , Indian Institute of Chemical Biology Kolkata
+Stem Cell Expert
+
+Prof. Kalyan K Roy, Retired Professor, llT Kharagpur
+Lay Person
+
+Mrs. Subha Raj, Practicing Law, Midnapore court
+Social Scientist
+
+Prof. Kishor Goswami, Head, Dept. of Humanities & Social Sciences
+Social Scientist
+
+Prof. Nihar Ranjan Jana, Head, Dept. of Biotechnology and  Chairperson , School of Bio-Science
+Molecular Biologist
+
+Prof. Soumen Das, Head, School of Medical Science and Technology
+Technology Expert
+
+Dr. Prasanta Kumar Shannigrahi , Head, B C Roy Technology Hospital
+Clinician
+
+Dr. Nirmal Kumar Som, Senior Medical Officer, B C Roy Technology Hospital
+Clinician
+
+
+
+
+
+
+======= Footer =======
+
+
+
+
+
+
+
+SRIC
+
+Indian Institute of Technology
+
+Kharagpur, WB
+721302, INDIA
+
+Phone:
++91 03222 282192
+
+Email:
+sricoffice@sric.iitkgp.ac.in
+
+
+
+
+
+
+a href="#" class="google-plus"><i class="bx bxl-skype"></i></a
+
+
+
+
+
+
+Useful Links
+
+
+
+Home
+
+
+Administration
+
+
+Staff
+
+
+Career
+
+
+Contact Us
+
+
+
+
+Our Services
+
+
+
+Research Projects
+
+
+Consultancy Projects
+
+
+Patent & IP
+
+
+Lab to Market
+
+
+Career
+
+
+
+
+Our Newsletter
+
+Coming Soon!!
+
+
+
+
+
+
+
+
+
+© Copyright
+SRIC, IIT Kharagpur
+. All Rights Reserved
+
+
+All the links in the footer should remain intact.
+
+You can delete the links only if you purchased the pro version.
+
+Licensing information: https://bootstrapmade.com/license/
+
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/multi-responsive-bootstrap-template/
+Designed by
+BootstrapMade
+
+
+
+End Footer
+
+
+
+
+
+
+Vendor JS Files
+
+
+
+
+
+
+
+
+<script type="text/javascript" src='https://sric.iitkgp.ac.in/web4/public/assets/vendor/pretty-photo/js/jquery.prettyPhoto.js' async></script>
+
+Template Main JS File
+
+
+
+
+
+
+
+Include DataTables Buttons library
+
+DataTables CSS
+
+
+
+jQuery and DataTables JS
+
+
+
+DataTables Buttons

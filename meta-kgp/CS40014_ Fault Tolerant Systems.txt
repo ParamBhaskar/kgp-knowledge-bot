@@ -1,0 +1,32 @@
+CS40014Course name
+Fault Tolerant SystemsOffered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Introduction to redundancy theory; decision theory in redundant
+systems.Hardware fault tolerance, redundancy techniques, detection of faults,
+replication and compression techniques, self-repairing techniques, concentrated
+and distributed voters, models of fault tolerant computing systems, case study.
+Fault diagnosis of digital circuits and systems: fault modeling, test
+generation, design for testability, signature analysis, built in self test.
+Testing of embedded systems. Software fault tolerance: fault tolerance versus
+fault intolerance, errors and their management strategies, software defense,
+protective redundancy. Fault recovery techniques. Coding theory: application to
+fault tolerant system design.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

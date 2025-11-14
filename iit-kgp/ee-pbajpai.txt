@@ -1,0 +1,1247 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+Associate Professor
+
+Electrical Engineering
+
+
++91-3222-281752
+
+
+pbajpai@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Smart Grid and Renewable Integration
+
+Hybrid AC-DC microgrids
+
+Solar Photovoltaics
+
+Electricity markets
+
+Power System Analysis & Control
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research area is Power and Energy systems where I have published in top rated international journals and filed patent. Main reasearch thrust in power system restructuring area is on development of optimal bidding strategies under different market models, risk assessment and market power monitoring. In the area of renewable energy, my research interest include grid interaction of sustainable energy sources, islanding detection, PV shading and penetration effects, PHEV integration and reliability assessment, decentralized control of DERs in electricity market and Price-based control of storage devices.
+
+
+All Publications
+
+
+New Voltage Control Strategies for VSC based DG Units in an Unbalanced Microgrid
+by
+Merrit N. R., Chakraborty C. , Bajpai P.  IEEE Transactions on Sustainable Energy  - (2017)
+
+Adaptive Distance Relaying for Distribution Lines Connecting Inverter-Interfaced Solar PV Plant
+by
+Mishra P., Pradhan A.K., Bajpai P.  IEEE Transactions on Industrial Electronics 68 2300-2309 (2021)
+
+Small Signal Modeling and Decoupled Controller Design for a Triple Active Bridge Multiport DC-DC Converter
+by
+Biswas I., Kastha D. , Bajpai P.  IEEE Transaction on Power Electronics  - (Accepted/In-Press)
+
+A Unified Control Structure for Grid Connected and Islanded Mode of Operation of Voltage Source Converter Based Distributed Generation Units Under Unbalanced and Non-Linear Conditions
+by
+Merritt N. R., Chakraborty C. , Bajpai P. , Pal B.  C.  IEEE Transactions on Power Delivery 35 1758-1768 (2020)
+
+Second Harmonic Impedance Drift based Islanding Detection Method
+by
+Bajpai P., M M. , Boddeti K.  K., Naidu B.  R.  IET Generation, Transmission & Distribution 30 5313-5324 (2019)
+
+A Unified Control Structure for Grid Connected and Islanded Mode Operations of Voltage Source Converter based Distributed Generation Units under Unbalanced and Non-linear Conditions
+by
+Bajpai P., Chakraborty C. , Merritt N.  R., Pal B.  C.  IEEE Transactions on Power Delivery  - (2019)
+
+Power Management of Hybrid Energy Storage System in a Standalone DC Microgrid
+by
+Bajpai P., Sinha S.  Journal of Energy Storage 30 - (2020)
+
+A Novel Metric to Quantify and Enable Resilient Distribution System using Graph Theory and Choquet Integral
+by
+Chanda  S.,  Srivastava A.  K., Bajpai P.  IEEE Transactions on Smart Grid 9 2918-2929 (2018)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Centre of Excellence on Energy Aware Urban Infrastructure
+Science and Engineering Research Board (SERB)
+HYBRID BIOLOGICAL TREATMENT SYSTEM WITH WATER AND ENERGY CONSERVATION FOR THE TREATMENT OF MUNICIPAL WASTEWATER IN URBAN REGION
+Central Public Health and Environmental Engineering Organisation CPHEEO
+
+
+
+
+Alumni members
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Sr. Research Fellowship NTPC
+
+BASE Fellowship 2015
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Book Chapter/Section
+
+Steady state modelling of DFIG  based wind energy system for unbalance operation
+by
+Bajpai P., Datta T. Handbook of Renewable Energy Technology and systems  - (Accepted/In-Press)
+
+Voltage Fault Ride-Through Operation of Solar PV Generation
+by
+Bajpai P., Naidu B.  R. Recent trends and innovation in solar energy  - (2021)
+
+Journal
+
+Small Signal Modeling and Decoupled Controller Design for a Triple Active Bridge Multiport DC-DC Converter
+by
+Biswas I., Kastha D. , Bajpai P. IEEE Transaction on Power Electronics  - (Accepted/In-Press)
+
+Decision Support Tool for Enabling Resiliency in an Underground Power Distribution System
+by
+Chawla K., Das R. , Bajpai P. International Journal of Electric Power and Energy System  - (Accepted/In-Press)
+
+An E-STATCOM Based Solution for Smoothing Photovoltaic and Wind Power Fluctuations in a Microgrid under Unbalanced Conditions
+by
+Merritt N.R., Chakraborty C., Bajpai P. IEEE Transactions on Power Systems 37 1482-1494 (2022)
+
+Protecting Distribution Systems With Inverter-Interfaced PV Plants Using Q-Axis Components
+by
+Mishra P., Singh P., Pradhan A.K., Bajpai P. IEEE Systems Journal 16 1763-1773 (2022)
+
+Power sharing through interlinking converters in adaptive droop controlled multiple microgrid system
+by
+Sinha S., Ghosh S., Bajpai P. International Journal of Electrical Power and Energy Systems 128 - (2021)
+
+Energy generation and flow rate prediction of photovoltaic water pumping system for irrigation
+by
+Hadole M.V., Tiwari K.N., Bajpai P. Environment, Development and Sustainability 23 6722-6733 (2021)
+
+Adaptive Distance Relaying for Distribution Lines Connecting Inverter-Interfaced Solar PV Plant
+by
+Mishra P., Pradhan A.K., Bajpai P. IEEE Transactions on Industrial Electronics 68 2300-2309 (2021)
+
+A Positive Sequence Relaying Method for Solar Photovoltaic Integrated Distribution System
+by
+Mishra P., Pradhan A.K., Bajpai P. IEEE Transactions on Power Delivery  - (2020)
+
+A Power Module for Grid Inverter with In-Built Short-Circuit Fault Current Capability
+by
+Shao W., Wu R., Ran L., Jiang H., Mawby P.A., Rogers D.J., Green T.C., Coombs T., Yardley K., Kastha D., Bajpai P., Zhou L. IEEE Transactions on Power Electronics 35 10567-10579 (2020)
+
+A Unified Control Structure for Grid Connected and Islanded Mode of Operation of Voltage Source Converter Based Distributed Generation Units Under Unbalanced and Non-Linear Conditions
+by
+Merritt N. R., Chakraborty C. , Bajpai P. , Pal B.  C. IEEE Transactions on Power Delivery 35 1758-1768 (2020)
+
+Power Management of Hybrid Energy Storage System in a Standalone DC Microgrid
+by
+Bajpai P., Sinha S. Journal of Energy Storage 30 - (2020)
+
+Power module with large short-term current capability by using phase change material
+by
+Bajpai P., Kastha D. , Shao W. , Ran L. , Wu R. , Zeng Z. IET, The Journal of Engineering 2019 3225-3229 (2019)
+
+Second Harmonic Impedance Drift based Islanding Detection Method
+by
+Bajpai P., M M. , Boddeti K.  K., Naidu B.  R. IET Generation, Transmission & Distribution 30 5313-5324 (2019)
+
+Voltage control of PV inverter connected to unbalanced distribution system
+by
+Bajpai P., Pradhan A.  K., Mishra P. IET Renewable Power Generation  1587-1594 (2019)
+
+Comprehensive Performance Evaluation of Various Solar PV System Configurations
+by
+Bajpai P., Varma T.  D., Pal D. IET Renewable Power Generation 13 1261-1270 (2019)
+
+A Unified Control Structure for Grid Connected and Islanded Mode Operations of Voltage Source Converter based Distributed Generation Units under Unbalanced and Non-linear Conditions
+by
+Bajpai P., Chakraborty C. , Merritt N.  R., Pal B.  C. IEEE Transactions on Power Delivery  - (2019)
+
+A Novel Metric to Quantify and Enable Resilient Distribution System using Graph Theory and Choquet Integral
+by
+Chanda  S.,  Srivastava A.  K., Bajpai P. IEEE Transactions on Smart Grid 9 2918-2929 (2018)
+
+An Adaptive Limiter for Unbalanced Operation of Doubly Fed Induction Generator Based Wind Energy System
+by
+Bajpai P., Datta T. International Journal of Renewable Energy Technology  - (2018)
+
+New Voltage Control Strategies for VSC based DG Units in an Unbalanced Microgrid
+by
+Merrit N. R., Chakraborty C. , Bajpai P. IEEE Transactions on Sustainable Energy  - (2017)
+
+A three-terminal line protection scheme immune to power swing
+by
+Nayak P. K., Pradhan A.  K., Bajpai P. IEEE Trans. on Power Delivery 31 999-1006 (2016)
+
+Power Management Control Strategy for a Stand-alone Solar Photovoltaic-Fuel Cell-Battery Hybrid System
+by
+Bajpai P. Sustainable Energy Technologies and Assessments 9 68-80 (2015)
+
+Wide-area measurement-based backup protection for power network with series compensation
+by
+Nayak P. K., Pradhan A.  K., Bajpai P. IEEE  Trans. on Power Delivery 29 1970-1977 (2014)
+
+A fault detection technique for the series-compensated line during power swing,
+by
+Nayak P., Pradhan A.  K., Bajpai P. IEEE TRANS. ON POWER DELIVERY 28 714-722 (2013)
+
+Optimal Load Scheduling Within a Microgrid Including Reliability Aspects
+by
+Balan Z. J., Bajpai P. International Journal of Smart Grid and Clean Energy 2 343-349 (2013)
+
+Hybrid Renewable Energy Systems for Power Generation in Stand-alone Applications: A Review
+by
+Bajpai P., Dash V. Renewable and Sustainable Energy Reviews 16 2926-2939 (2012)
+
+Evolutionary neural networks for strategic bidding in electricity markets
+by
+Hota A., Bajpai P. , Pratihar D.  K. International Journal of Energy Sector Management 6 321-342 (2012)
+
+Conferences
+
+Interpreting Synchronized Substation Voltage Data
+by
+Katariya K., Kumar S., Roy N., De S.C., Pradhan A.K., Bajpai P. Lecture Notes in Electrical Engineering 812 575-592 (2022)
+
+Energy Storage Unit for Dynamic Voltage Support in Distribution Networks
+by
+Naidu B.R., Bajpai P., Chakraborty C. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  - (2021)
+
+A Novel High Gain Switched Capacitor Topology for Fuel Cell Vehicles with Wide Voltage Gain
+by
+Biswas I., Kastha D., Bajpai P. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  1-6 (2021)
+
+Adaptive Voltage Restrained Overcurrent Relaying for Protection of Distribution System with PV Plant
+by
+Mishra P., Pradhan A.K., Bajpai P. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  - (2021)
+
+A Low Voltage High Power Bidirectional Multi-Port DC-DC Converter for DC Microgrids
+by
+Mondal A., Kastha D., Bajpai P. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  1-6 (2021)
+
+Comparative analysis of external configuration based DFIG-LVRT enhancement schemes
+by
+Rauth S.S., Kastha D., Bajpai P. 2020 21st National Power Systems Conference, NPSC 2020  - (2020)
+
+Battery storage system planning in an academic campus distribution network
+by
+Menon V.P., Bajpai P. 2020 21st National Power Systems Conference, NPSC 2020  - (2020)
+
+TAB based Multiport Converter with Optimized Transformer RMS Current and Improved ZVS Range for DC Microgrid Applications
+by
+Bajpai P., Pradhan A.  K., Mishra P. 9th International Conference on Power and Energy Systems (ICPES)  - (2019)
+
+TAB Based Multiport Converter with Optimized Transformer RMS Current and Improved ZVS Range for DC Microgrid Applications
+by
+Biswas I., Kastha D. , Bajpai P. IECON 2019  2050-2055 (2019)
+
+Enhanced Over Current Capability and Extended SOA of Power Modules Utilizing Phase Change Material
+by
+Bajpai P., Kastha D. , Shao W. , Wu R. , Ran L. , Jiang H. , Combs T. IEEE Energy Conversion Congress and Exposition (ECCE)  - (2019)
+
+Fuzzy Logic Controlled Power Sharing Among Energy Storage Devices in Multiple Standalone DC Microgrids
+by
+Bajpai P., Sinha S. , Verma D. Innovative Smart Grid Technologies Europe (ISGT-Europe  - (2019)
+
+Voltage Fault Ride-Through Operation of Solar PV Units: A Review and Way Forward
+by
+Bajpai P., Naidu B.  R. 8th International Conference on Power Systems 2019", (ICPS 2019)  - (2019)
+
+Investigation of solar PV powered Submersible pump performance for managing Micro Irrigation system under varying climatic condition
+by
+Hadole M. V., Tiwari K.  N., Bajpai P. Global water security conference for Agriculture and Natural Resources  39-39 (2018)
+
+Isolated Multiport Converter for Solar PV Systems and Energy Storage Systems for DC Microgrid
+by
+Bajpai P., Kastha D. , Biswas I. , Chatterjee K. , P A.  V. IEEE India Council International Conference (INDICON)  - (2018)
+
+A Unified Distributed Control Strategy for DC Microgrid with Hybrid Energy Storage Devices
+by
+Bajpai P.,  Jose S. , Singh D. , Naidu B.  R. National Power Systems Conference (NPSC)  - (2018)
+
+Active Perturbation based Islanding Detection Scheme for Grid Connected Wind Energy System
+by
+Bajpai P., Dutta T. , Naidu B.  R. IEEE PES Innovative Smart Grid Technologies (ISGT) Conference  - (2018)
+
+Adaptive Relay Setting for Protection of Distribution System with Solar PV
+by
+Bajpai P., Pradhan A.  K., Mishra P. 20th National Power Systems Conference (NPSC),  - (2018)
+
+Hardware-in-Loop Validation of the Current Control Employed for a Fuel Cell-Supercapacitor DC System
+by
+Bajpai P., Naidu B.  R., Panda G. , Chittibabu  B. IEEE PES Innovative Smart Grid Technologies (ISGT) Conference  - (2018)
+
+Isolated Multiport Converter for fuel Cell and Energy Storage systems for DC Microgrid
+by
+Bajpai P., Biswas I. , Kastha D. International Conference on Power System  - (2017)
+
+Assessment of Voltage Stability of an Unbalanced Distribution System with Type-3 Wind Generator
+by
+Bajpai P., Datta T. International Conference On Computer Applications in Electrical Engineering- Recent Advances  - (2017)
+
+Solar PV fed Standalone DC Microgrid with Hybrid Energy Storage System
+by
+Bajpai P., Sinha S. IEEE International Conference on Computer Application in Electrical Engineering- Recent Advances  - (2017)
+
+Central and Micro Inverters for Solar Photovoltaic Integration in AC grid
+by
+Pal D., Koniki H. , Bajpai P. National Power Systems Conference (NPSC),  - (2016)
+
+Three-phase Steady State Model for Unbalanced Operation of Grid-connected Wind Generation Unit
+by
+Datta T., Bajpai P. , Sinha A.  K. International IEEE India Conference (INDICON)  - (2016)
+
+Decentralized control strategy for PV based DC microgrid with hybrid storage
+by
+Biswas I., Bajpai P. Asia Conference on Power and Electrical Engineering (ACPEE )  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+RENEWABLE HYBRID ENERGY POWER PLANT FOR TELECOM STATIONS IN ISOLATED SITES
+Vetting of Design and Scheme of 1 MWp Solar Power Plant at MES Barrackpore
+Vetting of Design and Scheme of 50KW Rooftop Solar Power Plant at MES Bamrauli
+Reconfigurable distribution network
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Assessment of Solar PV plant generation in
+WBSEDCL projects at Salboni, Patni, Dhaka, and
+Raniganj in West Bengal
+Development and Integration of an Efficient Multi-port Converter in Intelligent Hibrid Microgrid Energy Systems (Imprint-2 / Industrial Part)
+Development and Integration of an Efficient Multi-port Converter in Intelligent Hibrid Microgrid Energy Systems (Imprint-2 / SERB Part)
+Estimation of Technical Transmission and Distribution Losses for NESCO, Odisha
+Grid Complaint Direct Matrix Converter FED DFIG based Wind Power Generator
+INSPECTION CUM SURVEY AND EVALUATION OF SOLAR PV HLS INSTALLED THROUGH WBREDA IN WEST BENGAL
+Socializing the Micro-Solar Dome: Empowering Marginalized Rural SC Communities through Solar Illumination and Solar Electricity
+Socializing the Micro-Solar Dome: Empowering Marginalized Rural ST and Tribal Communities through Solar Illumination and Solar Electricity
+STABILITY AND PERFORMANCE OF PHOTOVOLTAIC
+Technical Vetting of Hydraulic and Process Design, Flow Diagram, Treatment Technology, General Arrangement Drawing as well as all Structural, Electro-mechanical and Instrumentation Design-Drawing for Interception and Diversion Structures, Lifting Stations, Main Pumping Station, Effluent Pumping Station, Sewerage Network and 35 MLD STP in Maheshtala Municipality in the State of West Bengal under HAM
+Transmission Line Protection in the Presence of Bulk Solar Photo Voltaic Power Plants
+UK India Clean Energy Research institute (UKICERI)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Bonu Ramesh Naidu (2023)
+
+Area of Research:
+Fault tolerant operation of Microgrid
+
+Thesis Title:
+Microgrid Control Strategies for Resilient Operation of Overhead Power Distribution Network
+
+
+
+
+
+Diptendu Pal (2021)
+
+Area of Research:
+Reconfigurable distribution network
+
+Thesis Title:
+Performance Evaluation and Power Management of Solar Inverters for Application in Microgrids
+
+
+
+
+
+Hadole Mahesh Vinayak (2023)
+
+Area of Research:
+Water Resources Management
+
+Thesis Title:
+Modelling and Optimization of Directly Coupled Solar Photovoltaic Pump Operated Micro Irrigation System
+
+
+
+
+
+Ishita Biswas (2023)
+
+Area of Research:
+reconfigurable distribution network
+
+Thesis Title:
+Multiport Converter Topologies for DC Microgrids: Analysis, Design and Control
+
+
+
+
+
+Noel Richard Merritt (2020)
+
+Area of Research:
+PV Integration to Power Grid
+
+Thesis Title:
+Performance and Control of Renewable Energy fed Microgrids under Unbalanced and Nonlinear Conditions
+
+
+
+
+
+Priyanka Mishra (2022)
+
+Area of Research:
+Impact of high Solar PV penetration on power system protection
+
+Thesis Title:
+Protection of Distribution Systems in the Presence of Inverter-Interfaced Solar Photovoltaic Plants
+
+
+
+
+
+Smita Sinha (2020)
+
+Area of Research:
+Smart Grid
+
+Thesis Title:
+Power Management and Control of Microgrids with Hybrid Energy Storage Systems
+
+
+
+
+
+Tanaya Datta (2018)
+
+Area of Research:
+Power and Energy Systems
+
+Thesis Title:
+Modelling and Analysis of Doubly Fed Induction Generator based Wind Energy System for Multimode Operation in Unbalanced Condition
+
+
+
+MS
+Students
+
+
+
+Arghya Mallick (2023)
+
+Area of Research:
+Microgrid, Control, Optimization
+
+Thesis Title:
+Optimal Energy Management Frameworks for Microgrids and Active Distribution Network
+
+
+
+
+
+Ishita Biswas (2015)
+
+Area of Research:
+Renewable Energy Systems
+
+Thesis Title:
+System configuration and control of DC microgrid with variable generation and storage
+
+
+
+
+
+Katariya Karan Vasudev (2022)
+
+Area of Research:
+power system protection
+
+Thesis Title:
+Synchronized Measurement Refinement and Oscillation Source Detection in Power Systems
+
+
+
+
+
+Puspendu Jana (2018)
+
+Area of Research:
+PV integration to the Grid
+
+Thesis Title:
+Investigation on Asymmetrical Cascaded H-bridge Multilevel Inverters for PV System
+
+
+
+
+
+Vaishalee Dash (2014)
+
+Area of Research:
+Hybrid renewable energy systems
+
+Thesis Title:
+SIZING OPTIMIZATION AND DEVELOPMENT OF CONTROL STRATEGIES FOR A STAND-ALONE SOLAR PHOTOVOLTAIC-FUEL CELL-BATTERY HYBRID SYSTEM
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

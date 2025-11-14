@@ -1,0 +1,3747 @@
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_URI::$config is deprecated
+
+Filename: core/URI.php
+
+Line Number: 101
+
+Backtrace:
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Router::$uri is deprecated
+
+Filename: core/Router.php
+
+Line Number: 127
+
+Backtrace:
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$log is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$benchmark is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$hooks is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$config is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$utf8 is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$uri is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$exceptions is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$router is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$output is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$security is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$input is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$lang is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 75
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$load is deprecated
+
+Filename: core/Controller.php
+
+Line Number: 78
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$db is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 396
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_DB_mysqli_driver::$failover is deprecated
+
+Filename: database/DB_driver.php
+
+Line Number: 371
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$email is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::open($save_path, $name) should either be compatible with SessionHandlerInterface::open(string $path, string $name): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 132
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::close() should either be compatible with SessionHandlerInterface::close(): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 292
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::read($session_id) should either be compatible with SessionHandlerInterface::read(string $id): string|false, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 166
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::write($session_id, $session_data) should either be compatible with SessionHandlerInterface::write(string $id, string $data): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 235
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::destroy($session_id) should either be compatible with SessionHandlerInterface::destroy(string $id): bool, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 315
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Return type of CI_Session_files_driver::gc($maxlifetime) should either be compatible with SessionHandlerInterface::gc(int $max_lifetime): int|false, or the #[\ReturnTypeWillChange] attribute should be used to temporarily suppress the notice
+
+Filename: drivers/Session_files_driver.php
+
+Line Number: 356
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 282
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_set_cookie_params(): Session cookie parameters cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 289
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 304
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 314
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 315
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 316
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 317
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  ini_set(): Session ini settings cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 375
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_set_save_handler(): Session save handler cannot be changed after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 110
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: Warning
+
+Message:  session_start(): Session cannot be started after headers have already been sent
+
+Filename: Session/Session.php
+
+Line Number: 143
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$session is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 14
+Function: __construct
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$User is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 358
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 15
+Function: model
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$Content is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 358
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 16
+Function: model
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property Smst::$image_lib is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 1283
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 20
+Function: library
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$log is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$benchmark is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$hooks is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$config is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$utf8 is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$uri is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$exceptions is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$router is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$output is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$security is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$input is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$lang is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$load is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$db is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$email is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$session is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$User is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$Content is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+
+
+A PHP Error was encountered
+
+Severity: 8192
+
+Message:  Creation of dynamic property CI_Loader::$image_lib is deprecated
+
+Filename: core/Loader.php
+
+Line Number: 931
+
+Backtrace:
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 96
+Function: view
+
+File: /data/webdata/smst/application/controllers/Smst.php
+Line: 554
+Function: Header
+
+File: /data/webdata/smst/index.php
+Line: 315
+Function: require_once
+
+html
+
+
+
+
+
+
+
+
+
+Theme CSS
+
+
+
+
+
+
+
+
+=======================
+	header Start
+
+
+
+
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+
+IITKGP & Tata Medical Center to launch Interdisciplinary Medical Research Program Aug 22, 2017
+
+
+
+More
+News
+
+
+
+Honey is good to treat oral cancer reveals our Scientists
+
+
+
+Read All
+Achievements
+
+
+
+
+
+
+
+Logo
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+Menu opener button
+
+
+
+
+
+Main Menu Start
+
+
+
+
+Home
+
+
+
+School
+
+
+
+
+
+About Us
+
+
+
+Mission and Vision
+
+
+
+Desk of the Chairman
+
+
+
+Glimpse of our Journey
+
+
+
+Future Perfect
+
+
+
+About IIT Kharagpur
+
+
+
+Contact Us
+
+
+
+
+
+
+
+Academic
+
+
+
+
+
+Admission
+
+
+
+Academic Programs
+
+
+
+Curriculum
+
+
+
+Laboratories
+
+
+
+Events
+
+
+
+
+
+
+Menu item 2 Blog
+
+
+Research
+
+
+Research Highlights
+
+Research Areas
+
+
+Projects
+
+
+
+Consultancy Projects
+
+
+
+Sponsored Projects
+
+
+
+
+
+Research Facilities
+
+
+
+Laboratories
+
+
+
+
+
+Publications
+
+
+
+Publications in Journal
+
+
+
+Conference Publications
+
+
+
+Books and Edited Chapters
+
+
+
+
+Patents
+
+Students Thesis
+
+
+
+Menu item 3 Pages
+
+
+Students
+
+
+Placement
+
+Achievements
+
+
+Admission
+
+
+
+Activities
+
+
+
+Games and Sports
+
+
+
+Cultural Events
+
+
+
+Research Scholars Day
+
+
+
+
+Prospective Students
+
+
+
+Menu item 3 Pages
+
+
+People
+
+
+Achievements
+
+Chairman of the School
+
+Faculty Members
+
+Research Scholars
+
+Master Students
+
+Staffs
+
+User Login
+
+Why Join SMST ?
+
+
+
+Menu item 2 Blog
+
+
+Facilities
+
+
+Library
+
+Laboratories
+
+
+Central Facilities
+
+
+
+Central Library
+
+
+
+Central Research Facilities
+
+
+
+Hospital
+
+
+
+
+
+
+
+Industry
+
+
+Training & Placement
+
+Collaboration
+
+Sponsored Projects
+
+
+
+
+
+
+
+Logo Nav End
+
+
+=======================
+	header End
+
+=======================
+	Banner innerpage
+
+
+
+
+
+Publications in Journal
+
+
+
+
+
+=======================
+	Banner innerpage
+
+
+
+
+
+
+
+
+#
+
+Display All
+
+
+
+
+
+1
+
+Rituparna Chakrabarti, Sushmitha Duddu, Ashutosh Tiwari, K. Tejaswi Naidu, Pooja Sharma, Nishant Chakravorty, Praphulla Chandra Shukla,
+Natural Killer T cells and the invariant subset promote atherosclerosis: A meta-analysis
+, Life Sciences, 321, 121620, 2023
+
+
+
+2
+
+1.	Pradhan S, Snehlata, Manna D, Karmakar S, Singh MK, Bhattacharya A, Mukherjee B, Paul J,
+Activation of TLR-pathway to induce host Th1 immune response against visceral leishmaniasis: Involvement of galactosylated-flavonoids
+, Heliyon, 2022
+
+
+
+3
+
+Rahaman M, Mukherjee M, Bhattacharya S, Mukherjee B, Shukla PC, Dolai TK, Chakravorty N.,
+Exploring the crosstalk between long non-coding RNAs and microRNAs to unravel potential prognostic and therapeutic biomarkers in ?-thalassemia
+, Mol Biol Rep, 2022
+
+
+
+4
+
+Mukherjee M, Rahaman M, Ray SK, Shukla PC, Dolai TK, Chakravorty N.,
+Revisiting fetal hemoglobin inducers in beta-hemoglobinopathies: a review of natural products, conventional and combinatorial therapies
+, Mol Biol Rep, 2022
+
+
+
+5
+
+Duddu S, Agrawal M, Chakrabarti R, Ghosh A, Chakravorty N, Tiwari A, Shukla PC.,
+Meta-analysis reveals inhibition of the inflammatory cytokine IL-6 affords limited protection post-myocardial ischemia/infarction.
+, Heliyon, 8(8), 2022
+
+
+
+6
+
+Ghosh S, Biswas S, Mukherjee S, Pal A, Saxena A, Sundar S, Dujardin JC, Das S, Roy S, Mukhopadhyay R, Mukherjee B,
+A novel bioimpedance based detection of Miltefosine susceptibility among clinical Leishmania donovani isolates of the Indian subcontinent exhibiting resistance to multiple drugs
+, Front Cell Infect Microbiol, 2021
+
+
+
+7
+
+Sharma N, Kashif M, Vigyasa Singh, Fontinha D, Mukherjee B,  Kumar D, Singh S, Prudencio M, Agam P Singh AP, Rathi B,
+Novel Antiplasmodial Compounds Leveraged with Multistage Potency against the Parasite Plasmodium falciparum: In Vitro and In Vivo Evaluations and Pharmacokinetic Studies
+, J Med Chem, 2021
+
+
+
+8
+
+Gaëlle Lentini G, Ben Chaabene R, Vadas O, Ramakrishnan C, Mukherjee B, Mehta V, Lunghi M, Grossmann J, Maco B, Visentin R, Hehl AB, Korkhov VM, Soldati-Favre D,
+Structural insights into an atypical secretory pathway kinase crucial for Toxoplasma gondii invasion
+, Nature Communication, 2021
+
+
+
+9
+
+Bhattacharya A, Chowdhury A, Chaudhury K, Shukla PC.,
+Proprotein convertase subtilisin/kexin type 9 (PCSK9): A potential multifaceted player in cancer
+, Biochim Biophys Acta Rev Cancer., 1876, 188581, 2021
+
+
+
+10
+
+Mukherjee S, Pradhan S, Ghosh S, Sundar S, Das S, Mukherjee B, Roy S,
+Short-Course Treatment with Imipramine Entrapped in Squalene Liposomes Results in Sterile Cure of Experimental Visceral Leishmaniasis Induced by Antimony Resistant Leishmania donovani With Increased Efficacy
+, Front Cell Infect Microbiol, 2020
+
+
+
+11
+
+Mukherjee B*, Mukherjee K, Nanda P, Mukhopadhayay R, Ravichandiran V, Bhattacharyya SN, Roy S,
+Probing the molecular mechanism of aggressive infection by antimony resistant Leishmania donovani
+, Cytokine, 2020
+
+
+
+12
+
+Dutta G.,
+Electrochemical biosensors for rapid detection of malaria
+, Materials Science for Energy Technologies, 3, 150-158, 2020
+
+
+
+13
+
+Nag M. K., Chatterjee S. , Sadhu A. K., Chatterjee J. , Ghosh N.,
+Computer-assisted Delineation of Hematoma from CT Volume using Autoencoder and Chan Vese Model
+, Intl. Journal of Computer Assisted Radiology and Surgery, 2020
+
+
+
+14
+
+Basu S., Chaudhary A. , Chowdhury P. , Karmakar D. , Basu K. , Karmakar D. , Chatterjee J. , Sengupta S.,
+Evaluating the role of hsa-miR-200c in reversing the epithelial to mesenchymal transition in prostate cancer
+, Gene, 730, 2020
+
+
+
+15
+
+Khan T., Das R. S., Arya B. K., Chaudhary A. , Chatterjee J. , Bhattacharya S. D.,
+Impact of pneumococcal conjugate vaccine on the carriage density of Streptococcus pneumoniae and Staphylococcus aureus in children living with HIV: a nested case-control study
+, Human Vaccines & Immunotherapeutics, 2020
+
+
+
+16
+
+Chatterjee R., Chatterjee J.,
+ROS and oncogenesis with special reference to EMT and stemness
+, European Journal of Cell Biology, 99, 2020
+
+
+
+17
+
+Rajesh Y., Biswas A. , Banik P. , Pal I. , Das S. , Borkar S. A., Sardana H. , Saha A. , Das S. K., Emdad L. , Fisher P. B., Mandal M.,
+Transcriptional regulation of HSPB1 by Friend leukemia integration-1 factor modulates radiation and temozolomide resistance in glioblastoma
+, Oncotarget, 11, 1097-1108, 2020
+
+
+
+18
+
+Ganguly S., Das P. , Das T. K., Ghosh S. , Das S. , Bose M. , Mandal M. , Das A. K., Das N. C.,
+Acoustic cavitation assisted destratified clay tactoid reinforced in situ elastomer-mimetic semi-IPN hydrogel for catalytic and bactericidal application
+, Ultrasonics Sonochemistry, 2020
+
+
+
+19
+
+Rajesh Y., Biswas A. , Kumar U. , Banerjee I. , Das S. , Maji S. , Das S. K., Emdad L. , Cavenee W. K., Mandal M. , Fisher P. B.,
+Lumefantrine, an Antimalarial Drug, Reverses Radiation and Temozolomide Resistance in Glioblastoma
+, Proceedings of the National Academy of Sciences, 11, 12324-12331, 2020
+
+
+
+20
+
+Bharadwaj D., Mandal M.,
+Senescence in Polyploid Giant Cancer Cells: A Road That Leads to Chemoresistance
+, Cytokine Growth Factor Rev, 52, 68-74, 2020
+
+
+
+21
+
+Patra P., Seesala V. S., Soni S. R., Roy R. K., Dhara S. , Ghosh A. , Patra N. , Pal S,
+Biopolymeric pH-responsive fluorescent gel for in-vitro and in-vivo colon specific delivery of metronidazole and ciprofloxacin
+, European Polymer J., 114, 255-264, 2019
+
+
+
+22
+
+Das P., Ganguly S. , Maity P. P., Sristava H. K., Bose M. , Dhara S. , Bandyopadhyay S. , Das A. K., Banerjee S. , Das N. C,
+Converting waste Allium sativum peel to nitrogen and sulphur co-doped photoluminescence carbon dots for solar conversion, cell labeling, and photobleaching diligences: A path from discarded waste to value-added products
+, Journal of Photochemistry and Photobiology B: Biology, 197, 2019
+
+
+
+23
+
+Dutta A., Mukherjee K. , Dhara S. , Gupta S,
+Design of porous titanium scaffold for complete mandibular reconstruction: The influence of pore architecture parameters
+, Computers in Biology and Medicine, 31-41, 2019
+
+
+
+24
+
+Arya B. K., Bhattacharya S. D.,
+Aquisition of Nasopharyngeal Carriage of Streptococcus pneumoniae in HIV infected Indian children and their parents a longitudinal cohort study
+, Indian Journal of Pediatrics, 2019
+
+
+
+25
+
+Das S. S., Mitra A. , Chakravorty N,
+Diseases and their clinical heterogeneity Are we ignoring the SNiPers and micRomaNAgers? An illustration using Beta-thalassemia clinical spectrum and fetal hemoglobin levels
+, Genomics, 111, 67-75, 2019
+
+
+
+26
+
+Das S. S., Chakravorty N,
+Identification of deleterious SNPs and their effects on BCL11A, the master regulator of fetal hemoglobin expression
+, Genomics, 2019
+
+
+
+27
+
+Das S. S., Sinha R. , Chakravorty N.,
+Integrative microRNA and gene expression analysis identifies new drug repurposing candidates for fetal hemoglobin induction in - hemoglobinopathies
+, Gene, 77-83, 2019
+
+
+
+28
+
+Dutta G., Jallow A. , Paul D. , Moschou D.,
+Label-Free Electrochemical Detection of S. Mutans Exploiting Commercially Fabricated Printed Circuit Board Sensing Electrodes
+, Micromachines, 10, 2019
+
+
+
+29
+
+Chakrabarti R., Kapse B. , Mukherjee G,
+Soluble immune checkpoint molecules: Serum markers for cancer diagnosis and prognosis
+, Cancer reports, 2019
+
+
+
+30
+
+Tripathi A. S., Chattopadhyay B. P., Das S.,
+Cost-effective fabrication of ionic polymer based artificial muscles for catheter-guidewire maneuvering application
+, Microsystem Technologies, 25, 1129-1134, 2019
+
+
+
+31
+
+Nawn D., Chatterjee S. , Anura A. , Bag S. , Chakraborty D. , Pal M. , Paul R. R., Chatterjee J.,
+Elucidation of Differential Nano-Textural Attributes for Normal Oral Mucosa and Pre-Cancer
+, Microscopy and Microanalysis, 1-10, 2019
+
+
+
+32
+
+Dey S., Ray A. , Maity, N. C., Banerjee P. , Chatterjee J. , Maity S. P., Roychowdhury A. , Barui A.,
+Precise segmentation & Classification of epithelial rete-pegs signature in assessing lower limb healing progression
+, J of Medical & Biological Engineering, 151-162, 2019
+
+
+
+33
+
+Mandal M., Rajput M. , Anura A. , Pathak T. , Chatterjee J.,
+Regulation of Epithelial Mesenchymal Transition under Compliant Polydimethylsiloxane Substrate
+, Biophysical Journal, 2019
+
+
+
+34
+
+Nag R., Pal M. , Paul R. R., Chatterjee J. , Das R. K.,
+Segmentation and analysis of surface characteristics of oral tissues obtained by scanning electron microscopy to differentiate normal and oral precancerous condition
+, Tissue and Cell, 82-87, 2019
+
+
+
+35
+
+Chaudhary A., Bag S. , Banerjee P. , Chatterjee J.,
+Wound healing efficacy of Jamun honey in diabetic mice model through reepithelialization, collagen deposition and angiogenesis
+, Journal of Traditional and Complementary Medicine, 2019
+
+
+
+36
+
+Pradeep N. D., Chaudhuri A. , Yarra . , Jena . , Behara . , Mandal M.,
+Real-time monitoring of photo-activated hydrogen persulfide donor for biological entities
+, Org. Biomol. Chem, 2019
+
+
+
+37
+
+Rajesh Y., A B. , U K. , S D. , Banerjee I. , Banik P. , Bharti R. , Nayak S. , Ghosh S. K., Mandal M,
+Targeting NFE2L2, a transcription factor upstream of MMP-2: A potential therapeutic strategy for temozolomide resistant glioblastoma
+, Biochem Pharmacology, 1-16, 2019
+
+
+
+38
+
+Mandal S. M., Sinha T. K., Katiyar A. K., Das S. , Mandal M. , Ghosh S.,
+Existence of Carbon Nanodots in Human Blood
+, J Nanosci Nanotechnol, 6961-6964, 2019
+
+
+
+39
+
+Bhargava A., Shukla A. , Bunkar N. , Shandilya R. , Lodhi L. , Kumari R. , Gupta P. K., Rahman A. , Chaudhury K. , Tiwari R. , Goryacheva I. Y., Mishra P. K.,
+Exposure to ultrafine particulate matter induces NF- mediated epigenetic modifications
+, Environmental Pollution, 252, 39-50, 2019
+
+
+
+40
+
+Shukla ., Bunkar N. , Kumar R. , Bhargava A. , Tiwari R. , Chaudhury K. , Goryacheva I. , Mishra P.,
+Air pollution associated epigenetic modifications: Transgenerational inheritance and underlying molecular mechanisms
+, Science of the total environment, 656, 760-777, 2019
+
+
+
+41
+
+Ghosh S., Raju R. , Ghosh N. , Chaudhury K. , Ghosh S. , Banerjee . , Pramanik,
+Development and physicochemical characterization of doxorubicin-encapsulated hydroxyapatite polyvinyl alcohol nanocomposite for repair of osteosarcoma-affected bone tissues
+, Comptes rendus chimie, 22, 46-57, 2019
+
+
+
+42
+
+Singh B., Ghosh N. , Saha D. , Sarkar S. , Bhattacharyya P. , Chaudhury K.,
+Effect of doxycyline in chronic obstructive pulmonary disease-An exploratory study
+, Pulmonary pharmacology & therapeutics, 2019
+
+
+
+43
+
+Das P., Ganguly S. , Maity P. P., Bose M. , Mondal S. , Dhara S. , Das A. K., Banerjee S. , Das N. C,
+Waste chimney oil to nanolights: A low cost chemosensor for tracer metal detection in practical field and its polymer composite for multidimensional activity
+, J. Photochem. Photobiol. B, 56-67, 2018
+
+
+
+44
+
+Parekh A., Das D. , Das S. , Dhara S. , Biswas K. , Mandal M. , Das S,
+Bioimpedimetric analysis in conjunction with growth dynamics to differentiate aggressiveness of cancer cells
+, Scientific Reports, 8, 783-792, 2018
+
+
+
+45
+
+Das P., Ganguly S. , Mondal S. , Ghorai U. K., Maity P. P., Choudhary S. , Gangopadhyay S. , Dhara S. , Banerjee S. , Das N. C.,
+Dual doped biocompatible multicolor luminescent carbon dots for bio labeling, UV-active marker and fluorescent polymer composite
+, Luminescence, 1135-1145, 2018
+
+
+
+46
+
+Ganguly S., Das P. , Maity P. , Mondal S. , Ghosh S. , Dhara S. , Das N. C,
+Green Reduced Graphene Oxide Toughened Semi-IPN Monolith Hydrogel as Dual Responsive Drug Release System: Rheological, Physico-Mechanical and Electrical Evaluations
+, The Journal of Physical Chemistry B, 122, 7201-7218, 2018
+
+
+
+47
+
+Kapat K., Rameshbabu A. P., Maity P. P., Mandal A. , Bankoti K. , Datta J. , Das D. K., Dey G. , Mandal M. , Dhara S,
+Osteochondral Defects Healing Using Extracellular Matrix Mimetic Phosphate/Sulfate Decorated GAGs-Agarose Gel and Quantitative Micro-CT Evaluation
+, ACS Biomaterials Science & Engineering, 149-164, 2018
+
+
+
+48
+
+Ganguly S., Maity P. , Mondal S. , Bhawal P. , Dhara S. , Das N. C,
+Polysaccharide and poly(methacrylic acid) based biodegradable elastomeric biocompatible semi-IPN hydrogel for controlled drug delivery
+, Materials Science and Engineering: C, 34-51, 2018
+
+
+
+49
+
+Rameshbabu A. P., Bankoti K. , Dutta S. , Subramani E. , Apoorva A. , Ghosh P. , Maity P. P., Manchikanti P. , Chaudhury K. , Dhara S,
+Silk Sponges Ornamented with a Placenta-Derived Extracellular Matrix Augment Full-Thickness Cutaneous Wound Healing by Stimulating Neovascularization and Cellular Migration
+, ACS Applied Materials and Interfaces, 16977-16991, 2018
+
+
+
+50
+
+Kapat K., Maity P. P., Rameshbabu A. P., Srivas P. K., Majumdar P. , Dhara S.,
+Simultaneous Hydrothermal Bioactivation with Nano-topographic Modulation of Porous Titanium Alloy towards Enhanced Osteogenic and Antimicrobial Responses
+, J Mat. Chem B, 2877-2893, 2018
+
+
+
+51
+
+Ghosh P., Rameshbabu A. P., Das D. , Subramanian B. , Samanta S. K., Roy S. , Pal S. , Ghosh S. K., Dhara S.,
+Single-pot biofabrication of living fibers for tissue engineering applications
+, J Mat. Res, 2019-2028, 2018
+
+
+
+52
+
+Guha Ray P., Pal P. , Srivas P. K., Basak P. , Roy S. , Dhara S.,
+Surface Modification of Eggshell Membrane with Electrospun Chitosan/Polycaprolactone Nanofibers for Enhanced Dermal Wound Healing
+, ACS Applied Bio Materials, 985-998, 2018
+
+
+
+53
+
+Das P., Ganguly S. , Maity P. , Bose M. , Mondal S. , Dhara S. , Das A. K., Banerjee S. , Das N. C,
+Waste chimney oil to nanolights: A low cost chemosensor for tracer metal detection in practical field and its polymer composite for multidimensional activity
+, Journal of Photochemistry and Photobiology B: Biology, 56-67, 2018
+
+
+
+54
+
+Bhattacharya S. D,
+Nasopharyngeal Pneumococcal Colonization and Impact of a Single Dose of 13-Valent Pneumococcal Conjugate Vaccine in Indian Children with HIV and their Unvaccinated Parents
+, Pediatric Infectious Disease Journal, 451-478, 2018
+
+
+
+55
+
+Loebel M, Holzhauser L, Hartwig JA, Shukla PC, Savvatis K, Jenke A, Skurk C. et.al,,
+The forkhead transcription factor Foxo3 negatively regulates natural killer cell function and viral clearance in myocarditis
+, European Heart Journal, 876-887, 2018
+
+
+
+56
+
+Das S. ., Saha P. , Chakravorty N.,
+miRwayDB: a database for experimentally validated microRNA-pathway associations in pathophysiological conditions
+, Database, 2018
+
+
+
+57
+
+Dutta G., Regoutz A. , Moschou D.,
+Commercially Fabricated Printed Circuit Board Sensing Electrodes for Biomarker Electrochemical Detection: The Importance of Electrode Surface Characteristics in Sensor Performance
+, Proceedings, (ISSN: 2504-3900), 2018
+
+
+
+58
+
+Dutta G., Lillehoj P.,
+Wash-free, label-free immunoassay for rapid electrochemical detection of PfHRP2 in whole blood samples
+, Scientific Reports,, 2018
+
+
+
+59
+
+Das S., Adhya D. G., Mesiar R,
+Information measures in the intuitionistic fuzzy framework and their relationships
+, IEEE Transactions on Fuzzy Systems, 26, 1626-1637, 2018
+
+
+
+60
+
+Mukherjee B., Tessaro F. , Vahokoski J. , Kursula I. , Marq J. , Scapozza L. , Soldati-favre D.,
+Modeling and resistant alleles explain the selectivity of antimalarial compound 49c towards apicomplexan aspartyl proteases
+, EMBO J, 98047-98062, 2018
+
+
+
+61
+
+Parekh A., Das D. , Das S. , Dhara S. , Biswas K. , Mandal M. , Das S.,
+Bioimpedimetric analysis in conjunction with growth dynamics to differentiate aggressiveness of cancer cells
+, Scientific Reports, 783-792, 2018
+
+
+
+62
+
+Dey T., Mukherjee S. , Ghorai A. , Das S. , Ray S. K,
+Surface state selective tunable emission of graphene quantum dots exhibiting novel thermal quenching characteristics
+, Carbon, 394-403, 2018
+
+
+
+63
+
+Mahadevappa M.,
+Classification of Artifactual EEG signal and Detection of Multiple Eye Movement Artifact zones using Novel Time-Amplitude Algorithm
+, Journal of Signal, Image, and Video Processing, Springer, 2018
+
+
+
+64
+
+Nag R., Raza H. , Kumar S. , Seal R. , Banerjee A. , Paul R. R., Pal M. , Chatterjee J. , Das R. K.,
+Detection and analysis of abnormal nuclear changes in oral cytological smears by Papanicolaou staining
+, Cytopathology, 112-114, 2018
+
+
+
+65
+
+Anura ., Kazi A. , Pal M. , Paul R. R., Sengupta S. , Chatterjee J.,
+Endorsing cellular competitiveness in aberrant epithelium of oral sub-mucous fibrosis progression: neighborhood analysis of immunohistochemical attributes
+, Histochemistry & Cell Biology, 150, 61-75, 2018
+
+
+
+66
+
+Bag S., Dutta D. , Chaudhary A. , Singh B. C., Pal M. , Ray A. K., Banerjee R. , Paul R. R., Basak A. , Das A. K., Chatterjee J,
+Identification of -enolase as a prognostic and diagnostic precancer biomarker in oral submucous fibrosis
+, J. Clin. Path., 228-238, 2018
+
+
+
+67
+
+Sarkar S., Chaudhary A. , Saha . K., Das A. K., Chatterjee J.,
+Modulation of collagen population under honey assisted wound healing in diabetic rat
+, Wound Medicine, 20, 7-17, 2018
+
+
+
+68
+
+Biswas S., Rajesh Y. , Barman S. , Bera M. , Paul A. , Mandal M. , Pradeep N. D.,
+A dual-analyte probe: hypoxia activated nitric oxide detection with phototriggered drug release ability
+, Chem Commun, 7940-7943, 2018
+
+
+
+69
+
+Sau M. C., Rajesh Y. , Mandal M. , Bhattacharjee M.,
+Copper Catalyzed Regioselective N Alkynylation of Pyrazoles and Evaluation of the Anticancer Activity of Ethynyl Pyrazoles
+, Chemistryselect, 3511-3515, 2018
+
+
+
+70
+
+Sohail S., Jaffery J. A., Biswas K.,
+Jigsaw electrode design for electrowetting devices
+, Micro & Nano Letters, 1046-4059, 2018
+
+
+
+71
+
+Dutta M., Singh B. , Joshi M. , Das D. , Subramani E. , Maan M. , Jana S. K., Sharma U. , Das S. , Dasgupta S. , Ray C. D., Chakravarty B. , Chaudhury K,
+Metabolomics reveals perturbations in endometrium and serum of minimal and mild endometriosis
+, Scientific Reports, 8, 1-19, 2018
+
+
+
+72
+
+Rameshbabu A., Datta S. , Bankoti K. , Subramani E. , Chaudhury K. , Lalzawmliana V. , Nandi S. , Dhara S.,
+Polycaprolactone nanofibers functionalized with placental derived extracellular matrix for stimulating wound healing activity
+, Journal of materials chemistry B, 6767-6780, 2018
+
+
+
+73
+
+Singh R., Shandilya R. , Bhargava A. , Kumar R. , Tiwari R. , Chaudhury K. , Srivastava R. , Goryacheva I. , Mishra P.,
+Quantum dot based nano-biosensors for detection of circulating cell free miRNAs in lung carcinogenesis: from biology to clinical translation
+, Frontiers in genetics, 2018
+
+
+
+74
+
+Siddiqa A. J., Maji S. , Chaudhury K. , Adhikari B.,
+A facile route to develop hydrophilicity on the polyolefin surface for biomedical applications
+, Advances in Polymer Technology, 37, 1410-1419, 2018
+
+
+
+75
+
+Bunkar N., Bhargava A. , Chaudhury K. , Sharma R. S., Lohiya N. K., Mishra P. K.,
+Fetal nucleic acids in maternal plasma: from biology to clinical translation
+, Frontiers in bioscience, 23, 397-431, 2018
+
+
+
+76
+
+Chakrabirty R., Seesala V. S., Sen M. , Sengupta S. , Dhara S. , Saha P. , Das K. , Das S.,
+MWCNT reinforced bone like calcium phosphate Hydroxyapatite composite coating developed through pulsed electrodeposition with varying amount of apatite phase and crystallinity to promote superior osteoconduction, cytocompatibility and corrosion protection performance compared to bare metallic implant surface
+, Surface and Coatings Technology, 496-514, 2017
+
+
+
+77
+
+Datta S., Rameshbabu A. P., Bankoti K. , Maity P. P., Das D. , Pal S. , Roy S. , Sen R. , Dhara S,
+Oleoyl chitosan based nanofiber mats impregnated with amniotic membrane derived stem cells for accelerated full-thickness excisional wound healing
+, ACS Biomaterials Science and Engineering, 1738-1749, 2017
+
+
+
+78
+
+Selvakumar M., Srivas P. K., Das B. , Dhara S. , Chattopadhyay S,
+Structurally Tuned Antimicrobial Mesoporous Hydroxyapatite Nanorods by Cyclic Oligosaccharides Regulation to Release of Drug for Osteomyelitis
+, Crystal Growth and Design, 17, 433-445, 2017
+
+
+
+79
+
+Roy A., Dadhich P. , Dhara S. , De S.,
+Understanding and Tuning of Polymer Surfaces for Dialysis Applications
+, Polymers for Advanced Technologies, 84, 174-187, 2017
+
+
+
+80
+
+Barik A., Banerjee S. , Dhara S. , Chakravorty N,
+A Reductionist Approach to Extract Robust Molecular Markers from Microarray Data Series -Isolating Markers to Track Osseointegration
+, Journal of Biomedical Informatics, 2017
+
+
+
+81
+
+Barik A., Banerjee S. , Dhara S. , Chakravorty N,
+A Reductionist Approach to Extract Robust Molecular Markers from Microarray Data Series -Isolating Markers to Track Osseointegration
+, Journal of Biomedical Informatics, 68, 104-111, 2017
+
+
+
+82
+
+Das S. S., James M. , Paul S. , Chakravorty N,
+miRnalyze: an interactive database linking tool to unlock intuitive microRNA regulation of cell signaling pathways
+, Database, 2017
+
+
+
+83
+
+Dutta G., Nagarajan S. , Lapidus L. , Lillehoj P.,
+Enzyme-free electrochemical immunosensor based on methylene blue and the electro-oxidation of hydrazine on Pt nanoparticles
+, Biosensors and Bioelectronics, 372-377, 2017
+
+
+
+84
+
+Das S., Adhya D. G., Mesiar R.,
+Extended Bonferroni mean under intuitionistic fuzzy environment based on a strict t-conorm
+, IEEE Transactions on Systems, Man, and Cybernetics: Systems, 47, 2017
+
+
+
+85
+
+Dogga S. K., Mukherjee B. , Jacot D. , Malino L. , Hammoudi P. , Hartkoorn R. , Hell A. , Soldat-favre D,
+A drugable secretory protein maturase of Toxoplasma essential for invasion and egress
+, Elife, 2017
+
+
+
+86
+
+Pino P., Caldelari R. , Mukherjee B. , Vahokoski J. , Klages N. , Maco B. , Collins C. ., Blackman M. J., Kursula I. , Heussler V. , Brochet M. , Soldati-favre D.,
+A multi-stage antimalarial targets the plasmepsins IX and X essential for invasion and egress
+, Science, 358, 522-528, 2017
+
+
+
+87
+
+Maji D., Das S.,
+Atomic force microscopy and nanoindentation investigation of polydimethylsiloxane elastomeric substrate compliancy for various sputtered thin film morphologies
+, J. Biomedical Materials Research Part A, 725-737, 2017
+
+
+
+88
+
+Biswas S., Das S. , Mahadevappa M.,
+Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cell
+, , IET Science Measurement and Technology, 2017
+
+
+
+89
+
+Wala J., Maji D. , Das S,
+Influence of physico-mechanical properties of elastomeric material for different cell growth
+, Biomedical Materials, 2017
+
+
+
+90
+
+Anura A., Das D. , Pal M. , Pal R. R., Das S. , Chatterjee J.,
+Nanomechanical Signatures of Oral Submucous Fibrosis in Sub-epithelial Connective Tissue
+, Journal of the Mechanical Behavior of Biomedical Materials, 65, 705-715, 2017
+
+
+
+91
+
+Biswas S., Sikdar D. , Das D. , Mahadevappa M. , Das S.,
+PDMS based multielectrode arrays for superior in-vitro retinal stimulation and recording
+, Biomedical microdevices, 2017
+
+
+
+92
+
+Kakati A., Maji D. , Das S.,
+Unveiling Wet Chemical Etching Characteristics of Polydimethylsiloxane Film for Soft Micromachining Applications
+, Journal of Micromechanics and Microengineering, 27, 15033-15044, 2017
+
+
+
+93
+
+Roy R., Sikdar D. , Mahadevappa M. , Kumar C. S.,
+A fingertip force prediction model for grasp patterns characterised from the chaotic behaviour of EEG
+, Medical & Biological Engineering & Computing, 2017
+
+
+
+94
+
+Biswas S., Das S. , Mahadevappa M.,
+Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cells
+, Science, Measurement & Technology, 11, 480-488, 2017
+
+
+
+95
+
+Biswas S., Das S. , Mahadevappa M,
+Design of electrode configuration for in vitro experiments of epiretinal electrical stimulation of retinal ganglion cells
+, IET Science Measurement and Technology, 2017
+
+
+
+96
+
+Mukhopadhyay R., Lenka P. K., Biswas A. , Mahadevappa M.,
+Evaluation of Functional Mobility Outcomes Following Electrical Stimulation in Children With Spastic Cerebral Palsy
+, Journal of child neurology, 650-656, 2017
+
+
+
+97
+
+Tibdewal M. N., Fate R. R., Mahadevappa M. , Ray A. K., Malokar M.,
+Multiple Entropies Performance Measure for Detection and Localization of Multi-channel Epileptic EEG
+, Biomedical Signal Processing and Control, 38, 158-167, 2017
+
+
+
+98
+
+Biswas S., Sikdar D. , Das D. , Mahadevappa M. , Das S,
+PDMS based multielectrode arrays for superior in-vitro retinal stimulation and recording
+, Biomedical microdevices, 2017
+
+
+
+99
+
+Sarkar A., Sengupta S. , Mukherjee A. , Chatterjee J.,
+Fourier transform infra-red spectroscopic signatures for lung cells' epithelial mesenchymal transition: A preliminary report
+, Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy, 809-816, 2017
+
+
+
+100
+
+Chaudhary A., Bag S. , Banerjee P. , Chatterjee J.,
+Honey Extracted Polyphenolics Reduces Experimental Hypoxia in Human Keartinocytes Culture
+, Journal of Agricultural and Food Chemistry, 2017
+
+
+
+101
+
+Bag S., Dutta D. , Chaudhary A. , Sing B. C., Pal M. , Ray A. K., Banerjee R. , Paul R. R., Basak A. , Das A. K., Chatterjee J.,
+Identification of -enolase as a prognostic and diagnostic precancer biomarker in oral sub-mucous fibrosis
+, Journal of Clinical Pathology, 2017
+
+
+
+102
+
+Anura A., Das D. , Pal M. , Pal R. R., Das S. , Chatterjee J.,
+Nanomechanical Signatures of Oral Submucous Fibrosis in Sub-epithelial Connective Tissue
+, Journal of the Mechanical Behavior of Biomedical Materials, 65, 705-715, 2017
+
+
+
+103
+
+Rajesh Y., Biswas A. , Mandal M.,
+Glioma progression through the prism of heat shock protein mediated extracellular matrix remodeling and epithelial to mesenchymal transition
+, Exp Cell Res., 2017
+
+
+
+104
+
+Sarkar S., Konar S. , Nagaprasad, P. , Shashi Rajputl S. , Kumar B. , Rao R. R., Mahanty A. (., Pathak, Paul B. Fisher, P. B., Mandal M,
+Micellear Gold Nanoparticles as Delivery Vehicles for Dual Tyrosine Kinase Inhibitor ZD6474 for Metastatic Breast Cancer Treatment
+, Langmuir, 7649-7659, 2017
+
+
+
+105
+
+Biswas G., Jena B. C., Maiti S. , Samanta P. , Mandal M. , Dhara D.,
+Photoresponsive Block Copolymer Prodrug Nanoparticles as Delivery Vehicle for Single and Dual Anticancer Drugs
+, ACS Omega, 6677-6690, 2017
+
+
+
+106
+
+Singh B., Jana S. K., Ghosh N. , Das S. K., Joshi M. , Bhattacharyya P. , Chaudhury K.,
+Metabolomic profiling of doxycycline treatment in chronic obstructive pulmonary disease
+, Journal of Pharmaceutical and Biomedical Analysis, 132, 103-108, 2017
+
+
+
+107
+
+T. H., Bagadi M. , Roychoudhury S. , Dutta M. , Uppal A. , Mane A. , Santra M. K., Chaudhury K. , Rapole S.,
+Comprehensive quantitative lipidomic approach to investigate serum phospholipid alterations in breast cancer
+, Metabolomics, 2017
+
+
+
+108
+
+Ray S., Dutta M. , Chaudhury K. , De B.,
+GC MS based metabolite profiling and angiotensin I-converting enzyme inhibitory property of black tea extracts
+, RevistaBrasileira de Farmacognosia, 27, 580-586, 2017
+
+
+
+109
+
+A., Dabhi R. , Taunk K. , Jagadeeshaprasad M. G., Roychoudhury S. , Mane A. , Bayatigeri S. , Chaudhury K. , Santra M. K., Rapole S.,
+Multipronged quantitative proteomics reveals serum proteome alterations in breast cancer intrinsic subtypes
+, Journal of Proteomics, 163, 1-13, 2017
+
+
+
+110
+
+Mandal B., Das D. , Rameshbabu A. P., Dhara S. , Pal S,
+A Biodegradable, biocompatible transdermal device derived from carboxymethyl cellulose and multi-walled carbon nanotube for sustained release of diclofenac sodium
+, RSC Advances, 19605-19611, 2016
+
+
+
+111
+
+P. Dadhich, B. Das, P. Pal, P. K Srivas, J. Dutta, S. Ray, and S. Dhara,
+A Simple Approach for Eggshells based 3D Printed Osteoinductive Multi-phasic Calcium Phosphate Scaffold
+, ACS Appl. Mater. Interfaces, 2016
+
+
+
+112
+
+Kalita H., Pal P. , Dhara S. , Pathak A.,
+Fabrication and Characterization of Polyvinyl alcohol/Metal (Ca, Mg, Ti) Doped Zirconium Phosphate Nanocomposite Films for Scaffold-guided Tissue Engineering Application
+, Materials Science & Engineering:C (Mater. for Bio. Appl.), 71, 363-371, 2016
+
+
+
+113
+
+Sen S., Konar S. , Das B. , Pathak A. , Dhara S. , Dasgupta S. , Dasgupta S,
+Inhibition of fibrillation of Human Serum Albumin through interaction with Chitosan-based Biocompatible Silver Nanoparticles
+, RSC Advances, 43104-43115, 2016
+
+
+
+114
+
+Bhattacharya S. D., Arya B.,
+Immediate access to antiretroviral therapy is important in children living with HIV
+, Journal of Family Medicine and Primary Care, 5, 860-862, 2016
+
+
+
+115
+
+Arya B., Bhattacharya S. D., Sutcliffe C. , Saha M. , Bhattacharyya S. , Niyogi S. , Moss W. , Panda S,
+Immunogenicity and safety of two doses of catch-up immunization with Haemophilus influenzae type b conjugate vaccine in Indian children living with HIV
+, Vaccine, 2016
+
+
+
+116
+
+Arya B., Bhattacharya S. D., Sutcliffe C. , Niyogi S. K., Bhattacharyya S. , Hemran S. , Moss W. , Panda S,
+Impact of Haemophilus influenzae type b vaccinations on nasopharyngeal carriage in HIV infected children and their parents from West Bengal India
+, Pediatric Infectious Disease Journal, 339-347, 2016
+
+
+
+117
+
+Dutta G., Yang H.,
+Effects of Aging on Electrocatalytic Activities of Pt and Pd Nanoparticles
+, Journal of Electrochemical Science and Technology, 27-32, 2016
+
+
+
+118
+
+Katakowski JA, Mukherjee G, Wilner SE, Maier K, Harrison MT, DiLorenzo TP, Levy M, and Palliser D,
+Delivery of siRNAs to dendritic cells using DEC205-targeted lipid nanoparticles to inhibit immune responses
+, Mol. Ther, 2016
+
+
+
+119
+
+Awasthi P., Mukherjee R. , Kare S. P., Das S.,
+Impedimetric blood pH sensor based on MoS2 Nafion coated microelectrode
+, RSC Advances, 2016
+
+
+
+120
+
+Mukherjee S., Maiti R. , Katiyar A. K., Das S. , Ray S. K.,
+Novel Colloidal MoS2 Quantum Dot Heterojunctions on Silicon Platforms for Multifunctional Optoelectronic Devices
+, Scientific Reports, 2016
+
+
+
+121
+
+Basak K., Dey G. , Mahadevappa M. , Mandal M. , Sheet D. , Dutta P. K.,
+Learning of speckle statistics for in vivo and noninvasive characterization of cutaneous wound regions using laser speckle contrast imaging
+, Microvascular research, 107, 6-16, 2016
+
+
+
+122
+
+Banerjee S., A. , Chakraborty D. , Giri A. , Ghosh R. , Chatterjee J.,
+Application of fuzzy consensus for oral pre-cancer and cancer susceptibility assessment
+, Egyptian Informatics Journal, 17, 251-263, 2016
+
+
+
+123
+
+Karri S., Chakraborty D. , Chatterjee J.,
+Learning layer-specific edges for segmenting retinal layers with large deformations
+, Biomedical Optics Express, 2888-2901, 2016
+
+
+
+124
+
+Bhutia S. K., Behera B. , Mandal M. , Maiti T. K,
+Abrus agglutinin is a potent anti-proliferative and anti-angiogenic agent in human breast cancer
+, Int. J of Cancer, 457-466, 2016
+
+
+
+125
+
+Kalita H., Kumar B. P., Konar S. , Tantubay S. , Mahto M. K., Mandal M. , Pathak A.,
+Sonochemically synthesized biocompatible zirconium phosphate nanoparticles for pH sensitive drug delivery application
+, Materials Science and Engg:C (Mater. for Bio. Appl.), 84-91, 2016
+
+
+
+126
+
+Roychoudhury S., Mishra B. P., Khan T. , Chattopadhayay R. , Lodh I. , Ray C. D., Bose G. , Sarkar H. S., Srivastava S. , Joshi M. V., Chakravarty B. , Chaudhury K.,
+Serum metabolomics of Indian women with polycystic ovary syndrome using 1H NMR coupled with a pattern recognition approach
+, Mol Biosyst, 12, 3407-3416, 2016
+
+
+
+127
+
+GHOSH N, DUTTA M, SINGH B, BANERJEE R, BHATTACHARYYA P, CHAUDHURY K,
+Transcriptomics, proteomics and metabolomics driven biomarker discovery in COPD: an update
+, Expert Rev Mol Diagn, 16, 897-913, 2016
+
+
+
+128
+
+SUBRAMANI E, DUTTA M, JOTHIRAMAJAYAM M,JOSHI M, SRIVASTAVA S, MUKHERJEE A, CHAKRAVARTY BN, CHAUDHURY K.,
+Identification of serum metabolic markers for diagnosis of women with dormant genital tuberculosis
+, Metabolomics, 2016
+
+
+
+129
+
+ROYCHOUDHURY S, SINGH A, GUPTA NJ, SRIVASTAVA S, JOSHI MV, CHAKRAVARTY B, CHAUDHURY K,
+Repeated implantation failure versus repeated implantation success: discrimination at a metabolomic level
+, Hum Reprod, 1265-1274, 2016
+
+
+
+130
+
+Majumdar P., Singh S. B., Dhara S. , Chakraborty M.,
+Influence of boron addition to Ti 13Zr 13Nb alloy on MG63 osteoblast cell viability and protein adsorption
+, Materials Science and Engineering C, 42, 62-68, 2015
+
+
+
+131
+
+Roy A., Dadhich P. , Dhara S. , De S,
+In Vitro Cytocompatibility and Blood Compatibility for Polysulfone blend, surface modified polysulfone and Polyacrylonitrile membranes for hemodialysis
+, RSC Advances, 7023-7034, 2015
+
+
+
+132
+
+Baishakhi De, Koushik Bhandari, Nishant Chakravorty, Ranjan Mukherjee, Rohit Gundamaraju, Rajeev K Singla, Prakash Katakam, Shanta K Adiki, Biswajoy Ghosh, Analava Mitra,
+Computational pharmacokinetics and in vitro-in vivo correlation of anti-diabetic synergistic phyto-composite blend
+, World Journal of Diabetes, 2015
+
+
+
+133
+
+Dutta G., Park S. , Singh A. , Seo J. , Kim S. , Yang H.,
+Low-interference washing-free electrochemical immunosensor using glycerol-3-phosphate dehydrogenase as an enzyme label
+, Analytical Chemistry, 3574-3578, 2015
+
+
+
+134
+
+Park S., Kim J. , Ock H. , Dutta G. , Shin E. , Yang H,
+Sensitive electrochemical detection of vaccinia virus in a solution containing a high concentration of L-ascorbic acid
+, Analyst (ISSN: 0003-2654), 140, 2015
+
+
+
+135
+
+Babad J, Mukherjee G, Follenzi A, Ali R, Shultz L, Santamaria P, Yang O, Roep B, Goldstein H, Greiner D, DiLorenzo TP,
+Generation of ? cell-specific human T cells by lentiviral transduction and their survival in immunodeficient HLA-transgenic mice
+, Clin. Exp. Immunol, 179, 2015
+
+
+
+136
+
+Chaparro RJ, Schloss C, Smith C, Bando CD,
+Glucagon-reactive islet infiltrating CD8 T cells in NOD mice
+, Immunology, 144, 2015
+
+
+
+137
+
+Mukherjee G, Geliebter A, Babad J, Santamaria P, Serreze DV, Freeman GJ, Tarbell KV, Sharpe A, Dilorenzo TP,
+DEC-205-mediated antigen targeting to steady-state dendritic cells induces deletion of diabetogenic CD8+ T cells independently of PD-1 and PD-L1
+, Int. Immunol, 2015
+
+
+
+138
+
+Mukherjee B., Paul J. , Mukherjee S. , Mukhopadhyay R. , Das S. , Naskar K. , Dujardin J. , Roy S.,
+Antimony-Resistant Leishmania donovani Exploits miR-466i To Deactivate Host MyD88 for Regulating IL-10/IL-12 Levels during Early Hours of Infection
+, J. Immunol, 195, 2731-2742, 2015
+
+
+
+139
+
+Design and Development of a low cost biphasic charge-balanced Functional Electrical Stimulator and its Clinical Validation,
+Design and Development of a low cost biphasic charge-balanced Functional Electrical Stimulator and its Clinical Validation
+, C. Shendkar, P. K. Lenka, A. Biswas, R. Kumar, and M. Mahadevappa, Healthc. Technol. Lett. (IET-UK), 2015
+
+
+
+140
+
+S Banerjee, M Pal, J Chakrabarty, C Petibois, R Rashmi Paul, A Giri, J Chatterjee,
+Fourier-transform-infrared-spectroscopy based spectral-biomarker selection towards optimum diagnostic differentiation of oral leukoplakia and cancer
+, Analytical and bioanalytical chemistry, 7935-7943, 2015
+
+
+
+141
+
+Banerjee K., Banerjee S. , Das S. , Mandal M.,
+Probing the potential of apigenin liposomes in enhancing bacterial membrane perturbation and integrity loss
+, J Colloid Interface Sci., 48-59, 2015
+
+
+
+142
+
+Karthik, S., Kumar B. N., Gangopadhyay M. , Mandal M. , Pradeep N. D.,
+A targeted, image-guided and dually locked photoresponsive drug delivery system
+, Journal of Materials Chemistry B, 728-732, 2015
+
+
+
+143
+
+Basak K., Dey G. , Sheet D. , Mahadevappa M. , Mandal M. , Dutta P. K,
+Probabilistic graphical modeling of speckle statistics in laser speckle contrast imaging for noninvasive and label-free retinal angiography
+, Conf Proc IEEE Eng Med Biol Soc, 2015
+
+
+
+144
+
+Dey G., Bharti R. , Sen R. , Mandal M.,
+Microbial amphiphiles: a class of promising new-generation anticancer agents
+, , 136-146, 2015
+
+
+
+145
+
+DUTTA, M., SUBRAMANI, E., TAUNK, K., GAJBHIYE, A., SEAL, S., PENDHARKAR, N., DHALI, S., RAY, C. D., LODH, I., CHAKRAVARTY, B., DASGUPTA, S., RAPOLE, S.,CHAUDHURY, K,
+Investigation of serum proteome alterations in human endometriosis
+, J Proteomics, 114, 182-196, 2015
+
+
+
+146
+
+P. Ghosh, M. Das, A. P. Rameshbabu, D. Das, S. Datta, S. Pal, A. B. Panda, and S. Dhara,
+Chitosan Derivatives Cross-Linked with Iodinated 2,5-Dimethoxy-2,5-dihydrofuran for Non-Invasive Imaging
+, ACS Appl. Mater. Interfaces, 2014
+
+
+
+147
+
+P. Ghosh, A. P. Ramesh babu, and S. Dhara,
+Citrate Cross-Linked Gels with Strain Reversibility and Viscoelastic Behavior Accelerate Healing of Osteochondral Defects in a Rabbit Model
+, Langmuir, 8442-8451, 2014
+
+
+
+148
+
+Mukherjee S., Dhara S. , Saha P,
+Influence Of Surface Roughness Parameters On Mg63 Cell Viability: A Study On Laser Microtextured Ti6Al4V Surfaces
+, The International Journal of Artificial Organs, 2014
+
+
+
+149
+
+Thompson, M.D., Mei, Y., Weisbrod, R.M., Silver, M., Shukla, P.C., Bolotina, V.M., Cohen, R.A., Tong, X,
+Glutathione adducts on sarcoplasmic/endoplasmic reticulum Ca2+ ATPase C674 regulate endothelial cell calcium stores and angiogenic function as well as promotes ischemic blood flow recovery
+, Journal of Biological Chemistry, 289, 2014
+
+
+
+150
+
+Nishant Chakravorty, Stephen Hamlet, Anjali Jaiprakash, Ross Crawford, Adekunle Oloyede, Mohammed Alfarsi, Yin Xiao and Saso Ivanovski,
+Pro-osteogenic topographical cues promote early activation of osteoprogenitor differentiation via enhanced TGF?, Wnt and Notch signaling
+, Clinical and Oral Implants Research, 2014
+
+
+
+151
+
+Dutta G., Haque A. , Yang H.,
+Improvement of the electrocatalytic activities of long-aged Pt electrodes and the change of the improved activities with aging
+, Electrochimica Acta (ISSN: 0013-4686), 314, 319-323, 2014
+
+
+
+152
+
+Dutta G., Kim S. , Park S. , Yang H,
+Washing-free heterogeneous immunosensor using proximity-dependent electron mediation between an enzyme label and an electrode
+, Analytical Chemistry (ISSN: 0003-2700), 4589-4595, 2014
+
+
+
+153
+
+Jo K., Dutta G. , Kim J. , Yang .,
+Facile decrease in the electron-transfer rate and surface roughness of gold
+, Chemical Communication, 48, 8841-8843, 2014
+
+
+
+154
+
+Prakash RK, Samanta D, McPhee CG, Kay TWH, Almo SC, DiLorenzo TP, Serreze DV,
+Compensatory mechanisms allow undersized anchor-deficient Class I MHC ligands to mediate pathogenic autoreactive T-cell responses
+, J Immunol, 193, 2014
+
+
+
+155
+
+Mukherjee S., Mukherjee B. , Mukhopadhyay R. , Naskar K. , Dujardin J. , Roy S,
+Imipramine exploits Histone deacetylase 11 to increase IL-12/IL-10 ratio in macrophages infected with antimony resistant Leishmania donovani and clears organ parasite in experimental infection
+, J. Immunol, 193, 4083-4094, 2014
+
+
+
+156
+
+Shripad Bhatlawande , Manjunatha Mahadevappa , Jayanta Mukherjee , Mukul Biswas, Debabrata Das, and Somedeb Gupta,
+Design, Development, and Clinical Evaluation of the Electronic Mobility Cane for Vision Rehabilitation
+, TRANSACTIONS ON NEURAL SYSTEMS AND REHABILITATION ENGINEERING, 2014
+
+
+
+157
+
+A., Khare R. , Dhara S. , Banerjee P. , Chatterjee J.,
+Ex vivo bio-compatibility of honey-alginate fibrous matrix for HaCaT and 3T3 with prime molecular expressions
+, J Mater Sci Mater Med, 25, 2659-2667, 2014
+
+
+
+158
+
+Mahata D., Mandal S. M., Mandal M. , Nag A. , Nando G. B.,
+Self-assembled cardanol azo derivatives as antifungal agent with chitin-binding ability
+, Int J Biol Macromol, 5-11, 2014
+
+
+
+159
+
+Choudhury H., Gorain B. , Dey G. , Mandal M. , Pal T. K.,
+Improvement of cellular uptake, in vitro antitumor activity and sustained release profile with increased bioavailability from a nanoemulsion platform
+, Int J Pharm., 131-143, 2014
+
+
+
+160
+
+Ghosh S., Pandey N. K., Banerjee P. , Chaudhury K. , Nagy N. V., Dasgupta S,
+Copper(II) directs formation of toxic amorphous aggregates resulting in inhibition of hen egg white lysozyme fibrillation under alkaline salt mediated conditions
+, J. Biomol. Struct. Dyn., 1-17, 2014
+
+
+
+161
+
+BANERJEE, P., DUTTA, M., SRIVASTAVA, S., JOSHI, M., CHAKRAVARTY, B. &CHAUDHURY, K,
+H NMR serum metabonomics for understanding metabolic dysregulation in women with idiopathic recurrent spontaneous miscarriage during implantation window
+, J Proteome Res, 13, 2014
+
+
+
+162
+
+S. Dey Sarkar, B. Farrugia, T. Dargaville, S. Dhara,
+Chitosan-collagen scaffolds with nano/micro fiber architecture for skin tissue engineering application
+, J. Biomedical Materials Research, Part A, 3482-3492, 2013
+
+
+
+163
+
+P. Datta, P. Ghosh, K. Ghosh, P. Maiti, S. K. Samanta, S. K. Ghosh, P. K. Das Mohapatra, J. Chatterjee, S Dhara,
+In Vitro ALP and Osteocalcin Gene Expression Analysisand In Vivo Biocompatibility of N-Methylene PhosphonicChitosan Nanofibers for Bone Regeneration
+, Journal of Biomedical Nanotechnology, 9, 1-10, 2013
+
+
+
+164
+
+P.C., Quan, A., Al-Omran, M., Lovren, F., Pan, Y., Brezden-Masley, C., Ingram, A.J., Stanford, W.L., Teoh, H., Verma, S.,
+BRCA1 is a Novel Target to Improve Endothelial Dysfunction and Retard Atherosclerosis
+, Journal of Thoracic and Cardiovascular Surgery, 146, 2013
+
+
+
+165
+
+Quan, A., Lovren, F, Pan, Y., Wagg, C. S., Teoh, H., Lopaschuk, G. D., Verma, S.,
+Regulating cardiac energy metabolism and bioenergetics by targeting the DNA damage repair protein BRCA1
+, Journal of Thoracic and Cardiovascular Surgery, 2013
+
+
+
+166
+
+Mukherjee B., Mukhopadhyay R. , Bannerjee B. , Chowdhury S. , Naskar K. , Allam U. , Chakravortty D. , Sundar S. , Dujardin J. , Roy S.,
+Antimony resistant Leishmania donovani upregulates IL-10 to overexpress host multi drug resistant protein1
+, Proc Natl Acad Sci U S A, 110, 575-582, 2013
+
+
+
+167
+
+Sen K., Mandal M.,
+Second generation liposomal cancer therapeutics: transition from laboratory to clinic
+, Int J Pharm, 28-43, 2013
+
+
+
+168
+
+Rajput S., Kumar B. N., Sarkar S. , Fisher P. B., Mandal M.,
+Targeted apoptotic effects of thymoquinone and tamoxifen on XIAP mediated Akt regulation in breast cancer
+, Plos One, 2013
+
+
+
+169
+
+SINGH, A. K., CHATTOPADHYAY, R., CHAKRAVARTY, B. & CHAUDHURY, K.,
+Markers of oxidative stress in follicular fluid of women with endometriosis and tubal infertility undergoing IVF
+, Reprod. Toxicol, 116-124, 2013
+
+
+
+170
+
+S. Mohanty, A. P. Rameshbabu, S. Dhara,
+Alpha-Alumina Fiber with Platelet Morphology through Wet Spinning
+, J. Am. Ceram. Soc, 94, 1234-1240, 2012
+
+
+
+171
+
+Majumdar P., Singh S. B., Dhara S. , Chakraborty M.,
+Influence of in situ TiB Reinforcements and Role of Heat Treatment on Mechanical Properties and Biocompatibility of beta Ti-alloy
+, Journal of the Mechanical Behavior of Biomedical Materials, 10, 1-12, 2012
+
+
+
+172
+
+Desjardins, J-F., Lovren, F., Pan, Y., Garg, V., Gosal, S., Garg, A., Szmitko, P.E., Schneider, M.D.,
+BRCA2 deficiency exaggerates doxorubicin-induced cardiomyocyte apoptosis and cardiac failure
+, Journal of Biological Chemistry, 2012
+
+
+
+173
+
+Chakravorty N., Ivanovski S. , Prasadam I. , Crawford R. , Oloyede A. , Xiao Y.,
+The microRNA expression signature on modified titanium implant surfaces influences genetic mechanisms leading to osteogenic differentiation
+, Acta Biomaterialia, 2012
+
+
+
+174
+
+Dutta G., Jo K. , Lee H. , Kim B. , Woo H. , Yang H.,
+Time-dependent decrease in the enhanced electrocatalytic activities observed after three different pretreatments of gold electrodes
+, Journal of Electroanalytical Chemistry, 675, 41-46, 2012
+
+
+
+175
+
+Antal Z, Baker JC, Smith C, Jarchum I, Babad J, Mukherjee G, Yang Y, Sidney J, Sette A, Santamaria P, DiLorenzo TP.,
+HLA-transgenic nonobese diabetic mouse models of type 1 diabetes identify the insulin C-peptide as a rich source of CD8+ T cell epitopes.
+, J Immunol, 188, 2012
+
+
+
+176
+
+Chowdhury S., Mukherjee T. , Mukhopadhyay R. , Mukherjee B. , Sengupta S. , Chattopadhyay S. , Jaisankar P. , Roy S. , Majumder H.,
+The lignan niranthin poisons Leishmania donovani topoisomerase IB and favours a Th1 immune response in mice
+, EMBO Mol Med, 1126-1143 (, 2012
+
+
+
+177
+
+Sabut SK, Sikdar C, Kumar R, Mahadevappa M.,
+Functional electrical stimulation of dorsiflexor muscle: effects on dorsiflexor strength, plantarflexor spasticity, and motor recovery in stroke patients
+, NeuroRehabilitation, 2012
+
+
+
+178
+
+Das R. K., Pal M. , Barui A. , Paul R. R., Chakraborty C. , Ray A. K., Chatterjee J,
+ApoTome to Visualize p63 and E-Cadherin in Oral Pre-cancer
+, Biotechnology Journal, 7, 602-607, 2012
+
+
+
+179
+
+Rajput S., Mandal M.,
+Antitumor promoting potential of selected phytochemicals derived from spices: a review
+, Eur J Cancer Prev, 205-215, 2012
+
+
+
+180
+
+DUTTA, M., JOSHI, M., SRIVASTAVA, S., LODH, I., CHAKRAVARTY, B. & CHAUDHURY, K.,
+A metabonomics approach as a means for identification of potential biomarkers for early diagnosis of endometriosis
+, Mol. Biosyst, 2012
+
+
+
+181
+
+Shukla PC, Singh KK, Quan A, Al-Omran M, Teoh H, Lovren F,  et.al.,,
+BRCA1 is an essential regulator of heart function and survival following myocardial infarction
+, Nature Communications, 2011
+
+
+
+182
+
+Singh* K. K., Shukla* P. C,
+Herceptin, a recombinant humanized anti-ERBB2 monoclonal antibody, induces p53-mediated cardiomyocyte death
+, Biochem Biophys Res Commun, 411, 421-426, 2011
+
+
+
+183
+
+Ashalatha Ganesh, Nishant Chakravorty, Rashmi Mukherjee, Sourendrakanta Goswami, Koel Chaudhury and Baidyanath Chakravarty,
+Comparison of oral dydrogestrone with progesterone gel and micronized progesterone for luteal support in 1,373 women undergoing in vitro fertilization: a randomized clinical study
+, Fertility and Sterility, 95, 2011
+
+
+
+184
+
+Dutta G., Debnath R. , Kalita A. , Kumar P. , Sarma M. , Shankar R. , Mondal B,
+An asymmetric dinuclear copper(II) complex with phenoxo and acetate bridges: Synthesis, structure and magnetic studies
+, Polyhedron, 30, 293-298, 2011
+
+
+
+185
+
+Dutta G., Yang H.,
+Effect of fenton's reagent on the electrocatalytic activity of gold nanoparticles
+, Electrochemistry Communications, 13, 1328-1331, 2011
+
+
+
+186
+
+Chakraborty DC, Mukherjee G, Banerjee P, Banerjee KK, Biswas T.,
+Hemolysin induces Toll-like receptor (TLR)-independent apoptosis and multiple TLR-associated parallel activation of macrophages
+, J. Biol. Chem, 286, 2011
+
+
+
+187
+
+Samanta D*, Mukherjee G*, Ramagopal UA, Chaparro RJ, Nathenson SG, DiLorenzo TP, Almo SC,
+Structural and functional characterization of a single-chain peptide-MHC molecule that modulates both naive and activated CD8+ T cells
+, Proc. Natl. Acad. Sci. U S A, 108, 2011
+
+
+
+188
+
+Mukhopadhyay R., Mukherjee S. , Mukherjee B. , Naskar K. , Mondal D. , Decuypere S. , Ostyn B. , Prajapati V. , Sundar S. , Dujardin J. , Roy S.,
+Characterisation of antimony-resistant Leishmania donovani isolates: biochemical and biophysical studies and interaction with host cells
+, Int J Parasitol, 1311-1321, 2011
+
+
+
+189
+
+Dutta P., Dhara S. , Chatterjee J.,
+Hydrogels and electrospun nanofibrous scaffolds of N- methylene phosphonic chitosan as bioinspired osteoconductive materials for bone grafting
+, Carbohydrate Polymers, 87, 1354-1362, 2011
+
+
+
+190
+
+A Barui, P Banerjee, R Patra, RK Das, S Dhara, PK Dutta, J Chatterjee,
+Swept-source optical coherence tomography of lower limb wound healing with histopathological correlation
+, Journal of Biomedical Optics, 2011
+
+
+
+191
+
+Sarkar S., Mazumdar A. , Dash R. , Sarkar D. , Fisher P. B., Mandal M.,
+ZD6474 enhances paclitaxel antiproliferative and apoptotic effects in breast carcinoma cells
+, J Cell Physiol, 375-384, 2011
+
+
+
+192
+
+Thalukder S., Mandal M. , Kundu S. C,
+Engineered silk fibroin protein 3D matrices for in vitro tumor model
+, Biomaterials, 2011
+
+
+
+193
+
+F. Pati, B. Adhikari, S. Dhara,
+Isolation and characterization of fish scale collagen of higher thermal stability
+, Bioresource Technology, 101, 3737-3742, 2010
+
+
+
+194
+
+Shukla P. C.,
+DNA damage repair and cardiovascular diseases
+, Canadian Journal of Cardiology, 26, 13-16, 2010
+
+
+
+195
+
+Mukherjee G, Dilorenzo TP,
+The immunotherapeutic potential of dendritic cells in type 1 diabetes.
+, Clin. Exp. Immunol, 161, 2010
+
+
+
+196
+
+D. Sheet, H. Garud, A. Suveer, J. Chatterjee and M. Mahadevappa,
+Brightness Preserving Dynamic Fuzzy Histogram Equalization
+, IEEE Trans. on Consumer Electronics, 2010
+
+
+
+197
+
+Sheet D., Chatterjee J. , Garud H.,
+Feature Usability Index and Optimal Feature Subset Selection
+, Int. J of Computer Applications, 12, 29-36, 2010
+
+
+
+198
+
+Sheet D., Garud H. , Suveer A. , Mahadevappa M. , Chatterjee J.,
+Brightness Preserving Dynamic Fuzzy Histogram Equalization
+, IEEE Transactions on Consumer Electronics, 2475-2480, 2010
+
+
+
+199
+
+Jaganathan S. K., Mandal S. M., Jana S. K., Mandal M.,
+Studies on the phenolic profiling, anti-oxidant and cytotoxic activity of Indian honey: in vitro evaluation
+, Nat Prod Res, 24, 2010
+
+
+
+200
+
+Mandal S. M., Mandal M. , Das A. K., Pati B. R., Ghosh A. K.,
+Stimulation of indoleacetic acid production in a Rhizobium isolate of Vigna mungo
+, Arch Microbio, 389-393, 2009
+
+
+
+201
+
+Mandal S. M., Mandal M. , Pati B. R,
+Proteomics view of a Rhizobium isolate response to arsenite [As(III)] stress
+, Acta Microbiol Immunol Hung, 157-167, 2009
+
+
+
+202
+
+Kupferman M. E., Mandal M,
+Therapeutic suppression of constitutive and inducible JAK\STAT activation in head and neck squamous cell carcinoma
+, J Exp Ther Oncol, 117-127, 2009
+
+
+
+203
+
+Bhattacharya N. S., Manchikanti P. , Chaudhury K.,
+Manufacturing of biodrugs
+, BioDrugs, 217-229, 2009
+
+
+
+204
+
+Pradhan S, Ghosh S, Hussain S, Paul J, Mukherjee B,
+Linking membrane fluidity with defective antigen presentation in leishmaniasis. Parasite Immunol
+, Parasite Immunol
+
+
+
+205
+
+Praphulla Chandra Shukla,
+https://www.ncbi.nlm.nih.gov/sites/myncbi/1pC3aYNeKze5q/collections/45217560/public/
+, Please click the file to get all the articles
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+Year
+
+
+
+
+
+
+
+
+All Faculties
+
+
+
+
+
+
+
+
+Budhaditya Mukherjee
+
+
+
+
+
+
+
+
+Debashree Guha Adhya
+
+
+
+
+
+
+
+
+Gayatri Mukherjee
+
+
+
+
+
+
+
+
+Gorachand Dutta
+
+
+
+
+
+
+
+
+Jyotirmoy Chatterjee
+
+
+
+
+
+
+
+
+Koel Chaudhury
+
+
+
+
+
+
+
+
+Mahitosh Mandal
+
+
+
+
+
+
+
+
+Manjunatha Mahadevappa
+
+
+
+
+
+
+
+
+Nishant Chakravorty
+
+
+
+
+
+
+
+
+Praphulla Chandra Shukla
+
+
+
+
+
+
+
+
+Sangeeta Das Bhattacharya
+
+
+
+
+
+
+
+
+Santanu Dhara
+
+
+
+
+
+
+
+
+Soumen Das
+
+
+
+
+
+
+
+
+Subhamoy Mandal
+
+
+
+
+
+
+
+
+
+
+All Years
+
+
+
+
+
+
+2023
+
+
+
+
+
+
+2022
+
+
+
+
+
+
+2021
+
+
+
+
+
+
+2020
+
+
+
+
+
+
+2019
+
+
+
+
+
+
+2018
+
+
+
+
+
+
+2017
+
+
+
+
+
+
+2016
+
+
+
+
+
+
+2015
+
+
+
+
+
+
+2014
+
+
+
+
+
+
+2013
+
+
+
+
+
+
+2012
+
+
+
+
+
+
+2011
+
+
+
+
+
+
+2010
+
+
+
+
+
+
+2009
+
+
+
+
+
+
+2001
+
+
+
+
+
+
+1992
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+=======================
+	footer
+﻿
+
+
+
+
+Footer widget 1
+
+
+
+
+SVG Logo Start
+
+
+SVG Logo End
+
+
+
+Connect
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer widget 2
+
+
+
+
+School of Medical Science and Technology, Indian Institute of Technology Kharagpur - 721302, West Bengal
+
++91-3222-282221
+
+Fax No. (03222) 255303, 282221
+
+head@smst.iitkgp.ac.in
+
+
+
+
+
+
+Footer widget 3
+
+
+
+Research
+
+
+Research Highlights
+
+Research Projects
+
+Research Facilities
+
+Journal Publications
+
+Conference Publications
+
+
+
+
+Footer widget 4
+
+
+
+Quick LInks
+
+
+About Us
+
+Future Perfect
+
+Desk of the Head
+
+Why join SMST?
+
+IIT Kharagpur
+
+Contact Us
+
+
+
+
+
+Footer widget 4
+
+
+
+
+
+
+
+copyright text
+
+©2019 All Rights Reserved by
+SMST IIT Kharagpur
+
+copyright links
+
+
+
+<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Research Highlights</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Research Projects</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="#">Research Facilities</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action" href="">Journal Publications</a></li>
+								<li class="list-inline-item pl-2"><a class="list-group-item-action pr-0" href="">Conference Publications</a></li>
+
+
+
+
+
+
+
+=======================
+	footer
+
+
+
+
+Global JS
+
+
+
+
+
+Vendors
+
+
+
+
+
+Template Functions

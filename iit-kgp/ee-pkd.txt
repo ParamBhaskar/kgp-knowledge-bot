@@ -1,0 +1,1425 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+Professor
+
+Electrical Engineering
+
+
++91-3222-283054
+
+
+pkd@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Medical Image Processing
+
+Biomedical Signal Processing
+
+Optical and Computational Imaging
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I work in the broad area of  Signal and image processing, enhanced by learning techniques. My current  interests are in optical imaging, machine vision and applied pattern recognition.   Laser enhanced imaging applied to industrial machine vision, diffuse optical tomography, optical diffraction tomography and digtal holography for biomedical applications are some of the optical imaging techniques that my research group is working on. I have also applied pattern recognition techniques in biomedical  signal and image processing.
+
+
+All Publications
+
+
+Identification of hub genes to determine drug-disease correlation in breast carcinomas
+by
+Bhowmick C., Rahaman M., Bhattacharya S., Mukherjee M., Chakravorty N., Dutta P.K., Mahadevappa M.  Medical Oncology 41 - (2024)
+
+Oscillator-Less Direct-Digital Front-End Realizing Ratiometric Linearization Schemes for TMR-Based Angle Sensor
+by
+Bhaskarrao N., Anoop C. , Dutta P.  K.  IEEE Transactions on Instrumentation and Measurement 69 3005-3014 (2020)
+
+An automated patient-specific ECG beat classification using LSTM-based recurrent neural networks
+by
+Boda S., Mahadevappa M. , Dutta P.  K.  Biomedical Signal Processing and Control 84 104756- (2023)
+
+Adaptive Local Ternary Pattern on Parameter Optimized-Faster Region Convolutional Neural Network for Pulmonary Emphysema Diagnosis
+by
+Mondal S., Sadhu A.K., Dutta P.K.  IEEE Access 9 114135-114152 (2021)
+
+A hybrid method for removal of power line interference and baseline wander in ECG signals using EMD and EWT
+by
+Boda S., Mahadevappa M., Dutta P.K.  Biomedical Signal Processing and Control 67 - (2021)
+
+Performance Investigation of a Simplified TMR-Based Rotary Position Sensing System
+by
+Nandapurkar K.B., Sreekantan A.C., Dutta P.K.  IEEE Transactions on Instrumentation and Measurement 70 - (2021)
+
+Radius-optimized efficient template matching for lesion detection from brain images
+by
+Koley S., Dutta P.K., Aganj I.  Scientific Reports 11 - (2021)
+
+Dual-wavelength Diffuse Optical Tomographic System for Direct Concentration Measurement
+by
+Das T., Dutta P.  K.  IEEE Transactions on Instrumentation and Measurement  - (2020)
+
+Lensless in-line holographic microscopy with light source of low spatio-temporal coherence
+by
+Kumar S., Mahadevappa M., Dutta P.K.  IEEE Journal of Selected Topics in Quantum Electronics  - (2020)
+
+Long Carrier Diffusion Length and Slow Hot Carrier Cooling in Thin Film Mixed Halide Perovskite
+by
+Chauhan K. K., Prodhan S. , Ghosh D. , Waghale P. , Bhattacharya S. , Dutta P.  K., Datta P.  K.  IEEE Journal of Photovoltaics 10 803-810 (2020)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Reimbursement claim under ANRF ITS scheme for ASIM ASRAR
+Anusandhan National Research Foundation (ANRF)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Asim Asrar
+
+Area of Research:
+Optical imaging
+
+
+
+
+
+Chiranjib Bhowmick
+
+Area of Research:
+Biomedical Signal and Image Processing
+
+
+
+
+
+Somdatta Giri
+
+Area of Research:
+Biomedical Imaging, Biosignal and Image Processing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+Quantitative phase estimation in 2D optical diffraction imaging using iterative blind deconvolution
+by
+Asrar A., Dutta P.  K. SPIE Photinics- quantitative Phase Imaging XI  126-130 (2025)
+
+Deep learning with attention mechanism for optical diffractive image reconstruction
+by
+Asrar A., Raju K.P.K., Dutta P.K. IECON Proceedings (Industrial Electronics Conference)  - (2024)
+
+Peri- and Intra-Tumoral Radiomic Signatures to Distinguish Benign and Malignant Tumors in Breast Ultrasound Images
+by
+Halder A., Bhowmick C., Dutta P.K., Mahadevappa M. 2023 14th International Conference on Computing Communication and Networking Technologies, ICCCNT 2023  - (2023)
+
+Remarkable diffusion length and slow carrier cooling in mixed halide perovskite
+by
+Chauhan K.K., Prodhan S., Bhattacharya S., Dutta P.K., Datta P.K. Proceedings of SPIE - The International Society for Optical Engineering 11366 - (2020)
+
+Computer aided classification of benign and malignant breast lesions using maximum response 8 filter bank and genetic Algorithm
+by
+Bhowmick C., Dutta P.K., Mahadevappa M. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2020-November 43-46 (2020)
+
+Wavelet Transform and Texton based Analysis for Detection of Benign and Malignant Masses
+by
+Bhowmick C., Dutta P.K., Mahadevappa M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS 2020-July 2178-2181 (2020)
+
+Subspace Based CS-Music for Diffuse Optical Tomography
+by
+Dileep B.P.V., Das T., Dutta P.K. 2018 24th National Conference on Communications, NCC 2018  - (2019)
+
+A Linearizing Analog Front-End for Sine-Cosine Shaft Encoder
+by
+Bhaskarrao N.K., Anoop C.S., Dutta P.K. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2019-October 2270-2274 (2019)
+
+An Accurate Digital-Interface for TMR-based Angle Sensor with 180Â° Range
+by
+Bhaskarrao N.K., Sreekantan Anoop C., Dutta P.K. INDICON 2018 - 15th IEEE India Council International Conference  - (2018)
+
+Journal
+
+Identification of hub genes to determine drug-disease correlation in breast carcinomas
+by
+Bhowmick C., Rahaman M., Bhattacharya S., Mukherjee M., Chakravorty N., Dutta P.K., Mahadevappa M. Medical Oncology 41 - (2024)
+
+Design and Evaluation of Graphene-Silicon Heterojunction LEDs for Breast Cancer Detection
+by
+Bhowmick C., Asghar S.A., Dutta P.K., Mahadevappa M. IEEE Transactions on Nanotechnology 23 95-101 (2024)
+
+Accurate Voltage Phasor Measurement for Electric Power Transmission Line Protection Using Current Sensor
+by
+Mohanty R., Pradhan A.K., Dutta P.K. IEEE Sensors Letters 8 1-4 (2024)
+
+An automated patient-specific ECG beat classification using LSTM-based recurrent neural networks
+by
+Boda S., Mahadevappa M. , Dutta P.  K. Biomedical Signal Processing and Control 84 104756- (2023)
+
+A Computer-Aided Tool for Automatic Volume Estimation of Hematoma using Non-Contrast Brain CT Scans
+by
+Nag M. K., Koley S. , Sadhu A.  K., Dutta P.  K., Holsouser B. , Ashwal S. , Ghosh N. Biomedical Physics & Engineering Express 9 - (2023)
+
+Performance Investigation of a Simplified TMR-Based Rotary Position Sensing System
+by
+Nandapurkar K.B., Sreekantan A.C., Dutta P.K. IEEE Transactions on Instrumentation and Measurement 70 - (2021)
+
+A hybrid method for removal of power line interference and baseline wander in ECG signals using EMD and EWT
+by
+Boda S., Mahadevappa M., Dutta P.K. Biomedical Signal Processing and Control 67 - (2021)
+
+Hot Phonon and Auger Heating Mediated Slow Intraband Carrier Relaxation in Mixed Halide Perovskite
+by
+Chauhan K.K., Prodhan S., Bhattacharyya S., Dutta P.K., Datta P.K. IEEE Journal of Quantum Electronics 57 - (2021)
+
+Automated diagnosis of pulmonary emphysema using multi-objective binary thresholding and hybrid classification
+by
+Mondal S., Sadhu A.K., Dutta P.K. Biomedical Signal Processing and Control 69 - (2021)
+
+A Novel Linearizing Signal Conditioner for Half-Bridge-Based TMR Angle Sensor
+by
+Bhaskarrao N.K., Anoop C.S., Dutta P.K. IEEE Sensors Journal 21 3216-3224 (2021)
+
+Ventricle shape analysis using modified WKS for atrophy detection
+by
+Thirumagal J., Mahadevappa M., Sadhu A., Dutta P.K. Medical and Biological Engineering and Computing 59 1485-1493 (2021)
+
+Radius-optimized efficient template matching for lesion detection from brain images
+by
+Koley S., Dutta P.K., Aganj I. Scientific Reports 11 - (2021)
+
+Adaptive Local Ternary Pattern on Parameter Optimized-Faster Region Convolutional Neural Network for Pulmonary Emphysema Diagnosis
+by
+Mondal S., Sadhu A.K., Dutta P.K. IEEE Access 9 114135-114152 (2021)
+
+Modified distance regularized level set evolution for brain ventricles segmentation
+by
+Jayaraman T., Reddy M S., Mahadevappa M., Sadhu A., Dutta P.K. Visual Computing for Industry, Biomedicine, and Art 3 - (2020)
+
+Oscillator-less direct-digital front-end realizing ratiometric linearization schemes for TMR-based angle sensor
+by
+Bhaskarrao N.K., Anoop C.S., Dutta P.K. IEEE Transactions on Instrumentation and Measurement 69 3005-3014 (2020)
+
+Oscillator-Less Direct-Digital Front-End Realizing Ratiometric Linearization Schemes for TMR-Based Angle Sensor
+by
+Bhaskarrao N., Anoop C. , Dutta P.  K. IEEE Transactions on Instrumentation and Measurement 69 3005-3014 (2020)
+
+Sparse recovery based compressive sensing algorithms for diffuse optical tomography
+by
+Dileep B.P.V., Dutta P.K., Prasad P.M.K., Santhosh M. Optics and Laser Technology 128 - (2020)
+
+Oxygen therapy in chronic obstructive pulmonary disease: Insight from convex optimisation
+by
+Pal T., Dutta P.K., Maka S. International Journal of Modelling, Identification and Control 34 137-146 (2020)
+
+Dual-wavelength Diffuse Optical Tomographic System for Direct Concentration Measurement
+by
+Das T., Dutta P.  K. IEEE Transactions on Instrumentation and Measurement  - (2020)
+
+Compressive holography from poisson noise plagued holograms using expectation-maximization
+by
+Mahadevappa M., Dutta P.  K., Kumar S. IEEE Transactions on Computational Imaging, Volume 6, 2020. [2020 Impact factor: 6 857-867 (2020)
+
+Compressive Holography from Poisson Noise plagued Holograms using Expectation-Maximization
+by
+Kumar S., Mahadevappa M. , Dutta P.  K. IEEE Transactions on Computational Imaging  - (2020)
+
+Remarkable carrier diffusion length and slow carrier cooling in mixed halide perovskite
+by
+Chauhan K. K., Prodhan S. , Bhattacharya S. , Dutta P.  K., Datta P.  K. SPIE Proceedings 11366 113660G-5 (2020)
+
+Lensless in-line holographic microscopy with light source of low spatio-temporal coherence
+by
+Kumar S., Mahadevappa M., Dutta P.K. IEEE Journal of Selected Topics in Quantum Electronics  - (2020)
+
+Long Carrier Diffusion Length and Slow Hot Carrier Cooling in Thin Film Mixed Halide Perovskite
+by
+Chauhan K. K., Prodhan S. , Ghosh D. , Waghale P. , Bhattacharya S. , Dutta P.  K., Datta P.  K. IEEE Journal of Photovoltaics 10 803-810 (2020)
+
+Long Carrier Diffusion Length and Slow Hot Carrier Cooling in Thin Film Mixed Halide Perovskite.
+by
+Dutta P. K., Bhattacharya S. , Chauhan K.  K., Ghosh D. , Pradhan S. , Waghale P. , Datta P.  K. IEEE Journal of Photovoltaics 10 803-810 (2020)
+
+Photonic crystal fiber for high resolution lensless in-line holographic microscopy
+by
+Kumar S., Mahadevappa M., Dutta P.K. Optical Fiber Technology 58 - (2020)
+
+Photonic crystal fiber for high resolution lensless in-line holographic microscopy
+by
+Mahadevappa M., Dutta P.  K., Kumar S. Optical Fiber Technology 58 - (2020)
+
+An Improved Linearizing Digital Interface for Shaft Angle Sensors with Sine-Cosine Characteristic
+by
+Bhaskarrao N.K., Anoop C.S., Dutta P.K. IEEE Transactions on Instrumentation and Measurement 69 8102-8111 (2020)
+
+Extended light-source-based lensless microscopy using constrained and regularized reconstruction
+by
+Kumar S., Mahadevappa M., Dutta P.K. Applied Optics 58 509-516 (2019)
+
+Extended light-source-based lensless microscopy using constrained and regularized reconstruction
+by
+Mahadevappa M., Dutta P.  K., Kumar S. Applied Optics, OSA, 58 509-516 (2019)
+
+Extended light-source-based lensless microscopy using constrained and regularized reconstruction
+by
+Kumar S., Mahadevappa M. , Dutta P.  K. Applied Optics 58 509-516 (2019)
+
+Efficient automated detection of mitotic cells from breast histological images using deep convolution neutral network with wavelet decomposed patches
+by
+Das D.K., Dutta P.K. Computers in Biology and Medicine 104 29-42 (2019)
+
+Efficient automated detection of mitotic cells from breast histological images using deep convolution neutral network with wavelet decomposed patches
+by
+Das D. K., Dutta P.  K. Computers in biology and medicine 104 29-42 (2019)
+
+A Linear Direct-Digital Converter for Sinusoidal Encoders
+by
+Bhaskarrao N.K., Anoop C.S., Dutta P.K. IEEE Transactions on Instrumentation and Measurement 68 2570-2578 (2019)
+
+Computer aided tool for automatic detection and delineation of nucleus from oral histopathology images for OSCC screening
+by
+Das D.K., Koley S., Bose S., Maiti A.K., Mitra B., Mukherjee G., Dutta P.K. Applied Soft Computing Journal 83 - (2019)
+
+Computer aided tool for automatic detection and delineation of nucleus from oral histopathology images for OSCC screening
+by
+Das D. K., Koley S. , Bose S. , Maiti A.  K., Mitra B. , Mukherjee G. , Dutta P.  K. Applied Soft Computing 83 - (2019)
+
+Stroke point warping-based reference selection and verification of online signature
+by
+Kar B., Mukherjee A., Dutta P.K. IEEE Transactions on Instrumentation and Measurement 67 2-11 (2018)
+
+Stroke Point Warping based Reference Selection and Verification of Online Signature
+by
+Kar B., Mukherjee A. , Dutta P.  K. IEEE Trans. Instrumentation and Measurement 67 2-11 (2018)
+
+Stroke Point Warping-Based Reference Selection and Verification of Online Signature
+by
+Kar B., Mukherjee A. , Dutta P.  K. IEEE Transactions on Instrumentation and Measurement 67 2-11 (2018)
+
+Accurate digital interface with low-component count for sine-cosine shaft encoders
+by
+Nandapurkar K.B., Anoop C.S., Dutta P.K. Electronics Letters 54 1419-1420 (2018)
+
+Accurate digital interface with low-component count for sine-cosine shaft encoders
+by
+Nandapurkar K. B., Anoop C.  S., Dutta P.  K. Electronics Letters 54 1419-1420 (2018)
+
+Modified CS-MUSIC for diffuse optical tomography using joint sparsity
+by
+Dileep B.P.V., Das T., Dutta P.K. Optik 158 1478-1490 (2018)
+
+Generalized curved beam back-projection method for near-infrared imaging using banana function
+by
+Das T., Dileep B. , Dutta P.  K. Applied Optics 57 1838-1848 (2018)
+
+Modulationâ  demodulation hypothesis of periodic breathing in human respiration
+by
+Pal T., Dutta P.K., Maka S. Respiratory Physiology and Neurobiology 252-253 28-37 (2018)
+
+Generalized curved beam back-projection method for near-infrared imaging using banana function
+by
+Das T., Dileep B.P.V., Dutta P.K. Applied Optics 57 1838-1848 (2018)
+
+Modulation demodulation hypothesis of periodic breathing in human respiration
+by
+Pal T., Dutta P.  K., Maka S. Respiratory physiology & neurobiology 252 28-37 (2018)
+
+Greedy algorithms for diffuse optical tomography reconstruction
+by
+Dileep B.P.V., Das T., Dutta P.K. Optics Communications 410 164-173 (2018)
+
+A High-Speed VLSI Architecture for Motion Estimation Using Modified Adaptive Rood Pattern Search Algorithm
+by
+Biswas B., Mukherjee R. , Chakrabarti I. , Dutta P.  K., Ray A.  K. Circuits, Systems, and Signal Processing 37 4548-4567 (2018)
+
+A High-Speed VLSI Architecture for Motion Estimation Using Modified Adaptive Rood Pattern Search Algorithm
+by
+Biswas B., Mukherjee R., Chakrabarti I., Dutta P.K., Ray A.K. Circuits, Systems, and Signal Processing 37 4548-4567 (2018)
+
+A Linear Direct-Digital Converter for Sinusoidal Encoders
+by
+Bhaskarrao N. K., Sreekantan C.  A., Dutta P.  K. IEEE Transactions on Instrumentation and Measurement 99 1-9 (2018)
+
+Automatic identification of clinically relevant regions from oral tissue histological images for oral squamous cell carcinoma diagnosis
+by
+Das D. K., Bose S. , Maiti A.  K., Mitra B. , Mukherjee G. , Dutta P.  K. Tissue and Cell 53 111-119 (2018)
+
+Analysis of a Linearizing Direct Digitizer With Phase-Error Compensation for TMR Angular Position Sensor
+by
+Bhaskarrao N.K., Sreekantan A.C., Dutta P.K. IEEE Transactions on Instrumentation and Measurement 67 1795-1803 (2018)
+
+Automatic identification of clinically relevant regions from oral tissue histological images for oral squamous cell carcinoma diagnosis
+by
+Das D.K., Bose S., Maiti A.K., Mitra B., Mukherjee G., Dutta P.K. Tissue and Cell 53 111-119 (2018)
+
+Analysis of a Linearizing Direct Digitizer With Phase-Error Compensation for TMR Angular Position Sensor
+by
+Bhaskarrao N. K., Sreekantan A.  C., Dutta P.  K. IEEE Transactions on Instrumentation and Measurement 67 1795-1803 (2018)
+
+Fast adaptive motion estimation algorithm and its efficient VLSI system for high definition videos
+by
+Mukherjee R., Saha P. , Chakrabarti I. , Dutta P.  K., Ray A.  K. Expert Systems with Applications 101 159-175 (2018)
+
+Oxygen therapy for management of periodic breathing: A theoretical approach
+by
+Pal T., Dutta P.  K., Maka S. Mathematical Biosciences 283 106-117 (2017)
+
+Learning of speckle statistics for in vivo and noninvasive characterization of cutaneous wound regions using laser speckle contrast imaging
+by
+Basak K., Dey G. , Mahadevappa M. , Mandal M. , Sheet D. , Dutta P.  K. Microvascular research 107 6-16 (2016)
+
+Learning of speckle statistics for in vivo and noninvasive characterization of cutaneous wound regions using laser speckle contrast imaging
+by
+Basak K., Dey G. , Mahadevappa M. , Mandal M. , Sheet D. , Dutta P.  K. Microvascular Research 107 6-16 (2016)
+
+Lumen segmentation in intravascular optical coherence tomography using backscattering tracked and initialized random walks
+by
+Guha Roy A., Conjeti S. , Carlier S.  J., Dutta P.  K., Kastrati A. , Laine A.  F., Navab N. , Katouzian A. , Sheet D. IEEE Journal of Biomedical and Health Informatics 20 606-614 (2016)
+
+Efficient VLSI design of adaptive rood pattern search algorithm for motion estimation of high definition videos
+by
+Mukherjee R., Biswas B. , Chakrabarti I. , Dutta P.  K., Ray A.  K. Microprocessors and Microsystems 45 105-114 (2016)
+
+Parametric Reconstruction of Diffuse Optical Tomography Using Gaussian Mixture Model and Genetic Algorithm
+by
+R., Dutta P.  K. IEEE Selected Topics in Quantum Electronics 22(3) 1-11 (2016)
+
+Speed-Area Optimized VLSI Architecture of Hexagonal Search Algorithm for Motion Estimation of 512x5212 Frames
+by
+Mukherjee R., Biswas B. , Chakrabarti I. , Dutta P.  K., Sengupta S. , Ray A.  K. Circuits Systems and Signal Processing,  1-18 (2016)
+
+Contrast improvement of continuous wave diffuse optical tomography reconstruction by hybrid approach using least square and genetic algorithm
+by
+Rusha Patra, P. K. Dutta Journal of Biomedical Optics 20(7) - (2015)
+
+Robustness of TCA Cycle at Steady-State: An LMI-based Analysis and Synthesis Framework
+by
+Panja S., Patra S. , Mukherjee A. , Basu M. , Sengupta S. , Dutta P.  K. IEEE Trans. on NanoBioscience 12(2) 128-134 (2013)
+
+A Closed-loop Control Scheme for Steering Steady States of Glycolysis and Glycogenolysis Pathway
+by
+Panja S., Patra S. , Mukherjee A. , Basu M. , Sengupta S. , Dutta P.  K. IEEE/ACM Trans. on Computational Biology and Bioinformatics 10(4) 858-868 (2013)
+
+An Optimization-based Design Framework for Steering Steady-States and Improving Robustness of Glycolysis-Glycogenolysis Pathway
+by
+S., Patra S. , Mukherjee A. , Basu  M. , Sengupta  S. , Dutta P.  K. IEEE Trans. Biomedical Engineering 60(2) 554-561 (2013)
+
+Swept-Source Optical Coherence Tomography of Lower Limb Wound Healing with Histopathological Correlation
+by
+Barui A., Banerjee P. , Patra R. , Das R.  K., Dhara S. , Dutta P.  K., Chatterjee J. Journal of Biomedical Optics 16 - (2011)
+
+Cancer Classification from Gene Expression Data by NPPC Ensemble
+by
+Ghorai S., Mukherjee A. , Sengupta  S. , Dutta P.  K. IEEE/ACM Trans. Computational Biology and Bioinformatics 8 659-671 (2011)
+
+Newton's Method for Nonparallel Plane Proximal Classifier with Unity Norm Hyperplanes
+by
+S., Hossain S.  J., Mukherjee A. , Dutta P.  K. Signal Processing 90 93-104 (2010)
+
+Discriminant Analysis for Fast Multiclass Data Classification through Regularized Kernel Function Approximation
+by
+Ghorai S., Mukherjee A. , Dutta P.  K. IEEE Trans. Neural Networks 21(6) 1020-1029 (2010)
+
+Nonparallel Plane Proximal Classifier
+by
+Ghorai S., Mukherjee A. , Dutta P.  K. Signal Processing 89 510-522 (2009)
+
+Detection of Constituent Layers of Histological OSF images by hybrid  segmentation  algorithm
+by
+Ray T., Reddy D.  S., Mukherjee A. , Chatterjee J. , Paul  .  R., Dutta P.  K. Oral Oncology 44 1167-1171 (2008)
+
+Quantitative dimensions of histopathological attributes & status of GSTM1-GSTT1 in oral submucous fibrosis
+by
+Pal M., Ray Chaudhuri, S. , .jadav A. , Banerjee S. , Paul R.  R., Dutta P.  K., Ghosh B. , Chatterjee J. , Chaudhuri K. Tissue & Cell 40 425-435 (2008)
+
+Statistical Modeling of ultrastructural features of murine dermal collagen under chronic low-dose whole body x-irradiation
+by
+Chatterjee J., Mukherjee A. , Mukherjee K. , Dutta P.  K., Chaudhuri K. FEBS Letters 581 5034-5042 (2007)
+
+Symposium
+
+Multiscale Distribution Preserving Autoencoders for Plaque Detection in Intravascular Optical Coherence Tomography
+by
+Guha Roy A., Conjeti S. , Carlier S.  G., Houissa K. , Koenig A. , Kastrati A. , Dutta P.  K., Laine A.  F., Navab N. , Katouzian A. , Sheet D. International Symposium on Biomedical Imaging  1359-1362 (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DESIGN OF A LASER  ALTIMETER FOR SPACE APPLICATION
+CULTURAL DIMENSIONS IN DIGITAL MULTIMEDIA SECURITY TECHNOLOGY (CULTURE TECH)
+DEVELOPMENT OF A LOW COST ON LINE DISTRIBUTION MONITORING DEVICE WITH WIRELESS LOCAL LOOP CAPABILITY
+DEVELOPMENT OF ON-LINE SURFACE INSPECTION SYSTEM FOR HOT ROLLED FLAT PRODUCTS
+Online monitoring system for OHE traction parameters
+Estimation of Cross-sectional profile of Hb/HbO2 concentration in arthritic joints, tumours using diffuse optical tomography methods
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+ADVANCED CONTROL AND FAILURE PROGNOSIS AND DIAGNOSIS OF INDUSTRIAL PROCESSES USING DATA FUSION
+DESIGN OF AN EMBEDDED SYSTEM FOR ON-BOARD ASSESSMENT OF LEVEL OF ALERTNESS IN HUMAN DRIVERS
+DEVELOPMENT OF A SUBSTATION AUTOMATION SYSTEM PHASE-I (MONITORING)
+Development of an Indigenous Blast Vibration Monitoring Seismograph for Mining Industry (UAY_I_IITKGP_021)
+Development of electrowetting based micofluidic device with controller for clinical diagnoses
+DEVELOPMENT OF REAL TIME ALGORITHMS FOR DETECTION OF FATIGUE IN HUMAN DRIVERS
+GENERATION OF TUNABLE MID-INFRARED COHERENT RADIATION IN THE RANGE ON 12.7-17 MICROMETER FOR STRATEGIC SPECTROSCOPIC APPLICATION
+Joint super-resolution of image and structure using a practical camera
+SECOND ORDER CASCADED NONLINEAR OPTICAL PROCESSES FOR ALL OPTICAL PHOTONIC DEVICES
+To Evaluate the Clinical Feasibility and Effect of Neuromuscular Electrical Stimulation (NMES) Therapy of Quadriceps (QF) and Tibialis Anterior (TA) Muscles on Improving GAIT and Functional Outcomes in Children with Spastic Cerebral Palsy (CP)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Dev Kumar Das (2019)
+
+Area of Research:
+Computer vision for medical imaging
+
+Thesis Title:
+Characterization and Classification of Oral Squamous Cell Carcinoma from Histopathological Images: Quantitative Microscopy Approach
+
+
+
+
+
+Kamlesh Kumar Chauhan (2023)
+
+Area of Research:
+Optoelectronic instrumentation
+
+Thesis Title:
+Ultrafast Photo-physical Insight in Bulk and 2D Perovskite for Light Harvesting
+
+
+
+
+
+Kausik Basak (2015)
+
+Area of Research:
+Biomedical Signal and Image Processing
+
+Thesis Title:
+In vivo Static and Dynamic Imaging of Microvasculature and Tissue Perfusion using Optical Speckle Contrast Techniques
+
+
+
+
+
+Nandapurkar Kishor Bhaskarrao (2020)
+
+Area of Research:
+Magnetic Sensors and Electronic Instrumentation
+
+Thesis Title:
+Linearizing Front-Ends for Tunneling Magneto-Resistance Angle Sensor: Design, Analysis, and Performance Evaluation
+
+
+
+
+
+P V Dileep Bhumireddi (2019)
+
+Area of Research:
+Image processing
+
+Thesis Title:
+Sparse Recovery Based Image Reconstruction Algorithms for Diffuse Optical Tomography
+
+
+
+
+
+Rohan Mukherjee (2017)
+
+Area of Research:
+Medical Imaging
+
+Thesis Title:
+VLSI Architectures for Iterative and Adaptive Motion Estimation Algorithms
+
+
+
+
+
+Rusha Patra (2016)
+
+Area of Research:
+Biomedical Signal and Image Processing
+
+Thesis Title:
+Continuous Wave Diffuse Optical Tomographic Reconstruction with Improved Accuracy
+
+
+
+
+
+Sanjeev Kumar (2021)
+
+Area of Research:
+Medical Imaging and Image Processing
+
+Thesis Title:
+Expectation-Maximization based Frameworks for Holographic Microscopy
+
+
+
+
+
+Somaraju Boda (2024)
+
+Area of Research:
+Biomedical instrumentation and Signal processing
+
+Thesis Title:
+Electrocardiogram Signal Denoising and Classification for Cardiac Health Monitoring
+
+
+
+
+
+Subhranil Koley (2021)
+
+Area of Research:
+Medical Image Analysis
+
+Thesis Title:
+Magnetic Resonance Image Analysis for Computer-Assisted Evaluation of Brain Lesions
+
+
+
+
+
+Sumita Mondal (2022)
+
+Area of Research:
+Biomedical Image processing
+
+Thesis Title:
+Computer-Aided Analysis of Pulmonary Emphysema from High Resolution Computed Tomography Images using Deep Learning Models
+
+
+
+
+
+Tanmay Pal (2018)
+
+Area of Research:
+Biomedical Engineering
+
+Thesis Title:
+Modeling, Analysis and Sustenance of Respiratory Homeostasis
+
+
+
+
+
+Tapan Das (2019)
+
+Area of Research:
+Biomedical instrumentation
+
+Thesis Title:
+Generalized Curved-beam Method using Banana Function for Diffuse Optical Tomography
+
+
+
+
+
+Thirumagal J (2023)
+
+Area of Research:
+Medical Image Processing
+
+Thesis Title:
+Computer Assisted Diagnosis for Brain Atrophy using CT and MR Images
+
+
+
+MS
+Students
+
+
+
+Sudipta Mal (2016)
+
+Area of Research:
+Estimation and Fault Diagnosis
+
+Thesis Title:
+Input Estimation by Minimization of Multi-steps ahead Prediction Error and its Applications
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

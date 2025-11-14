@@ -1,0 +1,1737 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Debasis Samanta
+
+
+
+Professor
+
+Computer Science and Engineering
+
+
++91-3222-282334
+
+
+dsamanta@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Students, who are interested to do their research and post-doctorate in the field of BCI-HCI, may send their latest CV to me. |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Big Data Analytics
+
+Biometric Cryptosystems
+
+Human Computer Interaction
+
+Computational Intelligence
+
+Health Informatics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I have developed a methodology so that underprivileged people (such as primary-level school children and teachers, framers, shopkeepers, rickshaw pullers, domestic helpers, porters, etc.) in India can retrieve their information from the Internet. To
+realize this, I have proposed the multi-modal interaction mechanism: text, speech and icon. With the text based interaction, English illiterate people can access Internet in their own mother languages. With speech-based interaction, language illiterate
+people can interact to Internet with their speeches. Icon-based interaction has been devised for people, who can not read/write and even communicate with speech. With this interaction, users input their requirement by selecting icons (graphical symbols),
+and results are furnished in visual forms. A user interface based on the proposed mechanism can be seen at http://www.nid.iitkgp.ernet.in/Bharati . I have proposed indexing mechanisms to retrieve unimodal and multimodal biometric data at a faster rate with a higher degree
+of accuracy.
+A number of automatic software testing methodologies based on UML models have been proposed. The model-based testing technique outperform the code-based techniques  in several aspects.
+I have proposed a number of text entry mechanisms for text entry in the majority of Indian languages. Also, I have proposed an novel method of word prediction in Indian languages.
+I have proposed a new methodology to apply biometric data to cryptographic application. The proposed methodology is suitable for data storage in distributed environment such as Cloud. Also, using biometric data of users I have developed accurate, efficient and robust authetication protocol and multiparty authentication for a shared resource have been introduced first time.
+Presently, I am working on hands-free touch-free next generation man-machine interaction, in particular suitable for people with special needs. To do this, I propose to augment brain-computing interaction into the huamn-computer intercation strategy in several applications like e-learning, mental workload modeling, etc.
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Multimodal Secure Access Mechanism for Group Enabled Cyber Systems in Defence Organization
+DRDO-JCBCAT
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Alka Ranjan
+
+Area of Research:
+Human Computer Interaction
+
+
+
+
+
+Arun B
+
+Area of Research:
+Brain Computing Interface
+
+
+
+
+
+Deepak Mewada
+
+Area of Research:
+Human Computer Interaction
+
+
+
+
+
+Nilanjan Sinhababu
+
+Area of Research:
+Big Data Mining
+
+
+
+
+
+Nishkal Prakash
+
+Area of Research:
+Systems security and privacy
+
+
+
+
+
+Peddi Santhoshkumar
+
+Area of Research:
+Privacy and Security
+
+
+
+
+
+Soham Bandyopadhyay
+
+Area of Research:
+Big Data Analysis
+
+
+
+MS
+Students
+
+
+
+Sukanya Das
+
+Area of Research:
+Human Computer Interaction
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Microsoft Valued Professional
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Students, who are interested to do their research and post-doctorate in the field of BCI-HCI, may send their latest CV to me. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+Low-cost User-friendly and Efficient Hands-free Touch-free Brain-controlled Text Entry System for People with Motor Impairment
+by
+Nama T., Sarma M. , Samanta D.   - (2024)
+
+A Method and System for Biometricallly Protecting a Digital/Electronics Document in an Information System
+by
+Panchal G., Samanta D.   - (2016)
+
+Journal
+
+Decoding Autism: Uncovering Patterns in Brain Connectivity Through Sparsity Analysis with rs-fMRI Data
+by
+Bandyopadhyay S., Santhoshkumar P. , Sarma M. , Samanta D. Journal of Neuroscience Methods 405 - (2024)
+
+Statistical Analysis of renal risk factors and Prediction of Chronic Kidney Disease
+by
+Bandyopadhyay S., Sarma M. , Samanta D. Springer Nature, Computer Science  - (2024)
+
+Tri-Fuzzy Interval Arithmetic with Deep Learning and Hybrid Statistical Approach for Analysis and Prognosis of Cardiovascular Disease
+by
+Bandyopadhyay S., Sarma M. , Samanta D. International Journal of Information Technology  - (2024)
+
+Efficient Private Key Generation from Iris Data for Privacy and Security Applications
+by
+Dash P., Pandey F. , Sarma M. , Samanta D. Journal of Information Security and Applications  - (2023)
+
+Toward Design a Secure Protocol for Updating Remotely Stored Credentials of a Crypto biometricFframework for Multi server Environment
+by
+Barman S., Chattyopadhyaya S. , Samanta D. Security and Privacy  - (2023)
+
+Detection of alcoholism by combining EEG local activations with brain connectivity features and Graph Neural Network
+by
+Pain S., Roy S., Sarma M., Samanta D. Biomedical Signal Processing and Control 85 - (2023)
+
+Dictionary Learning and Greedy Algorithms for removing Eye Blink Artifacts from EEG Signals
+by
+Sreeja S., Rajmohan S. , Sodhi M.  S., Samanta D. , Mitra P. Circuits, Systems, and Signal Processing  - (2023)
+
+Dictionary reduction in sparse representation-based classification of motor imagery EEG signals
+by
+Sreeja S.R., Samanta D. Multimedia Tools and Applications  - (2023)
+
+Dictionary Reduction in Sparse Representation-based Classification of Motor Imagery EEG Signals
+by
+Sreeja S., Samanta D. Multimedia Tools and Applications  - (2023)
+
+Artificial intelligence and sensor-based autism spectrum disorder diagnosis using brain connectivity analysis
+by
+Parui S., Samanta D., Chakravorty N., Ghosh U., Rodrigues J.J.P.C. Computers and Electrical Engineering 108 - (2023)
+
+Efficient and provably secure intelligent geometrical method of secret key generation for cryptographic applications
+by
+Pandey F., Dash P., Samanta D., Sarma M. Computers and Electrical Engineering 101 - (2022)
+
+Designing Secure and Efficient Biometric-Based Access Mechanism for Cloud Services
+by
+Panchal G., Samanta D., Das A.K., Kumar N., Choo K.-K.R. IEEE Transactions on Cloud Computing 10 749-761 (2022)
+
+An Efficient Remote Health Monitoring Approach for Elderly People
+by
+Barman S., Banerjee A. , Chattyopadhaya S. , Samanta D. Multimedia Tools and Applications  - (2022)
+
+SHARE: Designing multiple criteria-based personalized research paper recommendation system
+by
+Chaudhuri A., Sarma M., Samanta D. Information Sciences 617 41-64 (2022)
+
+SHUBHCHINTAK: An efficient remote health monitoring approach for elderly people
+by
+Banerjee A., Maji D., Datta R., Barman S., Samanta D., Chattopadhyay S. Multimedia Tools and Applications 81 37137-37163 (2022)
+
+A Blockchain-Based Approach to Secure Electronic Health Records using Fuzzy Commitment Scheme
+by
+Barman S., Chattopadhyay S. , Samanta D. , Barman S. Security and Privacy  - (2022)
+
+Two-stage approach to feature set optimization for unsupervised dataset with heterogeneous attributes
+by
+Chaudhuri A., Samanta D., Sarma M. Expert Systems with Applications 172 - (2021)
+
+Hidden features identification for designing an efficient research article recommendation system
+by
+Chaudhuri A., Sinhababu N., Sarma M., Samanta D. International Journal on Digital Libraries  - (2021)
+
+ASRA: Automatic singular value decomposition-based robust fingerprint image alignment
+by
+Pandey F., Dash P., Samanta D., Sarma M. Multimedia Tools and Applications  - (2021)
+
+Distance-based weighted sparse representation to classify motor imagery EEG signals for BCI applications
+by
+Sreeja S., Samanta D. Multimedia Tools and Applications  - (2020)
+
+VectorEntry
+by
+Samanta D., Chakraborty T. ACM Transactions on Accessible Computing 13 - (2020)
+
+VectorEntry: Text Entry Mechanism Using Handheld Touch-Enabled Mobile Devices for People with Visual Impairments
+by
+Samanta D. Transactions on Accessible Computing (TACCESS)  1-29 (2020)
+
+VectorEntry: Text Entry Mechanism Using Handheld Touch-Enabled Mobile Devices for People with Visual Impairments
+by
+Samanta D., Chakrabarty T. ACM Transactions on Accessible Computing 13 - (2020)
+
+Designing Secure and Efficient Biometric-Based Secure Access Mechanism for Cloud Services
+by
+Panchal G., Samanta D. IEEE Transactions on Cloud Computing  - (2020)
+
+Biometric-based cryptography for digital content protection without any key storage
+by
+Samanta D. MULTIMEDIA TOOLS AND APPLICATIONS OPEN 1-22 (2019)
+
+Biometric-based cryptography for digital content protection without any key storage
+by
+Panchal G., Samanta D., Barman S. Multimedia Tools and Applications 78 26979-27000 (2019)
+
+Classification of multiclass motor imagery EEG signal using sparsity approach
+by
+Sreeja S.R., Samanta D. Neurocomputing 368 133-145 (2019)
+
+Classification of Multiclass Motor Imagery EEG Signal using Sparsity Approach
+by
+Sreeja S. R., Samanta D. Journal of Neurocomputing  - (2019)
+
+A Secure Authentication Protocol for Multi-Server-Based E-Healthcare Using a Fuzzy Commitment Scheme
+by
+Barman S., Shum H.P.H., Chattopadhyay S., Samanta D. IEEE Access 7 12557-12574 (2019)
+
+Distance-based weighted sparse representation to classify motor imagery EEG signals for BCI applications
+by
+Samanta D. MULTIMEDIA TOOLS AND APPLICATIONS  - (2019)
+
+Provably secure multi-server authentication protocol using fuzzy commitment
+by
+Samanta D. ACCESS 6 38578-38594 (2019)
+
+Order Restricted Inference of a Multiple Step-Stress Model
+by
+Samanta D., Kundu D. Computational Statistics & Data Analysis  - (2018)
+
+A Novel Approach to Fingerprint Biometric-Based Cryptographic Key Generation and its Applications to Storage Security
+by
+Panchal G., Samanta D. Computers and Electrical Engineering 69 461-478 (2018)
+
+A novel secure key-exchange protocol using biometrics of the sender and receiver
+by
+Samanta D. COMPUTERS AND ELECTRICAL ENGINEERING 64 65-82 (2018)
+
+A secure authentication protocol for multi-server-based e-healthcare using a fuzzy commitment scheme
+by
+Samanta D. ACCESS OPEN 12557-12574 (2018)
+
+Estimation and quantification of vigilance using ERPs and eye blink rate with a fuzzy model-based approach
+by
+Samima S., Sarma M. , Samanta D. , Prasad G. Cognition, Technology & Work  - (2018)
+
+Estimation and quantification of vigilance using ERPs and eye blink rate with a fuzzy model-based approach
+by
+Samanta D. SPRINGER  517-533 (2018)
+
+Provably Secure Multi-Server Authentication Protocol Using Fuzzy Commitment
+by
+Barman S., Das A.K., Samanta D., Chattopadhyay S., Rodrigues J.J.P.C., Park Y. IEEE Access 6 38578-38594 (2018)
+
+Stochastic Petri net based modeling for analyzing dependability of big data storage system
+by
+Samanta D. Emerging Technologies in Data Mining and Information Security 16 473-484 (2018)
+
+Removal of Eye Blink Artifacts from EEG Signals Using Sparsity
+by
+Sreeja S.R., Sahay R.R., Samanta D., Mitra P. IEEE Journal of Biomedical and Health Informatics 22 1362-1372 (2018)
+
+Removal of Eye Blink Artifacts from EEG Signals using Sparsity
+by
+Sreeja S. R., Sahay R.  R., Samanta D. , Mitra P. IEEE International Journal of Biomedical and Health Informatics  - (2017)
+
+A Novel Secure Key-Exchange Protocol using Biometrics of the Sender and Receiver
+by
+Barman S., Chattopadhyay S. , Samanta D. , Panchal G. Computer and Electrical Engineering 64 65-82 (2016)
+
+A UML Model-Based Approach to Detect Infeasible Paths
+by
+Kundu D., Sarma M. , Samanta D. Journal of Systems and Software 107 71-92 (2015)
+
+Enumerating Message Paths for Interaction Testing of Object-Oriented Systems
+by
+Kundu D., Samanta D. Innovations in Systems and Software Engineering 12 279-301 (2015)
+
+Approach to Cryptographic Key Generation from Fingerprint Biometrics
+by
+Barman S., Samanta D. , Chattopadhyay S. International Journal of Biometrics 7 226-248 (2015)
+
+Fingerprint-Based Crypto-Biometric System for Network Security
+by
+Barman S., Samanta D. , Chattopadhyay S. EURASIP Journal on Information Security  - (2015)
+
+CRDOM : Cell re-ordering based Domino on-the-fly   mapping
+by
+Praveen S., Samanta D. International Journal of VLSI Design and Communication Systems  - (2014)
+
+An Easy Text Entry Method for Blind Mobile Phone Users
+by
+Chakraborty T., Samanta D. Australian Journal of Intelligent Information Processing  - (2014)
+
+Word Prediction System for Text Entry in Hindi
+by
+Sharma M. K., Samanta D. Transactions on Asian Language Information Processing  - (2014)
+
+Fingerprint Indexing using Minutiae-based Invariable Set of Multidimensional Features
+by
+Dey S., Singh O. , Samanta D. International Journal of Biometrics  - (2014)
+
+Clock Gating Approach to Low Power Domino Circuit Synthesis
+by
+Praveen S., Samanta D. International Journal of Computer Applications  - (2014)
+
+Clustering Web Search Results to Identify Information Domain
+by
+Maity S., Samanta D. Emerging Trends in Computing and Communication  - (2014)
+
+Face Images Database Indexing for Person Identification Problem
+by
+Dewangan J., Dey S. , Samanta D. International Journal of Biometrics and Bioinformatics  - (2013)
+
+Analysis on Users Errors in Virtual Keyboards
+by
+Ghosh S., Samanta D. International Journal of Computer Application  - (2013)
+
+An Approach to Design Virtual Keyboards for Text Composition in Indian Languages
+by
+Samanta D., Sarcar S. , Ghosh S. International Journal of Human-Computer Interaction  - (2013)
+
+Automatic Code Generation from Unified Modelling Language Sequence Diagrams
+by
+Kundu D., Samanta D. , Mall R. Software Journal  - (2013)
+
+Synthesis of Test Scenario Using UML Sequence Diagram
+by
+Nayak A., Samanta D. ISRN Journal of Software Engineering  - (2012)
+
+Iris Data Indexing Method Using Gabor Energy Features
+by
+Dey S., Samanta D. Transactions on Information Forensics and Security  - (2012)
+
+Analysis of Visual Search Features
+by
+Saha P. K., Samanta D. , Sarcar S. , Sharma M. International Journal of Human Factors Modeling and Simulation  - (2012)
+
+Synthesis of Test Scenarios using UML Activity Diagrams
+by
+Nayak A., Samanta D. Journal of Software and System Modeling  - (2011)
+
+Test Coverage Analysis based on an Object-Oriented Program Model
+by
+Najumdheen E., Mall R. , Samanta D. Journal of Software Maintenance and Evolution: Research and Practice  - (2011)
+
+An Approach to Convert XMI Representation of UML Interaction Diagram into Control Flow Graph
+by
+Kundu D., Samanta D. , Mall R. ISRN Journal of Software Engineering  - (2011)
+
+Test Data Synthesis using UML Sequence Diagrams
+by
+Nayak A., Samanta D. Journal of Object Technology  - (2010)
+
+Fast and Accurate Personal Identification Based on Iris Biometric
+by
+Dey S., Samanta D. International Journal of Biometrics  - (2010)
+
+A Dependence Representation for Coverage Testing of Object-Oriented Programs
+by
+Najumdheen E., Mall R. , Samanta D. Journal of Object Technology  - (2010)
+
+Model Based Design of Scanning Input Communication Aids: State of the Art and Research Issues
+by
+Bhattacharya S., Samanta D. , Basu A. International Journal of Computers and Applications  - (2009)
+
+Model-Based Test Cases Synthesis using UML Interaction Diagrams
+by
+Nayak A., Samanta D. Software Engineering Notes  - (2009)
+
+A Dependence Graph-based Representation for Test Coverage Analysis of Object-Oriented Programs
+by
+E., Mall R. , Samanta D. Software Engineering Notes  - (2009)
+
+An Efficient and Accurate Pupil Detection Method for Irisi Biometric Processing
+by
+Dey S., Samanta D. International Journal of Computers and Applications  - (2009)
+
+An Efficient Approach to Iris Detection for Iris Biometric Processing
+by
+Dey S., Samanta D. Special Issue on Automated Identification Technology, International Journal of Computer Applications in Technology  - (2009)
+
+A Novel Approach to Generating Test Cases from UML Activity Diagrams
+by
+Kundu D., Samanta D. Journal of Object Technology  - (2009)
+
+State of the Art in Fusion Techniques
+by
+Joshi T., Dey S. , Samanta D. Special Issue on Multimodal Biometric and Biometric Fusion, International Journal of Biometrics  - (2009)
+
+System Testing for Object-Oriented System with Test Case Prioritization
+by
+Kundu D., Samanta D. , Mall R. , Sarma M. Journal of Software, Testing Verification and Reliability  - (2009)
+
+Friend: A Communication Aid for Disabled Persons
+by
+Biswas P., Samanta D. Transactions on Neural Systems & Rehabilitation Engineering  - (2008)
+
+A Novel Approach to Iris Localization for Iris Biometric Processing
+by
+Dey S., Samanta D. International Journal of Biomedical Science  - (2008)
+
+Improved Feature Processing for Iris Biometric Authentication System
+by
+Dey S., Samanta D. International Journal of Computer Systems Science and Engineering  - (2008)
+
+Improved Iris Localization for Degraded Iris Images
+by
+Dey S., Samanta D. International Journal of Information Processing  - (2008)
+
+User Errors on Scanning Keyboards: Empirical Study, Model and Design Principles
+by
+Bhattacharaya S., Samanta D. Interacting with Computer  - (2008)
+
+Computational Modeling of User Errors for the Design of Virtual Scanning Keyboards
+by
+Bhattacharaya S., Basu A. , Samanta D. Transaction of Neural Science and Rehabilitation Engineering  - (2008)
+
+Performance Models for Automatic Evaluation of Virtual Scanning Keyboards
+by
+Bhattacharaya S., Samanta D. , Basu A. Transaction of Neural Science and Rehabilitation Engineering  - (2008)
+
+Book
+
+Joy with Java
+by
+Samanta D., Sarma M.   - (2023)
+
+High Performan Computring and Networking
+by
+Satyanarayana C., Samanta D. , Kapoor R.  K.   - (2022)
+
+Classic Data Structures
+by
+Samanta D.   - (2019)
+
+Soft Computing Applications in Sensor Networks, Advances in Soft Computing
+by
+Samanta D., Panchal G.   - (2016)
+
+Unimodal and Multimodal  Biometric Data Indexing
+by
+Dey S., Samanta D.   - (2014)
+
+Object Oriented Programming with C++ and Java
+by
+Samanta D.   - (2013)
+
+Conferences
+
+Unique Identity Generation with Global Features from Multimodal Biometric Data
+by
+Dash P., Samanta D., Sarma M. ACM International Conference Proceeding Series  - (2023)
+
+Cardiac Risk Factors Identification with Hybrid Statistical Approach and Prediction of Cardiovascular Disease with Machine Learning
+by
+Bandyopadhyay S., Sarma M., Samanta D. OCIT 2023 - 21st International Conference on Information Technology, Proceedings  41-46 (2023)
+
+Isolated Sign Language Recognition using Deep Learning
+by
+Das S., Yadav S. , Samanta D. 8th International Conference on Computer Vision & Image Processing (CVIP-2023)  - (2023)
+
+Reinforcement Algorithm-guided ROI Extraction of Fingerprint Biometric Data
+by
+Peddi S., Samanta D. 8th International Conference on Computer Vision & Image Processing  - (2023)
+
+A Clustering-Based Approach forÂ theÂ Extraction ofÂ ROI fromÂ Fingerprint Images
+by
+Peddi S., Prakash N., Konduru R.K., Ranjan A., Samanta D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14301 LNCS 824-832 (2023)
+
+Meta-Learning for Subject Adaptation in Low-Data Environments for EEG-Based Motor Imagery Brain-Computer Interfaces
+by
+Pati A., Mewada D. , Samanta D. 11th  International Conference for Learning Representation (ICLR-2023)  - (2023)
+
+Adversarial Policy Gradient For Learning Graph-Based Representation in Human Visual Processing
+by
+Chatterjee S., Pain S. , Samanta D. 11th  International Conference for Learning Representation (ICLR-2023)  - (2023)
+
+A Gradient-based Approach to Interpreting Visual Encoding Models
+by
+Chatterjee S., Samanta D. 8th International Conference on Computer Vision & Image Processing (ICVIP-2023)  - (2023)
+
+ALERT: Atlas-Based Low Estimation Rank Tensor Approach to Detect Autism Spectrum Disorder
+by
+Samanta A., Sarma M., Samanta D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Designing a 72-Target BCI Speller Suitable for Motor-Impaired People
+by
+Nama T., Samanta D. 6th Assistive Technology Conference (EMPOWER 2023)  - (2023)
+
+Designing a Sequential Hybrid BCI Speller on Fusion of Motor Imagery and Steady-State Visually Evoked Potentials EEG Data
+by
+Nama T., Samanta D. ACM International Conference Proceeding Series  - (2023)
+
+Fractal-Based Approach to Secure Key Generation from Fingerprint and Iris Biometrics
+by
+Dash P., Sarma M. , Samanta D. 8th International Conference on Computer Vision & Image Processing (CVIP-2023)  - (2023)
+
+An Efficient Motor Imagery Classification Framework using Sparse Brain Connectivity and Class-consistent Dictionary Learning from Electroencephalogram Signals
+by
+Pain S., Samanta D., Sarma M. ACM International Conference Proceeding Series  - (2023)
+
+Statistical Analyses for Key Risk Factor Identification and Prediction of Chronic Kidney Disease
+by
+Samanta A., Bandyopadhyay S., Samanta D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Statistical Analyses for Key Risk Factor Identification and Prediction of Chronic Kidney Disease
+by
+Samanta A., Bandyopadhaya S. , Samanta D. 45th Annual International Conference of the IEEE Engineering in Medicine and Biology  - (2023)
+
+A Novel Brain Connectivity-Powered Graph Signal Processing Approach forÂ Automated Detection ofÂ Schizophrenia fromÂ Electroencephalogram Signals
+by
+Pain S., Vimal N., Samanta D., Sarma M. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14301 LNCS 772-779 (2023)
+
+A Novel Framework for Cognitive Load Estimation from Electroencephalogram Signals Utilizing Sparse Representation of Brain Connectivity
+by
+Pain S., Nama T. , Samanta D. , Sarma M. 8th International Conference on Computer Vision & Image Processing (ICVIP-2023)  - (2023)
+
+A Novel Framework for Robust Fingerprint Representations using Deep Convolution Network with Attention Mechanism
+by
+Ranjan A., Prakash N., Peddi S., Samanta D. ACM International Conference Proceeding Series  - (2023)
+
+A Novel Graph Representation Learning Approach forÂ Visual Modeling Using Neural Combinatorial Optimization
+by
+Chatterjee S., Pain S., Samanta D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14301 LNCS 228-237 (2023)
+
+Improving Autoencoder-Based Recommendation Systems
+by
+Sinhababu N., Sarma M., Samanta D. Lecture Notes in Networks and Systems 662 LNNS 555-567 (2023)
+
+Multimodal Deep Sparse Subspace Clustering for Multiple Stimuli-based Cognitive task
+by
+Das Chakladar D., Samanta D., Pratim Roy P. Proceedings - International Conference on Pattern Recognition 2022-August 1098-1104 (2022)
+
+Multimodal Deep Sparse Subspace Clustering for Multiple Stimuli-based Cognitive Task
+by
+Chakladar D. D., Samanta D. , Roy P.  P. Proceedings of the 26th  International Conference on Pattern Recognition (ICPR 2022),  - (2022)
+
+SEC-end: Stacked ensemble correlation-based feature selection method for emotion detection
+by
+Parui S., Samanta D. , Chakravorty N. 2022 IEEE SILCHAR SUBSECTION CONFERENCE  1-6 (2022)
+
+A Study on Seizure Detection Performance in an Automated Process by Extracting Entropy Features
+by
+Parui S., Samanta D. , Chakravorty N. , Mansoor W. , Ghosh U. 5th International Conference on Signal Processing and Information Security (ICSPIS)  56-91 (2022)
+
+Fuzzy Graph Modelling of Anonymous Networks
+by
+Duddu V., Samanta D., Rao D.V. Advances in Intelligent Systems and Computing 1222 AISC 432-444 (2021)
+
+Classification of eeg signals for cognitive load estimation using deep learning architectures
+by
+Samanta D. International Conference on Intelligent Human Computer Interaction  - (2019)
+
+Advanced Feature Identification towards Research Article Recommendation: A Machine Learning Based Approach
+by
+Samanta D. TENCON  - (2019)
+
+Advanced Feature Identification towards Research Article Recommendation: A Machine Learning Based Approach
+by
+Chaudhuri A., Sarma M., Samanta D. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2019-October 7-12 (2019)
+
+Emotion recognition from EEG signal using XGBoost algorithm
+by
+Parui S., Kumar A., Bajiya R., Samanta D., Chakravorty N. 2019 IEEE 16th India Council International Conference, INDICON 2019 - Symposium Proceedings  - (2019)
+
+Emotion Recognition from EEG Signal using XGBoost Algorithm
+by
+Samanta D. INDICON  - (2019)
+
+Emotion Recognition from EEG Signal Using XGBoost Algorithm
+by
+Parui S., Samanta D. , Chakravorty N. IEEE Indian Council International Conference (INDICON-2019)  - (2019)
+
+A Fuzzy-based Two-stage Biometric Sample Quality Evaluation System
+by
+Ahmed T., Sarma M., Samanta D. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings 2019-May 2317-2321 (2019)
+
+A Fuzzy-Based Two-Stage Biometric Sample Quality Evaluation System
+by
+Ahmad T., Sarma M. , Samanta D. International Conference on Acoustics, Speech and Signal Processing (ICASSP-2019)  - (2019)
+
+Analyzing the difference between deep learning and machine learning features of EEG signal using clustering techniques
+by
+Saha A., Rathore S.S., Sharma S., Samanta D. Proceedings of 2019 IEEE Region 10 Symposium, TENSYMP 2019  660-664 (2019)
+
+Modeling and coverage analysis of programs with exception handling
+by
+Najumudheen E.S.F., Mall R., Samanta D. ACM International Conference Proceeding Series  - (2019)
+
+Modeling and Coverage Analysis of Programs with Exception Handling
+by
+Najumudheen E., Mall R. , Samanta D. ACM Proceedings of the 12th Innovations on Software Engineering Conference (ISEC-2019)  - (2019)
+
+Weighted sparse representation for classification of motor imagery EEG signals
+by
+Sreeja S.R., Himanshu, Samanta D., Sarma M. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  6180-6183 (2019)
+
+Weighted sparse representation for classification of motor imagery EEG signals
+by
+Samanta D. 41st Annual International Conference of the IEEE Engineering in MEDICINE AND BIOLOGY  - (2019)
+
+Weighted sparse representation for classification of motor imagery EEG signals
+by
+S. R. S., Samanta D. , Sarma M. 41st Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC'19)  - (2019)
+
+Stochastic petri net based modeling for analyzing dependability of big data storage system
+by
+Chattaraj D., Sarma M., Samanta D. Advances in Intelligent Systems and Computing 813 473-484 (2019)
+
+Classification of EEG signals for cognitive load estimation using deep learning architectures
+by
+Saha A., Minz V., Bonela S., Sreeja S.R., Chowdhury R., Samanta D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11278 LNCS 59-68 (2018)
+
+Classification of multiclass motor imagery EEG signal using sparsity approach
+by
+Samanta D. International Conference on Intelligent Human Computer Interaction  47-59 (2018)
+
+Mental workload estimation from EEG signals using machine learning algorithms
+by
+Cheema B.S., Samima S., Sarma M., Samanta D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 10906 LNAI 265-284 (2018)
+
+Mental Workload Estimation from EEG Signals Using Machine Learning Algorithms
+by
+Singh C. B., Samima S. , Sarma M. , Samanta D. International Conference on Engineering Psychology and Cognitive Ergonomics  265-284 (2018)
+
+Modeling and coverage analysis of programs with exception handling
+by
+Samanta D. 12th Innovations on Software Engineering Conference  - (2018)
+
+Correlation of P300 ERPs with visual stimuli and its application to vigilance detection
+by
+Samanta D. 39th Annual International Conference of the IEEE Engineering in MEDICINE AND BIOLOGY  - (2017)
+
+Correlation of P300 ERPs with visual stimuli and its application to vigilance detection
+by
+Samima S., Sarma M. , Samanta D. 39th Annual International Conference of Engineering in Medicine and Biology Society (EMBC)  - (2017)
+
+Detecting Vigilance in People Performing Continual Monitoring Task
+by
+Samanta D. International Conference on Intelligent Human Computer Interaction  - (2017)
+
+An Efficient Two-Server Authentication and Key Exchange Protocol
+by
+Chattaraj D., Sarma M. , Samanta D. International Conference on New Trends in Computing Sciences (ICTCS)  - (2017)
+
+Privacy preserving two-server Diffie-Hellman key exchange protocol
+by
+Chattaraj D., Sarma M. , Samanta D. Proceedings of the 10th International Conference on Security of Information and Networks  - (2017)
+
+Motor Imagery EEG Signal Processing and Classification Using Machine Learning Approach
+by
+Sreeja S., Rabha J. , Nagarjuna K. , Samanta D. , Mitra P. Proceedings of the International Conference on New Trends in Computing Sciences (ICTCS 2017)  - (2017)
+
+Classification of Motor Imagery Based EEG Signals Using Sparsity Approach
+by
+Sreeja S., Rabha J. , Samanta D. , Mitra P. , Sarma M. Proceedings of the 9th International Conference on Intelligent Human Computer Interaction (IHCI-2017)  - (2017)
+
+BCI Augmented Text Entry Mechanism for People with Special Needs
+by
+S. R. S., Samanta D. 8th International Conference on Intelligent Human Computer Interaction (IHCI-2016)  - (2016)
+
+Comparable Features and Same Cryptography Key Generation using Biometric Fingerprint Image
+by
+Panchal G., Samanta D. Proceedings of the 2nd IEEE International Conference on Advances in Electrical, Electronics, Information, Communication and BioInformatics (AEEICB-2016)  - (2016)
+
+PressTact: Side Pressure-Based Input for Smartwatch Interaction
+by
+Darbar R., Sen P.  K., Samanta D. ACM SIGCHI Proceedings of the 2016 CHI Conference Extended Abstracts on Human Factors in Computing Systems (CHI-2016)  - (2016)
+
+Directional Area Based Minutiae Selection and Cryptographic Key Generation Using Biometric Fingerprint
+by
+Panchal G., Samanta D. Proceedings of the First International Conference on Computational Intelligence and Informatics (ICCII-2016)  - (2016)
+
+SurfaceSense: Smartphone Can Recognize Where It Is Kept
+by
+Dsrbar R., Samanta D. 4th IndiaHCI 2015 Conference, Springer LNCS  - (2015)
+
+Using hall effect sensors for 3D space text entry on smartwatches
+by
+Darbar R., Sen P.  K., Dash P. , Samanta D. Proceeding of the 7th International Conference on Intelligent Human Computer Interaction (IHCI-2015), Procedia Computer Science, Volume 84  - (2015)
+
+ETAO Keyboard: Text Input Technique on Smartwatches
+by
+Darbar R., Dash P. , Samanta D. Proceeding of the Seventh International Conference on Intelligent Human Computer Interaction (IHCI 2015),Procedia Computer Science, Volume 84  - (2015)
+
+An Efficient Minutiae  Based Fingerprint Matching Approach Using Perimeter of Triangle Formed with Nearby Minutiae Points
+by
+Barman S., Samanta D. , Chattopadhyay S. , Bag S. , Show G. Proceedings of the International  Conference on Electronic Design, Computer Networks & Automated Verification (EDCAV-2015)  - (2015)
+
+A Protocol to Evaluate Virtual Keyboards for Indian Languages
+by
+Dalvi G., Ahire S. , Emmadi N. , Joshi M. , Malsettar N. , Samanta D. , Jilahal D. , Joshi A. Proccedings of the 4th IndiaHCI 2015 Conference  - (2015)
+
+Around Device Magnetic Interaction for 3D Space Text Entry in Smartphone
+by
+Darbar R., Samanta D. Proceedings of the IEEE International Conference CONNECT 2015  - (2015)
+
+Book Chapter/Section
+
+Computer Aided Diagnosis: Approaches to automate hematological tests
+by
+Ghosh A., Parui S. , Samanta D. , Mukhopadhyay J. , Chakravorty N. Modern Techniques in Biosensors - Detection Methods and Commercial Aspects" (Springer Series in Studies in Systems, Decision and Control)  111-131 (2021)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DSM/UDSM-AWARE SYNTHESIS FOR LOW-POWER HIGH-PERFORMANCE CMOS VLSI CIRCUTS
+DEVELOPMENT OF MULTIMODAL USER INTERFACE TO INTERNET FOR COMMON PEOPLE IN INDIA
+SYNTHESIS OF LOW POWER HIGH PERFORMANCE MIXED VLSI CMOS CIRCUITS
+Standardization of virtual keyboards in Indic languages
+SOFTWARE ENGINEERING LAB
+Intranet - Based Digital Signature Scheme in DRDO - PXE (Dig Sig)
+Development of a Novel Hands-Free Man-Machine Interaction Technique for Motor Impaired People using Affordable Non-Invasive Electroencephalography Brain Computing Interface Device (IMPRINT-2)
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AN INTEGRATED FRAMEWORK FOR TESTING CONCURRENT OBJECT-ORIENTED PROGRAMS
+Data Analysis and Reliability Assessment of Proof Information System (DARA)
+MODEL - BASED REGRESSION TEST SUITE SELECTION FOR OBJECT-ORIENTED PROGRAMS
+Sanyog-Phase II: A portable communication tool for the speech & neuro motor impaired people
+Virtual Labs Phase II
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anushri Saha (2021)
+
+Area of Research:
+Brain Computing Interface
+
+Thesis Title:
+Subjective Assessment of Cognitive Load of a Human Using Brain Electroencephalogram Data
+
+
+
+
+
+Arpita Chaudhuri (2022)
+
+Area of Research:
+Big Data Analysis
+
+Thesis Title:
+A Multi-criteria Based Personalized Research Paper Recommendation System Design
+
+
+
+
+
+Kadiyala Saipraveen (2015)
+
+Area of Research:
+Designing low power, high speed , area efficient dynamic cmos vlsi circuits.
+
+Thesis Title:
+Synthesis of Low Power High Performance Mixed CMOS VLSI Circuits
+
+
+
+
+
+Panchal Gaurangkumar Rameshbhai (2017)
+
+Area of Research:
+Biometric Security
+
+Thesis Title:
+Fingerprint Biometric-Based Approaches to Remote User Authentication Schemes
+
+
+
+
+
+Priyabrata Dash (2025)
+
+Area of Research:
+Biometric Security
+
+Thesis Title:
+Privacy Preserving Secret Key Generation from Unimodal and Multimodal Biometric Data
+
+
+
+
+
+Sayan Sarcar (2015)
+
+Area of Research:
+Human Computer Interaction
+
+Thesis Title:
+Development of Text Entry Mechanisms for Indic Languages
+
+
+
+
+
+Sreeja S R (2020)
+
+Area of Research:
+Human Computer Interaction
+
+Thesis Title:
+Sparsity-Based Approaches to Motor Imagery Electroencephalogram Signal Processing
+
+
+
+
+
+Sricheta Parui (2024)
+
+Area of Research:
+Human Computer Interaction
+
+Thesis Title:
+AI-Based Non-Invasive Brain Signal Processing for Psycho-physiological Characteristics Assessment
+
+
+
+
+
+Subhrasankar Chatterjee (2025)
+
+Area of Research:
+Brain Computer Interface
+
+Thesis Title:
+Neuro-interpretability of Biological Visual Dynamics using Deep Computational Models
+
+
+
+
+
+Subrata Pain (2025)
+
+Area of Research:
+Brain Computer Interface
+
+Thesis Title:
+Electroencephalogram Signal-Based Brain Connectivity Analyses
+
+
+
+
+
+Tutan Nama (2025)
+
+Area of Research:
+Human Computer Intercation
+
+Thesis Title:
+Designing Brain-Computer Interface Spellers for People with Motor Impairment
+
+
+
+MS
+Students
+
+
+
+Arijit Roy (2015)
+
+Area of Research:
+Networks
+
+Thesis Title:
+Dumb Nodes in Wireless Sensor Networks
+
+
+
+
+
+Barun Kumar Saha (2014)
+
+Area of Research:
+Networks
+
+Thesis Title:
+Human Aspects and Heterogeneity in Mission-Oriented Opportunistic Networks
+
+
+
+
+
+Fagul Pandey (2021)
+
+Area of Research:
+Biometric Security
+
+Thesis Title:
+Enrollment-free Personalized Unique and Robust Key Generation for Cryptographic Applications
+
+
+
+
+
+Nilanjan Sinhababu (2021)
+
+Area of Research:
+Data Analytics
+
+Thesis Title:
+Design of Expert Health Information System with Artificial Intelligence Approach
+
+
+
+
+
+Punyashlok Dash (2017)
+
+Area of Research:
+Human Computer Interaction
+
+Thesis Title:
+Wireless Go-NoGo system: A smart portable device for alertness state classification
+
+
+
+
+
+Rajkumar Darbar (2016)
+
+Area of Research:
+Human Computer Interaction
+
+Thesis Title:
+Interactions with Smartphones and Smartwatches: Context-Awareness, Text Entry Interfaces, and Input Beyond Touch
+
+
+
+
+
+Tuhin Chakraborty (2015)
+
+Area of Research:
+Human Computer Interaction
+
+Thesis Title:
+User Interface Mechanisms for People with Visual Impairment to Access Mobile Phones
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

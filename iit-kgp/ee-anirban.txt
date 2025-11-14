@@ -1,0 +1,1162 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+Professor
+
+Electrical Engineering
+
+
++91-3222-283050
+
+
+anirban@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Machine learning
+
+Signal Processing
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Area of research: Information Processing and Machine Learning
+The focus of the research of Information Processing and Machine Learning Group is on the integration of data, knowledge, and tools necessary for efficient knowledge discovery in the decision-making process associated with information extraction and computational intelligence. The group's research addresses the design and development of signal processing and machine learning techniques and the interpretation of signals and systems to improve monitoring, diagnosis and prognosis. The group explores new methodologies for multimodal, multi-scale and multi-channel acquisition, processingand interpretation of information.
+For details: Information Processing and Machine Learning working group
+https://facweb.iitkgp.ac.in/~manirban/IPML.html
+
+
+All Publications
+
+
+Kernel-Based Multilayer Graph Signal Recovery via Median Truncation of Gradient Descent
+by
+Khonglah J. R., Mukherjee A.  IEEE Trans. Signal and Information Processing over Networks 9 268-279 (2023)
+
+Characterization of S1 and S2 Heart Sounds Using Stacked Autoencoder and Convolutional Neural Network
+by
+Mishra M., Menon H. , Mukherjee A.  IEEE Trans. Instrumentation and Measurement 68 3211-3220 (2019)
+
+Downlink Precoding for Hybrid Fully Connected Linear Subarrays in mmWave with Rainfall Scattering and Hardware Impairments
+by
+Azam M.A., Dutta A., Mukherjee A.  IEEE Trans. Vehicular Technology 71 5143-5155 (2022)
+
+Performance Analysis of Dipole Antenna Based Planar Arrays with Mutual Coupling and Antenna Position Error in mmWave Hybrid System
+by
+Azam M.A., Dutta A.K., Mukherjee A.  IEEE Transactions on Vehicular Technology 70 10209-10221 (2021)
+
+Robust Kernelized Graph-based Learning
+by
+Manna S., Khonglah J.  R., Mukherjee A. , Saha G.  Pattern Recognition 110 - (2021)
+
+A Moreau Envelope-based Nonlinear Filtering Approach to Denoising Physiological Signals
+by
+Muduli P. R., Mukherjee A.  IEEE Trans. Instrumentation and Measurement 69 1041-1050 (2020)
+
+A Robust Estimator-Based Nonlinear Filtering Approach to Piecewise Biosignal Reconstruction
+by
+Muduli  P. R., Mukherjee A.  IEEE Trans. Instrumentation and Measurement 69 362-370 (2020)
+
+Design and Development of Smartphone-enabled Spirometer with a Disease Classification System Using Convolutional Neural Network
+by
+Trivedy S., Goyal M. , Mohapatra P.  R., Mukherjee A.  IEEE Trans. Instrumentation and Measurement 69 7125-7135 (2020)
+
+Quantification of Malaria Parasitaemia using Trainable Semantic Segmentation and Capsnet
+by
+Maity M., Jaiswal A. , Gantait K. , Chatterjee J. , Mukherjee A.  Pattern Recognition Letters 138 88-94 (2020)
+
+Uplink Channel Estimation with Hardware Imperfections, Antenna Position Error and Channel Correlation for Nested and Linear Array Antennas
+by
+Azam M. A., Dutta A.  K., Mukherjee A.  IEEE Transaction on Vehicular Technology  - (2020)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Dipdisha Bose
+
+Area of Research:
+Audio Signal Processing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+DAAD Fellowship, 1999-2000
+
+BOYSCAST Fellowship 2011
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Kernel-Based Multilayer Graph Signal Recovery via Median Truncation of Gradient Descent
+by
+Khonglah J. R., Mukherjee A. IEEE Trans. Signal and Information Processing over Networks 9 268-279 (2023)
+
+Performance analysis and precoder design for IRS-assisted MIMO system with non-linear power amplifiers
+by
+Azam M.A., Dutta A.K., Mukherjee A. Physical Communication 55 101928- (2022)
+
+Downlink Precoding for Hybrid Fully Connected Linear Subarrays in mmWave with Rainfall Scattering and Hardware Impairments
+by
+Azam M.A., Dutta A., Mukherjee A. IEEE Trans. Vehicular Technology 71 5143-5155 (2022)
+
+Robust Kernelized Graph-based Learning
+by
+Manna S., Khonglah J.  R., Mukherjee A. , Saha G. Pattern Recognition 110 - (2021)
+
+Performance Analysis of Dipole Antenna Based Planar Arrays with Mutual Coupling and Antenna Position Error in mmWave Hybrid System
+by
+Azam M.A., Dutta A.K., Mukherjee A. IEEE Transactions on Vehicular Technology 70 10209-10221 (2021)
+
+Quantification of Malaria Parasitaemia using Trainable Semantic Segmentation and Capsnet
+by
+Maity M., Jaiswal A. , Gantait K. , Chatterjee J. , Mukherjee A. Pattern Recognition Letters 138 88-94 (2020)
+
+A Robust Estimator-Based Nonlinear Filtering Approach to Piecewise Biosignal Reconstruction
+by
+Muduli  P. R., Mukherjee A. IEEE Trans. Instrumentation and Measurement 69 362-370 (2020)
+
+A Moreau Envelope-based Nonlinear Filtering Approach to Denoising Physiological Signals
+by
+Muduli P. R., Mukherjee A. IEEE Trans. Instrumentation and Measurement 69 1041-1050 (2020)
+
+Identification of S1 and S2 Heart Sounds Using Spectral and Convex Hull Features
+by
+Mishra M., Pratiher S., Menon H., Mukherjee A. IEEE Sensors Journal 20 4311-4320 (2020)
+
+Uplink Channel Estimation with Hardware Imperfections, Antenna Position Error and Channel Correlation for Nested and Linear Array Antennas
+by
+Azam M. A., Dutta A.  K., Mukherjee A. IEEE Transaction on Vehicular Technology  - (2020)
+
+Design and Development of Smartphone-enabled Spirometer with a Disease Classification System Using Convolutional Neural Network
+by
+Trivedy S., Goyal M. , Mohapatra P.  R., Mukherjee A. IEEE Trans. Instrumentation and Measurement 69 7125-7135 (2020)
+
+Characterization of S1 and S2 Heart Sounds Using Stacked Autoencoder and Convolutional Neural Network
+by
+Mishra M., Menon H. , Mukherjee A. IEEE Trans. Instrumentation and Measurement 68 3211-3220 (2019)
+
+Stroke Point Warping based Reference Selection and Verification of Online Signature
+by
+Kar B., Mukherjee A. , Dutta P.  K. IEEE Trans. Instrumentation and Measurement 67 2-11 (2018)
+
+Fourier-transform-infrared-spectroscopy based metabolomic spectral biomarker selection towards optimal diagnostic differentiation of diabetes with and without retinopathy
+by
+Mazumder A.G., Banerjee S., Zevictovich F., Ghosh S., Mukherjee A., Chatterjee J. Spectroscopy Letters 51 340-349 (2018)
+
+Design of a feedback control law for steering steady-states of biochemical reaction networks in quasi-polynomial framework â
+by
+Ghosh P., Patra S., Mukherjee A. IFAC-PapersOnLine 51 295-300 (2018)
+
+Detection of Third Heart Sound using Variational Mode Decomposition
+by
+Mishra M., Banerjee S. , Thomas D. , Dutta S. , Mukherjee A. IEEE Trans. Instrumentation and Measurement 67 1713-1721 (2018)
+
+An Anti-Noise-Folding Algorithm for the Recovery of Biomedical Signals from Noisy Measurements
+by
+Muduli P. R., Mandal A.  K., Mukherjee A. IEEE Trans. Instrumentation and Measurement 66 2909-2916 (2017)
+
+A Subspace Projection-based Joint Sparse Recovery Method for Structured Biomedical Signals
+by
+Muduli P. R., Mukherjee A. IEEE Trans. Instrumentation and Measurement 66 234-242 (2017)
+
+On the Monte-Carlo Expectation Maximization for Finding Motifs in DNA Sequences
+by
+Maiti  A., Mukherjee A. IEEE Journal Biomedical and Health Informatics 19 677-686 (2015)
+
+Structural Prediction of Dynamic Bayesian Network with Partial Prior Information
+by
+Maiti A., Reddy R. , Mukherjee A. IEEE Trans. NanoBioscience 14(1) 95-103 (2015)
+
+Cancer Classification from Gene Expression Data by NPPC Ensemble
+by
+Ghorai S., Mukherjee A. , Sengupta  S. , Dutta P.  K. IEEE/ACM Trans. Computational Biology and Bioinformatics 8 659-671 (2011)
+
+Discriminant Analysis for Fast Multiclass Data Classification through Regularized Kernel Function Approximation
+by
+Ghorai S., Mukherjee A. , Dutta P.  K. IEEE Trans. Neural Networks 21(6) 1020-1029 (2010)
+
+Detection of Constituent Layers of Histological OSF images by hybrid  segmentation  algorithm
+by
+Ray T., Reddy D.  S., Mukherjee A. , Chatterjee J. , Paul  .  R., Dutta P.  K. Oral Oncology 44 1167-1171 (2008)
+
+Statistical Modeling of ultrastructural features of murine dermal collagen under chronic low-dose whole body x-irradiation
+by
+Chatterjee J., Mukherjee A. , Mukherjee K. , Dutta P.  K., Chaudhuri K. FEBS Letters 581 5034-5042 (2007)
+
+Conferences
+
+Convolutional Neural Network Based Heart Sounds Recognition on Edge Computing Platform
+by
+Vakamullu V., Trivedy S., Mishra M., Mukherjee A. Conference Record - IEEE Instrumentation and Measurement Technology Conference  - (2022)
+
+Real-Time Heart Murmur Classification using Attention Based Deep Learning Approach
+by
+Vakamullu V., Mishra M., Mukherjee A. Conference Record - IEEE Instrumentation and Measurement Technology Conference  - (2022)
+
+Data Acquisition System for Web-based Multi-modal Data Repository
+by
+Rushambwa M.C., Mukherjee A., Maity M., Palaniappan R., Vijean V., Ghulam Nabi F. Proceedings of 2021 IEEE 7th International Conference on Bio Signals, Images and Instrumentation, ICBSII 2021  - (2021)
+
+Improvement in localization of a moving vehicle using k-means clustering
+by
+Kumar A., Mukherjee A. I2MTC 2020 - International Instrumentation and Measurement Technology Conference, Proceedings  - (2020)
+
+Kernelized graph-based multi-view clustering on high dimensional data
+by
+Manna S., Khonglah J.R., Mukherjee A., Saha G. 26th National Conference on Communications, NCC 2020  - (2020)
+
+Low-rank kernelized graph-based clustering using multiple views
+by
+Manna S., Khonglah J.R., Mukherjee A., Saha G. 26th National Conference on Communications, NCC 2020  - (2020)
+
+Microphone based smartphone enabled spirometry data augmentation using information maximizing generative adversarial network
+by
+Trivedy S., Goyal M., Mukherjee A. I2MTC 2020 - International Instrumentation and Measurement Technology Conference, Proceedings  - (2020)
+
+Effect of gaussian correlated channel on uplink channel estimation for massive MIMO with nested array at the base station
+by
+Azam M.D.A., Mukherjee A., Dutta A.K. 26th National Conference on Communications, NCC 2020  - (2020)
+
+Classification of spirometry using stacked autoencoder based neural network
+by
+Trivedy S., Goyal M., Mishra M., Verma N., Mukherjee A. I2MTC 2019 - 2019 IEEE International Instrumentation and Measurement Technology Conference, Proceedings 2019-May - (2019)
+
+Estimation of speed and tracking of vehicles using radar duet
+by
+Kumar A., Mukherjee A., Mandava M. I2MTC 2019 - 2019 IEEE International Instrumentation and Measurement Technology Conference, Proceedings 2019-May - (2019)
+
+Visible Spectrum-based Classification of Malaria Blood Samples on Handheld Spectrometer
+by
+Maity M., Gantait K. , Mukherjee A. , Chatterjee J. 2019 IEEE International Instrumentation and Measurement Technology Conference (I2MTC), Auckland, New Zealand  1-5 (2019)
+
+Iris biometrics using deep convolutional networks
+by
+Menon H., Mukherjee A. I2MTC 2018 - 2018 IEEE International Instrumentation and Measurement Technology Conference: Discovering New Horizons in Instrumentation and Measurement, Proceedings  1-5 (2018)
+
+Grading heart sounds through variational mode decomposition and higher order spectral features
+by
+Mishra M., Pratiher S., Banerjee S., Mukherjee A. I2MTC 2018 - 2018 IEEE International Instrumentation and Measurement Technology Conference: Discovering New Horizons in Instrumentation and Measurement, Proceedings  1-5 (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DEVELOPMENT OF MICROSCOPIC IMAGING SYSTEM FOR DYNAMIC STUDY OF FUNDAMENTAL ORGANISM (FUNGUS)
+A NEW GENE SELECTION AND MAXIMAL MARGIN CANCER CLASSIFICATION SCHEME FOR HIGH THROUGHPUT MICROARRAY DATA
+Identification of Motifs in integrated Cellular Networks
+Compressed sensing - based Fetal ECG (FECG) monitoring for point-of care applications (ISL)
+Smart phone enabled spirometer and respiratory sound based point of care systems
+Classification & Progression Modelling of Cardiovascular & Pulmonary Diseases Using Advanced Data Analytics & Machine Learning Techniques
+Personalized Lung Function Test through Smartphone-based Spirometer
+Development of a Remote Healthcare Delivery System: Early Diagnosis, Therapy, Follow-up and Preventive Care for Non-communicable Diseases (Cardio-pulmonary) Project No. 6537
+Long-term ECG Recording with Episode Detection and Classification
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A Deep Learning Framework for Restoration of Damaged Heritage Antiquities using Low-Cost, Hand-Held, Time-Of-Flight (TOF)/ Light Field Depth Sensors (IMPRINT-2)
+DESIGN OF AN EMBEDDED SYSTEM FOR ON-BOARD ASSESSMENT OF LEVEL OF ALERTNESS IN HUMAN DRIVERS
+Design of Robust Biochemical networks
+Development of a Laboratory on Novel Electronics Control and Software for Transport by EV (NECST-EV)
+Development of Advanced Halter Monitor with Extended Recording and Episode Detection # 6849
+Development of continuous fetal wellbeing monitoring from noninvasive fetal heart sound signals
+Development of Evolutionary Algorithms for Hyperspectral Image Processing and Analysis
+DEVELOPMENT OF ON-LINE SURFACE INSPECTION SYSTEM FOR HOT ROLLED FLAT PRODUCTS
+DEVELOPMENT OF REAL TIME ALGORITHMS FOR DETECTION OF FATIGUE IN HUMAN DRIVERS
+Estimation of Cross-sectional profile of Hb/HbO2 concentration in arthritic joints, tumours using diffuse optical tomography methods
+Failure Analysis and Recommendations for Design Improvement of A Multi-Output Switched Mode Power Supply
+Identifying the role of positive feedback in biological systems-A control theoretic perspective
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Arpan Guha Mazumder (2018)
+
+Area of Research:
+Angiogenesis
+
+Thesis Title:
+Imaging Attributes and Spectropathological Signatures for Early Stage Diabetic Retinopathy Diagnosis
+
+
+
+
+
+Jessy Rimaya Khonglah (2024)
+
+Area of Research:
+Graph Signal Processing Applications in Healthcare
+
+Thesis Title:
+Multiview and Multilayer Graph Signal Processing
+
+
+
+
+
+Madhusudhan Mishra (2020)
+
+Area of Research:
+Medical Signal processing
+
+Thesis Title:
+Phonocardiogram Signal Analysis for Well-being Assessment
+
+
+
+
+
+Maitreya Maity (2022)
+
+Area of Research:
+Medical Image Analysis & Pattern Recognition
+
+Thesis Title:
+Integrated Malaria Diagnosis on Edge Devices
+
+
+
+
+
+Md Afaque Azam (2022)
+
+Area of Research:
+Convex Optimization in Signal Processing and Machine Learning
+
+Thesis Title:
+Performance Analysis of MIMO System with Beamforming and Impairments for Digital and Hybrid Architecture
+
+
+
+
+
+Priya Ranjan Muduli (2019)
+
+Area of Research:
+Sensor Fusion in wireless body-area networks
+
+Thesis Title:
+Sparsity-Driven Signal Recovery Methods
+
+
+
+
+
+Venkatesh Vakamullu (2024)
+
+Area of Research:
+Biomedical Electronics
+
+Thesis Title:
+Phonocardiogram Signal Analysis and Learning
+
+
+
+MS
+Students
+
+
+
+Aniruddha Maiti (2014)
+
+Area of Research:
+Mining of Motifs in Omics Networks
+
+Thesis Title:
+Mining Motifs in Omics Sequences
+
+
+
+
+
+Sudipto Trivedy (2021)
+
+Area of Research:
+Signal Processing for IoT in Healthcare
+
+Thesis Title:
+Spirometry Classification for Point-of-Care Applications
+
+
+
+
+
+Supratim Manna (2021)
+
+Area of Research:
+Machine Learning for Signal Processing
+
+Thesis Title:
+Graph-based Learning using Multiple Views
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

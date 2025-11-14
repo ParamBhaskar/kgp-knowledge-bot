@@ -1,0 +1,1820 @@
+html
+
+
+
+
+
+
+Join Us
+
+|
+IITKGP
+
+|
+Phone
+          Directory
+
+|
+
+Guest House
+
+
+
+
+<div class="col-lg-3" style="text-align:right; margin-top:5px;">
+		<img src="images/entrust_site_seal_large.png" class="img-responsive"  align="right" />
+	   </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+HOME
+
+
+ABOUT US
+
+
+
+
+
+About VGSoM
+Vinod Gupta School of Management (VGSoM) was set up as the first school of management within
+                          the IIT system in 1993 at a time when India ..
+
+Read More >>
+
+
+
+
+
+
+Director's Message
+
+Dean's Message
+
+About Mr. Vinod Gupta
+
+Vision and Mission
+
+<li><i class="fa fa-chevron-right fa-1" aria-hidden="true"></i><a href="awards.php">Awards Honours</a></li>
+                  <li><i class="fa fa-chevron-right fa-1" aria-hidden="true"></i><a href="infrastructure.php">Infrastructure</a></li>
+
+Contact us
+
+
+
+
+
+
+
+
+Alumni
+
+
+<li><i class="fa fa-chevron-right fa-1" aria-hidden="true"></i><a href="VGSoMSilverJubilee2018"
+                            target="blank">Silver Jubilee Endowment</a></li>
+
+Alumni Speak
+
+
+
+
+
+
+PROGRAMMES
+
+
+
+
+
+MBA
+
+
+Admission
+
+Curriculum
+
+Fees and Financing
+
+Immersion Program
+
+
+
+
+
+
+
+Exec MBA
+
+
+Overview
+
+Admission
+
+<li><i class="fa fa-chevron-right fa-1" aria-hidden="true"></i><a href="pdf/VGSOM_EMBA PROGRAMME TwoYear Programme Brochure.pdf" target="blank">Brochure</a></li>
+
+<li><i class="fa fa-chevron-right fa-1" aria-hidden="true"></i><a href="pdf/VGSOM_MBA PROGRAMMEPartTimetwoYear Programme Brochure 29 Aug(Final)1.pdf" target="blank">Brochure</a></li>
+
+Curriculum
+
+
+
+
+
+
+DD-FE
+
+
+Overview
+
+
+Curriculum
+
+
+
+
+
+
+PGDBA
+
+
+Overview
+
+
+Website
+
+How to Apply
+
+Important Dates
+
+Magazine
+
+
+
+
+
+
+PhD
+
+
+Overview
+
+Admission
+
+
+
+
+
+
+MDP
+
+
+Upcoming
+                            Programs
+
+MDP
+                            Brochure
+
+MDP
+                            Archive
+
+MDP
+                            Gallery
+
+<li><i class="fa fa-chevron-right fa-1" aria-hidden="true"></i><a href="mdp.php">Testimonials</a></li><BR>
+
+
+
+
+
+
+PLACEMENTS
+
+
+
+MBA Placement Brochure 2024-26
+
+MBA Summer Placement Report
+                          2024-26
+
+MBA Final Placement Report
+                          2023-25
+
+MBA Summer Placement Report
+                          2023-25
+
+MBA Final Placement Report
+                          2022-24
+
+MBA Summer Placement Report
+                          2022-24
+
+MBA Final Placement Report
+                          2021-23
+
+MBA Summer Placement Report
+                          2021-23
+
+MBA Final Placement Report
+                          2020-22
+
+MBA Summer Placement Report
+                          2020-22
+
+MBA Final Placement Report
+                          2019-21
+
+Dean's Message
+
+Our
+                          Recruiters
+
+Contact
+                          Placement Cell
+
+EMBA Placement Brochure
+
+
+
+
+
+FACULTY & RESEARCH
+
+
+
+Faculty
+                          Directory
+
+NPTEL
+                          Courses
+
+Publications
+
+Research
+                          Groups
+
+Working Paper
+                          Series
+
+
+
+
+
+STUDENTS
+
+
+
+
+
+MBA
+
+Council,
+                          Clubs & Committees
+
+Magazines
+
+Facilities
+
+Purvodaya
+
+VGSoM Vibes
+
+Spring Fest
+
+
+
+
+
+PHD
+
+Council, Clubs & Committees
+
+Research
+                          Activities
+
+Current
+                          Students
+
+Alumni
+
+
+
+
+
+
+
+
+/.container-fluid
+
+
+Navigation Section End
+
+
+
+
+
+Indicators
+
+
+
+
+
+
+
+<li data-target="#myCarousel" data-slide-to="5"></li>
+    <li data-target="#myCarousel" data-slide-to="6"></li>
+
+
+Wrapper for slides
+
+
+<div class="item active">
+          <CENTER> <a href="" target="_blank" style="color: white" /> <img src="images/slider/Student's Achievements Banner.png" class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">Student's Achievements</a></div><CENTER>
+        </div>
+
+
+
+
+NIRF Ranking 2025
+
+
+
+
+
+HR Conclave 2025
+
+
+
+
+
+Teacher's Day 2025
+
+
+
+
+
+Prof. Gautam Sinha
+
+
+
+
+
+Welcoming MBA batch 2025-2027
+
+
+
+
+
+Welcoming MBA batch 2025-2027
+
+
+<div class="item">
+          <CENTER> <a href="https://erp.iitkgp.ac.in/IITKGPApplications/index?admiss_ch=15" target="_blank" style="color: white" /> <img src="images/slider/Emba date extension 2025.png" class="responsive" alt="">
+          <div class="bottom-text">EMBA Admission of 2025-2027</a></div> <CENTER>
+        </div>
+
+<div class="item">
+          <CENTER> <a href="" target="_blank" style="color: white" /> <img src="images/slider/Result banner.png" class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">MBA Admission result of 2025-2027</a></div> <CENTER>
+        </div>
+
+<div class="item">
+          <CENTER> <a href="" target="_blank" style="color: white" /> <img src="images/slider/NPTEL POSTERS 2025.png" class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">NPTEL</a></div> <CENTER>
+        </div>
+
+<div class="item">
+          <CENTER> <a href="" target="_blank" style="color: white" /> <img src="images/slider/Service Management Integrating Strategy, Operations, and Technology.png" class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">Invitation for free course on Service Management Integrating Strategy, Operations, and Technology</a></div> <CENTER>
+        </div>
+      
+        <div class="item">
+          <CENTER> <a href="" target="_blank" style="color: white" /> <img src="images/slider/Production and Operations Management Theory and Application.png" class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">Invitation for free course on Production and Operations Management Theory and Application</a></div> <CENTER>
+        </div>
+
+        <div class="item">
+          <CENTER> <a href="" target="_blank" style="color: white" /> <img src="images/slider/Project Management Planning, Execution, Evaluation and Control.png" class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">Invitation for free course on Project Management Planning, Execution, Evaluation and Control</a></div> <CENTER>
+        </div>
+
+        <div class="item">
+          <CENTER> <a href="" target="_blank" style="color: white" /> <img src="images/slider/Foundation of Digital Business.png" class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">Invitation for free course on Foundation of Digital Business</a></div> <CENTER>
+        </div>
+
+        <div class="item">
+          <CENTER> <a href="" target="_blank" style="color: white" /> <img src="images/slider/Management Information System.png" class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">Invitation for free course on Management Information System</a></div> <CENTER>
+        </div>
+
+
+
+
+Students' Achievements
+
+
+<div class="item">
+         <a href="" target="_blank" style="color: white" /> <img src="images/slider/ICFMCF.jpeg"
+              class="responsive" alt="VGSoM Immersion Program">
+          <div class="bottom-text">ICFMCF</a></div>
+        </div>
+
+<div class="item">
+          <a href="" target="_blank" style="color: white" /> <img src="images/slider/Slide3.PNG" class="responsive"
+            alt="Welcome">
+          <div class="bottom-text">Welcome of MBA</a></div>
+        </div>
+
+        <div class="item">
+          <a href="" target="_blank" style="color: white" /> <img src="images/slider/Slide2.PNG" class="responsive"
+            alt="Welcome">
+          <div class="bottom-text">Welcome of MBA</a></div>
+        </div>
+
+        <div class="item">
+          <a href="" target="_blank" style="color: white" /> <img src="images/slider/Slide1.PNG" class="responsive"
+            alt="Welcome">
+          <div class="bottom-text">Welcome of MBA</a></div>
+        </div>
+
+<div class="item">
+          <a href="" target="_blank" style="color: white" /> <img src="images/slider/banner.png" class="responsive"
+            alt="Welcome">
+          <div class="bottom-text">Welcome</a></div>
+        </div>
+
+<div class="item">
+          <img src="images/slider/Final_Placements_2023.png" class="responsive"
+            alt="Final Placement Highlights 2022-23">
+          <div class="bottom-text">Final Placement Highlights 2022-23</a></div>
+        </div>
+
+<div class="item">
+      <CENTER> <a href="https://som.iitkgp.ac.in/MBA/" target="_blank" style="color: white" /> <img src="images/slider/Admission close banner.jpg"  class="responsive" alt="MBA Application Last Date"> </CENTER>
+        <div class="bottom-text">MBA Application Last Date</a></div>
+    </div>
+
+<div class="item">
+      <CENTER> <a href="https://som.iitkgp.ac.in/MBA/" target="_blank" style="color: white" /> <img src="images/slider/Application Extended.png"  class="responsive" alt="MBA Application Deadline Extended"> </CENTER>
+        <div class="bottom-text">MBA Application Deadline Extended</a></div>
+    </div>
+
+<div class="item">
+          <img src="images/slider/flipkart wired 6.0 Winners.png" class="responsive" alt="Flipkart Wired 6.0 Winners">
+          <div class="bottom-text">Flipkart Wired 6.0 Winners</a></div>
+        </div>
+
+<div class="item">
+      <img src="images/slider/Young Alumni Achievers Award Website.png"  class="responsive" alt="Young Alumni Achievers Award">
+      <div class="bottom-text">Young Alumni Achievers Award</a></div>
+    </div>
+
+<div class="item">
+          <img src="images/slider/StudAchiementPoster.png" class="responsive" alt="Student Achievements">
+          <div class="bottom-text">Student Achievements</a></div>
+        </div>
+
+<div class="item">
+      <img src="images/slider/Summer_Internship.png"  class="responsive" alt="Summer Placement Highlights 2021-22">
+      <div class="bottom-text">Summer Placement Highlights 2021-22</a></div>
+    </div> 
+      
+	  <div class="item">
+      <CENTER> <a href="https://www.purvodaya.in/" target="_blank" style="color: white" /> <img src="images/slider/Tech Banner Purvodaya.png"  class="responsive" alt="Purvodaya '22"> </CENTER>
+        <div class="bottom-text">Purvodaya '22</a></div>
+    </div>
+    
+      
+    <div class="item ">
+      <CENTER> <a href="https://lnkd.in/gX84jFwx" target="_blank" style="color: white" /><img src="images/slider/Teachers Day.png"  class="responsive" alt="Teachers' Day '21"/> </CENTER>
+        <div class="bottom-text">Teachers' Day '21</a></div>
+    </div>
+
+
+
+Mr. Vinod Gupta interacts with Students
+
+
+
+Left and right controls
+
+
+
+Previous
+
+
+
+
+Next
+
+
+
+
+
+
+
+News event ANNOUNCEMENTS or Calender Section Start  scrollbar scrollbar-black bordered-black square
+
+
+
+<CENTER><FONT SIZE="+1" COLOR="#FF0000"><u><a target="_blank" href="https://erp.iitkgp.ac.in/IITKGPApplications/index?admiss_ch=02" style="color: #FF0000">MBA Admission 2021-23: Results Announced</a></u></FONT></CENTER><br>
+
+<CENTER><FONT SIZE="+1" COLOR="#FF0000"><a target="_blank" href="https://som.iitkgp.ac.in/MBA/" style="color: #FF0000">Deadline for MBA Application 2021 has been extended till February 07, 2021(Sunday)</a></FONT></CENTER><br>
+
+main page marqee start
+
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <FONT SIZE="+1" COLOR="maroon"><A HREF="https://www.linkedin.com/posts/placementcommitteevgsomiitkharagpur_vgsom-final-placements-2021-23-highlights-activity-7025394940868239362-3Gyl" style="color: #084386" target="blank">100% placement in first phase of final placements at VGSoM</A></FONT>
+
+<FONT SIZE="+1" COLOR="#084386"><a href="pdf/VGSoM Abstract.pdf" target=" blank">ICFMCF 2025</a></FONT>
+
+<FONT SIZE="+1" COLOR="#084386"><a href="https://drive.google.com/file/d/1Y8ZxblJdZDuNfTopbVNwTJoFUzQLk_0E/view?usp=sharing" target=" blank">Proceedings of the Eleventh Management Doctoral Colloquium, 30-31 January, 2025 </a></FONT>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	<FONT SIZE="+1" COLOR="#084386"><a href="/pdf/Final_Placement_Report_2022-24.pdf" target="blank">Final Placement Report 2022-24</a></FONT>
+
+
+main page Marqee end
+
+
+
+Management Development Program
+
+
+
+
+
+Vinod Gupta School of Management (VGSoM), Indian Institute of Technology Kharagpur has conducted a 2-day management development program on “Residential Workshop on Negotiation Skills” for Officers of Central Public Sector Enterprises. The program was held from 7th-8th  November 2022 at VGSoM, IIT Kharagpur. A total of 23 participants from different Central PSUs attended the program. The program covered entire Concepts of Negotiation, Rules of Negotiation & Mock Session with Case Studies, Negotiation and Persuasion Skills etc. All these were helpful to the participants, and they enjoyed and appreciated the program.
+
+
+
+<div class="ed_item_img">
+                    <a href="images/mdp/Project.jpeg" target= "display"><img src="images/mdp/Project.jpeg" alt="Executive Program" class="img-responsive"></a><BR>
+                    <p><b>VGSoM, IIT Kharagpur</b> conducts Management Development Program on "Project Saksham: Leadership Competencies for Middle level Managers of Indian Oil Corporation Ltd." <BR> <b>Principal Coordinator</b>: Prof.Sanjib Chowdhury <BR><b>Co-coordinator</b>: Prof.Susmita Mukhopadhaya.</p>
+                </div>
+                <div class="clearfix" style="border-bottom:1px solid #eee;"></div>
+                <BR>
+
+<div class="ed_item_img">
+                    <a href="images/mdp/Digital Transformation Poster.jpg" target= "display"><img src="images/mdp/Digital Transformation Poster.jpg" alt="Executive Program" class="img-responsive"></a><BR>
+                    <a href="https://www.linkedin.com/posts/vgsomiitkgp_dataanalytics-machinelearning-rprogramming-activity-6777936696244887552-wrHA/" target="display">VGSoM, IIT Kharagpur conducted Management Development Program on “Digital Transformation in governance and public policy for IES officers” for the Department of Economic Affairs, Ministry of Finance. </a>
+                </div>
+                <div class="clearfix" style="border-bottom:1px solid #eee;"></div>
+
+
+Upcoming MDPs
+
+
+
+
+<div class="col-lg-4">
+	<hr style="border-top:4px solid #E97528;">
+	<h4 style="color:#084386">Management Development Program</h4>
+	 <div class="home_block">
+		<div class="ed_item_img">
+			<a href="images/mdp/psu.jpg" target= "display"><img src="images/mdp/psu.jpg" alt="Executive Program" class="img-responsive"></a>
+			<a href="" target="display">Vinod Gupta School of Management (VGSoM), Indian Institute of Technology Kharagpur has conducted a 2-day management development program on “Outsourcing and Contract Management for Competitive Advantage” for Officers of Central Public Sector Enterprises. The program was held from 19th – 22nd September 2022 at VGSoM, IIT Kharagpur. A total of 28 participants from 16 Central PSUs with outsourcing, contract, project, construction, technical, operations, and HR background attended the program. The program covered entire gamut of outsourcing and contract management including strategic dimensions, specification and standardization of outsourcing, models and techniques in outsourcing, suppliers selection model, supplier evaluation model, risk management, commercial negotiation, arbitration and dispute resolution, financial aspects in contracting etc. All these were helpful to the participants, and they enjoyed and appreciated the program. </a></div>
+		<div class="ed_item_description ed_most_recomended_data">
+			<p style="padding: 10px 0; border-bottom: 1px solid #eee;">
+			<a href="Augmenting Leadership for Indian Oil Generation Next” target= "display"></a>
+			<a href="https://www.linkedin.com/posts/vgsomiitkgp_mdp-dataanalytics-ies-activity-6592039644999835648-VFE3/">Read More</a></p>
+			<a href="mdp.php" class="btn"  style="background-color:#E97528; color:#fff;">Upcoming MDPs</a>
+			
+	</div>
+	</div>
+	</div>
+
+
+
+Faculty Update
+
+
+
+
+
+
+
+
+We are very happy to announce that Prof. Barnali Nag has been nominated to be part of Expert Committee constituted for Supervision of DST- Centres of Policy Research in institutions across the country.
+Heartiest Congratulations!
+
+
+
+
+
+
+
+
+We are very happy to announce that Prof. Sangeeta Sahney, Dean VGSoM, has been inducted as a member of the Editorial Board of the IIFT International Business and Management Review Journal.
+Heartiest Congratulations!
+
+
+
+
+
+
+
+
+It is a great pleasure and honour to announce that Prof. Sangeeta Sahney, Dean VGSoM, was one of the members of the select committee for framing new guidelines as required by the NEP 2020 for CURRICULUM & CREDIT FRAMEWORK for Post Graduate programmes, UGC, Ministry of Education, Govt. of India, New Delhi.
+Prof. Sahney was the sole representative from the ‘Management’ discipline. She has played a key role in the same assignment.
+The entire VGSoM fraternity feels proud at this prestigious achievement of Prof. Sahney and extends heartiest congratulation to her.
+
+
+
+
+
+
+
+
+Dr. Prabina Rajib has joined BIMTECH, Noida as Director. VGSoM, IIT Kharagpur is proud of Dr. Rajib's accomplishments, and we wish her all the best in her new role.
+
+
+
+
+
+
+
+
+Prof. Vinay Yadav joined School of Civil and Environmental Engineering, Nanyang Technological University (NTU) Singapore as an International Research Experience Fellow funded by the Science and Engineering Research Board (SERB), DST, Government of India.  VGSoM, IIT Kharagpur is proud of Dr. Yadav's accomplishments, and we wish him all the best in his new role.
+
+<a href="https://www.hindustantimes.com/cities/mumbai-news/mumbais-leaky-landfills-pose-severe-risk-of-plastic-pollution-101665942939800.html">Link to Article</a>
+
+
+
+
+<div class="st_ach_right">
+                <img src="images\faculty_updates\RudraAward.png" alt="Literati Award 2020" class="img-responsive">
+            </div>
+            <div class="rs_nd_dev_text">
+                <p>IIT Kharagpur - Vinod Gupta School of Management proudly congratulates <b>Prof. Rudra Prakash Pradhan</b>, on being awarded the <b>Best Faculty</b> award in the "Associate Professor" category for his outstanding contributions towards teaching, research and institute development. </p>
+            </div>
+            <div class="clearfix" style="border-bottom:1px solid #eee;"></div>
+
+			      <br>
+
+            <div class="st_ach_right">
+                <img src="images\faculty\prabinar.jpg" alt="Literati Award 2020" class="img-responsive">
+            </div>
+            <div class="rs_nd_dev_text">
+                <p>A case study written by <b>Prof. Prabina Rajib </b> of VGSoM, IIT Kharagpur and Prof. Sankarshan Basu of IIM Banglore,titled 'ISPRL Managing India's Sovereign Crude oil Price Risk' has been named <b>'Best Case in the AIMA ICRC Case Writing competition'</b>. </p>
+            </div>
+            <div class="clearfix" style="border-bottom:1px solid #eee;"></div>
+
+			      <br>
+
+			      <div class="st_ach_right">
+                <img src="images\faculty\tahmed.jpg" alt="Literati Award 2020" class="img-responsive">
+            </div>
+            <div class="rs_nd_dev_text">
+                <p>IIT Kharagpur - Vinod Gupta School of Management proudly congratulates <b>Dr. Tutan Ahmed</b>, Assistant Professor on his being selected for the prestigious <b>Fulbright Scholarship</b>. He has proceeded to University of California , Santa Barbara on 5th of Feb for a 9 month stint at this university , where he will be working with Prof. Peter Kuhn from the department of Economics. His area of research work will be "When Rosie wants to Rivet: Understanding Layers of Employers' Gender Stereotype in a Recruitment Process”. </p>
+            </div>
+            <div class="clearfix" style="border-bottom:1px solid #eee;"></div>
+            <br>
+
+
+
+VGSoM Publications
+
+
+
+
+
+
+Corporate Interaction
+
+
+
+
+
+
+
+
+
+Name:
+Mr. Chetan Dubey
+
+Affiliation:
+Strategic Brand Management Expert at L'Oréal, Parle, Himalaya, Wild Stone
+
+Topic:
+Marketing strategies to excel in the FMCG sector
+
+Date:
+23.10.2024
+
+
+
+
+
+
+
+
+Name:
+Ms. Kavitha Kamalakaran
+
+Affiliation:
+Director - People & Organisation at Mars
+
+Topic:
+Unlocking your career potential
+
+Date:
+26.10.2024
+
+
+
+
+
+
+
+
+Name:
+Mr. Saurabh Lal
+
+Affiliation:
+Executive Director - Global Operations at Dabur India Limited
+
+Topic:
+AI Revolution in Indian Supply Chain
+
+Date:
+30.10.2024
+
+
+
+
+
+
+
+
+Name:
+Mr. Sunil Seth
+
+Affiliation:
+Head of Strategy at HFCL Limited
+
+Topic:
+AI disruptions across value chains
+
+Date:
+5.11.2024
+
+
+
+
+
+
+
+
+Name:
+Mr. Sajja Praveen Chowdary
+
+Affiliation:
+Director & Head - Business Unit at Policybazaar
+
+Topic:
+Consumer Finance Roles: Bridging products and consumer insights
+
+Date:
+13.11.2024
+
+
+
+
+
+
+
+
+Name:
+Mr. Hemant Kumar Ruia
+
+Affiliation:
+Chief Financial Officer & Chief Transformation Officer at DP World
+
+Topic:
+Evolving Finance, Empowering Business
+
+Date:
+16.01.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Ashutosh Dhawan
+
+Affiliation:
+Group C.F.O at Mankind Pharma Ltd.
+
+Topic:
+Finance and Accounts: Key functions and Impact in Organizations
+
+Date:
+30.01.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Varun Vijay
+
+Affiliation:
+Leader, Customer Delivery at Cisco
+
+Topic:
+Customer Experience: The Engine driving Business Growth
+
+Date:
+13.02.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Nilabh Kumar
+
+Affiliation:
+Vice President - Interactions Enablement Group, Research & Advisory at Gartner
+
+Topic:
+Transform Career, Business, and Life with Strategic Storytelling
+
+Date:
+16.02.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Ajit Banerjee
+
+Affiliation:
+President & Chief Investment Officer at Shriram Life Insurance Co. Ltd.
+
+Topic:
+Decoding the Economic Trilogy: Global Market Volatility, India's Financial Resilience, and Union Budget 2025
+
+Date:
+08.03.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Nimish Gupta
+
+Affiliation:
+Data and Analytics Director at BCG X
+
+Topic:
+How to Leverage AI to bridge the Business gap
+
+Date:
+13.03.2025
+
+
+
+
+
+
+
+
+Name:
+Ms. Natasha Tuli
+
+Affiliation:
+CEO & Chief Formulator at Soulflower Co Ltd
+
+Topic:
+Building a Personal Brand: Evolving with Time & Challenges
+
+Date:
+15.03.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Prateek Aggarwal
+
+Affiliation:
+President - Value Creation at RPSG Group
+
+Topic:
+Value Creation: Driving Growth and Sustainable Success
+
+Date:
+20.03.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Praveen Rao
+
+Affiliation:
+Head of Partner Marketing - APJ at SAP
+
+Topic:
+Impact of Generative AI on Employee & Customer Experience
+
+Date:
+22.03.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Kshitiz Mahajan
+
+Affiliation:
+Managing Partner & CEO at Complete Circle Wealth Solutions LLP
+
+Topic:
+Investing Crash Course
+
+Date:
+27.03.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Ram Gopal
+
+Affiliation:
+Former CEO at Barclays in India
+
+Topic:
+The Zero to Scale Journey: Lessons on Building Business
+
+Date:
+31.07.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Vipul Gupta
+
+Affiliation:
+AI Strategist at Google
+
+Topic:
+Should Marketers learn to Code? The Evolving role of Marketers in an AI-first world
+
+Date:
+02.08.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Abhay Kumar Srivastava
+
+Affiliation:
+Senior President Operations at MANKIND PHARMA LTD
+
+Topic:
+Navigating Mega Trends: the 3Rs Framework for Future-Ready Business Strategy
+
+Date:
+09.08.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Sumit Mukherjee
+
+Affiliation:
+Senior Vice President at Anand Rathi Wealth Limited
+
+Topic:
+Financial Planning & Best Investment Options in the Evolving Financial Ecosystem
+
+Date:
+13.08.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Nikhil Jain
+
+Affiliation:
+CFO at Infosys Compaz
+
+Topic:
+Corporate Finance: Navigating Growth, Risk and Value
+
+Date:
+21.08.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Pratul Narayan Singh
+
+Affiliation:
+Associate Director – ESG Advisory at KPMG India
+
+Topic:
+Driving Social Impact And Sustainability: Integrating CSR & ESG into Business Strategy
+
+Date:
+13.09.2025
+
+
+
+
+
+
+
+
+Name:
+Mr. Lokesh Venkataswamy
+
+Affiliation:
+CEO & Managing Director at Innomantra Consulting Private Limited
+
+Topic:
+Discover Innovation
+
+Date:
+19.02.2022
+
+
+
+
+
+
+
+
+Name:
+Mr. Rajan Sethuraman
+
+Affiliation:
+Chief Executive Officer at LatentView Analytics
+
+Topic:
+Growing Trends of Data Analytics
+
+Date:
+03.02.2022
+
+
+
+
+
+
+
+
+Name:
+Mr. Avez Sayed
+
+Affiliation:
+Chief Risk Officer at SBI General Insurance
+
+Topic:
+Creating the future of Work and Organization
+
+Date:
+27.01.2022
+
+
+
+
+
+Read More
+
+
+
+
+
+1st block ends
+
+
+
+News & Announcements @VGSoM
+
+
+
+
+
+
+
+Prof. H. Raghavendra Rao - University of Texas
+
+Prof. H. Raghavendra Rao - University of Texas at St. Antonio, delivered a lecture in person on Beyond Cybersecurity - Behavioural Approaches to Information Assurance
+
+
+
+
+
+
+
+Teacher's Day '22 Celebrations
+
+Words fail to describe the tremendous debt that we owe our teachers. We can only acknowledge it, and try to pass on what changed our lives to the next generation. The students of the IIT Kharagpur - Vinod Gupta School of Management came together to celebrate Teachers' Day in the presence of their esteemed faculty and Dean.
+
+
+
+
+
+
+
+VGSoM welcomes 2022-24 Batch
+
+The 2022-24 batch of MBA was welcomed into the institute by our Chief Guest, Commodore PR Hari, Chairman and Managing Director of Garden reach shipbuilders and Engineers Ltd. The event was also graced by Prof V.K. Tiwari, Director - IIT Kharagpur, Prof. V.N. Achutha Naikan, Dean - VGSoM, IIT Kharagpur and Prof. Pradip Kumar Ray, Emeritus Professor, IIT Kharagpur. Our respected faculty left no stones unturned in motivating the budding leaders to make the most out of their upcoming journey at VGSoM.
+
+
+
+
+
+
+
+Tata Metaliks Management Development Program
+
+A five-day Management Development Programme was conducted for the executives of Tata Metaliks at IIT Kharagpur - Vinod Gupta School of Management premises during 11 – 15 July 2022. Twenty-one executives at various levels of the company participated in the MDP.
+
+
+
+
+
+
+
+VGSoM Ranks 12th in NIRF Ranking 2022
+
+IIT Kharagpur - Vinod Gupta School of Management is ecstatic to announce that the institute has secured the 12th position among the country’s best business and management institutes, according to the NIRF rankings for 2022.
+
+
+
+
+
+
+
+Unlock the Vault of Memories.
+
+We have many memories, but the ones we made in college are worth remembering. Yes, it is that time of the year again.
+
+
+
+
+
+
+
+Purvodaya - The Annual Business Fest of VGSoM
+
+We are glad to announce that Purvodaya’22, the flagship B-school fest of VGSoM, IIT Kharagpur is all set to happen from 4th to 6th of February 2022
+
+
+
+
+
+
+
+Teacher's Day '21 Celebrations
+
+The student community of IIT Kharagpur - Vinod Gupta School of Management joined hands to celebrate Teacher's Day with fervent zeal and high enthusiasm to thank their revered faculties for their continued guidance.
+
+To watch the celebrations click here
+
+
+
+
+
+
+
+VGSoM alumni receive IIT Kharagpur Young Alumni Achiever Award 2021
+
+VGSoM alumni Sameer Aggarwal, Arjun Nohwar and Leepsa Nabaghan Madhabika have been awarded IIT Kharagpur Young Alumni Achiever Award 2021 for having shown promise and early success in the professional journey.
+
+
+
+
+
+
+
+IIT Kharagpur celebrates their 71st foundation day
+
+IIT Kharagpur - Vinod Gupta School of Management takes this opportunity to commemorate the unabated efforts of the IIT fraternity amidst the pandemic and reaffirms its commitment to the development of the nation.
+
+YouTube link for the morning function:
+Click here
+
+YouTube link for the afternoon debate session:
+Click here
+
+YouTube link for the evening cultural function:
+Click here
+
+
+
+
+
+
+
+VGSoM welcomes 2021-23 Batch
+
+VGSOM gladly welcomes 2021-23 batch MBA students with a heartwarming welcome address by Mr. Nirmal K. Bhardwaj, Founder & CEO of The Bengaluru Angels, Resurgent Agric and Pristine Escapes. The Inaugural session was graced by Prof. V.N. Achutha Naikan, Dean, VGSoM, IIT Kharagpur and Prof. Pradip Kumar Ray, Emeritus Professor, IIT Kharagpur.
+
+
+
+
+
+
+
+Vishleshan, Management E-Conclave
+
+VGSoM successfully concludes Vishleshan, Management E-Conclave. The theme for the e-conclave was 'The Virtual Workplace:Upholding employee well-being while ensuring organizational productivity.'
+
+
+
+
+
+
+
+VGSoM alumni receive IIT Kharagpur Young Alumni Achiever Award 2020
+
+VGSoM alumni Mohammad Athar and Saraswati R have been awarded IIT Kharagpur Young Alumni Achiever Award 2020 for their outstanding early-career contribution.
+
+
+
+
+
+
+
+SMU-IITKGP Inclusive and Immersive Experiential Learning (I2XL) Programme
+
+VGSOM IIT Kharagpur has signed an MoU with Singapore Management University for I2XL programme. The programme is aimed at providing a managerial education and business school experience  that encourages students to apply classroom concepts in a global business environment. 25 Students from VGSOM IIT Kharagpur participated in I2XL programme
+
+
+
+
+
+
+
+VGSom secures 4th Rank in India in QS Rankings 2019
+
+Ranking 4th in India and in the top 250 globally, the institute takes immense pride in sharing the results of the QS World University Rankings 2019.
+
+
+
+
+<a href="news-announcement.php" class="btn"  style="background-color:maroon; color:#fff;">Read More</a>
+
+
+
+
+
+Student Achievements
+
+
+
+
+
+Anshul Chauhan and Aditi Gajbhiye
+from the MBA Class of 2026, achieved the remarkable feat of emerging as National Runners-Up in the fiercely competitive
+TVS Eurogrip Torq, Season 3
+
+
+
+
+
+
+
+
+
+Divyashree Aditi, Kumari Amisha, and Veditha A
+from the MBA Class of 2026, distinguished themselves as National Semi-Finalists in
+The CampACE CASEino 2024 , organized by Grant Thornton
+
+
+
+
+
+
+
+3
+
+
+
+Jyoti Ranjan Sahoo, Ratul Sikder, and Shayan Gorai
+from the MBA Class of 2026, earned the distinction of becoming National Finalists in
+Volt Season 1 by Schneider Electric
+
+
+
+
+
+
+
+4
+
+
+
+Ravinder Kumar
+from the MBA Class of 2026 has been recognized as the National Winner of
+The Top Recruit Challenge 2024
+
+
+
+
+
+
+
+5
+
+
+
+Jawahar D, Nikhil Maravelly, Thoufeek Ahamed N, and Vineeth Adla
+from the MBA Class of 2025, secured the distinction of National Finalists in
+The Idea Buzz Challenge 2024
+
+
+
+
+
+
+
+6
+
+
+
+Jayesh Chahar, Onkar Shete, and Tanmay Amritkar
+from the MBA Class of 2025, claimed the top position in the
+TVS Credit Strategy Challenge 2024.
+
+
+
+
+
+
+
+7
+
+
+
+Bebak More and Soumyadeep Paul
+from the MBA Class of 2025, achieved the distinction of National Finalists in the
+TVS Credit Finance Challenge 2024.
+
+
+
+
+
+
+
+8
+
+
+
+Muaaz Ahmad, Swagata Karmakar, and Rishi Dam
+from the MBA Class of 2025, achieved the distinction of National Finalists in
+The FutureForce Case Challenge 2024
+
+
+
+
+
+
+
+9
+
+
+
+Aditi Kamble, Divyashree Aditi, Kumari Amisha, Priyanka Ghosal, and Saloni Tiwary
+from the MBA 2024-26 batch have been selected for
+Vidyarthini 3.0: Women in Supply Chain Campus Program by Flipkart.
+
+
+
+
+
+
+
+10
+
+
+
+Bhavya Tewari, Vivekananda Karmakar, and Nitin Borse
+from the MBA 2023-25 batch have emerged as Campus Round Winners in
+The Governance Challenge (TGC) 2024
+
+
+
+
+
+
+
+11
+
+
+
+Angith Madhu, Aniruddh Shinde, Cherian Mathew, Prasad Raut, and Sanchita Banerjee
+from the MBA class of 2025 achieved the distinction of Winners in
+Consumerize 2024
+
+
+
+
+
+
+
+
+
+EMBA student Priti Bharti
+has successfully published a book featuring her collection of
+Hindi poems.
+
+
+
+
+
+
+
+
+
+Palash Ninawe, Vijay Karotra and Vijay Reddiar
+of the MBA 2022 batch for emerging as the Runners-Up of OpsPardha, a competition organized by
+SPJIMR - SP Jain Institute of Management & Research
+as part of OJAS XIV - Annual Business Summit of SPJIMR.
+The team came up with a unique and innovative solution for a logistics design case. They also planned a negotiation strategy and optimized the network for an automobile spare parts manufacturer.
+
+
+
+
+
+
+
+
+
+Sreeram Rangarajan, Vijay Jain, and Aswin Kumar Govindarajan
+of the MBA 2023 batch for emerging as the winners in Advertere, organized by
+SPJIMR SP Jain Institute of Management & Research.
+The team showcased exemplary skills in the advertising-based case study, which focused on creating an end-to-end digital marketing campaign for a recognized loungewear brand. We wish them the very best in their future endeavors.
+
+
+
+
+
+
+
+
+Saksham Gupta, Yuganchan Kant, and Sagnik Roy
+of the MBA 2023 batch for emerging as the winners of
+Ops-Essentia
+, a case challenge competition organized by Indian Institute of Management Raipur. The team excelled and displayed exemplary knowledge in the supply chain domain and developed solutions to real-life business problems. We wish them all the very best in their future endeavours.
+
+
+
+
+
+
+
+Read More
+
+
+
+
+2nd block ends
+
+
+
+<a href="https://vgsomvibes.wordpress.com/" class="btn"  style="background-color:#084386; color:#fff; margin-bottom: 1em;">Events</a>
+
+
+Events
+
+VGSoM Vibes
+
+
+
+Stride for Strength Marathon in Purvodaya'25
+
+'Vinculum'25 - Consulting Expedition' by The Consulting Club
+
+Vijaya Dashami 2022 – A victory over the evils of the 21st Century!
+
+Convocation '21 - Celebrating Batch of 2021
+
+Diwali 2021 – Celebrating the Radiance Within
+
+Think Hatke - Exciting event by the E-cell
+
+Cricketing Fever grips everyone - VPL 8.0 by Team Olympia
+
+Ready Player One - On-the-spot game theory event by The Consulting Club
+
+The Supply Chain Quiz by ScOpe, the Supply Chain and Operations Club
+
+Quizzing League 2 (SPENT) by the Quiz Club of VGSoM
+
+
+
+
+
+
+Work to be done
+
+
+
+
+Societal Impact Activities
+
+See More
+
+
+
+Teaching session at Deesha Seema school, IIT Kharagpur a weekly engagement activity by team Samanjasya
+
+Drawing and painting session was conducted during Diwali Celebration 2024
+
+Stationary distributed during Diwali Celebration 2024 at Deesha Seema school, IIT Kharagpur
+
+Team Saamanjasya along with batch volunteers with the kids at Deesha Seema school, IIT Kharagpur
+
+Kids at Deesha Seema school, IIT Kharagpur participated in classroom activities conducted on Diwali 2024
+
+Relay race was organised at Deesha Seema school, IIT Kharagpur as part of Diwali celebration 2022
+
+Drawing and painting session was conducted and stationary distributed during Diwali Celebration 2022
+
+Kids at Deesha Seema school, IIT Kharagpur were taught Origami using spare newspapers
+
+Team Saamanjasya along with batch volunteers with the kids at Deesha Seema school, IIT Kharagpur
+
+Kids at Deesha Seema school, IIT Kharagpur participated in an Lemon and Spoon Race during activities conducted on Diwali 2022
+
+Prayaas, an event encouraging students to do a good deed
+
+Blanket Distribution Drive in collaboration with Helping India, Feeding India Organization
+
+Celebrated Diwali 2021 in a government school in AP by partnering with India Literacy Project
+
+Parishram and Aalekh: Events during annual B-School fest – Purvodaya ‘22
+
+Food Distribution Drive during COVID-19 pandemic in collaboration with One Rupee Foundation India
+
+Mask and Sanitizer Distribution Drive in Delhi and Durgapur
+
+VGSoM family celebrated Diwali with the children of Sanskar Kendra School, Noida
+
+Indigo Rang De Duniya: Campaign to paint the primary school inside IIT Kgp
+
+
+
+
+
+
+3rd block ends
+
+
+
+<a href="gallery.php" class="btn"  style="background-color:maroon; color:#fff; margin-bottom: 1em;">Gallery</a>
+
+
+Gallery
+
+See More
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The Modal
+
+
+×
+
+
+
+
+
+
+
+4th block ends
+
+<div class="col-lg-4">
+	<hr style="border:2px solid #E97528;">
+	<h4>Testimonials</h4>
+	 <div class="home_block">
+		<div class="ed_item_img">
+			<img src="http://motothemes.com/traininginstitute-v/university/wp-content/uploads/sites/5/2017/06/project-ler-330x220.jpg" alt="Project Learning" class="img-responsive">
+		</div>
+		<div class="ed_item_description ed_most_recomended_data">
+			<div class="course_detail">
+				<div class="course_faculty">
+					<img src="http://motothemes.com/traininginstitute-v/university/wp-content/uploads/sites/5/2017/05/team_12.jpg" alt=""> <a href="http://motothemes.com/traininginstitute-v/university/teachers/anna-blown/">Anna Blown</a>
+				</div>
+			</div>
+		
+			<hr>
+			<p>Project-Based Learning is a flexible tool for framing given academic standards into curriculum flexible tool for framing.</p>
+			<hr>
+			<a href="" class="btn"  style="background-color:#E97528; color:#fff;">Read More</a> 
+		</div>
+	</div>
+    </div>
+
+5th block ends
+
+
+
+
+Footer
+
+
+
+
+
+Footer Navigation section Start
+
+
+Quick Links
+
+Central Library
+
+Gymkhana
+
+KGP Chronicle
+
+Internal Website
+
+
+
+More Links
+
+Academic Calendar
+
+Degree Verification/ Transcripts/
+Certificates
+
+Guest House
+
+Holidays
+
+Counselling Centre
+
+
+
+Contact Us
+
+deanvgs@hijli.iitkgp.ac.in
+
+Phone: +91 3222 282295 / 282297
+
+Fax: +91 3222 278027
+
+How to reach
+
+Campus Map
+
+Phone Directory
+
+
+Footer Navigation section End
+
+Footer Socail section Start
+
+Social Connect
+
+
+
+
+
+
+<A HREF="https://www.nvsp.in/" target="blank"><img src="images/nvsp.png" width="150" style="margin-top:5px;"></A>
+
+
+
+IITKGP
+
+VGSOM
+
+
+Footer Socail section End
+
+
+
+
+
+/.container
+
+© Vinod Gupta School of Management, IIT Kharagpur
+
+jQuery  
+<script src="js/jquery.js"></script>
+
+Bootstrap Core JavaScript
+
+
+Bootstrap Core JavaScript End
+
+<script src="js/custome_scroll.js"></script> 
+ <script src="js/skdslider.min.js"></script> 
+<script type="text/javascript" src="js/override.js"></script> 
+<script src="js/responsive-calendar.js"></script>
+
+Custome js
+
+
+Custome js end

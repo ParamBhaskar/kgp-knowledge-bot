@@ -1,0 +1,1027 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Arobinda Gupta
+
+
+
+Professor
+
+Computer Science and Engineering
+
+
++91-3222-283476
+
+
+agupta@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Systems and Networking
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interests lie broadly in the area of distributed systems and networks.  Some of the problems I have worked on in recent times include coverage in wireless sensor networks, event and data dissemination in vehicular ad hoc networks, and desgning algorithms for time-varying graphs that can model many dynamic network scenarios. Recently, I have also been interested in scheduling and coordination problems that exist in smart grids, where I have worked on the problem of  charge scheduling of electric vehicles in smart grids.
+
+
+All Publications
+
+
+Distributed Charge Scheduling of Plug-In Electric Vehicles Using Inter-Aggregator Collaboration
+by
+Mukherjee J. C., Gupta A.  IEEE Transactions on Smart Grid 8 331-341 (2017)
+
+Coordinated problem solving through resource sharing in a distributed environment
+by
+U. Deshpande, A. Gupta, and A. Basu  IEEE Transactions on Systems, Man, and Cybernatics Part-B Vol. 35, No. 2 345-358 (2005)
+
+Event notification in VANET with capacitated roadside units
+by
+J. C. Mukherjee, A. Gupta, and R. C. Srinivas  IEEE Transactions on Intelligent Transportation Systems Vol. 17, No. 7 1867-1879 (2016)
+
+A Reviewof Charge Scheduing of Electric Vehicles in Smart Grid
+by
+Mukherjee J. C., Gupta A.  IEEE Systems Journal Vol. 9 1541-1553 (2015)
+
+Mobility aware scheduling for imbalance reduction through charging coordination of electric vehicles in smart grid
+by
+Mukherjee J. C., Shukla S. , Gupta A.  Pervasive and Mobile Computing 21 104-118 (2015)
+
+Line coverage measures in wireless sensor networks
+by
+D. Dash, A. Gupta, A. Bishnu, and S. C. Nandy  Journal of Parallel and Distributed Computing Vol. 74, No. 7 - (2014)
+
+Detecting misbehaviors in VANET with integrated root cause analysis
+by
+M. Ghosh, A. Varghese, A. Gupta, A. Kherani, and S. Muthaiah  Ad Hoc Networks Vol. 8, No. 7 - (2010)
+
+Adaptive broadcast by fault-tolerant spanning tree switching
+by
+S. Karmakar and A. Gupta  Journal of Parallel and Distributed Computing Vol. 70, No. 9 - (2010)
+
+Using group structures for efficient routing in delay tolerant networks
+by
+M. Thomas, S. Phand, and A. Gupta  Ad Hoc Networks Vol. 7, No. 2 344-362 (2009)
+
+Fault containing self-stabilizing distributed protocols
+by
+S. Ghosh, A. Gupta, S. V. Pemmaraju, and T. Herman  Distributed Computing Vol. 20, No. 1 53-73 (2007)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Lalan Kumar Ram
+
+Area of Research:
+Operating System Supports for Networking
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+AALB: Application Aware Load Balancing Algorithm for Road Side Units
+by
+Sahoo S.R., Patra M., Gupta A. Vehicular Communications 36 - (2022)
+
+Maximum 0-1 timed matching on temporal graphs
+by
+Mandal S., Gupta A. Discrete Applied Mathematics  - (2022)
+
+Load-Balanced User Associations in Dense LTE Networks", Computer Networks, Elsevier
+by
+Biswas S., Gupta A. , Chakraborty S. Computer Networks 189 - (2021)
+
+Convergecast Trees on Temporal Graphs
+by
+Mandal S., Gupta A. International Journal of Foundations of Computer Science (IJFCS) 31 385-409 (2020)
+
+Distributed Charge Scheduling of Plug-In Electric Vehicles Using Inter-Aggregator Collaboration
+by
+Mukherjee J. C., Gupta A. IEEE Transactions on Smart Grid 8 331-341 (2017)
+
+Attribute-based Access Control Management for Multi-Cloud Collaboration
+by
+John J. C., Sural S. , Gupta A. Concurrency and Computation: Practice and Experience 29 1-14 (2017)
+
+Event notification in VANET with capacitated roadside units
+by
+J. C. Mukherjee, A. Gupta, and R. C. Srinivas IEEE Transactions on Intelligent Transportation Systems Vol. 17, No. 7 1867-1879 (2016)
+
+Mobility aware scheduling for imbalance reduction through charging coordination of electric vehicles in smart grid
+by
+Mukherjee J. C., Shukla S. , Gupta A. Pervasive and Mobile Computing 21 104-118 (2015)
+
+A Reviewof Charge Scheduing of Electric Vehicles in Smart Grid
+by
+Mukherjee J. C., Gupta A. IEEE Systems Journal Vol. 9 1541-1553 (2015)
+
+Using Contact Repititions for Efficient Routing in Delay Tolerant Networks
+by
+Jathar R., Yadav V. , Gupta A. Ad Hoc and Sensor Wireless Networks 21 283-308 (2014)
+
+Line coverage measures in wireless sensor networks
+by
+D. Dash, A. Gupta, A. Bishnu, and S. C. Nandy Journal of Parallel and Distributed Computing Vol. 74, No. 7 - (2014)
+
+Approximation algorithms for deployment of sensors for line segment coverage in wireless sensor networks
+by
+Dash D., Bishnu A. , Gupta A. , Nandy S.  C. Wireless Networks 19 857-870 (2013)
+
+Adaptive Distributed Mutual Exclusion by Dynamic Topology Switching
+by
+Karmakar S., Gupta A. International Journal of Foundations of Computer Science 12 713-737 (2011)
+
+Detecting misbehaviors in VANET with integrated root cause analysis
+by
+M. Ghosh, A. Varghese, A. Gupta, A. Kherani, and S. Muthaiah Ad Hoc Networks Vol. 8, No. 7 - (2010)
+
+Adaptive broadcast by fault-tolerant spanning tree switching
+by
+S. Karmakar and A. Gupta Journal of Parallel and Distributed Computing Vol. 70, No. 9 - (2010)
+
+Using group structures for efficient routing in delay tolerant networks
+by
+M. Thomas, S. Phand, and A. Gupta Ad Hoc Networks Vol. 7, No. 2 344-362 (2009)
+
+Fault containing self-stabilizing distributed protocols
+by
+S. Ghosh, A. Gupta, S. V. Pemmaraju, and T. Herman Distributed Computing Vol. 20, No. 1 53-73 (2007)
+
+Coordinated problem solving through resource sharing in a distributed environment
+by
+U. Deshpande, A. Gupta, and A. Basu IEEE Transactions on Systems, Man, and Cybernatics Part-B Vol. 35, No. 2 345-358 (2005)
+
+A self-stabilizing algorithm for the maximum flow problem
+by
+S. Ghosh, A. Gupta, and S. V. Pemmaraju Distributed Computing Vol. 10 167-180 (1997)
+
+An Exercise in Fault-Containment: Self-Stabilizing Leader Election
+by
+Ghosh S., Gupta A. Information Processing Letters 59 281-288 (1996)
+
+Conferences
+
+Data Leakage Free ABAC Policy Construction in Multi-Cloud Collaboration
+by
+John J.C., Gupta A., Sural S. IEEE International Conference on Cloud Computing, CLOUD 2022-July 315-320 (2022)
+
+A Novel Cost-Aware Load Balancing Algorithm for Road Side Units in Internet of Vehicles
+by
+Thapa S., Sahoo S.R., Patra M., Gupta A. Proceedings of the 2022 18th International Conference of Network and Service Management: Intelligent Management of Disruptive Network Technologies and Services, CNSM 2022  359-363 (2022)
+
+MDLB: A Matching based Dynamic Load Balancing Algorithm for Road Side Units
+by
+Sahoo S.R., Patra M., Gupta A. 2021 International Wireless Communications and Mobile Computing, IWCMC 2021  291-296 (2021)
+
+0-1 Timed Matching in Bipartite Temporal Graphs
+by
+Mandal S., Gupta A. 6th Annual International Conference on Algorithms and Discrete Applied Mathematics (CALDAM)  331-346 (2020)
+
+A Framework for Load Balanced UE Association in Dense LTE Networks
+by
+Biswas S., Gupta A. , Chakraborty S. IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)  - (2019)
+
+Large Data Transfers in IoVs Using Direct Links
+by
+Shankhdhar P., Gupta A. Vehicular Technology Conference (VTC-Spring)  - (2019)
+
+Reducing Spurious Handovers in Dense LTE Networks based on Signal Strength Look-ahead
+by
+Gupta A., Chakraborty S. WiMob 2018  - (2018)
+
+Optimal Rule Mining for Dynamic Authorization Management in Collaborating Clouds using Attribute-based Access Control
+by
+John J. C., Sural S. , Gupta A. IEEE International Conference on Cloud Computing (Short Paper Track)  739-742 (2017)
+
+Authorization Management in Multi-cloud Collaboration Using Attribute-Based Access Control
+by
+John J. C., Sural S. , Gupta A. 2016 International Conference on Cloud Computing and Big Data (CLOUDCOM-ASIA)  - (2016)
+
+Permanent dominating set on dynamic graphs
+by
+Mandal S., Gupta A. 2016 8th International Conference on Communication Systems and Networks (COMSNETS)  - (2016)
+
+Workshop
+
+Poster Abstract: Balanced User Association in Dense LTE Networks
+by
+Biswas S., Chakraborty S. , Gupta A. INFOCOM Workshops  1041-1042 (2019)
+
+Scheduling Mobile Charging Stations for Electric Vehicle Charging
+by
+Gupta A. WiMob 2018 (CWN Workshop)  - (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+MICROSOFT LABORATORY SETUP
+RTOS Validation and Development Support
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+BUILDING DELAY TOLERANT PEER-TO-PEER NETWORK
+GENERAL MOTORS ECS CRL PROJECTS
+Setting up of centre for safety critical software at IRISET
+Understanding, leveraging and deploying online social networks
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+John C John (2022)
+
+Area of Research:
+Multi-domain Distributed Security
+
+Thesis Title:
+Attribute-based Authorization Management in Multi-Domain Collaboration
+
+
+
+
+
+Joy Chandra Mukherjee (2015)
+
+Area of Research:
+Distributed Algorithms
+
+Thesis Title:
+Scheduling in Large Scale Mobile Systems
+
+
+
+
+
+Soumadip Biswas (2023)
+
+Area of Research:
+Networking
+
+Thesis Title:
+Algorithms for Handover Management in Dense LTE Networks under Vehicular Mobility
+
+
+
+
+
+Subhrangsu Mandal (2021)
+
+Area of Research:
+Distributed Systems
+
+Thesis Title:
+Algorithms on Temporal Graphs
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

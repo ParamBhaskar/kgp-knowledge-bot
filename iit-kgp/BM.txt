@@ -1,0 +1,905 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Announcements
+
+
+
+Management Development Programme on Behavioral and Personal Finance (21 to 23 December, 2015)
+Management Doctoral Colloquium & VGSoM Research Scholars Day 2016 (10 & 11 February, 2016)
+Preferred Areas of Specializations for PhD Admissions to VGSOM 
+A. Candidates applying in Regular (Institute Assistantship) or CSIR/UGC/INSPIRE Fellowship or Sponsored category, Spring 2024-25:
+(i) Economics and Policy, (ii) Productions and Operations Management and (iii) General Management and Strategy
+
+B.  Candidates applying in Working Professional Category:
+
+Candidate must develope and submit research proposal in any area, approved by a VGSOM faculty.  
+
+Please visit the following link to download the Ph.D. admission brochure, which provides all other details:
+
+https://www.iitkgp.ac.in/assets/pdf/phd_brochure.pdf
+Statistical Modelling for Data Analysis (07 to 12 December, 2015)
+
+
+
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+Vinod Gupta School of Management (VGSoM) was set up as the first school of management within the IIT system in 1993, with the help of a distinguished alumnus & a life time Fellow of the Institute, Mr. Vinod Gupta (B. Tech. 1967), the former CEO and Chairman of InfoGROUP (previously known as InfoUSA) whose generous endowment of 2 Million US Dollars was matched by liberal support from the Government
+...
+Read More
+
+
+Vinod Gupta School of Management (VGSoM) was set up as the first school of management within the IIT system in 1993, with the help of a distinguished alumnus & a life time Fellow of the Institute, Mr. Vinod Gupta (B. Tech. 1967), the former CEO and Chairman of InfoGROUP (previously known as InfoUSA) whose generous endowment of 2 Million US Dollars was matched by liberal support from the Government of India. The mission of the school is to develop outstanding management professionals capable of playing leadership roles in their chosen careers in organisations in different sectors of the economy, especially in technology-driven and knowledge based industries that are characterized by high degrees of globalisation, dynamism, complexity and innovativeness. The school offers a Doctoral programme in management (PhD) and an MBA programme for working executives over weekends in Kolkata and Bhubaneswar. The school also regularly organizes guest lectures, Mangement Development Programmes (MDPs) and training programs for educators in India and abroad. The school also offers a unique need-based scholarship to its students with the sole aim to ensure access of deserving students to world class management training. Highly qualified faculty with outstanding academic credentials and diverse industrial/consultancy experience associate with colleagues in India and abroad to provide the best possible learning environment to our students. Faculty also contribute to the knowledge base through their research and consultancy projects with their partners in the industry and academics. Now, more than two decades after its inception, the school has grown holistically, winning several accolades and setting up new benchmarks for excellence. As a part of the world renowned IIT Kharagpur system, the school enjoys access to state of the art infrastructure, one of the most well equipped libraries in the country, and a very large, well established network of alumni. Please visit our beautiful campus and meet us to know more. You are also welcome to contact us at +91.3222.282297 for more information.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/BM?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Sangeeta Sahney
+Chairperson of the School
+
+
+deanvgs@hijli.iitkgp.ac.in
+
+
++91-3222-283874									  |
++91-3222-255303, 282700
+
+
+
+
+
+Founded more than a quarter of a century ago as the first management school in IIT system with the generous support by an illustrious alumnus, Vinod Gupta School of Management has grown to its present level of maturity on its continuous path of improvement. With untiring effort, unceasing support, knowledge and leadership of its highly-qualified an
+...
+Read More
+
+
+Founded more than a quarter of a century ago as the first management school in IIT system with the generous support by an illustrious alumnus, Vinod Gupta School of Management has grown to its present level of maturity on its continuous path of improvement. With untiring effort, unceasing support, knowledge and leadership of its highly-qualified and faculty and motivated students and researchers, the School stand today as one of first five best-ranked management institutes in the country.
+The School offer a number of well-designed education and training programmes, such as full-time MBA, Executive MBA for industry professionals and numerous short- and long-duration training programmes for organizations in different sectors of the national economy. A unique collaborative educational programme, that is highly-relevant in today's business and organizational context, called Post-Graduate Diploma in Business Analytics (PGDBA), the School offer for a select group of students jointly with ISI, Kolkata and IIMC, Kolkata. Promoting a personalized learning for students and researchers and self-development in knowledge in the sate-of-the-art problem solving approaches among faculty of the School, a long-standing collaboration with internationally-acclaimed management schools exists for promoting joint research and exchange programmes for students and faculty
+Over the years, the placement record of the students and the researchers of the School remain excellent. With growing illustrious alumni, a strong relationship exists among industries, multinational companies and the School. The strong foundation thus created would help the School grow and reach to greater heights of success in coming years.
+
+Professor Sangeeta Sahney
+Dean, VGSoM
+
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+
+
+
+
+All Laboratories Incharge
+Computer
+
+
+
+
+
+Accounting Analytics
+Accounting and Corporate Governance
+Applied Econometrics
+Asset Pricing
+Asset-Liability Management
+Banking Regulations
+Banks' Capital and Liquidity Management
+Behavioral Finance
+Bottom of Pyramid and Rural Marketing
+Business Ethics
+Business Sustainability
+Business Valuation
+Climate Change Policy and Economics
+Communication & Sustainable Development
+Competition and Competitiveness
+Consumer Behavior
+Corporate Finance
+Corporate Social Responsibility
+Customer Relationship Management
+Cyber ethics : security and privacy
+Development Economics -Poverty, Gender
+E-commerce Technology and Applications
+Earnings Management
+Emerging Issues in OB HR
+Energy Economics
+Experimental Economics
+Financial Analytics
+Financial Economics and related Studies
+Financial Management
+Financial Markets and Risk Management
+Financial Reporting and Analysis
+Financial Risk Management
+Health Care Management
+Healthcare and Higher Education
+Human Ecology
+Information Security
+Information security risk management
+Innovation and Entrepreneurship
+Interdisciplinary research
+Investment Management
+Labor Market - Migration, Training
+Leadership
+Machine Learning and Econometrics
+Management Information Systems
+Market Microstructure
+Marketing managment
+Mergers and Acquisitions
+Operations Research (OR)
+Organizational Behavior
+Predictive Analytics
+Public Economics & Policy
+Quality Management
+Reverse Logistics
+Risk-Based Pricing
+Services Marketing
+Small Business Sustainability Issues
+Social Entrepreneurship
+Social Media Marketing [eWOM]
+Spirituality and Work place happiness
+Statistical Decision Modeling
+Supply Chain Management and Logistics
+Sustainability
+Systemic Risk
+Tourism Marketing
+Waste Management
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

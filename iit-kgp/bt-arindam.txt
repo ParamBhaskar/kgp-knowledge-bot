@@ -1,0 +1,1001 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Bioscience and Biotechnology
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Agneyo Ganguly
+
+
+
+
+
+Amit Kumar Das
+
+
+
+
+
+Anindya Sundar Ghosh
+
+
+
+
+
+Arindam Mondal
+
+
+
+
+
+Dibyendu Samanta
+
+
+
+
+
+Mainak Bose
+
+
+
+
+
+Mrinal Kumar Maiti
+
+
+
+
+
+Nihar Ranjan Jana
+
+
+
+
+
+Pinaki Sar
+
+
+
+
+
+Ramkrishna Sen
+
+
+
+
+
+Ranjit Prasad Bahadur
+
+
+
+
+
+Riddhiman Dhar
+
+
+
+
+
+Ritesh Ghosh
+
+
+
+
+
+Ritobrata Goswami
+
+
+
+
+
+Somdeb Bose Dasgupta
+
+
+
+
+
+Soumya De
+
+
+
+
+
+Sudip Kumar Ghosh
+
+
+
+
+
+Vinay Patel
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Arindam Mondal
+
+Ph.D., University of Calcutta
+
+Associate Professor
+
+Bioscience and Biotechnology
+
+
+
+
+arindam.mondal@iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Molecular Virology
+
+Biochemistry
+
+Molecular diagnostics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Viruses are obligate intercellular parasites that rely upon host machinery to perform different steps of their life cycle. Hence, understanding the virus-host interaction in molecular level is essential to develop therapeutic strategies to invade these pathogens. Research in my lab is focused upon understanding the fundamental molecular mechanisms by which RNA viruses assemble their replication machinery to drive viral RNA synthesis and how these viruses utilize host factors to facilitate this process. Viral replication machinery is composed of viral RNA dependent RNA polymerase (RdRp) and genomic RNA template along with the nucleoprotein to form the ribonucleoprotein complex or RNP. RNPs lie ate the heart of the infectious cycle, driving viral gene expression and genome replication during different stages of virus life cycle and interact with a large number of host factors to modulate these processes. Yet, how these macromolecular complexes assemble is largely unknown. We implement biochemical and biophysical and proteomic approaches to understand the molecular interactions between viral and host proteins. Subsequently, information gained from these molecular studies are validated by investigating their physiological relevance during the course of infection. We are also interested in characterizing post-translational modification of viral proteins by host factors and elucidating their role in virus life cycle. Finally, we aim to identify pharmacologically active compounds that can inhibit specific virus-host interaction, hence will have the potential to be developed as antiviral therapy. Currently we are dealing with influenza A and B viruses which causes respiratory infection in human and a wide range of other animals. We are also interested in other viruses that causes human epidemics in Indian subcontinents.
+
+
+
+All Publications
+
+
+Targeting an evolutionarily conserved  E-L-L  motif in the spike protein to develop a small molecule fusion inhibitor against SARS-CoV-2
+by
+Das Jana I., Bhattacharya P. , Mayilsamy K. , Banerjee S. , Bhattacharje G. , Das S. , Aditya S. , Ghosh A. , Mcgill A.  R., Srikrishnan S. , Das A.  K., Basak A. , Mohapatra S.  S., Chandran B. , Bhimsaria D. , Mohapatra S. , Roy A. , Mondal A.  PNAS Nexus 1 - (2022)
+
+The Species-Specific 282 Residue in the PB2 Subunit of the Polymerase Regulates RNA Synthesis and Replication of Influenza A Viruses Infecting Bat and Nonbat Hosts
+by
+Banerjee S., De A., Kedia N., Bhakta K., Wang L., Bhattacharjee B., Mondal A.  Journal of Virology 96 - (2022)
+
+Copper Nanoparticle-Graphene Composite-Based Transparent Surface Coating with Antiviral Activity against Influenza Virus
+by
+Das Jana I., Kumbhakar P., Banerjee S., Gowda C.C., Kedia N., Kuila S.K., Banerjee S., Das N.C., Das A.K., Manna I., Tiwary C.S., Mondal A.  ACS Applied Nano Materials 4 352-362 (2021)
+
+Piecewise Isothermal Nucleic Acid Testing (PINAT) for Infectious Disease Detection with Sample-to-Result Integration at the Point-of-Care
+by
+Banerjee S., Biswas S.  K., Kedia N. , Sarkar R. , De A. , Mitra S. ,  Roy S. , Bandopadhyay A. , Banerjee I. , Goswami R. ,  Dutta S. , Chawla-sarkar M. , Chakraborty S. , Mondal A.  ACS sensors 6 3753-3764 (2021)
+
+"Phosphorylation controls RNA binding and transcription by  the influenza virus polymerase,
+by
+Dawson A. R., Wilson G.  M., Freiberger E.  C., Mondal A. , Coon J.  J., Mehle A.  Plos Pathogens  - (2020)
+
+Influenza virus recruits host protein kinase C to control assembly and activity of its replication machinery
+by
+Mondal A., Dawson A.  R., Potts G.  K., Freiberger E.  C., Baker S.  F., Moser L.  A.,  Bernard K.   ., Coon J.  J.,  Mehle A.  eLife 7 - (2017)
+
+Phosphorylation at the homotypic interface regulates nucleoprotein oligomerization and assembly of the influenza virus replication machinery
+by
+Mondal A, Potts GK, Dawson AR, Coon JJ, Mehle A  Plos Pathogens Apr 13;11(4) - (2015)
+
+Newly identified phosphorylation site in the vesicular stomatitis virus P protein is required for viral RNA synthesis.
+by
+Mondal A, Victor KG, Pudupakam RS, Lyons CE, Wertz GW.  Journal of Virology Feb;88(3) 1461-72 (2014)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Advance Center for Clinical Evaluation of Diagnostics of National Importance
+Indian Council of Medical Research (ICMR)
+Characterization of molecular interaction between influenza virus Nonstructural protein-1 (NS1) and viral Ribonucleoprotein complex (RNP) and
+ elucidating the role of this interaction in regulating viral RNA synthesis and virus replication.
+Science and Engineering Research Board (SERB)
+Characterization of molecular interaction between influenza virus Nonstructural protein-1 (NS1) and viral Ribonucleoprotein complex (RNP) and elucidating the role of this interaction in regulating viral RNA synthesis and virus replication
+Anusandhan National Research Foundation (ANRF)
+Characterization of the role of a host kinase in phospho-regulating influenza virus A nucleoprotein (NP) function and virus life cycle
+Anusandhan National Research Foundation (ANRF)
+Characterization of the role of a host kinase in phospho-regulating influenza virus A nucleoprotein (NP) function and virus life cycle.
+Science and Engineering Research Board (SERB)
+COVIRAP Technology Transfer to M/s Aspen Biomedical Private Limited, Rapid Diagnostic Group of Companies
+ASPEN BIOMEDICAL PRIVATE LIMITED
+Development and Field-Adaptation of a Platform-Technology Device for Infections Disease Detection at Extreme Point of Care Settings
+IITKGP Foundation (USA)
+Development of a Point of care nucleic acid test for detection of flu-like infections 
+of Similar Symptomatic Format, With Particular Focus on Adenovirus and Influenza 
+Viruses
+WB-DST
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Cervical and Circulating HPV DNA Detection in Carcinoma Cervix Using An Indigenous Point-of Care Isothermal Nucleic Acid Amplification Device: Determination of Diagnostic Accuracy and Prognostic Utility (HINA)
+DBT, NEW DELHI
+Culture-independent rapid detection of Vibrio cholerae O1 in diarrheal stool premised on a smartphone-augmented device
+Indian Council of Medical Research - National Institute of Cholera and Enteric Diseases (NICED)
+Differential diagnostics of infectious diseases on a multiplexed lateral flow assay platform using gargle samples
+Ministry of Electronics and Information Technology
+Establishing a State-of the-Art Hybrid BSLIII Facility at IIT Kharagpur to Facilitate Fundamental Research and Development of Diagnostics and Therapeutics Against Class III Pathogen Caused Viral and Bacterial Diseases
+Science and Engineering Research Board (SERB)
+Fabrication of a wash free electrochemical aptasensor device HEAT for Hepatitis A, E virus surveillance
+Indian Council of Medical Research (ICMR)
+From Lab to Beside: An attempt to take the multiplex enteric virus real-time PCR detection assay, a step further to Hand held PCR
+INDIAN COUNCIL OF MEDICAL RESEARCH (ICMR)
+Technology Transfer/Licensing for COVIRAP
+Bramerton Holdings LLC
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Anup Kumar Nath
+
+Area of Research:
+Molecular Virology
+
+
+
+
+
+Aratrika De
+
+Area of Research:
+Molecular Virology
+
+
+
+
+
+Haimanti Nath
+
+Area of Research:
+Molecular Virology- Point of Care Diagnostics
+
+
+
+
+
+Manoj Si
+
+Area of Research:
+Molecular Virology
+
+
+
+
+
+Pramit Das
+
+Area of Research:
+Molecular Virology
+
+
+
+
+
+Sayan Das
+
+Area of Research:
+Molecular Virology
+
+
+
+
+
+Soumik Dey
+
+Area of Research:
+Molecular Virology
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Faculty Excellence Award (Assistant Professor)
+
+Early Career Research Award
+
+American Society for Virology
+
+DBT Ramalingaswami Fellowship
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Identification of novel thiazole derivatives as flaviviral protease inhibitors effective against Dengue (DENV2) and Japanese encephalitis viruses
+by
+Murtuja S., Das S. , Jana  .  D.,  Shilkar D. , Rakshithttps G. , Sarkar B. , Sinha B.  N., Dewangan R.  P., Mondal A. , Jayaprakash V. Antimicrobial Agents and Chemotherapy 69 - (2025)
+
+CO-INFECTS: A highly affordable, portable, nucleic acid-based rapid detector for differential diagnostics of active respiratory co-infections
+by
+Nag S., Banerjee S., Bandopadhyay A., Banerjee I., Jana S., Mondal A., Chakraborty S. Sensors and Actuators B: Chemical 433 - (2025)
+
+Design of Flavonoid-Based Lipid Domains as Fusion Inhibitors to Efficiently Block Coronavirus and Other Enveloped Virus Infection
+by
+Dewangan N., Jana I.D., Yadav S., Sardar A., Mallick A.I., Mondal A., Tarafdar P.K. Small 21 - (2025)
+
+Early 2022 breakthrough infection sera from India target the conserved cryptic class 5 epitope to counteract immune escape by SARS-CoV-2 variants
+by
+Jana I. D., Kanjo K. , Roy S. , Bhasin M. , Bhattacharya S. , Banerjee I. , Jana S. , Chatterjee A. , Chakrabarti A.  K., Chakraborty S. , Mukherjee B. , Varadarajan R. , Mondal A. Journal of Virology 99 - (2025)
+
+pH-induced fluorescent active sodium alginate-based ionically conjugated and REDOX responsive multi-functional microgels for the anticancer drug delivery
+by
+Shee M., Lal Banerjee S., Dey A., Das Jana I., Basak P., Mandal M., Mondal A., Kumar Das A., Das N.C. International Journal of Pharmaceutics 662 - (2024)
+
+pH-induced fluorescent active sodium alginate-based ionically conjugated and REDOX responsive multi-functional microgels for the anticancer drug delivery
+by
+Shee M., Banerjee S.  L., Dey A. , Jana I.  D., Basak P. , Mandal M. , Mondal A. , Das A.  K., Das N.  C. International Journal of Pharmaceutics 662 124490- (2024)
+
+Unveiling the role of host kinases at different steps of influenza A virus life cycle
+by
+Dey S., Mondal A. Journal of Virology 98 - (2024)
+
+Interleukin-10 to Interleukin-6 Ratio in Swab Samples act as Decisive Hyper-Inflammatory Indicators for all Patients potentially infected with the SARS-CoV-2 Delta Variant
+by
+Biswas B., Roy S. , Banerjee I. , Jana S. , Bhattacharjee B. , Chakraborty S. , Mondal A. , Goswami R. Heliyon  16985-16985 (2023)
+
+Nucleic acid based point-of-care diagnostic technology for infectious disease detection using machine learning empowered smartphone-interfaced quantitative colorimetry
+by
+Biswas S. K., Bairagi   . , Nag  . , Bandopadhyay A. , Mondal A. , Chakraborty S. International Journal of Biological Macromolecules 253 - (2023)
+
+Utilization of DNA and 2D metal oxide interaction for an optical biosensor
+by
+Kumbhakar  P., Das Jana  I. , Basu S. , Mandal S. , Banerjee S. , Roy S. , Gowda C. , Chakraborty A. , Pramanik A. , Lahiri P. , Lahiri B. , Chandra A. , Kumbhakar P. , Mondal A. , Maiti P. , Tiwary C.  S. RCS Phys. Chem. Chem. Phys  - (2023)
+
+SELEX based aptamers with diagnostic and entry inhibitor therapeutic potential for SARS-CoV-2
+by
+Halder  S., Thakur A. , Keshry S. , Jana P. , Karothia D. , Das Jana I. , Acevedo O. , Swain R. , Mondal A. , Chattopadhyay  S. , Jayaprakash V. , Dev A. Scientific Reports 13 - (2023)
+
+Visible Light-Responsive Delivery of Two Anticancer Drugs Using Single-Component Fluorescent Organic Nanoparticles
+by
+Ray S., Banerjee S., Singh A.K., Ojha M., Mondal A., Singh N.D.P. ACS Applied Nano Materials 5 7512-7520 (2022)
+
+Green Light-Activated Single-Component Organic Fluorescence-Based Nano-Drug Delivery System for Dual Uncaging of Anticancer Drugs
+by
+Singh A. K., Banerjee S. , Nair A.  V., Ray S. , Ojha M. , Mondal A. , Pradeep N.  D. ACS Appl. Bio Mater. 5 1202-1209 (2022)
+
+Targeting an evolutionarily conserved  E-L-L  motif in the spike protein to develop a small molecule fusion inhibitor against SARS-CoV-2
+by
+Das Jana I., Bhattacharya P. , Mayilsamy K. , Banerjee S. , Bhattacharje G. , Das S. , Aditya S. , Ghosh A. , Mcgill A.  R., Srikrishnan S. , Das A.  K., Basak A. , Mohapatra S.  S., Chandran B. , Bhimsaria D. , Mohapatra S. , Roy A. , Mondal A. PNAS Nexus 1 - (2022)
+
+Dihydropyrrolo[3,2- b]pyrrole-3,6-dicarbaldehyde-Based Two-Photon-Responsive Nanoparticles for Effective Photodynamic Therapy
+by
+Shah S.S., Singh A.K., Banerjee S., Singha T., Nair A.V., Ojha M., Mondal A., Datta P.K., Singh N.D.P. ACS Applied Nano Materials 5 9594-9603 (2022)
+
+Ho3+-Doped Carbon Dot/Gelatin Nanoparticles for pH-Responsive Anticancer Drug Delivery and Intracellular Cu2+Ion Sensing
+by
+Bhattacharyya S.K., Jana I.D., Pandey N., Biswas D., Girigoswami A., Dey T., Banerjee S., Ray S.K., Mondal A., Mukherjee G., Chandra Das N., Banerjee S. ACS Applied Nano Materials 5 11809-11822 (2022)
+
+The Species-Specific 282 Residue in the PB2 Subunit of the Polymerase Regulates RNA Synthesis and Replication of Influenza A Viruses Infecting Bat and Nonbat Hosts
+by
+Banerjee S., De A., Kedia N., Bhakta K., Wang L., Bhattacharjee B., Mondal A. Journal of Virology 96 - (2022)
+
+A Comprehensive Roadmap Towards Generation of Influenza B Reporter Assay Using a Single DNA Polymerase Based Cloning of the Reporter RNA Construct
+by
+Kedia N., Banerjee S. , Mondal A. Frontiers in Microbiology 13 352-362 (2022)
+
+Piecewise Isothermal Nucleic Acid Testing (PINAT) for Infectious Disease Detection with Sample-to-Result Integration at the Point-of-Care
+by
+Banerjee S., Biswas S.  K., Kedia N. , Sarkar R. , De A. , Mitra S. ,  Roy S. , Bandopadhyay A. , Banerjee I. , Goswami R. ,  Dutta S. , Chawla-sarkar M. , Chakraborty S. , Mondal A. ACS sensors 6 3753-3764 (2021)
+
+Copper Nanoparticle-Graphene Composite-Based Transparent Surface Coating with Antiviral Activity against Influenza Virus
+by
+Das Jana I., Kumbhakar P., Banerjee S., Gowda C.C., Kedia N., Kuila S.K., Banerjee S., Das N.C., Das A.K., Manna I., Tiwary C.S., Mondal A. ACS Applied Nano Materials 4 352-362 (2021)
+
+"Phosphorylation controls RNA binding and transcription by  the influenza virus polymerase,
+by
+Dawson A. R., Wilson G.  M., Freiberger E.  C., Mondal A. , Coon J.  J., Mehle A. Plos Pathogens  - (2020)
+
+Phosphorylation controls RNA binding and transcription by the influenza virus polymerase
+by
+Dawson A.R., Wilson G.M., Freiberger E.C., Mondal A., Coon J.J., Mehle A. PLoS Pathogens 16 - (2020)
+
+Influenza virus recruits host protein kinase C to control assembly and activity of its replication machinery
+by
+Mondal A., Dawson A.  R., Potts G.  K., Freiberger E.  C., Baker S.  F., Moser L.  A.,  Bernard K.   ., Coon J.  J.,  Mehle A. eLife 7 - (2017)
+
+Ubiquitination up-regulates influenza virus polymerase function
+by
+Kirui J, Mondal A, Mehle A Journal of Virology 1. JVI.01829-16 [Epub ahead of print] - (2016)
+
+Phosphorylation at the homotypic interface regulates nucleoprotein oligomerization and assembly of the influenza virus replication machinery
+by
+Mondal A, Potts GK, Dawson AR, Coon JJ, Mehle A Plos Pathogens Apr 13;11(4) - (2015)
+
+Newly identified phosphorylation site in the vesicular stomatitis virus P protein is required for viral RNA synthesis.
+by
+Mondal A, Victor KG, Pudupakam RS, Lyons CE, Wertz GW. Journal of Virology Feb;88(3) 1461-72 (2014)
+
+Interaction of chandipura virus N and P proteins: identification of two mutually exclusive domains of N involved in interaction with P
+by
+Mondal A, Roy A, Sarkar S, Mukherjee J, Ganguly T, Chattopadhyay D. Plos One 7(4):e34623 - (2012)
+
+Elucidation of functional domains of Chandipura virus Nucleocapsid protein involved in oligomerization and RNA binding: implication in viral genome encapsidation.
+by
+Mondal A, Bhattacharya R, Ganguly T, Mukhopadhyay S, Basu A, Basak S, Chattopadhyay D Virology Nov 10;407(1) 33-42. (2010)
+
+An unusual (H(2)O)(20) discrete water cluster in the supramolecular host of a charge transfer platinum(ii) complex: cytotoxicity and DNA cleavage activities.
+by
+Mandal S, Castiñeiras A, Mondal TK, Mondal A, Chattopadhyay D, Goswami S. Dalton Transactions Oct 28;39(40): 9514-22 (2010)
+
+Reviewing Chandipura: a vesiculovirus in human epidemics.
+by
+Basak S, Mondal A, Polley S, Mukhopadhyay S, Chattopadhyay D. Bioscience Report Oct;27(4-5) 275-98 (2007)
+
+Patent
+
+Point of care (POC) device for facilitating nucleic acid based testing and method thereof
+by
+Kedia N., Biswas S.  K., Banerjee S. , Bandopadhyay A. , Mondal A. , Chakraborty S.   - (2024)
+
+Method for POC-based detection of pathogenic infection via nucleic acid based testing
+by
+Kedia N., Biswas, S.  K., Banerjee S. , Bandopadhyay A. , Mondal A. , Chakraborty S.   - (2024)
+
+Conferences
+
+Discovery of a highly conserved epitope in the SARS-CoV-2 spike
+by
+Mondal A. West Bengal State Science & Technology Congress 2024  - (2024)
+
+Identification of species-specific adaptation sites in bat influenza virus polymerase
+by
+Banerjee S., De A. , Kedia N. , Mondal A. ASV2021  - (2021)
+
+Specific DNA-Probing Integrated Piecewise Isothermal Nucleic Acid Test (PINAT): Application to the Detection of SARS-CoV-2 infection and beyond
+by
+Kedia N., Banerjee S. , Biswas S.   ., Sarkar R. , De A. , Mitra S. , Roy S. , Bandopadhyay A. , Banerjee I. ,  Goswami R. , Dutta S. , Sarkar M.  C., Chakraborty S. , Mondal A. ASV2021  - (2021)
+
+Molecular signatures in the Bat influenza virus polymerase -determinant of host tropism
+by
+Banerjee S., De A. , Mondal A. Young Investigator Meeting 2020  - (2020)
+
+Workshop
+
+Tracking the mutational hotspots to predict adaptation of bat influenza viruses into non-bat hosts
+by
+Mondal A. IUBMB Focused Meeting on Biochemistry & Molecular Biology of RNA Viruses  - (2022)
+
+Seminars
+
+The Jumping Species: Novel Coronavirus 2019; Replication Cycle & Molecular Targets for Developing Antivirals & Vaccines
+by
+Mondal A. Covid-19: Vaccine and Therapeutics Research  - (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Targeting the Virus -Host Interaction to Setup a High Throughoput Screening Platform for the Identification of Novel Drugs Against Influenza Viruses
+Production of SARS-CoV-2 c-DNA Library with Specific Genome Architecture of Indian Isolates for Subsequent Development of Centralized In-house Repository of Recombinant Antigen and Antibody for COVID-19 Related Research
+Targeting Host Kinases to Develop Antiviral Therapeutics Against Emerging Human Viruses
+COVIRAP Testing During Convocation - 2021
+Identification and Characterization of the Host Kinases Involved in Regulating Influenza B Virus RNA Synthesis and Virus Replication
+Development of Rapid, Low Cost Isothermal Nucleic Acid Testing Devices with Colorimetric Readout
+Unravelling the Molecular Mechanism of Dead-box RNA Helicase 3 (DDX3X) Mediated Regulation of Influenza Virus RNA Synthesis and Virus Life Cycle
+Surface Engineering of Textiles and Soft/Hard Substrates by Impregnation of Metallic Nano-particles Decorated Graphene - An Economical Method to Combat Covid-19 Pandemic
+Comparative Assessment of the Neutralization Efficacy of Indigenous Vaccines against Prevailing Variants of Concerns of SARS-Cov-2 Circulating in India
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+COVIRAP Technology Transfer to Surbhi Satcom Pvt Ltd, a SURBHI Group  Company, Noida-201301, Uttar Pradesh
+Development and Validation of Covid-19 Testing Method and Device
+Development of Point of Care Nucleic Acid test for Detection of Viral Load in Real Time
+In vitro and in Vivo Investigation of the Role of Intrinsically Disordered Regions in the Regulation of HOX Transcription Factor Function
+On-Campus COVIRAP Testing
+Technology Transfer /Licensing for COVIRAP
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Nandita Kedia (2023)
+
+Area of Research:
+Molecular Virology
+
+Thesis Title:
+Identification and Characterization of the Host Factors Regulating Influenza B Virus RNA Synthesis and Virus Life Cycle
+
+
+
+
+
+Saptarshi Banerjee (2023)
+
+Area of Research:
+Molecular Virology
+
+Thesis Title:
+Characterization of Viral and Host Modulators of Influenza Virus RNA Synthesis Machinery using Molecular and Cellular Approaches
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+5
+9
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

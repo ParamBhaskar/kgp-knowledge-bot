@@ -1,0 +1,1409 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Agricultural and Food Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abir Chakravorty
+
+
+
+
+
+Adinpunya Mitra
+
+
+
+
+
+Amey Pathak
+
+
+
+
+
+Ankit Shekhar
+
+
+
+
+
+Ashok Mishra
+
+
+
+
+
+Bhabani Sankar Das
+
+
+
+
+
+Bhupendra M Ghodki
+
+
+
+
+
+Brajesh Kumar Panda
+
+
+
+
+
+Chandranath Chatterjee
+
+
+
+
+
+Damodhara Rao Mailapalli
+
+
+
+
+
+Dibyendu Kamilya
+
+
+
+
+
+Dillip Kumar Swain
+
+
+
+
+
+Gayatri Mishra
+
+
+
+
+
+Gourav Dhar Bhowmick
+
+
+
+
+
+Hari Niwas Mishra
+
+
+
+
+
+Hifjur Raheman
+
+
+
+
+
+Jayeeta Mitra
+
+
+
+
+
+Jayraj P
+
+
+
+
+
+Joydeep Banerjee
+
+
+
+
+
+Kanishka Bhunia
+
+
+
+
+
+Madan Kumar Jha
+
+
+
+
+
+Mohan Das
+
+
+
+
+
+Narendra Singh Raghuwanshi
+
+
+
+
+
+Nirupama Mallick
+
+
+
+
+
+P Srinivasa Rao
+
+
+
+
+
+Peeyush Soni
+
+
+
+
+
+Poulomi Ganguli
+
+
+
+
+
+Praveen Kumar Sappati
+
+
+
+
+
+Prem Prakash Srivastav
+
+
+
+
+
+Prithwiraj Dey
+
+
+
+
+
+Priyabrata Pradhan
+
+
+
+
+
+Punyadarshini Punam Tripathy
+
+
+
+
+
+Rajendra Machavaram
+
+
+
+
+
+Rajendra Singh
+
+
+
+
+
+Rintu Banerjee
+
+
+
+
+
+Ronit Mandal
+
+
+
+
+
+Somsubhra Chakraborty
+
+
+
+
+
+Sridhar Sahoo
+
+
+
+
+
+Subhadip Dey
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rajendra Machavaram
+
+
+
+Associate Professor
+
+Agricultural and Food Engineering
+
+
+
+
+rajendra@agfe.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Vice-Chairperson, Centre of Excellence in Precision Agriculture & Food Nutrition
+
+
+
+Research Areas
+
+
+
+Artificial Intelligence
+
+Numerical Optimization in Non-linear problems
+
+Robotics & Computer-Aided Engineering (CAE)
+
+Evolutionary Algorithms
+
+Machine Design
+
+Precision Agriculture
+
+Structural Health Monitoring
+
+AI, ML, Cognitive Science
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Our group broadly works on design, prototyping and testing of agricultural machines/equipments/implements employed in field preparation, sowing, transplanting, weeding, spraying, harvesting and threshing in cultivation of various crops. We consider the requirement, functionality and strength of the machine in designing; availability of materials and ease of manufacturability in prototyping; and performance evaluation in testing of the designed and developed machines.
+We focus on designing the tractor and its sub-systems, power tillers and Internal Combustion engines as conventional energy as well as Solar, Wind, Biomass and Bio-energy as alternative energy resources for power the agricultural machines. We also apply computers, electronics and robotics in agricultural machines to enhance the productivity and timely operation. Our designs include application of advanced computational and optimization techniques such as artificial intelligence and evolutionary algorithms. Even we consider the engineering factors of Human-Machine-Interaction to reduce the fatigue and to increase the productivity of machine operators.
+Prediction of optimized pretreatment process parameters for biodiesel production using ANN and GA, Predicting the draught requirement of tillage implements in sandy clay loam soil using an artificial neural networks, Improved Radial Basis Function neural networks on structural optimization, damage and crack identification of beam structure, Development of a visual basic program for design of farm implements, Development of a vegetable transplanter with robotic arm for handling paper pot seedlings, Development of a solar energy operated tea shoot harvester, Performance evaluation of emulsified diesel fueled engine, Optimization of operating parameters of seed planters with maximum cell fill using ANN-PSO technique, CFD simulation of Savonius-Davis wind turbine for maximum power extraction, Three Dimensional Kinematic analysis of Three Point Hitch System and Steering System of a Tractor, Recognition of matured tomatoes in field using machine vision technique are some of our team research studies.
+
+
+All Publications
+
+
+Smart solutions for capsicum Harvesting: Unleashing the power of YOLO for Detection, Segmentation, growth stage Classification, Counting, and real-time mobile identification
+by
+Paul A., Machavaram R., Ambuj, Kumar D., Nagar H.  Computers and Electronics in Agriculture 219 - (2024)
+
+A Comprehensive Review of Sustainable Soil Organic Growing Media for Mat-Type Paddy Seedling Nurseries Under Indian Agronomical Condition
+by
+Choudhary V., Machavaram R.  Journal of Soil Science and Plant Nutrition  - (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+AI-enabled UAV for Disease Identification and Control in Cotton
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Centre of Excellence for Digital Farming Solutions for Enhancing Productivity by Robots, Drones and AGVs
+National Agricultural Higher Education Project (NAHEP)
+CFD-Driven Design Optimization of Centrifugal Aerators for Enhanced Water Aeration Efficiency
+TEXMO INDUSTRIES
+Design and Development of Smart Machines for Agricultural and Other Applications
+TRICKSHOT SOLUTIONS PRIVATE LIMITED
+Training and Capacity Building on Use of Advanced Technologies in Precision Agriculture and Agricultural Mechanization
+National Committee on Precision Agriculture
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Disease Detection and Effective Control using Versatile UAVs and UGVs in Apple Orchard
+ICAR
+PFDC Project
+The Director of Horticulture Department of Food Processing Industries  and  Horticulture
+PFDC Project
+The Director of Horticulture Department of Food Processing Industries  and  Horticulture
+Smart and Sustainable Water Infrastructure - Management of Water Distribution Network using GIS and Hydraulic Modelling and the Journey to Smart Systems
+Scheme for Promotion of Academic and Research Collaboration (SPARC), Apex Committee of SPARC, Ministry of Education
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Ambuj
+
+Area of Research:
+Path Planning Optimization for Agricultural Applications
+
+
+
+
+
+Arundhati Boruah
+
+Area of Research:
+Data Driven Precision Agriculture
+
+
+
+
+
+Ayan Paul
+
+Area of Research:
+Robotic Harvester under Controlled Environment
+
+
+
+
+
+Basani Nagaraj
+
+Area of Research:
+AI enabled Drone Assisted Crop Sprayer
+
+
+
+
+
+Pooja Verma
+
+Area of Research:
+Computer Vision and Machine Learning Applications for Crop Maturity Determination
+
+
+
+
+
+Ravi Shankar Singh
+
+Area of Research:
+Design and Development of Agricultural Machines
+
+
+
+
+
+Sudhir Karale
+
+Area of Research:
+Food Process Engineering
+
+
+
+MS
+Students
+
+
+
+Nuha Mohammed Adelkhier Elshiakh
+
+Area of Research:
+Agricultural machinery
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Advancing capsicum detection in night-time greenhouse environments using deep learning models: Comparative analysis and improved zero-shot detection through fusion with a single-shot detector
+by
+Paul A., Machavaram R. Franklin Open 10 - (2025)
+
+Intelligent path planning for autonomous ground vehicles in dynamic environments utilizing adaptive Neuro-Fuzzy control
+by
+Ambuj, Machavaram R. Engineering Applications of Artificial Intelligence 144 - (2025)
+
+Assessment of sensor driven automatic smart soil and paddy seed metering mechanisms using artificial intelligence for paddy nurseries
+by
+Choudhary V., Machavaram R., Patidar P., Singh G., Singh N., Kumawat L. Smart Agricultural Technology 10 - (2025)
+
+Assessment of sensor-based automatic smart watering unit for paddy nurseries under Indian perspective
+by
+Choudhary V., Machavaram R., Singh N., Nagar H. Smart Agricultural Technology 8 - (2024)
+
+AI-based engine performance prediction cum advisory system to maximise fuel efficiency and field performance of the tractor for optimum tillage
+by
+Nagar H., Machavaram R., Kulkarni P., Soni P. Systems Science and Control Engineering 12 - (2024)
+
+Investigating the performance of a perforated pooled circular stepped cascade aeration system for intensive aquaculture
+by
+Roy S.M., Machavaram R., Pareek C.M., Kim T. Heliyon 10 - (2024)
+
+Neuromorphic computing spiking neural network edge detection model for content based image retrieval
+by
+Pathak A., Machavaram R. Network: Computation in Neural Systems  1-31 (2024)
+
+Neuromorphic computing spiking neural network edge detection model for content based image retrieval
+by
+Ambuj, Machavaram R. Network: Computation in Neural Systems  - (2024)
+
+An integrated cloud system based serverless android app for generalised tractor drawbar pull prediction model using machine learning
+by
+Nagar H., Machavaram R., Ambuj, Soni P., Saha S., Bose T.S.C. Systems Science and Control Engineering 12 - (2024)
+
+Prediction of viscoelastic properties of peanut-based 3D printable food ink
+by
+Kadival A., Mitra J., Kaushal M., Machavaram R. Journal of Texture Studies 55 - (2024)
+
+An IoT-enabled penetrometer with constant-rate penetration for accurate measurement of soil cone index
+by
+Mahore V., Soni P., Patidar P., Machavaram R. Cogent Engineering 11 - (2024)
+
+Smart solutions for capsicum Harvesting: Unleashing the power of YOLO for Detection, Segmentation, growth stage Classification, Counting, and real-time mobile identification
+by
+Paul A., Machavaram R., Ambuj, Kumar D., Nagar H. Computers and Electronics in Agriculture 219 - (2024)
+
+Design and development of a peduncle-holding end effector for robotic harvesting of mango
+by
+Ranjan A., Machavaram R., Patidar P. Cogent Engineering 11 - (2024)
+
+3D printing of rice starch incorporated peanut protein isolate paste: Rheological characterization and simulation of flow properties
+by
+Mitra J., Machavaram R. , Kaushal M. Innovative Food Science & Emerging Technologies 94 103669- (2024)
+
+3D printing of rice starch incorporated peanut protein isolate paste: Rheological characterization and simulation of flow properties
+by
+Kadival A., Mitra J., Machavaram R., Kaushal M. Innovative Food Science and Emerging Technologies 94 - (2024)
+
+Machine learning-based draft prediction for mouldboard ploughing in sandy clay loam soil
+by
+Mahore V., Soni P., Paul A., Patidar P., Machavaram R. Journal of Terramechanics 111 31-40 (2024)
+
+Design of an adjustable chassis for a track type combine harvester
+by
+Paul A., Machavaram R. Cogent Engineering 11 - (2024)
+
+Design of an adjustable chassis for a track type combine harvester
+by
+Paul A., Machavaram R. Cogent Engineering 11 1-16 (2024)
+
+Development and implementation of a raspberry Pi-based IoT system for real-time performance monitoring of an instrumented tractor
+by
+Mahore V., Soni P., Patidar P., Nagar H., Chouriya A., Machavaram R. Smart Agricultural Technology 9 - (2024)
+
+Development and Testing of a Small-Scale Fish Filleting Machine for an Indian Major Carp, Rohu (Labeo rohita)
+by
+P J., Machavaram R. Journal of Aquatic Food Product Technology  1-18 (2024)
+
+Cloud-driven serverless framework for generalised tractor fuel consumption prediction model using machine learning
+by
+Nagar H., Machavaram R., Ambuj R., Soni P., Mahore V., Patidar P. Cogent Engineering 11 - (2024)
+
+Advanced segmentation models for automated capsicum peduncle detection in night-time greenhouse environments
+by
+Paul A., Machavaram R. Systems Science and Control Engineering 12 - (2024)
+
+Reinforcement learning particle swarm optimization based trajectory planning of autonomous ground vehicle using 2D LiDAR point cloud
+by
+Ambuj, Nagar H., Paul A., Machavaram R., Soni P. Robotics and Autonomous Systems 178 - (2024)
+
+Optimizing energy expenditure in agricultural autonomous ground vehicles through a GPU-accelerated particle swarm optimization-artificial neural network framework
+by
+Ambuj, Machavaram R. Cleaner Energy Systems 9 - (2024)
+
+Multi-objective optimization of seeding performance of a pneumatic precision seed metering device using integrated ANN-MOPSO approach
+by
+Pareek C.M., Tewari V.K., Machavaram R. Engineering Applications of Artificial Intelligence 117 - (2023)
+
+A Comprehensive Review of Sustainable Soil Organic Growing Media for Mat-Type Paddy Seedling Nurseries Under Indian Agronomical Condition
+by
+Choudhary V., Machavaram R. Journal of Soil Science and Plant Nutrition  - (2023)
+
+Detection of Coconut Clusters Based on Occlusion Condition Using Attention-Guided Faster R-CNN for Robotic Harvesting
+by
+Divyanth L.G., Soni P., Pareek C.M., Machavaram R., Nadimi M., Paliwal J. Foods 11 - (2022)
+
+Multi-objective optimization of seeding performance of a pneumatic precision seed metering device using integrated ANN-MOPSO approach
+by
+Pareek C. M., Tewari V.  K., Machavaram R. Engineering Applications of Artificial Intelligence 117 01-19 (2022)
+
+An image processing approach for measurement of chili plant height and width under field conditions
+by
+Gupta C., Tewari V.K., Machavaram R., Shrivastava P. Journal of the Saudi Society of Agricultural Sciences 21 171-179 (2022)
+
+Evaluation of a Laboratory-based Prototype of a Comb-type Picking Mechanism for Chili Pepper Harvester
+by
+Gupta C., Tewari V.K., Machavaram R. Journal of Biosystems Engineering 47 69-78 (2022)
+
+Need of Automation in Paddy Nurseries for Raising Paddy Seedlings in India: a Review
+by
+Choudhary V., Machavaram R. Journal of Biosystems Engineering  1-14 (2022)
+
+Need of Automation in Paddy Nurseries for Raising Paddy Seedlings in India: a Review
+by
+Choudhary V., Machavaram R. Journal of Biosystems Engineering 47 209-222 (2022)
+
+Applications of gravity aeration system in aquaculture a systematic review
+by
+Roy S.M., Tanveer M., Machavaram R. Aquaculture International  - (2022)
+
+Image-to-Image Translation-Based Data Augmentation for Improving Crop/Weed Classification Models for Precision Agriculture Applications
+by
+Divyanth L.G., Guru D.S., Soni P., Machavaram R., Nadimi M., Paliwal J. Algorithms 15 - (2022)
+
+Economic feasibility study of aerators in aquaculture using life cycle costing (LCC) approach
+by
+Roy S.M., Machavaram R., Moulick S., Mukherjee C.K. Journal of Environmental Management 302 - (2022)
+
+Optimizing the aeration performance of a perforated pooled circular stepped cascade aerator using hybrid ANN-PSO technique
+by
+Roy S.M., Pareek C.M., Machavaram R., Mukherjee C.K. Information Processing in Agriculture  - (2021)
+
+Optimizing the seed-cell filling performance of an inclined plate seed metering device using integrated ANN-PSO approach
+by
+Pareek C. M., Tewari V.  K., Machavaram R. ,  B.  N. Artificial Intelligence in Agriculture 5 1-12 (2021)
+
+Diversified aeration facilities for effective aquaculture systems a comprehensive review
+by
+Roy S.M., Jayraj P., Machavaram R., Pareek C.M., Mal B.C. Aquaculture International 29 1181-1217 (2021)
+
+Diversified aeration facilities for effective aquaculture systems a comprehensive review
+by
+Roy S. M., P J. , Machavaram R. , Pareek C.  M. Aquaculture International 29 - (2021)
+
+Performance of a diesel engine with water emulsified diesel prepared with optimized process parameters
+by
+Kumar N., Raheman H. , Machavaram R. International Journal of Green Energy 16 687-701 (2019)
+
+Measurement of Morphometric Dimensions and Mechanical Properties of Rohu Fish for Design of Processing Machines
+by
+Jayraj P., Machavaram R. , Sahu  . , Paradkar V. Journal of Aquatic Food Product Technology 28 150-164 (2019)
+
+Measurement of Morphometric Dimensions and Mechanical Properties of Rohu Fish for Design of Processing Machines
+by
+P J., Machavaram R. , Sahu G. , Paradkar V. Journal of Aquatic Food Product Technology 28 150-164 (2019)
+
+Measurement of Morphometric Dimensions and Mechanical Properties of Rohu Fish for Design of Processing Machines
+by
+Jayraj P., Machavaram R., Sahu G., Paradkar V. Journal of Aquatic Food Product Technology 28 150-164 (2019)
+
+Measurement of Morphometric Dimensions and Mechanical Properties of Rohu Fish for Design of Processing Machines
+by
+P. J., Machavaram R. , Sahu G. , Paradkar V. Journal of aquatic food product technology 28 150-164 (2019)
+
+Injection molding process optimization of a bi-aspheric lens using hybrid artificial neural networks (ANNs) and particle swarm optimization (PSO)
+by
+Bensingh R. J., Machavaram R. , Boopathy S.  R., Jebaraj C. Measurement 134 359-374 (2019)
+
+Injection molding process optimization of a bi-aspheric lens using hybrid artificial neural networks (ANNs) and particle swarm optimization (PSO)
+by
+Bensingh R.J., Machavaram R., Boopathy S.R., Jebaraj C. Measurement: Journal of the International Measurement Confederation 134 359-374 (2019)
+
+Injection molding process optimization of a bi-aspheric lens using hybrid artificial neural networks (ANNs) and particle swarm optimization (PSO)
+by
+Bensingh R., Machavaram R. , Boopathy S. , Jebaraj C. Measurement 134 359-374 (2019)
+
+Computer Aided Design of Farm Implements using Visual Basic Programming
+by
+Sahu R., Machavaram R. , Lal G. International Journal of Agriculture Sciences 11 8895-8898 (2019)
+
+Combustion Behaviour of Diesel Engine Operated with Water Emulsified Diesel
+by
+Kumar N., Machavaram R. , Raheman H. Journal of Scientific Research & Reports 15 01-08 (2017)
+
+Improved Complex-valued Radial Basis Function (ICRBF) neural networks on multiple crack identification
+by
+Machavaram R., K S. pplied Soft Computing 28 285-300 (2015)
+
+System identification of a composite plate using hybrid response surface methodology and particle swarm optimization in time domain
+by
+Athi Sankar P., Machavaram R. , Shankar K. Measurement 55 499-511 (2014)
+
+Prediction of particle damping parameters using RBF neural network
+by
+Veeramuthuvel P., Shankar K. , Sairajan K. , Machavaram R. P Veeramuthuvel, K Shankar, KK Sairajan, R Machavaram Procedia Materials Science  335-344 (2014)
+
+Damage Identification of Multimember Structure using Improved Neural Networks
+by
+Machavaram R., K. S. International Journal of Manufacturing, Materials, and Mechanical Engineering (IJMMME) 3 57-75 (2013)
+
+Identification of crack in a structural member using improved radial basis function (IRBF) neural networks
+by
+Machavaram R., K S. International Journal of Intelligent Computing and Cybernetics 6 182-211 (2013)
+
+Joint damage identification using Improved Radial Basis Function (IRBF) networks in frequency and time domain
+by
+Machavaram R., K. S. Applied Soft Computing 13 3366-3379 (2013)
+
+Structural damage identification using improved RBF neural networks in frequency domain
+by
+Machavaram R., K. S. Advances in Structural Engineering 15 1689-1703 (2012)
+
+Biodiesel production from mixture of mahua and simarouba oils with high free fatty acids
+by
+Jena P. C., Raheman H. , G.v. P. , Machavaram R. Biomass and bioenergy 34 1108-1116 (2010)
+
+Predicting the draught requirement of tillage implements in sandy clay loam soil using an artificial neural network
+by
+Roul A., Raheman H. , Pansare M.  S., Machavaram R. Biosystems engineering 104 476-485 (2009)
+
+Prediction of optimized pretreatment process parameters for biodiesel production using ANN and GA
+by
+Machavaram R., Jena P.  C., Raheman H. Fuel 88 868-875 (2009)
+
+Patent
+
+Smart harvester for agri produces from trees, plantations etc like fruits and the like including mango
+by
+Ranjan A., Machavaram R. , Patidar P. , Singh N. , Choudhary  V. , Nagar   .   - (2024)
+
+An Adaptive and Adjustable Robotic Gripper for handling fruits and vegetables
+by
+Das S., Machavaram R. , Paul A.   - (2024)
+
+A small-scale fish filleting machine
+by
+P J., Machavaram R. , Rao P.  S.   - (2024)
+
+FISH FILLETING MACHINE
+by
+P J., Machavaram R. , Sahu G.   - (2024)
+
+A portable constant-rate, IoT based Cone Penetrometer
+by
+Soni P., Machavaram R. , Mahore V. , Patidar P.   - (2023)
+
+A System for Automated Paddy Seedling Mat Preparation on Paddy Seedling Trays and Stacking
+by
+Soni P., Machavaram R. , Choudhary V. , Patidar P. , Ranjan A.   - (2023)
+
+INDEXING SYSTEM AND METHOD THEREOF FOR AUTOMATIC SINGULATION AND FEEDING OF FLAT TRAYS ONE BY ONE FROM A STACK OF FLAT TRAYS
+by
+Choudhary V., Machavaram R. , Ranjan A. , Singha S.   - (2023)
+
+Conferences
+
+Cotton Growth Stages Detection Using Fine-Tuned YOLOv8 Deep Learning Model
+by
+Verma P., Paul A., MacHavaram R., Bhattacharya M. ACM International Conference Proceeding Series  20-25 (2024)
+
+Intelligent cotton ball maturity prediction model for smart agriculture
+by
+Verma P., Kaur G., Machavaram R., Bhattacharya M. AIP Conference Proceedings 2919 - (2024)
+
+Utilizing Fine-Tuned YOLOv8 Deep Learning Model for Greenhouse Capsicum Detection and Growth Stage Determination
+by
+Paul A., Ambuj, Nagar H., MacHavaram R. 7th International Conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud), I-SMAC 2023 - Proceedings  649-656 (2023)
+
+A Data-Driven Approach to Forecast Engine Torque of an Agricultural Tractor Across Varied Operational Range Using Machine Learning
+by
+Nagar H., MacHavaram R., Paul A., Soni P., Mahore V., Chouriya A., Ambuj 2023 2nd International Conference on Futuristic Technologies, INCOFT 2023  - (2023)
+
+Elevating Paddy Crop Health Monitoring: A Vision Transformer Approach with Comparative Analysis
+by
+Boruah A., Das S.  K., Machavaram R. International Conference on Systems and Technologies for Smart Agriculture (ICSTA 2023)  - (2023)
+
+In-field Chilli Crop Disease Detection Using YOLOv5 Deep Learning Technique
+by
+Mayalekshmi K.M., Ranjan A., Machavaram R. 2023 IEEE 8th International Conference for Convergence in Technology, I2CT 2023  - (2023)
+
+Detection and Localisation of Farm Mangoes using YOLOv5 Deep Learning Technique
+by
+Ranjan A., MacHavaram R. 2022 IEEE 7th International conference for Convergence in Technology, I2CT 2022  - (2022)
+
+Detection and Localisation of Farm Mangoes using YOLOv5 Deep Learning Technique
+by
+Ranjan A., Machavaram R. IEEE 7th I2CT India, 07th-09th April 2022  - (2022)
+
+Application of Artificial Intelligence for Fuel Consumption Prediction of a Tractor in Different Operating Conditions
+by
+Nagar H., MacHavaram R. 2022 IEEE 7th International conference for Convergence in Technology, I2CT 2022  - (2022)
+
+Application of Artificial Intelligence for Fuel Consumption Prediction of a Tractor in Different Operating Conditions
+by
+Nagar H., Machavaram R. IEEE 7th I2CT India, 07th-09th April 2022  - (2022)
+
+Multi-Objective Design Optimization of a Three Phase Squirrel Cage Induction Motor for Electric Propulsion System using Genetic Algorithm
+by
+Gupta A., Machavaram R. , Kshatriya T. , Ranjan S. IEEE International Conference on Smart Technologies for Power, Energy and Control (STPEC) 2020  1-6 (2020)
+
+Copyright
+
+FuelForecast RF: Cloud-Connected App for Real-Time Tractor Fuel Consumption Prediction using Random Forest
+by
+A., Soni P. , Machavaram R. , Nagar H.   - (2023)
+
+FuelPredx: Cloud-Connected App for Real-Time Forecasting of Tractor Fuel Consumption using Decision Trees
+by
+Machavaram R., Soni P. , Nagar H. , Pathak A.   - (2023)
+
+FuelSmartWeb: Cloud-Integrated Online Software for Real-time Tractor Fuel Consumption Forecasting using Random Forest
+by
+A., Machavaram R. , Soni P. , Nagar H.   - (2023)
+
+TracDraft: Cloud-centric Serverless Package for Transient Draft prediction of Tractor
+by
+Choudhary V., Machavaram R. ,  A. , Soni P. , Ranjan A. , Nagar H.   - (2023)
+
+TrackFuel: Cloud-Infused Web Software for Real-time Tractor Fuel Consumption Prediction using Multiple Linear Regression
+by
+A., Nagar H. , Soni P. , Machavaram R.   - (2023)
+
+TracPredX: Cloud-enabled Serverless tool for Transient Engine Torque Prediction of Autonomous Tractor
+by
+Ranjan A., Nagar H. ,  A. , Machavaram R. , Choudhary V. , Soni P.   - (2023)
+
+TracPTO: Cloud-driven Serverless Architecture for real-time Engine PTO power prediction of Tractor
+by
+Nagar H., Machavaram R. , Soni P. ,  A.   - (2023)
+
+TracTorq: Cloud-connected Serverless Solution for Instantaneous Engine Torque Prediction of Autonomous Tractor
+by
+A., Machavaram R. , Soni P. , Nagar H.   - (2023)
+
+Book Chapter/Section
+
+Water emulsified diesel and its performance in IC engine
+by
+Kumar N., Machavaram R. , Raheman H. Precision Farming and Resource Management  81-91 (2016)
+
+Edited Volume
+
+POWER AND MACHINERY SYSTEMS
+by
+Tewari V. K., Raheman H. , V T.  E., Machavaram R. Precision Farming and Resource Management  3-92 (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Design and Development of a Coconut Testa (Brown Meal) Peeling Machine (Coconut Paring Machine)
+Effect of Mechanisation Level on Productivity, Energy and Economics of Small Size Farm (One Hectare)
+Optimal In-field Laser Land Leveling Operation for Equal Cut-Fill Ratio and Minimum Travel Path using Particle Swarm Optimization
+Vision Guided AI Enabled Robotic Apple Harvester
+Vision Guided AI Enabled Robotic Apple Harvester
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of a Vegetable Transplanter with Robotic Arm for Metering of Pot Seedlings
+Development of Solar Energy Operated Agricultural Machinery for Paddy Crop
+Drudgery Reducing Machines for FPO in Purulia - Jhalda Agro Producer Company Ltd.
+Druggery Reducing Machines for SHGS in Jharkhand State of India
+Establishment of TIH on AI and ML for ICPS
+Evaluation of District Skill Development Planning (DSDP) Awards under SANKALP Programme of MSDE
+PRECISION FARMING DEVELOPMENT CENTRE
+Resolving Gaps in Scaling up of Millet Value Chain for Technical Backstopping Micro Units under PMFME
+Rural Spatial Planning in Gram Panchayats
+Rural Technology Action Group Eastern India [RuTAG-E] Phase-2
+Rural Technology Product Development to TSCST
+Synthesis of Steviosides from Stevia and its Application in Development of Low Calorie Grapefruit Jam
+Testing of Farm Tyres (Birla)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Ranjan (2025)
+
+Area of Research:
+Solar Energy Operated Equipment for Horticultural Crops
+
+Thesis Title:
+Remotely Operated Fully Automatic Smart Mango Harvester
+
+
+
+
+
+Bhavya B (2024)
+
+Area of Research:
+Food Process Engineering
+
+Thesis Title:
+Automation of Crack Detection and Grading of Chicken Eggs Using Computer Vision and Robotics
+
+
+
+
+
+Chaitanya Madhaw Pareek (2024)
+
+Area of Research:
+Precision Agriculture and Farm Mechanization
+
+Thesis Title:
+Development of An Electronically Controlled Precision Planter (E-Planter) for Cotton Crop
+
+
+
+
+
+Chanchal Gupta (2024)
+
+Area of Research:
+Precision Agriculture
+
+Thesis Title:
+Design and Development of a Self-Propelled Chili Pepper Harvester
+
+
+
+
+
+Harsh Nagar (2025)
+
+Area of Research:
+Artificial Intelligence Applications in Agricultural Mechanisation
+
+Thesis Title:
+An AI-IoT Based Real-Time Tractor Engine and Field Performance Monitoring cum Advisory System for Optimum Tillage
+
+
+
+
+
+Jayraj P (2021)
+
+Area of Research:
+Aquaculture Equipment Development
+
+Thesis Title:
+Development of a Small-scale Fish Filleting Machine for Rohu (Labeo rohita) Fish
+
+
+
+
+
+Neeraj Kumar (2019)
+
+Area of Research:
+Energy from biofuels
+
+Thesis Title:
+Cerium Oxide Nanoparticles Added Water Emulsified Mahua Biodiesel Blend and its Performance in Diesel Engine
+
+
+
+
+
+Subha Manash Roy (2023)
+
+Area of Research:
+Aeration System
+
+Thesis Title:
+Development of an Efficient Perforated Pooled Circular Stepped Cascade (PPCSC) Aeration System for Sustainable Aquaculture
+
+
+
+
+
+Vinod Choudhary (2024)
+
+Area of Research:
+Design and Development of Agricultural Machines
+
+Thesis Title:
+Design and Development of a Fully Automatic Paddy Seedling Mat Preparing Machine
+
+
+
+MS
+Students
+
+
+
+William Wachira Mwangi (2025)
+
+Area of Research:
+Computer aided design of Agricultural Machines
+
+Thesis Title:
+Design and Development of a Robotic Arm Gripper for Transplanting Tomato Seedlings
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+0
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

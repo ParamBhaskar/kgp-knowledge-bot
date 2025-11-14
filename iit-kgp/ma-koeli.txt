@@ -1,0 +1,1344 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mathematics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adrijit Goswami
+
+
+
+
+
+Apurba Das
+
+
+
+
+
+Arindam Banerjee
+
+
+
+
+
+Bappaditya Bhowmik
+
+
+
+
+
+Bodhayan Roy
+
+
+
+
+
+Buddhananda Banerjee
+
+
+
+
+
+Chandal Nahak
+
+
+
+
+
+Debapriya Biswas
+
+
+
+
+
+Debjani Chakraborty
+
+
+
+
+
+Dipankar Ghosh
+
+
+
+
+
+G P Raja Sekhar
+
+
+
+
+
+Geetanjali Panda
+
+
+
+
+
+Gnaneshwar Nelakanti
+
+
+
+
+
+Hari Shankar Mahato
+
+
+
+
+
+Husney Parvez Sarwar
+
+
+
+
+
+Kamalakshya Mahatab
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+
+
+Mithun Bhowmik
+
+
+
+
+
+Mousumi Mandal
+
+
+
+
+
+Naveen Kumar Garg
+
+
+
+
+
+Nitin Gupta
+
+
+
+
+
+P V S N Murthy
+
+
+
+
+
+Pawan Kumar
+
+
+
+
+
+Prateep Chakraborty
+
+
+
+
+
+Pratima Panigrahi
+
+
+
+
+
+Rajni Kant Pandey
+
+
+
+
+
+Ramakrishna Nanduri
+
+
+
+
+
+Ratna Dutta
+
+
+
+
+
+Rupanwita Gayen
+
+
+
+
+
+Somesh Kumar
+
+
+
+
+
+Somnath Bhattacharyya
+
+
+
+
+
+Soumitra Ghara
+
+
+
+
+
+Soumyarup Banerjee
+
+
+
+
+
+Sourav Mukhopadhyay
+
+
+
+
+
+Swanand Ravindra Khare
+
+
+
+
+
+Swarup Kumar Panda
+
+
+
+
+
+T Raja Sekhar
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Koeli Ghoshal
+
+
+
+Professor
+
+Mathematics
+
+
++91-3222-283666
+
+
+koeli@maths.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Mechanics of Sediment Transport
+
+Mathematical Modeling of Fluid Flow
+
+Turbulent flow in open channels
+
+Transport in ice-covered channel
+
+Fractional advection-diffusion equation
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Transportation of sediment particles in a turbulent flow over erodible beds in open channels is a fundamental aspect of hydraulic engineering
+.
+Understanding the distribution of velocity and sediment concentration is essential for revealing the underlying mechanisms of sediment transport in natural rivers and man made channels.
+Our work focuses on open channel turbulent flows and involves the development of mathematical models for the vertical distribution of fluid velocity, suspended sediment concentration and grain-size distribution over erodible beds considering several turbulent features like mixing length, hindered settling, stratification and some others. The developed models are validated against experimental and field data available in existing literature.
+In addition to the above, we formulate analytical expressions for key sediment transport parameters, such as
+
+bed-load layer thickness and settling velocity, which are critical inputs for solving the governing equations that describe turbulent flow and sediment dynamics.
+We also address the solution of governing equations using semi-analytical techniques. Notably, the Homotopy Analysis Method (HAM) has been effectively employed to solve nonlinear differential equations arising from sediment-laden flow problems. Alongside HAM, conventional numerical methods are also used where appropriate. Apart from this, In contrast to many existing studies that rely on the traditional advection–diffusion equation (ADE), we develop models that account for non-local effects and time memory by employing a space-fractional and/or time-fractional advection–diffusion equation (fADE).
+In addition to open channel flows, our research also extends to ice-covered channels, which are common in high-latitude and high-altitude regions during extended winter periods. The presence of ice cover transforms the flow
+
+regime from an open channel to a closed conduit-like flow, significantly altering the turbulence structure and sediment transport dynamics. Under these conditions, we study the spatio-temporal distribution of suspended sediment concentration, where the concentration varies with both spatial coordinates and time.
+
+
+
+All Publications
+
+
+Mathematical Modelling of Streamwise Velocity Profile in Open Channels Using Tsallis Entropy
+by
+Kumbhakar M., Ray R.  K., Chakrabarty S.  K., Ghoshal K. , Singh V.  P.  Communications in Nonlinear Science and Numerical Simulation 94 - (2021)
+
+Hydrodynamic interaction in suspended sediment distribution of open channel turbulent flow
+by
+Pal D., Ghoshal K.  Applied Mathematical Modeling  - (2017)
+
+Unsteady two-dimensional suspended sediment transport in open channel flow subject to deposition and re-entrainment
+by
+Debnath S., Ghoshal K. , Kumar J.  Journal  of Engineering Mathematics 126 1-13 (2021)
+
+Two-dimensional distribution of streamwise velocity in open channel flow using maximum entropy principle: Incorporation of additional constraints based on conservational laws,
+by
+Kumbhakar M., Ghoshal K. , Singh V.  P.  Computer Methods in Applied Mechanics and Engineering 361 - (2020)
+
+Distribution of sediment concentration in Debris flow using Renyi entropy
+by
+Ghoshal K., Singh V.  P., Kumbhakar M.  Physica A: Statistical Mechanics and its applications 521 267-281 (2019)
+
+An entropy based model for velocity-dip-position
+by
+Kundu S., Ghoshal K.  Journal of Environmental Informatics (International Society for Environmental Information Sciences) 33 113-128 (2019)
+
+Reinvestigation on mixing length in an open channel turbulent flow
+by
+Kundu S., Kumbhakar M. , Ghoshal K.  Acta Geophysica 382 2297-2304 (2018)
+
+An explicit analytical expression for bed-load layer thickness based on maximum entropy principle
+by
+Kumbhakar M., Kundu S. , Ghoshal K.  Physics Letters A 382 2297-2304 (2018)
+
+Vertical Sediment Concentration Distribution in High-Concentrated Flows: An Analytical Solution Using Homotopy Analysis Method
+by
+Kumbhakar M., Saha J. , Ghoshal K. , Kumar J. , Singh V.  P.  Communications in Theoretical Physics 70 367-378 (2018)
+
+Suspended Sediment Concentration and Discharge in Open Channels using Renyi Entropy
+by
+Ghoshal K., Kumbhakar M. , Singh V.  P.  Journal of Hydrologic Engineering (ASCE) 23 - (2018)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Bhabatosh Kanungo
+
+Area of Research:
+Mathematical modelling of sediment transport problems
+
+
+
+
+
+Sandipan Paul
+
+Area of Research:
+Sediment transport in open channel
+
+
+
+
+
+Sayani Bar
+
+Area of Research:
+Transport dynamics of sediments and solutes
+
+
+
+
+
+Sweta Narayan Sahu
+
+Area of Research:
+Mathematical modelling of turbulent channel flow and sediment transport process
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Dist. Woman in Science (VIWA)
+
+Young Scientist (DST)
+
+Top teaching feedback(2016-17)
+
+Top teaching feedback(2015-16)
+
+Top teaching feedback(2014-15)
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Simultaneous study of sediment concentration and fluid velocity in an ice-covered channel
+by
+Sahu S. N., Ghoshal K. Cold Regions Science and Technology 241 - (Accepted/In-Press)
+
+Distribution of suspended sediment in open channel turbulent flow through space-time fractional ADE
+by
+Kumar A., Ghoshal K. Communications in Nonlinear Science and Numerical Simulation  - (Accepted/In-Press)
+
+Unsteady two-dimensional concentration distribution in an ice-covered channel with temperature dependent settling velocity
+by
+Sahu S. N., Bakli C. , Ghoshal K. Physics of Fluids 37 - (2025)
+
+Semi-analytical solution of unsteady one-dimensional sediment transport model through time fractional ADE
+by
+Kumar A., Sahu S.  N., Ghoshal K. Zeitschrift für Angewandta Mathematik und Physik ZAMP (Journal of Applied Mathematics and Physics) 76, Article No 44 1-18 (2025)
+
+Analytical and numerical investigation of suspended sediment concentration profiles in an ice-covered channel using the time-fractional  advection diffusion equation
+by
+Sahu S. N., Hossain S. , Gualtieri C. , Ghoshal K. Journal of Engineering Mechanics 151 1-23 (2025)
+
+Grain-size distribution in suspension through open channel turbulent flow with space-fractional ADE
+by
+Kumar A., Sen S. , Kundu S. , Ghoshal K. Physica A: Statistical Mechanics and its Applications 657 - (2025)
+
+Unsteady suspended sediment distribution in an ice-covered channel through fractional advection-diffusion equation
+by
+Sahu S. N., Sen S. , Hossain S. , Ghoshal K. Journal of Engineering Mathematics 147 - (2024)
+
+Unsteady two-dimensional distribution of suspended sediment transport in open channels
+by
+Kumar A., Sen S. , Hossain S. , Ghoshal K. Environmental Fluid Mechanics 24 651-674 (2024)
+
+Sediment transport in ice covered channel under non equilibrium condition
+by
+Sahu S. N., Hossain S. , Sen S. , Ghoshal K. Environmental Earth Sciences 83 1-15 (2024)
+
+Study of steady two-dimensional advection-diffusion equation with stratification using second-kind shifted Chebyshev polynomials
+by
+Sen S., Ghoshal K. , Pu J.  H. Engineering with Computers  - (2024)
+
+Grain-size distribution in suspension under non-equilibrium condition
+by
+Kumar A., Hossain S. , Sen S. , Mohan S. , Ghoshal K. International Journal of Sediment Research 39 174-194 (2024)
+
+A model for coupled fluid velocity and suspended sediment concentration in an unsteady stratified turbulent flow through open channel
+by
+Sen S., Kundu S. , Absi R. , Ghoshal K. Journal of Engineering Mechanics 149 1-20 (2023)
+
+Unsteady numerical simulation of suspended load in relation to grain-size distribution
+by
+Hossain S., Mohan S. , Ghoshal K. , Dhar A. Environmental Earth Sciences 82 1-18 (2023)
+
+Combined impact of density stratification and hindered settling on non-equilibrium suspended sediment transport in open channel flows
+by
+Hossain S., Sen S. , Ghoshal K. , Dhar A. Journal of Hydrologic Engineering 28 1-18 (2023)
+
+Two-dimensional distribution of stream-wise mean velocity in turbulent flow with effect of suspended sediment concentration
+by
+Kundu S., Sen S. , Mohan S. , Ghoshal K. Environmental Fluid Mechanics 22 133-158 (2022)
+
+Generalized non-equilibrium suspended sediment transport model with hindered settling effect for open channel flows
+by
+Hossain S., Singh G. , Dhar A. , Ghoshal K. Journal of Hydrology 612 1-15 (2022)
+
+Direct derivation of streamwise velocity from RANS equation in an unsteady non-uniform open channel flow
+by
+Jain P., Kundu S. , Ghoshal K. , Absi R. Journal of Engineering Mechanics 148 - (2022)
+
+Semi-analytical solution for non-equilibrium suspended sediment transport in open channels with concentration-dependent settling velocity
+by
+Kumbhakar M., Mohan S. , Ghoshal K. , Kumar J. , Singh V.  P. Journal of Hydrologic Engineering 27 - (2022)
+
+Distribution of non-uniform particles in an open channel flow from the concept of mixing length
+by
+Sen S., Hossain S. , Ghoshal K. Sedimentary Geology 440 1-14 (2022)
+
+Application of Homotopy Analysis Method to the determination of vertical concentration distribution with shear-induced diffusivity
+by
+Jain P., Kumbhakar M. , Ghoshal K. Engineering with Computers 38 2609-2628 (2022)
+
+Non-linear partial differential equation for unsteady vertical distribution of suspended sediments in open channel flows: Effects of hindered settling and concentration-dependent mixing length
+by
+Ghoshal K., Jain P. , Absi R. Journal of Engineering Mechanics 148 - (2022)
+
+Mathematical Modelling of Streamwise Velocity Profile in Open Channels Using Tsallis Entropy
+by
+Kumbhakar M., Ray R.  K., Chakrabarty S.  K., Ghoshal K. , Singh V.  P. Communications in Nonlinear Science and Numerical Simulation 94 - (2021)
+
+An explicit expression for velocity profile in presence of secondary current and sediment  in an open channel turbulent flow
+by
+Jain P., Ghoshal K. Canadian Journal of Civil Engineering 48 52-61 (2021)
+
+Unsteady two-dimensional suspended sediment transport in open channel flow subject to deposition and re-entrainment
+by
+Debnath S., Ghoshal K. , Kumar J. Journal  of Engineering Mathematics 126 1-13 (2021)
+
+Numerical study on two dimensional distribution of streamwise velocity in open channel turbulent flows with secondary current effect
+by
+Mohan S., Kundu S. , Ghoshal K. , Kumar J. Archives of Mechanics 73 175-200 (2021)
+
+Effects of non-locality on unsteady nonequilibrium sediment transport in turbulent flows: A study using space fractional ADE with fractional divergence
+by
+Kundu S., Ghoshal K. Applied Mathematical Modelling 96 617-644 (2021)
+
+On the role of Tsallis entropy index for velocity modelling in open channels
+by
+Kumbhakar M., Ray R.  K., Ghoshal K. , Singh V.  P. Physica A: Statistical Mechanics and its Applications  - (2020)
+
+Semi-analytical solution for one-dimensional unsteady sediment transport model in open channel with concentration-dependent settling velocity
+by
+Mohan S., Kumbhakar M. , Ghoshal K. , Kumar J. Physica Scripta 95 1-13 (2020)
+
+Transport of reactive species in oscillatory Couette Poiseuille flows subject to homogeneous and heterogeneous reactions
+by
+Debnath S., Ghoshal K. Applied Mathematics and Computation 385 - (2020)
+
+Two-dimensional distribution of streamwise velocity in open channel flow using maximum entropy principle: Incorporation of additional constraints based on conservational laws,
+by
+Kumbhakar M., Ghoshal K. , Singh V.  P. Computer Methods in Applied Mechanics and Engineering 361 - (2020)
+
+An entropy based model for velocity-dip-position
+by
+Kundu S., Ghoshal K. Journal of Environmental Informatics (International Society for Environmental Information Sciences) 33 113-128 (2019)
+
+Application of relative entropy theory to streamwise velocity profile in open-channel flow: effect of prior probability distributions
+by
+Kumbhakar M., Ghoshal K. , Singh V.  P. Zeitschrift für angewandte Mathematic und Physic ZAMP (Journal of Applied Mathematics and Physics) 70 - (2019)
+
+Semi-analytical solution for simultaneous distribution of fluid velocity and sediment concentration in open channel flow
+by
+Mohan S., Kumbhakar M. , Ghoshal K. , Kumar J. Journal of Engineering Mechanics 145 - (2019)
+
+Distribution of sediment concentration in Debris flow using Renyi entropy
+by
+Ghoshal K., Singh V.  P., Kumbhakar M. Physica A: Statistical Mechanics and its applications 521 267-281 (2019)
+
+Suspended Sediment Concentration and Discharge in Open Channels using Renyi Entropy
+by
+Ghoshal K., Kumbhakar M. , Singh V.  P. Journal of Hydrologic Engineering (ASCE) 23 - (2018)
+
+Vertical Sediment Concentration Distribution in High-Concentrated Flows: An Analytical Solution Using Homotopy Analysis Method
+by
+Kumbhakar M., Saha J. , Ghoshal K. , Kumar J. , Singh V.  P. Communications in Theoretical Physics 70 367-378 (2018)
+
+A Mathematical Model on Depth-Averaged  Beta-Factor in Open Channel Turbulent Flow
+by
+Jain P., Kumbhakar M. , Ghoshal K. Environmental Earth Sciences 77 1-10 (2018)
+
+An explicit analytical expression for bed-load layer thickness based on maximum entropy principle
+by
+Kumbhakar M., Kundu S. , Ghoshal K. Physics Letters A 382 2297-2304 (2018)
+
+Reinvestigation on mixing length in an open channel turbulent flow
+by
+Kundu S., Kumbhakar M. , Ghoshal K. Acta Geophysica 382 2297-2304 (2018)
+
+One Dimensional velocity distribution in open channels using Renyi entropy
+by
+Kumbhakar M., Ghoshal K. Stochastic Environmental Research and Risk Assessment 31 949-959 (2017)
+
+Renyi entropy and random walk hypothesis to study suspended sediment concentration
+by
+Kumbhakar M., Ghoshal K. , Singh V.  P. Journal of Hydrologic Engineering (ASCE) 22 - (2017)
+
+Derivation of Rouse Equation for sediment concentration using Shannon Entropy
+by
+Kumbhakar M., Ghoshal K. , Singh V.  P. Physica A: Statistical Mechanics and its Applications 465 494-499 (2017)
+
+Hindered settling velocity in particle-fluid mixture: A theoretical study using entropy concept
+by
+Kumbhakar M., Kundu S. , Ghoshal K. Journal of Hydraulic Engineering (ASCE) 143 - (2017)
+
+Hydrodynamic interaction in suspended sediment distribution of open channel turbulent flow
+by
+Pal D., Ghoshal K. Applied Mathematical Modeling  - (2017)
+
+Theoretical modeling of suspended grain-size distribution in fluvial environment by stratification and secondary current approaches
+by
+Pal D., Ghoshal K. Environmental Fluid Mechanics  - (2017)
+
+A Mathematical model for type II profile of concentration distribution in turbulent flows
+by
+Kundu S., Ghoshal K. Environmental Fluid Mechanics 17 449-472 (2017)
+
+Effect of particle concentration on sediment and turbulent diffusion coefficients in open channel turbulent flow
+by
+Pal D., Ghoshal K. Environmental Earth Sciences 75 - (2016)
+
+Entropy-based modeling of velocity lag in sediment-laden open channel turbulent flow
+by
+Kumbhakar M., Kundu S. , Ghoshal K. , Singh V.  P. Entropy 18 - (2016)
+
+Two dimensional velocity distribution in open channels using Renyi entropy
+by
+Kumbhakar M., Ghoshal K. Physica A: Statistical Mechanics and its Applications 450 546-559 (2016)
+
+Velocity lag between particle and liquid in sediment-laden open channel turbulent flow
+by
+Pal D., Jha S.  K., Ghoshal K. European Journal of Mechanics B/Fluids 56 130-142 (2016)
+
+Vertical distribution of fluid velocity and suspended sediment in open channel turbulent flow
+by
+Pal D., Ghoshal K. Fluid Dynamics Research 48 1-27 (2016)
+
+Grain-size distribution in open channel by mixing length approach
+by
+Pal D., Ghoshal K. Environmetrics 26 107-119 (2015)
+
+Unique shapes of liquid bells as a function of flow parameters: A brief overview and some new results
+by
+Brahma M., Das P.  K., Ghoshal K. European Journal of Mechanics B/Fluids 50 98-109 (2015)
+
+Mathematical model on grain-size distribution in  suspension over sand-gravel bed
+by
+Pal D., Ghoshal K. Journal of Hydrology 511 640-647 (2014)
+
+An analytical model for bedload layer thickness
+by
+Ghoshal K., Pal D. Acta Mechanica 225 701-714 (2014)
+
+Explicit formulation for suspended concentration distribution with near-bed particle deficiency
+by
+Kundu S., Ghoshal K. Powder Technology  429-437 (2014)
+
+Grain-size distribution in suspension over a sand-gravel bed in an open channel flow
+by
+Ghoshal K., Pal D. International Journal of Sediment Research 29 184-194 (2014)
+
+Effect of bed roughness on grain-size distribution in an open channel flow
+by
+Pal D., Ghoshal K. Journal of Hydro-environment research 8 441-451 (2014)
+
+Effects of secondary current and stratification on suspension concentration in an open channel flow
+by
+Kundu S., Ghoshal K. Environmental Fluid Mechanics 14 1357-1380 (2014)
+
+Concentration distribution in an open channel flow by observational approach
+by
+Kundu S., Ghoshal K. ISH Journal of Hydraulic Engineering 20 75-89 (2014)
+
+Hindered settling with an apparent particle diameter concept
+by
+Pal D., Ghoshal K. Advances in Water Resources 60 178-187 (2013)
+
+An explicit model for concentration distribution using biquadratic-log-wake-law in a sediment-laden open channel flow
+by
+Kundu S., Ghoshal K. Journal of Applied Fluid Mechanics 6 339-350 (2013)
+
+Influence of secondary current on vertical concentration distribution in an open channel flow
+by
+Ghoshal K., Kundu S. ISH Journal of Hydraulic Engineering 19 88-96 (2013)
+
+Turbulence, suspension and downstream fining over a sand-gravel mixture bed
+by
+Ghoshal K., Mazumder R. , Chakraborty C. , Mazumder B.  S. International Journal of Sediment Research 28 194-209 (2013)
+
+An analytical model for velocity distribution and dip-phenomenon in uniform open channel flows
+by
+Kundu S., Ghoshal K. International Journal of Fluid Mechanics Research 39 381-395 (2012)
+
+Size distributions in suspension over sand-pebble mixture: An experimental approach
+by
+Ghoshal K., Purkait B. , Mazumder B.  S. Sedimentary Geology 241 3-12 (2011)
+
+Grain-size distributions of bed load: Inferences from flume experiments using heterogeneous sediment beds
+by
+Ghoshal K., Mazumder B.  S., Purkait B. Sedimentary Geology 223 1-14 (2010)
+
+Turbulence statistics of flow over isolated scalene and isosceles triangular-shaped bedforms
+by
+Mazumder B. S., Pal D.  K., Ghoshal K. , Ojha S.  P. Journal of Hydraulic Research, IAHR 47 626-637 (2009)
+
+Velocity and concentration distribution in sediment-mixed fluid: An approach with mixing length concept
+by
+Ghoshal K., Mazumder B.  S. ISH Journal of Hydraulic Engineering 47 20-28 (2006)
+
+Velocity and concentration profiles in uniform sediment-laden flow
+by
+Mazumder B. S., Ghoshal K. Applied Mathematical Modelling 30 164-176 (2006)
+
+Contributions of burstsweep cycles to the Reynolds shear stress over the waveform structures
+by
+Mazumder B. S., Pal D.  K., Ghoshal K. , Ojha S.  P. ISH Journal of Hydraulic Engineering 12 66-77 (2006)
+
+Sediment-induced stratification in a turbulent open-channel flow
+by
+Ghoshal K., Mazumder B.  S. Environmetrics 16 673-686 (2005)
+
+Influence of bed roughness on sediment suspension: Experimental and theoretical studies
+by
+Mazumder B. S., Ghoshal K. , Dalal D.  C. Journal of Hydraulic Research 43 245-257 (2005)
+
+Velocity and suspension concentration in sediment-mixed fluid
+by
+Mazumder B. S., Ghoshal K. International Journal of Sediment Research 17 220-232 (2002)
+
+Conferences
+
+Solution of unsteady one-dimensional advection-diffusion equation using fifth kind shifted Chebyshev polynomial
+by
+Sen S., Ghoshal K. HYDRO-2022, 27th International Conference on Hydraulics, Water Resources, Environmental and Coastal Engineering  - (2022)
+
+Steady two-dimensional suspended sediment transport in channels with biquadratic log-wake law of velocity and concentration dependent eddy viscosity
+by
+Kumar A., Hossain S. , Ghoshal K. HYDRO 2022, International Conference on Hydraulics, Water Resources, Environmental and Coastal Engineering  - (2022)
+
+Numerical simulation of a simplified stratification model of suspended sediment concentration in an open channel turbulent flow
+by
+Hossain S., Ghoshal K. , Dhar A. International Conference on Modeling, Analysis and Simulations of Multiscale Transport Phenomenon  - (2022)
+
+Effects of hydrodynamic phenomena on two-dimensional distribution of suspended sediment concentration in an open channel flow
+by
+Sen S., Hossain S. , Ghoshal K. International Conference on Modeling, Analysis and Simulations of Multiscale Transport Phenomenon  - (2022)
+
+Simultaneous treatment of velocity and concentration in the suspension region of an open channel turbulent flow
+by
+Hossain S., Sen S. , Ghoshal K. , Dhar A. HYDRO-2022, 27th International Conference on Hydraulics, Water Resources, Environmental and Coastal Engineering  - (2022)
+
+Solution to One-Dimensional Diffusion Equation with Concentration-Dependent Mixing Length
+by
+Jain P., Ghoshal K. ICACM-2018 (International Conference on Applied and Computational Mathematics 2018, held by Dept. of Mathematics, IIT KGP)  91-99 (2020)
+
+Distribution of Two-Dimensional Unsteady Sediment Concentration in an Open Channel Flow
+by
+Mohan S., Debnath S. , Ghoshal K. , Kumar J. ICACM-2018 (International Conference on Applied and Computational Mathematics 2018, held by Dept. of Mathematics, IIT KGP)  83-90 (2020)
+
+A Closed-Form Explicit Analytical Solution to the Generalized One-Dimensional Diffusion Equation for Suspended Sediment Transport in Open Channels
+by
+Kumbhakar M., Saha J. , Ghoshal K. , Kumar J. , Singh V.  P. TOPAS-2017 (A National Conference on Engineering Mathematics, organized by Dept. of Mathematics, IIT KGP)  - (2017)
+
+Velocity Profile in a Sediment-Laden Flow through Mixing Length Approach
+by
+Ghoshal K., Kumbhakar M. 37th IAHR (International Association for Hydro-Environment Engineering and Research) WORLD CONGRESS (held at Kuala Lumpur, Malaysia)  - (2017)
+
+A study on the  Beta-factor in sediment-laden flow through open channels
+by
+Ghoshal K., Kumbhakar M. International Conference on Hydraulics, Water Resources and Coastal Engineering (HYDRO-2016, held at CWPRS, Pune)  789-793 (2016)
+
+A study on velocity and concentration distribution in an open channel flow
+by
+Ghoshal K., Pal D. 58th congress of ISTAM (Indian Society of Theoretical and Applied Mechanics, held at IIEST, Sibpur))  - (2013)
+
+Velocity distribution in open channels: Combination of log-law and parabolic law
+by
+Kundu S., Ghoshal K. WASET-2012 (International Conference held in Paris, France)  2151-2158 (2012)
+
+Effect of secondary currents on concentration distribution in open channel flows
+by
+Ghoshal K., Kundu S. International Conference on Hydraulics, Water Resources and Ocean Engineering (HYDRO-2012, held at IIT Bombay)  385-394 (2012)
+
+Velocity distribution with dip phenomenon in sediment-laden flow
+by
+Kundu S., Ghoshal K. International Conference on Hydraulics, Water Resources and Ocean Engineering (HYDRO-2011)  787-794 (2011)
+
+Edited Volume
+
+Mathematical Modeling and Computational Tools
+by
+Bhattacharyya S., Kumar J. , Ghoshal K. Springer Proceedings in Mathematics & Statistics  - (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+FLOW PERTURBATION AND SEDIMENT SUSPENSION OVER SANDY BEDFORMS: THEORETICAL AND EXPERIMENTAL STUDIES
+Theoretical Investigation on Turbulent Features and Concentration Distribution in an Open Channel Flow
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+From Discrete Particle to Population Balance Modelling: The Micro-Macro Transitions
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Arun Kumar (2025)
+
+Area of Research:
+Numerical Analysis
+
+Thesis Title:
+Numerical and Semi-Analytical Solutions of Time-Dependent Sediment Transport Problems
+
+
+
+
+
+Debasish Pal (2016)
+
+Area of Research:
+Transport of sediment in open channel flow
+
+Thesis Title:
+Mathematical Modeling on Non-Cohesive Sediment Transport in Open Channel Turbulent Flow
+
+
+
+
+
+Manotosh Kumbhakar (2019)
+
+Area of Research:
+SEDIMENT TRANSPORT IN OPEN CHANNEL
+
+Thesis Title:
+Application of Maximum Entropy Principle to Open Channel Turbulent Flow
+
+
+
+
+
+Mukulika Brahma (2016)
+
+Area of Research:
+Fluid Dynamics
+
+Thesis Title:
+FORMATION, SHAPE EVOLUTION AND DISINTEGRATION OF SOME UNIQUE LIQUID BELLS
+
+
+
+
+
+Punit Jain (2021)
+
+Area of Research:
+Mathematical modelling of turbulent flow
+
+Thesis Title:
+Mathematical Modelling of Turbulent Flow in an Open Channel: Semi-Analytical and Numerical Studies
+
+
+
+
+
+Shiv Mohan (2022)
+
+Area of Research:
+Semi-analytical and numerical modeling of sediment-transport process
+
+Thesis Title:
+Mathematical Modelling of Turbulent Flow and Sediment Transport Process through an Open Channel
+
+
+
+
+
+Snehasis Kundu (2015)
+
+Area of Research:
+
+
+Thesis Title:
+Theoretical Study on Velocity and Suspension Concentration in Turbulent Flow
+
+
+
+
+
+Sourav Hossain (2023)
+
+Area of Research:
+Mathematical framework for multiphase simulation
+
+Thesis Title:
+Numerical Solution of Sediment Transport Problems under Non-Equilibrium Condition
+
+
+
+
+
+Sumit Sen (2024)
+
+Area of Research:
+Mathematical Modelling of Fluid Flow Problems
+
+Thesis Title:
+Theoretical Study on Non-Equilibrium Sediment Transport in Open Channel Flow
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

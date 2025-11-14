@@ -1,0 +1,1060 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+G.S Sanyal School of Telecommunication
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amit Kumar Dutta
+
+
+
+
+
+Aneek Adhya
+
+
+
+
+
+Debarati Sen
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Saswat Chakrabarti
+
+
+
+
+
+Suvra Sekhar Das
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aneek Adhya
+
+
+
+Associate Professor
+
+G.S Sanyal School of Telecommunication
+
+
++91-3222-288050
+
+
+aneek@gssst.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Cellular Networks
+
+Telecommunication Systems and Networks
+
+Sensor Networks
+
+Computer Communication and Networks
+
+Optical Communication and Networks
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Multilayer networks, Elastic optical networks, Energy efficiency in backbone and access networks, Physical layer impairment-aware network design, Hybrid wireless-optical broadband access networks, computer communication and networks
+
+
+All Publications
+
+
+Q-Learning Based Energy-Efficient Network Planning in IP-over-EON
+by
+Biswas P., Akhtar S. , Saha S. , Majhi S. , Adhya A.  IEEE Transactions on Network and Service Management 20 3-13 (2023)
+
+Design Methodology for WDM Backbone Networks using FWM- Aware Heuristic Algorithm
+by
+Adhya A., Datta D.  Optical Switching and Networking, Elsevier 6 10-19 (2009)
+
+Energy-Efficient, EDFA Lifetime-Aware Network Planning along with Virtualized Elastic Regenerator Placement for IP-over-EON
+by
+Biswas P., Adhya A.  Photonic Network Communications 41 119-135 (2021)
+
+Cost-optimal architecture design for adaptive multi-stage TWDM-PON with PtP WDM overlay
+by
+Akhtar S., Adhya A. , Gupta J. , Majhi S.  Optical Engineering 60 1-22 (2021)
+
+Energy-efficient network planning and traffic provisioning in IP-over-elastic optical networks
+by
+Biswas P., Adhya A.  Optik - International Journal for Light and Electron Optics, Elsevier 185 1115-1133 (2019)
+
+Optimal Planning and Design of SRLG-aware Survivable LR-PON for Wireless and FTTx Networks
+by
+Gupta J., Akhtar S. , Adhya A. , Majhi S.  Computer Networks, Elsevier 194 1-13 (2021)
+
+Clustering based multi-hop protection scheme for long-reach passive optical network against single shared-risk link group failure
+by
+Gupta J., Adhya A.  Photonic Network Communications 32 372-385 (2016)
+
+Delay-aware Green Service Migration Schemes for Data Center Traffic
+by
+Dey S. K., Adhya A.  IEEE/OSA Journal of Optical Communications and Networking 8 962-976 (2016)
+
+IP-Over-WDM Network Design Methodology to Improve Efficiency in Overall Expenditure Due to Cost and Energy Consumption
+by
+Dey S. K., Adhya A.  IEEE/OSA Journal of Optical Communications and Networking 7 563-577 (2015)
+
+Lightpath Topology Design for Wavelength-Routed Optical Networks in Presence of Four-Wave Mixing
+by
+Adhya A., Datta D.  IEEE/OSA Journal of Optical Communications and Networking 4 314-325 (2012)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Prototype Development for XGS-PON OLT and ONU
+Telecom Centres of Excellence
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Multi-modal Fusion of Tear Fern Patterns and
+Fundus Imaging for Detection of Glaucoma in Low-resource Settings
+Indian Council of Medical Research, Dept. of Health Research, Ministry of Health  and  Family Welfare
+RAIDO: Reliable AI and Data Optimization
+Department of Science and  Technology (DST)
+Resource Allocation in a Communication Network using Quantum Laplacian Operator based Graph Signal Optimization
+Science and Engineering Research Board (SERB)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Avigyan Samanta
+
+Area of Research:
+Radio Access Networks
+
+
+
+
+
+Ayush Kumar
+
+Area of Research:
+Microwave circuits
+
+
+
+
+
+Chatur Nilesh Mukundrao
+
+Area of Research:
+Optical Access Networks
+
+
+
+
+
+Nurzaman
+
+Area of Research:
+Quantum Signal Processing  for Network Optimization
+
+
+
+
+
+Subhajit Mukherjee
+
+Area of Research:
+Centralized Radio Access Networks
+
+
+
+
+
+Subhendu Ghosh
+
+Area of Research:
+Physical layer impairment aware optical networks
+
+
+
+
+
+Susmita Saha
+
+Area of Research:
+Quantum Signal Processing and Optimization for Communication Network
+
+
+
+
+
+Tushar Bose
+
+Area of Research:
+Broadband access networks
+
+
+
+MS
+Students
+
+
+
+Ashutosh Das
+
+Area of Research:
+System development for XGS-PON
+
+
+
+
+
+Kunal Thakur
+
+Area of Research:
+System development for XGS-PON
+
+
+
+
+
+Nairit Das
+
+Area of Research:
+Communication Networks
+
+
+
+
+
+Prashant Kumar
+
+Area of Research:
+Broadband access networks
+
+
+
+
+
+Singh Vivek Surendra Pratap
+
+Area of Research:
+System development for passive optical networks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Best Research Paper Award in International Conference on Intelligent Engineering and Management (ICIEM), 2022
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+SYSTEM AND METHOD FOR BLOCKCHAIN BASED AnLF CONSENSUS OVER A DISTRIBUTED UPF NETWORK FOR 6G AND PROCEDURE THEREOF
+by
+Sarkar K., Das N. , Misra S. , Adhya A.   - (2025)
+
+SYSTEM AND METHOD FOR RIS-ASSISTED ENVIRONMENTAL IMPAIRMENT-AWARE ROBUST COST-EFFICIENT FIWI NETWORK PLANNING
+by
+Chatur N., Bose T. , Adhya A.   - (2025)
+
+SYSTEM AND METHOD FOR RIS-ASSISTED ENVIRONMENTAL IMPAIRMENT-AWARE ROBUST COST-EFFICIENT FIWI NETWORK PLANNING
+by
+Chatur N., Bose T. , Adhya A.   - (2025)
+
+SYSTEM FOR EFFICIENTLY SELECTING USER PLANE FUNCTION (UPF) IN A HIGH SPEED 6G CORE NETWORK AND A PROCESS THEREOF
+by
+Das N., Sarkar K. , Ghosh S. , Misra S. , Adhya A.   - (2025)
+
+SYSTEM FOR EFFICIENTLY SELECTING USER PLANE FUNCTION (UPF) IN A HIGH SPEED NETWORK AND A PROCESS THEREOF
+by
+Das N., Sarkar K. , Ghosh S. , Misra S. , Adhya A.   - (2025)
+
+A Point-of-Care based System for Generating and Analyzing Tear Fern Patterns
+by
+Adhya D. G., Mandal S. , Chattopadhyay A. , Adhya A. , Chakraborty D. , Chatterjee J. , Roy M. , Debnath C. , Reddy Nimmalapalli G.   - (2025)
+
+A SYSTEM AND METHOD FOR DDOS RESILIENT PASSIVE OPTICAL NETWORK
+by
+Samanta A., Adhya A. , Dutta A.  K.   - (2025)
+
+A SYSTEM AND METHOD FOR ENERGY OPTIMIZED UAV ASSISTED UNDERWATER WIRELESS SENSOR NETWORK
+by
+Verma S., Akhtar S. , Adhya A.   - (2025)
+
+METHOD AND SYSTEM FOR EFFICIENT LOW-LATENCY AND TRAFFIC AWARE DYNAMIC BANDWIDTH ALLOCATION FOR PASSIVE OPTICAL NETWORKS
+by
+Poyekar S., Samanta A. , Adhya A. , Dutta A.  K.   - (2025)
+
+SYSTEM AND METHOD FOR ENERGY-OPTIMIZED UAV-ASSISTED UNDERWATER  WIRELESS SENSOR NETWORK
+by
+Verma S., Akhtar M. , Adhya A.   - (2024)
+
+METHOD AND SYSTEM FOR LOW-LATENCY PROACTIVE VIRTUALIZED CLOUD RADIO ACCESS NETWORK (LLP-VCRAN)
+by
+Samanta A., Poyekar S. , Adhya A. , Dutta A.  K.   - (2023)
+
+Journal
+
+XGS-PON-standard Compliant DBA Algorithm for Option 7.x Functional Split-based 5G C-RAN
+by
+Akhtar S., Kumar M. , Alam I. , Adhya A. IEEE Transactions on Network and Service Management 22 1-14 (2025)
+
+Soft failure detection and identification in optical networks using cascaded deep learning model
+by
+Ghosh S., Adhya A. Computer Networks 262 1-10 (2025)
+
+Planning Cost-Efficient FiWi Access Network with Joint Deployment of FWA and FTTH
+by
+Chatur N., Bose T. , Adhya A. IEEE Transactions on Communications 72 1-16 (2024)
+
+Caching and Computing Resource Allocation in Cooperative Heterogeneous 5G Edge Networks using Deep Reinforcement Learning
+by
+Bose T., Chatur N. , Baberwal S. , Adhya A. IEEE Transactions on Network and Service Management 21 1-18 (2024)
+
+MAC-DBA based new cost-efficient architectures of network congestion-aware and survivable fiber-wireless and FTTx networks
+by
+Gupta J., Bansal R. , Dey S.  K., Adhya A. Optical Fiber Technology 84 1-15 (2024)
+
+Traffic-Aware Optimal Multi-Beam Resource Allocation in 5G Networks Impaired by Rain and Foliage
+by
+Bose T., Chatur N. , Mukherjee M. , Verma S. , Adhya A. IEEE Communications Letters 28 1-5 (2024)
+
+Fronthaul Latency and Capacity Constrained Cost-effective and Energy-efficient 5G C-RAN Deployment
+by
+Akhtar S., Gupta J. , Alam I. , Majhi S. , Adhya A. Optical Fiber Technology, Elsevier 80 1-11 (2023)
+
+Design of CapEx and OpEx aware IP-over-WDM network using different types of traffic bypass and grooming techniques
+by
+Dey S. K., Gupta J. , Adhya A. Optical Fiber Technology, Elsevier 81 1-12 (2023)
+
+Q-Learning Based Energy-Efficient Network Planning in IP-over-EON
+by
+Biswas P., Akhtar S. , Saha S. , Majhi S. , Adhya A. IEEE Transactions on Network and Service Management 20 3-13 (2023)
+
+Design of QoS-aware Long-reach Optical Backhaul for Wireless and FTTx Networks with Enhanced Backup Resource Utilization
+by
+Gupta J., Akhtar S. , Adhya A. , Majhi S. Optical Fiber Technology, Elsevier 72 1-11 (2022)
+
+TDM-PON and LTE-A Based Cost-Efficient FiWi Access Network Deployment
+by
+Chatur N., Adhya A. IEEE Communications Letters 26 1-5 (2022)
+
+Wavelength-routed Optical Backbone Network Planning Under Fuzzy Environment
+by
+Biswas P., Das S. , Adhya D.  G., Adhya A. Optical and Quantum Electronics 54 1-17 (2022)
+
+Cost-optimal architecture design for adaptive multi-stage TWDM-PON with PtP WDM overlay
+by
+Akhtar S., Adhya A. , Gupta J. , Majhi S. Optical Engineering 60 1-22 (2021)
+
+Optimal Planning and Design of SRLG-aware Survivable LR-PON for Wireless and FTTx Networks
+by
+Gupta J., Akhtar S. , Adhya A. , Majhi S. Computer Networks, Elsevier 194 1-13 (2021)
+
+Energy-Efficient, EDFA Lifetime-Aware Network Planning along with Virtualized Elastic Regenerator Placement for IP-over-EON
+by
+Biswas P., Adhya A. Photonic Network Communications 41 119-135 (2021)
+
+Energy-efficient network planning and traffic provisioning in IP-over-elastic optical networks
+by
+Biswas P., Adhya A. Optik - International Journal for Light and Electron Optics, Elsevier 185 1115-1133 (2019)
+
+An ILP-based CapEx and OpEx efficient multi-stage TDM/TWDM PON design methodology
+by
+Akhtar S., Biswas P. , Adhya A. Optical Fiber Technology, Elsevier 46 205-214 (2018)
+
+Clustering based multi-hop protection scheme for long-reach passive optical network against single shared-risk link group failure
+by
+Gupta J., Adhya A. Photonic Network Communications 32 372-385 (2016)
+
+Delay-aware Green Service Migration Schemes for Data Center Traffic
+by
+Dey S. K., Adhya A. IEEE/OSA Journal of Optical Communications and Networking 8 962-976 (2016)
+
+IP-Over-WDM Network Design Methodology to Improve Efficiency in Overall Expenditure Due to Cost and Energy Consumption
+by
+Dey S. K., Adhya A. IEEE/OSA Journal of Optical Communications and Networking 7 563-577 (2015)
+
+Lightpath Topology Design for Wavelength-Routed Optical Networks in Presence of Four-Wave Mixing
+by
+Adhya A., Datta D. IEEE/OSA Journal of Optical Communications and Networking 4 314-325 (2012)
+
+Design Methodology for WDM Backbone Networks using FWM- Aware Heuristic Algorithm
+by
+Adhya A., Datta D. Optical Switching and Networking, Elsevier 6 10-19 (2009)
+
+Conferences
+
+BlockAnLF: Blockchain based AnLF Consensus over UPF for 6G Social Metaverse Traffic
+by
+Sarkar K., Das N. , Adhya A. , Misra S. IEEE Global Communications Conference  1-6 (2025)
+
+Efficient Allocation of BBU Cards in Software-Enabled CRAN Using Transformer-Based Traffic Prediction
+by
+Samanta A., Poyekar S.  C., Dutta A.  K., Adhya A. International Telecommunication Networks and Applications Conference  1-6 (2025)
+
+DeMPUP: Energy-Efficient UPF Placement for Beyond 5G Social Metaverse Traffic
+by
+Das N., Sarkar K. , Bose T. , Adhya A. , Misra S. IEEE Global Communications Conference (GLOBECOM 2024)  1-6 (2024)
+
+A Novel Ensemble Learning Approach based on Choquet Integral using Multi Assessment of Classifiers for Breast Cancer Prediction
+by
+Guria S., Debnath C. , Guha D. , Adhya A. IEEE India Council International Conference (INDICON 2024)  1-6 (2024)
+
+Energy-Efficient Disjoint Multi-UAV Deployment for Emergency Communication in Disaster-Affected Areas
+by
+Bose T., Chatur N. , Adhya A. IEEE India Council International Conference (INDICON 2024)  1-6 (2024)
+
+Epileptic EEG Signals Classification Based on Multi-Criteria Decision Aid Classifier Ensemble Approach
+by
+Reddy N., Debnath C. , Adhya D.  G., Adhya A. , Mahadevappa M. National Conference on Communications (NCC 2024)  1-6 (2024)
+
+CROP: Cluster-based Routing using Optimized Framework for IoT-based Precision Agriculture
+by
+Sandeep V., Kaur S. , Adhya A. , Kaddoum G. , Brik B. IEEE International Conference on Communications (ICC 2023)  1-6 (2023)
+
+A Brief Review on Position-based Routing Protocols in Flying Ad-hoc Networks
+by
+Singh H., Verma S. , Adhya A. International Conference on Contemporary Computing and Informatics (IC3I-2022)  1-6 (2022)
+
+Routing in UAVs-assisted 5G Wireless Sensor Network: Recent Advancements, Challenges, Research Gaps, and Future Directions
+by
+Verma S., Adhya A. IEEE International Conference on Intelligent Engineering and Management (ICIEM)  422-428 (2022)
+
+Q-Learning based Power Allocation in Self Organizing Heterogeneous Networks
+by
+Naidu J., Mukherjee S. , Adhya A. IEEE International Conference on Industrial Electronics Research and Applications (ICIERA 2021)  1-6 (2021)
+
+Distributed DBA Scheme for Fog Node Equipped LR-EPON Based FiWi Network
+by
+Gupta A., Chandra V. , Mukherjee S. , Adhya A. IEEE INDICON  1-6 (2021)
+
+Heuristic-Based Cost-Efficient C-RAN Fronthaul Deployment Over TWDM-PON
+by
+Akhtar S., Gupta J. , Biswas P. , Adhya A. , Majhi S. IEEE International Conference on Recent Advances and Innovations in Engineering (ICRAIE)  1-6 (2020)
+
+Cost-efficient Mobile Backhaul Network Design over TWDM-PON
+by
+Akhtar M., Biswas P. , Adhya A. , Majhi S. IEEE International Conference on Advanced Networks and Telecommunication Systems  1-6 (2020)
+
+A Novel Design of Cost-Efficient Long-Reach Survivable Wireless-Optical Broadband Access Network
+by
+Gupta J., Adhya A. IEEE Vehicular Technology Conference: VTC2019-Fall  1-7 (2019)
+
+EDFA Active-sleep Transition Frequency and EDFA Occupancy Aware Dynamic Traffic Provisioning for Energy-efficient IP-over-EON
+by
+Biswas P., Adhya A. , Akhtar S. , Gupta J. , Majhi S. International Conference on Signal Processing and Communication Systems (ICSPCS)  1-6 (2019)
+
+Novel Architectures to Enhance QoS in Long-Reach Passive Optical Networks
+by
+Gupta J., Adhya A. International Conference on Advances in Computing, Communications and Informatics (ICACCI)  1362-1365 (2018)
+
+A Novel Fiber-Constrained Protection Scheme for Passive Optical Networks
+by
+Gupta J., Adhya A. International Conference on Advances in Computing, Communications and Informatics (ICACCI)  1358-1361 (2018)
+
+A Novel Partial Protection Architecture to Enhance Reliability in Optical Access Networks
+by
+Gupta J., Adhya A. International Conference on Communication Systems and Network Technologies (CSNT 2018)  1-3 (2018)
+
+Auxiliary graph based energy-efficient dynamic connection grooming for elastic optical networks
+by
+Biswas P., Dey S.  K., Adhya A. IEEE International Conference on Advanced Networks and Telecommunication Systems  1-3 (2016)
+
+A Cost-efficient Protection Scheme for Service Recovery Against Single Shared-risk Link Group Failure in Long-reach Passive Optical Network
+by
+Gupta J., Adhya A. IEEE International Conference on Advanced Networks and Telecommunication Systems  1-6 (2015)
+
+Design of CapEx-Efficient IP-over-WDM Network using Auxiliary Matrix based Heuristic
+by
+Dey S. K., Adhya A. IEEE International Conference on Advanced Networks and Telecommunication Systems  1-6 (2014)
+
+Capacity planning for wavelength-routed optical backbone network under imprecise  environment
+by
+Das S., Guha D. , Adhya A. International Conference on Facets and Uncertainties and Applications  - (2013)
+
+Dynamic Connection Allocation in WDM Network with Limited Grooming and Regeneration Facilities
+by
+Dey S. K., Adhya A. IEEE International Conference on High-capacity Optical Networks and Emerging Technologies  65-70 (2011)
+
+Integrated grooming and regeneration capable OXC-based connection provision in WDM network
+by
+Dey S. K., Adhya A. IEEE INDICON  1-5 (2011)
+
+Design Methodology for WDM Backbone Networks using FWM-Aware Heuristic Algorithm
+by
+Adhya A., Datta D. IEEE International Symposium on Advanced Networks and  Telecommunication Systems  1-2 (2007)
+
+Design Methodology for WDM Backbone Networks using Traffic-Aware Heuristic Algorithm
+by
+Adhya A., Goswami P. , Ghosh S.  K., Datta D. National Conference on Communications (NCC)  419-423 (2006)
+
+Traffic-Aware Design Methodology for High-speed Backbone Networks using WDM Technology
+by
+Goswami P., Adhya A. , Ghosh S.  K., Datta D. All India Seminar on Emerging Trends in Wireless Communication  53-58 (2006)
+
+Traffic-aware lightpath topology design for survivable WDM networks
+by
+Goswami P., Adhya A. , Ghosh S.  K., Datta D. International Conference on Computers and Devices for Communication (CODEC)  566-569 (2006)
+
+Workshop
+
+Efficient Low-Latency and Traffic Aware Dynamic Bandwidth Allocation for XG-PON
+by
+Poyekar S., Samanta A. , Dutta A.  K., Adhya A. Workshop on Optical Wireless communication Systems, IEEE ANTS  1-6 (2024)
+
+DAAPEO: Detect and avoid path planning for UAV-assisted 5G enabled energy-optimized IoT
+by
+Verma S., Adhya A. Workshop on Drone-Assisted Wireless Communications for 5G and Beyond (DroneCom), IEEE Infocom 2023  1-6 (2023)
+
+Towards energy-efficient UAV-assisted 5G Internet of Underwater Things
+by
+Verma S., Akhtar S. , Adhya A. , Menon V. ACM MobiCom Workshop on Drone-Assisted Wireless Communications for 5G and Beyond  1-6 (2022)
+
+Book Chapter/Section
+
+Machine Learning for Fog Computing Based IoT Networks in Smart City Environment
+by
+Ghosh S., Chandra V. , Adhya A. Intelligent Internet of Things for Healthcare and Industry  267-285 (2022)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of NG-PON2 Based Mobile Fronthaul Transport for Cloud Radio Access Networks
+Testbed Deployment of XG-PON based Fronthaul Network and Transportation of 5G Traffic
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+"Al aSsisted point-of-caRe device for pre-screening of Glaucoma using predictive modeling of tear fern
+patterns (ASRU)"
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+MS
+Students
+
+
+
+Avigyan Samanta (2025)
+
+Area of Research:
+Optical Communication and networks
+
+Thesis Title:
+Design of software-enabled 10-gigabit TDM-PON systems and testbed development on FPGA
+
+
+
+
+
+Poyekar Shubham Chandrakant Chitra (2025)
+
+Area of Research:
+Optical Communication and networks
+
+Thesis Title:
+Design of Efficient Dynamic Bandwidth Allocation Scheme for XG-PON and Testbed Development on FPGA
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

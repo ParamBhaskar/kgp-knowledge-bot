@@ -1,0 +1,1032 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Metallurgical and Materials Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amlan Dutta
+
+
+
+
+
+Brij Kumar Dhindaw
+
+
+
+
+
+Chandra Sekhar Tiwary
+
+
+
+
+
+Chenna Rao Borra
+
+
+
+
+
+Debalay Chakrabarti
+
+
+
+
+
+Gour Gopal Roy
+
+
+
+
+
+Indrani Sen
+
+
+
+
+
+Indranil Manna
+
+
+
+
+
+Jayanta Das
+
+
+
+
+
+Jyotsna Dutta Majumdar
+
+
+
+
+
+Karabi Das
+
+
+
+
+
+Koushik Biswas
+
+
+
+
+
+Manas Paliwal
+
+
+
+
+
+Mangal Roy
+
+
+
+
+
+Rahul Mitra
+
+
+
+
+
+Sankha Mukherjee
+
+
+
+
+
+Shampa Aich
+
+
+
+
+
+Shiv Brat Singh
+
+
+
+
+
+Siddhartha Das
+
+
+
+
+
+Siddhartha Roy
+
+
+
+
+
+Somjeet Biswas
+
+
+
+
+
+Sujoy Kumar Kar
+
+
+
+
+
+Sumantra Mandal
+
+
+
+
+
+Tapas Kumar Bandyopadhyay
+
+
+
+
+
+Tapas Laha
+
+
+
+
+
+Tarun Kumar Kundu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Amlan Dutta
+
+
+
+Assistant Professor Grade-I
+
+Metallurgical and Materials Engineering
+
+
++91-3222-283250
+
+
+amlan.dutta@metal.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Computational material science
+
+Modelling of dislocation dynamics
+
+Elastoplastic behaviour of nanomaterials
+
+Bulk metallic glasses
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Our group is primarily involved in the mathematical and computational modeling of mechanical properties of solids. These studies involve nanostructured and bulk crystalline metals, beside the glassy metallic alloys. The scope of modeling encompasses various scales of length and time. The computational strategies include molecular dynamics, stochastic modeling, phase filed simulations, cellular automata, and various aspects of material informatics. Currently, the major themes of investigations are:
+1. Modeling and computer simulations of the structure and behavior of crystal dislocations
+2. Materials informatics
+3. Atomistic simulations of deformation of metallic glasses
+4. Evolution of dislocation microstructure in deforming nanocrystalline metals
+
+
+
+All Publications
+
+
+Limitations of meta-atom potential for analyzing dislocation core structure in TWIP steel
+by
+Pulagam S.S.R., Dutta A.  Mechanics of Materials 178 104563- (2023)
+
+Vacancy-mediated diffusion of atoms at Ge/Si interfaces: An atomistic perspective
+by
+Kumari S., Dutta A.  Materialia 11 100666- (2020)
+
+Assessment of meta-atom scheme for nucleation of dislocation loops in TWIP steel
+by
+Kumari S., Dutta A.  Computational Materials Science 209 - (2022)
+
+Peierls Nabarro modeling of twinning dislocations in fcc metals
+by
+Pulagam S.S.R., Dutta A.  Computational Materials Science 206 - (2022)
+
+A novel method of determining interatomic potential for Al and Al-Li alloys and studying strength of Al-Al3Li interphase using evolutionary algorithms
+by
+Roy S., Dutta A. , Chakraborti N.  Comp. Mat. Sci. 190 110258- (2021)
+
+Atomistic design of nanocrystalline samples: A Bayesian approach
+by
+Mondal S., Dutta A.  Materials Letters 300 - (2021)
+
+Core-structure and lattice friction of twinning dislocation in platinum
+by
+Pulagam S. R., Kumari S. , Dutta A.  Materials Today: Proceedings 44 2968-2971 (2021)
+
+Nucleation of twinning dislocation loops in fcc metals
+by
+S., Dutta A.  Mech. Mater. 160 103934- (2021)
+
+Atomistic simulation and evolutionary optimization of Fe-Cr nanoparticles
+by
+Singhal S., Sijaria A. , Pai V. , Dutta A. , Chakraborti N.  Mater. Manuf. Process. 35 652-657 (2020)
+
+Design of high-manganese nanostructured austenitic steel with particle swarm optimization
+by
+Dash S., Dutta A.  Mater. Manuf. Process. 35 635-642 (2020)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Atomistic modelling of shock deformation of Zr-Cu-Al metallic glasses
+Science and Engineering Research Board (SERB)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A fresh perspective on the evolution of atom clusters and microalloy precipitates in steels and their effects on properties
+Anusandhan National Research Foundation (ANRF)
+A fresh perspective on the evolution of atom clusters and microalloy precipitates in steels and their effects on properties
+Anusandhan National Research Foundation (ANRF)
+A study on the evolution and effect of atom clusters and alloy carbide precipitates in nano-bainitic steel
+Department of Atomic Energy (DAE)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Debopriyo Banerjee
+
+Area of Research:
+Computational Materials Science
+
+
+
+
+
+Raashid Firoz
+
+Area of Research:
+Mechanical behavior of high temperature alloy
+
+
+
+
+
+Ranesh Kumar Saha
+
+Area of Research:
+Computational Materials Engineering
+
+
+
+
+
+Sankalp Biswal
+
+Area of Research:
+Fatigue crack propagation in high temperature materials
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+MILCA award for academia
+
+UGC meritorious fellowship in Nanoscience and Technology
+
+CSIR Senior Research Fellowship
+
+INSPIRE Faculty award
+
+TCS Research scholarship
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Deciphering the atomic-scale interactions between screw dislocation and copper precipitate in austenitic stainless steel using molecular dynamics simulation
+by
+Biswal S., Barik R. , Bakshi A. , Neogy S. , Tewari R. , Dutta A. , Chakrabarti D. Comp. Mat. Sci. 233 113703- (2025)
+
+Implication of site-specific segregation on grain boundary structural  transition and deformation response in nanocrystalline Ni-Nb alloy
+by
+Jha R. K., Kumar R. , Dutta A. , Mandal S. Comp. Mater. Sci. 233 1-16 (2024)
+
+Statistical analysis of lamellar and Widmannstätten structures obtained in Nb-rich  -TiAl alloy with varied cooling rate and annealing duration
+by
+Firoz R., Gudavalli R. , Dutta A. , Mondal C. , Mitra R. Intermetallics 175 108529- (2024)
+
+Assessment of Bayesian guidance strategy to develop bake-hardening ferritic steel
+by
+Sarkar R., Singh S.  B., Dutta A. Philos. Mag. Lett. 104 2366219- (2024)
+
+Limitations of meta-atom potential for analyzing dislocation core structure in TWIP steel
+by
+Pulagam S.S.R., Dutta A. Mechanics of Materials 178 104563- (2023)
+
+Unravelling the mechanisms of copper precipitation-induced strengthening in austenitic stainless steels: An atomistic approach
+by
+Biswal S., Barik R.  K., Neogy S. , Tewari R. , Dutta A. , Chakrabarti D. Materialia  101962- (2023)
+
+Effect of solute distribution on the screw dislocation motion in bcc  Fe-based systems
+by
+Barik R. K., Biswal S. , Dutta A. , Chakrabarti D. , Ghosh A. Computational Materials Science 226 112211- (2023)
+
+Peierls Nabarro modeling of twinning dislocations in fcc metals
+by
+Pulagam S.S.R., Dutta A. Computational Materials Science 206 - (2022)
+
+Assessment of meta-atom scheme for nucleation of dislocation loops in TWIP steel
+by
+Kumari S., Dutta A. Computational Materials Science 209 - (2022)
+
+Core-structure and lattice friction of twinning dislocation in platinum
+by
+Pulagam S. R., Kumari S. , Dutta A. Materials Today: Proceedings 44 2968-2971 (2021)
+
+Atomistic design of nanocrystalline samples: A Bayesian approach
+by
+Mondal S., Dutta A. Materials Letters 300 - (2021)
+
+Nucleation of twinning dislocation loops in fcc metals
+by
+S., Dutta A. Mech. Mater. 160 103934- (2021)
+
+A novel method of determining interatomic potential for Al and Al-Li alloys and studying strength of Al-Al3Li interphase using evolutionary algorithms
+by
+Roy S., Dutta A. , Chakraborti N. Comp. Mat. Sci. 190 110258- (2021)
+
+Bridging microstructure and crystallography with the micromechanics of cleavage fracture in a lamellar pearlitic steel
+by
+Barik R. K., Ghosh A. , Sk. M.  B., Biswal S. , Dutta A. , Chakrabarti D. Acta Materialia 214 116988- (2021)
+
+Design of high-manganese nanostructured austenitic steel with particle swarm optimization
+by
+Dash S., Dutta A. Mater. Manuf. Process. 35 635-642 (2020)
+
+Influence of substrate bias voltage on structure and properties of DC magnetron sputtered Ni Zr alloy thin films
+by
+Sahu B. P., Dutta A. , Mitra R. J. Mater. Res. 35 1543-1555 (2020)
+
+Atomistic simulation and evolutionary optimization of Fe-Cr nanoparticles
+by
+Singhal S., Sijaria A. , Pai V. , Dutta A. , Chakraborti N. Mater. Manuf. Process. 35 652-657 (2020)
+
+Anomalous dilatometric response of hot worked Ti-5Al-5Mo-5V-3Cr alloy: in terms of evolution of microstructure, texture and residual stress
+by
+Sen M., Kar S.  K., Banerjee T. , Bhattacharjee A. , Dutta A. , Banerjee S. Metallurgical and Materials Transactions A 51 2011-2024 (2020)
+
+A combined electron microscopy and atom  probe tomography study of the nanocrystalline Ni-Zr thin film
+by
+Sahu B., Dutta A. , Mitra R. Journal of Alloys and Compounds 844 156078- (2020)
+
+Vacancy-mediated diffusion of atoms at Ge/Si interfaces: An atomistic perspective
+by
+Kumari S., Dutta A. Materialia 11 100666- (2020)
+
+Influence of composition on nanoindentation response of Ni-Zr alloy thin films
+by
+Sahu B. P., Dutta A. , Mitra R. Metallurgical and Materials Transactions A 50 5656-5669 (2019)
+
+Mechanism of negative strain rate sensitivity in metallic glass film
+by
+Sahu B. P., Dutta A. , Mitra R. Journal of Alloys and Compounds 784 488-499 (2019)
+
+In-situ and ex-situ study of crystallization behaviour of magnetron sputtered Ni63Zr37 amorphous thin film
+by
+Sahu B. P., Chatterjee A. , Dutta A. , Mitra R. Philosophical Magazine A 99 2545-2561 (2019)
+
+Surface damage of CuZr metallic glass by hypervelocity nano-projectile: A molecular dynamics study
+by
+Dutta A. Comp. Mater. Sci. 141 41-48 (2018)
+
+Soft MAX phases with boron substitution: A computational prediction
+by
+Chakraborty P., Chakrabarty A. , Dutta A. , Saha-dasgupta T. Phys. Rev. Materials 2 103605- (2018)
+
+An efficient non-recursive algorithm for transforming time series to visibility graph
+by
+Ghosh S., Dutta A. Physica A 514 189-202 (2018)
+
+Compressive deformation of Fe nanopillar at high strain rate: Modalities of dislocation dynamics
+by
+Dutta A. Acta Mater. 125 219-230 (2017)
+
+Elastic behavior of amorphous-crystalline silicon nanocomposite: An atomistic view
+by
+Dutta A. Physica E 85 180-184 (2017)
+
+Design of fracture-resistant silicon structure with molecular dynamics simulation
+by
+Das S., Dutta A. Comp. Mater. Sci. 139 379-386 (2017)
+
+Plasticity-mediated collapse and recrystallization in hollow copper nanowires: a molecular dynamics simulation
+by
+Dutta A., Raychaudhuri A. , Saha-dasgupta T. Beilstein J. Nano. 7 228-235 (2016)
+
+Simulation of thermal stress and buckling instability in Si/Ge and Ge/Si core/shell nanowires
+by
+Das S., Moitra A. , Bhattacharya M. , Dutta A. Beilstein J. Nano. 6 1970-1977 (2015)
+
+Statistics of dislocation pinning at localized obstacles
+by
+Dutta A., Bhattacharya M. , Barat P. J. App. Phys. 116 143510- (2014)
+
+In-silico investigation of Rayleigh instability in ultra-thin copper nanowire in premelting regime
+by
+Dutta A., Chatterjee S. , Raychaudhuri A.  K., Moitra A. , Saha-dasgupta T. J. App. Phys. 115 244303- (2014)
+
+Kinetics of neck formation during nanoparticle sintering: approach of dimensionality reduction
+by
+Dutta A. Rev. Adv. Mat. Sci. 39 25-33 (2014)
+
+Quasistatic stick-slip of a dislocation core and the Frenkel-Kontorova chain
+by
+Bhattacharya M., Dutta A. , Barat P. Phys. Rev. B 87 214107- (2013)
+
+Universal scaling property of system approaching equilibrium
+by
+Barat P., Giri A. , Bhattacharya  . , Das N.  K., Dutta A. Europhys. Lett. 104 50003- (2013)
+
+The mechanism of climb in dislocation-nanovoid interaction
+by
+Dutta A., Bhattacharya M. , Gayathri N. , Das G.  C., Barat P. Acta Mater. 60 3789-3798 (2012)
+
+In Silico determination of surface entropy of 1-D copper nanostructures
+by
+Dutta A., Bhattacharya  . , Gayathri N. , Das G.  C., Barat P. Appl. Nanoscience 2 319-323 (2012)
+
+Surface effects on the velocity of dislocations at the nanoscale
+by
+Bhattacharya M., Dutta A. , Mukherjee P. , Gayathri N. , Das G.  C., Barat P. Int. Journal of Nanoscience  335-339 (2011)
+
+Surface kinetics of nanoclusters
+by
+Dutta A., Das G.  C., Barat P. Rev. Adv. Mater. Sci. 29 156-160 (2011)
+
+Reply to comment
+by
+Dutta A., Bhattacharya M. , Barat P. , Mukherjee P. , Gayathri N. , Das G.  C. Phys. Rev. Lett. 105 099602- (2010)
+
+Inertial oscillations of a pinned dislocation
+by
+Bhattacharya M., Dutta A. , Mukherjee P. , Gayathri N. , Barat  . Phys. Rev. B 82 184113- (2010)
+
+In situ studies of evolution of microstructure with temperature in heavily deformed Ti-modified austenitic stainless steel by X-ray diffraction technique
+by
+Chowdhury P., Gayathri N. , Mukherjee P. , Bhattacharya M. , Chatterjee A. , Dutta A. , Barat P. Mater. Sci. Engg. A  967-967972 (2010)
+
+Lattice resistance to dislocation motion at the nanoscale
+by
+Dutta A., Bhattacharya M. , Barat P. , Mukherjee P. , Gayathri N. , Das G.  C. Phys. Rev. Lett. 101 115506- (2008)
+
+Conferences
+
+Core-structure and lattice friction of twinning dislocation in platinum
+by
+Pulagam S.S.R., Kumari S., Dutta A. Materials Today: Proceedings 44 2968-2971 (2021)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Atomistic Modeling of Dislocation Nucleation
+Atomistic Modeling of Dislocation Properties by Computation of Generalized Stacking Fault Energy
+Development of AI based Optimization Model to Find the Targets for Treatment of Low Si High P Hot Metal in BOF Process
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Multi Scale Modeling and Prediction of Microstructure for Processing of Aluminium - Lithium Alloy for Structural Application
+Understanding the Effect of Steel Composition on the Charpy Impact Toughness of High-Strength (1000Mpa) Naval Grade Steel
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Bibhu Prasad Sahu (2020)
+
+Area of Research:
+Ni-based Nanocomposite thin films
+
+Thesis Title:
+Structure-Property Relationship of DC Magnetron Sputtered Amorphous/Nanocrystalline Ni-Zr Alloy Thin Films
+
+
+
+
+
+Sri Sadgun Reddy Pulagam (2024)
+
+Area of Research:
+Computational Material Science
+
+Thesis Title:
+Insights into Dislocation Core Phenomena through Modeling and Simulations
+
+
+
+
+
+Sweta Kumari (2024)
+
+Area of Research:
+Computational Material Science
+
+Thesis Title:
+Nucleation of Line Defects: Insights from Computational Modeling
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+6
+2
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

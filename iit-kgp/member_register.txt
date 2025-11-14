@@ -1,0 +1,157 @@
+DEBUG-VIEW START 3 APPPATH/Views/member/vw_regmember.php
+
+DEBUG-VIEW START 1 APPPATH/Views/header.php
+
+html
+
+
+
+
+
+
+Technology Co-operative Credit Society Limited, IIT Kharagpur-721302
+
+
+
+
+
+
+
+
+
+Home
+
+Team
+
+About
+
+Rules Regulations
+
+Gallery
+
+Downloads
+
+
+
+
+Night Mode
+
+
+
+
+
+
+DEBUG-VIEW ENDED 1 APPPATH/Views/header.php
+
+
+
+Registration Page for Existing Members
+
+
+
+
+Enter details to verify
+
+
+Employee Code
+:
+
+Employee DoB
+:
+01
+02
+03
+04
+05
+06
+07
+08
+09
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+
+November
+December
+January
+February
+March
+April
+May
+June
+July
+August
+September
+October
+
+
+Email-ID
+:
+
+Mobile No
+:
+
+Verify
+
+
+
+
+Verified Details
+
+
+
+
+
+
+
+
+Confirm Registration
+
+
+
+
+
+
+
+DEBUG-VIEW START 2 APPPATH/Views/footer.php
+
+
+
+Disclaimer
+:  Information on this website is provided for immediate reference only. For accurate and up-to-date details, please verify directly at our office.
+
+© Technology Co-operative Credit Society, IIT Kharagpur
+This website is
+currently
+maintained & administered by
+D Durga Prasad
+, email: ddprasad@gmail.com
+
+
+
+
+
+-------------------------------------------------------------
+
+DEBUG-VIEW ENDED 2 APPPATH/Views/footer.php
+
+DEBUG-VIEW ENDED 3 APPPATH/Views/member/vw_regmember.php

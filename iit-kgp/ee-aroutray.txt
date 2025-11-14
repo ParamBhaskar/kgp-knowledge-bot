@@ -1,0 +1,3135 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aurobinda Routray
+
+
+
+Professor
+
+Electrical Engineering
+
+
++91-3222-283072
+
+
+aroutray@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Dean, Infrastructure - Electrical, Electronics & Computing
+
+
+
+Research Areas
+
+
+
+Embedded Systems
+
+AI, ML, Cognitive Science
+
+Wireless healthcare
+
+Signal Processing
+
+Big Data Analytics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Prof Aurobinda Routray has expertise in the area of signal processing and embedded systems. His research group team consists of about 25 research scholars (PhD & MS) working in algorithms and systems. They have over 100 international journals, several international conference papers with 5 patents. The primary focus of the group is to develop fast and accurate algorithms for signal detection, classification, information retrieval and then implementation on portable platforms. Many of the lab-models were converted to product prototypes. The major research interests are:
+1. Human Monitoring:
+The research group is developing devices for monitoring alertness, sleep, emotion, aggression etc. using EEG, ECG, EGG, voice, facial-thermal images, respiration rate and various psycho-motor scores. Several health monitoring devices are being developed which are standardized by experiments where multitude of signals are simultaneously collected from participants to validate each other for a particular condition. Some of the prototypes are: (a) Driver Drowsiness Detection System (b) Driver Drowsiness Detection Device (c)Operator Drowsiness Detection Device (d) Go-no-Go System (e) Portable Wireless Go-no-Go System (f) Unobtrusive Go-no-Go System (g) RADAR sleep (h) Pressure Sleep (i) Thermo Sleep. The research group is actively involved in studying the effect of meditation on the cognitive and emotional performance of human brain using an integrated signal and image based approach. Several multi-modal databases have been created which have been analyzed and reported.
+2. Machine Diagnostics and Prognostics:
+Using similar signal processing and analytic methods one of the research groups have developed a very novel system for diagnosis of very weak failure modes in Induction Motor drives. It has been converted into an IoT based networked diagnosis system for a typical industrial environment with many motors.
+
+3. Other Products:
+The group is also developing smart-meters, underground cable fault detectors, spark detection systems, portable hygiene monitors, city garbage monitors etc.
+
+
+All Publications
+
+
+A Method for Detecting Half Broken Rotor Bar in lightly loaded Induction Motors using Current
+by
+Naha, Arunava  Samanta, Anik Kumar  Routray, Aurobinda  Deb, Alok Kanti  IEEE Transactions on Instrumentation and Measuremen vol.65 ,IEEE 1614-1625 (2015)
+
+Study of feature combination using HMM and SVM for multilingual Odiya speech emotion recognition
+by
+Swain, Monorama  Sahoo, Subhasmita  Routray, Aurobinda  Kabisatpathy, P  Kundu, Jogendra N  International Journal of Speech Technology vol.18 ,Springer 387-393 (2015)
+
+Automatic Facial Expression Recognition Using Features of Salient Facial Patches
+by
+Happy, SL  Routray, Aurobinda  IEEE transactions on Affective Computing vol.6 , IEEE 1-12 (2015)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+AI Based diagnostics and prognostics of electric motor & drives in process and EV industry
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+AI-Enabled Cloud Platform for Diagnostics, Prognostics, and Health Management of On-Site Industrial Drives
+GAIL (INDIA) LIMITED
+An AI Enabled Platfrom for Diagnosis Prognosis and Health Management of Mining Electrical Systems: A Case Study on the Drag Line
+CENTRAL MINE PLANNING AND DESIGN INSTITUTE LIMITED
+Design and Development of non-invasive interactive human monitoring systems.
+B.G.Shirke Construction Technology Pvt. Ltd.
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Amitava Hatial
+
+Area of Research:
+Diagnostics and Prognostics of Electrical Machines
+
+
+
+
+
+Biswajit Tripathy
+
+Area of Research:
+Guidance of Aerospace Vehicles
+
+
+
+
+
+Bivash Chakraborty
+
+Area of Research:
+Machine Learning and Signal Processing
+
+
+
+
+
+Bubai Maji
+
+Area of Research:
+Speech Emotion Analysis
+
+
+
+
+
+Gargi Panda
+
+Area of Research:
+Signal Processing and Machine Learning
+
+
+
+
+
+Hirak Banerjee
+
+Area of Research:
+Facial Thermal Imaging and Analytics
+
+
+
+
+
+Mohamed Ismail Yasar Arafath K
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+Partha Pratim Adhikari
+
+Area of Research:
+Predictive Maintenance for Aerospace Systems
+
+
+
+
+
+Pooja Kumawat
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+Prachi Joshi
+
+Area of Research:
+Human Monitoring
+
+
+
+
+
+Ranadeep Bhattacharjee
+
+Area of Research:
+Rock Signal Processing
+
+
+
+
+
+Ratnakar Nutenki
+
+Area of Research:
+Power System
+
+
+
+
+
+Samya Deb Bhattacharya
+
+Area of Research:
+AI enabled Sensor Swarms
+
+
+
+
+
+Saptarshi Pal Chaudhuri
+
+Area of Research:
+Diagnostics and Prognostics in HEV
+
+
+
+
+
+Satarupa Uttarkabat
+
+Area of Research:
+Human Monitoring
+
+
+
+
+
+Soumitra Kundu
+
+Area of Research:
+Human Computer Interface
+
+
+
+
+
+Tiash Ghosh
+
+Area of Research:
+Signal and Image Processing
+
+
+
+MS
+Students
+
+
+
+Anand Kumar
+
+Area of Research:
+Signal Processing, Data Analytics, Block Chain
+
+
+
+
+
+Ronit Dutta
+
+Area of Research:
+IoT and Signal Processing
+
+
+
+
+
+Sanket Smarak Panda
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+BioEye 2015
+
+Samsung GRO 2012
+
+BOYSCAST Fellow 2003
+
+Young Scientist Award 2001
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Certainty based reduced sparse solution for dense array EEG source localization
+by
+Mannepali T., Routray A. IEEE Transactions on Neural Systems and Rehabilitation Engineering  1-10 (Accepted/In-Press)
+
+A Multimodal System for Assessing Alertness Levels due to Cognitive Loading
+by
+Guha R., Routray A. , Sengupta A. , Dasgupta A. , Chaudhury A. , George A. IEEE TRANSACTIONS ON NEURAL SYSTEMS AND REHABILITATION ENGINEERING,  - (Accepted/In-Press)
+
+A Semisupervised Spatial Spectral Regularized Manifold Local Scaling Cut With HGF for Dimensionality Reduction of Hyperspectral Images
+by
+Mohanty R., Happy S. , Routray A. IEEE Transactions on Geoscience and Remote Sensing  1-13 (Accepted/In-Press)
+
+Driver Fatigue Detection Through Chaotic Entropy Analysis of Cortical Sources Obtained From Scalp EEG Signals
+by
+Chaudhuri A., Routray A. IEEE Transactions on Intelligent Transportation Systems  - (Accepted/In-Press)
+
+Emotional Blink Patterns: A Possible Biomarker for Anxiety Detection in a HCI Framework
+by
+Das N., Moharana L., Nayak S., Routray A. SN Computer Science 6 - (2025)
+
+Extending speech emotion recognition systems to non-prototypical emotions using mixed-emotion model
+by
+Kumawat P., Routray A. Expert Systems with Applications 260 - (2025)
+
+Detection of breath sounds in speech: A deep learning approach
+by
+Mohamed Ismail Yasar Arafath K., Routray A. Engineering Applications of Artificial Intelligence 141 - (2025)
+
+Unveiling the Subsurface Faults in Indian Krishna Godavari Basin: A Domain Adaptation Approach
+by
+Ghosh T., Parappan M.F., Jenamani M., Routray A., Singh S.K. IEEE Transactions on Geoscience and Remote Sensing 62 - (2024)
+
+Analysis of thermal videos for detection of lie during interrogation
+by
+Satpathi S., Arafath K.M.I.Y., Routray A., Satpathi P.S. Eurasip Journal on Image and Video Processing 2024 - (2024)
+
+An Application of Computer Vision Techniques to Study the Relationship between Mental Stress and Pupil Diameter among University Students
+by
+Moharana L., Das N., Routray A. International journal of online and biomedical engineering 20 49-66 (2024)
+
+A Novel Data Transformation for Improving Predictive Accuracy of Online Missing Value Imputation During Reefer Container Monitoring
+by
+Bagchi S., Jenamani M., Routray A. IEEE Sensors Journal 24 38286-38297 (2024)
+
+State-of-the-art radar technology for remote human fall detection: a systematic review of techniques, trends, and challenges
+by
+Tewari R.C., Routray A., Maiti J. Multimedia Tools and Applications 83 73717-73775 (2024)
+
+Applying computer vision techniques to depression symptomatology through eye blink patterns in university students
+by
+Moharana L., Das N., Nayak S., Routray A. Educational and Developmental Psychologist 41 106-117 (2024)
+
+A Probabilistic Framework for Missing Value Estimation in Multivariate IoT Data During Reefer Container Monitoring
+by
+Bagchi S., Jenamani M., Routray A. IEEE Transactions on Industrial Informatics 20 13169-13180 (2024)
+
+On the investigation of the aerodynamics performance and associated flow physics of the optimized tubercle airfoil
+by
+Pinapatruni G.V.R., Duddupudi M.B., Dash S.M., Routray A. Physics of Fluids 36 - (2024)
+
+Enhanced fault classification in underground cable systems: a three-step framework utilizing evolutionary optimization for signal tracking and parameter estimation
+by
+Mishra S., Roy S., Routray A., Swain S.C., Sadhu P.K. Microsystem Technologies 30 1325-1340 (2024)
+
+Enhancing Lithofacies Interpretation in Well Logs with Graph-Based Feature Extraction
+by
+Datta D., Jenamani M., Routray A., Singh S.K. IEEE Geoscience and Remote Sensing Letters 21 - (2024)
+
+A framework for complex power quality disturbances classification and parameter estimation using convolutional neural network and square-root cubature Kalman filter in compressed sensing domain
+by
+Pramanik M., Routray A., Mitra P. Electric Power Systems Research 236 - (2024)
+
+Enhancing seismic feature orientations: A novel approach using directional derivatives and Hilbert transform of gradient structure tensor
+by
+Singh G., Mohanty W.K., Routray A., Mahadik R., Singh S.K. Journal of Applied Geophysics 230 - (2024)
+
+An optimized patch-point based approach for seismic fault interpretation using CNN*
+by
+Palo P., Routray A. Exploration Geophysics  - (2023)
+
+LRSTV: A low-rank total variation-based seismic fault preserving denoising algorithm
+by
+Ghosh T., Saha R.K., Singh S.K., Jenamani M., Routray A. Journal of Applied Geophysics 210 - (2023)
+
+Effective fall detection and post-fall breath rate tracking using a low-cost CW Doppler radar sensor
+by
+Tewari R. C., Sharma S. , Routray A. , Maiti J. Computers in biology and medicine 164 - (2023)
+
+Application of multivariate change detection in automated lithofacies classification from well-log data in a nonstationary subsurface
+by
+Datta D.,  Singh G. , Singh S.  K., Jenamani M. , Routray A. Journal of Applied Geophysics 215 - (2023)
+
+A Review on Existing Technologies for the Identification and Measurement of Abnormal Driving
+by
+Sar I., Routray A., Mahanty B. International Journal of Intelligent Transportation Systems Research 21 159-177 (2023)
+
+Fault detection in seismic data using graph convolutional network
+by
+Palo P., Routray A., Mahadik R., Singh S. Journal of Supercomputing  - (2023)
+
+Feature based analysis of thermal images for emotion recognition
+by
+Rooj S., Routray A., Mandal M.K. Engineering Applications of Artificial Intelligence 120 - (2023)
+
+A two-stage adaptive symmetric-strong-tracking square-root cubature Kalman filter for harmonics and interharmonics estimation
+by
+Pramanik M., Routray A., Mitra P. Electric Power Systems Research 210 - (2022)
+
+Parameter identification and co-estimation of state-of-charge of Li-ion battery in real-time on Internet-of-Things platform
+by
+Mondal A., Routray A., Puravankara S. Journal of Energy Storage 51 - (2022)
+
+GNN based Embedded Framework for Consumer Affect Recognition using Thermal Facial ROIs
+by
+Nayak S., Routray A., Sarma M., Uttarkabat S. IEEE Consumer Electronics Magazine  - (2022)
+
+Heterogeneous face quality assessment
+by
+Bhattacharya S., Routray A. Neural Computing and Applications  - (2022)
+
+A probabilistic neural network (PNN) based framework for lithology classification using seismic attributes
+by
+Chaki S., Routray A., Mohanty W.K. Journal of Applied Geophysics 199 - (2022)
+
+A DCRNN-based ensemble classifier for speech emotion recognition in Odia language
+by
+Swain M., Maji B., Kabisatpathy P., Routray A. Complex and Intelligent Systems 8 4237-4249 (2022)
+
+Multimodal prediction of trait emotional intelligence Through affective changes measured using non-contact based physiological measures
+by
+Prajapati V., Guha R., Routray A. PLoS ONE 16 - (2021)
+
+A Human Computer Interaction framework for emotion recognition through time-series thermal video sequences
+by
+Nayak S., Nagesh B., Routray A., Sarma M. Computers and Electrical Engineering 93 - (2021)
+
+Multispectral Coherence Analysis for Better Fault Visualization in Seismic Data
+by
+Mahadik R., Singh G., Routray A. IEEE Geoscience and Remote Sensing Letters  - (2021)
+
+Piecewise empirical mode Bayesian estimation   A new method to denoise electrooculograms
+by
+Dasgupta A., Routray A. Biomedical Signal Processing and Control 70 - (2021)
+
+A New Multi-resolution Analysis Method for Electrooculography Signals
+by
+Dasgupta A., Routray A. IEEE Transactions on Neural Systems and Rehabilitation Engineering  - (2021)
+
+Brain State Classification with Group l1 -norm Sparse PDC as Novel Features for EEG
+by
+Shaw L., Routray A. IEEE Sensors Journal  - (2021)
+
+A CNN-LSTM-based fault classifier and locator for underground cables
+by
+Swaminathan R., Mishra S., Routray A., Swain S.C. Neural Computing and Applications 33 15293-15304 (2021)
+
+Minimum Distance-Based Detection of Incipient Induction Motor Faults Using Rayleigh Quotient Spectrum of Conditioned Vibration Signal
+by
+Samanta A.K., Routray A., Khare S.R., Naha A. IEEE Transactions on Instrumentation and Measurement 70 - (2021)
+
+Simplified Face Quality Assessment (SFQA)
+by
+Bhattacharya S., Kyal C., Routray A. Pattern Recognition Letters 147 108-114 (2021)
+
+Sparse algorithms for EEG source localization
+by
+Mannepalli T., Routray A. Medical and Biological Engineering and Computing 59 2325-2352 (2021)
+
+Detection of Power Theft in Low Voltage Distribution Systems: A Review from the Indian Perspective
+by
+Gupta, A. K., Routray A. , Naikan,  A.  V. IETE Journal of Research  1-18 (2020)
+
+Cardiac autonomic flexibility is associated with higher emotional intelligence
+by
+Prajapati V., Routray A., Guha R. Cogent Psychology 7 - (2020)
+
+Direct estimation of multiple time-varying frequencies of non-stationary signals
+by
+Samanta A.K., Routray A., Khare S.R., Naha A. Signal Processing 169 - (2020)
+
+A Simple Method to Localize and Monitor the Emissive Sources in a Converter Panel
+by
+Biswas R., Routray A. IEEE Transactions on Industrial Electronics  1-1 (2020)
+
+Pattern Analysis of Brain Functional Connectivity Parameters After Removal of Artifactual Motifs from EEG During Meditation
+by
+Shaw L., Routray A. Advances in Intelligent Systems and Computing 1082 353-361 (2020)
+
+Driver Fatigue Detection through Chaotic Entropy Analysis of Cortical Sources Obtained from Scalp EEG Signals
+by
+Chaudhuri A., Routray A. IEEE Transactions on Intelligent Transportation Systems 21 185-198 (2020)
+
+Efficient tensor decomposition approach for estimation of the number of endmembers in a hyperspectral image
+by
+Das S., Routray A., Deb A.K. Journal of Applied Remote Sensing 14 - (2020)
+
+Band selection of hyperspectral image by sparse manifold clustering
+by
+Das S., Bhattacharya S. , Routray A. , Deb A.  K. IET Image Processing 13 1625-1635 (2019)
+
+Covariance Similarity Approach for Semiblind Unmixing of Hyperspectral Image
+by
+Das S., Routray A. IEEE Geoscience and Remote Sensing Letters ( Early Access )  1-5 (2019)
+
+Multi-directional local adjacency descriptors (MDLAD) for heterogeneous face recognition
+by
+Bhattacharya S., Dasgupta A. , Routray A. IET Image Processing 14 982-994 (2019)
+
+Library aided bilinear unmixing of hyperspectral image using subspace clustering and multistep pruning
+by
+Das S., Bhattacharya S. , Routray A. , Deb A.  K. SPIE J. of Applied Remote Sensing 13 0465061-04650619 (2019)
+
+Accurate Real-Time Estimation of Power System Transients Using Constrained Symmetric Strong Tracking Square-Root Cubature Kalman Filter
+by
+Pramanik M., Routray A. , Mitra P. IEEE Access 7 165692-165709 (2019)
+
+A Novel Preprocessing Method Based on Variational Mode Decomposition for Reservoir Characterization Using Support Vector Regression
+by
+Chaki S., Routray A. , Mohanty W.  K. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 12 3759-3768 (2019)
+
+Local Force Pattern (LFP): Descriptor for Heterogeneous Face Recognition
+by
+Bhattacharya S., Nainala G.S., Rooj S., Routray A. Pattern Recognition Letters 125 63-70 (2019)
+
+Application of EMR Signature in Health Assessment and Monitoring of IGBT-Based Converters
+by
+Biswas R., Routray A. IEEE Transactions on Power Electronics 35 1899-1906 (2019)
+
+A Smartphone-Based Drowsiness Detection and Warning System for Automotive Drivers
+by
+Dasgupta A., Rahman D. , Routray A. IEEE Intelligent Transportation Systems Society  1-10 (2019)
+
+QDF: A face database with varying quality
+by
+Bhattacharya S., Rooj S., Routray A. Signal Processing: Image Communication 74 13-20 (2019)
+
+Dual estimation based vocal tract shape computation
+by
+Sahoo S., Routray A. International Journal of Speech Technology 22 575-584 (2019)
+
+Sparsity measure based library aided unmixing of hyperspectral image
+by
+Das S., Routray A. , Deb A.  K. IET Image Processing 13 2077-2085 (2019)
+
+Spatial-Spectral Regularized Local Scaling Cut for Dimensionality Reduction in Hyperspectral Image Classification
+by
+Mohanty R., Happy S.L., Routray A. IEEE Geoscience and Remote Sensing Letters 16 932-936 (2019)
+
+A System for Noncontact Estimation of Cognitive Load Using Saccadic Parameters Based on a Serio-Parallel Computing Framework
+by
+Dasgupta A., Bhattacharya S.  M., Routray A. IEEE Transactions on Cognitive and Developmental Systems 11 450-459 (2019)
+
+A Portable Personality Recognizer based on Affective State Classification using Spectral Fusion of Features
+by
+Routray A., Guha R. , Mitra P. IEEE Transactions on Affective Computing 9 330-342 (2018)
+
+Well-Log and Seismic Data Integration for Reservoir Characterization: A Signal Processing and Machine-Learning Perspective
+by
+Chaki S., Routray A. , Mohanty W.  K. IEEE Signal Processing Magazine 35 72-81 (2018)
+
+Serum-based diagnostic prediction of oral submucous fibrosis using FTIR spectrometry
+by
+Rai V., Mukherjee R., Routray A., Ghosh A.K., Roy S., Ghosh B.P., Mandal P.B., Bose S., Chakraborty C. Spectrochimica Acta - Part A: Molecular and Biomolecular Spectroscopy 189 322-329 (2018)
+
+Highly Efficient Compression Algorithms for Multichannel EEG
+by
+Shaw L., Rahman D. , Routray A. IEEE Transactions on Neural Systems and Rehabilitation Engineering 26 957-968 (2018)
+
+A Supervised Geometry-Aware Mapping Approach for Classification of Hyperspectral Images
+by
+Mohanty R., Happy S. , Routray A. IEEE Geoscience and Remote Sensing Letters  - (2018)
+
+A Supervised Geometry-Aware Mapping Approach for Classification of Hyperspectral Images
+by
+Mohanty R., Happy S.L., Routray A. IEEE Geoscience and Remote Sensing Letters 15 582-586 (2018)
+
+Databases, features and classifiers for speech emotion recognition: a review
+by
+Swain M., Routray A. , Kabisatpathy P. International Journal of Speech Technology 21 93-120 (2018)
+
+"Omics " in oral cancer: New approaches for biomarker discovery
+by
+Rai V., Mukherjee R., Ghosh A.K., Routray A., Chakraborty C. Archives of Oral Biology 87 15-34 (2018)
+
+Fast and accurate spectral estimation for online detection of partial broken bar in induction motors
+by
+Samanta A. K., Naha A. , Routray A. , Deb A.  K. Mechanical Systems and Signal Processing 98 63-77 (2018)
+
+Fast Semi-Supervised Unmixing of Hyperspectral Image by Mutual Coherence Reduction and Recursive PCA
+by
+Das S., Routray A. , Deb A.  K. Remote Sensing 10 1106-1106 (2018)
+
+Topographical assessment of neurocortical connectivity by using directed transfer function and partial directed coherence during meditation
+by
+Shaw L., Routray A. Cognitive Processing 19 527-536 (2018)
+
+A New Framework to Infer Intra-and Inter-Brain Sparse Connectivity Estimation for EEG Source Information Flow
+by
+Shaw L., Routray A. IEEE Sensors Journal 18 10134-10144 (2018)
+
+Detecting Aggression in Voice Using Inverse Filtered Speech Features
+by
+Subhasmita S., Routray A. IEEE Transactions on Affective Computing 9 216-226 (2018)
+
+A Multimodal System for Assessing Alertness Levels due to Cognitive Loading
+by
+Anwesha S., Anirban D. , Aritra C. , Anjith G. , Routray A. , Guha R. IEEE Transactions on Neural Systems and Rehabilitation Engineering 4320 1-1 (2017)
+
+Mobile Applications to Detect Induction Motor Faults
+by
+Naha A., Thammayayababu K.  R., Samanta A.  K., Routray A. , Deb A.  K. IEEE Embedded Systems Letters 9 117-120 (2017)
+
+Fuzzy Histogram of Optical Flow Orientations for Micro-expression Recognition
+by
+Happy S. L., Routray A. IEEE Transactions on Affective Computing  1-1 (2017)
+
+A robust motifs based artifacts removal technique from EEG
+by
+Laxmi S., Routray A. , Sirin S. Biomedical Physics & Engineering Express 3 035010-035010 (2017)
+
+Localization of eye Saccadic signatures in Electrooculograms using sparse representations with data driven dictionaries
+by
+Chakraborty S., Dasgupta A. , Routray A. Pattern Recognition Letters  5043-5048 (2017)
+
+Low Complexity Motor Current Signature Analysis using Sub-Nyquist Strategy with Reduced Data Length
+by
+Naha A., Samanta A.  K., Routray A. , Deb A.  K. IEEE Trans. on Instrumentation and Measurement 66 3249-3259 (2017)
+
+A Diffusion Filter Based Scheme to Denoise Seismic Attributes and Improve Predicted Porosity Volume
+by
+Chaki S., Routray A. , Mohanty W.  K. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 10 5265-5274 (2017)
+
+A two-stage framework for denoising electrooculography signals
+by
+Dasgupta A., Chakraborty S. , Routray A. Biomedical Signal Processing and Control 31 231-237 (2017)
+
+Method for Online Detection of Arcing in Low-Voltage Distribution Systems
+by
+Mukherjee A., Routray A. , Samanta A. IEEE Transactions on Power Delivery 32 1244-1252 (2017)
+
+Diagnostic and Prognostic Utility of Non-Invasive Multimodal Imaging in Chronic Wound Monitoring: a Systematic Review
+by
+Mukherjee R., Tewary S. , Routray A. Journal of Medical Systems 41 46-46 (2017)
+
+Fuzzy Histogram of Optical Flow Orientations for Micro- expression Recognition
+by
+Sl H., Routray A. IEEE Transactions on Affective Computing  1-1 (2016)
+
+A Novel Method of Glottal Inverse Filtering
+by
+Subhasmita S., Routray A. IEEE/ACM Transactions on Audio, Speech, and Language Processing 24 1230-1241 (2016)
+
+Hyperspectral image preprocessing with bilateral filter for improving the classification accuracy of support vector machines.
+by
+Anand S S., Routray A. , Das B.  S., Saquib A. Journal of Applied Remote Sensing 10 025004-025004 (2016)
+
+A score level fusion method for eye movement biometrics
+by
+Anjith G., Routray A. Pattern Recognition Letters 82 207-215 (2016)
+
+Infrared imaging based hyperventilation monitoring through respiration rate estimation
+by
+Basu, Anushree and Routray, Aurobinda and Mukherjee, Rashmi and Shit, Suprosanna Infrared Physics & Technology vol.77 , Pergamon 382-390 (2016)
+
+Development of numerical linear algebra algorithms in dynamic fixed-point format: A case study of Lanczos tridiagonalization
+by
+Tapan P., Bibek K. , Ramanarayan  M. , Routray A. International Journal of Circuit Theory and Applications 44 1222-1262 (2016)
+
+A Fast and Accurate Algorithm for Eye Localization for Gaze Tracking in Low Resolution Images
+by
+Anjith  G., Routray A. IET Computer Vision 10 660-669 (2016)
+
+A method for detecting half-broken rotor bar in lightly loaded induction motors using current
+by
+Naha A., Samanta A.  K., Routray A. , Deb A.  K. IEEE Trans. on Instrumentation and Measurement 65 1614-1625 (2016)
+
+Automatic Facial Expression Recognition Using Features of Salient Facial Patches
+by
+Happy, SL  Routray, Aurobinda IEEE transactions on Affective Computing vol.6 , IEEE 1-12 (2015)
+
+EEG Synchronization and Brain Networks: A Case Study in Fatigue
+by
+Sengupta, Anwesha  Datta, Subhadeep  Kar, Sibsambhu  Routray, Aurobinda International Journal of Biomedical and Clinical Engineering (IJBCE) vol.4 , IGI Global 1-11 (2015)
+
+The Indian Spontaneous Expression Database for Emotion Recognition
+by
+S L H., Patnaik P. , Routray A. , Guha R. IEEE Transactions on Affective Computing 8 131-142 (2015)
+
+Hyperspectral Remote Sensing: Opportunities, Status and Challenges for Rapid Soil Assessment in India.
+by
+Das B. S., Sarathjith M.  C., Santra P. , Sahoo R.  N., Srivastava R. , Routray A. , Ray S.  S. Curr. Sci. 108(5) 860-868 (2015)
+
+Nano-Scale Surface Characterization of Human Erythrocytes by Atomic Force Microscopy
+by
+Mukherjee, Rashmi  Saha, Monjoy  Routray, Aurobinda  Chakraborty, Chan IEEE transactions on nanobioscience vol.14 , IEEE 625-633 (2015)
+
+A Method for Detecting Half Broken Rotor Bar in lightly loaded Induction Motors using Current
+by
+Naha, Arunava  Samanta, Anik Kumar  Routray, Aurobinda  Deb, Alok Kanti IEEE Transactions on Instrumentation and Measuremen vol.65 ,IEEE 1614-1625 (2015)
+
+A Novel Preprocessing Scheme to Improve the Prediction of Sand Fraction From Seismic Attributes Using Neural Networks
+by
+Chaki, Soumi  Routray, Aurobinda  Mohanty, William K IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing vol.8 ,IEEE 1808-1820 (2015)
+
+Determining Autocorrelation Matrix Size and Sampling Frequency for MUSIC Algorithm
+by
+Naha, Arunava  Samanta, Anik Kumar  Routray, Aurobinda  Deb, Alok Kanti IEEE Signal Processing Letters vol.22 . IEEE 1016-1020 (2015)
+
+Study of feature combination using HMM and SVM for multilingual Odiya speech emotion recognition
+by
+Swain, Monorama  Sahoo, Subhasmita  Routray, Aurobinda  Kabisatpathy, P  Kundu, Jogendra N International Journal of Speech Technology vol.18 ,Springer 387-393 (2015)
+
+Method for On line Detection of Arcing in Low Voltage Distribution Systems
+by
+Mukherjee A., Routray A. , Samanta A.  K. IEEE Transactions Power Delivery IEEE - (2014)
+
+Well Tops Guided Prediction Of Reservoir Properties Using Modular Neural Network Concept: A Case Study From Western Onshore, India
+by
+Chaki, Soumi  Verma, Akhilesh K  Routray, Aurobinda  Mohanty, William K  Jenamani, Mamata Journal of Petroleum Science and Engineering vol.123 ,Elsevier 155-163 (2014)
+
+Assessment of Similarity Between Well Logs Using Synchronization Measures
+by
+Verma A. K., Routray A. , Mohanty W.  K. IEEE Geoscience and Remote Sensing Letters 11 2032-2036 (2014)
+
+Quantification of sand fraction from seismic attributes using Neuro-Fuzzy approach
+by
+Verma A. K., Chaki S. , Routray A. , Mohanty W.  K., Jenamani M. Journal of Applied Geophysics 111 141-155 (2014)
+
+Quantification of sand fraction from seismic attributes using Neuro-Fuzzy approach
+by
+Verma, Akhilesh K  Chaki, Soumi  Routray, Aurobinda  Mohanty, William K  Jenamani, Mamata Journal of Applied Geophysics vol.111 , Elsevier - (2014)
+
+Comparative Evaluation of Symmetric SVD Algorithms for Real-Time Face and Eye Tracking
+by
+Pradhan, Tapan  Routray, Aurobinda  Kabi, Bibek Matrix information geometry Springer 323-340 (2013)
+
+Complex brain networks using Visibility Graph synchronization
+by
+Sengupta, Anwesha and Kar, Sibsambhu and Routray, Aurobinda Annual IEEE India Conference (INDICON) IEEE 1-4 (2013)
+
+An on-board vision based system for drowsiness detection in automotive drivers
+by
+Dasgupta, Anirban  George, Anjith  Happy, SL  Routray, Aurobinda  Shanker, Tara International Journal of Advances in Engineering Sciences and Applied Mathematics vol.5 , Springer 94-103 (2013)
+
+Effect of Sleep Deprivation on Functional Connectivity of EEG Channels in Systems, Man, and Cybernetics
+by
+Kar, Sibsambhu  Routray, Aurobinda IEEE Transactions on Systems, Man, and Cybernetics: Systems vol.43 , IEEE 666-672 (2013)
+
+Prediction of Porosity and Sand Fraction from Well Log Data using ANN and ANFIS: a comparative study
+by
+Chaki, Soumi and Verma, Akhilesh K and Routray, Aurobinda and Jenamani, Mamata and Mohanty, William K and Chaudhuri, PK and Das, SK 10th Biennial International Conference & Exposition of SPG  1-7 (2013)
+
+A Vision Based System for Monitoring the Loss of Attention in Automotive Drivers
+by
+Dasgupta, Anirban  George, Anjith  Happy, SL  Routray, Aurobinda IEEE Transactions on Intelligent Transportation Systems vol.14 , IEEE 1825-1838 (2013)
+
+Improved Estimation of Kinematic State of Reentry Ballistic Targets with Modeling of Colored and Nonstationary Seeker Noise
+by
+Ghosh, Shrabani  Bhattacharyya, Anirban Krishna  Mukhopadhyay, Siddhartha  Routray, Aurobinda IEEE Transactions on Aerospace and Electronic Systems vol.48 , IEEE 3186-3206 (2012)
+
+Power quality disturbances classification using support vector machines with optimised timefrequency kernels
+by
+Mohanty, Mihir Narayan  Routray, Aurobinda  Pradhan, Ashok Kumar  Kabisatpathy, Prithviraj International Journal of Power Electronics vol.4 , Inderscience Publishers Ltd 181-196 (2012)
+
+Estimation of autocorrelation space for classification of bio-medical signals
+by
+Mohanty, Mihir Narayan  Routray, Aurobinda International Conference on Swarm, Evolutionary, and Memetic Computing Springer 697-704 (2012)
+
+Assessment of psychomotor performance in αCaMK-II-4R tau mice: an insight into human tauopathies
+by
+Nayak, Bibhukalyan Prasad  Murthy, CS Krishna  Tatebayashi, Yoshitaka  Routray, Aurobinda Future Neurology vol.7 , Future Medicine 773-783 (2012)
+
+New State and Measurement Models for Endo-Atmospheric Tracking of Ballistic Targets using Seeker Measurements
+by
+Ghosh, Shrabani  Mukhopadhyay, Siddhartha  Routray, Aurobinda IEEE Transactions on Aerospace and Electronic Systems vol.48 , IEEE 1192-1209 (2012)
+
+Comparison of ICA and WT with S-transform based method for removal of ocular artifact from EEG signals
+by
+Senapati, Kedarnath  Routray, Aurobinda  others Journal of Biomedical Science and Engineering vol.4 , Scientific Research Publishing - (2011)
+
+Implementation of Fast-ICA: A Performance Based Comparison Between Floating Point and Fixed Point DSP Platform
+by
+Patil, Dinesh  Das, Niva  Routray, Aurobinda Measurement Science Review vol.11 118-124 (2011)
+
+A New Method for Edge Extraction in Images using Local Form Factors
+by
+Gupta, Supratim  Routray, Aurobinda  Mukherjee, Anirban International Journal of Computer Applications vol.21 , International Journal of Computer Applications - (2011)
+
+A procedure using support vector data description and mutual information for end price assessment in online C2C auction
+by
+Jenamani, Mamata  Routray, Aurobinda  Singh, Vikash Electronic Commerce Research vol.11 , Springer 321-340 (2011)
+
+Functional network changes associated with sleep deprivation and fatigue during simulated driving: validation using bloodbiomarkers
+by
+Kar, Sibsambhu  Routray, Aurobinda  Nayak, Bibhukalyan Prasad Clinical Neurophysiology vol.122 , Elsevier 966-974 (2011)
+
+Blind deconvolution of seismic signals in time and frequency domain: A study on 2004 sumatraearthquake
+by
+Senapati, Kedarnath  Routray, Aurobinda  Dhubia, Santosh  Mohanty, William Kumar International Journal of Signal Processing, Image Processing and Pattern Recognition vol.4 29-47 (2011)
+
+Blind Deconvolution of Seismic Signals in Time and Frequency Domain: a Study on 2004 Sumatra Earthquake
+by
+Senapati K., Dhubia S. , Routray A. , Mohanty W.  K. International Journal of Signal Processing 4 29-47 (2011)
+
+Evolutionary algorithm based optimization for power quality disturbances classification using support vector machines
+by
+Mohanty, Mihir Narayan  Kumar, Anurag  Routray, Aurobinda  Kabisatpathy, Prithviraj International Journal of Control, Automation and Systems vol.8 , Springer 1306-1312 (2010)
+
+A robust H∞ learning approach to blind separation of signals
+by
+Das, Niva  Routray, Aurobinda  Dash, Pradipta Kishore Digital Signal Processing vol.20 , Elsevier 410-416 (2010)
+
+Optimisation of features using evolutionary algorithm for EEG signal classification
+by
+Mohanty, Mihir Narayan  Routray, Aurobinda  Kabisatpathy, Prithviraj International Journal of Computational Vision and Robotics vol.1 , Inderscience Publishers 297-310 (2010)
+
+Classification of power quality disturbances using parzen kernels
+by
+Mohanty, Mihir Narayan  Kumar, Vinay  Routray, Aurobinda  Kabisatpathy, Prithviraj International Journal of Emerging Electric Power Systems vol.11 - (2010)
+
+EEG Signal Analysis for the Assessment and Quantification of Drivers Fatigue
+by
+Kar, Sibsambhu  Bhagat, Mayank  Routray, Aurobinda Transportation research part F: traffic psychology and behaviour vol.13 , Elsevier 297-306 (2010)
+
+Vocal emotion recognition in five native languages of Assam using new wavelet features
+by
+Kali, Aditya Bihar  Routray, Aurobinda  Basu, Tapan Kumar International Journal of Speech Technology vol.12 , Springer 1-13 (2009)
+
+A non-rigid motion estimation algorithm for yawn detection in human drivers
+by
+Mohanty, Mihir  Mishra, Aurobinda  Routray, Aurobinda International Journal of Computational Vision and Robotics vol.1 , Inderscience Publishers 89-109 (2009)
+
+A robust H∞ learning approach to blind separation of slowly time-varying mixture of acoustic electromechanical signals
+by
+Das, Niva  Routray, Aurobinda  Dash, Pradipta Kishor Mechanical systems and signal processing vol.23 , Elsevier 2049-2058 (2009)
+
+Cross-Lingual Vocal Emotion Recognition in Five Native Languages of Assam Using Eigenvalue Decomposition
+by
+Kali, Aditya Bihar  Routray, Aurobinda  Basu, Tapan Kumar International Conference on Pattern Recognition and Machine Intelligence Springer Berlin Heidelberg 519-524 (2009)
+
+A cumulative sum-based fault detector for power system relaying application
+by
+Mohanty, SR  Pradhan, AK  Routray, A IEEE transactions on power delivery vol.23 , IEEE 79-86 (2008)
+
+Fault Direction Estimation in Radial Distribution System Using Phase Change in Sequence Current
+by
+Pradhan, AK  Routray, A  Gudipalli, S Madhan IEEE Transactions on Power Delivery vol.22 , IEEE 2065-2071 (2007)
+
+A computationally efficient winding function method for calculation of inductances in an asymmetric induction motor
+by
+Mishra, Chrabhanu  Routray, Aurobinda  Mukhopadhyay, Siddhartha Electric Power Components and Systems vol.35 , Taylor & Francis 43-61 (2007)
+
+A new strategy for phase detection in seismic signals using an adaptive Markov amplitude model
+by
+Mohanty W. K., Routray A. , Nath S.  K. Current Science 93 54-60 (2007)
+
+Filtered-s LMS algorithm for multichannel active control of nonlinear noise processes
+by
+Das, Debi Prasad  Mohapatra, Swagat Ranjan  Routray, Aurobinda  Basu, TK IEEE Transactions on Audio, Speech, and Language Processing vol.14 , IEEE 1875-1880 (2006)
+
+A moving sum approach for fault detection of power systems
+by
+Pradhan, AK  Routray, A  Mohanty, SR Electric Power Components and Systems vol.34 , Taylor & Francis 385-399 (2006)
+
+Communication channel equalization using wavelet network
+by
+Pradhan, AK  Meher, SK  Routray, A Digital Signal Processing vol.16 , Elsevier 445-452 (2006)
+
+Power system frequency estimation using least mean square technique
+by
+Pradhan, AK  Routray, A  Basak, Abir IEEE Transactions on Power Delivery vol.20 , IEEE 1812-1816 (2005)
+
+Applying Distance Relay for Voltage Sag Source Detection
+by
+Pradhan, Ashok Kumar  Routray, Aurobinda IEEE Transactions on Power Delivery vol.20 , IEEE 529-531 (2005)
+
+Wavelet fuzzy combined approach for fault classification of a series-compensated transmission line
+by
+Pradhan, AK  Routray, A  Pati, S  Pradhan, DK IEEE transactions on power delivery vol.19 , IEEE 1612-1618 (2004)
+
+Higher order statistics-fuzzy integrated scheme for fault classification of a series-compensated transmission line
+by
+Pradhan, AK  Routray, A  Biswal, B IEEE transactions on power delivery vol.19 , IEEE 891-893 (2004)
+
+A novel Kalman filter for frequency estimation of distorted signals in power systems
+by
+Routray, Aurobinda  Pradhan, Ashok Kumar  Rao, K Prahallad IEEE Transactions on Instrumentation and Measurement vol.51 , IEEE 469-479 (2002)
+
+An extended complex Kalman filter for frequency measurement of distorted signals
+by
+Dash, Pradipta Kishore  Jena, RK  Pa, G  Routray, Aurobinda IEEE Transactions on Instrumentation and Measurement vol.49 , IEEE 746-753 (2000)
+
+Design of an energy function based fuzzy tuning controller for HVDC links
+by
+Dash, PK  Routray, Aurobinda  Liew, AC International Journal of Electrical Power \& Energy Systems vol.21 , Elsevier 337-347 (1999)
+
+A neural network based feedback linearising controller for HVDC links
+by
+Dash, PK  Routray, Aurobinda  Mishra, Sukumar Electric power systems research vol.50 , Elsevier 125-132 (1999)
+
+An adaptive neural network approach for the estimation of power system frequency
+by
+Dash, PK  Swain, DP  Routray, A  Liew, AC Electric Power Systems Research vol.41 , Elsevier 203-210 (1997)
+
+A fuzzy self-tuning PI controller for HVDC links
+by
+Routray, Aurobinda  Dash, PK  Pa, Sanjeev K IEEE Transactions on Power Electronics vol.11 , IEEE 669-679 (1996)
+
+Harmonic estimation in a power system using adaptive perceptrons
+by
+Dash, PK  Swain, DP  Routray, A  Liew, AC IEE Proceedings-Generation, Transmission and Distribution vol.143 , IET 565-574 (1996)
+
+Design of robust controllers for HVDC links in AC-DC power systems
+by
+Dash P., Liew A. , Routray A. Electric power systems research 33 201-209 (1995)
+
+High-performance controllers for HVDC transmission links
+by
+Dash, PK  Liew, AC  Routray, A IEE Proceedings-Generation, Transmission and Distribution vol.141 , IET 422-428 (1994)
+
+Design of a variable structure current regulator for weak AC/DC systems
+by
+Dash, PK  Routray, A  Mahapatra, A Electric power systems research vol.27 , Elsevier 49-59 (1993)
+
+Conferences
+
+Study of Emotional Contagion through Thermal Imaging: Pilot Study Using Noninvasive Measures in Young Adults
+by
+Joshi P., Banerjee H. , Routray A. , Patnaik P. 15th International Conference on Applied Human Factors and Ergonomics  - (Accepted/In-Press)
+
+Frequency Selective Filters forEstimating the Equivalent Circuit Parameters of Li-ion Battery
+by
+Puravankara S., Routray A. , Mondal A. , Pahari D. , Biswas R. 8th  International  Conference  on  Power  Science  and  Engineering(ICPSE  2019)  - (Accepted/In-Press)
+
+Missing Value Imputation for IoT data: With Applications to Reefer Container Monitoring
+by
+Bagchi S., Jenamani M., Routray A. International Conference on Communication Systems and Networks, COMSNETS  805-807 (2025)
+
+A GRAPH NEURAL NETWORK BASED APPROACH FOR FAULT DELINEATION IN SEISMIC DATA USING GRAPH TOTAL VARIATION AND MULTIGRAPH
+by
+Palo P., Routray A., Tewari R.C. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings  8786-8790 (2024)
+
+Exploring Self-Supervised Models for Depressive Disorder Detection: A Study on Speech Corpora
+by
+Maji B., Nasreen S., Guha R., Routray A., Majumdar D., Poonam K. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2024)
+
+Improving Speech Emotion Recognition with Emotion Dynamics
+by
+Kumawat P., Routray A. IECON Proceedings (Industrial Electronics Conference)  - (2024)
+
+Improving Thermal Facial Emotion Recognition in Subject-Independent Scenarios Through Multigraph Convolutional Networks
+by
+Rooj S., Palo P., Mahadik R., Routray A., Mandal M.K. European Signal Processing Conference  506-510 (2024)
+
+Investigation of Layer-Wise Speech Representations in Self-Supervised Learning Models: A Cross-Lingual Study in Detecting Depression
+by
+Maji B., Guha R., Routray A., Nasreen S., Majumdar D. Proceedings of the Annual Conference of the International Speech Communication Association, INTERSPEECH  3020-3024 (2024)
+
+Enhanced Data Acquisition System of Current Signature for Diagnosis of Variable Speed Induction Motor Drives with Full ADC Range Utilization and Noise Cancellation
+by
+Dutta R., Badajena H., Chakraborty B., Routray A., Jenamani M. 2023 IEEE 2nd Industrial Electronics Society Annual On-Line Conference, ONCON 2023  - (2023)
+
+Enhanced Robustness in Low-Cost Doppler Radar Based Fall Detection System via Kalman Filter Tracking and Transition Activity Analysis
+by
+Tewari R.C., Routray A., Maiti J. 2023 IEEE 20th India Council International Conference, INDICON 2023  1446-1451 (2023)
+
+Quantification and Measurement of Unsafe Driving Induced by Different External Stimuli
+by
+Sar I., Routray A., Mahanty B. International Conference on Transportation and Development 2023: Transportation Safety and Emerging Technologies - Selected Papers from the International Conference on Transportation and Development 2023 1 79-86 (2023)
+
+Characterization of Arc/spark Discharge Phenomena in Low Voltage Distribution Systems in the Presence of Power Electronic Devices
+by
+Nutenki R., Routray A., Pradhan A.K. 2023 11th National Power Electronics Conference, NPEC 2023  - (2023)
+
+Realizing On-Chip Digital Twin for Event Tracking in Squirrel Cage Induction Motors and Drives
+by
+Badajena H., Dutta R., Chakraborty B., Routray A., Jenamani M. 2023 11th National Power Electronics Conference, NPEC 2023  - (2023)
+
+Contactless Monitoring Of Human Vitals: A Study With Simultaneous Measurements Using FMCW Radar And Thermal Camera
+by
+Kundu S., Panda G., Routray A., Guha R., Mohanty P. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+Modeling and Tracking of Underground Cable Fault Using Genetic Algorithm
+by
+Mishra S., Roy S., Swain S.C., Routray A. Lecture Notes in Networks and Systems 443 407-414 (2023)
+
+Multimodal Emotion Recognition Based on Deep Temporal Features Using Cross-Modal Transformer and Self-Attention
+by
+Maji B., Swain M., Guha R., Routray A. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings  - (2023)
+
+Detection of Weak Fault Signature in PMSM Stator Current : A Case Study of Bearing Inner Raceway Fault
+by
+Chaudhuri S.P., Routray A., Mukhopadhyay S., Uttarkabat S. IECON Proceedings (Industrial Electronics Conference)  - (2023)
+
+FVINet: Translating Thermograms toÂ Facial Vasculature Imprints
+by
+Basu A., Dasgupta A., Routray A., Mitra P. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14301 LNCS 783-790 (2023)
+
+Anisotropic Diffusion-Based Contrast Enhancement of Frontal Facial Thermograms to Extract the Facial Vasculature
+by
+Basu A., Dasgupta A., Routray A., Mitra P. 2023 IEEE Guwahati Subsection Conference, GCON 2023  - (2023)
+
+A Novel Graph Neural Network based Approach for Human Activity Recognition
+by
+Tewari R.C., Palo P., Routray A., Maiti J. European Signal Processing Conference  780-784 (2023)
+
+A Novel Technique for Detecting Depressive Disorder: A Speech Database-Based Approach
+by
+Maji B., Roy A.K., Nasreen S., Guha R., Routray A., Majumdar D. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+A Pulse-Width Modulation Model of Respiratory Signatures Obtained Through Facial Thermograms
+by
+Basu A., Dasgupta A., Routray A., Mitra P. 2023 IEEE Guwahati Subsection Conference, GCON 2023  - (2023)
+
+A thermal video database for studying deception in real life
+by
+Satpathi S., Banerjee H., Routray A., Satpathi P.S. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  - (2023)
+
+e-Framework for m-Health Detection and Control Using GNN
+by
+Uttarkabat S., Nayak S., Chaudhuri S.P., Routray A., Patnaik P. IECON Proceedings (Industrial Electronics Conference)  - (2023)
+
+Improving speech emotion recognition with data expression aware multi-task learning
+by
+Kumawat P., Routray A. European Signal Processing Conference  386-390 (2023)
+
+Tree Based Fault Classification in Underground Cable
+by
+Mishra S., Swain S.C., Biswal T., Routray A. Procedia Computer Science 218 524-531 (2023)
+
+Elicitation-Based Curriculum Learning for Improving Speech Emotion Recognition
+by
+Kumawat P., Routray A., Pal Chaudhuri S. IECON Proceedings (Industrial Electronics Conference)  - (2023)
+
+Fast and Parallel Semblance Algorithm for Detecting Faults in Large Seismic Volumes
+by
+Saha R.K., Ghosh T., Singh S.K., Jenamani M., Routray A., Mondal A. IECON Proceedings (Industrial Electronics Conference) 2022-October - (2022)
+
+Multivariate real-time Missing Value Imputation using Adaptive VAR with IoT data from a Refrigerated Container
+by
+Bagchi S., Jenamani M., Routray A. 2022 IEEE 7th International conference for Convergence in Technology, I2CT 2022  - (2022)
+
+Fault Detection in Seismic Data Using Graph Attention Network
+by
+Palo P., Routray A., Singh S.K. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13427 LNCS 97-109 (2022)
+
+GAN-based Radar Micro-Doppler Augmentation for High Accuracy Fall Detection System
+by
+Tewari R.C., Palo P., Maiti J., Routray A. IECON Proceedings (Industrial Electronics Conference) 2022-October - (2022)
+
+On-line Capacity Estimation of Li-ion battery Using Semi-parametric Transfer Learning
+by
+Mondal A., Routray A., Puravankara S. IECON Proceedings (Industrial Electronics Conference) 2022-October - (2022)
+
+GPU Accelerated Parallel Implementation of Linear Programming Algorithms
+by
+Saha R.,  Pradhan A. ,  Ghosh T. , Jenamani M. , Singh S. , Routray A. The 24th International Conference on Information Integration and Web Intelligence  - (2022)
+
+Identification of Thin Layer Via Source Wave-Field Dictionary Learning
+by
+Chakraborty S., Routray A., Tewari R.C. IECON Proceedings (Industrial Electronics Conference) 2022-October - (2022)
+
+Underground Cable Fault Tracking by Ant Colony Optimization
+by
+Mishra S., Roy S., Swain S.C., Routray A. 2022 IEEE Delhi Section Conference, DELCON 2022  - (2022)
+
+Improving IoT Sensor Data Quality using Kalman Filter: The case of Cold Chain monitoring for Indian Mangoes
+by
+Bardhan S., Jenamani M., Routray A. 2022 IEEE 7th International conference for Convergence in Technology, I2CT 2022  - (2022)
+
+QDCL: An Android Application to Measure Driving Comfort Level in Different Environmental Contexts
+by
+Sar I., Kundu S., Routray A., Mahanty B. International Conference on Transportation and Development 2022: Application of Emerging Technologies - Selected Papers from the Proceedings of the International Conference on Transportation and Development 2022 4 166-172 (2022)
+
+Divergence of covariance matrices as a discontinuity attribute for 2D seismic fault detection
+by
+Ghosh T., Saha R. , Singh S. , Jenamani M. , Routray A. 19th India Council International Conference, INDICON  1-6 (2022)
+
+A Review on Water Tree Phenomenon and Incipient Fault in Underground Cable
+by
+Mishra S., Routray A., Swain S.C., Dash R. International Conference on Trends in Electrical, Electronics, Computer Engineering, TEECCON 2022  119-122 (2022)
+
+Seismic Fault Analysis Using Seismic Attributes and CNN
+by
+Palo P., Mahadik R., Routray A., Singh S.K. International Geoscience and Remote Sensing Symposium (IGARSS) 2022-July 493-496 (2022)
+
+SEISMIC FAULT IDENTIFICATION USING GRAPH HIGH-FREQUENCY COMPONENTS AS INPUT TO GRAPH CONVOLUTIONAL NETWORK
+by
+Palo P., Routray A. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings 2022-May 5847-5851 (2022)
+
+An Experimental Setup to Study the Effects of Switcing Transients for Low Voltage Underground Cable
+by
+Mishra S., Routray A., Swain S.C. Advances in Intelligent Systems and Computing 1198 191-198 (2021)
+
+A NOVEL COLLABORATIVE REPRESENTATION BASED SEISMIC FAULT DETECTION FRAMEWORK
+by
+Saha R.K., Ghosh T., Singh S.K., Routray A. International Geoscience and Remote Sensing Symposium (IGARSS) 2021-July 4023-4026 (2021)
+
+Estimation of Depression Anxieties and Stress through Clustering of Sequences of Visual and Thermal Face Images
+by
+Nayak S., Nagesh B., Routray A., Sarma M., Uttarkabat S. Proceedings of the 2021 IEEE 18th India Council International Conference, INDICON 2021  - (2021)
+
+Application of Walsh Filter in Geophysical Well-Log Data Interpretation for Automated Lithological Bed Boundary Detection
+by
+Singh G., Datta D., Mohanty W.K., Routray A., Mahadik R. IECON Proceedings (Industrial Electronics Conference) 2021-October - (2021)
+
+Parameter Estimation for Underground Cable Fault Using Stochastic Optimization
+by
+Mishra S., Patra S., Swain S.C., Routray A. IECON Proceedings (Industrial Electronics Conference) 2021-October - (2021)
+
+Applying TDNN Architectures for Analyzing Duration Dependencies on Speech Emotion Recognition
+by
+Kumawat P., Routray A. Proceedings of the Annual Conference of the International Speech Communication Association, INTERSPEECH 1 561-565 (2021)
+
+Automatic Classification of Lithofacies with Highly Imbalanced Dataset Using Multistage SVM Classifier
+by
+Datta D., Singh G., Routray A., Mohanty W.K., Mahadik R. IECON Proceedings (Industrial Electronics Conference) 2021-October - (2021)
+
+Reduction in the ill-posedness of the EEG source localization problem
+by
+Mannepalli T., Routray A. IECON Proceedings (Industrial Electronics Conference) 2021-October - (2021)
+
+SEISMIC FAULT ANALYSIS USING GRAPH SIGNAL REGULARIZATION
+by
+Palo P., Routray A., Singh S.K. European Signal Processing Conference 2021-August 1835-1839 (2021)
+
+Series Arc Fault Detection in Low Voltage Distribution System with Signal Processing and Machine Learning Approach
+by
+Gupta A.K., Routray A., Naikan V.N.A. IECON Proceedings (Industrial Electronics Conference) 2021-October - (2021)
+
+Adaptive Change Detection of the temperature pattern of the face for identifying deceit
+by
+Satpathi S., Bagchi S., Routray A., Sarathi Satpathi P., Dash R. IECON Proceedings (Industrial Electronics Conference) 2021-October - (2021)
+
+Study of brain activity during total sleep deprivation.*
+by
+Mannepalli T., Rajaram N., Mishra P., Routray A. IECON Proceedings (Industrial Electronics Conference) 2021-October - (2021)
+
+Illumination-Invariant Face Recognition by Fusing Thermal and Visual Images via Gradient Transfer
+by
+Agarwal S., Sikchi H.S., Rooj S., Bhattacharya S., Routray A. Advances in Intelligent Systems and Computing 943 658-670 (2020)
+
+Coverage and Evolution of Cancer and Its Risk Factors - A Quantitative Study with Social Signals and Web-Data
+by
+Khandelwal S., Routray A. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12467 LNCS 108-123 (2020)
+
+Seismic Fault Analysis Using Curvature Attribute and Visual Saliency
+by
+Singh G., Mahadik R., Mohanty W.K., Routray A. International Geoscience and Remote Sensing Symposium (IGARSS)  2221-2224 (2020)
+
+Detection of Deceit from Thermal Videos on Real Crime Database
+by
+Satpathi S., Arafath K.M.I.Y., Routray A., Satpathi P.S. 2020 11th International Conference on Computing, Communication and Networking Technologies, ICCCNT 2020  - (2020)
+
+An Epidemic Model of social and political campaigns on Twitter
+by
+Khandelwal S., Routray A. ACM International Conference Proceeding Series  434- (2020)
+
+EEG Traced Microstates Detection during Meditation-A State of Consciousness
+by
+Shaw L., Routray A. 2020 IEEE 15th International Conference on Industrial and Information Systems, ICIIS 2020 - Proceedings  253-257 (2020)
+
+An Experimental Design and Data Collection of EEG during Kriya Yoga-An Ancient Indic Meditation Technique
+by
+Shaw L., Routray A. 2020 IEEE Pune Section International Conference, PuneCon 2020  212-217 (2020)
+
+Multi-trace Inversion with Selective Wedge to Increase Thin Layer Resolution in Horizontal Layer
+by
+Chakraborty S., Routray A. 2020 11th International Conference on Computing, Communication and Networking Technologies, ICCCNT 2020  - (2020)
+
+A Non-contact Framework for Shortness of Breath Recognition and effects on Health Parameters during HCI
+by
+Nayak S., Teja S., Routray A., Sarma M. 2020 11th International Conference on Computing, Communication and Networking Technologies, ICCCNT 2020  - (2020)
+
+Non-Invasive method using Contact-less Sensors and Embedded Platform for Monitoring Quality determining factors of Indian Mangoes
+by
+Bardhan S., Bagchi S., Jenamani M., Routray A. IECON Proceedings (Industrial Electronics Conference) 2020-October 2281-2285 (2020)
+
+Emotional Intensity Estimation using Thermal Images
+by
+Rooj S., Antesh U., Bhattacharya S., Routray A., Mandal M.K. IECON Proceedings (Industrial Electronics Conference) 2020-October 459-464 (2020)
+
+Emotion Classification of Facial Thermal Images using Sparse Coded Filters
+by
+Rooj S., Antesh U., Bhattacharya S., Routray A., Mandal M.K. IECON Proceedings (Industrial Electronics Conference) 2020-October 453-458 (2020)
+
+On-line Parameter Identification and State of Charge estimation of Li-ion Battery
+by
+Mondal A., Routray A., Puravankara S., Pahari D. 2020 IEEE 17th India Council International Conference, INDICON 2020  - (2020)
+
+On-line Parameter Identification and State of Charge estimation of Li-ion Battery
+by
+Mondal A., Pahari D. , Routray A. , Puravankara S. IEEE 17th India Council International Conference (INDICON - 2020)  1-7 (2020)
+
+On-line Parameter Identification and State of Charge estimation of Li-ion Battery
+by
+Mondal A., Pahari D. , Puravankara S. , Routray A. 2020 IEEE 17th India Council International Conference (INDICON)  - (2020)
+
+A study of electromagnetic radiation during IGBT turn-on and turn-off
+by
+Biswas R., Routray A., Chakraborty S. 2020 IEEE International Conference on Power Electronics, Smart Grid and Renewable Energy, PESGRE 2020  - (2020)
+
+A study of electromagnetic radiation during IGBT turn-on and turn-off
+by
+Biswas R., Routray A. , Chakraborty S. 2020 IEEE International Conference on Power Electronics, Smart Grid and Renewable Energy (PESGRE2020)  1899-1906 (2020)
+
+Orthogonal Matching Pursuit and K-SVD for Recovery of Sparse Power System Harmonics with the Cubature Kalman Filter
+by
+Pramanik M., Routray A., Mitra P. IECON Proceedings (Industrial Electronics Conference) 2019-October 2215-2220 (2019)
+
+Orthogonal Matching Pursuit and K-SVD for Recovery of Sparse Power System Harmonics with the Cubature Kalman Filter
+by
+Pramanik M., Routray A. , Mitra P. IECON 2019 - 45th Annual Conference of the IEEE Industrial Electronics Society  2215-2220 (2019)
+
+Interest indices for human computer interaction applications based on facial image sequences
+by
+Bhattacharya S., Dasgupta A., Sengupta A., Routray A. 2019 IEEE 16th India Council International Conference, INDICON 2019 - Symposium Proceedings  - (2019)
+
+Evaluation of under Ground Cable Parameters under off Transient Condition
+by
+Mishra S., Swain S.C., Routray A. 2019 3rd International Conference on Electronics, Materials Engineering and Nano-Technology, IEMENTech 2019  - (2019)
+
+A non-invasive method to extract the junction temperature of IGBT
+by
+Biswas R., Routray A., Chakraborty S. IECON Proceedings (Industrial Electronics Conference) 2019-October 4601-4605 (2019)
+
+A non-invasive method to extract the junction temperature of IGBT
+by
+Biswas R., Routray A. , Chakraborty S. IECON 2019 - 45th Annual Conference of the IEEE Industrial Electronics Society  - (2019)
+
+Fast Linear Unmixing of Hyperspectral Image by Slow Feature Analysis and Simplex Volume Ratio Approach
+by
+Das S., Chakraborty S., Routray A., Deb A.K. International Geoscience and Remote Sensing Symposium (IGARSS)  560-563 (2019)
+
+Fault Detection and Optimization in Seismic Dataset using Multiscale Fusion of a Geometric Attribute
+by
+Mahadik R., Routray A. IECON Proceedings (Industrial Electronics Conference) 2019-October 107-112 (2019)
+
+Resolution limit of 2D MUSIC in near-field source localization
+by
+Biswas R., Routray A. , Chakraborty S. IECON 2019 - 45th Annual Conference of the IEEE Industrial Electronics Society  156-160 (2019)
+
+Resolution limit of 2D MUSIC in near-field source localization
+by
+Biswas R., Routray A., Chakraborty S. IECON Proceedings (Industrial Electronics Conference) 2019-October 156-160 (2019)
+
+Frequency Selective Filters for Estimating the Equivalent Circuit Parameters of Liion Battery
+by
+Mondal A., Routray A., Puravankara S., Biswas R. 2019 8th International Conference on Power Science and Engineering, ICPSE 2019  1-5 (2019)
+
+Dual-threshold based local patch construction method for manifold approximation and its application to facial expression analysis
+by
+Happy S.L., Dantcheva A., Routray A. European Signal Processing Conference 2019-September - (2019)
+
+Dual-threshold Based Local Patch Construction Method for Manifold Approximation And Its Application to Facial Expression Analysis
+by
+Happy S., Dantcheva A. , Routray A. 27th European Signal Processing Conference (EUSIPCO)  - (2019)
+
+Automatic detection of breath using voice activity detection and SVM classifier with application on news reports
+by
+Mohamed Ismail Yasar Arafath K., Routray A. Proceedings of the Annual Conference of the International Speech Communication Association, INTERSPEECH 2019-September 609-613 (2019)
+
+Automatic measurement of speech breathing rate
+by
+Mohamed Ismail Yasar Arafath K., Routray A. European Signal Processing Conference 2019-September - (2019)
+
+Sparse Layer Inversion Using Linear Programming Approach
+by
+Palo P., Panda S. , Mandal R. , Routray A. IGARSS 2019 - 2019 IEEE International Geoscience and Remote Sensing Symposium  1923-1926 (2019)
+
+A Versatile Online System for Person-specific Facial Expression Recognition
+by
+Nayak S., Happy S. , Routray A. , Sarma M. IEEE Region 10 Conference (TENCON)  2513-2518 (2019)
+
+A Versatile Online System for Person-specific Facial Expression Recognition
+by
+Nayak S., Happy S.L., Routray A., Sarma M. IEEE Region 10 Annual International Conference, Proceedings/TENCON 2019-October 2513-2518 (2019)
+
+2019 3rd International Conference on Electronics, Materials Engineering & Nano-Technology (IEMENTech)
+by
+Mishra S., Swain S.  C., Routray A. 2019 3rd International Conference on Electronics, Materials Engineering & Nano-Technology (IEMENTech)  - (2019)
+
+Hyperspectral Unmixing by Nuclear Norm Difference Maximization based Dictionary Pruning
+by
+Das S., Routray A., Deb A.K. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+Combining pixel selection with covariance similarity approach in hyperspectral face recognition
+by
+Bhattacharya S., Das S., Chakraborty S., Routray A. Proceedings: IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  2695-2699 (2018)
+
+Combining Pixel Selection with Covariance Similarity Approach in Hyperspectral Face Recognition
+by
+Bhattacharya S., Das S. , Chakraborty S. , Routray A. IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  2695-2699 (2018)
+
+State Estimation of Power System Signal using Constrained Optimized Algorithms-Comparative Analysis
+by
+Pramanik M., Routray A., Mitra P. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+Study of Kalman filter based Noise Estimation in Artifactual EEG and their Quantification
+by
+Shaw L., Vamsi G.C., Routray A. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+Convex Set Based Abundance Constrained Unmixing of Hyperspectral Image
+by
+Das S., Routray A., Deb A.K. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+Loss of Alertness under Cognitive Fatigue Using EEG Synchronization
+by
+Sengupta A., Tiwari A., Routray A. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+Topographical Sub-bands Analysis of EEG during Short Kriya Yoga Meditation
+by
+Shaw L., Routray A. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+A Trace Lasso Regularized L1-norm Graph Cut for Highly Correlated Noisy Hyperspectral Image
+by
+Mohanty R., Happy S.L., Suthar N., Routray A. European Signal Processing Conference 2018-September 2220-2224 (2018)
+
+Development of an Internet of Things (IoT) Based Introductory Laboratory for Under Graduate Engineering Students
+by
+Rout K.K., Mishra S., Routray A. Proceedings - 2017 International Conference on Information Technology, ICIT 2017  113-118 (2018)
+
+A variational mode decomposition based novel preprocessing method for reservoir characterization using support vector regression
+by
+Chaki S., Routray A., Mohanty W.K. International Geoscience and Remote Sensing Symposium (IGARSS) 2018-July 6171-6174 (2018)
+
+A Variational Mode Decomposition Based Novel Preprocessing Method for Reservoir Characterization Using Support Vector Regression
+by
+Chaki S., Routray A. , Mohanty W.  K. IGARSS 2018-2018 IEEE International Geoscience and Remote Sensing Symposium  6171-6174 (2018)
+
+Active Sensors for the Acquisition of Physiological Signals
+by
+Dasgupta A., Chakraborty S., Sengupta A., Routray A. Proceedings of IEEE Sensors 2018-October - (2018)
+
+Active Sensors for the Acquisition of Physiological Signals
+by
+Dasgupta A., Chakraborty S. , Sengupta A. , Routray A. 2018 IEEE SENSORS  1-3 (2018)
+
+Robust Estimation of Switching Transients of Non-Linear Loads and Their Comparative Studies
+by
+Pramanik M., Routray A., Mitra P. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+Graph manifold clustering based band selection for hyperspectral face recognition
+by
+Bhattacharya S., Das S., Routray A. European Signal Processing Conference 2018-September 1990-1994 (2018)
+
+Harmonics estimation of a noisy power system signal using cubature kalman filter
+by
+Pramanik M., Ghosh A., Routray A., Mitra P. Proceedings: IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  170-175 (2018)
+
+Harmonics Estimation of a Noisy Power System Signal Using Cubature Kalman Filter
+by
+Pramanik M., Ghosh A. , Routray A. , Mitra P. IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  170-175 (2018)
+
+Score based Face Quality Assessment (FQA)
+by
+Bhattacharya S., Routray A. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+Convex set based abundance constrained unmixing of hyperspectral image
+by
+Das S., Routray A. , Deb A.  K. 2017 Annual IEEE India Conference (INDICON)  1-6 (2017)
+
+Topographical pattern analysis using wavelet based coherence connectivity estimation in the distinction of meditation and non-meditation EEG
+by
+Shaw L., Routray A. 25th European Signal Processing Conference, EUSIPCO 2017  1554-1558 (2017)
+
+Graph scaling cut with L1-norm for classification of hyperspectral images
+by
+Mohanty R., Happy S. , Routray A. 2017 25th European Signal Processing Conference (EUSIPCO)  793-797 (2017)
+
+Analysis of cognitive fatigue using EEG parameters
+by
+Sengupta A., Tiwari A. , Routray A. 2017 39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)  2554-2557 (2017)
+
+An effective feature selection method based on pair-wise feature proximity for high dimensional low sample size data
+by
+Mohanty R., Happy S.  L., Routray A. 25th European Signal Processing Conference, EUSIPCO 2017  1574-1578 (2017)
+
+Development of a wireless wearable electrooculogram recorder for IoT based applications
+by
+Chakraborty S., Dasgupta A. , Dash P. , Routray A. 2017 IEEE 26th International Symposium on Industrial Electronics (ISIE)  1991-1995 (2017)
+
+An Ensemble Metric Learning Scheme for Face Recognition
+by
+Thyagharajan A., Routray A. 2017 IEEE International Conference on Multimedia and Expo (ICME)  115-120 (2017)
+
+A novel power theft detection algorithm for low voltage distribution network
+by
+Gupta A. K., Mukherjee A. , Routray A. , Biswas R. IECON 2017 - 43rd Annual Conference of the IEEE Industrial Electronics Society  3603-3608 (2017)
+
+EMR signature analysis for health monitoring and early stage fault diagnosis of IGBT
+by
+Biswas R., Routray A. , Sengupta S. IECON 2017 - 43rd Annual Conference of the IEEE Industrial Electronics Society  5043-5048 (2017)
+
+MFCC feature with optimized frequency range: An essential step for emotion recognition
+by
+Subhasmita S., Routray A. 2016 International Conference on Systems in Medicine and Biology, ICSMB 2016  162-165 (2017)
+
+Study of prosodic feature extraction for multidialectal Odia speech emotion recognition
+by
+Monorama S., Routray A. , Kabisatpathy P. , Jogendra N. K. IEEE Region 10 Annual International Conference, Proceedings/TENCON  1644-1649 (2017)
+
+Source imaging of simple finger movements captured during auditory response tasks using space-time-frequency based sparsity constraints
+by
+Aritra  C., Routray A. Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBS  4087-4092 (2016)
+
+Evaluation of denoising techniques for EOG signals based on SNR estimation
+by
+Dasgupta A., Suvodip  C. , Aritra C. , Routray A. 2016 International Conference on Systems in Medicine and Biology, ICSMB 2016  152-156 (2016)
+
+Source localization using MUSIC and selection of sensor number and distance
+by
+Arunava  N., Routray A. , Soumi  C. , Deb A.  K., Mukhopadhyay S. 2016 IEEE Annual India Conference, INDICON 2016  1-4 (2016)
+
+A thermographic method for detecting Respiratory Alkalosis by monitoring breath patterns
+by
+Anushree B., Anirban D. , Routray A. 2016 International Conference on Systems in Medicine and Biology (ICSMB)  26-30 (2016)
+
+Statistical features extraction for multivariate pattern analysis in meditation EEG using PCA
+by
+Laxmi  S., Routray A. 2016 IEEE EMBS International Student Conference (ISC)  1-4 (2016)
+
+Brain networks using nonlinear interdependence-based EEG synchronization: A study of human fatigue
+by
+Anwesha   S., Routray A. , Subhadeep D. 2016 International Conference on Systems in Medicine and Biology (ICSMB)  170-173 (2016)
+
+Identification of eye saccadic signatures in electrooculography data using time-series motifs
+by
+Anirban  D., Suvodip  C. , Pritam  M. , Routray A. 2016 IEEE Annual India Conference, INDICON 2016  1-5 (2016)
+
+Determining ocular gaze point fixation captured during triggered full saccades using EOG
+by
+Suvodip  C., Aritra  C. , Anirban  D. , Routray A. 2016 International Conference on Systems in Medicine and Biology (ICSMB)  41-44 (2016)
+
+Inferring functional brain connectivity estimation of continuous and missing sample in meditation state-allied scalp EEG
+by
+Laxmi  S., Routray A. , Subhrajit M. International Conference on Computing, Analytics and Security Trends, CAST 2016  341-345 (2016)
+
+A Low-Cost, Wearable, Portable EOG Recording System
+by
+Aritra   C., Anirban D. , Suvodip  C. , Routray A. 2016 International Conference on Systems in Medicine and Biology (ICSMB)  102-105 (2016)
+
+Real-time eye gaze direction classification using convolutional neural network
+by
+Anjith G., Routray A. 2016 International Conference on Signal Processing and Communications (SPCOM)  1-5 (2016)
+
+Analysis of loss of alertness due to cognitive fatigue using Motif Synchronization of EEG records
+by
+Anwesha  S., Abhishek   T. , Aritra C. , Routray A. 38th Annual International Conference of the IEEE Engineering in Medicine and Biology Society, EMBC, 2016  1652-1655 (2016)
+
+Robust face recognition of inferior quality images using Local Gabor Phase Quantization
+by
+Shubhobrata B., Dasgupta A. , Aurobinda R. 2016 IEEE Students' Technology Symposium, TechSym 2016  294-298 (2016)
+
+An Improved Algorithm for Eye Corner Detection
+by
+Anirban  D., Anshit M. , Anjith  G. , Routray A. 2016 International Conference on Signal Processing and Communications, SPCOM 2016  1-4 (2016)
+
+A novel multiclass SVM based framework to classify lithology from well logs: A real-world application.
+by
+Soumi C., Routray A. , Mohanty W.  K., Jenamani M. 2015 Annual IEEE India Conference (INDICON)  1-5 (2016)
+
+An unsupervised approach for overlapping cervical cell cytoplasm segmentation
+by
+Kumar P., Happy S.  L., Chatterjee S. , Sheet D. , Routray A. IEEE EMBS Conference on Biomedical Engineering and Sciences  106-109 (2016)
+
+An unsupervised approach for overlapping cervical cell cytoplasm segmentation
+by
+Pranav  K., S. L.  H. , Swarnadip  C. , Sheet D. , Routray A. IECBES 2016 - IEEE-EMBS Conference on Biomedical Engineering and Sciences  106-109 (2016)
+
+Emotion recognition from audio-visual data using rule based decision level fusion
+by
+Subhasmita S., Routray A. 2016 IEEE Students' Technology Symposium, TechSym 2016  7-12 (2016)
+
+A real-time robust facial expression recognition system using HOG features
+by
+Pranav K., S L H. , Routray A. International Conference on Computing, Analytics and Security Trends, CAST 2016  289-293 (2016)
+
+Source Imaging of simple finger movements captured during Auditory Response Tasks: Estimation of variation in Neural Information Flow under varying vigilance levels
+by
+Aritra C., Routray A. European Signal Processing Conference  1323-1327 (2016)
+
+Design and Performance Analysis of Fixed-point Jacobi SVD Algorithm on Reconfigurable System
+by
+Mohanty R., Gonnabhaktula   A. , Pradhan T. , Kabi B. , Routray A. IERI Procedia  21-27 (2014)
+
+An adaptive fuzzy logic controller for ac-dc power systems
+by
+Pk D., Routray A. , S R. 1995 International Conference on Energy Management and Power Delivery EMPD '95  218-223 (1993)
+
+Symposium
+
+SeisLabel: An AI-Assisted Annotation Tool for Seismic Data Labeling
+by
+Ghosh T., Saha R.  K., Jenamani M. , Routray A. , Singh A.  K., Mondal A. IGARSS 2023-2023 IEEE International Geoscience and Remote Sensing Symposium  5081-5084 (2023)
+
+GPU-based Linear Programming: An Application to Seismic Sparse Layer Inversion
+by
+Saha R. K., Ghosh T. , Panda S.  S., Swain S. , Jenamani M. , Routray A. , Singh S.  K., Mondal A. The International Geoscience and Remote Sensing Symposium (IGARSS)  5093-5096 (2023)
+
+Fast Linear Unmixing of Hyperspectral Image by Slow Feature Analysis and Simple Volume Ratio Approach
+by
+Das S., Chakraborty S. , Routray A. , Deb A.  K. 2019 IEEE Int. Geoscience and Remote Sensing Symposium (IGRASS)  560-563 (2019)
+
+Patent
+
+Method for suppressing noise from 3d stacked time domain seismic cube
+by
+Ghosh T., Routray A. , Jenamani M. , Mohanty W.  K., Singh S.  K., Bahuguna C. , Tandon R.   - (2021)
+
+A Real-Time Embedded System for Spark/Arc Detection in Low Voltage Electrical Distribution System
+by
+Routray Aurobinda , Mukherjee Ayan , Nutenki Ratnakar Indian patent  - (2014)
+
+A Real-Time System for Object Detection And Recognition With Machine Learning
+by
+Routray Aurobinda,Pradhan Tapan, Kabi Bibek Indian Patent  - (2014)
+
+A System for Real Time Assessment of Level of Alertness
+by
+Routray Aurobinda, Dasgupta Anirban, George Anjith, Happy SL Indian Patent  - (2014)
+
+Real-time On Board Driver Drowsiness Monitoring System
+by
+Gupta  Supratim, Routray Aurobinda Indian Patent  - (2013)
+
+Event‐Driven Data Mining Method for Improving Fault Code Settings and Isolating Faults
+by
+Singh Satnam, Routray Aurobinda , Rajaguru Aparna US Patent  - (2011)
+
+Book Chapter/Section
+
+Studies in Computational Intelligence
+by
+Happy S.L., Routray A. Recognizing subtle micro-facial expressions using fuzzy histogram of optical flow orientations and feature selection methods 777 341-368 (2018)
+
+Handbook of Research on Emerging Innovations in Rail Transportation Engineering
+by
+Samanta, Anik Kumar and Naha, Arunava and Basu, Devasish and Routray, Aurobinda and Deb, Alok Kanti Online Condition Monitoring of Traction Motor  489-523 (2016)
+
+Handbook of Research on Emerging Innovations in Rail Transportation Engineering
+by
+Anwesha   S., Anjith   G. , Anirban      D. , Aritra  C. , Bibek K. , Routray A. Alertness Monitoring System for Vehicle Drivers using Physiological Signals  273-311 (2016)
+
+Innovative Research in Attention Modeling and Computer Vision Applications
+by
+Sengupta, Anwesha Datta, Subhadeep and Kar, Sibsambhu and Routray, Aurobinda Study of Loss of Alertness and Driver Fatigue Using Visibility Graph Synchronization  - (2015)
+
+Numerical Linear Algebra in Signals, Systems and Control
+by
+Van Dooren, Paul Routray, Aurobinda Chan, Raymond H Olshevsky, Vadim Bhattacharyya, Shankar P Numerical Linear Algebra in Signals, Systems and Control  - (2011)
+
+
+Development of a hybrid learning system based on SVM, ANFIS and domain knowledge
+by
+Chaki, Soumi  Routray, Aurobinda  Mohanty, William K  Jenamani, Mamata 2015 Annual IEEE India Conference (INDICON)  1-6 (2015)
+
+Efficacy of Adaptive Directed Transfer Function for Neural Connectivity Estimation of EEG Signal During Meditation
+by
+Shaw, Laxmi  Routray, Aurobinda Signal Processing and Integrated Networks (SPIN), 2015 2nd International Conference on  198-202 (2015)
+
+Fixed-Point Singular Value Decomposition Algorithms with Tight Analytical Bounds
+by
+Bibek Kabi, Aurobinda Routray, Ramanarayan Mohanty SIAM Conference on Applied Linear Algebra 2015, Atlanta, Georgia, USA  - (2015)
+
+Generalized orthogonal partial directed coherence as a measure of neural information flow during meditation
+by
+Shaw, Laxmi  Mishra, Subodh  Routray, Aurobinda Advancements of Medical Electronics  137-148 (2015)
+
+Human emotion recognition from facial thermal image based on fused statistical feature and multi-class SVM
+by
+Basu, Anushree Routray, Aurobinda Shit, Suprosanna and Deb, Alok Kanti 2015 Annual IEEE India Conference (INDICON)  1-5 (2015)
+
+Analysis of Variation of Fatigue using Visibility Graph Similarity-based Brain Networks
+by
+Sengupta, Anwesha  Kar, Sibsambhu  Routray, Aurobinda Innovative Research in Attention Modeling and Computer Vision Applications  - (2015)
+
+A novel approach of speech emotion recognition with prosody, quality and derived features using SVM classifier for a class of North-Eastern Languages
+by
+Samantaray, Amiya Kumar  Mahapatra, Kamalakanta  Kabi, Bibek  Routray, Aurobinda Recent Trends in Information Systems (ReTIS), 2015 IEEE 2nd International Conference on  372-377 (2015)
+
+An Overflow-Free Fixed-point Singular Value decomposition Algorithm for Dimensionality Reduction of Hyperspectral Images
+by
+Bibek Kabi, Anand S Sahadevan, Ramanarayan Mohanty, Aurobinda Routray, Bhabani S Das, Anmol Mohanty NASA HyspIRI Science Symposium 2015, Goddard Space Flight Center  - (2015)
+
+Robust Facial Expression Classification Using Shape and Appearance Features
+by
+Happy, SL and Routray, Aurobinda Advances in Pattern Recognition (ICAPR)  1-5 (2015)
+
+Machine Learning Approach for Emotional Speech Classification
+by
+Mohanty, Mihir Narayan  Routray, Aurobinda International Conference on Swarm, Evolutionary, and Memetic Computing  490-501 (2014)
+
+A framework for human activity recognition based on accelerometer data
+by
+Mandal, Itishree and Happy, SL and Behera, Dipti Prakash and Routray, Aurobinda Confluence The Next Generation Information Technology Summit (Confluence)  600-603 (2014)
+
+Analysis of Fatigue using EEG State-Space Analysis
+by
+Sengupta, Anwesha  Datta, Subhadeep  Kar, Sibsambhu  Routray, Aurobinda 2014 Annual IEEE India Conference (INDICON)  1-6 (2014)
+
+An Analytical Framework for Area and Switching Power Estimation of a Fixed-point FFT Algorithm
+by
+Kabi, Bibek  Mohanty, Ramanarayan  Sahoo, Subhasmita  Routray, Aurobinda Students' Technology Symposium (TechSym), 2014 IEEE  276-281 (2014)
+
+A Novel Framework Based on SVDD to Classify Water Saturation from Seismic Attributes
+by
+Chaki, Soumi Verma, Akhilesh Kumar Routray, Aurobinda Mohanty, William K. Jenamani, Mamata PEmerging Applications of Information Technology, EAIT 2014  64-69 (2014)
+
+A One-class Classification Framework using SVDD : Application to an Imbalanced Geological Dataset
+by
+Chaki, Soumi  Verma, Akhilesh Kumar  Routray, Aurobinda  Mohanty, William K  Jenamani, Mamata Students' Technology Symposium (TechSym), 2014 IEEE  76-81 (2014)
+
+Use of Data Driven Optimal Filter to obtain Significant Trend present in Frequency Domain Parameters for Scalp EEG Captured during Meditation
+by
+Chaudhuri, Aritra  Nayak, Siddharth  Routray, Aurobinda Students' Technology Symposium (TechSym), 2014 IEEE  7-12 (2014)
+
+EEG Synchronization and Brain Networks: A Case Study in Fatigue
+by
+Sengupta, Anwesha  Datta, Subhadeep  Kar, Sibsambhu  Routray, Aurobinda Medical Imaging, m-Health and Emerging Communication Systems (MedCom), 2014 International Conference on  278-282 (2014)
+
+Estimation of Fatigue in Drivers by Analysis of Brain Networks
+by
+Sengupta, Anwesha  Routray, Aurobinda  Kar, Sibsambhu Emerging Applications of Information Technology (EAIT), 2014 Fourth International Conference of  289-293 (2014)
+
+Floating to Fixed-point Translation with its Application to Speech-based Emotion Recognition
+by
+Kabi, Bibek  Sahoo, Subhasmita  Samantaray, Amiya Kumar  Routray, Aurobinda Emerging Applications of Information Technology (EAIT), 2014 Fourth International Conference of  21-26 (2014)
+
+Automated Alertness and Emotion Detection for Empathic Feedback during E-Learning
+by
+Happy, SL and Dasgupta, Anirban and Patnaik, Priyadarshi and Routray, Aurobinda IEEE Fifth International Conference on Technology for Education (T4E)  47-50 (2013)
+
+Fixed-Point Hestenes Algorithm for Singular Value Decomposition of Symmetric Matrices
+by
+Pradhan, Tapan  Kabi, Bibek  Routray, Aurobinda International Conference on Electronics, Signal Processing and Communication Systems  1-8 (2013)
+
+A biomedical approach to retrieve information on drivers fatigue by integrating EEG, ECG and blood biomarkers during simulated driving session
+by
+Nayak, Bibhukalyan Prasad  Kar, Sibsambhu  Routray, Aurobinda  Padhi, Akhaya Kumar 4th International Conference on Intelligent Human Computer Interaction (IHCI)  1-6 (2012)
+
+Advanced virtual embedded system laboratory
+by
+Mohanty, Ramanarayan  Routray, Aurobinda 2nd Interdisciplinary Engineering Design Education Conference (IEDEC)  92-95 (2012)
+
+A real time algorithm for detection of spectacles leading to eye detection
+by
+Singvi, Manish  Dasgupta, Anirban  Routray, Aurobinda 4th International Conference on Intelligent Human Computer Interaction (IHCI)  1-4 (2012)
+
+A real time algorithm for detection of spectacles leadinMeasurement of PERCLOS using eigen-eyesg to eye detection
+by
+Pradhan, Tapan  Bagaria, Ashutosh Nan  Routray, Aurobinda 4th International Conference on Intelligent Human Computer Interaction (IHCI)  1-6 (2012)
+
+A real time facial expression classification system using Local Binary Patterns
+by
+Happy, SL  George, Anjith  Routray, Aurobinda 4th International Conference on Intelligent Human Computer Interaction (IHCI)  1-5 (2012)
+
+Video & EOG based investigation of pure saccades in human subjects
+by
+Chaudhuri, Aritra  Dasgupta, Anirban  Routray, Aurobinda 4th International Conference on Intelligent Human Computer Interaction (IHCI)  1-6 (2012)
+
+A Video Database of Human Faces under Near Infra-Red Illumination for Human Computer Interaction Applications
+by
+Happy, SL  Dasgupta, Anirban  George, Anjith  Routray, Aurobinda 4th International Conference on Intelligent Human Computer Interaction (IHCI)  1-4 (2012)
+
+Classification of brain states using principal components analysis of cortical EEG synchronization and HMM
+by
+Routray, Aurobinda  Kar, Sibsambhu 2012 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)  641-644 (2012)
+
+Effect of sleep deprivation on estimated distributed sources for Scalp EEG signals: A case study on human drivers
+by
+Chaudhuri, Aritra  Routray, Aurobinda  Kar, Sibsambhu 4th International Conference on Intelligent Human Computer Interaction (IHCI)  1-6 (2012)
+
+Estimation of Saccadic Ratio from eye image sequences to detect human alertness
+by
+Gupta, Supratim  Routray, Aurobinda 4th International Conference on Intelligent Human Computer Interaction (IHCI)  1-6 (2012)
+
+A constrained sequential algorithm for source separation in a non-stationary environment using natural gradient
+by
+Das, Niva  Dash, Pradipta Kishore  Routray, Aurobinda Recent Advances in Intelligent Computational Systems (RAICS), 2011 IEEE  729-734 (2011)
+
+A new technique for removal of ocular artifacts from EEG signals using S-transform
+by
+Senapati, Kedarnath  Kar, Sibsambhu  Routray, Aurobinda International Conference on Systems in Medicine and Biology (ICSMB),  113-116 (2010)
+
+A novel drowsiness detection scheme based on speech analysis with validation using simultaneous EEG recordings
+by
+Dhupati, Lakshmi Swathi  Kar, Sibsambhu  Rajaguru, Aparna  Routray, Aurobinda IEEE International Conference on Automation Science and Engineering  917-921 (2010)
+
+Data reduction and clustering techniques for fault detection and diagnosis in automotives
+by
+Routray, Aurobinda  Rajaguru, Aparna  Singh, Satnam IEEE International Conference on Automation Science and Engineering  326-331 (2010)
+
+Design of Support Vector Machines with Time Frequency Kernels for classification of EEG signals
+by
+Kumar, Anurag  Mohanty, Mihir N  Routray, Aurobinda Students' Technology Symposium (TechSym)  330-333 (2010)
+
+Fatigue in human drivers: A study using ocular, Psychometric, physiological signals
+by
+Gupta, Supratim  Kar, Sibsambhu  Gupta, Shakuntala  Routray, Aurobinda Students' Technology Symposium (TechSym)  234-240 (2010)
+
+Implementation of real time Visual Attention Monitoring algorithm of human drivers on an embedded platform
+by
+Dhar, Sukrit  Pradhan, Tapan  Gupta, Supratim  Routray, Aurobinda Students' Technology Symposium (TechSym)  241-247 (2010)
+
+Phase synchronization based weighted networks for classifying levels of fatigue and sleepiness
+by
+Acharya, A  Kar, S  Routray, A International Conference onSystems in Medicine and Biology (ICSMB),  265-268 (2010)
+
+Emotion recognition from Assamese speeches using MFCC features and GMM classifier
+by
+Kali, Aditya Bihar  Routray, Aurobinda  Basu, Tapan Kumar TENCON 2008-2008 IEEE Region 10 Conference  1-5 (2008)
+
+A fast edge detection algorithm for road boundary extraction under non-uniform light condition
+by
+Routray, Aurobinda  Mohanty, Kanungo Barada 10th International Conference onInformation Technology,(ICIT 2007).  38-40 (2007)
+
+Maximum efficiency of flexible AC transmission systems
+by
+Pradhan, AK  Routray, A  Mohanty, Banaja International Journal of Electrical Power \& Energy Systems vol.28 , Elsevier 581-588 (2006)
+
+Power quality disturbance classification employing modular wavelet network
+by
+Pradhan, AK  Routray, A  Behera, A 2006 IEEE Power Engineering Society General Meeting  - (2006)
+
+Rotor Flux Oriented Sensorless Induction Motor Drive for Low Power Applications
+by
+Mohanty, KB  Routray, A  De, NK International Conference on Computer Applications in Electrical Engineering: Recent Advances  747-752 (2003)
+
+Sensorless control of a linearized and decoupled induction motor drive
+by
+Mohanty, K Barada  De, Nisit K  Routray, Aurobinda 12th National Power ystems Conference (NPSC)  46-49 (2002)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DEVELOPMENT OF REAL TIME ALGORITHMS FOR DETECTION OF FATIGUE IN HUMAN DRIVERS
+DESIGN OF AN EMBEDDED SYSTEM FOR ON-BOARD ASSESSMENT OF LEVEL OF ALERTNESS IN HUMAN DRIVERS
+INTEGRATED VEHICLE HEALTH MANAGEMENT (IVHM) FOR AUTOMOTIVE ENGINE APPLICATIONS
+Development of an integrated alertness assessment system for aircraft pilots for a go/no-go assessment
+Design & Development of an on-board intelligent embedded platform for detection of weak failure modes and prognosis of severe faults in locomotives and associated equipment
+Development of a non-obtrusive alertness assessment system for aircraft pilots for a go/no-go assessment
+Development of a portable embedded system for human monitoring/signals & systems for life sciences
+REAL TIME EMBEDDED SYSTEMS LAB
+Development of a Wireless Eye Wear for Continuous Monitoring of the Vigilance Level of Automotive Driver
+Design of Smart Sprinkler Irrigation System
+Development of Signal Analysis System for Prediction of Cobble at HSM, RSP
+Development of a Real Time Cognitive Sate Assessing System for Individuals Performance in different Environmental Scenarios/Context
+The effect of meditation, Pranayam and meditative sounds on the cognitive and emotional performance of human brain: a study using an integrated signal and image approach
+Meditation App Development Using Feedback from Various Varanasi Meditation Traditions (Inclusive of an APP Sector Covering Harmony Centers & End-of-Life Philanthropy who are Supportive of these Traditions
+Vitals Monitoring and Fall Detection
+Improving Accuracy in Event Location for the Gauribidanur Seismic Array
+Serum Metabolic Profiling for Potential Biomarkers Identification of Oral Lichen Planus
+Application of Sparse Layer Inversion and Compressive Sensing for Thin Layer Reservoir Delineation using Seismic Data
+Developing a Smart Yoga and Meditation bed with Complete Audio Visual Guidance Complemented with Unobtrusive Monitoring to ensure Complete Physiological and Psychological Wellbeing
+Fault Mapping and Facies Prediction using BIG Data Analytics
+Fast fixed point algorithms for identifying alertness and emotions
+Communication through water in guided pipe
+A Cloud based AI Enabled IOT Platform for Monitoring, Diagnosis and Prognosis of Faults in Electric Motors and Drives
+Design Verification and Audit of 240 and 400 Sq. mm DC Positive Power Cables and Audit of the Cables for Kolkata Metro Extension Project
+Light High Mast Vetting
+Analysis and Final Report for Patent Infringement
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+DEVELOPMENT OF AN INTELLIGENT EMBEDDED SENSOR SYSTEM FOR MEASURING THERMAL, ELECTRICAL AND HYDRAULIC PROPERTIES OF SOIL
+Development of Index and Measurement of Happiness at New Town, Kolkata
+FEASIBILITY STUDY OF GAS TURBINE HEALTH MONITORING BY MOTOR CURRENT SIGNATURE
+GENERAL MOTORS ECS CRL PROJECTS
+Historical evidence, myth and geophysical modeling to assess the tectonil movement and risks associated with Odisha coastal "Heritage" belt
+IIT KGP and IIT BHU Joint Project: Micro/Pilot Projects
+Integrated Information System and Knowledge Discovery Platform for ONGC
+Mean Time to Failure and Early Detection of Equipments
+Old age Homes in Varanasi: Exploring the Holistic Wellbeing of the Elderly and Financing Towards Developing a Sustainable and Integrated Model
+Opened & Intelligent Plug-in Hybrid Electric Vehicle (PHEV) Technologies for Smart Indian Cities  (UAY_I_IITKGP_019)
+Real Time Monitoring and Embedded Analytics for Quality Traceability on Cold Chains for Sea Export of Agricultural Produce (IMPRINT-2)
+RESERVOIR CHARACTERIZATION USING ARTIFICIAL INTELLIGENT TECHNIQUES (SOFT COMPUTING)
+Review, Consultation and Development of Models and Algorithms for Diagnostics and Prognostics of BLSG
+SANDHI, Science -Technology & Culture - Heritage Interface by IIT Kharagpur
+Signals & systems for life science
+Virtual Labs Phase II
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Akhilesh Kumar Verma (2015)
+
+Area of Research:
+Geophysical Prospecting
+
+Thesis Title:
+Assessment of Well Log Similarity and Estimation of Reservoir Properties using Geostatistics and Machine Learning Methods
+
+
+
+
+
+Anand S S (2016)
+
+Area of Research:
+Hyperspectral remote sensing
+
+Thesis Title:
+Preprocessing Approaches for Improving Hyperspectral Data Analysis
+
+
+
+
+
+Anik Kumar Samanta (2021)
+
+Area of Research:
+Signal Processing Applications
+
+Thesis Title:
+Frequency Estimation under Stationary and Non-stationary Conditions - A Case Study of Induction Motor Fault Diagnosis
+
+
+
+
+
+Anirban Dasgupta (2019)
+
+Area of Research:
+Computer Vision for Human Monitoring
+
+Thesis Title:
+Systems and Methods for the Assessment of Cognitive Loading using Oculography
+
+
+
+
+
+Anjith George (2017)
+
+Area of Research:
+Embedded Signal and Image Processing
+
+Thesis Title:
+Image based Eye Gaze Tracking and Its Applications
+
+
+
+
+
+Anupama Deo (2023)
+
+Area of Research:
+Embedded Systems on Chip Design
+
+Thesis Title:
+Design and Implementation of a Wide Input Voltage Buck Converter Chip for Automotive Applications
+
+
+
+
+
+Anushree Basu (2024)
+
+Area of Research:
+Multi-spectral Image Processing and Human Monitoring
+
+Thesis Title:
+Identification of Stress through Spatio-Temporal Analysis of Facial Thermograms
+
+
+
+
+
+Anwesha Sengupta (2018)
+
+Area of Research:
+Analysis of EEG Signals
+
+Thesis Title:
+Alertness Assessment using Brain Signals
+
+
+
+
+
+Aritra Chaudhuri (2021)
+
+Area of Research:
+EEG Signal Processing
+
+Thesis Title:
+Effect of Different Levels of Alertness and Sleep Deprivation on Cortical Sources
+
+
+
+
+
+Arpita Mondal (2023)
+
+Area of Research:
+Diagnostics and Prognostics of Battery Systems
+
+Thesis Title:
+State-of-charge and State-of-health Estimation of Lithium-ion Battery
+
+
+
+
+
+Arunava Naha (2018)
+
+Area of Research:
+Fault Diagnosis and Prognosis using Statistical and Intelligent Signal Processing
+
+Thesis Title:
+Detection of Weak Faults in Squirrel Cage Induction Motors using Frequency Estimation Techniques
+
+
+
+
+
+Arvind Kumar Gupta (2022)
+
+Area of Research:
+Machine Learning and Internet of Things
+
+Thesis Title:
+Design and Development of IoT Enabled Real-time Systems for Detection of Series Arc-fault and Unauthorized Connection in Distribution Network
+
+
+
+
+
+Ayan Mukherjee (2020)
+
+Area of Research:
+Real Time Signal Processing
+
+Thesis Title:
+Detection and Modelling of Series Arcing in Low Voltage Distribution Networks
+
+
+
+
+
+Deepan Datta (2025)
+
+Area of Research:
+Seismic Data Analysis
+
+Thesis Title:
+Enhancing Lithofacies Prediction in a Shale Predominant Subsurface Using Signal Processing and Machine Learning  Approaches
+
+
+
+
+
+Gagandeep Singh (2023)
+
+Area of Research:
+Geophysical Exploration
+
+Thesis Title:
+Geological Fault Detection and Facies Classification using Seismic and Well-Log Data in Krishna-Godavari Basin, India
+
+
+
+
+
+Ishita Sar (2024)
+
+Area of Research:
+Safety Analytics
+
+Thesis Title:
+Studies on Driving Behavior and Vehicular Comfort
+
+
+
+
+
+Laxmi Shaw (2019)
+
+Area of Research:
+Mathematical Signal Processing
+
+Thesis Title:
+Effect of Meditative Relaxation on Connectivity of Human Brain-A Study using EEG
+
+
+
+
+
+Mahadik Rahul Annasaheb (2023)
+
+Area of Research:
+Signal Processing and Embedded Systems
+
+Thesis Title:
+Automatic Subtle Fault Detection in Seismic Data using Signal Processing and Machine Learning Techniques
+
+
+
+
+
+Meghabriti Pramanik (2022)
+
+Area of Research:
+Statistical Signal Analysis
+
+Thesis Title:
+Development of Kalman Filter Algorithms for Classification and Parameter Estimation of Power System Signals
+
+
+
+
+
+Patitapaban Palo (2024)
+
+Area of Research:
+Big Data Analtyics
+
+Thesis Title:
+Geometric Transformations and Learning based Algorithms for Seismic Data Analysis and Interpretation
+
+
+
+
+
+Rajashree Biswas (2020)
+
+Area of Research:
+Diagnostics and Prognostics
+
+Thesis Title:
+Health Monitoring of IGBT based Converter through  Electromagnetic Signature Analysis
+
+
+
+
+
+Ramanarayan Mohanty (2019)
+
+Area of Research:
+Numerical Methods and High Performance Computing
+
+Thesis Title:
+Graph based Machine Learning Techniques for Classification of Hyperspectral Images
+
+
+
+
+
+Ritesh Chandra Tewari (2024)
+
+Area of Research:
+Human Computer Interface
+
+Thesis Title:
+Non-Invasive Human Activity Recognition Using Low Power Radars
+
+
+
+
+
+S L Happy (2018)
+
+Area of Research:
+Image Processing
+
+Thesis Title:
+Automatic Recognition of Spontaneous and Subtle Facial Expressions
+
+
+
+
+
+Samiran Das (2020)
+
+Area of Research:
+Hyperspectral Image Processing
+
+Thesis Title:
+Subspace-based Approach for Hyperspectral Unmixing
+
+
+
+
+
+Saswata Satpathi (2024)
+
+Area of Research:
+Signal Processing
+
+Thesis Title:
+Deceit Detection by Thermal Imaging
+
+
+
+
+
+Satyajit Nayak (2022)
+
+Area of Research:
+Data Analytics for Quality
+
+Thesis Title:
+Non-contact Monitoring of Body Parameters during Human-machine Interactions for the Assessment of Affective Health
+
+
+
+
+
+Shubhobrata Bhattacharya (2021)
+
+Area of Research:
+Real Time Vision Algorithms for Human Monitoring
+
+Thesis Title:
+Algorithms for Heterogenous Face Recognition
+
+
+
+
+
+Soumi Chaki (2019)
+
+Area of Research:
+Signal Processing
+
+Thesis Title:
+Fusion of Seismic and Well-log Data for Reservoir Characterization
+
+
+
+
+
+Sourav Bagchi (2025)
+
+Area of Research:
+Supply chain automation
+
+Thesis Title:
+Missing Value Imputation for IoT Data: with Applications to Reefer Container Monitoring
+
+
+
+
+
+Subhasmita Sahoo (2018)
+
+Area of Research:
+Audiovisual Signal Processing
+
+Thesis Title:
+Vocal Tract Modeling for Assessment of Aggressive Behavior in Speakers
+
+
+
+
+
+Suparna Rooj (2025)
+
+Area of Research:
+Image processing
+
+Thesis Title:
+Classification of Emotions and Estimation of Emotion Intensity using Facial Thermal Imagery
+
+
+
+
+
+Tapan Pradhan (2016)
+
+Area of Research:
+Embdded System and Digital Singnal Processing
+
+Thesis Title:
+Development of Dynamic Fixed-Point Symmetric SVD Algorithm for Signal and Image Processing Applications
+
+
+
+
+
+Teja Mannepalli (2022)
+
+Area of Research:
+biomedical signal processing
+
+Thesis Title:
+Sparse Algorithms for EEG Source Localization
+
+
+
+
+
+Vrinda Prajapati (2023)
+
+Area of Research:
+Study of Stress and Anxiety in the elderly persons
+
+Thesis Title:
+Analysis and Classification of Emotional Intelligence using Non-Invasive Physiological Measures
+
+
+
+MS
+Students
+
+
+
+Anik Kumar Samanta (2016)
+
+Area of Research:
+Embedded Signal Processing
+
+Thesis Title:
+Designing Real-time Diagnostics for Squirrel Cage Induction Motors
+
+
+
+
+
+Anirban Dasgupta (2014)
+
+Area of Research:
+Embedded System Design
+
+Thesis Title:
+Fast computation of PERCLOS and Saccadic Ratio
+
+
+
+
+
+Anushree Basu (2016)
+
+Area of Research:
+Real Time Signal Processing Applications to Diagnostics and Prognostics
+
+Thesis Title:
+Estimation of Physiological Signals and Emotional Variations through Facial Thermograms
+
+
+
+
+
+Aparna Rajaguru (2014)
+
+Area of Research:
+Signal Processing Applications to Diagnostics
+
+Thesis Title:
+Data Driven Framework for identifying operating conditions characterizing Intermittent Faults in Automotive Systems
+
+
+
+
+
+Arunava Naha (2014)
+
+Area of Research:
+Control and Estimation
+
+Thesis Title:
+A Soft Sensing Approach for Estimating Plant Parameters
+
+
+
+
+
+Arvind Kumar Gupta (2018)
+
+Area of Research:
+Embedded Systems Design
+
+Thesis Title:
+Internet of Things Based Signal Analysis and System Control: Some Case Studies
+
+
+
+
+
+Avik Sadhu (2015)
+
+Area of Research:
+
+
+Thesis Title:
+Detection and Classification of Incipient Faults in Automotive Applications using Matched Filtering
+
+
+
+
+
+Bibek Kabi (2015)
+
+Area of Research:
+Data processing applications to fault diagnostics
+
+Thesis Title:
+Analysis of Fixed-Point Singular Value Decomposition Algorithms
+
+
+
+
+
+Goutam Banerjee (2023)
+
+Area of Research:
+Railway Traffic Modelling
+
+Thesis Title:
+Station Modelling and Control in Indian Railways-A State Space Approach
+
+
+
+
+
+Haraprasad Badajena (2025)
+
+Area of Research:
+Signal Processing and Machine Learning
+
+Thesis Title:
+A Digital Twin-Driven Framework for Real-time Fault Diagnosis in Induction Motors
+
+
+
+
+
+Punyashlok Dash (2017)
+
+Area of Research:
+Human Computer Interaction
+
+Thesis Title:
+Wireless Go-NoGo system: A smart portable device for alertness state classification
+
+
+
+
+
+Ramanarayan Mohanty (2015)
+
+Area of Research:
+Implementation of face and eye tracking algorithms in reconfigurable hardware.
+
+Thesis Title:
+Architectural design and analysis of SVD algorithms on parallel and reconfigurable platform
+
+
+
+
+
+Ratul Kishore Saha (2023)
+
+Area of Research:
+
+
+Thesis Title:
+Fast Algorithms for Fault Detection and Sparse Layer Inversion in Large Seismic Volumes
+
+
+
+
+
+Subhadeep Bardhan (2025)
+
+Area of Research:
+Supply chain automation
+
+Thesis Title:
+Development of a Smart IoT Device for Refrigerated Shipping Container Monitoring
+
+
+
+
+
+Suvodip Chakraborty (2018)
+
+Area of Research:
+EEG Signal Processing
+
+Thesis Title:
+Design of Electro-oculography based wearable systems for eye movement analysis
+
+
+
+
+
+Tiash  Ghosh (2023)
+
+Area of Research:
+
+
+Thesis Title:
+Seismic Fault Detection and Interpretation: An Approach using Image Processing and Machine Learning
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

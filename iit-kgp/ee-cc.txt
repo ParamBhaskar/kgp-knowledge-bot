@@ -1,0 +1,1788 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+Professor
+
+Electrical Engineering
+
+
++91-3222-283096
+
+
+cc@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Congratulations to Mr. Umamaheswararao Vuyyuru for the paper, "Active Power Flow Control Between DC Microgrids",  being accepted for publication in the IEEE Transactions on Smart Grid. |
+
+Prof. Chakraborty is elected a Co-EIC for IEEE Transactions on Industrial Electronics (for the period 2019-2021). |
+
+Congratulations to Dr. Sumit Chattopadhyay of IIT Delhi for his paper entitled "Full-Bridge Converter With Naturally Balanced Modular Cascaded H-Bridge Waveshapers for Offshore HVDC Trasmission," being accepted in IEEE Trans. on Sustainable Energy!!! |
+
+Congratulations to Mr. Noel Richard Merritt for his paper on "New Voltage Control Strategies for VSC based DG Units in an Unbalanced Microgrid," is accepted in IEEE Transactions on Sustainable Energy!!! |
+
+Prof. Chakraborty is elected (for the period 2017-2019) as ADCOM member for the IEEE Industrial Electronics Society in the election held in Florence, Italy on October 28, 2016. |
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Head, Electrical Engineering
+
+
+
+Research Areas
+
+
+
+Brushless and Magnetless Machines
+
+AC and DC Microgrid
+
+Solar PV Systems
+
+Electric Transportation
+
+High Performance Industrial Drives
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+We work in the areas of power converters, industrial drives, electric machines, renewable energy integration and electric transportation.
+We proposed new topological configurations and control techniques of multi level converters, active power filters/static VAR compensators and resonant converters. Our contributions in industrial drives include proposal of a new series of adaptive controllers for speed and parameter estimation of induction motor drives and development of fault tolerant controllers. In electric machines, we have shown the influence of parameter variation on parallel-operated self excited induction generators. We are presently investigating on a series of new brush-less and magnet-less machines. These have applications in renewable energy harnessing as well as electric vehicles. We are also developing inverters for solar PV applications and investigating several issues of renewable sources dominated micro-grid.
+
+
+All Publications
+
+
+A New Multilevel Inverter Topology With Self-Balancing Level Doubling Network
+by
+S. K. Chattopadhyay and C. Chakraborty  IEEE Transactions on Industrial Electronics 61 4622-4631 (2015)
+
+A Direct PWM Technique for a Single-Phase Full-Bridge Inverter through Controlled Capacitor Charging
+by
+C.Chakraborty, S. Dalapati and S.Bhattacharya  IEEE Transactions on Industrial Electronics 56 12-19 (2009)
+
+Speed and current sensor fault detection and isolation technique for induction motor drive using axes transformation
+by
+C. Chakraborty and V. Verma  IEEE Transactions on Industrial Electronics 62 1943-1954 (2015)
+
+Performance of Three-Phase Asymmetric Cascaded Bridge (16:4:1) Multilevel Inverter
+by
+S. K. Chattopadhyay and C. Chakraborty  IEEE Transactions on Industrial Electronics 62 5983-5992 (2015)
+
+MRAS-Based Rotor Resistance Estimation Technique for Indirect Vector Controlled Induction Motor Drive Utilizing the Instantaneous and Steady State Reactive Power
+by
+S. Maiti, C. Chakraborty, Y. Hori and M. C. Ta  IEEE Transactions on Industrial Electronics 54 594-601 (2007)
+
+Novel Half-Bridge Resonant Converter Topology Realized by Adjusting Transformer Parameters
+by
+C. Chakraborty, M. Ishida and Y. Hori  IEEE Transactions on Industrial Electronics 49 197-205 (2002)
+
+A New Formulation of Reactive Power Based Model Reference Adaptive System for Sensorless Induction Motor Drive
+by
+A. V. Ravi Teja, V. Verma and C. Chakraborty  IEEE Transactions on Industrial Electronics 62 6797-6808 (2015)
+
+Analysis of Parallel-Operated Self-Excited Induction Generators
+by
+C. Chakraborty, S. N. Bhadra and A. K. Chattopadhyay  IEEE Transactions on Energy Conversion 14 209-216 (1999)
+
+Parallel Connected Shunt Hybrid Active Power Filters Operating at Different Switching Frequencies for Improved Performance
+by
+A. Bhattacharya, C.Chakraborty, and S. Bhattacharya  IEEE Transactions on Industrial Electronics 59 4007-4019 (2012)
+
+A New Model Reference Adaptive Controller for Four Quadrant Vector Controlled Induction Motor Drives
+by
+A. V. Ravi Teja, S. Maiti, C.Chakraborty, and Y. Hori  IEEE Transactions on Industrial Electronics 59 3757-3767 (2012)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Amit Kumar Mondal
+
+Area of Research:
+Electric Drives for EVs
+
+
+
+
+
+Bikram Kumar Samanta
+
+Area of Research:
+Islanded Local Energy System using PV, wind, BESS
+
+
+
+
+
+Debottam Bhunia
+
+Area of Research:
+Inverters for Solar Power Integration
+
+
+
+
+
+Lokenath Chakraborty
+
+Area of Research:
+Power Electronics and Drives
+
+
+
+
+
+Nirmalya Dhal
+
+Area of Research:
+Energy Storage Integration at High Power Level
+
+
+
+
+
+Ruturaj Garnayak
+
+Area of Research:
+Solar Energy Systems
+
+
+
+
+
+Sagar Kumar Dash
+
+Area of Research:
+Power Electronics and Drives
+
+
+
+
+
+Sourav Das
+
+Area of Research:
+Applications of Power Electronics in Power Systems
+
+
+
+
+
+Surbhi Simoliya
+
+Area of Research:
+Wireless Charging Systems
+
+
+
+
+
+Ujjwal Eman
+
+Area of Research:
+Power Electronic Converters for Renewable Energy Integration
+
+
+
+MS
+Students
+
+
+
+Sujoy Jana
+
+Area of Research:
+Renewable Energy Integration and Microgrid
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+IEEE Bimal Bose Award (2019)
+
+Founding EIC, IEEE JESTIE
+
+Co-EIC. IEEE TIE (2019-2020)
+
+Fellow, INAE (2010)
+
+Fellow, IEEE (2015)
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Congratulations to Mr. Umamaheswararao Vuyyuru for the paper, "Active Power Flow Control Between DC Microgrids",  being accepted for publication in the IEEE Transactions on Smart Grid. |
+
+Prof. Chakraborty is elected a Co-EIC for IEEE Transactions on Industrial Electronics (for the period 2019-2021). |
+
+Congratulations to Dr. Sumit Chattopadhyay of IIT Delhi for his paper entitled "Full-Bridge Converter With Naturally Balanced Modular Cascaded H-Bridge Waveshapers for Offshore HVDC Trasmission," being accepted in IEEE Trans. on Sustainable Energy!!! |
+
+Congratulations to Mr. Noel Richard Merritt for his paper on "New Voltage Control Strategies for VSC based DG Units in an Unbalanced Microgrid," is accepted in IEEE Transactions on Sustainable Energy!!! |
+
+Prof. Chakraborty is elected (for the period 2017-2019) as ADCOM member for the IEEE Industrial Electronics Society in the election held in Florence, Italy on October 28, 2016. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Brushless Synchronous Generator-Unidirectional Rectifier for Offshore Wind Energy Conversion System
+by
+Bhattacharjee H., Mukherjee D. , Vuyyuru U. , Chakraborty C. IEEE Trans. on Energy Conversion  - (Accepted/In-Press)
+
+A model to determine soiling, shading and thermal losses from PV yield data
+by
+Ghosh S., Roy J.  N., Chakraborty C. Clean Energy  - (Accepted/In-Press)
+
+Performance of Reduced DC Source Based Three-Phase High Resolution Multilevel Inverter with Optimal Asymmetry
+by
+Tak N., Chattopadhyay S.  K., Chakraborty C. IEEE Trans. on Power Electronics  - (Accepted/In-Press)
+
+OPF k NN: Congestion Aware Real-Time Optimal Power Flow With Uncertain Solar Generation
+by
+Verma P., Dasgupta P. , Chakraborty C. IEEE Transactions on Industrial Informatics  - (2025)
+
+Current Sensor-less Dead Time Distortion Compensation in Three-Phase PWM Inverter
+by
+Chatterjee D., Chakraborty C. , Dalapati S. IEEE Transactions on Power Electronics  - (2025)
+
+An Optimal Excitation Control Technique for Brushless Induction Excited Synchronous Motor
+by
+Mondal A. K., Basak S. , Chakraborty C. IEEE Transactions on Industrial Electronics 72 111-121 (2025)
+
+A Three-Phase Four-Leg Neutral-Point-Clamped Photovoltaic Inverter With Decoupled Active and Reactive Power Control and DC-Link Voltage Ripple Minimization Under Unbalanced Grid Operation
+by
+Bhowmick S., Mukherjee D. , Basu T.  S., Chakraborty C. IEEE Transactions on Power Electronics 40 7829-7843 (2025)
+
+A Three-Phase Four-Leg Neutral Point Clamped Photovoltaic Inverter With Decoupled Active & Reactive Power Control and DC Link Voltage Ripple Minimization Under Unbalanced Grid Operation
+by
+Bhowmick S., Mukherjee D. , Basu T.  S., Chakraborty C. IEEE Transactions on Power Electronics 40 7829-7843 (2025)
+
+High Impact Local Load Redistribution Attack Without Confidential Network Information
+by
+Verma P., Chakraborty C. IEEE Transactions on Smart Grid 15 2383-2386 (2024)
+
+High Impact Local Load Redistribution Attack Without Confidential Network Information
+by
+Verma P., Chakraborty C. IEEE Transactions on Smart Grid 15 2383-2386 (2024)
+
+Excitation Control of Brushless Induction Excited Synchronous Motor with Induction Machine Operating in Deep-Plugging Mode
+by
+Mondal A. K., Basak S. , Chakraborty C. Power Electronics and Drives 9 257-271 (2024)
+
+Current Zero-Crossing Shift During Compensation of Dead-Time Distortion in PWM VSI and Its Corrective Action in Current Sensor-Less Compensation
+by
+Chatterjee D., Mukherjee K. , Chakraborty C. , Dalapati S. IEEE Transactions on Circuits and Systems I: Regular Papers Early Access - (2024)
+
+Current Zero-Crossing Shift During Compensation of Dead-Time Distortion in PWM VSI and Its Corrective Action in Current Sensor-Less Compensation
+by
+Chatterjee D., Mukherjee K. , Chakraborty C. , Dalapati S. IEEE Transactions on Circuits and Systems I: Regular Papers 71 3448-3461 (2024)
+
+Defense against stealthy dummy Load Redistribution attacks
+by
+Verma P., Dasgupta P. , Chakraborty C. Electric Power Systems Research 228 - (2024)
+
+Load Redistribution Attacks Against Smart Grids Models, Impacts, and Defense: A Review
+by
+Verma P., Chakraborty C. IEEE Transactions on Industrial Informatics Early Access - (2024)
+
+Load Redistribution Attacks Against Smart Grids Models, Impacts, and Defense: A Review
+by
+Verma P., Chakraborty C. IEEE Transactions on Industrial Informatics 20 10192-10208 (2024)
+
+Derivation Methodology of TPCs With All Bidirectional Inductively Interfaced Ports Suitable for Solar Photovoltaic Applications
+by
+S N., Sunny A.  C., Debnath D. , Chakraborty C. IEEE TRANSACTIONS ON INDUSTRIAL ELECTRONICS 71 12425-12435 (2024)
+
+A novel hybrid centralised decentralised framework for electric vehicles coordination
+by
+Verma P., Dasgupta P. , Chakraborty C. IET Smart Grid  89-100 (2024)
+
+Electrical Modeling of Bifacial PV Modules
+by
+Sahu P. K., Batzelis E.  I., Chakraborty C. , Roy J.  N. IEEE Journal of Photovoltaics 15 117-125 (2024)
+
+Maximizing PV generation with lower tilt angles to meet high summer electricity demand on the Indian electricity grid, Energy for Sustainable Development
+by
+Ghosh S., Roy J.  N., Chakraborty C. Energy for Sustainable Development 80 1-21 (2024)
+
+A PSO-Based Optimized Hybrid PWM Strategy for a Binary Asymmetric Cascaded H-Bridge Photovoltaic Inverter With Single PV Source Per Phase
+by
+Bhowmick S., Vasu R. , Chattopadhyay S.  K., Chakraborty C. IEEE Journal of Emerging and Selected Topics in Power Electronics (JESTPE) 12 1654-1665 (2024)
+
+Regenerative Braking Efficiency Enhancement using Pole-Changing Induction Motor
+by
+Dabral S., Basak S. , Chakraborty C. IEEE Transactions on Transportation Electrification Early Access - (2024)
+
+Regenerative Braking Efficiency Enhancement Using Pole-Changing Induction Motor
+by
+Dabral S., Basak S. , Chakraborty C. IEEE Transactions on Transportation Electrification 10 7580-7590 (2024)
+
+A Soft-Switched Multi-Port Converter for PV/Supercapacitors Hybrid Systems Enabling Frequency Response Services
+by
+Karpana S., Batzelis E. , Kampitsis G. , Maiti S. , Chakraborty C. IEEE Transactions on Industry Applications Early Access - (2024)
+
+A Soft-Switched Multi-Port Converter for PV/Supercapacitors Hybrid Systems Enabling Frequency Response Services
+by
+Karpana S., Batzelis E.  I., Kampitsis G. , Maiti S. , Chakraborty C. EEE Transactions on Industry Applications 60 4541-4556 (2024)
+
+Comparative Economic Analysis of Bifacial Roof-top PV Systems
+by
+Sahu P. K., Chakraborty C. , Roy J.  N. Energy for Sustainable Development 83 - (2024)
+
+A hybrid design framework for fast transient and voltage balancing in a three-level flying capacitor boost converter with digital current mode control
+by
+Garnayak R., Majumder P. , Kapat S. , Chakraborty C. IEEE Transactions on Power Electronics  13674-13685 (2023)
+
+Novel Bi-directional Four-Port DC-DC Converter suitable for Bipolar DC Solar Household Integration
+by
+S N., Debnath D. , Chakraborty C. IEEE Transactions on Power Electronics 38 9033-9045 (2023)
+
+Synchronous Generator Feeding DC Grid Having Brushless Excitation System With Induction Machine Operating in Deep Plugging Mode
+by
+Bhattacharjee H., Chakraborty C. IEEE Transactions on Industrial Electronics 70 11983-11993 (2023)
+
+A Novel Single Coupled-Inductor Boost TPC with Two Inductively Interfaced Ports suitable for Renewable Energy Integration (Accepted for Publication)
+by
+S N., Debnath D. , Chakraborty C. IEEE Transactions on Industrial Electronics 70 4705-4715 (2023)
+
+Adaptive Dynamic Voltage Support Scheme for Fault Ride-Through Operation of a Microgrid
+by
+Naidu B. R., Bajpai P. , Chakraborty C. , Malakondaiah M. , Kumar B.  K. IEEE Transactions on Sustainable Energy 14 974-986 (2023)
+
+Current-zero-crossing Shift for Compensation of Dead-time Distortion in Pulse-width-modulated Voltage Source Inverter
+by
+Chatterjee D., Mukherjee K. , Chakraborty C. , Dalapati S. Power Electronics and Drives 8 84-99 (2023)
+
+Performance of Reduced-DC-Source-Based Three-Phase High-Resolution Multilevel Inverter With Optimal Asymmetry
+by
+Tak N., Chattopadhyay S.  K., Chakraborty C. IEEE Transactions on Power Electronics 37 10713-10726 (2022)
+
+An E-STATCOM Based Solution for Smoothing Photovoltaic and Wind Power Fluctuations In a Microgrid Under Unbalanced Conditions
+by
+Merritt N. R., Chakraborty C. , Bajpai P. IEEE Trans. on Power Systems 37 1482-1494 (2022)
+
+Brushless Synchronous Generator-Unidirectional Rectifier for Offshore Wind Energy Conversion System
+by
+Bhattacherjee H., Mukherjee D. , Vuyyuru U. , Chakraborty C. IEEE Transactions on Energy Conversion 37 1060-1074 (2022)
+
+A novel methodology to estimate the state-of-health and remaining-useful-life of a Li-ion battery using discrete Fourier transformation
+by
+Sangiri J. B., Kulshreshtha T. , Ghosh S. , Maiti S. , Chakraborty C. Journal of Energy Storage 46 - (2022)
+
+Single-Sourced Double-Stage Multilevel Inverter for Grid-Connected Solar PV Systems
+by
+Tak N., Chattopadhyay S.  K., Chakraborty C. IEEE Open Journal of the Industrial Electronics Society (OJIES) 3 561-581 (2022)
+
+A Composite Electrochemical-Thermal Model for the Determination of Thermal Profiles of Lithium-ion Cell for Electric Vehicle Application
+by
+Sangiri J. B., Sardar A. , Ghosh S. , Maiti S. , Chakraborty C. Journal of Electrical Engineering 104 3733-3752 (2022)
+
+Three-level Vienna Rectifier with a Brushless and Permanent Magnetless Generator for Wind Energy Conversion Systems
+by
+Bhattacherjee H., Mukherjee D. , Chakraborty C. Power Electronics and Drives 7 84-102 (2022)
+
+Three-Phase Trinary Asymmetric Multilevel Inverter With Single DC Source and Open-Loop Control
+by
+Vasu R., Chattopadhyay S.  K., Chakraborty C. IEEE Open Journal of Industry Applications 2 259-277 (2022)
+
+A Coordination Control between Battery and Supercapacitor Energy Storage Systems to Segregate Power for On-grid Application
+by
+Maiti S., Sangiri J.  B., Bhowmick S. , Chakraborty C. Journal of Power Electronics and Drives (PEAD) 7 227-245 (2022)
+
+PV-Supercapacitor Cascaded Topology for Primary Frequency Responses and Dynamic Inertia Emulation
+by
+Sivakrishna K., Batzelis E. , Maiti S. , Chakraborty C. Energies 14 1-40 (2022)
+
+Mathematical Modelling of a System for Solar PV Efficiency Improvement Using Compressed Air for Panel Cleaning and Cooling
+by
+King M., Li D. , Dooner M. , Ghosh S. , Roy J.  N., Chakraborty C. Energies 14 1-18 (2022)
+
+Universal Active Power Control Converter for DC Microgrids with Common Energy Storage
+by
+Vuyyuru U. R., Maiti S. , Chakraborty C. , Batzelis E.   . IEEE Open Journal of Industry Applications 2 21-35 (2021)
+
+Grid-Tied Neutral Point Clamped based Centralised Photovoltaic Inverter with Improved DC Link Voltage Balancing and Harmonic Minimisation Control
+by
+Bhowmick S., Mukherjee D. , Maiti S. , Chakraborty C. Power Electronics and Drives 6 185-203 (2021)
+
+Performance and Stability of Brushless Induction Excited Synchronous Generator Operating in Self-excited Mode for Wind Energy Conversion System
+by
+Rao Y. T., Chakraborty C. , Sengupta S. IEEE Transactions on Energy Conversion 36 919-929 (2021)
+
+Performance Improvement of PV-Fed Hybrid Modular Multilevel Converter under Partial Shading Condition
+by
+Basu T. S., Maiti S. , Chakraborty C. IEEE Transaction on Industrial Electronics 68 9652-9664 (2021)
+
+Full-Bridge Converter With Naturally Balanced Modular Cascaded H-Bridge Waveshapers for Offshore HVDC Transmission
+by
+Chattopadhyay S. K., Chakraborty C. IEEE Transactions on Sustainable Energy 11 271-281 (2020)
+
+Full-Bridge Converter With Naturally Balanced Modular Cascaded H-Bridge Waveshapers for Offshore HVDC Transmission
+by
+Chakraborty C. IEEE Transactions on Sustainable Energy 11 271-281 (2020)
+
+Full-Bridge Converter With Naturally Balanced Modular Cascaded H-Bridge Waveshapers for Offshore HVDC Transmission
+by
+Chattopadhyay S. K., Chakraborty C. IEEE Transactions on Sustainable Energy 11 271-281 (2020)
+
+Seven-Level Packed U-Cell (PUC) Converter with Natural Balancing of Capacitor Voltages
+by
+Vasu R., Chattopadhyay S.  K., Chakraborty C. IEEE Transactions on Industry Applications 56 5234-5244 (2020)
+
+Performance and Analysis of a New Brushless Synchronous Generator for DC Microgrid Application
+by
+Basak S., Mondal A.  K., Chakraborty C. IEEE Transactions on Industry Applications 56 3137-3148 (2020)
+
+Asymmetric Cascaded H-Bridge Multilevel Inverter With Single DC Source per Phase
+by
+Vasu R., Chattopadhyay S.  K., Chakraborty C. IEEE Transactions on Industrial Electronics 67 5398-5409 (2020)
+
+A Unified Control Structure for Grid Connected and Islanded Mode of Operation of Voltage Source Converter Based Distributed Generation Units Under Unbalanced and Non-Linear Conditions
+by
+Merritt N. R., Chakraborty C. , Bajpai P. , Pal B.  C. IEEE Transactions on Power Delivery 35 1758-1768 (2020)
+
+An Improved Modulation Strategy for Fast Capacitor Voltage Balancing of Three-Level NPC Inverters
+by
+Giri S. K., Banerjee S. , Chakraborty C. IEEE Trans. on Industrial Electronics 66 7498-7509 (2019)
+
+Performance of Brushless Induction Excited Synchronous Generator
+by
+Chakraborty C., Rao Y.  T. IEEE Journal of Emerging and Selected Topics in Power Electronics 7 2571-2582 (2019)
+
+A Novel Method of Frequency Regulation in Microgrid
+by
+Bose U., Chattopadhyay S.  K., Chakraborty C. , Pal B. IEEE Transactions on Industry Applications 55 111-121 (2019)
+
+Capacitor Size Reduction of Multilevel Inverters by Utilizing Neutral Shifting
+by
+Vasu R., Chattopadhyay S.  K., Chakraborty C. IEEE Journal of Emerging and Selected Topics in Power Electronics 7 2243-2254 (2019)
+
+Active Power Flow Control Between DC Microgrids
+by
+Vuyyuru U., Maiti S. , Chakraborty C. IEEE Transactions on Smart Grid 10, no. 5, pp. 5712-5723 5712-5723 (2019)
+
+Synchronous Generator with Embedded Brushless Synchronous Exciter
+by
+Chakraborty C., Basak S. , Rao Y.  T. IEEE Transactions on Energy Conversion 34 1242-1254 (2019)
+
+Series Voltage Regulator for Radial DC microgrid
+by
+Umamaheswararao V., Maiti S. , Chakraborty C. , Pal B. IEEE Transactions on Sustainable Energy 10 127-136 (2019)
+
+Series Voltage Regulator for Radial DC-microgrid
+by
+Vuyyuru U., Maiti S. , Chakraborty C. , Pal B. IEEE Transactions on Sustainable Energy 10 127-136 (2019)
+
+Integration of Solar PV with Low-Voltage Weak Grid System: Using Normalized Laplacian Kernel Adaptive Kalman Filter and Learning Based InC Algorithm
+by
+Kumar N., Singh B. , Panigrahi B.  K., Chakraborty C. , Suryawanshi H.  W., Verma V. IEEE Trans. on Power Electronics 34 10746-10758 (2019)
+
+Disturbance Rejection Analysis and FPGA-Based Implementation of a Second-Order Sliding Mode Controller Fed Induction Motor Drive
+by
+Raviteja A. V., Chakraborty C. , Pal B. IEEE Transactions on Energy Conversion 33 1453-1462 (2018)
+
+Three-Phase Hybrid Cascaded Multilevel Inverter Using Topological Modules with 1:7 Ratio of Asymmetry
+by
+Chattopadhyay S. K., Chakraborty C. IEEE Journal of Emerging and Selected Topics in Power Electronics 6 2302-2314 (2018)
+
+A New Configuration of Dual Stator Induction Generator Employing Series and Shunt Capacitors
+by
+Basak S., Chakraborty C. , Pal B. IEEE Transactions on Energy Conversion 33 762-772 (2018)
+
+An Improved PWM Scheme for Three-Level Inverter Extending Operation into Overmodulation Region with Neutral Point Voltage Balancing for Full Power Factor Range
+by
+Giri S. K., Mukherjee S. , Kundu S. , Banerjee S. , Chakraborty C. IEEE Journal of Emerging and Selected Topics in Power Electronics 6 1527-1539 (2018)
+
+Brushless Induction Excited Synchronous Generator With Induction Machine Operating in Plugging Mode
+by
+Rao Y. T., Chakraborty C. , Basak S. IEEE Transactions on Industry Applications 54 5748-5759 (2018)
+
+A New Asymmetric Multilevel Inverter Topology Suitable for Solar PV Applications With Varying Irradiance
+by
+Chattopadhyay S. K., Chakraborty C. IEEE Transactions on Sustainable Energy 8 1496-1506 (2017)
+
+A New Optimal Current Control Technique for Dual Stator Winding Induction Generator
+by
+Basak S., Chakraborty C. IEEE Journal of Emerging and Selected Topics in Power Electronics 5 820-832 (2017)
+
+New Voltage Control Strategies for VSC based DG Units in an Unbalanced Microgrid
+by
+Merritt N. R., Chakraborty C. , Bajpai P. IEEE Trans. on Sustainable Energy Early Access - (2017)
+
+A Carrier-Based PWM Scheme for Neutral Point Voltage Balancing in Three-Level Inverter Extending to Full Power Factor Range
+by
+Giri S., Chakrabarti S. , Banerjee S. , Chakraborty C. IEEE Trans. on Industrial Electronics 64 1873-1883 (2017)
+
+ZVS-ZCS High Voltage Gain Integrated Boost Converter For DC Microgrid
+by
+Sathyan S., Suryawanshi H.  M., Singh B. , Chakraborty C. IEEE Trans. on Industrial Electronics 63 6898-6908 (2016)
+
+Power Converters, Control and Energy Management: Guest Editorial
+by
+Chakraborty C., Iu H. , Lu D. IEEE Transactions on Industrial Electronics 62 4466-4470 (2015)
+
+Dual Stator Winding Induction Machines: Problems, Progress and Future Scope
+by
+Basak S., Chakraborty C. IEEE Trans. on Industrial Electronics 62 4641-4652 (2015)
+
+A New Formulation of Reactive Power Based Model Reference Adaptive System for Sensorless Induction Motor Drive
+by
+A. V. Ravi Teja, V. Verma and C. Chakraborty IEEE Transactions on Industrial Electronics 62 6797-6808 (2015)
+
+A New Multilevel Inverter Topology With Self-Balancing Level Doubling Network
+by
+S. K. Chattopadhyay and C. Chakraborty IEEE Transactions on Industrial Electronics 61 4622-4631 (2015)
+
+Speed and current sensor fault detection and isolation technique for induction motor drive using axes transformation
+by
+C. Chakraborty and V. Verma IEEE Transactions on Industrial Electronics 62 1943-1954 (2015)
+
+Performance of Three-Phase Asymmetric Cascaded Bridge (16:4:1) Multilevel Inverter
+by
+S. K. Chattopadhyay and C. Chakraborty IEEE Transactions on Industrial Electronics 62 5983-5992 (2015)
+
+A New Algorithm for Small-Signal Analysis of DC DC Converters
+by
+Mandal K., Banerjee S. , Chakraborty C. IEEE Transactions on Industrial Informatics 10 628-636 (2014)
+
+Speed Sensorless Vector Controlled Induction Motor Drive Using Single Current Sensor
+by
+V. Verma, C. Chakraborty, and Y. Hori IEEE Transactions on Energy Conversion 28 938 - 950 (2013)
+
+Symmetry-Breaking Bifurcation in Series-Parallel Load Resonant DC-DC Converters
+by
+Mandal K., Banerjee S. , Chakraborty C. IEEE Transactions on Circuits and Systems-I, 60 778-787 (2013)
+
+Parallel Connected Shunt Hybrid Active Power Filters Operating at Different Switching Frequencies for Improved Performance
+by
+A. Bhattacharya, C.Chakraborty, and S. Bhattacharya IEEE Transactions on Industrial Electronics 59 4007-4019 (2012)
+
+An adaptive speed sensorless induction motor drive with artificial neural network for stability enhancement
+by
+Maiti S., Verma V. , Chakraborty C. , Hori Y. IEEE Trans. on Industrial Informatics 8 757-766 (2012)
+
+A New Model Reference Adaptive Controller for Four Quadrant Vector Controlled Induction Motor Drives
+by
+A. V. Ravi Teja, S. Maiti, C.Chakraborty, and Y. Hori IEEE Transactions on Industrial Electronics 59 3757-3767 (2012)
+
+A Shunt Active Power Filter with Enhanced Performance Using ANN based Predictive and Adaptive Controllers
+by
+Bhattacharya A., Chakraborty C. IEEE Trans. on Industrial Electronics 58 421-428 (2011)
+
+Performance Evaluation of Controlled Capacitor Charging Type Inverters
+by
+Chakraborty C., Dalapati S. , Bhattacharya S. IEEE Trans. on Industrial Electronics 56 12-19 (2009)
+
+A Direct PWM Technique for a Single-Phase Full-Bridge Inverter through Controlled Capacitor Charging
+by
+C.Chakraborty, S. Dalapati and S.Bhattacharya IEEE Transactions on Industrial Electronics 56 12-19 (2009)
+
+MRAS-Based Rotor Resistance Estimation Technique for Indirect Vector Controlled Induction Motor Drive Utilizing the Instantaneous and Steady State Reactive Power
+by
+S. Maiti, C. Chakraborty, Y. Hori and M. C. Ta IEEE Transactions on Industrial Electronics 54 594-601 (2007)
+
+Fabrication of a Repulsive-Type Magnetic BearingUsing a Novel Arrangement of Permanent Magnetsfor Vertical-Rotor Suspension
+by
+Mukhopadhyay S. C., Chakraborty C. IEEE Trans. on Magnetics 39 3220-3222 (2003)
+
+Fast Efficiency Optimization Techniques for the Indirect Vector-Controlled Induction Motor Drives
+by
+C. Chakraborty and Y. Hori IEEE Transactions on Industry Application 39 1070-1076 (2003)
+
+Novel Half-Bridge Resonant Converter Topology Realized by Adjusting Transformer Parameters
+by
+C. Chakraborty, M. Ishida and Y. Hori IEEE Transactions on Industrial Electronics 49 197-205 (2002)
+
+Performance of A Series-Parallel Resonant DC/DC Converter Configured Around An Inductor-Transformer Utilizing Transformer Magnetics
+by
+Chakraborty C., Ishida M. IEEE Transactions on Magnetics 36 3527-3529 (2000)
+
+Performance of A Series-Parallel Resonant DC/DC Converter Configured Around An Inductor-Transformer Utilizing Transformer Magnetics
+by
+Chakraborty C., Ishida M. IEEE Trans. on Magnetics 36 3527-3529 (2000)
+
+Analysis of Parallel-Operated Self-Excited Induction Generators
+by
+C. Chakraborty, S. N. Bhadra and A. K. Chattopadhyay IEEE Transactions on Energy Conversion 14 209-216 (1999)
+
+Excitation Requirements of Three Phase Induction Generators
+by
+Chakraborty C., Bhadra S.  N., Chattopadhyay A.  K. IEEE Trans. on Energy Conversion 13 358-365 (1998)
+
+Performance Analysis of An Asymmetrical Phase-Converter-Fed Induction Motor
+by
+Biswas S. K., Chakraborty C. IEEE Trans. on Industry Applications 34 1049-1058 (1998)
+
+Conferences
+
+A New SCR Determination Method using the Grid Frequency Profile
+by
+Bhowmick S., Samanta B.  K., Maiti S. , Chakraborty C. IEEE International Conference on Sustainable Energy and Future Electric Transportation (SEFET 2025)  - (2025)
+
+Enhancing Output Power of Brushless Induction Excited Synchronous Generator with Excitation Machine Operating in Generating Mode
+by
+Chakraborty L., Mukherjee D. , Chakraborty C. SEFET 2025  - (2025)
+
+Investigation of a PV-BESS Fed Islanded Microgrid System using RTDS Supported by Field Results
+by
+Samanta B. K., Bhowmick S. , Maiti S. , Chakraborty C. IEEE International Conference on Power Electronics Converters in Transportation and Energy Application (PECTEA 2025)  - (2025)
+
+Reconfigurable Grid Following/Grid Forming Control based Photovoltaic Multilevel Inverter for Grid Stability Support
+by
+Bhowmick S., Chakraborty C. IECON  1-6 (2024)
+
+Design Procedure of a Brushless Induction Excited Synchronous Generator
+by
+Chakraborty L., Mondal A.  K., Mukherjee D. , Chakraborty C. 2024 IEEE 3rd Industrial Electronics Society Annual On-Line Conference (ONCON)  1-6 (2024)
+
+A Bifacial PV/Battery Three Port Hybrid System for Stand-alone Applications
+by
+Sahu P. K., Karpana S. , Chakraborty C. , Roy J.  N. ONCON  - (2023)
+
+A Novel Reconfigurable Cross-connected Cascaded H-bridge based Multilevel Inverter for Virtual Inertia Emulation
+by
+Bhowmick S., Chakraborty C. PESGRE  1-6 (2023)
+
+Dynamic performance of BINSYM under load and speed variation
+by
+Mondal A. K., Basak S. , Chakraborty C. ONCON  1-6 (2023)
+
+Inertia Injection by Photovoltaic Multilevel Inverter through Topological Reconfiguration
+by
+Bhowmick S., Chakraborty C. IECON  1-6 (2023)
+
+Capacitor Sizing of High Resolution Converter for Induction Machine Driven Fan Load,
+by
+Tak N., Chattopadhyay S.  K., Chakraborty C. IECON  1-6 (2022)
+
+Comparative Study of ML Algorithms for Load Redistribution Attack Detection
+by
+Verma P., Dasgupta P. , Chakraborty C. ONCON  1-6 (2022)
+
+A Comparative Analysis of Different Control Strategies for Three-Level Neutral Point Clamped based Photovoltaic Central Inverter under Unbalanced Grid Operation
+by
+Bhowmick S., Mukherjee D. , Maiti S. , Chakraborty C. IEEE 1st Industrial Electronics Society Annual On-Line Conference (ONCON)  1-6 (2022)
+
+A Comparative Analysis of Different Control Strategies for Three-Level Neutral Point Clamped based Photovoltaic Central Inverter under Unbalanced Grid Operation
+by
+Bhowmick S., Mukherjee D. , Maiti S. , Chakraborty C. ONCON  - (2022)
+
+Critical Load Identification for Load Redistribution Attacks
+by
+Verma P., Gupta S. , Dasgupta P. , Chakraborty C. IEEE PES Innovative Smart Grid Technologies - Asia (ISGT Asia)  - (2022)
+
+Irradiance Effect on the Bifaciality Factors of Bifacial PV Modules
+by
+Sahu P. K., Batzelis E.  I., Roy J.  N., Chakraborty C. ONCON  1-6 (2022)
+
+PV-Supercapacitor Tri-port Converter for Frequency Response Services
+by
+Karpana S., Batzelis E. , Maiti S. , Chakraborty C. PEDES  1-6 (2022)
+
+A Particle Swarm Optimization based Hybrid Pulse Width Modulation Strategy for Single DC Source per Phase Fed Binary Asymmetric Cascaded H-bridge Photovoltaic Inverter
+by
+Bhowmick S., Vasu R. , Chattopadhyay S.  K., Chakraborty C. ONCON  1-6 (2022)
+
+Regenerative Braking Efficiency Enhancement using Pole-Changing Induction Motor
+by
+Dabral S., Basak S. , Chakraborty C. IECON  1-6 (2022)
+
+EU-India Collaboration for Smarter Microgrids: RE-EMPOWERED project
+by
+Kotsampopoulos  P., Maiti S. , Chakraborty Et Al C. IEEE PES Innovative Smart Grid Technologies Conference Europe (ISGT-Europe)  1-6 (2022)
+
+Energy Storage Units for Dynamic Voltage Support in Distribution Networks
+by
+Naidu B. R., Bajpai P. , Chakraborty C. 9th International Conference on Power Systems (ICPS)  1-6 (2021)
+
+ML-assisted Real Time Congestion Mitigation under Supply-side Uncertainties
+by
+Verma P., Dasgupta P. , Chakraborty C. Innovative Smart Grid Technologies Conference Asia (ISGT Asia 2021)  - (2021)
+
+Multilevel Inverter Topology Using Multiple Level Doubling Networks and Single DC Source Per Phase
+by
+Tak N., Chattopadhyay S.  K., Chakraborty C. ISIE  1-6 (2021)
+
+Patent
+
+A SINGLE DC SOURCE DRIVEN ASYMMETRIC MULTILEVEL INVERTER
+by
+Chakraborty C., Rajesh V. , Chattopadhyay S.  K.   - (2024)
+
+FAULT TOLERANT VOLTAGE SOURCE CONVERTER SYSTEM
+by
+Chattopadhyay S. K., Chakraborty C.   - (2024)
+
+FAULT TOLERANT CONTROL FOR VECTOR CONTROLLED INDUCTION MOTOR DRIVE
+by
+Chakraborty C., Verma V.   - (2023)
+
+RECONFIGURABLE ASYMMETRIC CASCADED H-BRIDGE MULTILEVEL INVERTER FOR INERTIA SUPPORT.
+by
+Bhowmick S., Chakraborty C.   - (2023)
+
+A single dc source driven asymmetric multilevel inverter
+by
+Chattopadhyay S. K., V. R. , Chakraborty C.   - (2018)
+
+Fault Tolerant Voltage Source Converter Systems
+by
+Chattopadhyay S. K., Chakraborty C.   - (2017)
+
+Hybrid asymmetrical multilevel inverter
+by
+Chattopadhyay S. K., Chakraborty C.   - (2017)
+
+Synchronous Machine with Embedded Brushless Synchronous Exciter
+by
+Chakraborty C., Basak S. , Rao Y.  T.   - (2017)
+
+Brushless induction excited synchronous generator
+by
+Chakraborty C., Rao Y.  T., Sengupta S. , Basak S.   - (2016)
+
+Fault Tolerant Control for Vector Controlled Induction Motor
+by
+Chakraborty C., Verma V.   - (2012)
+
+H-bridge Based Level Doubling Circuit for Cascaded H-bridge Multi Level Inverters
+by
+Chakraborty C., Chattopadhyay S.  K.   - (2012)
+
+Single Current Sensor Based Speed Sensorless Vector Controlled Induction Motor Drive
+by
+Chakraborty C., Verma V. , Raviteza A.   - (2012)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+APPLICATION OF CHAOS IN DC DC CONVERTERS FOR REDUCTION OF EMI
+DEVELOPMENT OF MODEL REFERENCE ADAPTIVE SYSTEM (MRAS) BASED SPEED ESTIMATION FOR DOUBLY-FED INDUCTION MOTOR (DFIM) DRIVES USING REACTIVE POWER
+STABILITY AND PERFORMANCE OF PHOTOVOLTAIC
+Reliable and efficient system for community energy solution - RESCUES
+UK India Clean Energy Research institute (UKICERI)
+Renewable Energy Empowering European and Indian Communities (Re-Empowered)
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of Solar Energy Operated Agricultural Machinery for Paddy Crop
+Energy Storage Integration with the Grid at High Power Level
+FIST : ELECTRICAL ENGINEERING
+Hybrid Sodium - ion Cell/Super Capacitor Packs for Light Electric Vehicles
+INSPECTION CUM SURVEY AND EVALUATION OF SOLAR PV HLS INSTALLED THROUGH WBREDA IN WEST BENGAL
+Opened & Intelligent Plug-in Hybrid Electric Vehicle (PHEV) Technologies for Smart Indian Cities  (UAY_I_IITKGP_019)
+Safety Thermal Management & Design of Lithium ion Battery Module (28V/25Ah/25A) Operating at High & Fluctuating Discharge Rate for Underwater Vehicle Application
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+A V Ravi Teja (2016)
+
+Area of Research:
+Sensorless Control and Parameter Estimation of AC Drives
+
+Thesis Title:
+Adaptive Sensorless Induction Motor Drive with Sliding Mode Controllers: Analysis, Simulation, and FPGA based Implementation
+
+
+
+
+
+Bonu Ramesh Naidu (2023)
+
+Area of Research:
+Fault tolerant operation of Microgrid
+
+Thesis Title:
+Microgrid Control Strategies for Resilient Operation of Overhead Power Distribution Network
+
+
+
+
+
+Haimanti Bhattacherjee (2023)
+
+Area of Research:
+Brushless Synchronous Machines
+
+Thesis Title:
+DC Generation Systems using Brushless Induction Excited Synchronous Generator (BINSYG)
+
+
+
+
+
+Jeemut Bahan Sangiri (2025)
+
+Area of Research:
+Battery management system and integration to power grid
+
+Thesis Title:
+State-of-Health (SoH) Estimation Based Charging/Discharging of Li-ion Batteries for Energy Storage Systems
+
+
+
+
+
+K Sivakrishna (2025)
+
+Area of Research:
+String Inverter Using Wide Band-gap Devices for PV Integration
+
+Thesis Title:
+Converter Topologies and Control for Grid-connected/Standalone PV-systems with Ancillary Services
+
+
+
+
+
+M Venkatanarasimharao (2022)
+
+Area of Research:
+Electric Vehicles
+
+Thesis Title:
+Induction Motors in Electric Vehicle Powertrains: Design, Characterization and Fault-Tolerant Drive
+
+
+
+
+
+Nagarjun S (2024)
+
+Area of Research:
+Solar Power Converters
+
+Thesis Title:
+Development of Three-Switch Ladder-based Bi-directional Multi-port DC-DC Converters for Low Voltage Renewable Energy Applications
+
+
+
+
+
+Noel Richard Merritt (2020)
+
+Area of Research:
+PV Integration to Power Grid
+
+Thesis Title:
+Performance and Control of Renewable Energy fed Microgrids under Unbalanced and Nonlinear Conditions
+
+
+
+
+
+Praveen Verma (2025)
+
+Area of Research:
+Smart Electrical Grids
+
+Thesis Title:
+AI Driven Methods for Smart Grid Operations Under Adversarial Conditions
+
+
+
+
+
+Preeti Kumari Sahu (2024)
+
+Area of Research:
+Solar Photovolatic System
+
+Thesis Title:
+Investigation on Modeling, Optimization, and Economic Feasibility for Bifacial Photovoltaic Systems
+
+
+
+
+
+Rajesh V (2022)
+
+Area of Research:
+Multi level converters
+
+Thesis Title:
+Investigations on Multilevel Inverters  with Single DC Source
+
+
+
+
+
+Saikat Ghosh (2025)
+
+Area of Research:
+Solar Photovoltaic
+
+Thesis Title:
+Development of Strategies for Increasing Solar Photovoltaic (SPV) Energy Penetration for Future Low-Carbon Energy Systems through Modelling and  Validation
+
+
+
+
+
+Saptarshi Basak (2019)
+
+Area of Research:
+Design and control of Special Machines and Drives
+
+Thesis Title:
+New Brushless Generation Systems for DC Micro-grid
+
+
+
+
+
+Saroj Kumar Sahoo (2017)
+
+Area of Research:
+AC Drives
+
+Thesis Title:
+Synchronous PWM Strategies for Low Switching Frequency Operation of Vector Controlled Induction Motor Drives
+
+
+
+
+
+Sumit Kumar Chattopadhyay (2016)
+
+Area of Research:
+Power Converters in Renewable Energy Applications
+
+Thesis Title:
+Investigations on Topological Variations and Applications of Multilevel Inverters
+
+
+
+
+
+Supratik Bhowmick (2025)
+
+Area of Research:
+Control of Microgrid
+
+Thesis Title:
+Photovoltaic Inverters: Performance Enhancement, Topological/Control Reconfigurations for Inertia and Stability Support
+
+
+
+
+
+Tuhin Subhra Basu (2024)
+
+Area of Research:
+AC/DC Microgrid
+
+Thesis Title:
+Performance and control of Hybrid Modular Multilevel  Converter for Solar Power Integration with AC Grid
+
+
+
+
+
+Umamaheswararao Vuyyuru (2021)
+
+Area of Research:
+AC/DC Microgrid
+
+Thesis Title:
+Series Converters for DC Microgrids: Concept, Design and Implementation
+
+
+
+
+
+Yalla Tirumala Rao (2021)
+
+Area of Research:
+Electric Drives
+
+Thesis Title:
+Analysis, Design and Control of Brushless Induction Excited Synchronous Generator
+
+
+
+MS
+Students
+
+
+
+Puspendu Jana (2018)
+
+Area of Research:
+PV integration to the Grid
+
+Thesis Title:
+Investigation on Asymmetrical Cascaded H-bridge Multilevel Inverters for PV System
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

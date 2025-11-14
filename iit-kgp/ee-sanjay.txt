@@ -1,0 +1,992 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+Assistant Professor Grade-I
+
+Electrical Engineering
+
+
++91-3222-282261
+
+
+sanjay.ghosh@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Image and Video Processing
+
+Biomedical Signal Processing
+
+Medical Informatics
+
+Cognitive Informatics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Myresearch interests fall under the joint theme of Image Processing and Brain Sciences. I aim to build a research group with focus on the following themes:
+R1. Image Enhancement and Analysis
+: With my expertise in fast algorithms for classical methods, my current focus is on developing artificial intellegence (AI) methods for image quality enhancement and low-level computer vision. My research focus will be also on translating domain knowledge such as sparsity, structural prior, and rank properties etc towards building interpretable deep neural networks. On the applications side, I will be focussing on the emerging imaging techniques such as burst-images photography, and high dynamic range imaging, and light field imaging.
+R2. Machine Learning Driven Brain Disorder Analysis
+: Over the past few decades, various imaging/signaling modalilies such as MRI, EEG, MEG etc.have become effective tools to efficiently capture both anatomical and functional information about the human brain. My research plan to develop state-of-the-art methods to analyze neuroimaging data for early diagnosis of neurological disorders such as dementia, tinnitus, autism, and depression. In particular, I plan to my machine learning expertise to build interpretable machine learning algorithms to help discover disease-specific biomarkers from imaging data. These research outcomes could directly contribute to precision care of mental health.
+R3. Brain Signal Processing
+: Here I aim to investigate the following three aspects of brain signal processing: (a) reconstruction of functional brain activity measured by neuroimaging (NI) modalities such as magneto-enchaphalography (MEG) and electroencephalography (EEG) and (b) inference and understand ing of functional signals from a perspective of graph signal processing. I intend to intensively explore the capacity of deep networks towards understanding and analyzing brain signals (EEG/MEG/fMRI). In summary, I would work on data-driven computational methods & algorithms for analysis of human brain, behavior, and disorders.
+
+
+
+All Publications
+
+
+Structured noise champagne: an empirical Bayesian algorithm for electromagnetic brain imaging with structured noise
+by
+Ghosh S., Cai C. , Hashemi A. , Gao Y. , Haufe S. , Sekihara K. , Raj A. , Nagarajan S.  S.  Frontiers in Human Neuroscience 19 1386275- (2025)
+
+Joint learning of full-structure noise in hierarchical Bayesian regression models
+by
+Hashemi A., Cai C. , Gao Y. , Ghosh S. , Müller K. , Nagarajan S.  S., Haufe S.  IEEE Transactions on Medical Imaging 43 610-624 (2024)
+
+A Joint Subspace Mapping Between Structural and Functional  Brain Connectomes
+by
+Ghosh S., Raj A. , Nagarajan S.  S.  NeuroImage 272 119975-119975 (2023)
+
+Bayesian adaptive beamformer for robust electromagnetic brain imaging of correlated  sources in high spatial resolution
+by
+Cai C., Long Y. , Ghosh S. , Hashemi A. , Gao Y. , Diwakar M. , Haufe S. , Sekihara K. , Wu W. , Nagarajan S.  S.  IEEE Transactions on Medical Imaging 42 2502-2512 (2023)
+
+Image downscaling via co-occurrence learning
+by
+Ghosh S., Garai A.  Journal of Visual Communication and Image Representation 91 103766- (2023)
+
+Multi-tasking deep network for tinnitus classification and severity prediction from  multimodal structural MR images
+by
+Lin C., Ghosh S. , Hinkley L.  B., Dale C.  L., Souza A.  C., Sabes J.  H., Hess C.  P., Adams M.  E., Cheung S.  W., Nagarajan S.  S.  Journal of Neural Engineering 20 016017-016017 (2023)
+
+Fast scale-adaptive bilateral texture smoothing
+by
+Ghosh S., Gavaskar R.  G., Panda D. , Chaudhury K.  N.  IEEE Transactionson Circuits and Systems for Video Technology 30 2015-2026 (2020)
+
+Optimized Fourier bilateral filtering
+by
+Ghosh S., Nair P.  R., Chaudhury K.  N.  IEEE Signal Processing  Letters 25 1555-1559 (2018)
+
+Artifact reduction for separable nonlocal means
+by
+Ghosh S., Chaudhury K.  N.  Journal of Electronic  Imaging 26 063012- (2017)
+
+Pruned non-local means
+by
+Ghosh S., Mandal A.  K., Chaudhury K.  N.  IET Image Processing 11 317-323 (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of Robust Artificial Intelligence (AI) Methods for Multimodal Low-light Image Enhancement and Denoising
+Sponsored Research and Industrial Consultancy (SRIC)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Manem Chandra Sekhar Lokesh
+
+Area of Research:
+
+
+
+
+
+
+Suvrojit Mitra
+
+Area of Research:
+Machine learning methods for efficient image understanding
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Finalist, Best Student Paper Awards, International Conference on Signal Processing and Communications (SPCOM) 2016.
+
+Finalist, Doctoral Consortium, SIGGRAPH Asia 2019.
+
+Silver Award, International Conference on Bio magnetism (BIOMAG) 2022
+
+Fellow, DAAD Postdoc-NeT-AI 2023
+
+Best Student Paper Award, IEEE Global Conference on Signal and Information Processing (Global SIP) 2018
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Structured noise champagne: an empirical Bayesian algorithm for electromagnetic brain imaging with structured noise
+by
+Ghosh S., Cai C. , Hashemi A. , Gao Y. , Haufe S. , Sekihara K. , Raj A. , Nagarajan S.  S. Frontiers in Human Neuroscience 19 1386275- (2025)
+
+Joint learning of full-structure noise in hierarchical Bayesian regression models
+by
+Hashemi A., Cai C. , Gao Y. , Ghosh S. , Müller K. , Nagarajan S.  S., Haufe S. IEEE Transactions on Medical Imaging 43 610-624 (2024)
+
+A Joint Subspace Mapping Between Structural and Functional  Brain Connectomes
+by
+Ghosh S., Raj A. , Nagarajan S.  S. NeuroImage 272 119975-119975 (2023)
+
+Bayesian adaptive beamformer for robust electromagnetic brain imaging of correlated  sources in high spatial resolution
+by
+Cai C., Long Y. , Ghosh S. , Hashemi A. , Gao Y. , Diwakar M. , Haufe S. , Sekihara K. , Wu W. , Nagarajan S.  S. IEEE Transactions on Medical Imaging 42 2502-2512 (2023)
+
+Multi-tasking deep network for tinnitus classification and severity prediction from  multimodal structural MR images
+by
+Lin C., Ghosh S. , Hinkley L.  B., Dale C.  L., Souza A.  C., Sabes J.  H., Hess C.  P., Adams M.  E., Cheung S.  W., Nagarajan S.  S. Journal of Neural Engineering 20 016017-016017 (2023)
+
+Image downscaling via co-occurrence learning
+by
+Ghosh S., Garai A. Journal of Visual Communication and Image Representation 91 103766- (2023)
+
+Fast scale-adaptive bilateral texture smoothing
+by
+Ghosh S., Gavaskar R.  G., Panda D. , Chaudhury K.  N. IEEE Transactionson Circuits and Systems for Video Technology 30 2015-2026 (2020)
+
+Optimized Fourier bilateral filtering
+by
+Ghosh S., Nair P.  R., Chaudhury K.  N. IEEE Signal Processing  Letters 25 1555-1559 (2018)
+
+Pruned non-local means
+by
+Ghosh S., Mandal A.  K., Chaudhury K.  N. IET Image Processing 11 317-323 (2017)
+
+Artifact reduction for separable nonlocal means
+by
+Ghosh S., Chaudhury K.  N. Journal of Electronic  Imaging 26 063012- (2017)
+
+On fast bilateral filtering using Fourier kernels
+by
+Ghosh S., Chaudhury K.  N. IEEE Signal Processing  Letters 23 570-573 (2016)
+
+Fast separable non-local means
+by
+Ghosh S., Chaudhury K.  N. JournalofElectronic Imaging 25 1-14 (2016)
+
+Conferences
+
+Graph Convolutional Learning of Multimodal Brain Connectome Data for Schizophrenia Classification
+by
+Ghosh S., Bhargava E. , Lin C. , Nagarajan S.  S. 2023 IEEE International Symposium on Biomedical Imaging  1-5 (2023)
+
+Bayesian inference for brain source imaging with joint estimation of structured low-rank noise
+by
+Ghosh S., Cai C. , Gao Y. , Hashemi A. , Haufe S. , Sekihara K. , Raj A. , Nagarajan S.  S. IEEE International Symposium on Biomedical Imaging (ISBI)  1-5 (2023)
+
+Efficient hierarchical  Bayesian inference for spatio-temporal regression models in neuroimaging
+by
+Hashemi A., Gao Y. , Cai  . , Ghosh S. , Müller K. , Nagarajan S.  S., Haufe S. Advances in Neural Information Processing Systems (NeurIPS)  1-16 (2021)
+
+Model-based deep learning for reconstruction of joint k-q under-sampled high resolution diffusion MRI
+by
+Mani M. P., Aggarwal H.  K., Ghosh S. , Jacob M. IEEE International Symposium on Biomedical Imaging (ISBI)  913-916 (2020)
+
+Fast bright-pass bilateral filtering for low-light enhancement
+by
+Ghosh S., Chaudhury K.  N. Proc. IEEE International Conference on Image Processing (ICIP)  205-209 (2019)
+
+Saliency guided image detail enhancement
+by
+Ghosh S., Gavaskar R.  G., Chaudhury K.  N. Proc. National Conference on Communications (NCC)  1-5 (2019)
+
+Color bilateral filtering using stratified Fourier sampling
+by
+Ghosh S., Chaudhury K.  N. Proc. IEEE Global Conference on Signal and Information Processing (GlobalSIP)  26-30 (2018)
+
+Linearized ADMM and fast nonlocal denoising for efficient plug-and-play restoration
+by
+S. U. V., Ghosh S. , Chaudhury K.  N. Proc. IEEE Global Conference on Signal and Information Processing (GlobalSIP)  11-15 (2018)
+
+Guided filtering of hyperspectral images
+by
+Ghosh S., Tripathi N. Proc. IEEE Winter Conference on Applications of Computer Vision (WACV)  1954-1962 (2018)
+
+Lucky DCT aggregation for camera shake removal
+by
+Ghosh S., Naik S. , Chaudhury K.  N. Proc. IEEE International Conference on Image Processing (ICIP)  3790-3794 (2017)
+
+Fast and high-quality bilateral filtering using Gauss-Chebyshev approximation
+by
+Ghosh S., Chaudhury K.  N. Proc. International Conference  on Signal Processing and Communications (SPCOM)  1-5 (2016)
+
+Fast bilateral filtering of vector-valued images
+by
+Ghosh S., Chaudhury K.  N. Proc. IEEE International Conference on Image Processing (ICIP)  1823-1827 (2016)
+
+Relay placement and spectrum sharing strategies for soft and fractional frequency reuse schemes
+by
+Ghosh S., Kannu A.  P. Proc. National Conference on Communications (NCC)  1-5 (2015)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

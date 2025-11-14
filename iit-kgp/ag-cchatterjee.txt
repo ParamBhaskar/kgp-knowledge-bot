@@ -1,0 +1,2154 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Agricultural and Food Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abir Chakravorty
+
+
+
+
+
+Adinpunya Mitra
+
+
+
+
+
+Amey Pathak
+
+
+
+
+
+Ankit Shekhar
+
+
+
+
+
+Ashok Mishra
+
+
+
+
+
+Bhabani Sankar Das
+
+
+
+
+
+Bhupendra M Ghodki
+
+
+
+
+
+Brajesh Kumar Panda
+
+
+
+
+
+Chandranath Chatterjee
+
+
+
+
+
+Damodhara Rao Mailapalli
+
+
+
+
+
+Dibyendu Kamilya
+
+
+
+
+
+Dillip Kumar Swain
+
+
+
+
+
+Gayatri Mishra
+
+
+
+
+
+Gourav Dhar Bhowmick
+
+
+
+
+
+Hari Niwas Mishra
+
+
+
+
+
+Hifjur Raheman
+
+
+
+
+
+Jayeeta Mitra
+
+
+
+
+
+Jayraj P
+
+
+
+
+
+Joydeep Banerjee
+
+
+
+
+
+Kanishka Bhunia
+
+
+
+
+
+Madan Kumar Jha
+
+
+
+
+
+Mohan Das
+
+
+
+
+
+Narendra Singh Raghuwanshi
+
+
+
+
+
+Nirupama Mallick
+
+
+
+
+
+P Srinivasa Rao
+
+
+
+
+
+Peeyush Soni
+
+
+
+
+
+Poulomi Ganguli
+
+
+
+
+
+Praveen Kumar Sappati
+
+
+
+
+
+Prem Prakash Srivastav
+
+
+
+
+
+Prithwiraj Dey
+
+
+
+
+
+Priyabrata Pradhan
+
+
+
+
+
+Punyadarshini Punam Tripathy
+
+
+
+
+
+Rajendra Machavaram
+
+
+
+
+
+Rajendra Singh
+
+
+
+
+
+Rintu Banerjee
+
+
+
+
+
+Ronit Mandal
+
+
+
+
+
+Somsubhra Chakraborty
+
+
+
+
+
+Sridhar Sahoo
+
+
+
+
+
+Subhadip Dey
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Chandranath Chatterjee
+
+
+
+Professor
+
+Agricultural and Food Engineering
+
+
++91-3222-283158
+
+
+cchatterjee@agfe.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Flood hazard and risk analysis
+
+Flood forecasting using machine learning
+
+Impact of climate change on flood risk
+
+Geo-informatics for hydrologic modeling
+
+Application of UAV for crop management
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+The research of my group focuses on the following aspects of non-structural approaches for flood management, specifically for data scarce regions:
+(i) Flood inundation modeling, hazard and risk assessment: Methodologies are being developed to address data scarcity issues in developing countries like lack of high resolution DEM, cross-section data, and sufficient and accurate calibration and validation data sets. Also, methodology is being developed for optimal allocation of rice varieties for floodplains by maximizing net benefits and considering the flood risk. These studies are being carried out using MIKE models in different river basins like Mahanadi in Odisha, Elbe in Germany and Bharathapuzha in Kerala etc.
+(ii) Flood forecasting: Poor raingauge network as well as unavailability of rainfall data in real-time hinders the accuracy of flood forecasting at different lead times. We are focusing on the use of real-time satellite-based rainfall products for flood forecasting as they are now increasingly becoming available for the data-scarce regions. Their integration with the data-driven models (like neural networks with the use of wavelets) as well as physically based models (like the MIKE models) could be effectively used for real-time flood forecasting. The idea is to improve the accuracy of flood forecasts at higher lead times.
+(iii) Impact of climate change on flood risk: The idea is to analyze the impact of projected climate change on flood hazard/risk in a river basin, and to develop management scenarios to minimize the impact of climate change on flood hazard/risk in the river basin.
+(iv) Flood estimation: Regional flood formulae are being developed by integrating L-moments based approach with soft computing techniques for small size gauged and ungauged catchments of India covering different hydro-meteorological regions. The focus is on estimation of floods for small catchments where adequate runoff data are generally not available.
+
+
+All Publications
+
+
+Development of an accurate and reliable hourly flood forecasting model using waveletbootstrapANN (WBANN) hybrid approach
+by
+Tiwari M. K., Chatterjee C.  Journal of Hydrology 394 458-470 (2010)
+
+Comparison of hydrodynamic models of different complexities to model floods with emergency storage areas
+by
+Chatterjee C., Förster S. , Bronstert A.  Hydrological Processes 22 4695-4709 (2008)
+
+Uncertainty assessment and ensemble flood forecasting using bootstrap based artificial neural networks (BANNs)
+by
+Tiwari M. K., Chatterjee C.  Journal of Hydrology 382 20-33 (2010)
+
+Hydrodynamic modelling of a large flood prone river system in India with limited data
+by
+Patro S., Chatterjee C. , Singh R. , Raghuwanshi N.  S.  Hydrological Processes 23 2774-2791 (2009)
+
+Regional flood frequency analysis using L-moments for North Brahmaputra region of India
+by
+Kumar R., Chatterjee C.  Journal of Hydrologic Engineering 10 1-7 (2005)
+
+Evaluation of TRMM rainfall estimates over a large Indian river basin (Mahanadi)
+by
+Kneis D., Chatterjee C. , Singh R.  Hydrology and Earth System Sciences 18 2493-2502 (2014)
+
+A wavelet-based non-linear autoregressive with exogenous inputs (WNARX) dynamic neural network model for real-time flood forecasting using satellite-based rainfall products
+by
+Nanda T., Sahoo B. , Beria H. , Chatterjee C.  Journal of Hydrology 539 57-73 (2016)
+
+Enhancing the applicability of Kohonen Self-Organizing Map (KSOM) estimator for gap-filling in hydrometeorological timeseries data
+by
+Nanda T., Sahoo B. , Chatterjee C.  Journal of Hydrology 549 133-147 (2017)
+
+Impact of climate change on streamflow regime of a large Indian river basin using a novel monthly hybrid bias correction technique and a conceptual modeling framework
+by
+Bisht D. S., Mohite A.  R., Jena P.  P., Khatun A. , Chatterjee C. , Raghuwanshi N.  S., Singh R. , Sahoo B.  Journal of Hydrology 590 - (2020)
+
+Enhancing real-time streamflow forecasts with wavelet-neural network based error-updating schemes and ECMWF meteorological predictions in Variable Infiltration Capacity model
+by
+Nanda T., Sahoo B. , Chatterjee C.  Journal of Hydrology 575 890-910 (2019)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development and Management of Surface Water Resources and Soil Moisture in Different Agro-Ecological Regions of India using Geoinformatics and Nano Technology
+ICAR - Indian Institute of Water Management (Formerly ICAR-Directorate of Water Management)
+Development and Management of Surface Water Resources and Soil Moisture in Different Agro-Ecological Regions of India using Geoinformatics and Nano Technology
+ICAR - Indian Institute of Water Management (Formerly ICAR-Directorate of Water Management)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AI Based Imaging Solution for Detection of Pest attack in Tea Leaves using Aerial Imaging
+NATIONAL TEA RESEARCH FOUNDATION,KOLKATA
+Climate Change and Water Resources Perspective Analysis of Ken-Betwa River Basins of Bundelkhand Region
+Department of Water Resources, River Development and Ganga Rejuvenation, Ministry of Jal Shakti
+Development and Field Implementation of a Conceptual
+Hydrological Model for Efficient River Basin Planning and Management
+Science and Engineering Research Board (SERB)
+Development and Field Implementation of a Conceptual Hydrological Model for Efficient River Basin Planning and Management
+Anusandhan National Research Foundation (ANRF)
+Establishing An FPO Based Digital Supply System for Smallholders Welfare in Eastern India
+INDIAN COUNCIL OF SOCIAL SCIENCE RESEARCH
+Testing of Nano Liquid Complex Fertilizers (N-K and P-K) for Cereals
+109 NANO COMPOSITE TECHNOLOGIES PRIVATE LIMITED
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Krishna Mondal
+
+Area of Research:
+Hydrological Modeling
+
+
+
+
+
+Roshan Suryakant Mohanty
+
+Area of Research:
+Hydrological Modeling
+
+
+
+
+
+Saidutta Mohanty
+
+Area of Research:
+Hydrological modeling
+
+
+
+
+
+Saikat Karmakar
+
+Area of Research:
+Hydrological Modeling
+
+
+
+
+
+Shivangi Singh
+
+Area of Research:
+Climate Change Impact on Crop Yield
+
+
+
+
+
+Somrita Sarkar
+
+Area of Research:
+Image Processing and Machine Learning
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Fellow of National Academy of Agricultural Sciences (NAAS)
+
+University Gold Medal
+
+DST Fast Track Proposal
+
+Union Ministry of Water Resources – Department of Irrigation Award
+
+Alexander von Humboldt Foundation Fellowship
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Book Chapter/Section
+
+A hydrologic modeling assessment of future water scarcity in the Baitarani river basin
+by
+Swain S. S., Mishra A. , Chatterjee C. , Levy M.  C. Navigating the Nexus: Hydrology, Agriculture, Pollution and Climate Change  499-526 (2025)
+
+Analysing the impact of climate change on crop yield and its consequences for the Water-Energy-Food nexus in an Indian river basin
+by
+Mondal K., Gupta V. , Chatterjee C. , Singh R. Navigating the Nexus: Hydrology, Agriculture, Pollution and Climate Change  173-194 (2025)
+
+A comparative study of feature detection and description algorithms for computer vision applications: assessing accuracy and computational efficiency
+by
+Choubey S., Dey T. , Akuli A. , Mailapalli D.  R., Chatterjee C. , Bej G. , Pal A. , Ghosh A. International Conference on Systems and Technologies for Smart Agriculture  51-62 (2024)
+
+Flood Forecasting using Simple and Ensemble Artificial Neural Networks
+by
+Sahoo B., Nanda T. , Chatterjee C. Geospatial Technologies for Land and Water Resources Management (https://link.springer.com/book/10.1007/978-3-030-90479-1)  429-456 (2022)
+
+Flood forecasting and uncertainty assessment using wavelet- and bootstrap-based neural networks
+by
+Tiwari M. K., Chatterjee C. Handbook of Research on Predictive Modeling and Optimization Methods in Science and Engineering  74-93 (2018)
+
+A multi-model ensemble approach for stream flow simulation
+by
+Das D. M., Singh R. , Kumar A. , Mailapalli D.  R., Mishra A. , Chatterjee C. Modeling Methods and Practices in Soil and Water Engineering  72-100 (2016)
+
+Natural Resource Engineering and Management
+by
+Tiwari K. N., Jha M.  K., Chatterjee C. , Mishra A. Precision Farming and Resources Management  105-328 (2016)
+
+Development of regional flood frequency relationships for gauged and ungauged catchments using L-moments
+by
+Kumar R., Chatterjee C. IN EXTREMIS: Disruptive Events and Trends in Climate and Hydrology  105-127 (2011)
+
+Journal
+
+Improved Flood Forecasting using Numerical Weather Prediction Meteorological Forecasts with Integrated Rainfall-Runoff and Hydrodynamic Model
+by
+Mohite A.R., Khatun A., Chatterjee C., Singh R., Kumar R. Water Resources Management  - (2025)
+
+Assessment of Damage Due to Grain Discoloration Disease in Paddy Crop Using High-Resolution UAV Imagery
+by
+Biswal S., Chatterjee C., Mailapalli D.R. Journal of the Indian Society of Remote Sensing 53 693-709 (2025)
+
+Estimation of aboveground biomass from spectral and textural characteristics of paddy crop using UAV-multispectral images and machine learning techniques
+by
+Biswal S., Pathak N., Chatterjee C., Mailapalli D.R. Geocarto International 39 - (2024)
+
+Crop yield prediction using multimodal Meta-Transformer and Temporal Graph Neural Networks
+by
+Sarkar S., Dey A. , Pradhan R. , Sarkar U.  M., Chatterjee C. , Mondal A. , Mitra P. IEEE Transactions on AgriFood Electronics 2 545-553 (2024)
+
+Flood Hazard Assessment Using Hydrodynamic Modeling Under Severity-Frequency Based Changing Flood Regime
+by
+Jena P.P., Chatterjee C., Kumar R., Khatun A. Water Resources Management 38 4589-4614 (2024)
+
+Time-Varying Evaluation of Compound Drought and Hot Extremes in Machine Learning-Predicted Ensemble CMIP5 Future Climate: A Multivariate Multi-Index Approach
+by
+Swain S.S., Mishra A., Chatterjee C. Journal of Hydrologic Engineering 29 - (2024)
+
+Assessment of Basin-Scale Concurrent Dry and Wet Extreme Dynamics Under Multimodel CORDEX Climate Scenarios
+by
+Swain S. S., Mishra A. , Chatterjee C. International Journal of Climatology 44 5950-5968 (2024)
+
+Development of a water-energy-food nexus model for multiscale studies
+by
+Mondal K., Tantuway R.B., Chatterjee C., Singh R. Irrigation and Drainage  - (2023)
+
+An analytical framework for state level water-energy-food nexus analysis in India: Insight from implemented policies
+by
+Mondal K., Chatterjee C., Singh R. Environmental Science and Policy 141 33-49 (2023)
+
+Two novel error-updating model frameworks for short-to-medium range streamflow forecasting using bias-corrected rainfall inputs: Development and comparative assessment
+by
+Khatun A., Sahoo B., Chatterjee C. Journal of Hydrology 618 - (2023)
+
+Channel-state information-driven data rate optimization for multi-UAV IoT networks
+by
+Bera A., Misra S. , Chatterjee C. IEEE Internet of Things Journal  - (2023)
+
+A novel smoothing-based long short-term memory framework for short-to medium-range flood forecasting
+by
+Khatun A., Chatterjee C., Sahu G., Sahoo B. Hydrological Sciences Journal 68 488-506 (2023)
+
+Evaluation of Standardized MODIS-Terra Satellite-Derived Evapotranspiration Using Genetic Algorithm for Better Field Applicability in a Tropical River Basin
+by
+Kumar U., Rashmi, Srivastava A., Kumari N., Chatterjee C., Raghuwanshi N.S. Journal of the Indian Society of Remote Sensing  - (2023)
+
+Examining the coupling and coordination of water-energy-food nexus at a sub-national scale in India   Insights from the perspective of Sustainable Development Goals
+by
+Mondal K., Chatterjee C. , Singh R. Sustainable Production and Consumption 43 140-154 (2023)
+
+Sensitive or resilient catchment?: A Budyko-based modeling approach for climate change and anthropogenic stress under historical to CMIP6 future scenarios
+by
+Swain S. S., Kumar S.  B., Mishra A. , Chatterjee C. Journal of Hydrology 622(A) 129651-129651 (2023)
+
+Addressing effective real-time forecasting inflows to dams through predictive uncertainty estimate
+by
+Barbetta S., Sahoo B. , Bonaccorsi B. , Nanda T. , Chatterjee C. , Moramarco T. , Todini E. Journal of Hydrology 620 - (2023)
+
+Damage Assessment Due to Wheat Lodging Using UAV-Based Multispectral and Thermal Imageries
+by
+Biswal S., Chatterjee C., Mailapalli D.R. Journal of the Indian Society of Remote Sensing  - (2023)
+
+Data-Centric Client Selection for Federated Learning Over Distributed Edge Networks
+by
+Saha R., Misra S., Chakraborty A., Chatterjee C., Deb P.K. IEEE Transactions on Parallel and Distributed Systems 34 675-686 (2023)
+
+Improved Cartosat-1 Based DEM for Flood Inundation Modeling in the Delta Region of Mahanadi River Basin, India
+by
+Patel A., Jena P.P., Khatun A., Chatterjee C. Journal of the Indian Society of Remote Sensing  - (2022)
+
+UAV-based multispectral image analytics for generating crop coefficient maps for rice
+by
+Khose S. B., Mailapalli D.  R., Biswal S. , Chatterjee C. Arabian Journal of Geosciences 1681 1-17 (2022)
+
+Understanding Flood Regime Changes of the Mahanadi River
+by
+Ganguli P., Nandamuri Y.  R., Chatterjee C. ISH Journal of Hydraulic Engineering  1-14 (2022)
+
+Understanding the impacts of predecessor rain events on flood hazard in a changing climate.
+by
+Khatun A., Ganguli P. , Bisht D.  S., Chatterjee C. , Sahoo B. Hydrological Processes 36 1-9 (2022)
+
+CEDAN: Cost-effective data aggregation for UAV-enabled IoT networks
+by
+Bera A., Misra S. , Chatterjee C. , Mao S. IEEE Transactions on Mobile Computing  1-10 (2022)
+
+Assessment of enhanced Kohonen self-organizing map, quantile mapping and copula-based bias-correction approaches for constructing basin-scale rainfall forecasts
+by
+Khatun A., Sahoo B., Chatterjee C. Hydrological Sciences Journal 67 1860-1875 (2022)
+
+Evaluation of Spatio-Temporal Evapotranspiration Using Satellite-Based Approach and Lysimeter in the Agriculture Dominated Catchment
+by
+Kumar U., Srivastava A., Kumari N., Rashmi, Sahoo B., Chatterjee C., Raghuwanshi N.S. Journal of the Indian Society of Remote Sensing  1-12 (2021)
+
+PRISM: Priority-Aware Service Availability in Multi-UAV Networks for IoT Applications
+by
+Bera A., Misra S., Chatterjee C. IEEE Internet of Things Journal  - (2021)
+
+A non-destructive approach for assessment of nitrogen status of wheat crop using unmanned aerial vehicle equipped with RGB camera
+by
+Choudhary S.S., Biswal S., Saha R., Chatterjee C. Arabian Journal of Geosciences 14 - (2021)
+
+Climate-changed versus land-use altered streamflow: A relative contribution assessment using three complementary approaches at a decadal time-spell
+by
+Swain S.S., Mishra A., Chatterjee C., Sahoo B. Journal of Hydrology 596 1-15 (2021)
+
+Estimation of nitrogen status and yield of rice crop using unmanned aerial vehicle equipped with multispectral camera
+by
+Goswami S., Choudhary S. , Chatterjee C. , Mailapalli D.  R., Mishra A. , Raghuwanshi N.  S. Journal of Applied Remote Sensing 15 - (2021)
+
+Comparative evaluation of simplified surface energy balance index-based actual ET against lysimeter data in a tropical river basin
+by
+Kumar U., Rashmi, Chatterjee C., Raghuwanshi N.S. Sustainability (Switzerland) 13 - (2021)
+
+Capturing transformation of flood hazard over a large River Basin under changing climate using a top-down approach
+by
+Gusain A., Mohanty M.P., Ghosh S., Chatterjee C., Karmakar S. Science of the Total Environment 726 1-17 (2020)
+
+Water scarcity-risk assessment in data-scarce river basins under decadal climate change using a hydrological modelling approach
+by
+Swain S. S., Mishra A. , Sahoo B. , Chatterjee C. Journal of Hydrology 590 - (2020)
+
+Simulating hydrological response of a monsoon dominated reservoir catchment and command with heterogeneous cropping pattern using VIC model
+by
+Maza M., Srivastava A., Bisht D.S., Raghuwanshi N.S., Bandyopadhyay A., Chatterjee C., Bhadra A. Journal of Earth System Science 129 1-16 (2020)
+
+QoE Analysis in Cache-Enabled Multi-UAV Networks
+by
+Bera A., Misra S., Chatterjee C. IEEE Transactions on Vehicular Technology 69 6680-6687 (2020)
+
+Rain water resource management in mango orchards through micro-catchments
+by
+Mishra A., Waghaye A., Chatterjee C., Rautaray S.K. Sustainable Water Resources Management 6 1-9 (2020)
+
+DLSense: Distributed Learning-based Smart Virtual Sensing for Precision Agriculture
+by
+Saha R., Chakraborty A., Misra S., Das S.K., Chatterjee C. IEEE Sensors Journal  - (2020)
+
+Evaluation of Simplified Surface Energy Balance Index (S-SEBI) method for estimating actual evapotranspiration in Kangasabati reservoir command using Landsat-8 imagery
+by
+Kumar U., Sahoo B. , Chatterjee C. , Raghuwanshi N.  S. Journal of the Indian Society of Remote Sensing 48 1421-1432 (2020)
+
+Assessing Impacts of Conservation Measures on Watershed Hydrology Using MIKE SHE Model in the Face of Climate Change
+by
+Ramteke G., Singh R., Chatterjee C. Water Resources Management 34 4233-4252 (2020)
+
+Impact of climate change on streamflow regime of a large Indian river basin using a novel monthly hybrid bias correction technique and a conceptual modeling framework
+by
+Bisht D. S., Mohite A.  R., Jena P.  P., Khatun A. , Chatterjee C. , Raghuwanshi N.  S., Singh R. , Sahoo B. Journal of Hydrology 590 - (2020)
+
+Implications of climate change on water storage and filling time of a multipurpose reservoir in India
+by
+Bhadoriya U. S., Mishra A. , Singh R. , Chatterjee C. Journal of Hydrology 590 - (2020)
+
+Hydrodynamic modeling for flood hazard assessment in a data scarce region: a case study of Bharathapuzha river basin
+by
+Jacob X. K., Bisht D.  S., Chatterjee C. , Raghuwanshi N.  S. Environmental Modeling & Assessment 25 97-114 (2019)
+
+Drought characterization over India under projected climate scenario
+by
+Bisht D. S., Sridhar V. , Mishra A. , Chatterjee C. , Raghuwanshi N.  S. International Journal of Climatology 34 1889-1911 (2019)
+
+Analysis of persistence in the flood timing and the role of catchment wetness on flood generation in a large river basin in India
+by
+Ganguli P., Nandamuri Y.  R., Chatterjee C. Theoretical and Applied Climatology 139 373-388 (2019)
+
+Enhancing real-time streamflow forecasts with wavelet-neural network based error-updating schemes and ECMWF meteorological predictions in Variable Infiltration Capacity model
+by
+Nanda T., Sahoo B. , Chatterjee C. Journal of Hydrology 575 890-910 (2019)
+
+Modelling the dynamics of  evapotranspiration using Variable Infiltration Capacity model and regionally-calibrated Hargreaves approach
+by
+Srivastava A., Sahoo B. , Raghuwanshi N.  S., Chatterjee C. Irrigation Science 36 289-300 (2018)
+
+Spatio-temporal trends of rainfall across Indian river basins
+by
+Bisht D. S., Chatterjee C. , Raghuwanshi N.  S., Sridhar V. Theoretical and Applied Climatology 132 419-436 (2018)
+
+Does the GPM mission improve the systematic error component in satellite rainfall estimates over TRMM? An evaluation at a pan-India scale
+by
+Beria H., Nanda T. , Bisht D.  S., Chatterjee C. Hydrology and Earth System Sciences 21 6117-6134 (2017)
+
+An analysis of precipitation climatology over Indian urban agglomeration
+by
+Bisht D. S., Chatterjee C. , Raghuwanshi N.  S., Sridhar V. Theoretical and Applied Climatology 133 421-436 (2017)
+
+Flood disaster risk management for a project site in India under the changing climate
+by
+Kumar R., Mani P. , Chatterjee C. , Patra J. Journal of Indian Water resources Society 3 37-41 (2017)
+
+Enhancing the applicability of Kohonen Self-Organizing Map (KSOM) estimator for gap-filling in hydrometeorological timeseries data
+by
+Nanda T., Sahoo B. , Chatterjee C. Journal of Hydrology 549 133-147 (2017)
+
+Modeling urban floods and drainage using SWMM and MIKE URBAN: a case study
+by
+Bisht D. S., Chatterjee C. , Kalakoti S. , Upadhyay P. , Sahoo M. , Panda A. Natural Hazards 84 749-776 (2016)
+
+Assessment of Cartosat-1 DEM for modeling floods in data scarce regions
+by
+Jena P. P., Panigrahi B. , Chatterjee C. Water Resources Management 30 1293-1309 (2016)
+
+A wavelet-based non-linear autoregressive with exogenous inputs (WNARX) dynamic neural network model for real-time flood forecasting using satellite-based rainfall products
+by
+Nanda T., Sahoo B. , Beria H. , Chatterjee C. Journal of Hydrology 539 57-73 (2016)
+
+Identification of the best multi-model combination for simulating river discharge
+by
+Kumar A., Singh R. , Jena P.  P., Chatterjee C. , Mishra A. Journal of Hydrology 525 313-325 (2015)
+
+Regional flood frequency analysis using soft computing techniques
+by
+Kumar R., Goel N.  K., Chatterjee C. , Nayak P.  C. Water Resources Management 29 1965-1978 (2015)
+
+Reservoir inflow forecasting using ensemble models based on neural networks, wavelet analysis and bootstrap method
+by
+Kumar S., Tiwari M.  K., Chatterjee C. , Mishra A. Water Resources Management 29 4863-4883 (2015)
+
+Flood risk modeling for optimal rice planning for delta region of Mahanadi river basin in India
+by
+Samantaray D., Chatterjee C. , Singh R. , Kumar P. , Panigrahy S. Natural Hazards 76 347-372 (2015)
+
+Wavelet bootstrap multiple linear regression based hybrid modeling for daily river discharge forecasting
+by
+Sehgal V., Tiwari M.  K., Chatterjee C. Water Resources Management 28 2793-2811 (2014)
+
+Flood hazard assessment with multi-parameter approach derived from coupled 1D and 2D hydrodynamic flow model
+by
+Mani P., Chatterjee C. , Kumar R. Natural Hazards 70 1553-1574 (2014)
+
+Are recent frequent high floods in Mahanadi basin in eastern India due to increase in extreme rainfalls?
+by
+Jena P. P., Chatterjee C. , Pradhan G. , Mishra A. Journal of Hydrology 517 847-862 (2014)
+
+Hydrological modeling to identify and manage critical erosion prone areas for improving reservoir life: A case study of Barakar basin
+by
+Sardar B., Singh A.  K., Raghuwanshi N.  S., Chatterjee C. Journal of Hydrologic Engineering 19 196-204 (2014)
+
+Auto updating wavelet based MLR models for monsoonal river discharge forecasting
+by
+Sehgal V., Chatterjee C. International Journal of Civil Engineering Research 5 401-406 (2014)
+
+Effect of utilization of discrete wavelet components on flood forecasting performance of wavelet based ANFIS models
+by
+Sehgal V., Sahay R.  R., Chatterjee C. Water Resources Management 28 1733-1749 (2014)
+
+Evaluation of TRMM rainfall estimates over a large Indian river basin (Mahanadi)
+by
+Kneis D., Chatterjee C. , Singh R. Hydrology and Earth System Sciences 18 2493-2502 (2014)
+
+Comparison of multi-objective evolutionary neural network, adaptive neuro-fuzzy inference system and bootstrap-based neural network for flood forecasting
+by
+Kant A., Suman P.  K., Giri B.  K., Tiwari M.  K., Chatterjee C. , Nayak P.  C., Kumar S. Neural Computing and Applications 23 S231-S246 (2013)
+
+Spatial variability of climate change impacts on yield of rice and wheat in the Indian Ganga Basin
+by
+Mishra A., Singh R. , Raghuwanshi N.  S., Chatterjee C. , Froebrich J. Science of the Total Environment 468-469 S132-S138 (2013)
+
+Hierarchical neuro-fuzzy model for real time flood forecasting
+by
+Rath S., Nayak P.  C., Chatterjee C. International Journal of River Basin Management 11 253-268 (2013)
+
+Improving reliability of river flow forecasting using neural networks, wavelets and self-organising maps
+by
+Tiwari M. K., Song K.  Y., Chatterjee C. , Gupta M.  M. Journal of Hydroinformatics 15 486-502 (2013)
+
+River-flow forecasting using higher-order neural networks
+by
+Tiwari M. K., Song K.  Y., Chatterjee C. , Gupta M.  M. Journal of Hydrologic Engineering 17 655-666 (2012)
+
+A new wavelet―bootstrap―ANN hybrid model for daily discharge forecasting
+by
+Tiwari M. K., Chatterjee C. Journal of Hydroinformatics 13 500-519 (2011)
+
+Uncertainty assessment and ensemble flood forecasting using bootstrap based artificial neural networks (BANNs)
+by
+Tiwari M. K., Chatterjee C. Journal of Hydrology 382 20-33 (2010)
+
+Development of an accurate and reliable hourly flood forecasting model using waveletbootstrapANN (WBANN) hybrid approach
+by
+Tiwari M. K., Chatterjee C. Journal of Hydrology 394 458-470 (2010)
+
+Flood forecasting using ANN, Neuro-Fuzzy and Neuro-GA models
+by
+Mukerji A., Chatterjee C. , Raghuwanshi N.  S. Journal of Hydrologic Engineering 14 647-652 (2009)
+
+Flood inundation modeling using MIKE FLOOD and remote sensing data
+by
+Patro S., Chatterjee C. , Mohanty S. , Singh R. , Raghuwanshi N.  S. Journal of the Indian Society of Remote Sensing 37 107-118 (2009)
+
+Hydrodynamic modelling of a large flood prone river system in India with limited data
+by
+Patro S., Chatterjee C. , Singh R. , Raghuwanshi N.  S. Hydrological Processes 23 2774-2791 (2009)
+
+Temporal changes in rainfall occurrence and distribution in West Midnapore district of West Bengal
+by
+Mishra A., Chatterjee C. Journal of Indian Water resources Society 29 38-48 (2009)
+
+Management model for waterlogging and drainage congestion problem of Mokama tal area
+by
+Lohani A. K., Chatterjee C. , Kumar R. , Singh R.  D. Journal of the Institution of Engineers (India): Civil Engineering Division 90 28-32 (2009)
+
+Hydrodynamic simulation of the operational management of a proposed flood emergency storage area at the middle Elbe River using MIKE 11
+by
+Förster S., Chatterjee C. , Bronstert A. River Research Applications 24 900-913 (2008)
+
+Comparison of hydrodynamic models of different complexities to model floods with emergency storage areas
+by
+Chatterjee C., Förster S. , Bronstert A. Hydrological Processes 22 4695-4709 (2008)
+
+Runoff estimation for an ungauged catchment using geomorphological instantaneous unit hydrograph (GIUH)
+by
+Kumar R., Chatterjee C. , Singh R.  D., Lohani A.  K., Kumar S. Hydrological Processes 21 1829-1840 (2007)
+
+Advance deterministic and probabilistic modeling for design flood estimation
+by
+Kumar R., Singh R.  D., Chatterjee C. , Mani P. , Panigrahi N. Journal of the Institution of Engineers (India): Civil Engineering Division 88 13-19 (2007)
+
+Flood estimation by GIUH based Clark and Nash models
+by
+Sahoo B., Chatterjee C. , Raghuwanshi N.  S., Singh R. , Kumar R. Journal of Hydrologic Engineering 11 515-525 (2006)
+
+Regional flood frequency analysis using L-moments for North Brahmaputra region of India
+by
+Kumar R., Chatterjee C. Journal of Hydrologic Engineering 11 380-382 (2006)
+
+Regional flood frequency analysis using L-moments for North Brahmaputra region of India
+by
+Kumar R., Chatterjee C. Journal of Hydrologic Engineering 10 1-7 (2005)
+
+Runoff prediction in ungauged basins at different basin map scales
+by
+Sahoo B., Chatterjee C. , Raghuwanshi N.  S. Hydrology Journal of IAH 28 45-58 (2005)
+
+Integrating remote sensing and GIS techniques with groundwater flow modeling for assessment of waterlogged areas
+by
+Chatterjee C., Kumar R. , Chakravorty B. , Lohani A.  K., Kumar S. Water Resources Management 19 539-554 (2005)
+
+Development of a management model for a surface waterlogged and drainage congested area
+by
+Lohani A. K., Ghosh N.  C., Chatterjee C. Water Resources Management 18 497-518 (2004)
+
+GIUH based Clark and Nash models for runoff estimation for an ungauged basin and their uncertainty analysis
+by
+Kumar R., Chatterjee C. , Singh R.  D., Lohani A.  K., Kumar S. International Journal of River Basin Management 2 281-290 (2004)
+
+Use of L-moments in development of regional flood frequency relationships for gauged and ungauged catchments
+by
+Kumar R., Chatterjee C. , Kumar S. , Lohani A.  K. Indian Journal of Power and River Valley Development 53 86-92 (2003)
+
+An artificial neural network approach for flood forecasting
+by
+Kumar S., Kumar R. , Chakravorty B. , Chatterjee C. , Pandey N.  G. Journal of the Institution of Engineers (India): Computer Engineering Division 84 52-55 (2003)
+
+Delineation of surface waterlogged areas in parts of Bihar using IRS-1C LISS-III data
+by
+Chatterjee C., Kumar R. , Mani P. Journal of the Indian Society of Remote Sensing 31 57-65 (2003)
+
+Development of regional flood formula using L-moments for North Brahmaputra river system
+by
+Kumar R., Chatterjee C. , Panigrahi N. , Patwari B.  C., Singh R.  D. Journal of the Institution of Engineers (India): Civil Engineering Division 84 57-63 (2003)
+
+Development of regional flood frequency relationships using L-moments for Middle Ganga Plains (Subzone 1-f) of India
+by
+Kumar R., Chatterjee C. , Kumar S. , Lohani A.  K., Singh R.  D. Water Resources Management 17 243-257 (2003)
+
+Erosion study of a part of Majuli river-island using remote sensing data
+by
+Mani P., Kumar R. , Chatterjee C. Journal of the Indian Society of Remote Sensing 31 11-18 (2003)
+
+Regional flood formulas using L-moments for small watersheds of Sone subzone of India
+by
+Kumar R., Chatterjee C. , Kumar S. Journal of Applied Engineering in Agriculture 19 47-53 (2003)
+
+Development of regional flood formulae using L-moments for gauged and ungauged catchments of South Bihar and Jharkhand
+by
+Kumar R., Chatterjee C. , Kumar S. , Upadhyay P. Water and Energy International Journal 59 52-69 (2002)
+
+Discharge characteristics of chimney weir under free-flow conditions
+by
+Chatterjee C., Singh R. , Kar S.  K. Journal of Irrigation and Drainage Engineering 128 175-179 (2002)
+
+Estimation of direct surface runoff hydrograph for a basin using HEC-1 Package and Nash model
+by
+Kumar R., Chatterjee C. , Kumar S. , Lohani A.  K., Singh R.  D. Journal of the Institution of Engineers (India): Civil Engineering Division 82 181-185 (2002)
+
+Estimation of SCS curve numbers for a basin using rainfall-runoff data
+by
+Chatterjee C., Jha R. , Lohani A.  K., Kumar R. , Singh R. ISH Journal of Hydraulic Engineering 8 40-49 (2002)
+
+Estimation of waterlogging and water storage capacity of Mokama Tal area in Bihar using remote sensing and GIS
+by
+Lohani A. K., Chatterjee C. , Kumar R. GIS India  10-14 (2002)
+
+Flood estimation for ungauged catchments using GIS and GIUH-based Nash model
+by
+Kumar R., Chatterjee C. , Singh R.  D., Lohani A.  K., Nema R.  K. Asian-Pacific Remote Sensing and GIS Journal 15 11-20 (2002)
+
+Sensitivity analysis of the GIUH based Clark model for a catchment
+by
+Kumar R., Chatterjee C. , Lohani A.  K., Kumar S. , Singh R.  D. Water Resources Management 16 263-278 (2002)
+
+GIS based morphometric analysis of Ajay river basin upto Sarath gauging site of South Bihar
+by
+Kumar R., Lohani A.  K., Kumar S. , Chatterjee C. , Nema R.  K. Journal of Applied Hydrology XIV 45-54 (2001)
+
+Intercomparison of responses of HEC-1 package and Nash model
+by
+Kumar R., Chatterjee C. , Kumar S. , Jain S.  K., Lohani A.  K., Singh R.  D. Hydrology Journal of IAH 24 13-24 (2001)
+
+Runoff curve number estimation for a basin using remote sensing and GIS
+by
+Chatterjee C., Jha R. , Lohani A.  K., Kumar R. , Singh R. Asian-Pacific Remote Sensing and GIS Journal 14 1-7 (2001)
+
+Flow characteristics of chimney weir under submergence
+by
+Chatterjee C., Singh R. , Kar S.  K., Panda S.  N., Bohra S.  L. Journal of Irrigation and Drainage Engineering 124 96-101 (1998)
+
+Discharge characteristics of chimney weir
+by
+Chatterjee C., Singh R. , Satyanarayana T. Journal of the Institution of Engineers (India): Agricultural Engineering Division 77 190-194 (1997)
+
+Conferences
+
+Machine Learning-based crop height estimation using UAV-based multispectral image analytics
+by
+Khose S. B., Vankudoth P. , Mailapalli D.  R., Chatterjee C. Digital Transformation for Growth Empowering Agro-Rural Economies Towards Sustainable Viksit Bharat @2047  - (2025)
+
+Assessing flood susceptibility using geospatial techniques and analytical hierarchy process in an Indian catchment
+by
+Khatun A., Baruah S. , Chatterjee C. EGU General Assembly 2025, Copernicus Meetings  - (2025)
+
+Concurrent hydro-climate drought extremes in eastern India under climate change scenarios
+by
+Swain S. S., Mishra A. , Chatterjee C. EGU General Assembly 2025, Copernicus Meetings  - (2025)
+
+Physics-based assessment of pluvial flood hazard and exposure from hourly rainfall extremes preconditioned by heatwaves
+by
+Ganguli P., Nallasami N.  D., Apel H. , Vorogushyn S. , Jena P.  P., Chatterjee C. , Merz B. IAHS25  - (2025)
+
+Simulating daily flood inundation forecasts for a large flood-prone river delta in eastern India
+by
+Chatterjee C., Khatun A. , Sahoo B. EGU General Assembly 2025  - (2025)
+
+Enhancing accuracy of IMERG-E satellite rainfall products for Mahanadi River Basin using bias-correction methods
+by
+Mohanty R. S., Chatterjee C. , Sahoo B. EGU General Assembly 2025, Copernicus Meetings  - (2025)
+
+UAV-based multispectral sensing for disease-induced yield assessment in paddy crop: A comparative analysis of SVM and MLR machine learning approaches
+by
+Biswal S., Mailapalli D.  R., Sridhar V. , Chatterjee C. Digital Transformation for Growth Empowering Agro-Rural Economies Towards Sustainable Viksit Bharat @2047  - (2025)
+
+Integrating Water, Energy, and Food Systems: A Web-Based Modeling Framework for Policy Analysis
+by
+Mondal K., Singh R. , Chatterjee C. Digital Transformation for Growth: Empowering Agro-Rural Economies Towards Sustainable Viksit Bharat @2047  - (2025)
+
+KAN-enhanced LSTM for accurate and scalable flood forecasting: A case study of the Mahanadi Basin
+by
+Sarkar S., Dey A. , Chatterjee C. , Mitra P. EGU General Assembly 2025, Copernicus Meetings  - (2025)
+
+A feature-enhanced Long-Short Term Memory error-updating model for daily streamflow forecasting
+by
+Khatun A., Chatterjee C. , Sahoo B. Roorkee Water Conclave  - (2024)
+
+A novel lightweight GaborNet based architecture for flood detection with limited SAR and optical imagery
+by
+Sarkar S., Kumar B. , Dey A. , Chatterjee C. , Mitra P. AGU Fall Meet 2024  - (2024)
+
+Assessing the impact of climate change on the water-energy-food nexus using a newly developed WEF nexus model
+by
+Singh R., Mondal K. , Chatterjee C. 75th IEC Meeting and 9th AsRC, ICID conference, WG-WFEN Workshop  - (2024)
+
+Incorporating smoothing algorithms with long short-term memory networks for daily streamflow forecasting
+by
+Khatun A., Chatterjee C. 4th International Conference on River Corridor Research and Management  - (2024)
+
+Enhanced NDVI prediction for rice crops using hybrid attention-based spatio-temporal models and semi-automated datasets
+by
+Dey A., Sarkar S. , Mitra P. , Mondal A. , Chatterjee C. AGU Fall Meeting 2024  - (2024)
+
+Towards sustainable agriculture: Hydrological modelling and BMPs in freshwater ecosystems of eastern India
+by
+Swain S. S., Mishra A. , Chatterjee C. AGU Fall Meeting 2024  - (2024)
+
+Evaluating hydrological responses to climate change in the Mahanadi Basin
+by
+Mohanty R. S., Chatterjee C. , Sahoo B. AGU Fall Meeting 2024  - (2024)
+
+Water-Energy-Food nexus analysis at basin level to improve the resources availability and accessibility sources
+by
+Mondal K., Chatterjee C. , Singh R. EGU General Assembly 2023  egu23-42- (2023)
+
+CNN-Based Rice Nitrogen Status Estimation Using UAV Integrated Multispectral Camera Images
+by
+Saha R., Misra S., Chatterjee C., Biswas A. Proceedings of 2023 IEEE 3rd Applied Signal Processing Conference, ASPCON 2023  77-81 (2023)
+
+A comparative study of feature detection and description algorithms for computer vision applications:  assessing accuracy and computational efficiency
+by
+Choubey S., Dey T. , Akuli A. , Mailapalli D.  R., Chatterjee C. , Bej G. , Pal A. , Ghosh A. Systems and Technologies for Smart Agriculture (ICSTA 2023)  - (2023)
+
+Convolution Neural Network (CNN) approach for classification of diseased and healthy paddy crop using UAV-based multispectral imageries
+by
+Biswal S., Chatterjee C. , Mailapalli D.  R. EGU General Assembly 2023  egu23-28- (2023)
+
+Development of a deep learning-based error-updating model for improved streamflow forecasting accuracy of a hydrological model
+by
+Khatun A., Sahoo B. , Chatterjee C. AGU Fall Meeting 2023  - (2023)
+
+Development of a hybrid ensemble rainfall bias-correction technique using copulas and enhanced Kohonen Self-Organizing Maps
+by
+Khatun A., Sahoo B. , Chatterjee C. AGU Fall Meeting 2023  - (2023)
+
+Impact analysis of climate change affected crop yield on Water-Energy-Food nexus in an Indian river basin
+by
+Mondal K., Gupta V. , Chatterjee C. , Singh R. AGU Fall Meeting 2023  - (2023)
+
+Basin-scale Trend Analysis of Hydro-climatic Variables from Historical to Projected CMIP5 Future
+by
+Swain S. S., Mishra A. , Chatterjee C. Asia Oceania Geosciences Society (AOGS) 2023  - (2023)
+
+Prediction of Pest Infestation in Tea Leaves using Machine Learning Models
+by
+Mailapalli A., Khose S.  B., Dubey S. , Mailapalli D.  R., Chatterjee C. , Raghuwanshi N.  S. International Conference on Systems and Technologies for Smart Agriculture (ICSTA 2023)  - (2023)
+
+Forecasting flood inundations in the delta region of a highly flood-prone tropical river basin
+by
+Khatun A., Chatterjee C. , Sahoo B. AGU Fall Meeting 2022  167326700.08820804/- (2022)
+
+Combined Precipitation- and Temperature- Based Dry and Wet Spell Dynamics of the Sabarmati River, India
+by
+Swain S. S., Mishra A. , Chatterjee C. AGU Fall Meeting 2022  GC42K--0845 (2022)
+
+A multi-scale assessment of compound drought and hot extreme events in the Baitarani river basin
+by
+Swain S. S., Mishra A. , Chatterjee C. International Conference on Climate and weather-related Extremes (ICCWE) 2022  - (2022)
+
+Yield assessment due to varied inundation in paddy crop using UAV-based remote sensing
+by
+Biswal S., Chatterjee C. , Mailapalli D.  R. AGU Fall Meeting 2022  GC45D-09- (2022)
+
+Mapping of rice crop height using multispectral imagery-based digital surface model
+by
+Khose S. B., Mailapalli D.  R., Chatterjee C. , Mitra P. AGU Fall Meeting 2022  168167396.65579224/- (2022)
+
+Short-to-medium range flood forecasting at a downstream location of a reservoir using Long-Short Term Memory Networks
+by
+Khatun A., Chatterjee C. , Sahoo B. International Conference on Climate and Weather-Related Extremes  - (2022)
+
+Modelling of Compound Drought-Temperature Extreme Event Framework: A Multi-Decadal Perspective
+by
+Swain S. S., Mishra A. , Chatterjee C. European Geosciences Union (EGU) 2022  -11369 (2022)
+
+Empirical Approach-Based Potential Impact Analysis of Climate Change and Land-Use Conversions on Streamflow Variations: A Case Study of the Brahmani Catchment
+by
+Swain S. S., Mishra A. , Chatterjee C. AGU Fall Meeting 2021  - (2021)
+
+Water Deficit Index (WDI) mapping of wheat crop for water stress detection using UAV-based remote sensing
+by
+Biswal S., Goswami S. , Choudhary S.  S., Chatterjee C. , Mailapalli D.  R. AGU Fall Meeting  - (2021)
+
+Application of UAV in estimation of crop coefficient (Kc) using field and remote sensing data
+by
+Khose S., Biswal S. , Mailapalli D.  R., Chatterjee C. AGU Fall Meeting  - (2021)
+
+Assessing compound floods in a large tropical river basin under changing climate.
+by
+Khatun A., Ganguli P. , Chatterjee C. , Sahoo B. AGU Fall Meeting  - (2021)
+
+Climate change or land-use dominated streamflow variations: An empirical model-based contribution analysis of the Baitarani River Basin, India
+by
+Swain S. S., Mishra A. , Chatterjee C. , Sahoo B. HYDRO 2020- International Conference (Hydraulics, Water Resources and Coastal Engineering)  - (2021)
+
+River flow dynamics in changing climate scenarios   a case study of Mahanadi River basin of eastern India
+by
+Bisht D. S., Chatterjee C. , Raghuwanshi N.  S. First International Conference on River Corridor Research and Management  - (2021)
+
+Investigating the role of streamflow forecasts to mitigate floods in the delta region of Mahanadi River basin
+by
+Khatun A., Chatterjee C. , Sahoo B. HYDRO 2020- International Conference (Hydraulics, Water Resources and Coastal Engineering)  - (2021)
+
+Isolation of climate change impact and land use alterations on streamflow variations: A multiscale assessment of the Baitarani catchment
+by
+Swain S. S., Agrawal S.  K., Mishra A. , Chatterjee C. International Conference on Emerging Trends in Sustainable Infrastructural Developments  - (2021)
+
+Decadal-scale assessment of blue and green water resources in the Brahmani river basin, Odisha
+by
+Swain S. S., Mishra A. , Chatterjee C. , Sahoo B. EGU General Assembly 2021  - (2021)
+
+Multi-scalar drought index-based decadal drought monitoring in the Brahmani and Baitarani catchment
+by
+Swain S. S., Mishra A. , Chatterjee C. Soil and Water Management Technologies for Climate Resilience, Agricultural and Environmental Sustainability  - (2021)
+
+Comparative impact assessment of climate change and land-use alteration on decadal water balance components: a case study on the Baitarani river basin, Odisha
+by
+Swain S. S., Mishra A. , Sahoo B. , Chatterjee C. AGU Fall Meeting  - (2020)
+
+Addressing effective real-time flood forecasting through predictive uncertainty estimate in Indian rivers
+by
+Barbetta S., Sahoo B. , Chatterjee C. , Nanda T. , Todini E. , Moramarco T. Roorkee Water Conclave 2020  - (2020)
+
+Addressing real-time dam inflow forecasting through predictive uncertainty estimate
+by
+Barbetta S., Sahoo B. , Chatterjee C. , Nanda T. , Todini E. , Moramarco T. XXXVII Convegno Nazionale di Idraulica - IDRA2020  - (2020)
+
+Development of flood forecasting system for middle Mahanadi basin
+by
+Ramchandra M. A., Chatterjee C. , Singh R. Roorkee Water Conclave  - (2020)
+
+Analyzing the impact of bias correction of ensemble rainfall forecasts on streamflow prediction skill of a hydrodynamic model
+by
+Khatun A., Sahoo B. , Chatterjee C. AGU Fall Meeting  - (2020)
+
+Effect of Catchment Wetness in Flood Generation of a Medium-sized Catchment with Tropical Pluvial Regime
+by
+Khatun A., Ganguli P. , Chatterjee C. , Sahoo B. Roorkee Water Conclave  - (2020)
+
+A novel technique of rainfall bias correction using monthly hybrid approach
+by
+Bisht D. S., Chatterjee C. , Raghuwanshi N.  S. Roorkee Water Conclave  - (2020)
+
+Exacerbating drought situation in India under changing climate
+by
+Bisht D. S., Chatterjee C. , Raghuwanshi N.  S., Mishra A. National Water Conference on Water Resources and Environment  - (2019)
+
+Optimal number of GCP in Cartosat-DEM generation
+by
+Patel A., Chatterjee C. 52nd Annual Convention of ISAE  - (2018)
+
+Crop condition monitoring of wheat using Unmanned Aerial Vehicle (UAV)
+by
+Biswal S., Choudhary S.  S., Saha R. , Chatterjee C. , Mailapalli D.  R. Sustainable Water Management  - (2018)
+
+Bivariate analysis of flood characteristics of upper Mahanadi basin, India
+by
+Khatun A., Chatterjee C. , Sahoo B. Sustainable Water Management  - (2018)
+
+Actual ET estimation using S-SEBI
+by
+Kumar U., Chatterjee C. The Networked Digital Earth  - (2018)
+
+Spatiotemporal analysis of meteorological drought characteristics at multiple scales over India during 1951-2014
+by
+Bisht D. S., Beria H. , Chatterjee C. , Raghuwanshi N.  S. American Geophysical Union (AGU)  - (2016)
+
+Evaluation of satellite-based rainfall estimates for flood forecasting
+by
+Nanda T., Beria H. , Sahoo B. , Chatterjee C. International Perspective on Water Resources and the Environment  - (2016)
+
+Statistical and hydrological evaluation of precipitation forecasts from IMD MME and ECMWF numerical weather forecasts for Indian River basins
+by
+Ramchandra A. M., Beria H. , Behera A.  K., Chatterjee C. , Singh R. American Geophysical Union (AGU)  - (2016)
+
+Flood forecasting using observed and forecast rainfall data from numerical weather prediction models
+by
+Ramchandra A. M., Chatterjee C. , Singh R. International Conference on Climate Change, Water, Agriculture and Food SecurityInternational Conference on Climate Change, Water, Agriculture and Food Security  - (2016)
+
+Changing rainfall patterns in Godavari and Krishna river basins
+by
+Bisht D. S., Chatterjee C. , Raghuwanshi N.  S. International Conference on Climate Change, Water, Agriculture and Food Security  - (2016)
+
+Coupled rainfall-runoff and hydrodynamic modeling using MIKE 11 model for satellite and observed precipitation data
+by
+Ramchandra A. M., Chatterjee C. , Singh R. International conference on Emerging Technologies in Agricultural and Food Engineering (ETAE)  - (2016)
+
+Crop Evapo-transpiration estimation from Landsat 8 data over Kangsabati river basin
+by
+Roy S., Chatterjee C. , Raghuwanshi N.  S. International conference on Emerging Technologies in Agricultural and Food Engineering (ETAE)  - (2016)
+
+Uncertainty comparison in simulating river discharge by hydrological models and its ensemble
+by
+Kumar A., Singh R. , Chatterjee C. International Conference on Climate Change, Water, Agriculture and Food Security  - (2016)
+
+Rainfall-runoff modeling using MIKE NAM model
+by
+Mohite A. R., Chatterjee C. , Singh R. Agricultural Engineering in Nation Building: Contributions and Challenges  - (2016)
+
+Discharge estimation in reduced uncertainty framework using ensemble modeling
+by
+Singh R., Kumar A. , Chatterjee C. , Mishra A. International Perspective on Water Resources and the Environment  - (2016)
+
+Application of Cartosat-1 DEM in river flow modeling in data scarce region
+by
+Jena P. P., Chatterjee C. Agricultural Engineering in Nation Building: Contributions and Challenges  - (2016)
+
+Application of satellite-based rainfall and medium range meteorological forecast in real-time flood forecasting in the Mahanadi River basin
+by
+Nanda T., Beria H. , Sahoo B. , Chatterjee C. European Geosciences Union (EGU) General Assembly 2016  - (2016)
+
+Assessment of Climate Change Impact on River Discharge using Reduced Uncertainty Ensemble Modeling Framework
+by
+Kumar A., Singh R. , Mishra A. , Chatterjee C. Fall meeting of American Geophysical Union (AGU)  - (2015)
+
+Bias correction of satellite precipitation products for flood forecasting application at the Upper Mahanadi River Basin in Eastern India
+by
+Beria H., Nanda T. , Chatterjee C. American Geophysical Union (AGU) Fall Meeting  - (2015)
+
+Improving accuracy in modeling river discharge using Ensemble
+by
+Kumar A., Singh R. , Chatterjee C. , Mishra A. Emerging Technology Trends in Agricultural Engineering  437-445 (2014)
+
+A comparative study of rainfall-runoff modeling using ANN, WANN and NAM models
+by
+Nanda T., Mohite A.  R., Sahoo B. , Chatterjee C. , Singh R. Emerging Technology Trends in Agricultural Engineering  446-454 (2014)
+
+A low cost Cartosat-Digital Elevation Model for data scarce regions
+by
+Jena P. P., Chatterjee C. , Panigrahi B. Emerging Technology Trends in Agricultural Engineering  329-337 (2014)
+
+Dam break analysis of the Hirakud Dam using MIKE model
+by
+Mohite A. R., Mani P. , Chatterjee C. , Singh R. Emerging Technology Trends in Agricultural Engineering  403-410 (2014)
+
+Design of drainage system and a multi-purpose detention pond for storm water management of IIT Kharagpur campus using SWMM
+by
+Bisht D. S., Chatterjee C. Emerging Technology Trends in Agricultural Engineering  420-427. (2014)
+
+Comparison effect of different cross-sectional elevation from Cartosat-1 Image on one dimensional hydrodynamic modeling
+by
+Jena P. P., Chatterjee C. , Panigrahi B. Conference on Advancements in Water Modeling  - (2013)
+
+Sediment and Nutrient Assessment of Mangrove Swamps Using ArcSWAT: Case Study for Bhitarkanika Area
+by
+Mishra A., Gupta P.  K., Singh R. , Raghuwanshi N.  S., Chatterjee C. , Panigrahy S. 2012 International SWAT Conference  - (2012)
+
+Estimation of design flood using hydrological modeling and synthetic UH based approaches in the Mahanadi river basin of eastern India
+by
+Biswas S., Chatterjee C. Water Resources and the Environment  - (2011)
+
+Optimal crop planning based on flood risk modeling for delta region of Mahanadi river basin
+by
+Samantaray D., Chatterjee C. , Singh R. Agricultural Engineering  - (2011)
+
+Flood inundation simulation for the Delta Region of Mahanadi River basin using MIKE FLOOD
+by
+Pramanik N., Chatterjee C. , Singh R. , Raghuwanshi N.  S., Pradhan A. , Jacob X.  K., Dan B.  K. Water, Environment, Energy, and Society (WEES-2009)  - (2009)
+
+Hourly Flood Forecasting using BANN Coupled with Nonlinear Bias Correction Technique
+by
+Tiwari M. K., Chatterjee C. Food Security and Environment Sustainability (FSES-2009)  - (2009)
+
+Comparison of manual and HEC_GeoHMS extracted geomorphological parameters
+by
+Shrestha R., Patra J.  P., Raghuwanshi N.  S., Sen D. , Singh R. , Chatterjee C. 42nd annual Convention of ISAE  - (2008)
+
+Flood forecasting at Jamtara gauging site of Ajay River basin using Artificial Neural Networks
+by
+Mukerjee A., Chatterjee C. , Raghuwanshi N.  S., Singh R. Soft Computing Applications in Water Resources and Environmental Engineering  37-45 (2007)
+
+Investigation on the operation of a proposed emergency flood storage area at the middle Elbe river in the context of the Integrated Project FLOODsite
+by
+Förster S., Chatterjee C. , Bronstert A. Land and Water Management in Europe  4-5 (2007)
+
+Hochwasserübersch wemmungssimulation mittels hydrodynamischer modellierung für das management eines geplanten polderstandortes an der mittleren Elbe
+by
+Förster S., Chatterjee C. , Bronstert A. Strategien und Instrumente zur Verbesserung des vorbeugenden Hochwasserschutzes  83-92 (2006)
+
+Flood forecasting using Artificial Neural Networks
+by
+Raghuwanshi M., Chatterjee C. , Raghuwanshi N.  S., Singh R. , Kumar R. Hydrological Perspectives for Sustainable Development (HYPESD-2005)  187-195 (2005)
+
+Application of L-moments in development of regional flood frequency relationships for gauged and ungauged catchments
+by
+Kumar R., Chatterjee C. Emerging Technologies in Agricultural and Food Engineering (ETAE-2004)  19-24 (2004)
+
+Basin map scale effect on GIUH based Clark and Nash models
+by
+Sahoo B., Chatterjee C. , Raghuwanshi N.  S., Singh R. , Kumar R. International Conference on Water and Environment  73-85 (2003)
+
+Application of HEC-1 package for estimation of direct surface runoff hydrographs for some catchments
+by
+Kumar R., Chatterjee C. , Lohani A.  K., Mani P. International Conference on Water Related Disasters (ICWRD-2002)  80-83 (2002)
+
+Development of GIS based GIUH model for an ungauged catchment
+by
+Kumar R., Chatterjee C. , Kumar S. , Lohani A.  K., Singh R.  D., Nema R.  K. International Conference on Advances in Civil Engineering (ACE)  182-189 (2002)
+
+Development of regional flood frequency relationship using L-moments for gauged catchments of Sone Subzone 1(d) of India
+by
+Kumar R., Chatterjee C. , Kumar S. , Mani P. International Conference on Hydrology and Watershed Management (ICHWAM-2002)  33- (2002)
+
+Estimation of design flood for a hilly catchment using GIS supported GIUH approach
+by
+Lohani A. K., Singh R.  D., Nema R.  K., Kumar R. , Chatterjee C. International Conference on Water Related Disasters (ICWRD-2002)  16-19 (2002)
+
+Surface waterlogged area mapping of lower reaches of Gandak-Baya-Dabra-Gandaki composite river basin using IRS-1A LISS-II data
+by
+Chatterjee C., Kumar R. , Lohani A.  K., Chakravorty B. , Kumar S. Water and Wastewater: Perspectives of Developing Countries (WAPDEC)  189-195 (2002)
+
+Use of L-moments in development of regional flood frequency relationships for gauged and ungauged catchments
+by
+Kumar R., Chatterjee C. , Kumar S. , Lohani A.  K. Developments in Hydrology - The Current Status  - (2002)
+
+An artificial neural network approach for flood forecasting
+by
+Kumar S., Kumar R. , Chakravorty B. , Chatterjee C. , Pandey N.  G. Impact of Information Technology on Quality of Life-Future Strategy  77-86 (2001)
+
+Application of remote sensing technique in surface waterlogged area mapping
+by
+Kumar R., Chatterjee C. , Lohani A.  K. Impact of Information Technology on Quality of Life-Future Strategy  103-112 (2001)
+
+Computer based surface water data processing: techniques and tools
+by
+Lohani A. K., Kumar R. , Chatterjee C. Impact of Information Technology on Quality of Life-Future Strategy  137-144 (2001)
+
+GIS application in morphometric analysis of drainage basins
+by
+Chatterjee C., Kumar R. , Lohani A.  K., Nema R.  K. Impact of Information Technology on Quality of Life-Future Strategy  87-96 (2001)
+
+Development of regional flood frequency relationships using L-moments for South Bihar
+by
+Kumar R., Chatterjee C. , Kumar S. , Lohani A.  K., Singh R.  D. International Conference on Integrated Water Resources Management (ICIWRM)  805-812 (2000)
+
+Optimal estimation of storage release alternatives for management of a surface waterlogged area
+by
+Lohani A. K., Chatterjee C. , Ghosh N.  C., Kumar R. International Conference on Integrated Water Resources Management (ICIWRM)  711-724 (2000)
+
+Discharge measurement with chimney weir under submergence
+by
+Chatterjee C., Singh R. , Kar S.  K. 2nd International Conference on Water and Energy  411-416 (1997)
+
+Finite element design of drip irrigation system
+by
+Chatterjee C., Tiwari K.  N. XXXI Annual Convention of ISAE  14- (1995)
+
+Workshop
+
+Water, Energy and Food Nexus in India -Analysing Coupling and Coordination Degree at a Spatial Scale
+by
+Mishra A., Mondal K. , Chatterjee C. , Singh R. The Water-Energy-Food-Nexus: Applications & Impact on Societies, Environment and Ecosystem  - (2024)
+
+Energy-Aware Multi-UAV Networks for On-Demand Task Execution
+by
+Bera A., Misra S. , Chatterjee C. Proceedings of IEEE International Conference on Communications Workshops (ICC Workshops)  1-6 (2020)
+
+Some of the recent approaches for flood estimation, forecasting and management Case studies
+by
+Kumar R., Chatterjee C. , Kumar S. Living with Floods Degree of Tolerance  - (2002)
+
+Runoff estimation using remote sensing and GIS based SCS method
+by
+Chatterjee C., Kumar R. , Lohani A.  K., Jha R. , Jaiswal R.  K. Remote Sensing and GIS Application in Water Resources Engineering  1-7 (2001)
+
+Design flood estimation for a sub-basin of river Tons
+by
+Singh R. D., Kumar R. , Kumar S. , Chatterjee C. , Lohani A.  K. Flood Management in Uttar Pradesh  - (2000)
+
+Regional flood frequency analysis for South Bihar
+by
+Kumar R., Kumar S. , Chatterjee C. , Pandey N.  G., Chakravorty B. Flood Management in Uttar Pradesh  - (2000)
+
+Congress
+
+Coupling and coordination assessment of water, energy, and food nexus in India   A spatial scale analysis
+by
+Mondal K., Chatterjee C. , Singh R. 25th ICID Congress and 74th IEC Meeting  - (2023)
+
+Development of Water-Energy-Food nexus model for basin-scale studies
+by
+Mondal K., Tantuway R.  B., Chatterjee C. , Singh R. 24th ICID Congress & 73 IEC Meeting  - (2022)
+
+Quantitative and spatial-scale Water-Energy-Food nexus analysis in India   Insight from implemented policies
+by
+Mondal K., Chatterjee C. , Mishra A. , Singh R. 24th ICID Congress & 73 IEC Meeting  - (2022)
+
+Flood inundation modeling and hazard assessment for the delta region of Mahanadi river basin in eastern India
+by
+Bajirao S. Y., Samantaray D. , Chatterjee C. , Singh R. Asia-Pacific International Congress on Engineering & Natural Sciences (APICENS)  - (2013)
+
+Finite element analysis of drip irrigation system
+by
+Chatterjee C., Tiwari K.  N. International Microirrigation Congress  91-96 (1995)
+
+Symposium
+
+Development of crop coefficient maps for Paddy under alternate wetting and drying irrigation practice using Unmanned Aerial Vehicle (UAV) multispectral imagery
+by
+Khose S. B., Mailapalli D.  R., Chatterjee C. , Biswal S. Artificial Intelligence Based Future Technologies in Agriculture  - (2020)
+
+Developing crop coefficient maps for paddy using UAV multispectral imagery
+by
+Bandi V., Mailapalli D.  R., Chatterjee C. , Mishra A. , Singh R. , Misra S. , Raghuwanshi N.  S. Engineering Technologies for Precision and Climate Smart Agriculture  - (2019)
+
+Daily discharge forecasting using WANNs coupled with nonlinear bias correction technique
+by
+Tiwari M. K., Chatterjee C. Hydroinformatics in Hydrology, Hydrogeology and Water Resources  98-108 (2009)
+
+Ensemble flood forecasting using Artificial Neural Networks in Mahanadi River basin
+by
+Tiwari M. K., Chatterjee C. , Singh R. , Raghuwanshi N.  S. Inflow Forecasting during Extremes  - (2008)
+
+Reducing flood risk by emergency storage - a case study from the Elbe river
+by
+Förster S., Chatterjee C. , Bronstert A. European Symposium on Flood Risk Management Research  217-219 (2007)
+
+Flood inundation simulation using hydrodynamic models of different complexity for the management of a potential polder at the middle Elbe river, Germany
+by
+Förster S., Chatterjee C. , De Medina V. , Bateman A. , Bronstert A. Integrated Water Resources Management  - (2006)
+
+Development of GIS and GIUH based Clark Model for a Hilly Catchment
+by
+Lohani A. K., Singh R.  D., Nema R.  K., Kumar R. , Chatterjee C. Flood Management  134-144 (2002)
+
+GIS and remote sensing approach for determination of runoff indices of a catchment
+by
+Lohani A. K., Chatterjee C. , Kumar R. , Bhatia K.  K. Flood Management  126-133 (2002)
+
+Surface waterlogged area and land use/land cover mapping using satellite remote sensing data
+by
+Chatterjee C., Kumar R. , Lohani A.  K., Kumar S. , Bhatia K.  K. Flood Management  115-125 (2002)
+
+Surface waterlogged area mapping using satellite remote sensing data
+by
+Chatterjee C., Kumar R. , Lohani A.  K., Singh R. Information Technology for Sustainable Agriculture  - (2002)
+
+Use of L-moments in regional flood frequency analysis for Middle Ganga Plains regional homogeneity considerations
+by
+Kumar R., Chatterjee C. , Singh R.  D., Ramasastri K.  S. Flood Management  145-158 (2002)
+
+Determination of runoff indices using remote sensing and GIS
+by
+Chatterjee C., Lohani A.  K., Jha R. , Jaiswal R.  K. Remote Sensing Applications for Natural Resources with Special Emphasis on Watershed Management  - (2000)
+
+Hydrological land use study using remote sensing and GIS
+by
+Chatterjee C., Lohani A.  K., Jha R. , Jaiswal R.  K. Remote Sensing Applications for Natural Resources: Retrospective and Perspective  119- (2000)
+
+Book
+
+Precision Farming and Resource Management
+by
+Tiwari K. N., Jha M.  K., Chatterjee C. , Mishra A. , Et A.  L.   1-446 (2016)
+
+Report
+
+Development of regional flood formulae using L-moments for Sone Basin (Subzone 1-d)
+by
+Kumar R., Chatterjee C. , Kumar S.   - (2004)
+
+Flood hazard mapping and flood risk zoning
+by
+Kumar R., Chatterjee C. , Kumar S. , Mani P.   - (2004)
+
+Development of stage-discharge relationship using artificial neural network (ANN) technique
+by
+Kumar S., Kumar R. , Chakravorty B. , Chatterjee C.   - (2003)
+
+Inter comparison of GIUH based Nash and Clark models
+by
+Chatterjee C., Kumar R. , Kumar S. , Lohani A.  K., Singh R.  D.   - (2003)
+
+Uncertainty analysis of GIUH based Clark model using first order analysis for Ajay basin upto Sarath gauging site of South Bihar
+by
+Kumar R., Chatterjee C. , Kumar S.   - (2003)
+
+Evaluation of shifting characteristics of river Ganga between Ara and Patna using IRS-1C LISS-III and PAN data
+by
+Chatterjee C., Mani P. , Kumar R. , Kumar S.   - (2002)
+
+Waterlogged area mapping of the lower reaches of Gandak basin using remote sensing technique
+by
+Chatterjee C., Kumar R. , Chakravorty B. , Lohani A.  K., Kumar S.   - (2002)
+
+Development of regional flood formulae using L-moments for Middle Ganga Plains (Subzone 1-f)
+by
+Kumar R., Chatterjee C. , Kumar S.   - (2001)
+
+A management model for the waterlogging and drainage congestion problem of Mokama group of Tals in Central Bihar
+by
+Lohani A. K., Chatterjee C. , Ghosh N.  C.   - (2000)
+
+Application of artificial neural network (ANN) in flood studies of Ajay river basin
+by
+Kumar S., Kumar R. , Chatterjee C.   - (2000)
+
+Development of regional flood formula using L-moments for North Brahmaputra river system
+by
+Kumar R., Chatterjee C. , Panigrahy N. , Patwari B.  C., Singh R.  D.   - (2000)
+
+Development of regional flood frequency relationship using L-Moments for South Bihar/Jharkhand
+by
+Kumar R., Chatterjee C. , Kumar S. , Lohani A.  K., Singh R.  D.   - (2000)
+
+Flood estimation by GIS based GIUH approach for Ajay basin upto Sarath gauging site of South Bihar
+by
+Kumar R., Chatterjee C. , Kumar S. , Lohani A.  K., Singh R.  D.   - (2000)
+
+Uncertainty analysis of GIUH based Clark Model using first order analysis for a catchment of lower Godavari subzone 3(f)
+by
+Kumar R., Singh R.  D., Chatterjee C. , Lohani A.  K., Kumar S. , Nema R.  K.   - (2000)
+
+Determination of SCS runoff curve number and land use changes for Hamidnagar sub-basin of Punpun basin
+by
+Chatterjee C., Jha R. , Lohani A.  K., Jaiswal R.  K.   - (1997)
+
+Seminars
+
+Water availability and water balance aspects of inter-basin transfer of water
+by
+Kumar R., Kumar S. , Chakravorty B. , Chatterjee C. , Pandey N.  G., Mani P. Water Summit   03: Networking of Rivers in India - Vision 2020  33-40 (2003)
+
+Evaluation of shifting characteristics of river Ganga between Ara and Patna using remote sensing data
+by
+Chatterjee C., Mani P. , Kumar R. , Kumar S. Shifting Characteristics of Rivers using Remote Sensing  1-109 (2003)
+
+Development of regional flood frequency relationship using L-moments for North Brahmaputra region
+by
+Kumar R., Chatterjee C. , Panigrahy N. , Patwari B.  C., Singh R.  D. Integrated Water Resources Development and Management  8-18 (2002)
+
+Evaluation of shifting characteristics of river Ganga between Ara and Patna using IRS-1C LISS-III and PAN data
+by
+Chatterjee C., Mani P. , Kumar R. , Kumar S. Technology for Humanity  - (2002)
+
+Application of remote sensing and GIS in Flood management
+by
+Chatterjee C., Kumar R. Natural Disaster Management  26-27 (2001)
+
+Application of remote sensing and GIS in water and land resources planning and management
+by
+Chatterjee C., Kumar R. , Lohani A.  K., Kumar S. Land and Water Management Issues of 21st Century  265-278 (2001)
+
+Waterlogged area mapping of lower reaches of Gandak-Baya-Dabra-Gandaki composite river basin using IRS-1C LISS-III data
+by
+Chatterjee C., Kumar R. , Lohani A.  K., Chakravorty B. , Kumar S. Water and Land Management including CAD for Socio-Economic Upliftment of N. E. Region  - (2001)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+FLOOD HAZARD MAPPING AND FLOOD RISK ZONING FOR A RIVER REACH
+FLOOD RISK MODELING USING SATELLITE REMOTE SENSING DATA FOR OPTIMAL CROP PLANNING
+Design of drainage system and multi-purpose detention pond for storm water management of IIT Kgaragpur campus
+FLOOD INUNDATION ZONING FOR DIFFERENT RETURN PERIODS IN MAHANADI RIVER BASIN
+Development of Optimal Crop Planning Model Based on Flood Risk
+Estimation of crop coefficients from remotely sensed data to improve irrigation scheduling in India
+Validation of Remote Sensing Technology Based Crop Yield Estimation (VRE)
+Impact of Climate Change on Flood Risk
+An Integrated Autonomous UAV and WSN - Based System for Crop Management and Crop Condition Monitoring # 5682
+Review of Drainage Design (Surface and
+Subsurface Drainage) of 4-Lane Highway Project in the state of Karnataka
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AI for Agriculture and Food Sustainability
+Climate Change Impact and Adaptation Options for Sustaining Rice-Wheat Crop Production in India
+Development and Testing of a Large Scale Conceptual Hydrological Model
+Development of a conceptual water balance model for various ecosystems of India
+Development of a GIS based decision support system for irrigation system management
+DISTRIBUTED HYDROLOGICAL MODELLING TO ANALYSE SEDIMENT AND NUTRIENT STATUS OF BRAHMANI-BAITRANI DELTA
+Effect of Climate Change & Land Use/Land Cover Changes on Spatial and Temporal Water Availability in Subarnarekha Basin
+Ensemble modeling of rainfall-runoff transformation process
+EVALUATION OF PROBABLE MAXIMUM FLOOD FOR NAGARJUN SAGAR DAM (FNSD)
+HIGHNOON. ADAPTION TO CHANGING WATER RESOURCES AVAILABILITY IN NORTHEN INDIA WITH HIMALAYAN GLACIER RETREAT AND CHANGING MONSOON PATTERN
+IMPACT ASSESSMENT OF MGNREGA IN ONE DISTRICT OF MADHYA PRADESH (MANDLA) & WEST BENGAL (PASCHIM MEDINIPUR)
+INTERVENTION ANALYSIS OF THE IGB BASIN FOCAL PROJECT
+Measurement to management (M2M): improved water use efficiency and agricultural productivity through experimental sensor network
+Procurement and Implementation of Hydrological Model for Tungabhadta Basin
+Setting-up RiverWare Model for Operational Management and Climate Change Impact Assessment of Damodar River Basin Reservoirs
+Sustainable food security through: Technological interventions for production, processing and logistics
+Testing and Evaluation of the Internet of Things (IOT) based prototype designed for water management in Alternate Wetting and Drying (AWD) rice
+Vulnerability and Risk Assessment due to Various Environmental Drivers in a Climate Change Scenario over Eastern India
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Bera (2021)
+
+Area of Research:
+Networks
+
+Thesis Title:
+Multi-UAV Communication Networks: Quality-of-Experience, Quality-of-Service, and Coverage
+
+
+
+
+
+Amina Khatun (2023)
+
+Area of Research:
+Impact of Climate Change on Floods
+
+Thesis Title:
+Flood Forecasting and Risk Assessment in Mahanadi River Basin considering Climate Change
+
+
+
+
+
+Arun Kumar (2017)
+
+Area of Research:
+Hydrological Modeling
+
+Thesis Title:
+Ensemble Modelling of Rainfall Runoff Transformation Process
+
+
+
+
+
+Deepak Singh Bisht (2021)
+
+Area of Research:
+Hydrological Modeling
+
+Thesis Title:
+Impact of Climate Change on Droughts and River Flow Regime
+
+
+
+
+
+Gajanan K Ramteke (2019)
+
+Area of Research:
+WATERSHED MANAGEMENT
+
+Thesis Title:
+Assessing the Impacts of Conservation Measures on Watershed Hydrology using MIKE SHE
+
+
+
+
+
+Mohite Archana Ramchandra (2019)
+
+Area of Research:
+Hydrological Modeling
+
+Thesis Title:
+Development of Flood Forecasting System for Mahanadi River Basin using a Coupled Rainfall-Runoff Hydrodynamic Model
+
+
+
+
+
+Pankaj Mani (2018)
+
+Area of Research:
+Hydrological Modeling
+
+Thesis Title:
+Flood Risk Management of Nuclear Power Plant Site using Coupled 1D-2D Hydrodynamic Model
+
+
+
+
+
+Prachi Pratyasha Jena (2021)
+
+Area of Research:
+Hydrological Modeling
+
+Thesis Title:
+Flood Hazard Assessment under Changing Flood Regime in Mahanadi River Basin
+
+
+
+
+
+Rituparna Saha (2023)
+
+Area of Research:
+Network applications
+
+Thesis Title:
+Distributed Learning over Edge Networks and its Applications in Agriculture
+
+
+
+
+
+Sudarsan Biswal (2025)
+
+Area of Research:
+Development of image based analytics for crop water management.
+
+Thesis Title:
+Unmanned Aerial Vehicle-based Image Analytics for Crop Condition Monitoring and Yield Prediction of Selected Cereal Crops
+
+
+
+
+
+Sushree Swagatika Swain (2023)
+
+Area of Research:
+Hydrology and Climate Change
+
+Thesis Title:
+Impact of Climate Change and Human Activities on Catchment Response in Brahmani and Baitarani River Basins of Eastern India
+
+
+
+
+
+Trushnamayee Nanda (2018)
+
+Area of Research:
+Hydrological Modeling
+
+Thesis Title:
+Real-time Flood Forecasting using Variable Infiltration Capacity Model and Neural Networks
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+9
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

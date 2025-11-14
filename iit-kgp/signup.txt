@@ -1,0 +1,132 @@
+html
+
+
+
+
+
+/.login-logo
+
+
+
+
+
+
+<image src="https://apna.iitkgp.ac.in/web/assets/images/logo-icon.png" width="80"></image>
+
+
+
+Internal
+Complaints
+IIT Kharagpur
+
+
+
+
+
+Get OTP/Forget Password
+
+
+
+<p class="login-box-msg">Sign in to start your session</p>
+
+
+
+
+
+
+
+ECode
+
+<span class="far fa-calendar-alt"></span>
+
+
+
+
+
+end of col
+
+
+end of row
+
+
+
+
+
+
+
+
+
+
+
+
+end of col
+
+
+end of row
+
+
+
+Submit
+
+
+/.col
+
+
+
+<hr> <a href="https://apna.iitkgp.ac.in/web/comp/login">Login with Password or OTP</a>
+
+/.social-auth-links
+
+
+/.card-body
+
+
+/.card
+
+
+/.login-box
+
+
+
+jQuery
+
+
+Bootstrap 4
+
+
+Select2
+
+
+Bootstrap4 Duallistbox
+
+
+InputMask
+
+
+
+date-range-picker
+
+
+bootstrap color picker
+
+
+Tempusdominus Bootstrap 4
+
+
+Bootstrap Switch
+
+<script src="../../plugins/bootstrap-switch/js/bootstrap-switch.min.js"></script>
+
+BS-Stepper
+
+
+dropzonejs
+
+
+AdminLTE App
+
+
+AdminLTE for demo purposes 
+<script src="https://apna.iitkgp.ac.in/web//template/dist/js/demo.js"></script>
+
+Page specific script

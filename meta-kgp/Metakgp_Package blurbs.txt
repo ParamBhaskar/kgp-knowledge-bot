@@ -1,0 +1,74 @@
+This page contains list of packages developed by MetaKGP contributors for the KGP community. If you wish to demo your project, come join us on DemoDay.
+
+
+WIMP
+Maintainer(s): @themousepotato
+Code:
+metakgp/wimp
+Running around for a Professor's signature, not knowing when they're available? Fret not, for Where Is My Prof aims to solve the exact problem!
+
+
+ChillZone
+Maintainer(s): @thealphadollar
+Code: 
+
+ChillZone Backend
+ChillZone Frontend
+Chillzone helps students looking for an empty room during class hours in IIT Kharagpur by giving them a list of the rooms that are free in the various classroom complexes. Chillzone also shows the list of rooms that will be free for the next slot as well, which is useful for students who have a 2 hour break between classes.
+
+
+Leprechaun
+Maintainer(s): @icyflame
+Code:  metakgp/leprechaun
+Leprechaun was envisioned as an authentication service which will associate an email address to an IIT Kharagpur Roll Number, using proof-of-control over the ERP account. Since only students of IIT Kharagpur have active ERP IIT KGP accounts, this service can only be used by students of IIT Kharagpur.
+
+
+GYFT
+Maintainer(s): @icyflame @nishnik
+Gets your timetable from ERP and adds it to your Google Calendar or gives you an ICS file which you can add in any common calendar application.
+
+
+MFQP
+Maintainer(s): @icyflame @athityakumar @amrav @ghostwriternr
+Code:  metakgp/mfqp
+Website for Question Paper Search
+
+
+MFTP
+Maintainer(s): @amrav @icyflame
+mftp monitors your ERP account for changes to the notices and the companies list, and sends you an email if there are any new or modified entries.
+
+
+Naarad
+Maintainer(s): @athityakumar @DefCon-007
+Naarad aggregates all your KGP related news from facebook pages to one place. This repository is mainly push updates to github pages, naarad-source is the main development repository.
+
+
+MCMP
+Maintainer(s): @hargup @athityakumar @kumarkrishna
+Searching for professors from given fields is easier than you thought. Reverse search enables to find professors from the field, say you need a list of all the professors working in nanomaterials.
+
+
+Blackjack
+Maintainer(s): @arunpatro
+Blackjack is a surgeon bot who adds past year grade distributions of courses on metaKGP. It searches for all the courses on metaKGP and populates their infoboxes with their previous year grade distributions, if available from ERP.
+
+
+Hermes
+Maintainer(s): @ghostwriternr
+IITKGP has a lot of internal and public noticeboards that most students are not aware of, but will definitely benefit from. Hermes aims to solve this by monitoring the noticeboards and sending updates to students by email.
+
+
+Veritas
+Maintainer(s): @ghostwriternr
+The greek goddess of truth, here to help Hermes with maintaining KGP's noticeboard data.
+
+
+Play Next
+Maintainer(s): @nishnik
+Have you ever felt lazy? Not talking about extremity but I don't like changing songs one after other when they finish playing. I repeat I don't like opening a new tab and then searching for a song after which I play it only when the current song ends playing.
+This chrome extension is a dark knight for people like us. Now you can add songs from whichever tab you want even when the current song is playing and like an obedient queue it will play each song one after other.
+
+
+
+

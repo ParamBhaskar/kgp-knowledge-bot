@@ -1,0 +1,32 @@
+CS60014Course name
+QUANTUM COMPUTING AND QUANTUM INFORMATIONOffered by
+Computer Science & EngineeringCredits
+4L-T-P
+3-1-0Previous Year Grade Distribution
+{{{grades}}}Semester
+{{{semester}}}
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Mathematical foundations; quantum mechanical principles; quantum entanglement;
+reversible computation, qubits, quantum gates and registers; universal gates
+for quantum computing; quantum parallelism and simple quantum algorithms;
+quantum Fourier transforms and its applications, quantum search algorithms;
+elements of quantum automata and quantum complexity theory; introduction to
+quantum error correcting codes; entanglement assisted communication; elements
+of quantum information theory and quantum cryptography.References1.M. A.
+Nielsen and I. L. Chuang, Quantum Computation and Quantum Information,
+Cambridge University Press.2.Jozef Gruska, Quantum Computing, McGrawHill.3.Lecture notes by John Preskill and N. D. Mermin available in the
+Internet.4.Los Alamos Quant_ph archive.5.Current Literature.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

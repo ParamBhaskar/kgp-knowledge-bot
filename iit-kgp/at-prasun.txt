@@ -1,0 +1,746 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Advanced Technology Development Centre
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Arnab Sarkar
+
+
+
+
+
+Ayantika Chatterjee
+
+
+
+
+
+Banibrata Mukherjee
+
+
+
+
+
+Kaushal Kumar Bhagat
+
+
+
+
+
+Prasun Mishra
+
+
+
+
+
+Shyamal Kumar Das Mandal
+
+
+
+
+
+Somnath Sengupta
+
+
+
+
+
+Syamsundar De
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Prasun Mishra
+
+
+
+Assistant Professor Grade-I
+
+Advanced Technology Development Centre
+
+
++91-3222-281948
+
+
+prasun.mishra@atdc.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+WBG Semiconductor based Power Converters
+
+Motor controller& battery charger for EV
+
+High Performance Industrial Drives
+
+Control of Power Converter Circuits
+
+Electric Vehicles: Powertrain & Battery Management
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I am primarily interested to carry out research activities in the following areas such as Design of Si, SiC, and GaN Converters and its Performance Analysis; High Performance Control of Electric Motor Drives; Electric Vehicles: Powertrain & Battery Management; Grid Connected Renewable Energy Systems. I am looking for some motivated students who have the desire to do hardware design and development related works along with in-depth theoretical study and analysis. I am also open for any possible research and teaching collaboration with the people from various industries, research and academic institutes.
+Dr. Prasun Mishra is currently working as an assistant professor in Advanced Technology Development Centre (ATDC) at Indian Institute of Technology (IIT), Kharagpur, India. He did his B.Tech. in 2010 and M.Tech. in 2013 from West Bengal University of Technology (WBUT), India and Academy of Scientific and Innovative Research (AcSIR), India, respectively. He did his Ph.D. in April, 2020 from Indian Institute of Technology (IIT), Delhi, India. He worked as a research assistant and then postdoc. at Aalborg University, Denmark from December, 2019 to June, 2021. Then, he worked as a research engineer at GE Global Research, Bangalore, India from July, 2021 to October, 2021. He also had the experience working in CSIR-CMERI as a quick hire scientist trainee and in TCS as an assistant system engineer trainee. His research publications can be found in his google scholar profile.
+
+
+All Publications
+
+
+A simple feed-forward approach to stabilize VSI fed induction motor with filter in RFOC
+by
+Mishra P., Maheshwari R.  IEEE Transactions on Industrial Electronics 67 10191-10201 (2020)
+
+Design, analysis, and impacts of sinusoidal LC filter on pulse width modulated inverter fed induction motor drive
+by
+Mishra P., Maheshwari  R.  IEEE Transactions on Industrial Electronics 67 2678-2688 (2020)
+
+Stabilization of rotor flux oriented control of induction motor with filter by active damping
+by
+Mishra P., Maheshwari R. , Patil D.  IEEE Transactions on Industrial Electronics 66 9173-9183 (2019)
+
+Evaluation of All SiC MOSFET Based Voltage Source Inverter With Open Loop Induction Motor
+by
+Mishra P., Maheshwari R.  IEEE India Council International Conference (INDICON)  - (2017)
+
+Testing of SiC Voltage Source Inverter fed Induction Motor Drive and its Control with Output Sinusoidal LC filter
+by
+Mishra P., Maheshwari R. , Munk-neilsen S.  IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  - (2020)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Indigenous Design, Development, and High-Performance Control of AC Motor Drives for e-Mobility
+SRIC, IIT KHARAGPUR
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Controller Development for MMC based Power Supply for Nuclear Fusion Experiments
+Department of Atomic Energy (DAE)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Kumar Saurabh
+
+Area of Research:
+MMC based High-Power, Medium Voltage Converter
+
+
+
+
+
+Soham Chakraborty
+
+Area of Research:
+Power Converter for EV Charging
+
+
+
+
+
+Urbesh Sarkar
+
+Area of Research:
+Power Converter and Motor Drives
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Bengal Excellence Award 2024
+
+Young Scientists: Science without Borders
+
+BRICS Young Scientists
+
+Participant of BRICS Young Scientists Conclave 2023, South Africa
+
+IIT Delhi Doctoral Distinction Award in 2020
+
+Distinction in Doctoral Research
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+A Transformerless Quadratic DC-DC Boost Converter Based on Switched-Capacitor Structure with Reduced Switch Voltage Stress
+by
+Mishra P., Chakraborty S. IEEE International Conference on Power Electronics, Drives, and Energy Systems (PEDES)  - (2025)
+
+Indigenous Design and Development of Interface Board for TMS320F28335 DSP and Programming via MATLAB Simulink Embedded Coder
+by
+Mishra P., Sarkar U. 2025 IEEE 1st International Conference on Smart and Sustainable Developments in Electrical Engineering (SSDEE)  - (2025)
+
+A Non-Isolated Modified Quadratic DC-DC Boost Converter in a Stacked Configuration with Reduced Switch Voltage Stress
+by
+Mishra P., Chakraborty S. 2024 IEEE International Communications Energy Conference (INTELEC)  - (2024)
+
+Modified Scalar Controlled PWM Inverter Fed Induction Motor Drive with Output Filter
+by
+Mishra P. 2023 IEEE International Conference for Advancement in Technology (ICONAT)  1-4 (2023)
+
+Dead-time Compensation and Soft-starting of VSI fed High Power Low Voltage Induction Motor Drive
+by
+Mishra P., Lascu C. , Bech M.  M., Munk-neilsen S. , Rannestad B. IEEE International Conference on Power Electronics and Energy, (ICPEE)  - (2021)
+
+Active Damping by State Feedback Control in Induction Motor Drive with Filter
+by
+Mishra P., Munk-neilsen  S. , Maheshwari R. , Ebel  . 23rd European Conference on Power Electronics and Applications (EPE'21 ECCE Europe)-2021  - (2021)
+
+Design and Analysis of PLL Speed Estimator for Sensorless Rotor-Flux Oriented Control of Induction Motor Drives
+by
+Mishra P., Lascu C. ,  Bech  M.  M., Rannestad B. , Munk-neilsen S. IEEE Energy Conversion Congress and Exposition (ECCE)-2022  - (2021)
+
+Testing of SiC Voltage Source Inverter fed Induction Motor Drive and its Control with Output Sinusoidal LC filter
+by
+Mishra P., Maheshwari R. , Munk-neilsen S. IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  - (2020)
+
+Evaluation of All SiC MOSFET Based Voltage Source Inverter With Open Loop Induction Motor
+by
+Mishra P., Maheshwari R. IEEE India Council International Conference (INDICON)  - (2017)
+
+Design modeling and simulation of low voltage squirrel cage induction motor for medium weight electric vehicle
+by
+Mishra P., Saha S. International Conference on Advances in Computing, Communications and Informatics (ICACCI)  - (2013)
+
+Selection of propulsion motor and suitable gear ratio for driving electric vehicle on Indian city roads
+by
+Mishra P., Saha S. , Ikkurti H.  P. International Conference on Energy Efficient Technologies for Sustainability (ICEETS)  - (2013)
+
+Patent
+
+Advanced Hybrid Suspension System for Electric Vehicles with Dual Rear Hub Motors
+by
+Mishra P., Sengupta S. , Debnath D. , Thombare S. , Vanjani D.   - (2024)
+
+Advanced Quadratic DC-DC Boost Converter Minimizing Component Voltage Stress
+by
+Mishra P., Chakraborty S.   - (2024)
+
+Anti-roll Independent Wheel Suspension for Electric Vehicles with Dual Rear Hub Motors
+by
+Mishra P., Sengupta S. , Debnath D. , Thombare S. , Vanjani D.   - (2024)
+
+A METHOD FOR OPERATING A POWER SUPPLY SYSTEM AND A POWER SUPPLY SYSTE
+by
+Mishra P.,  Barton W. , Jha K. , Acharya S. , Dharmadhikari P. , Chaudhari P.   - (2023)
+
+Journal
+
+Novel Single-Stage and Two-Stage Integrated Magnetic Chokes for DC-Side EMI Filter in Motor Drive Applications
+by
+Mishra P., Singh S. , Jayaraman K. , Dwiza B. IEEE Transactions on Power Electronics 39 570-581 (2023)
+
+A simple feed-forward approach to stabilize VSI fed induction motor with filter in RFOC
+by
+Mishra P., Maheshwari R. IEEE Transactions on Industrial Electronics 67 10191-10201 (2020)
+
+Design, analysis, and impacts of sinusoidal LC filter on pulse width modulated inverter fed induction motor drive
+by
+Mishra P., Maheshwari  R. IEEE Transactions on Industrial Electronics 67 2678-2688 (2020)
+
+Stabilization of rotor flux oriented control of induction motor with filter by active damping
+by
+Mishra P., Maheshwari R. , Patil D. IEEE Transactions on Industrial Electronics 66 9173-9183 (2019)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Indigenous Development and Commercialization of Advanced Lightweight and Efficient Powertrain for Electric 3-wheelers
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+2
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

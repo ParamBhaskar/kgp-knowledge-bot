@@ -1,0 +1,34 @@
+CS40027Course name
+Artificial IntelligenceOffered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Autumn
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Problem solving by search: state space, problem reduction, game playing,
+constraint satisfaction; Automated Reasoning: proposition and first order
+logic, inference and deduction, resolution refutation, answer extraction,
+knowledge based systems, logic programming and constrained logic programming,
+non-monotonic reasoning; Planning: state-space, plan space and partial order
+planning, planning algorithms; Reasoning under uncertainty: probabilistic
+reasoning, belief networks; Learning: inductive learning, decision trees,
+logical approaches, computational learning theory, neural networks,
+reinforcement learning; Intelligent agents; natural language understanding;
+Applications.References1.Stuart Russell and Peter Norvig, Artificial
+Intelligence: A Modern Approach, Prentice-Hall.2.Nils J. Nilsson, Artificial
+Intelligence: A New Sythesis, Morgan-Kaufmann.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

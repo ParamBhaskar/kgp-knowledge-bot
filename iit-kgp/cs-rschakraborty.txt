@@ -1,0 +1,1884 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+Professor
+
+Computer Science and Engineering
+
+
++91-3222-281792
+
+
+rschakraborty@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Hardware Security
+
+VLSI and Embedded Systems
+
+Digital Content Protection
+
+Digital Image Forensics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interests are in the areas of
+Hardware Security
+,
+Application of Novel Nano-devices to Hardware Security, VLSI Design and Methodologies and
+Digital Multimedia Security
+. I am part of the "Secured Embedded Architecture Laboratory" (SEAL), where we focus on applied security research. For more details about my professional activities and publications, please refer to
+https://sites.google.com/site/rschakraborty/
+.
+My
+
+Google Scholar profile:
+https://scholar.google.com/citations?user=ITIg9kkAAAAJ&hl=en&oi=ao
+My DBLP Profile:
+https://dblp.org/pid/05/1579.html
+
+
+
+All Publications
+
+
+Multi-level Inline Data Deduplication
+by
+R. S. Chakraborty and B. K. Diddi  U.S. Patent No. 9,311,323  - (2016)
+
+ORACALL: An Oracle-Based Attack on Cellular Automata Guided Logic Locking
+by
+Saha A., Banerjee H., Chakraborty R.S., Mukhopadhyay D.  IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 40 2445-2454 (2021)
+
+Protection of Intellectual Property Cores Through a Design Flow
+by
+R. S. Chakraborty, S. Narasimhan and S. Bhunia  U.S. patent No. 8,402,401  - (2014)
+
+System and Method for Dynamic Partial Reconfiguration of Circuits Mapped or Configured on FPGA Platform (Indian patent No. 417967)
+by
+Johnson A., Chakraborty R.  S., Mukhopadhyay D. , Irani C.    - (2023)
+
+Novel Hardware Trojan Attack on Activation Parameters of FPGA-Based DNN Accelerators
+by
+Mukherjee R., Chakraborty R.S.  IEEE Embedded Systems Letters 14 131-134 (2022)
+
+3PAA: A Private PUF Protocol for Anonymous Authentication
+by
+Chaterjee U., Mukhopadhyay D., Chakraborty R.S.  IEEE Transactions on Information Forensics and Security 16 756-769 (2021)
+
+A Computationally Efficient Tensor Regression Network based Modeling Attack on XOR Arbiter PUF and its Variants
+by
+Santikellur P., Chakraborty R.S.  IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 40 1197-1206 (2021)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Malware Executable Detection and Classification through Visualization and Machine Learning
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Secure and Intelligent Indigenous Network Packet Processor on Field Programmable Gate Array with Hardware based Stateful Firewall for Real-time Intrusion Detection/Prevention
+Directorate of Futuristic Technology Management (DFTM), Defence Research  and  Development Organisation, Ministry of Defence
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Synthesis of single crystal emerald using artificial intelligence and hydrothermal apparatus
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Abhishek Dutta
+
+Area of Research:
+Machine Learning Applications in Security
+
+
+
+
+
+Astha Agrawal
+
+Area of Research:
+VLSI CAD
+
+
+
+
+
+B V Sreekanth
+
+Area of Research:
+Hardware Security Issues in Network Security
+
+
+
+
+
+Kuheli Pratihar
+
+Area of Research:
+Hardware Security
+
+
+
+
+
+Rijoy Mukherjee
+
+Area of Research:
+Hardware Security
+
+
+
+
+
+Shubrojyoti Karmakar
+
+Area of Research:
+Hardware security
+
+
+
+
+
+Sivappriya M
+
+Area of Research:
+Hardware Security
+
+
+
+
+
+Virendra Kumar Gautam
+
+Area of Research:
+Cryptography
+
+
+
+MS
+Students
+
+
+
+Anurag Dutta
+
+Area of Research:
+Artificial Intelligence and Machine Learning
+
+
+
+
+
+Pallavi Anand
+
+Area of Research:
+Machine Learning aided Hardware Security
+
+
+
+
+
+Sumitava Biswas
+
+Area of Research:
+Blockchain Security
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Outstanding Faculty Award
+
+IEI Young Engineers Award
+
+IBM Faculty Award
+
+RECI Award (RAE, U.K.)
+
+IBM SUR Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Edited Volume
+
+Statistics for Data and Predictive Analysis
+by
+Roy S., Chakraborty R.  S., Sarkar A. Statistics for Data and Predictive Analysis  - (Accepted/In-Press)
+
+Artificial Intelligence and Deep Learning for Computer Network: Management and Analysis
+by
+Roy S., Chakraborty R.  S., Mazumdar A.  P., Chakraborty S. Artificial Intelligence and Deep Learning for Computer Network: Management and Analysis  - (2023)
+
+Preface
+by
+Santikellur P., Chakraborty R.S. Studies in Computational Intelligence 1052 vii- (2023)
+
+Security and Fault Tolerance in Internet of Things
+by
+Chakraborty R. S., Mathew J. , Vasilakos A.  V. Security and Fault Tolerance in Internet of Things  - (2019)
+
+Proceedings of Asian Hardware Oriented Security and Trust Symposium
+by
+Chakraborty R. S., Jin Y. , Cao Y. , Shukla S. , Qu G. , Mukhopadhyay D. AsianHOST, IEEExplore  - (2018)
+
+Proceedings of the 5th International Conference on Security, Privacy and Applied Cryptography Engineering (SPACE) 2015
+by
+Chakraborty R. S., Schwabe P. , Solworth J. Lecture Notes on Computer Science  - (2015)
+
+Proceedings of the 4th International Conference on Security, Privacy and Applied Cryptography Engineering (SPACE) 2014
+by
+Chakraborty R. S., Schaumont P. , Matyas V. Lecture Notes in Computer Science  - (2014)
+
+Patent
+
+System for Automatic Malware Detection and Classification Using Image-based Analysis of Binary Files
+by
+Dutta A., Sharma G. , Naskar R. , Chakraborty R.  S.   - (2025)
+
+Method For Run-Time Program Binary Authentication for a Field Programmable Gate Array (FPGA) based Computing Platform To Ensure Secure Binding Of The Program Binary Exclusively to a Specific FPGA Platform and a System Thereof
+by
+Swaroopa S., Balijabudda S.  V., Chakraborty R.  S.   - (2025)
+
+Untrusted Hardware Module Identification and Reporting for Secure System Implementation on Field Programmable Gate Array Platform
+by
+Chakraborty R. S., Swaroopa S. , Sreekanth B.  V., Som M.   - (2024)
+
+A Multiplexer based System for Electronic Device Authentication and Preventing Counterfeiting of the Electronic Device
+by
+Sahoo D. P., Mukhopadhyay D. , Nguyen P.  H., Chakraborty R.  S.   - (2024)
+
+System and Method for Dynamic Partial Reconfiguration of Circuits Mapped or Configured on FPGA Platform (Indian patent No. 417967)
+by
+Johnson A., Chakraborty R.  S., Mukhopadhyay D. , Irani C.   - (2023)
+
+System for Logic Circuit Obfuscation and Method Thereof
+by
+Mukhopadhyay D., Chakraborty R.  S., Saha A. , Das S.   - (2023)
+
+A Method and System for Evaluation of Reversible Watermarking of Digital Images and Audio
+by
+Naskar R., Sarkar B. , Chakraborty R.  S.   - (2022)
+
+Multi-level Inline Data Deduplication
+by
+R. S. Chakraborty and B. K. Diddi U.S. Patent No. 9,311,323  - (2016)
+
+Protection of Intellectual Property Cores Through a Design Flow
+by
+R. S. Chakraborty, S. Narasimhan and S. Bhunia U.S. patent No. 8,402,401  - (2014)
+
+Journal
+
+InDeepFake: A Novel Multimodal Multilingual Indian Deepfake Video Dataset
+by
+Das A. K., Manohar P. , Dutta A. , Naskar R. , Chakraborty R.  S. Pattern Recognition Letters  - (Accepted/In-Press)
+
+Low-Cost Smart Irrigation Solution for Efficient Water Use and Requirement Prediction
+by
+Roy S., Chakraborty R.  S. Computers and Electrical Engineering  - (Accepted/In-Press)
+
+POFINN: Integrating Physics of Failure and Neural Networks for Long-term Degradation Forecasting of Aluminium Electrolytic Capacitors
+by
+Bhattacharyya A., Dutta A. , Behera R.  P., Dasgupta A. , Chakraborty R.  S. IEEE Transactions on Reliability  - (Accepted/In-Press)
+
+Evaluating Large Language Models for Automatic Register Transfer Logic Generation for Combinational Circuits via High-Level Synthesis
+by
+Swaroopa S., Mukherjee R. , Debnath A. , Chakraborty R.  S. Foundations and Trends in Electronic Design Automation 14 315-337 (2025)
+
+KOL-4-GEN: Stacked Kolmogorov-Arnold and Generative Adversarial Networks for Malware Binary Classification through Visual Analysis
+by
+Dutta A., Nayak S.P., Naskar R., Chakraborty R.S. IEEE Embedded Systems Letters  - (2025)
+
+HLS-IRT: Hardware Trojan Insertion through Modification of Intermediate Representation During High-Level Synthesis
+by
+Mukherjee  R., Chakraborty R.  S. ACM Transactions on Design Automation of Electronics System 29 1-23 (2024)
+
+Practical and Efficient PUF-based Protocol for Authentication and Key Agreement in IoT
+by
+Manivannan S., Chakraborty R.  S., Chakrabarti I. , Rangasamy J. IEEE Embedded Systems Letters 16 118-121 (2024)
+
+Latent RAGE: Randomness Assessment using Generative Entropy Models
+by
+Pratihar K., Chakraborty R.  S., Mukhopadhyay D. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 43 3503-3514 (2024)
+
+CAPUF: Design of a configurable circular arbiter PUF with enhanced security and hardware efficiency
+by
+Mahalat M. M., Subba S. , Mondal A. , Sikdar B.  K., Chakraborty R.  S., Sen B. Integration 95 102-113 (2024)
+
+Enhancing SRAM-Based PUF Reliability Through Machine Learning-Aided Calibration Techniques
+by
+Pratihar K., Chatterjee S. , Chakraborty R.  S., Mukhopadhyay D. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 43 3491-3502 (2024)
+
+Attacks on Recent DNN IP Protection Techniques and Their Mitigation
+by
+Mukherjee R., Chakraborty R.  S. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 42 3642-3650 (2023)
+
+Birds of the Same Feather Flock Together: A Dual-Mode Circuit Candidate for Strong PUF-TRNG Functionalities
+by
+Pratihar K., Chatterjee U. , Alam M. , Chakraborty R.  S., Mukhopadhyay D. IEEE Transactions on Computers 72 1636-1651 (2023)
+
+An image forensic technique based on JPEG ghosts
+by
+Singh D., Singh P., Jena R., Chakraborty R.S. Multimedia Tools and Applications 82 14153-14169 (2023)
+
+A Novel Physical Unclonable Function based on Hybrid Current Mirror
+by
+Gisha C. G., Chakraborty A.  S., Chakraborty R.  S., Jose B.  A., Mathew J. Journal of Hardware and Systems Security 7 125-137 (2023)
+
+Image splicing detection with principal component analysis generated low-dimensional homogeneous feature set based on local binary pattern and support vector machine
+by
+Das D., Naskar R., Chakraborty R.S. Multimedia Tools and Applications 82 25847-25864 (2023)
+
+A shared page-aware machine learning assisted method for predicting and improving multi-level cell NAND flash memory life expectancy
+by
+Santikellur P., Buddhanoy M., Sakib S., Ray B., Chakraborty R.S. Microelectronics Reliability 140 114867-114865 (2023)
+
+Implementation, Characterization and Application of Path Changing Switch based Arbiter PUF on FPGA as a lightweight Security Primitive for IoT
+by
+Mahalat M.H., Mandal S., Mondal A., Sen B., Chakraborty R.S. ACM Transactions on Design Automation of Electronic Systems 27 1-26 (2022)
+
+Novel Hardware Trojan Attack on Activation Parameters of FPGA-Based DNN Accelerators
+by
+Mukherjee R., Chakraborty R.S. IEEE Embedded Systems Letters 14 131-134 (2022)
+
+A comprehensive survey of physical and logic testing techniques for Hardware Trojan detection and prevention
+by
+Mukherjee R., Rajendran S.R., Chakraborty R.S. Journal of Cryptographic Engineering 12 495-522 (2022)
+
+Correlation Integral based Intrinsic Dimension: a Deep Learning Assisted Empirical Metric to Estimate the Robustness of Physically Unclonable Functions to Modeling Attacks
+by
+Santikellur P., Chakraborty R.S. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems  - (2021)
+
+Binary decision diagram-based synthesis technique for improved mapping of Boolean functions inside memristive crossbar-slices
+by
+Chakraborty A., Maurya V., Prasad S., Gupta S., Chakraborty R.S., Rahaman H. IET Computers and Digital Techniques 15 112-124 (2021)
+
+3PAA: A Private PUF Protocol for Anonymous Authentication
+by
+Chaterjee U., Mukhopadhyay D., Chakraborty R.S. IEEE Transactions on Information Forensics and Security 16 756-769 (2021)
+
+ORACALL: An Oracle-Based Attack on Cellular Automata Guided Logic Locking
+by
+Saha A., Banerjee H., Chakraborty R.S., Mukhopadhyay D. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 40 2445-2454 (2021)
+
+A Computationally Efficient Tensor Regression Network based Modeling Attack on XOR Arbiter PUF and its Variants
+by
+Santikellur P., Chakraborty R.S. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 40 1197-1206 (2021)
+
+A Conditionally Chaotic Physically Unclonable Function Design Framework with High Reliability
+by
+Chattopadhyay S., Santikellur P. , Chakraborty R.  S., Mathew J. , Ottavi M. ACM Transactions on Design Automation of Electronic Systems 26 1-24 (2021)
+
+Probabilistic Hardware Trojan Attacks on Multiple Levels of Reconfigurable Network Infrastructure
+by
+Mukherjee R., Govindan V. , Koteshwara S. , Das A. , Parhi K.  K., Chakraborty R.  S. Journal of Hardware and Systems Security 4 343-360 (2020)
+
+Hardware Obfuscation and Logic Locking: A Tutorial Introduction
+by
+Hoque T., Chakraborty R.S., Bhunia S. IEEE Design and Test 37 59-77 (2020)
+
+HTRNG: High Throughput True Random Number Generator using Memristor
+by
+Rai V. K., Tripathy S. , Chakraborty R.  S., Mathew J. IEEE VLSI Circuits & Systems Letter 6 1-12 (2020)
+
+Toward Optimal Prediction Error Expansion-Based Reversible Image Watermarking
+by
+Roy A., Chakraborty R.S. IEEE Transactions on Circuits and Systems for Video Technology 30 2377-2390 (2020)
+
+Machine Learning Assisted PUF Calibration for Trustworthy Proof of Sensor Data in IoT
+by
+Chatterjee U., Chatterjee S., Mukhopadhyay D., Chakraborty R.S. ACM Transactions on Design Automation of Electronic Systems 25 1-32 (2020)
+
+Recycled and Remarked Counterfeit Integrated Circuit Detection by Image-Processing-Based Package Texture and Indent Analysis
+by
+Ghosh P., Chakraborty R.S. IEEE Transactions on Industrial Informatics 15 1966-1974 (2019)
+
+Building PUF Based Authentication and Key Exchange Protocol for IoT Without Explicit CRPs in Verifier Database
+by
+Chatterjee U., Govindan V., Sadhukhan R., Mukhopadhyay D., Chakraborty R.S., Mahata D., Prabhu M.M. IEEE Transactions on Dependable and Secure Computing 16 424-437 (2019)
+
+A Robust Residual Dense Neural Network for Countering Antiforensic Attack on Median Filtered Images
+by
+Tariang D.B., Chakraborty R.S., Naskar R. IEEE Signal Processing Letters 26 1132-1136 (2019)
+
+Automated Defective Pin Detection for Recycled Microelectronics Identification
+by
+Ghosh P., Bhattacharyay A. , Forte D. , Chakraborty R.  S. Journal of Hardware and Systems Security 3 250-260 (2019)
+
+A Hardware Trojan Attack on FPGA based Cryptographic Key Generation: Impact and Detection
+by
+Govindan V., Chakraborty R.  S., Santikellur P. , Chaudhary A.  K. Journal of Hardware and Systems Security 2 225-239 (2018)
+
+A Multiplexer-Based Arbiter PUF Composition with Enhanced Reliability and Security
+by
+Sahoo D.P., Mukhopadhyay D., Chakraborty R.S., Nguyen P.H. IEEE Transactions on Computers 67 403-417 (2018)
+
+Customized Instructions for Protection Against Memory Integrity Attacks
+by
+Basu Roy D., Alam M., Bhattacharya S., Govindan V., Regazzoni F., Chakraborty R.S., Mukhopadhyay D. IEEE Embedded Systems Letters 10 91-94 (2018)
+
+An Improved DCM-based Tunable True Random Number Generator for Xilinx FPGA
+by
+Johnson A. P., Chakraborty R.  S., Mukhopadhyay D. IEEE Transactions on Circuits and Systems-II 64 452-456 (2017)
+
+A PUF based Secure Communication Protocol for IoT
+by
+Chatterjee U., Chakraborty R.  S., Mukhopadhyay D. ACM Transactions on Embedded Computing Systems 16 1-25 (2017)
+
+Remote Dynamic Partial Reconfiguration: A Threat to Internet-of-Things and Embedded Security Applications
+by
+Johnson A. P., Patranabis S. , Chakraborty R.  S., Mukhopadhyay D. Microprocessors and Microsystems 52 131-144 (2017)
+
+A Flexible Online Checking Technique to Enhance Hardware Trojan Horse Detectability by Reliability Analysis
+by
+Chakraborty R. S., Pagliarini S. , Mathew J. , R. S.  R., M. N.  D. IEEE Transaction on Emerging Topics in Computing 5 260-270 (2017)
+
+Security Analysis of Arbiter PUF and its Lightweight Compositions under Predictability Tests
+by
+Nguyen P. H., Sahoo D.  P., Chakraborty R.  S., Mukhopadhyay D. ACM Transactions on Design Automation of Electronic Systems 22 1-28 (2017)
+
+Binary Decision Diagram Assisted Modeling of FPGA-based Physically Unclonable Function by Genetic Programming
+by
+Chakraborty R. S., Jeldi R.  R., Saha I. , Mathew J. IEEE Transactions on Computers 66 971-981 (2017)
+
+Low Cost Memristor Associative Memory Design for Full and Partial Matching Applications
+by
+Yang Y., Mathew J. , Chakraborty R.  S., Ottavi M. , Pradhan D.  K. IEEE Transactions on Nanotechnology 15 527-538 (2016)
+
+Theory and Application of Delay Constraints in Arbiter PUF
+by
+Chatterjee U., Chakraborty R.  S., Mukhopadhyay D. ACM Transactions on Embedded Computing Systems 15 10:1-10:20 (2016)
+
+A Technique to Evaluate Upper Bounds on Performance of Pixel-Prediction based Reversible Watermarking Algorithms
+by
+Naskar R., Chakraborty R.  S. Journal of Signal Processing Systems 82 373-389 (2016)
+
+A Case of Lightweight PUF Constructions: Cryptanalysis and Machine Learning Attacks
+by
+Sahoo D. P., Nguyen P.  H., Mukhopadhyay D. , Chakraborty R.  S. IEEE Transactions on Computer-aided Design of Integrated Circuits and Systems 34 1334-1343 (2015)
+
+A Novel Memristor based Hardware Security Primitive
+by
+Mathew J., Chakraborty R.  S., Yang Y. , Sahoo D.  P., Pradhan D.  K. ACM Transactions on Embedded Computing Systems 14 1-20 (2015)
+
+A Novel Memristor based Physically Unclonable Function
+by
+Mathew J., Chakraborty R.  S., Yang Y. , Sahoo D.  P., Pradhan D.  K. Integration, the VLSI Journal 51 37-45 (2015)
+
+A PUF-enabled Secure Architecture for FPGA-based IoT Applications
+by
+Johnson A. P., Chakraborty R.  S., Mukhopadhyay D. IEEE Transactions on Multi-scale Computing Systems 1 110-122 (2015)
+
+A Generalized Tamper Localization Approach for Reversible Watermarking Algorithms
+by
+R. Naskar and R. S. Chakraborty ACM Transactions on Multimedia Computing Communications and Applications 9 19:1-19:22 (2013)
+
+Hardware Trojan Detection by Multiple-Parameter Side-Channel Analysis
+by
+S. Narasimhan, D. Du, R. S. Chakraborty, S. Paul, F. Wolff, C. Papachristou, K. Roy and S. Bhunia IEEE Transactions on Computers 62 2183-2195 (2013)
+
+Hardware Trojan Insertion by Direct Modification of FPGA Configuration Bitstream
+by
+Chakraborty R. S., Saha I. , Palchaudhuri A. , Naik G.  K. IEEE Design & Test of Computers 30 45-54 (2013)
+
+Histogram Bin Shifting based Reversible Watermarking for Color Images
+by
+Naskar R., Chakraborty R.  S. IET Image Processing 7 99-110 (2013)
+
+Partial Bitstream Protection for Low-cost FPGAs with PUFs, Obfuscation & DPSR-LD
+by
+Goren S., Ozkurt O. , Ugurdag H.  F., Chakraborty R.  S., Mukhopadhyay D. Computers and Electrical Engineering 39 386-397 (2013)
+
+Performance of Reversible Digital Image Watermarking under Error-prone Data Communication: a Simulation-based Study
+by
+Naskar R., Chakraborty R.  S. IET Image Processing 6 728-737 (2012)
+
+Reversible Watermarking Utilizing Weighted Median-based Prediction
+by
+Naskar R., Chakraborty R.  S. IET Image Processing 6 507-520 (2012)
+
+Hardware IP Protection During Evaluation using Embedded Sequential Trojan
+by
+Narasimhan S., Chakraborty R.  S., Bhunia S. IEEE Design & Test of Computers 29 70-79 (2012)
+
+Security Against Hardware Trojan Attacks Using Key-based Design Obfuscation
+by
+Chakraborty R. S., Bhunia S. Journal of Electronic Testing:Theory and Applications 27 767-785 (2011)
+
+HARPOON: A SoC Design Methodology for Hardware Protection through Netlist Level Obfuscation
+by
+Chakraborty R. S., Bhunia S. IEEE Transactions on Computer-aided Design of Integrated Circuits and Systems 28 1493-1502 (2009)
+
+A Study of Asynchronous Design Methodology for Robust CMOS-Nano Hybrid System Design
+by
+Chakraborty R. S., Bhunia S. ACM Journal of Emerging Technologies in Computing Systems 5 1-22 (2009)
+
+Low-Power Hybrid CMOS-NEMS FPGA: Circuit Level Analysis and Defect-Aware Mapping
+by
+Chakraborty R. S., Paul S. , Zhou Y. , Bhunia S. IET Computers and Digital Techniques 3 609-624 (2009)
+
+Hybridization of CMOS with CNT-Based Nano Electromechanical Switch for Low Leakage and Robust Circuit Design Using Nanoscaled CMOS Devices
+by
+Chakraborty R. S., Narasimhan S. , Bhunia S. IEEE Transactions on Circuits and Systems-I 54 2480-2488 (2007)
+
+Conferences
+
+Security Vulnerabilities in AI Hardware: Threats and Countermeasures
+by
+Mukherjee R., Swaroopa S., Chakraborty R.S. Proceedings of the Asian Test Symposium  - (2024)
+
+Design, Implementation and Characterization of a Novel Robust-by-Construction Arbiter PUF Circuit on Xilinx FPGAs
+by
+Balijabudda V.S., Chakrabarti I., Chakraborty R.S. Proceedings of the Asian Test Symposium  - (2024)
+
+Spam Detection Using Machine Learning
+by
+Anukool, Chauhan V.V., Arvindhan M., Chakraborty R.S., Chakraborty G.S. Proceedings - IEEE 2024 1st International Conference on Advances in Computing, Communication and Networking, ICAC2N 2024  144-148 (2024)
+
+A Study on Effects of Synthetic Data for Predicting the Remaining Useful Life of Aluminium Electrolytic Capacitors Using Bagging-Based Ensemble Learning
+by
+Bhattacharyya A., Srijith K., Behera R.P., Dasgupta A., Chakraborty R.S. Lecture Notes in Networks and Systems 893 549-564 (2024)
+
+Linear and Non-Linear Filter-based Counter-Forensics Against Image Splicing Detection
+by
+Das D., Bhunia B., Naskar R., Chakraborty R.S. Communications in Computer and Information Science 1776 CCIS 261-275 (2023)
+
+Diode-Triode Current Mirror Inverter PUF: A Novel Mixed-Signal Low Power Analog PUF
+by
+Gisha C.G., Chakraborty A.S., Chakraborty R.S., Jose B.A., Mathew J. Midwest Symposium on Circuits and Systems  1132-1136 (2023)
+
+Theoretical Enumeration of Deployable Single-Output Strong PUF Instances Based on Uniformity and Uniqueness Constraints
+by
+Balijabudda V.S., Acharya K., Chakraborty R.S., Chakrabarti I. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14424 LNCS 77-87 (2023)
+
+A Study on Effects of Synthetic Data for Predicting the Remaining Useful Life of Aluminium Electrolytic Capacitors Using Bagging-Based Ensemble Learning
+by
+Bhattacharyya A., Srijith K. , Behera R.  P., Dasgupta A. , Chakraborty R.  S. Advances in Data-Driven Computing and Intelligent Systems  - (2023)
+
+DIP Learning on CAS-Lock: Using Distinguishing Input Patterns for Attacking Logic Locking
+by
+Saha A., Chatterjee U., Mukhopadhyay D., Chakraborty R.S. Proceedings of the 2022 Design, Automation and Test in Europe Conference and Exhibition, DATE 2022  688-693 (2022)
+
+Linear and Non-Linear Filter-based Counter-Forensics Against Image Splicing Detection
+by
+Das D., Naskar R. , Chakraborty R.  S. International Conference on Computer Vision & Image Processing  - (2022)
+
+Revisiting Logic Obfuscation Using Cellular Automata
+by
+Saha A., Banerjee H. , Chakraborty R.  S., Mukhopadhyay D. Asian Symposium on Cellular Automata Technology  - (2022)
+
+APUF-BNN: An Automated Framework for Efficient Combinational Logic Based Implementation of Arbiter PUF through Binarized Neural Network
+by
+Santikellur P., Mukherjee R., Chakraborty R.S. Proceedings of the ACM Great Lakes Symposium on VLSI, GLSVLSI  89-94 (2021)
+
+Design and Analysis of Logic Locking Techniques
+by
+Saha A., Mukhopadhyay D., Chakraborty R.S. IEEE/IFIP International Conference on VLSI and System-on-Chip, VLSI-SoC 2021-October - (2021)
+
+SoK: Physical and Logic Testing Techniques for Hardware Trojan Detection
+by
+Rajendran S.R., Mukherjee R., Chakraborty R.S. ASHES 2020 - Proceedings of the 4th ACM Workshop on Attacks and Solutions in Hardware Security  103-116 (2020)
+
+Malware Classification through Attention Residual Network based Visualization
+by
+Tariang D.B., Birudaraju S.C., Naskar R., Khare V., Chakraborty R.S. Proceedings of the 2020 Asian Hardware Oriented Security and Trust Symposium, AsianHOST 2020  - (2020)
+
+Stupify: A Hardware Countermeasure of KRACKs in WPA2 using Physically Unclonable Functions
+by
+Chatterjee U., Sadhukhan R. , Mukhopadhyay D. , Chakraborty R.  S., Mahata D. , Prabhu M. The WEB Conference  217-221 (2020)
+
+Automated Detection and Localization of Counterfeit Chip Defects by Texture Analysis in Infrared (IR) Domain
+by
+Ghosh P., Botero U.J., Ganji F., Woodard D., Chakraborty R.S., Forte D. Proceedings of the 2020 IEEE International Conference on Physical Assurance and Inspection on Electronics, PAINE 2020  - (2020)
+
+Optimized Multi-Layer Hierarchical Network Intrusion Detection System with Genetic Algorithms
+by
+Santikellur P., Haque T., Al-Zewairi M., Chakraborty R.S. 2019 2nd International Conference on New Trends in Computing Sciences, ICTCS 2019 - Proceedings  - (2019)
+
+A Computationally Efficient Tensor Regression Network based Modeling Attack on XOR APUF
+by
+Santikellur P., Lakshya, Prakash S.R., Chakraborty R.S. 2019 Asian Hardware Oriented Security and Trust Symposium, AsianHOST 2019  - (2019)
+
+Cyclic beneÅ¡ network based logic encryption for mitigating SAT-based attacks
+by
+Chattopadhyay S., Chakraborty R.S. Proceedings - 2019 IEEE International Conference on Computer Design, ICCD 2019  567-575 (2019)
+
+Cyclic Bene  Network based Logic Encryption for Mitigating SAT-Based Attacks
+by
+Chattopadhyay S., Chakraborty R.  S. IEEE International Conference on Computer Design (ICCD)  - (2019)
+
+Machine Learning Assisted Accurate Estimation of Usage Duration and Manufacturer for Recycled and Counterfeit Flash Memory Detection
+by
+Chattopadhyay S., Kumari P., Ray B., Chakraborty R.S. Proceedings of the Asian Test Symposium 2019-December 49-54 (2019)
+
+ProTro: A Probabilistic Counter based Hardware Trojan Attack on FPGA based MACSec enabled Ethernet Switch
+by
+Govindan V., Koteshwara S. , Das A. , Parhi K.  K., Chakraborty R.  S. International Conference on Security, Privacy and Applied Cryptographic Engineering (SPACE)  - (2019)
+
+PUFSSL: An OpenSSL Extension for PUF based Authentication
+by
+Chatterjee U., Sadhukhan R., Govindan V., Mukhopadhyay D., Chakraborty R.S., Pati S., Mahata D., Prabhu M.M. International Conference on Digital Signal Processing, DSP 2018-November - (2019)
+
+Design of a Chaotic Oscillator based Model Building Attack Resistant Arbiter PUF
+by
+Balijabudda V.S., Thapar D., Santikellur P., Chakraborty R.S., Chakrabarti I. 2019 Asian Hardware Oriented Security and Trust Symposium, AsianHOST 2019  - (2019)
+
+United we stand: A threshold signature scheme for identifying outliers in PLCs
+by
+Chatterjee U., Santikellur P., Sadhukhan R., Govindan V., Mukhopadhyay D., Chakraborty R.S. Proceedings - Design Automation Conference  - (2019)
+
+United We Stand: A Threshold Signature Scheme for Identifying Outliers in PLCs (short-paper)
+by
+Chatterjee U., Santikellur P. , Sadhukhan R. , Govindan V. , Mukhopadhyay D. , Chakraborty R.  S. Design Automation Conference  1-2 (2019)
+
+Revisiting the Security of LPN based RFID Authentication Protocol and Potential Exploits in Hardware Implementations
+by
+Bagadia K., Chatterjee U. , Roy D.  B., Mukhopadhyay D. , Chakraborty R.  S. International Conference on Security, Privacy and Applied Cryptographic Engineering (SPACE)  214-230 (2019)
+
+Automated Framework for Unsupervised Counterfeit Integrated Circuit Detection by Physical Inspection
+by
+Ghosh P., Ganji F. , Forte D. , Woodard D.  L., Chakraborty R.  S. IEEE International Conference on Physical Assurance and Inspection of Electronics (PAINE)  - (2019)
+
+Copy move forgery detection with similar but genuine objects
+by
+Roy A., Konda A., Chakraborty R.S. Proceedings - International Conference on Image Processing, ICIP 2017-September 4083-4087 (2018)
+
+PUFSSL: An OpenSSL Extension for PUF based Authentication
+by
+Chatterjee U., Sadhukhan R. , Govindan V. , Mukhopadhyay D. , Chakraborty R.  S., Pati S. , Mahata D. , Prabhu M.  M. IEEE International Conference on Digital Signal Processing (DSP 2018)  1-5 (2018)
+
+Trustworthy proofs for sensor data using FPGA based physically unclonable functions
+by
+Chatterjee U., Sahoo D.P., Mukhopadhyay D., Chakraborty R.S. Proceedings of the 2018 Design, Automation and Test in Europe Conference and Exhibition,  DATE 2018 2018-January 1504-1507 (2018)
+
+Trustworthy Proofs for Sensor Data using FPGA based Physically Unclonable Functions
+by
+Chatterjee U., Sahoo D.  P., Mukhopadhyay D. , Chakraborty R.  S. Design, Automation and Test in Europe (DATE)  1504-1507 (2018)
+
+DFARPA: Di erential fault attack resistant physical design automation.
+by
+Khairallah M.,  Sadhukhan R. , Samanta R. , Breier J. , Bhasin S. , Chattopadhyay A. , Chakraborty R.  S., Mukhopadhyay D. DATE 2018  1171-1172 (2018)
+
+DFARPA: Differential fault attack resistant physical design automation
+by
+Khairallah M., Sadhukhan R., Samanta R., Breier J., Bhasin S., Chakraborty R.S., Chattopadhyay A., Mukhopadhyay D. Proceedings of the 2018 Design, Automation and Test in Europe Conference and Exhibition,  DATE 2018 2018-January 1171-1174 (2018)
+
+Differential Fault Attack Resistant Physical Design Automation
+by
+Khairallah M., Sadhukhan R. , Samanta R. , Breier J. , Bhasin S. , Chakraborty R.  S., Chattopadhyay A. , Mukhopadhyay D. Design, Automation and Test in Europe (DATE)  - (2018)
+
+Discrete cosine transform residual feature based filtering forgery and splicing detection in JPEG images
+by
+Roy A., Tariang D.B., Chakraborty R.S., Naskar R. IEEE Computer Society Conference on Computer Vision and Pattern Recognition Workshops 2018-June 1633-1641 (2018)
+
+Copy Move Forgery Detection with Similar but Genuine Objects
+by
+Roy A., Konda A. , Chakraborty R.  S. IEEE International Conference on Image Processing (ICIP)  4083-4087 (2017)
+
+Counterfeit IC Detection By Image Texture Analysis
+by
+Ghosh P., Chakraborty R.  S. Euromicro Conference on Digital System Design (DSD)  283-286 (2017)
+
+Automated JPEG forgery detection with correlation based localization
+by
+Tariang D. B., Roy A. , Chakraborty R.  S., Naskar R. IEEE International Conference on Multimedia Expo Workshops (ICMEW)  226-231 (2017)
+
+Side Channel Evaluation of PUF-Based Pseudorandom Permutation
+by
+Sahoo D. P., Nguyen P.  H., Roy D.  B., Mukhopadhyay D. , Chakraborty R.  S. Euromicro Conference on Digital System Design (DSD)  237-243 (2017)
+
+Camera Source Identification Using Discrete Cosine Transform Residue Features and Ensemble Classifier
+by
+Roy A., Chakraborty R.  S., Sameer U. , Naskar R. IEEE Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)  1848-1854 (2017)
+
+Testability based Metric for Hardware Trojan Vulnerability Assessment
+by
+Saha S., Chakraborty R.  S., Mukhopadhyay D. EUROMICRO Digital System Design Conference (DSD)  - (2016)
+
+Testability based Metric for Hardware Trojan Vulnerability Assessment,
+by
+Saha S., Chakraborty R.  S., Mukhopadhyay D. 19th Euromicro Conference on Digital Systems Design (DSD) 2016  - (2016)
+
+Remote Dynamic Clock Reconfiguration based Attacks on Internet of Things Applications
+by
+Johnson A. P., Patranabis S. , Chakraborty R.  S., Mukhopadhyay D. EUROMICRO Digital System Design Conference (DSD)  - (2016)
+
+Memristor based Arbiter PUF: Cryptanalysis Threat and its Mitigation
+by
+Chatterjee U., Chakraborty R.  S., Mathew J. , Pradhan D.  K. International Conference on VLSI Design (VLSID)  - (2016)
+
+SmashClean: A Hardware level mitigation to stack smashing attacks in OpenRISC
+by
+Alam M., Basu Roy D. , Bhattacharya S. , Govindan V. , Chakraborty R.  S., Mukhopadhyay D. ACM/IEEE International Conference on Formal Methods and Models for System Design (MEMOCODE)  - (2016)
+
+Cryptanalysis of Robust Ring Oscillator PUF with Enhanced Challenge-Response Set
+by
+Nguyen P. H., Sahoo D.  P., Chakraborty R.  S., Mukhopadhyay D. Design, Automation and Test in Europe (DATE)  - (2015)
+
+Towards Ideal Arbiter PUF Design on Xilinx FPGA: a Practitioner's Perspective
+by
+Sahoo D. P., Chakraborty R.  S., Mukhopadhyay D. EUROMICRO Digital System Design Conference (DSD)  - (2015)
+
+Automated Design of High Performance Integer Arithmetic Cores on FPGA
+by
+Palchaudhuri A., Chakraborty R.  S. EUROMICRO Digital System Design Conference (DSD)  - (2015)
+
+Highly Compact Automated Implementation of Linear CA on FPGAs
+by
+Palchaudhuri A., Chakraborty R.  S., Salman M. , Kardas S. , Mukhopadhyay D. ACRI 2014  388-397 (2014)
+
+Composite PUF: A new design paradigm for Physically Unclonable Functions on FPGA.
+by
+Sahoo D., Saha S. , Mukhopadhyay D. , Chakraborty R.  S.,  Kapoor H. HOST 2014  - (2014)
+
+Fault attack on AES via hardware Trojan insertion by dynamic partial recon guration of FPGA over ethernet
+by
+Johnson A., Saha S. , Chakraborty R.  S., Mukhopadhyay D. WESS 2014  - (2014)
+
+Design of Low Area-overhead Ring Oscillator PUF with Large Challenge Space
+by
+Sahoo D. P., Mukhopadhyay D. , Chakraborty R.  S. International Conference on Reconfigurable Computing and FPGAs (ReConFig)  - (2013)
+
+E ect of Malicious Hardware Logic on Circuit Reliability
+by
+Burman S., Palchaudhuri A. , Chakraborty R.  S., Mukhopadhyay D. VDAT 2012  - (2012)
+
+Multi-level Attack: an Emerging Threat Model for Cryptographic Hardware
+by
+Ali S. S., Mukhopadhyay D. , Chakraborty R.  S., Bhunia S. Design, Automation and Test in Europe (DATE)  - (2011)
+
+Multilevel Attack: an Emerging Threat Model for Cryptographic Hardware
+by
+Ali S., Chakraborty R.  S., Mukhopadhyay D. , Bhunia S. DATE (Design, Automation and Test in Europe)  - (2011)
+
+RTL Hardware IP Protection Using Key-Based Control and Data Flow Obfuscation
+by
+Chakraborty R. S., Bhunia S. International Conference on VLSI Design (VLSID)  - (2010)
+
+Security Against Hardware Trojan Through a Novel Application of Design Obfuscation
+by
+Chakraborty R. S., Bhunia S. IEEE/ACM International Conference on Computer-aided Design (ICCAD)  - (2009)
+
+Hardware Protection and Authentication Through Netlist-level Obfuscation
+by
+Chakraborty R. S., Bhunia S. International Conference on Computer-aided Design (ICCAD)  - (2008)
+
+Towards Trojan-Free Trusted ICs: Problem Analysis and Detection Scheme
+by
+Wolff F. G., Bhunia S. , Papachristou C. , Chakraborty R.  S. Design, Automation and Test in Europe (DATE)  - (2008)
+
+Analysis and Robust Design of Diode-Resistor Based Nanoscale Crossbar PLA Circuits
+by
+Chakraborty R. S., Paul S. , Bhunia S. International Conference on VLSI Design (VLSID)  - (2008)
+
+Symposium
+
+(Short Paper) Breaching the Gap: Modelling SRAM-PUFs via Side-Channel Signatures
+by
+Pratihar K., Chatterjee S. , Chakraborty R.  S., Mukhopadhyay D. IEEE/ACM Great Lakes Symposium on VLSI  - (2024)
+
+(Invited Paper) Security Vulnerabilities in AI Hardware: Threats and Countermeasures
+by
+Mukherjee R., Swaroopa S. , Chakraborty R.  S. IEEE Asian Test Symposium (ATS) 2024  - (2024)
+
+Machine Learning Assisted Accurate Estimation of Usage Duration and Manufacturer for Recycled and Counterfeit Flash Memory Detection
+by
+Chattopadhyay S., Kumari P. , Ray B. , Chakraborty R.  S. IEEE Asian Test Symposium (ATS)  - (2019)
+
+Design of a Chaotic Oscillator based Model Building Attack Resistant Arbiter PUF
+by
+Balijabudda V. S., Thapar D. , Santikellur P. , Chakraborty R.  S., Chakrabarti I. IEEE Asian Hardware Oriented Security and Trust Symposium (AsianHOST)  - (2019)
+
+Automated Detection of Pin Defects on Counterfeit Microelectronics
+by
+Ghosh P., Forte D. , Woodard D.  L., Chakraborty R.  S. International Symposium for Testing and Failure Analysis (ISTFA)  - (2018)
+
+Composite PUF: A New Design Paradigm for Physically Unclonable Functions on FPGA
+by
+Sahoo D. P., Saha S. , Mukhopadhyay D. , Chakraborty R.  S., Kapoor H. IEEE International Symposium on Hardware-Oriented Security and Trust (HOST)  - (2014)
+
+Lossless Secret Image Sharing based on Generalized LSB Replacement
+by
+Naskar R., Chakraborty R.  S. ACM Research in Applied Computation Symposium (RACS)  - (2012)
+
+TeSR: A Robust Temporal Self-Referencing Approach for Hardware Trojan Detection
+by
+Narasimhan S., Wang X. , Du D. , Chakraborty R.  S., Bhunia S. IEEE International Symposium on Hardware Oriented Security and Trust (HOST)  - (2011)
+
+Testability of Cryptographic Hardware and Detection of Hardware Trojans
+by
+Mukhopadhyay D., Chakraborty R.  S. IEEE Asian Test Symposium (ATS)  - (2011)
+
+Multiple-parameter Side-channel Analysis: a Non-invasive Hardware Trojan Detection Approach
+by
+Narasimhan S., Du D. , Chakraborty R.  S., Paul S. , Wolff F. , Papachristou C. , Roy K. , Bhunia S. IEEE International Symposium on Security and Trust (HOST)  - (2010)
+
+VIm-Scan: A Low Overhead Scan Design Approach for Protection of Secret Key in Scan-Based Secure Chips
+by
+Paul S., Chakraborty R.  S., Bhunia S. IEEE VLSI Test Symposium (VTS)  - (2007)
+
+Defect-Aware Configurable Computing in Nano-crossbar Fabric for Improved Yield
+by
+Paul S., Chakraborty R.  S., Bhunia S. IEEE International On-Line Testing Symposium (IOLTS)  - (2007)
+
+Book
+
+Deep Learning for Computational Problems in Hardware Security: Modelling Attacks on Strong Physically Unclonable Function Circuits
+by
+Santikellur P., Chakraborty R.  S.   - (2023)
+
+Digital Image Forensics - Theory and Implementation
+by
+Roy A., Dixit R. , Naskar R. , Chakraborty R.  S.   - (2019)
+
+High Performance Integer Arithmetic Circuit Design on FPGA: Architecture, Implementation and Design Automation
+by
+Palchaudhuri A., Chakraborty R.  S.   - (2016)
+
+Hardware Security: Design, Threats and Safeguards
+by
+Mukhopadhyay D., Chakraborty R.  S. Hardware Security: Design, Threats and Safeguards  - (2014)
+
+Reversible Digital Watermarking: Theory and Practices
+by
+Naskar R., Chakraborty R.  S. Reversible Digital Watermarking: Theory and Practices  - (2014)
+
+Book Chapter/Section
+
+Online checkers to detect hardware trojans in AES hardware accelerators
+by
+Rajendran S.R., Chakraborty R.S. VLSI and Hardware Implementations using Modern Machine Learning Methods  41-52 (2022)
+
+Hardware IP Protection Using Register Transfer Level Locking and Obfuscation of Control and Data Flow
+by
+Santikellur P., Chakraborty R.  S., Bhunia S. Behavioral Synthesis for Hardware Security  57-69 (2022)
+
+Hardware Security in the Context of Internet of Things: Challenges and Opportunities
+by
+Santikellur P., Chakraborty R.  S., Mathew J. Internet of Things and Secure Smart Environments: Success and Pitfalls  299-362 (2020)
+
+Fault-Tolerant Implementations of Physically Unclonable Functions on FPGA
+by
+Sahoo D. P., Bag A. , Patranabis S. , Mukhopadhyay D. , Chakraborty R.  S. Security and Fault Tolerance in Internet of Things  129-153 (2018)
+
+Logic Testing for Hardware Trojan Detection
+by
+Govindan V., Chakraborty R.  S. The Hardware Trojan War: Attacks, Myths, and Defenses  - (2017)
+
+State Space Obfuscation and its Applications in Hardware Security
+by
+Chakraborty R. S., Bhunia S. Hardware Protection through Obfuscation  - (2017)
+
+RTL IP Protection and Secure SoC Design: a Design Obfuscation based Approach
+by
+Chakraborty R. S., Bhunia S. , Zheng Y. Secure System Design and Trustable Computing  - (2015)
+
+A Fabric Component based Approach to the Architecture and Design Automation of High Performance Integer Arithmetic Circuits on FPGA
+by
+Palchaudhuri A., Chakraborty R.  S. Computational Intelligence in Analog and Mixed-Signal (AMS) and Radio-Frequency (RF) Circuit Design  - (2015)
+
+Reversible Watermarking: Theory and Practice
+by
+Naskar R., Chakraborty R.  S. Case Studies in Secure Computing   Achievements and Trends  - (2014)
+
+Workshop
+
+Classification of Computer Generated and Natural Images based on Efficient Deep Convolutional Recurrent Attention Model
+by
+Tariang D. B., Chakraborty R.  S., Naskar R. , Roy A. , Sengupta P. Computer Vision and Pattern Recognition Workshops (CVPRW)  - (2019)
+
+Discrete  Cosine Transform Residual Feature based Filtering Forgery and Splicing Detection in JPEG Images
+by
+Roy A., Tariang D.  B., Chakraborty R.  S., Naskar R. Computer Vision and Pattern Recognition Workshops (CVPRW)  - (2018)
+
+Fault Tolerant Implementations of Delay-based Physically Unclonable Functions on FPGA
+by
+Sahoo D. P., Patranabis S. , Mukhopadhyay D. , Chakraborty R.  S. Fault Diagnosis and Tolerance in Cryptography (FDTC)  - (2016)
+
+Optimal Distortion Estimation For Prediction Error Expansion Based Reversible Watermarking
+by
+Roy A., Chakraborty R.  S. International Workshop on Digital-forensics and Watermarking (IWDW)  - (2016)
+
+Improved Test Pattern Generation for Hardware Trojan Detection using Genetic Algorithm and Boolean Satisfiability
+by
+Saha S., Chakraborty R.  S., Nuthakki S.  S., Rohilla A. , Mukhopadhyay D. Workshop on Cryptographic Hardware and Embedded Systems (CHES)  - (2015)
+
+A Novel Attack on a FPGA based True random Number Generator
+by
+Johnson A. P., Chakraborty R.  S., Mukhopadhyay D. Workshop on Embedded Systems Security (WESS, part of ACM ESWEEK)  - (2015)
+
+Fault Attack on AES via Hardware Trojan Insertion by Dynamic Partial Reconfiguration of FPGA over Ethernet
+by
+Johnson A. P., Saha S. , Chakraborty R.  S., Mukhopadhyay D. , Goren S. Workshop on Embedded Systems Security (WESS, part of ACM ESWEEK)  - (2014)
+
+Self-referencing: a Scalable Side-channel Approach for Hardware Trojan Detection
+by
+Du D., Narasimhan S. , Chakraborty R.  S., Bhunia S. Workshop on Cryptographic Hardware and Embedded Systems (CHES)  - (2010)
+
+Hardware Trojan: Threats and Emerging Solutions (invited paper)
+by
+Chakraborty R. S., Narasimhan S. , Bhunia S. IEEE International. High Level Design Validation and Test Workshop (HLDVT)  - (2009)
+
+MERO: A Statistical Approach for Hardware Trojan Detection Using Logic Testing
+by
+Chakraborty R. S., Wolff F. , Paul S. , Papachristou C. , Bhunia S. Workshop on Cryptographic Hardware and Embedded Systems (CHES)  - (2009)
+
+Security Through Obscurity: An Approach for Protecting Register Transfer Level Hardware IP
+by
+Chakraborty R. S., Bhunia S. IEEE International Workshop on Hardware Oriented Security and Trust (HOST)  - (2009)
+
+On-Demand Transparency for Improving Hardware Trojan Detectability
+by
+Chakraborty R. S., Paul S. , Bhunia S. IEEE International Workshop on Hardware-Oriented Security and Trust (HOST)  - (2008)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+STUDY OF HADWARE MALWARE VUNERABILITIES & MITIGATION TECHNOLIQUES FOR FPGAS
+HARDWARE SECURITY: ENSURING TRUST IN INTEGRATED CIRCUITS
+Machine learning based model building attacks on PUFs
+Hardware Trojan attack Test bed on FPGA based systems
+High performance reversible watermarking of digital images: Theory, implementation and impact on medical imaging
+Optimize real time encryption performance for high volume storage data traffic by means of software improvements to Linux (IBM SUR Award)
+Hardware Security in the  Context of a Connected World: Threats and Mitigations
+Verification Challenges in Compression & Cryptographic Stacks in Quick Assist Technology
+DeepFake Catcher: Methods to Identify AI Generated Facial Videos and Images
+A Comprehensive Framework for Adversarial Evaluation of Random Number Generators: Theory and Implementation
+Digital Image Forensics in the Context of a Connected India Algorithms and Implementation
+Security Course Development for Intel (R) Unnati Program
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Cyber Security of Power Systems through Design-for Prevention, Real-time Detection and Effective Intervention
+Design and Development of FPGA Implementable Physical Unclonable Function for High Security Authentication Applications
+Design Implementation & Evaluation of Encryption/Decryption Unit for IFF System
+DESIGN OF A CONTROLLER FOR FINITE FIELD DIELD ARITHMETIC ON FPGAS
+Information Security Education and Awareness (ISEA) Project Phase-II
+Next generation secured internet of things (SGDRI)
+Power attacks on stream ciphers and cache memory attacks
+Secure Resource-Constrained Communication Framework for Tactical Networks Using Physically Unclonable Functions (SeRFPUF)
+Securing internet-of-things using unconventional cryptographic techniques
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Akashdeep Saha (2024)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Systematic Design and Efficient Automated Implementation of Secure Logic Locking
+
+
+
+
+
+Anju  P J (2016)
+
+Area of Research:
+Hardware Trojan Evaluation Platform on FPGA
+
+Thesis Title:
+Remote Dynamic Partial Reconfiguration for Emerging IoT Applications: Threats and Countermeasures
+
+
+
+
+
+Diangarti Bhalang Tariang (2022)
+
+Area of Research:
+Digital Image Forensics
+
+Thesis Title:
+Deep Learning-Based Multimedia Forensics and Malware Classification
+
+
+
+
+
+Durga Prasad Sahoo (2017)
+
+Area of Research:
+Machine Learning based Model-building Attacks on Physically Unclonable Functions
+
+Thesis Title:
+Design and Analysis of Secure Physically Unclonable Function Compositions
+
+
+
+
+
+Pranesh S Santikellur (2022)
+
+Area of Research:
+Network Security
+
+Thesis Title:
+Design and Analysis of Machine Learning based Modeling Attacks on Strong Physically Unclonable Functions
+
+
+
+
+
+Ruchira Naskar (2014)
+
+Area of Research:
+Reversible Digital Watermarking
+
+Thesis Title:
+Reversible Watermarking of Digital Images: Algorithms and Implementation
+
+
+
+
+
+Urbi Chatterjee (2020)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Design, Analysis and Implementation of Physically Unclonable Function based Authentication Frameworks for Internet-of-Things
+
+
+
+MS
+Students
+
+
+
+Aniket Roy (2018)
+
+Area of Research:
+Parallel Processing
+
+Thesis Title:
+Multimedia Security Through Reversible Image Watermarking and Digital Image Forensics
+
+
+
+
+
+Ayan Palchaudhuri (2014)
+
+Area of Research:
+FPGA based Hardware Design for Real-time Reversible Watermarking of Digital Images
+
+Thesis Title:
+Architecture and Design Automation of High Performance Integer Arithmetic Soft Cores on Xilinx Field Programmable Gate Arrays
+
+
+
+
+
+Indrasish Saha (2014)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Attacks on FPGA-based System Implementations
+
+
+
+
+
+Pallabi Ghosh (2019)
+
+Area of Research:
+Image Processing for Hardware Security
+
+Thesis Title:
+Counterfeit Integrated Circuit Detection using Image Processing Techniques
+
+
+
+
+
+Sayandeep Saha (2016)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Improved ATPG Techniques and Testability Based Metric for Hardware Trojan Horses
+
+
+
+
+
+Sneha Swaroopa (2025)
+
+Area of Research:
+Hardware Security
+
+Thesis Title:
+Hardware Vulnerability Mitigation and Authentication Approaches for Security-Sensitive Applications
+
+
+
+
+
+Vidya Govindan (2019)
+
+Area of Research:
+Security of IoT and Embedded Systems
+
+Thesis Title:
+FPGA based Hardware Trojan: Design, Implementation and Detection
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

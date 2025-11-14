@@ -1,0 +1,958 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shambhu Sau
+
+
+
+Assistant Professor Grade-I
+
+Electrical Engineering
+
+
+
+
+ssau@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Medium Voltage Drives
+
+Grid integration of renewables
+
+Multilevel Converters
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+The ever-growing demand of electrical energy, depleting fossil fuels and global climate change are the major motivations to use the energy more efficiently than before in tandem with the search for alternative and sustainable energy sources. The electric motor drives are the major consumers of energy and thus their efficiency improvement results in signicant reduction of energy consumption, especially in high-power applications.  On the other side, in order to foster sustainable, low-emission development, many countries like India, China are establishing ambitious large-capacity solar photovoltaic power plant for their electricity supply.  Modular power electronics converters are prefereable in these high power applications to enhance the overall reliability of the system. My research interest includes but are not limited to: (a) Modular Multilevel Converters, (b) Cascaded H-Bridge Converter, (c) Medium  Voltage Drives, (d) Grid Integration of Large Capacity Solar Photovoltaic Plant, (e) Transformerless High Power Converters.
+
+
+
+All Publications
+
+
+Coupled Inductor Based Regenerative Cascaded Multicell Converter for Drives With Multilevel Voltage Operation at Both Input and Output Sides
+by
+Sau S., Nikam S.  P., Fernandes B.  G.  IEEE Transactions on Industrial Electronics 67 147-158 (2019)
+
+Modular Multilevel Converter Based Variable Speed Drive With Reduced Capacitor Ripple Voltage
+by
+Sau S., Fernandes B.  G.  IEEE Transactions on Industrial Electronics 66 3412-3421 (2018)
+
+Modular Transformer-Based Regenerative-Cascaded Multicell Converter for Drives With Multilevel Voltage Operation at Both Input and Output Sides
+by
+Sau S., Karmakar S. , Fernandes B.  G.  IEEE Transactions on Industrial Electronics 65 5313-5323 (2017)
+
+Theoretical Analysis and Comparison of Capacitor Requirement in Modular Converters for Grid Integration of High Power Solar PV
+by
+Sau S., Nair A.  C., Fernandes B.  G.  11th Annual Energy Conversion Congress and Exposition, ECCE 2019  5514-5521 (2019)
+
+Modular multilevel converter based variable speed drives with constant capacitor ripple voltage for wide speed range
+by
+Sau S., Fernandes B.  G.  IECON 2017- 43rd Annual Conference of the IEEE Industrial Electronics Society  2073-2078 (2017)
+
+Reduction of capacitor ripple voltage and current in Modular Multilevel Converter based variable speed drives
+by
+Sau S., Karmakar S. , Fernandes B.  G.  IEEE 3rd International Future Energy Electronics Conference and ECCE Asia (IFEEC 2017 - ECCE Asia)  1451-1456 (2017)
+
+Analysis and reduction of capacitor ripple current in modular multilevel converter for variable speed drives
+by
+Sau S., Fernandes B.  G.  18th European Conference on Power Electronics and Applications (EPE'16 ECCE Europe)  1-10 (2016)
+
+Design of switched reluctance motor based electric drive-train for intra-campus two wheeler
+by
+Nikam S. P., Sau S. , Fernandes B.  G.  IECON 2013 - 39th Annual Conference of the IEEE Industrial Electronics Society  4612-4617 (2013)
+
+Improved Sensorless Operation of Double Inverter Fed Wound Rotor Induction Machine with Seamless Mode Transitions
+by
+Reddy V. V., Aarzoo N. , Poddar G. , Sau S.  IEEE Transaction on Industrial Electronics 70 11078-11086 (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Design and Development of Auxiliary Converter Power Topologies and Associated Software
+BHARAT HEAVY ELECTRICALS LTD
+Design of Power Circuit and Control of BHEL Aux Converters
+Veeral Controls P. Ltd.,
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development and Implementation of Battery Energy Storage
+System for Power Quality Centre
+Ministry of Electronics and Information Technology
+Development and Implementation of Battery Energy Storage System for Power Quality Centre
+CDAC,Ministry of Electronics and Information Technology
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Ananya Nayak
+
+Area of Research:
+Multilevel Converter
+
+
+
+
+
+Guraka Vishnu Vardhan Reddy
+
+Area of Research:
+Medium Voltage Converter
+
+
+
+
+
+Satyam Jha
+
+Area of Research:
+Power Electronics Converter
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+INAE Innovative Student Projec
+
+IBM Bravo, 2008
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+REGENERATIVE CASCADED MULTICELL  CONVERTER (CMC)
+by
+Sau S., Nikam S.  P., Fernandes P.  G.   - (2024)
+
+MODULAR MULTILEVEL CONVERTER
+by
+Sau S., Fernandes P.  G.   - (2023)
+
+Conferences
+
+Coupled Inductor Based Regenerative Cascaded Multicell Converter for Drives with Reduced Transformer VA Rating and DC-link Capacitor
+by
+Jha S., Sau S. IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)  1-6 (2024)
+
+Theoretical Analysis and Comparison of Capacitor Requirement in Modular Converters for Grid Integration of High Power Solar PV
+by
+Sau S., Nair A.  C., Fernandes B.  G. 11th Annual Energy Conversion Congress and Exposition, ECCE 2019  5514-5521 (2019)
+
+Reduction of capacitor ripple voltage and current in Modular Multilevel Converter based variable speed drives
+by
+Sau S., Karmakar S. , Fernandes B.  G. IEEE 3rd International Future Energy Electronics Conference and ECCE Asia (IFEEC 2017 - ECCE Asia)  1451-1456 (2017)
+
+Modular multilevel converter based variable speed drives with constant capacitor ripple voltage for wide speed range
+by
+Sau S., Fernandes B.  G. IECON 2017- 43rd Annual Conference of the IEEE Industrial Electronics Society  2073-2078 (2017)
+
+High-power regenerative cascaded multicell converter with multilevel input and output
+by
+Sau S., Fernandes B.  G. IEEE International Conference on Industrial Technology (ICIT)  305-310 (2016)
+
+Analysis and reduction of capacitor ripple current in modular multilevel converter for variable speed drives
+by
+Sau S., Fernandes B.  G. 18th European Conference on Power Electronics and Applications (EPE'16 ECCE Europe)  1-10 (2016)
+
+Cascaded U-Cell multilevel converter for STATCOM applications
+by
+Sau S., Fernandes B.  G. 17th European Conference on Power Electronics and Applications (EPE'15 ECCE-Europe)  1-9 (2015)
+
+Design of switched reluctance motor based electric drive-train for intra-campus two wheeler
+by
+Nikam S. P., Sau S. , Fernandes B.  G. IECON 2013 - 39th Annual Conference of the IEEE Industrial Electronics Society  4612-4617 (2013)
+
+A new direct torque control method for switched reluctance motor with high torque/ampere
+by
+Sau S., Vandana R. , Fernandes B.  G. IECON 2013- 39th Annual Conference of the IEEE Industrial Electronics Society  2518-2523 (2013)
+
+Journal
+
+Improved Sensorless Operation of Double Inverter Fed Wound Rotor Induction Machine with Seamless Mode Transitions
+by
+Reddy V. V., Aarzoo N. , Poddar G. , Sau S. IEEE Transaction on Industrial Electronics 70 11078-11086 (2023)
+
+Coupled Inductor Based Regenerative Cascaded Multicell Converter for Drives With Multilevel Voltage Operation at Both Input and Output Sides
+by
+Sau S., Nikam S.  P., Fernandes B.  G. IEEE Transactions on Industrial Electronics 67 147-158 (2019)
+
+Modular Multilevel Converter Based Variable Speed Drive With Reduced Capacitor Ripple Voltage
+by
+Sau S., Fernandes B.  G. IEEE Transactions on Industrial Electronics 66 3412-3421 (2018)
+
+Modular Transformer-Based Regenerative-Cascaded Multicell Converter for Drives With Multilevel Voltage Operation at Both Input and Output Sides
+by
+Sau S., Karmakar S. , Fernandes B.  G. IEEE Transactions on Industrial Electronics 65 5313-5323 (2017)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Coupled Inductor Based Modular Multilevel Central Inverter for Large Scale Solar PV Plant with Storage System
+Regenerative Cascaded Multicell Converter based High-Power Drives
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

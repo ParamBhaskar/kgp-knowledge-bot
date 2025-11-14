@@ -1,0 +1,33 @@
+CS60038Course name
+ADVANCES IN OPERATING SYSTEMS DESIGNOffered by
+Computer Science & EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+{{{semester}}}
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Theory and implementation aspects of distributed operating systems. Process
+synchronization in multiprocessing/multiprogramming systems. Inter-process
+communication and co-ordination in large distributed systems. Distributed
+resource management. Fundamentals of real time operating systems. Case studies.
+Information management in distributed systems: security, integrity and
+concurrency problems. Fault tolerance issues. OS issues related to the
+Internet, intranets, pervasive computing, embedded systems, mobile systems and
+wireless networks. Case studies of contemporary operating systems.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+- Class Slides
+
+
+Additional Resources
+
+
+

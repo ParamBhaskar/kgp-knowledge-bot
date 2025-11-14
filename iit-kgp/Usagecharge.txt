@@ -1,0 +1,1111 @@
+html
+
+
+
+
+Custom CSS
+
+
+HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries
+
+WARNING: Respond.js doesn't work if you view the page via file://
+
+[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+	
+	style="background-image:url(assets/images/banner-img.png);  background-position: center top; background-size: 100% 100%;"
+<![endif]
+
+
+
+==============================================================
+
+Preloader - style you can find in spinners.css
+
+==============================================================
+
+
+
+
+
+
+
+==============================================================
+
+Main wrapper - style you can find in pages.scss
+
+==============================================================
+
+
+==============================================================
+
+Topbar header - style you can find in pages.scss
+
+==============================================================
+
+
+
+
+This is for the sidebar toggle which is visible on mobile only
+
+
+==============================================================
+
+Logo
+
+==============================================================
+
+
+Logo icon
+
+
+
+
+
+
+
+
+==============================================================
+
+End Logo
+
+==============================================================
+
+==============================================================
+
+Toggle which is visible on mobile only
+
+==============================================================
+
+
+
+==============================================================
+
+End Logo
+
+==============================================================
+
+
+==============================================================
+
+toggle and nav items
+
+==============================================================
+
+
+
+High Performance Computing Facility
+
+Indian Institute of Technology Kharagpur
+
+
+
+==============================================================
+
+Right side toggle and nav items
+
+==============================================================
+
+
+
+Forms
+
+
+
+Quick Start Guide
+
+
+
+User Support
+
+
+
+
+
+
+==============================================================
+
+End Topbar header
+
+==============================================================
+
+==============================================================
+
+Left Sidebar - style you can find in sidebar.scss
+
+==============================================================
+
+
+Sidebar scroll
+
+
+Sidebar navigation
+
+
+
+
+Home
+
+
+
+
+System Overview
+
+
+
+Param Shakti
+
+
+System Configuration
+
+
+
+
+
+Usage Charges
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/quickGuide"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Quick Start Guide
+                                </span></a>
+                        </li>
+
+
+Using the System
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/quickGuide" ><span
+                                            class="sidebar-link hide-menu">How to Access
+                                        </span></a>
+                                </li>
+
+Accessing the System
+
+
+Job Scheduling
+
+
+Job Submissions
+
+
+Job Scheduling(old)
+
+
+<li class="sidebar-item" ><a class="sidebar-link has-arrow" href= "javascript:void(0)" aria-expanded="false"  ><span
+                                            class="sidebar-item" "sidebar-link"" hide-menu">Job Submissions
+                                        </span></a>
+                                        <ul aria-expanded="true" class="collapse  second-level base-level-line">
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/jobSubmissions"  ><span   class="sidebar-link hide-menu">General Procedure
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/serial"  ><span   class="sidebar-link hide-menu">Serial
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/openmp"  ><span   class="sidebar-link hide-menu">OpenMP
+                                            </span></a>
+                                           </li>
+                                           <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/mpi"  ><span   class="sidebar-link hide-menu">MPI
+                                            </span></a>
+                                           </li>    
+                                           <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/Hybrid"  ><span   class="sidebar-link hide-menu">OpenMP+MPI(Hybrid)
+                                            </span></a>
+                                           </li>
+                                            <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/gpu"  ><span   class="sidebar-link hide-menu">GPU+MPI+OpenMP
+                                            </span></a>
+                                           </li>
+                                        </ul>
+   
+                                </li>
+
+Job Control
+
+
+Slurm Account Coordinator
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/budaalocPolicy"  ><span
+                                            class="sidebar-link hide-menu">Charging Policy
+                                        </span></a>
+                                </li>
+
+Software Available
+
+
+File Transfers
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/storage"  ><span
+                                            class="sidebar-link hide-menu">Storage
+                                        </span></a>
+                                </li>
+
+								<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/gpus"  ><span
+                                            class="sidebar-link hide-menu">Using GPUs
+                                        </span></a>
+                                </li>
+								<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/mpiOpenmp"  ><span
+                                            class="sidebar-link hide-menu">Using MPI/OpenMP
+                                        </span></a>
+                                </li>
+
+
+
+
+Tutorials
+
+
+<li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/useSLURM"  ><span
+                                            class="sidebar-link hide-menu">Using Slurm
+                                        </span></a>
+                                </li>
+
+Application Script Examples
+
+
+MATLAB
+
+
+
+
+<li class="sidebar-item"> <a class="sidebar-link has-arrow" href="javascript:void(0)"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Usage Policies</span></a>
+                            <ul aria-expanded="true" class="collapse  first-level base-level-line">
+                                    <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/userpol"  ><span
+  class="sidebar-link hide-menu">User Guidelines
+                                        </span></a>
+                                </li>
+                                    <li class="sidebar-item"><a href="https://hpc.iitkgp.ac.in/HPCF/pracHPC"  ><span                                          
+  class="sidebar-link hide-menu">Best Practices for HPC
+                                        </span></a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+
+User Guidelines
+
+
+
+Best Practices for HPC
+
+
+
+Publications
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/announcements"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Announcements
+                                </span></a>
+                        </li>
+
+
+HPC Advisory Committee
+
+
+
+
+Virtual Workshop
+
+
+
+BootcampIITKgp
+
+
+
+AppdemoIITKgp
+
+
+WorkshopCDAC
+
+
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/virtualworkshop"
+                                aria-expanded="false"><span
+                                    class="hide-menu">Virtual Workshop
+                                </span></a>
+                        </li>
+
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/supportContact"
+                                aria-expanded="false"><span
+                                    class="hide-menu">User Support
+                                </span></a>
+                        </li>
+
+<li class="sidebar-item"> <a class="sidebar-link" href="https://hpc.iitkgp.ac.in/HPCF/userforms"
+                                aria-expanded="false"><span
+                                    class="hide-menu">User Forms
+                                </span></a>
+                        </li>
+
+
+FAQs
+
+
+
+
+End Sidebar navigation
+
+
+End Sidebar scroll
+
+
+==============================================================
+
+End Left Sidebar - style you can find in sidebar.scss
+
+==============================================================
+
+==============================================================
+
+Page wrapper
+
+==============================================================
+
+
+==============================================================
+
+Container fluid
+
+==============================================================
+
+
+***************************************************************
+
+row
+
+
+
+
+
+Usage Charges
+
+
+
+
+
+(applicable for IIT Kharagpur users only)
+
+Regular account
+
+Internal users will not be charged for the use of the free account (i.e Account:iitkgp_freeq).
+
+High priority account
+
+In addition to the regular free account, PS offers a High Priority account available for a fee. The following usage charges, applicable across four usage bands, have been in effect since August 1, 2022.
+
+
+
+
+CPU Price
+
+
+
+Band
+
+Starting SU
+
+Ending SU
+
+Rupee per SU
+
+Price for maximum use in the band (INR)
+
+
+
+1
+
+0
+
+100,000
+
+0.5
+
+50,000
+
+
+
+2
+
+100,001
+
+500,000
+
+0.25
+
+150,000
+
+
+
+3
+
+500,001
+
+1,000,000
+
+0.1
+
+200,000
+
+
+
+4
+
+1,000,001
+
+10,000,000
+
+0.02
+
+380,000
+
+
+
+GPU Price
+
+
+
+Band
+
+Starting SU
+
+Ending SU
+
+Rupee per SU
+
+Price for maximum use in the band (INR)
+
+
+
+1
+
+0
+
+1,000
+
+10
+
+10,000
+
+
+
+2
+
+1,001
+
+10,000
+
+5
+
+54,995
+
+
+
+3
+
+10,001
+
+50,000
+
+2
+
+134,993
+
+
+
+4
+
+50,001
+
+250,000
+
+1
+
+334,992
+
+
+
+
+Important Points:
+1. SU - Service Unit: equal to one hour wall time on either one core of a CPU or one GPU card.
+2. Fund transferred to computing time on PS is non-refundable.
+3. The unused core hours will expire 180 days after the recharge/topup date.
+4. Band change is allowed: PI can recharge the project account anytime after initial allocation and the corresponding SUs will be appended to the project account.
+
+
+
+Calculators to compute SU from CPU+GPU amount and vice versa [ click here].
+
+
+The usage charge is determined by applying the applicable rate for usage within a defined threshold as specified in the table above. Any usage exceeding this threshold is billed at the rate corresponding to the next applicable band, and the total charge is the sum of the amounts calculated across all relevant bands.
+Examples
+
+
+
+
+Example 1
+
+
+If CPU usage is 6,00,000 SU, usage charge is Rs 150,000 (for the first 5,00,000 SU) + 10,000 Rs (for the last 1,00,000 SU @0.10) = Rs 1,60,000
+
+
+
+
+Example 2
+
+
+If GPU usage is 60,000 SU, usage charge is Rs 134,993 (for the first 50,000 SU) + 10,000 Rs (for the last 10,000 SU @1.0) = Rs 144,993
+
+
+
+
+
+<p style="margin-top:0cm;margin-right:0cm;margin-bottom:.0001pt;margin-left:0cm;line-height:normal;font-size:15px;font-family:Calibri,sans-serif;background:white;"><span style="font-size:16px;color:#1C2D41;">**User can check the balance Fund in terms of CPU and GPU using sbalance command.</span></p>
+
+
+Modes of payment
+
+
+We are accepting the usage charges in the SRIC project "PARAM Shakti Usage Charge" (Code: PSU).
+
+Step 1
+: To pay the usage charges from your SRIC project or FDF, please send an email to Deepayan Maiti
+deepayan@eoffice.iitkgp.ac.in
+, SRIC, mentioning your project code and the amount with a cc to
+hpc@iitkgp.ac.in
+. The following template may be used for sending the email :
+
+“Name:
+Employee Code:
+An amount of Rs. __________(Rupees **amount in words** Only) may be credited to the PARAM Shakti Usage Charge (PSU) for the use of computational resources of PARAM Shakti by my group. The amount may be debited from my SRIC project ______ (Code)/FDF.”
+
+Step 2
+: Upon receiving confirmation from SRIC, we will contact you regarding the breakdown of the total amount into CPU and GPU.
+
+SRIC will provide you with a receipt of the same. We will also provide you with a usage certificate to be submitted to the funding agencies. In the near future, we will be creating an ERP module for automated HPC account creation, fund transfer, high priority resource allotment and receipt generation.
+
+How to submit jobs in the high priority queues:
+
+By default, only the Faculty/PI user account can use the high priority queue against available SU. By using the "acct-manage" command, the access can be given to any specific user(s) under their account.The Faculty/PI must add the user to the project account using the "acct-manage"script. For using the chargable partitions, the following option have to be added in the Slurm batch script,
+
+#SBATCH -A "FAC_projectcode"     #SBATCH -q "FAC_projectcode"
+
+The user must specify the high-priority account using the #SBATCH -A "account" and the corresponding QoS using the #SBATCH -q "account" in their job submission script. If these are not specified, the job may assign default to the free-priority queue.
+
+Example: If "dcd" and "c3d" are the Faculty/PI user account and the SRIC project code respectively, then the user should use following lines in Slurm batch script to use the partition:"medium"
+
+
+#SBATCH -p medium    #SBATCH -A dcd_c3d   #SBATCH -q dcd_c3d
+The High-Priority Users are advised to check the priority of their submitted jobs using the "sprio" command. If the QoS is not receiving a higher priority, they should resubmit their jobs with the correct account specified to ensure efficient resource allocation and intimate HPC Support.
+
+How to check SU balance:
+
+Use the command "acct-manage" command and select 'p' option in the main menu to know the project details along available balance. Also, the high priority account users can view their latest account balance using 'hpabalance' command.
+
+FAQ
+
+
+
+section
+
+
+
+
+Q.What is an SU?
+
+
+
+
+
+One SU is equal to one hour of wall time on either one CPU core or one GPU card. SUs are used to measure the amount of funds available in your PS account and the charges associated with your jobs. Using the "acct-manage" command, you can determine how many SUs are available and consumed for each project under your PS account.
+
+For example,
+
+
+
+A job running on 60 CPU cores for three days would consume 60 x 3 x 24 = 4320 SU
+
+
+
+A job running on 2 GPU cards for 30 hours would consume 2 x 30 = 60 SU from your project
+
+
+
+With 1000 SU, you can run a single job on 50 CPU cores for 20 hours or 10 jobs using two GPU cards for 50 hours.
+
+
+
+
+
+
+section
+
+
+
+
+Q.Which allocations do I have access to?
+
+
+
+
+
+"acct-manage" command can be used to view the list of projects/allocations under your PS account. You will also be able to see the available allocations on the terminal after logging into your account.
+
+
+
+
+section
+
+
+
+
+Q.Can I use FDF/ISIRD to get computing time on PS?
+
+
+
+
+
+On hold.Pending for approval.
+
+
+
+
+
+section
+
+
+
+
+Q.Can I use contingency/research/consumable grant of INSPIRE/NPDF/PMRF/CSIR/UGC/InstitutePDF/InstituteResearchScholar/etc. to get computing time on PS?
+
+
+
+
+
+On hold.Pending for approval.
+
+
+
+
+
+section
+
+
+
+
+Q.How can I get help using the PS?
+
+
+
+
+
+The system support staff of PS will try to assist you with all queries or requirements for using PS. If you have questions about payment, billing, etc., please send an email to hpc@iitkgp.ac.in.
+
+
+
+
+
+section
+
+
+
+
+Q.How should I acknowledge the use of PS in the publications/thesis/conferences/etc?
+
+
+
+
+
+Please include the following statement:
+“We acknowledge the National Supercomputing Mission (NSM) for providing computing resources of ‘PARAM Shakti’ at IIT Kharagpur, which is implemented by C-DAC and supported by the Ministry of Electronics and Information Technology (MeitY) and Department of Science and Technology (DST), Government of India”
+
+
+
+
+
+<div class="panel panel-default">
+      <div class="panel-heading">
+        <h4 class="panel-title">
+          <a data-toggle="collapse" data-parent="#accordion" href="#collapse7">
+           Q.What are standard, hm and gpu queues/partitions?</a>
+        </h4>
+      </div>
+      <div id="collapse7" class="panel-collapse collapse">
+        <div class="panel-body">
+          <p style='margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:"Calibri",sans-serif;text-align:justify;background:white;'><span style="font-size:15px;">These can be accessed only on advance payment. The "standard" is used for CPU only jobs with low memory requirements (less than ~4.5 GB per core). For jobs with high memory requirement (greater than ~4.5 GB per core), the "hm" queue should beused. On the other hand, "gpu" queue/partition is for jobs that requires GPU cards. See PS system configuration for more details.</span></p>
+        </br></br>
+        </div>
+      </div>
+    </div>
+
+<div class="panel panel-default">
+      <div class="panel-heading">
+        <h4 class="panel-title">
+          <a data-toggle="collapse" data-parent="#accordion" href="#collapse8">
+           Q.What are standard-low and gpu-low queues/partitions?</a>
+        </h4>
+      </div>
+      <div id="collapse8" class="panel-collapse collapse">
+        <div class="panel-body">
+          <p style='margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:"Calibri",sans-serif;text-align:justify;background:white;'><span style="font-size:15px;">The "standard-low" and "gpu-low" queues/partitions are regular queues. The jobs submitted under these queues are not charged. These are only accessible to the IIT Kharagpur users.</span></p>
+        </br></br>
+        </div>
+      </div>
+    </div>
+
+
+
+
+Q.Can my group members access the high priority account?
+
+
+
+
+
+Yes. By default, only faculty/PI can use the computing time. By using the "acct-manage" command, the access can be given to the specific user(s) under their group.
+
+
+
+
+
+section
+
+
+
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:20px;">
+Regular queues 
+&nbsp;</span></p>
+
+
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:15px;">
+Internal users will not be charged for the use of the free queues (standard-low and gpu-low). 
+&nbsp;</span></p>
+
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:20px;">
+High priority queues 
+&nbsp;</span></p>
+
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:15px;">
+In addition to the regular queues, PS offers high priority queues (standard, hm, gpu) which can be accessed for a fee. 
+The following usage charges are approved for four bands of users for the period August 1, 2022 to July 31, 2023. 
+&nbsp;</span></p>
+
+<table border="1" cellpadding="0" cellspacing="0" style="margin-left: calc(6%); width: 83%; margin-right: calc(11%);" xmlns="http://www.w3.org/1999/xhtml">
+    <tbody>
+        <tr>
+            <td colspan="5" rowspan="1">
+                <div style="text-align: center;"><strong>CPU Price</strong></div>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;"><strong>Band</strong></td>
+            <td style="width: 17.4274%;"><strong>Starting SU</strong></td>
+            <td style="width: 16.3447%;"><strong>Ending SU</strong></td>
+            <td style="width: 18.4648%;"><strong>Rupee per SU </strong></td>
+            <td style="width: 39.0041%;">
+                <div style="text-align: left;"><strong>Price for maximum use in the band (INR)</strong></div>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;">1</td>
+            <td style="width: 17.4274%;">0</td>
+            <td style="width: 16.3447%;">100,000</td>
+            <td style="width: 18.4648%;">0.50</td>
+            <td style="width: 39.0041%;">50,000</td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;">2</td>
+            <td style="width: 17.4274%;">100,001</td>
+            <td style="width: 16.3447%;">500,000</td>
+            <td style="width: 18.4648%;">0.25</td>
+            <td style="width: 39.0041%;">150,000</td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;">3</td>
+            <td style="width: 17.4274%;">500,001</td>
+            <td style="width: 16.3447%;">1,000,000</td>
+            <td style="width: 18.4648%;">0.10</td>
+            <td style="width: 39.0041%;">200,000</td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;">4</td>
+            <td style="width: 17.4274%;">1,000,001</td>
+            <td style="width: 16.3447%;">10,000,000</td>
+            <td style="width: 18.4648%;">0.02</td>
+            <td style="width: 39.0041%;">380,000</td>
+        </tr>
+        <tr>
+            <td colspan="5" rowspan="1">
+                <div style="text-align: center;"><strong>GPU Price</strong></div>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;"><strong>Band</strong></td>
+            <td style="width: 17.4274%;"><strong>Starting SU</strong></td>
+            <td style="width: 16.3447%;"><strong>Ending SU</strong></td>
+            <td style="width: 18.4648%;"><strong>Rupee per SU </strong></td>
+            <td style="width: 39.0041%;">
+                <div style="text-align: left;"><strong>Price for maximum use in the band (INR)</strong></div>
+            </td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;">1</td>
+            <td style="width: 17.4274%;">0</td>
+            <td style="width: 16.3447%;">1,000</td>
+            <td style="width: 18.4648%;">10.00</td>
+            <td style="width: 39.0041%;">10,000</td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;">2</td>
+            <td style="width: 17.4274%;">1,001</td>
+            <td style="width: 16.3447%;">10,000</td>
+            <td style="width: 18.4648%;">5.00</td>
+            <td style="width: 39.0041%;">54,995</td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;">3</td>
+            <td style="width: 17.4274%;">10,001</td>
+            <td style="width: 16.3447%;">50,000</td>
+            <td style="width: 18.4648%;">2.00</td>
+            <td style="width: 39.0041%;">134,993</td>
+        </tr>
+        <tr>
+            <td style="width: 8.7364%;">4</td>
+            <td style="width: 17.4274%;">50,001</td>
+            <td style="width: 16.3447%;">250,000</td>
+            <td style="width: 18.4648%;">1.00</td>
+            <td style="width: 39.0041%;">334,992</td>
+        </tr>
+    </tbody>
+</table>
+<br>
+Important<br>
+1. SU - Service Unit: equal to one hour wall time on either one core of a CPU or one GPU card. <br>
+2. Fund transferred to computing time on PS is non-refundable.<br>
+3. The unused core hours will expire after July 31, 2023.
+<p><br></p>
+
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:20px;">
+Examples
+&nbsp;</span></p>
+
+<table border="1" cellpadding="0" cellspacing="0" xmlns="http://www.w3.org/1999/xhtml">
+    <tbody>
+        <tr>
+            <td style="width: 15.7164%;"><strong>Example 1</strong></td>
+            <td colspan="4" rowspan="1" style="width: 84.1115%;">if CPU usage is 6,00,000 SU, usage charge is Rs 150,000 (for the first 5,00,000 SU) + 10,000 Rs (for the last 1,00,000 SU @0.10) = Rs 1,60,000</td>
+        </tr>
+        <tr>
+            <td style="width: 15.7164%;"><strong>Example 2</strong></td>
+            <td colspan="4" rowspan="1" style="width: 84.1115%;">if GPU usage is 60,000 SU, usage charge is Rs 134,993 (for the first 50,000 SU) + 10,000 Rs (for the last 10,000 SU @1.0) = Rs 144,993</td>
+        </tr>
+    </tbody>
+</table>
+
+<p>&nbsp; &nbsp; &nbsp;&nbsp;</p>
+
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:20px;">
+Modes of payment 
+&nbsp;</span></p>
+
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:15px;">
+
+	<p class="block_"></p>
+	<p class="block_"><span class="text_">We are accepting the usage charges in the SRIC project "PARAM Shakti Usage Charge" (Code: PSU). </span></p>
+
+	<p class="block_"></p>
+	<p class="block_"> Step 1: To pay the usage charges from your SRIC project or FDF, please send an email to Deepayan Maiti </span><a href="mailto:deepayan@eoffice.iitkgp.ac.in" class="text_1">deepayan@eoffice.iitkgp.ac.in</a><span class="text_">, SRIC, mentioning your project code and the amount with a cc to </span><a href="mailto:hpc@iitkgp.ac.in" class="text_1">hpc@iitkgp.ac.in</a><span class="text_">. The following template may be used for sending the email,
+</p>
+
+	<p class="block_"></p>
+	<p class="block_1">“An amount of Rs. __________(Rupees **amount in words** Only) may be credited to the PARAM Shakti Usage Charge (PSU) for the use of computational resources of PARAM Shakti by my group. The amount may be debited from my SRIC project ______ (Code)/FDF.”</p>
+	<p class="block_"></p>
+	<p class="block_">  Step 2: Upon receiving confirmation from SRIC, we will contact you regarding the breakdown of the total amount into CPU and GPU.</p>
+	<p class="block_"></p>
+	<p class="block_"> SRIC will provide you with a receipt of the same. We will also provide you with a usage certificate to be submitted to the funding agencies. In the near future, we will be creating an ERP module for automated HPC account creation, fund transfer, high priority resource allotment and receipt generation.</p>
+	<p class="block_"></p>
+&nbsp;</span></p>
+
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:20px;">
+How to submit jobs in the high priority queues:
+&nbsp;</span></p>
+
+By default, only the Faculty/PI user account can use the high priority queue against available SU. By using the "acct-manage" command, the access can be given to any specific user(s) under their account. For using the chargable partitions, the following option have to be added in the Slurm batch script, 
+
+<br>
+<br>&nbsp;&nbsp;#SBATCH -A FAC_projectcode 
+&nbsp;</span></p>
+
+Example: If "dcd" and "c3d" are the  Faculty/PI user account and the SRIC project code respectively, then the user should use following lines in Slurm batch script to use high priority chargeable partition:"standard" 
+<br>
+<br>&nbsp;&nbsp; #SBATCH -p standard 
+<br>&nbsp;&nbsp;  #SBATCH -A dcd_c3d 
+
+&nbsp;</span></p>
+<br>
+</head>
+<p style="margin-top:6.0pt;margin-right:0cm;margin-bottom:12.0pt;margin-left:0cm;line-height:13.8pt;font-size:15px;font-family:&quot;Times New Roman&quot;,sans-serif;text-align:justify;background:white;"><span style="font-size:20px;">
+FAQ
+&nbsp;</span></p>
+<p class="western" align="justify"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">1.
+What is an SU?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">One
+SU is equal to one hour of wall time on either one CPU core or one
+GPU card. SUs are used to measure the amount of funds available in
+your PS account and the charges associated with your jobs. Using the
+sbalance command, you can determine how many SUs are available and
+consumed for each project under your PS account.</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">For
+example,</span></span></span></font></font></font></span></p>
+<ul>
+	<li><p class="western" align="justify" style="line-height: 0.17in; orphans: 2; widows: 2; margin-bottom: 0in">
+	<span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">A
+	job running on 60 CPU cores for three days would consume 60 x 3 x 24
+	= 4320 SU</span></span></span></font></font></font></span></p>
+	<li><p class="western" align="justify" style="line-height: 0.17in; orphans: 2; widows: 2; margin-bottom: 0in">
+	<span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">A
+	job running on 2 GPU cards for 30 hours would consume 2 x 30 = 60 SU
+	from your project</span></span></span></font></font></font></span></p>
+	<li><p class="western" align="justify" style="line-height: 0.17in; orphans: 2; widows: 2; margin-bottom: 0in">
+	<span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">With
+	1000 SU, you can run a single job on 50 CPU cores for 20 hours or 10
+	jobs using two GPU cards for 50 hours.</span></span></span></font></font></font></span></p>
+</ul>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">2.
+Which allocations do I have access to?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">The
+sbalance command can be used to view the list of projects/allocations
+under your PS account. You will also be able to see the available
+allocations after logging into your account.</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">3.
+Can I use FDF to get computing time on PS?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">Yes</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">4.
+Can I use INSPIRE/NPDF/ISIRD grant to get computing time on PS?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">Yes</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">5.
+How can I get help using the PS?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">The
+system support staff of PS will try to assist you with all queries or
+requirements for using PS. If you have questions about payment,
+billing, etc., please send an email to hpc@iitkgp.ac.in.</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">6.
+How should I acknowledge the use of PS in the
+publications/thesis/conferences/etc?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">Please
+include the following statement:</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><span style="letter-spacing: normal">“<font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="font-style: normal"><span style="font-weight: normal">We
+acknowledge the National Supercomputing Mission (NSM) for providing
+computing resources of ‘PARAM Shakti’ at IIT Kharagpur, which is
+implemented by C-DAC and supported by the Ministry of Electronics and
+Information Technology (MeitY) and Department of Science and
+Technology (DST), Government of India” </span></span></span></font></font></font></span>
+</p>
+
+<p class="western" align="justify"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">7.
+What are standard, hm and gpu queues/partitions?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">
+
+These can be accessed only on advance payment. The "standard" is used for CPU only jobs with low memory requirements (less than ~4.5 GB per core). For jobs with high memory requirement (greater than ~4.5 GB per core), the "hm" queue should beused. On the other hand, "gpu" queue/partition is for jobs that requires GPU cards. See PS system configuration for more details. 
+
+<p class="western" align="justify"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">8.
+What are standard-low and gpu-low queues/partitions?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">
+The "standard-low" and "gpu-low" queues/partitions are regular queues. The jobs submitted under these queues
+are not charged. These are only accessible to the IIT Kharagpur users. 
+
+</span></span></span></font></font></font></span></p>
+
+<p class="western" align="justify"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">9.
+Can my group members access the high priority queues (standard, gpu and hm)?</span></span></span></font></font></font></span></p>
+<p class="western" align="justify" style="orphans: 2; widows: 2"><span style="font-variant: normal"><font color="#000000"><font face="Times New Roman, sans-serif"><font size="4" style="font-size: 12pt"><span style="letter-spacing: normal"><span style="font-style: normal"><span style="font-weight: normal">
+Yes. By default, only faculty/PI can use the computing time. By using the "acct-manage" command, the access can be given to the specific user(s) under their group. 
+
+</span></span></span></font></font></font></span></p>
+
+
+
+
+
+
+
+
+
+
+End row
+
+
+==============================================================
+
+End Container fluid
+
+==============================================================
+
+==============================================================
+
+footer
+
+==============================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==============================================================
+
+End footer
+
+==============================================================
+
+
+==============================================================
+
+End Page wrapper
+
+==============================================================
+
+
+==============================================================
+
+End Wrapper
+
+==============================================================
+
+End Wrapper
+
+==============================================================
+
+All Jquery
+
+==============================================================
+
+
+
+
+apps
+
+apps
+
+
+
+
+
+Custom JavaScript
+
+
+This page JavaScript

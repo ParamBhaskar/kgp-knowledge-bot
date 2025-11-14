@@ -1,0 +1,1487 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Bivas Mitra
+
+
+
+Associate Professor
+
+Computer Science and Engineering
+
+
++91-3222-282358
+
+
+bivas@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Network science, Multilayer networks
+
+Social networks, Data science
+
+Anomaly detection
+
+Mobile affective computing
+
+Socio-mobile applications, Social-IoT
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research endeavour broadly revolves around
+(A) Systems sensing and mining
+&
+(B) Social and complex networks mining
+.
+(A) Systems sensing:
+Mobile affective computing is one of my significant and unique research contribution. In this project, we developed smartphone based emotion detection framework, which determines emotions (say, stress, depression etc) based on keyboard interaction pattern. Moreover, we leverage on the user's smartphone & wearable engagements to detect her physical activities, as well as mine her ambience and mobility contexts. The gained expertise in systems allowed me to develop smartphone based assistive technology for commuters in public & private transport systems. This includes the development of (i) navigation system in public buses in the absence of GPS, (ii) generate a rich annotated city transit map with minimal GPS usage, (iii) route recommendation systems for commuters based on their own comfort definition. I have developed a unique expertise to work at the interface of data science and system science. For instance, sudden slowdown or shutdown of large scale enterprise applications affect a large population of customers. We proposed AI driven methodologies for early detection of anomalies & troubleshooting in large-scale systems.
+(B) Social network mining:
+We investigated various structural and dynamical behaviors of social network through the lens of data science and network science. For instance, we developed analytical frameworks for modelling the cascade formation considering both retweet and mention activities in Twitter. Moreover, in the context of event-based social network (say, Meetup), we developed a deep learning based venue recommendation system, which provides context driven venue recommendations for the Meetup event-hosts to organize the popular upcoming events. Additionally, we have made few fundamental contributions in complex network and data science. For instance, we developed a fast and scalable network embedding framework, which is capable of generating high quality embeddings for billion scale networks.
+
+
+All Publications
+
+
+On the Role of Micro-categories to Characterize Event Popularity in Meetup
+by
+Bhowmick A. K., Pramanik S. , Pathak S. , Mitra B.  ICWSM 2021  - (2021)
+
+On the Network Embedding in Sparse Signed Networks
+by
+Bhowmick A., Meneni K. , Mitra B.  PAKDD 2019  94-106 (2019)
+
+Exploring Smartphone Keyboard Interactions for Experience Sampling Method driven Probe Generation (short paper)
+by
+Ghosh S., Mandi S. , Mitra B. , De P.  IUI 2021  - (2021)
+
+LouvainNE: Hierarchical Louvain Method for High Quality and Scalable Graph Embedding
+by
+Bhowmick A. K., Meneni K. , Guillaume J. , Danisch M. , Mitra B.  WSDM 2020  43-51 (2020)
+
+Deep Learning driven Venue Recommender for Event-based Social Networks
+by
+Pramanik S., Haldar R. , Kumar A. , Pathak S. , Mitra B.  IEEE Transactions on Knowledge and Data Engineering (TKDE) 32 2129-2143 (2020)
+
+Temporal Sequence of Retweets Help to Detect Influential Nodes in Social Networks
+by
+Bhowmick A. K., Gueuning M. , Delvenne J. , Lambiotte  R. , Mitra B.  IEEE Transactions on Computational Social Systems 6 - (2019)
+
+Detecting Mobility Context over Smartphones using Typing and Smartphone Engagement Patterns
+by
+Chatterjee S., Bhowmik A. , Singh A. , Ghosh S. , Mitra B. , Chakraborty S.  PerCom 2020  1-8 (2020)
+
+On the Splitting Dynamics of Meetup Social Groups (short paper)
+by
+Bhowmick A. K., Pramanik S. , Pathak S. , Mitra B.  ICWSM 2020  929-933 (2020)
+
+GroupSense: A Lightweight Framework for Group Identification
+by
+Das S., Chatterjee S. , Chakraborty S. , Mitra B.  IEEE Transactions on Mobile Computing 18 - (2019)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+e-Monitor: Development of AI driven Smartphone based Assistive Framework to Monitor Student Stress as well as Learning Engagements in Online Learning Platform
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Model Development for Storage System Troubleshooting and Workload Characterization
+NETAPP INDIA PRIVATE LIMITED
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Google Unrestricted Fund for Social Computing
+GOOGLE INDIA PRIVATE LIMTED
+Real Time Failure Prediction System
+NetApp India Private Limited
+Unrestricted Travel Grant
+Various Institutes/Organisations
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Anju Bhuiya
+
+Area of Research:
+Social Computing
+
+
+
+
+
+Arpan Dam
+
+Area of Research:
+Social Networks
+
+
+
+
+
+Salma Mandi
+
+Area of Research:
+Affective Computing
+
+
+
+
+
+Sudipa Garain
+
+Area of Research:
+Ubiquitous computing
+
+
+
+MS
+Students
+
+
+
+Harsh Borse
+
+Area of Research:
+Artificial Intelligence for IT Operations (AIOps)
+
+
+
+
+
+Tarannum Ara
+
+Area of Research:
+Ubiquitous computing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+NetApp Faculty Fellowship
+
+IEEE MDM 2022, IEEE MDM 2017 Best Paper Awards
+
+DAAD-IIT Faculty Exchange
+
+SAP Labs India Doctoral Fellow
+
+National Doctoral Fellowship
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Pervasive Sensing to Correlate Vehicle Driving Behavior with City-Scale Traffic Dynamics
+by
+Das D., Bhattacharjee S. , Chakraborty S. , Mitra B. , Das S.  K. IEEE Pervasive Computing  - (Accepted/In-Press)
+
+GRIDS: Personalized Guideline Recommendations while Driving Through a New City
+by
+Pargal S., Das D. , Sahoo B. , Mitra B. , Chakraborty S. ACM Transactions on Recommender Systems  - (Accepted/In-Press)
+
+ProxyLabel: A Framework to Evaluate Techniques for Survey Fatigue Reduction Leveraging Auxiliary Modalities
+by
+Mandi S., Mitra B. Expert Systems with Applications 265 - (2025)
+
+Epidemic Spreading on Directed Networks and Twitter Cascades
+by
+Krueger T., Mitra B. , Ozanski T. , Pramanik S. IEEE Transactions on Network Science and Engineering 11 2742-2756 (2024)
+
+MDAP: Module Dependency based Anomaly Prediction
+by
+Borse H., Sahoo B. , Chanda P. , Sinha S. , Mondal M. , Mitra B. Computer Communications  - (2023)
+
+Impact of Driving Behavior on Commuter s Comfort during Cab Rides: Towards a New Perspective of Driver Rating
+by
+Verma R., Pargal S. , Das D. , Parbat T. , Sankar S. , Mitra B. , Chakraborty S. ACM Transactions on Intelligent Systems and Technology 23 1-25 (2022)
+
+Designing An Experience Sampling Method for Smartphone based Emotion Detection
+by
+Ghosh S., Ganguly N. , Mitra B. , De P. IEEE Transactions on Affective Computing 12 913-927 (2021)
+
+A Smartphone-Based Passenger Assistant for Public Bus Commute in Developing Countries
+by
+Verma R., Shrivastava A. , De K. , Mitra B. , Saha S. , Ganguly N. , Nandi S. , Chakraborty S. IEEE Transactions on Computational Social Systems 7 465-476 (2020)
+
+Deep Learning driven Venue Recommender for Event-based Social Networks
+by
+Pramanik S., Haldar R. , Kumar A. , Pathak S. , Mitra B. IEEE Transactions on Knowledge and Data Engineering (TKDE) 32 2129-2143 (2020)
+
+Listen to Me, My Neighbors or My Friend? Role of Complementary Modalities for Predicting Business Popularity in Location Based Social Networks
+by
+Bhowmick A., Mitra B. Computer Communications 135 53-70 (2019)
+
+Emotion Detection from Touch Interactions during Text Entry on Smartphones
+by
+Ghosh S., Hiware K. , Ganguly N. , Mitra B. , De P. International Journal of Human-Computer Studies 130 47-57 (2019)
+
+Temporal Sequence of Retweets Help to Detect Influential Nodes in Social Networks
+by
+Bhowmick A. K., Gueuning M. , Delvenne J. , Lambiotte  R. , Mitra B. IEEE Transactions on Computational Social Systems 6 - (2019)
+
+GroupSense: A Lightweight Framework for Group Identification
+by
+Das S., Chatterjee S. , Chakraborty S. , Mitra B. IEEE Transactions on Mobile Computing 18 - (2019)
+
+Easy-Mention: A Model Driven Mention Recommendation Heuristic to Boost Your Tweet Popularity
+by
+Pramanik S., Sharma M. , Wang Q. , Danisch, M. , Guillaume J. , Mitra B. International Journal of Data Science and Analytics (JDSA) 7 131-147 (2019)
+
+Modeling Cascade Formation in Twitter amidst Mentions and Retweets
+by
+Pramanik S., Wang, Q. , Danisch M. , Guillaume  J. , Mitra B. Social Network Analysis and Mining (SNAM) 7 - (2017)
+
+Evolution of superpeer topologies - An analytical perspective
+by
+Chandra J., Mitra B. , Ganguly N. Pervasive and Mobile Computing 40 339-358 (2017)
+
+Data-driven Traffic and Diffusion Modeling in Peer-to-Peer Networks: A Real Case Study
+by
+Hollanders R., Bernardes D. , Mitra B. , Jungers R. , Delvenne J. , Tarissan F. Network Science 2 - (2014)
+
+Correlations in Complex Networks Under Attack
+by
+Srivastava A., Mitra B. , Ganguly N. , Peruani F. Physical Review E 86 - (2012)
+
+Intrinsically Dynamic Network Communities
+by
+Mitra B., Tabourier L. , Roth C. Computer Networks 56 1041-1053 (2012)
+
+Smart Association Control in Wireless Mobile Environment Using Max-Flow
+by
+Dandapat S. K., Mitra B. , Roy Choudhury  R. , Ganguly N. IEEE Transactions on Network and Service Management 9 73-86 (2012)
+
+Generalized Theory for Node Disruption in Finite Size Complex Networks
+by
+Mitra B., Ganguly N. , Ghose S. , Peruani F. Physical Review E 78 - (2008)
+
+Stability Analysis of Peer-to-Peer Networks Against Churn
+by
+Mitra B., Ganguly N. , Ghose S. , Peruani F. Pramana : Journal of Physics 71 - (2008)
+
+An Algorithm for Optimal Assignment of a Wavelength in a Tree Topology and Its Application in WDM Networks
+by
+Datta R., Mitra B. , Ghose S. , Sengupta I. IEEE Journal on Selected Areas in Communications 22 - (2004)
+
+Conferences
+
+LonelyTracker: An IoT Solution with Multimodal Data and Split Computing for Secure Loneliness Detection
+by
+Ara T., Mitra B. SAC '25: Proceedings of the 40th ACM/SIGAPP Symposium on Applied Computing  722-729 (2025)
+
+PResCon: Physiological Response Augmented Continuous Emotion Annotation Tool
+by
+Banik S., Adithya A., Mitra B., Sen S., Saha S., Ghosh S. International Conference on Communication Systems and Networks, COMSNETS  1374-1376 (2025)
+
+socialLens: Unveiling Loneliness Levels From Wearable and Smartphone Data
+by
+Ara T., Mitra B. IEEE APSCON 2025  - (2025)
+
+Early Detection of Driving Maneuvers for Proactive Congestion Prevention
+by
+Das D., Bhattacharjee S., Chakraborty S., Mitra B., Das S.K. 2024 IEEE International Conference on Pervasive Computing and Communications, PerCom 2024  135-142 (2024)
+
+Early Detection of Driving Maneuvers for Proactive Congestion Prevention
+by
+Das D., Bhattacharjee S. , Chakraborty S. , Mitra B. , Das S.  K. 2024 IEEE International Conference on Pervasive Computing and Communications (PerCom)  - (2024)
+
+On the Badge Aware Influence Representation Learning & Influencer Detection in Social Networks
+by
+Dam A., Shukla M. , Pathak S. , Mitra B. CODS-COMAD 2024  - (2024)
+
+Towards Estimating Missing Emotion Self-reports Leveraging User Similarity: A Multi-task Learning Approach
+by
+Ghosh S., Mandi S. , Sen S. , Mitra B. , De P. ACM CHI 2024  - (2024)
+
+Acconotate: Exploiting Acoustic Changes for Automatic Annotation of Inertial Data
+by
+Chatterjee S., Singh A. , Mitra B. , Chakraborty S. 19th Annual International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT 2023)  - (2023)
+
+SELFI: Evaluation ofÂ Techniques toÂ Reduce Self-report Fatigue byÂ Using Facial Expression ofÂ Emotion
+by
+Mandi S., Ghosh S., De P., Mitra B. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14142 LNCS 620-640 (2023)
+
+DriCon: On-device Just-in-Time Context Characterization for Unexpected Driving Events
+by
+Das D., Chakraborty S. , Mitra B. The 21st International Conference on Pervasive Computing and Communications (PerCom 2023)  - (2023)
+
+Topic Aware Influential Member Detection in Meetup
+by
+Dam A., Kumar S., Bhattacharjee D., Pathak S., Mitra B. Proceedings of the ACM Symposium on Applied Computing  1623-1632 (2023)
+
+CogAx: Early Assessment of Cognitive and Functional Impairment from Accelerometry
+by
+Rammamurthy S. R., Chatterjee S. , Galik E. , Gangopadhyay A. , Roy N. , Mitra B. , Chakraborty S. IEEE PerCom 2022  - (2022)
+
+I Cannot See Students Focusing on My Presentation; Are They Following Me? Continuous Monitoring of Student Engagement through ``Stungage''
+by
+Das S., Chakraborty S. , Mitra B. 30th ACM Conference on User Modeling, Adaptation and Personalization (ACM UMAP 2022)  - (2022)
+
+I Cannot See Students Focusing on My Presentation; Are They Following Me? Continuous Monitoring of Student Engagement through "Stungage"
+by
+Das S., Chakraborty S., Mitra B. UMAP2022 - Proceedings of the 30th ACM Conference on User Modeling, Adaptation and Personalization  243-253 (2022)
+
+ALOE: Active Learning based Opportunistic Experience Sampling for Smartphone Keyboard driven Emotion Self-report Collection
+by
+Ghosh S., Mitra B. , De P. ACII 2022  - (2022)
+
+Realistic Multiuser, Multimodal (IMU, Acoustic) HAR Data Generation through Single User Data Augmentation
+by
+Chatterjee S., Singh A. , Mitra B. , Chakraborty S. IEEE/ACM IPSN 2022  - (2022)
+
+DriBe: On-road Mobile Telemetry for Locality-neutral Driving Behavior Annotation
+by
+Das D., Pargal S. , Chakraborty S. , Mitra B. IEEE MDM  - (2022)
+
+Emotion Detection from Smartphone Keyboard Interactions: Role of Temporal vs Spectral Features
+by
+Mandi S., Ghosh S. , De P. , Mitra B. ACM SAC  - (2022)
+
+SmartWatch for Wall Writing: Real-time Transcription of Wall Writing from Inertial Sensing
+by
+Das S., Awasthi S. , Shamnar A. , De P. , Chakraborty S. , Mitra B. COMSNETS 2022  - (2022)
+
+On the Role of Micro-categories to Characterize Event Popularity in Meetup
+by
+Bhowmick A. K., Pramanik S. , Pathak S. , Mitra B. ICWSM 2021  - (2021)
+
+Exploring Smartphone Keyboard Interactions for Experience Sampling Method driven Probe Generation (short paper)
+by
+Ghosh S., Mandi S. , Mitra B. , De P. IUI 2021  - (2021)
+
+Non-intrusive Continuous User Identification from Activity Acoustic Signatures (Work in Progress)
+by
+Chatterjee S., Mitra B. , Chakraborty S. IEEE PerCom 2021  - (2021)
+
+LASO: Exploiting Locomotive and Acoustic Signatures over the Edge to Annotate IMU Data for Human Activity Recognition
+by
+Chatterjee S., Chakma A. , Gangopadhyay A. , Roy N. , Mitra B. , Chakraborty S. ACM International Conference on Multimodal Interaction (ICMI) 2020  - (2020)
+
+LouvainNE: Hierarchical Louvain Method for High Quality and Scalable Graph Embedding
+by
+Bhowmick A. K., Meneni K. , Guillaume J. , Danisch M. , Mitra B. WSDM 2020  43-51 (2020)
+
+Detecting Mobility Context over Smartphones using Typing and Smartphone Engagement Patterns
+by
+Chatterjee S., Bhowmik A. , Singh A. , Ghosh S. , Mitra B. , Chakraborty S. PerCom 2020  1-8 (2020)
+
+Note-on-Watch: Live Scribing from Board-works to Class-notes (Late-Breaking Work)
+by
+Das S., Singh R. , De P. , Chakraborty S. , Mitra B. MobileHCI 2020  - (2020)
+
+Towards Improving Emotion Self-report Collection using Self-reflection (Late-Breaking Work)
+by
+Ghosh S., Mitra B. , De P. CHI 2020  1-8 (2020)
+
+On the Splitting Dynamics of Meetup Social Groups (short paper)
+by
+Bhowmick A. K., Pramanik S. , Pathak S. , Mitra B. ICWSM 2020  929-933 (2020)
+
+EmoKey: An Emotion-aware Smartphone Keyboard for Mental Health Monitoring
+by
+Ghosh S., Sahu S. , Ganguly N. , Mitra B. , De P. COMSNETS  496-499 (2019)
+
+Does Emotion Influence the Use of Auto-suggest during Smartphone Typing?
+by
+Ghosh S., Hiware K. , Ganguly N. , Mitra B. , De P. ACM IUI  144-149 (2019)
+
+Avoiding Stress Driving: Online Trip Recommendation from Driving Behavior Prediction
+by
+Verma R., Mitra B. , Chakraborty S. IEEE Percom 2019  - (2019)
+
+On the Migration of Researchers across Scientific Domains
+by
+Pramanik S., Gora S.  T., Sundaram R. , Ganguly N. , Mitra B. ICWSM  381-392 (2019)
+
+On the Network Embedding in Sparse Signed Networks
+by
+Bhowmick A., Meneni K. , Mitra B. PAKDD 2019  94-106 (2019)
+
+ComfRide: A Smartphone based System for Comfortable Public Transport Recommendation
+by
+Verma R., Ghosh S. , Mahankali S. , Ganguly N. , Mitra B. , Chakraborty S. ACM RecSys  181-189 (2018)
+
+"Constructing Influence Trees from Temporal Sequence of Retweets: An Analytical Approach
+by
+Bhowmick A. K., Bharath Chandra G. , Singh Y. , Mitra B. IEEE BigData 2018  - (2018)
+
+An Unsupervised Model for Detecting Passively Encountering Groups from WiFi Signals
+by
+Das S., Chatterjee S. , Chakraborty S. , Mitra B. IEEE GLOBECOM 2018  - (2018)
+
+poster: Type2Motion: Detecting Mobility Context from Smartphone Typing
+by
+Chatterjee S., Mitra B. , Chakraborty S. ACM MobiCom 2018  - (2018)
+
+Mining Spatio-temporal Data for Computing Driver Stress and Observing Its Effects on Driving Behavior
+by
+Verma R., Prajjwal G. , Mitra B. , Chakraborty S. ACM SIGSPATIAL 2018  - (2018)
+
+GBTM: Graph Based Troubleshooting Method for Handling Customer Cases Using Storage System Log
+by
+Khatuya S., Bakshi A. , Basak J. , Ganguly N. , Mitra B. PAKDD  386-398 (2018)
+
+ADELE: Anomaly Detection from Event Log Empiricism
+by
+Khatuya S., Ganguly N. , Basak J. , Bharde M. , Mitra B. INFOCOM  2114-2122 (2018)
+
+Towards designing an intelligent experience sampling method for emotion detection
+by
+Ghosh S., Ganguly N. , Mitra B. , De P. The 14th Annual IEEE Consumer Communications & Networking Conference  401-406 (2017)
+
+UDAT: User Discrimination using Activity-Time Information (Poster)
+by
+Das S., Roy D.  J., Nandi S. , Chakraborty S. , Mitra B. 18th IEEE International Conference on Mobile Data Management (IEEE MDM 2017)  - (2017)
+
+Discovering Community Structure in Multilayer Networks
+by
+Pramanik S., Tackx R. , Navelkar A. , Guillaume  J. , Mitra B. IEEE DSAA 2017,  - (2017)
+
+Effect of Information Propagation on Business Popularity: A Case Study on Yelp
+by
+Bhowmick A. K., Suman S. , Mitra B. IEEE MDM 2017  - (2017)
+
+Smart-phone based Spatio-temporal Sensing for Annotated Transit Map Generation
+by
+Verma R., Ghosh S. , Ganguly N. , Mitra B. , Chakraborty S. ACM SIGSPATIAL 2017  1-10 (2017)
+
+Temporal Pattern of (Re)tweets Reveal Cascade Migration
+by
+Bhowmick A. K., Gueuning M. , Delvenne J. , Lambiotte R. , Mitra B. ASONAM 2017  - (2017)
+
+Can I Foresee the Success of My Meetup Group?
+by
+Pramanik S., Gundapuneni M. , Pathak S. , Mitra B. ASONAM 2016  - (2016)
+
+On the Role of Mentions on Tweet Virality
+by
+Pramanik S., Danisch M. , Wang Q. , Kumar A. , Bandi S. , Guillaume J. , Mitra B. DSAA 2016  - (2016)
+
+Understanding data traffic behaviour for smartphone video and audio apps
+by
+Sengupta S., Gupta H. , De P. , Mitra B. , Chakraborty S. , Ganguly N. COMSNETS  1-2 (2016)
+
+Predicting Group Success in Meetup
+by
+Pramanik, S., Gundapuneni M. , Pathak S. , Mitra B. ICWSM 2016  - (2016)
+
+Unsupervised Annotated City Traffic Map Generation
+by
+Verma R., Ghosh S. , Shrivastaba A. , Ganguly N. , Mitra B. , Chakraborty S. 24th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL GIS 2016)  1-4 (2016)
+
+UrbanEye: An Outdoor Localization System for Public Transport
+by
+Verma R., Shrivastava A. , Mitra B. , Saha S. , Ganguly N. , Nandi S. , Chakraborty S. IEEE INFOCOM 2016  1-9 (2016)
+
+Complementary usage of Tips and Reviews for Location Recommendation in Yelp
+by
+Gupta S., Pathak S. , Mitra B. PA-KDD 2015  - (2015)
+
+Whom-to-Interact' : Does Conference Networking Boost Your Citation Count?
+by
+Pramanik S., Yerra P.  H., Mitra B. IKDD CODS 2015  - (2015)
+
+ActivPass: Your Daily Activity is Your Password
+by
+Dandapat S. K., Pradhan S. , Mitra B. , Romit Roy Choudhury R. , Ganguly N. ACM SIGCHI 2015  2325-2334 (2015)
+
+Aggregating Inter-App Traffic to Optimize Cellular Radio Energy Consumption on Smartphones
+by
+Pradhan S., Dandapat S.  K., Ganguly N. , Mitra B. , De P. COMSNETS 2015  1-8 (2015)
+
+(Stable) Virtual Landmarks: Spatial Dropbox to enhance Retail Experience
+by
+Pradhan S., Balashankar A. , Ganguly N. , Mitra B. COMSNETS 2014  1-8 (2014)
+
+Effect of Constraints on Superpeer Topologies
+by
+Chandra J., Mitra B. , Ganguly N. IEEE INFOCOM 2013  60-64 (2013)
+
+Can Degree Correlation Help to Design Resilient Superpeer Networks?
+by
+Srivastava A., Ganguly N. , Peruani F. , Mitra B. IEEE SASO 2012  159-168 (2012)
+
+Brief Announcement: Superpeer Formation Amidst Churn and Rewiring
+by
+Mitra B., Ghose S. , Ganguly N. ACM PODC  127-128 (2010)
+
+Fair bandwidth allocation in wireless mobile environment using max-flow
+by
+Dandapat S. K., Mitra B. , Ganguly N. , Choudhury R.  R. HiPC 2010  1-10 (2010)
+
+Fair bandwidth allocation in wireless network using max-flow
+by
+Dandapat S. K., Mitra B. , Ganguly N. , Choudhury R.  R. SIGCOMM  407-408 (2010)
+
+Fair Load Balancing in Wireless Mobile Environment Using Max-Flow
+by
+Dandapat S., Mitra B. , Roychowdhury R. , Ganguly N. IEEE HiPC 2010  - (2010)
+
+Formal Understanding of the Emergence of Superpeer Networks: A Complex Network Approach
+by
+Mitra B., Dubey A.  K., Ghose S. , Ganguly N. ICDCN  219-230 (2010)
+
+How do Superpeer Networks Emerge?
+by
+Mitra B., Dubey A.  K., Ghose S. , Ganguly N. IEEE INFOCOM 2010  1514-1522 (2010)
+
+Survivable Routing in WDM Weighted Network
+by
+Mandal D., Nath S. , Mitra B. IEEE COMSWARE 2007  - (2007)
+
+Analyzing the Vulnerability of Superpeer Networks Against Attack
+by
+Mitra B., Peruani F. , Ghose S. , Ganguly N. ACM CCS 2007  - (2007)
+
+Brief Announcement: Measuring Robustness of Superpeer Topologies
+by
+Mitra B., Peruani F. , Ghose S. , Ganguly N. ACM PODC  372-373 (2007)
+
+Effect of Dynamicity on Peer to Peer Networks
+by
+Mitra B., Ghose S. , Ganguly N. IEEE HiPC  452-463 (2007)
+
+How Stable are Large Superpeer Networks Against Attack?
+by
+Mitra B., Ghose S. , Ganguly N. IEEE P2P  239-242 (2007)
+
+Developing Analytical Framework to Measure Robustness of Peer to Peer Networks
+by
+Mitra B., Afaque M. , Ghose S. , Ganguly N. ICDCN 2006  - (2006)
+
+Patent
+
+A System for Capturing the Smartphone Touch Events and a Method Thereof
+by
+Ara T., Mitra B.   - (2024)
+
+Book Chapter/Section
+
+Your Smartphone Knows You Better Than You May Think: Emotional Assessment 'On the Go' via TapSense
+by
+Ghosh S., Lochner J. , Mitra B. , De P. Quantifying Quality of Life: Incorporating Daily Life into Medicine  - (2022)
+
+Technological Networks
+by
+Mitra B. Dynamics on and of Complex Networks: Applications to Biology, Computer Science, Economics, and the Social Sciences  - (2009)
+
+Workshop
+
+My Mobile Knows that I am Driving! In-Vehicle (Relative) Blind Localization of a Smartphone
+by
+Pargal S., Chatterjee S. , Sinha U. , Mitra B. , Chakraborty S. IEEE MUST (In Conjunction with IEEE MDM)  - (2022)
+
+Who is Using the Phone within the Car? Blind Device Localization in a Car with Unimodal Acoustic Signature
+by
+Pargal S., Chatterjee S. , Mitra B. , Chakraborty S. ACM HotMobile 2022 (Posters)  - (2022)
+
+Why Slammed the Brakes On? Auto-annotating Driving Behaviors from Adaptive Causal Modeling
+by
+Das D., Pargal S. , Chakraborty S. , Mitra B. IEEE PerVehicle 2022 (In Conjunction with IEEE PerCom 2022)  - (2022)
+
+SleepSensei - An Automated Sleep Quality Monitor and Sleep Duration Estimator
+by
+Krishna A., Mallick M. , Mitra B. IoT of Health@MobiSys 2016  - (2016)
+
+Margdarshak: A Mobile Data Analytics based Commute Time Estimator cum Route Recommender
+by
+Verma R., Shrivastava A. , Chakraborty S. , Mitra B. ACM MobiSys 3rd International Workshop on Physical Analytics (WPA 2016)  - (2016)
+
+Impact of Experience Sampling Methods on Tap Pattern based Emotion Recognition
+by
+Ghosh S., Chauhan V. , Ganguly N. , Mitra B. , De P. MCSS@Ubicomp 2015  713-722 (2015)
+
+Edited Volume
+
+Dynamics On and Of Complex Networks III: Machine Learning and Statistical Physics Approaches
+by
+Ghanbarnejad F., Saha Roy R. , Karimi F. , Delvenne J. , Mitra B.   - (2019)
+
+Dynamics On and Of Complex Networks, Volume 2: Applications to Time-Varying Dynamical Systems
+by
+Mukherjee A., Choudhury M. , Peruani F. , Ganguly N. , Mitra B.   - (2013)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Evolving communities and information spreading
+Theoretical and experimental analysis of the dynamics on interdependent networks
+Predicting Root Cause for Failures in Large Scale Networked Systems
+Understanding Different Pragmatic Functions Behind Code-Switching
+StressSense: Developing a Framework for Early Detection of Stress and Depression from Smartphone Engagements
+Anomaly Detection using Logs
+Behavior Modeling in Multi-sensor Environments - Integrating Environment Sensing, Human Sensing and Social Sensing for Rich Insights
+SysFix: Building an End-to-end Troubleshooting Solution for Large-scale Systems with Automated Failure diagnosis, Root cause analysis and
+Remediation
+SysFix: Building an End-to-end Troubleshooting Solution for Large-scale Systems with Automated Failure diagnosis, Root cause analysis and Remediation
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Analyzing the Dynamics of Critical Information Diffusion on Social Media: A Network Science Initiative (DyCiN)
+Anamoly Detection in Big Data Cluster
+Computational Aspects and Role of Content for Persuasive Brand Positioning
+Design and Development of Activity/Event Based Authentication Framework
+Development of a novel authentication system using daily activity
+Development of Algorithms and Tools for Log Analytics and Vulnerability Assessment
+Identifying topical experts on twitter
+NSF and Intel grants to Georgia State University
+Post disaster situation analysis and resource management using delay tolerant peer to peer wireless networks (DISARM)
+Real time fault prediction system
+Teaching Learing Centre for Internet-of-things
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Ayan Kumar Bhowmick (2021)
+
+Area of Research:
+Social Networks
+
+Thesis Title:
+Analyzing the Role of Information Propagation on Node Prominence in Online Social Networks
+
+
+
+
+
+Debasree Das (2024)
+
+Area of Research:
+Developing Smart Transportation system
+
+Thesis Title:
+Exploring Spatiotemporal Data for Contextual Analysis of Driving Behavior: Towards Developing Ubiquitous Platforms for Road Safety
+
+
+
+
+
+Rohit Verma (2020)
+
+Area of Research:
+Smartphone Computing
+
+Thesis Title:
+Spatio-Temporal Data Collection and Analysis for Developing Transport Related Services
+
+
+
+
+
+Snigdha Das (2023)
+
+Area of Research:
+Activity Sensing
+
+Thesis Title:
+Pervasive Education: From Physical to Virtual Smart Classroom
+
+
+
+
+
+Soumajit Pramanik (2019)
+
+Area of Research:
+Interdependent Networks
+
+Thesis Title:
+Analyzing the Structure and Dynamics of Multilayer Networks: An Application Centric Study
+
+
+
+
+
+Soumyajit Chatterjee (2022)
+
+Area of Research:
+Ubiquitous Computing
+
+Thesis Title:
+Annotating and Predicting Human Activities in a Smart Environment: A Longitudinal Study
+
+
+
+
+
+Sugandh Pargal (2025)
+
+Area of Research:
+Ubiquitous Computing
+
+Thesis Title:
+Driving Behavior Under Diverse Micro-cultures: Developing Ubiquitous Systems for Safe Driving
+
+
+
+
+
+Surjya Ghosh (2020)
+
+Area of Research:
+Mobile Networks and Applications
+
+Thesis Title:
+Developing Smartphone Keyboard Interaction based Emotion Detection System
+
+
+
+MS
+Students
+
+
+
+Subhendu Khatuya (2019)
+
+Area of Research:
+Recommendation system
+
+Thesis Title:
+Anomaly Detection and Troubleshooting from Event Log
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

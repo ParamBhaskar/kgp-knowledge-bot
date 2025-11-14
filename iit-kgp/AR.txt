@@ -1,0 +1,922 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Architecture and Regional Planning
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+Inception and Evolution: One of the pioneering Architecture Departments in India, the Department of Architecture, IIT Kharagpur, was conceived for ensuring a holistic integration of the development of science and technology with the normative and cultural dimensions of human society. The first of its kind in the IIT system, the department started its journey in 1952 with the undergraduate course i
+...
+Read More
+
+
+Inception and Evolution: One of the pioneering Architecture Departments in India, the Department of Architecture, IIT Kharagpur, was conceived for ensuring a holistic integration of the development of science and technology with the normative and cultural dimensions of human society. The first of its kind in the IIT system, the department started its journey in 1952 with the undergraduate course in architecture. In 1959, the first postgraduate course in planning was introduced by the Department, and the first doctoral degree was awarded in 1970. This department is now well recognized for its contribution in both undergraduate and post-graduate teaching, research projects in varied domains and professional involvements in the form of consultancies and sponsored researches. Strengths: - Blend of modern building science & technology, with Indian vernacular & traditional concepts. - Active role in capacity building of other institutes in the form of training programmes. - Active participation in architectural & planning consultancy. - Societal programmes for employment generation and self-reliance. - Blend of modern building science & technology, with Indian Vision: Keeping with needs and demands of the present time, our department is now geared up towards spreading its wings in the form of international collaboration and interdisciplinary specializations. Collaborative research with leading institutes, international fellowships for joint research, internship opportunities in leading firms of the country and abroad, International Summer Winter School, mega projects which are essentially interdisciplinary in nature, micro specializations, hosting visiting scholars of national and international repute, workshops by leading professionals, are keys to our present endeavour.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/AR?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Tarak Nath Mazumder
+Head of the Department
+
+
+hod@arp.iitkgp.ac.in
+
+
++91-3222-82246									  |
++91-3222-88034
+
+
+
+
+
+Amid the largest campus and among the most number of departments in all IITs, Architecture and Regional Planning at Kharagpur is perhaps the most unique department that blends science and art to perfection and deals with human technology. Here we conceive architecture and planning both as a discipline as well as a profession. Our courses are struct
+...
+Read More
+
+
+Amid the largest campus and among the most number of departments in all IITs, Architecture and Regional Planning at Kharagpur is perhaps the most unique department that blends science and art to perfection and deals with human technology. Here we conceive architecture and planning both as a discipline as well as a profession. Our courses are structured in a way that enhances the teaching-learning experience, giving the students in-depth technical know how, exposure to state of the art laboratories and freedom to apply their creative minds to the hilt. We also draw our strength from the sister departments and faculty members of mechanical, civil, electrical engineering, humanities and social sciences among others. They are an integral part of our family.
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Achievements
+
+
+
+Research Laboratories
+
+
+
+Research Areas
+
+
+
+
+
+
+Hult Prize 2015 San Francisco Regional Finalists: Abhimanyu Abrol, Pooja Rai, Vishesh Gupta,
+Uttam C. Jain (2010), Architect-Planner, Partner, UCJ Architecture & Planners
+Ranbir Singh Gupta (2010), Chairman, SIGMA7 Design Group Inc.
+Raghavendra Coimbatore Narayana Rao (2011), Architect, Partner, CRN Architects & Engineers
+Biswapriya Sanyal (2011), Ford International Professor of Urban Development and Planning, Massachusetts Institute of Technology
+Jayanta Chatterjee (2013), Former Dean, College of Design, Architecture, Art, and Planning, University of Cincinnati, Ohio
+Transparence 2013 First Runners-Up: Anshul Deshmukh, Nikhil Bapna & Subham Malpani
+NIRF Ranking 1 - adjudged as TOP ARCHITECTURAL SCHOOL in the country by Government of India (2018 - 19)
+Zonasa 2014 Overall: 2nd Runner-up Landscape design: Winner Pixel (Photography) contest: Winner Reubens trophy : 1st Runner-up Main design 1 : 2nd Runner-up Archumen (East Zone) : 1st & 2nd Runner-up
+Transparence, Eastern Region Finals, 2014 Winners: Nishant Nain, Ankita Diwan, Suneet Jagdev
+The Department has worldclass collaboration with the Ivyleague foundation universities like Columbia University on PROJECT Varanasi; with MIT, Cambridge on PROJECT Santiniketan; and expected Advanced GIS Lab studios with GeorgiaTech Atlanta (2018-19)
+INSDAG National Competition for Students for Best Innovative Use of Steel 2014 Winners : Abhishek Ramanathan, Deepnath Majumder, Mohamad Shahrukh Shaikh, Sweeya Tangudu
+NASA 2015, Nari Gandhi Trophy (Analysis) Special Mention
+Schneider Electric Go Green in the City 2015, International Winner: Mohamad Meraj Shaikh
+Certificate of Merit for Best Urban Planning Thesis in India, 2004 Swati Dutta
+Certificate of Merit for Best Urban Planning Thesis in India, 2005 Ramprasath
+Gold Medal for Best Urban Planning Thesis in India, 2010 Sukanya Mishra
+Illustrious Alumnus Mr.Ambarish Mukherjee 
+Senior Planner, The State of California, USA andDr. Monobina Mukherjee
+Senior WaterResor Analyst and Natural Resources Economist at a Water Utility Agency in California
+ on 15th March 2018 delivered lecture
+
+
+
+
+
+Advanced Transportation & Simulation Lab
+Advanced Transportation Lab
+Ai And Human-Building Interaction
+Arp Office
+Audio Visual Facilities & Photographic Lab
+Building Construction And Material Testing Laboratory (Bc-Mt Lab))
+Building Science And Services Laboratory (Bss Lab)
+Building Science Laboratory
+Building Science Laboratory
+Built Form Simulation Laboratory
+Carpentry And Modelling Workshop (Cmw)
+Computer
+Computer & Informatics Lab
+Computer Lab 1
+Departmental Library
+Digital Fabrication And Twinning Laboratory
+Digital Lab For Iconographic Research
+Digital Twinning And Fabrication Lab
+Environment Lab
+Geoinformatics Lab
+Graphics & Visual Communication Lab
+Graphics And Visual Communication Lab With Ar-Vr Facility (Gvc-Avr Lab)) (
+Hbi-Ai Laboratory
+Material Testing Lab
+Modelling Workshop
+Pg (M,Arch) Studio
+Smart Water Research Laboratory
+Store Of Arp
+Sustainable Built Environment Laboratory (Sbe Lab)
+Urban Informatics Lab
+Urban Planning And Design Laboratory (Upd Lab)
+
+
+
+
+
+Accessibility Planning at Urban Level
+Architectural Design
+Architecture Pedagogy, Master planning
+Big Data Analytics
+Building Science and Services
+Building to Urban Data Science
+Community & Behavioral Studies in Planning
+Community and Regional planning
+Construction Management of High Rise Architecture
+Consumer Behavior
+Creative Eco-tourism & Heritage based Tourism
+Cultural Heritage documentation
+Cultural Landscape of Coastal Zones
+Disaster management
+Disaster Management & Environmental Resilience
+Energy and Buildings
+Energy Efficiency in Affordable Housing
+Energy Studies of Buildings
+Environmental Planning
+Evaluation Criteria for Master Plans
+Facility Planning for Religious events
+Gas Separation
+GIS and Remote Sensing in Planning
+Healthy workplace
+History and Theory of Architecture
+Housing and Community planning
+Human Crowd study
+Human-Centric Building System Control
+Indian Heritage Documentation
+Indology and Indic systems - recovery
+Intelligent buildings
+Landscape and landscape planning
+Livability of Ethnic Migrants in Cities
+Modelling and Simulation
+Regional analysis and programming
+Service quality assessment
+Smartness of Traditional Indian cities
+Sustainable Community Planning
+Sustainable Urban Design
+Transport Infrastructure
+Transportation and Logistics Management
+Transportation Engineering
+Transportation Planning
+Universal Design & Inclusive City
+Urban and Regional Planning
+Urban Boundary Layer, UHI Impact-Climate
+Urban Culture, Conservation & Heritage Planning
+Urban Design
+Urban informatics
+Urban Land Use and Transport Interface
+Urban Morphology
+Urban Planning: Utilities, Services
+Urban Renewal
+Urban Transport Planning and Mgmt
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+5
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

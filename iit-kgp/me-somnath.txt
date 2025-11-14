@@ -1,0 +1,1262 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mechanical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Guha
+
+
+
+
+
+Aditya Bandopadhyay
+
+
+
+
+
+Aghna Mukherjee
+
+
+
+
+
+Ajay Muljibhai Sidpara
+
+
+
+
+
+Ambatipudi Mani Kalyani
+
+
+
+
+
+Amiya Ranjan Mohanty
+
+
+
+
+
+Anandaroop Bhattacharya
+
+
+
+
+
+Anirvan Dasgupta
+
+
+
+
+
+Archana Arbind
+
+
+
+
+
+Arun Kumar Samantaray
+
+
+
+
+
+Asimava Roy Choudhury
+
+
+
+
+
+Atul Jain
+
+
+
+
+
+Biswajit Bharat
+
+
+
+
+
+Cheruvu Siva Kumar
+
+
+
+
+
+Chirag Deepak Kalelkar
+
+
+
+
+
+Dhananjay Kumar Srivastava
+
+
+
+
+
+Dilip Kumar Pratihar
+
+
+
+
+
+Goutam Chakraborty
+
+
+
+
+
+Jeevanjyoti Chakraborty
+
+
+
+
+
+Kingshook Bhattacharyya
+
+
+
+
+
+Korak Sarkar
+
+
+
+
+
+Maddali Ramgopal
+
+
+
+
+
+Mahendra Reddy Vanteru
+
+
+
+
+
+Manab Kumar Das
+
+
+
+
+
+Manas Chandra Ray
+
+
+
+
+
+Mihir Sarangi
+
+
+
+
+
+Nilanjan Das Chakladar
+
+
+
+
+
+Pabitra Badhuk
+
+
+
+
+
+Partha Pratim Bandyopadhyay
+
+
+
+
+
+Partha Saha
+
+
+
+
+
+Poonam Sundriyal
+
+
+
+
+
+Prasanta Kumar Das
+
+
+
+
+
+Prashant Kumar
+
+
+
+
+
+Purbarun Dhar
+
+
+
+
+
+Rajaram Lakkaraju
+
+
+
+
+
+Ranjan Bhattacharyya
+
+
+
+
+
+Sandipan Ghosh Moulic
+
+
+
+
+
+Sanjay Gupta
+
+
+
+
+
+Sankha Deb
+
+
+
+
+
+Sati Nath Bhattacharyya
+
+
+
+
+
+Siddharth Tamang
+
+
+
+
+
+Somnath Roy
+
+
+
+
+
+Soumitra Paul
+
+
+
+
+
+Sourav Mitra
+
+
+
+
+
+Subhransu Roy
+
+
+
+
+
+Sukanta Kumar Dash
+
+
+
+
+
+Suman Chakraborty
+
+
+
+
+
+Surjya Kanta Pal
+
+
+
+
+
+Sushanta Kumar Panda
+
+
+
+
+
+Venkata Naga Vamsi Munagala
+
+
+
+
+
+Vikranth Racherla
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Somnath Roy
+
+
+
+Associate Professor
+
+Mechanical Engineering
+
+
++91-3222-282920
+
+
+somnath.roy@mech.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Associate Head, Centre for Computational and Data Sciences
+
+
+
+Research Areas
+
+
+
+High performance computing
+
+Low Reynolds No. Aerodynamics
+
+Fluid Structure Interaction
+
+DNS and LES
+
+Computational Fluid Dynamics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My primary area of work is computational fluid dynamics (
+CFD
+). I have been working on several applications involving heat transfer, mixing and turbulence. I also investigate CFD problems involving high computational cost and try to propose high performance computing (
+HPC
+) methodologies to address them using multi-core clusters and GPGPU platforms. In last few years, I have been mostly involved in addressing flow problems with moving boundaries. My group works on developing immersed boundary method (
+IBM
+) based computationally efficient algorithms to solve moving boundary problems and we have utilized these implementations to predict flow and heat transfer in interesting engineering and biological problems including flapping wings, casting, moving fins, deformable arteries etc.
+
+
+
+All Publications
+
+
+Numerical simulation of flow of a shear-thinning Carreau fluid over a transversely oscillating cylinder
+by
+Alam M.I., Raj A., Khan P.M., Kumar S., Roy S.  Journal of Fluid Mechanics 921 - (2021)
+
+Computational analysis of perforation effect on the thermo-hydraulic performance of micro pin-fin heat sink
+by
+Gupta D., Saha P., Roy S.  International Journal of Thermal Sciences 163 - (2021)
+
+Numerical prediction of solidified shell thicknesses obtained in continuous casting with different billet shapes
+by
+Bhole S.A., Kumar M., Roy S., Panda S.S.  Numerical Heat Transfer; Part A: Applications 77 302-316 (2020)
+
+Effect of pulse rate variation on blood flow through axisymmetric and asymmetric stenotic artery models
+by
+Sood T., Roy S., Pathak M.  Mathematical Biosciences 298 1-18 (2018)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+CFD Optimization of Topology and Surface Texture for Wings of Butterfly-Mimetic Flyer
+Aeronautics R and D Board
+Nodal Center in HPC and AI at IIT Kharagpur under National Supercomputing Mission (NSM)
+Centre for Development of Advanced Computing
+Workshops for NSM Nodal Centre
+Centre for Development of Advanced Computing
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+4D Cardiac Modelling of Pediatric heart
+TATA CONSULTANCY SERVICES LIMITED
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Chinmoy Mondal
+
+Area of Research:
+Fluid Dynamics
+
+
+
+
+
+Sachin
+
+Area of Research:
+Electronic Thermal Management
+
+
+
+
+
+Saptarshi Das
+
+Area of Research:
+Computational Fluid Dynamics
+
+
+
+
+
+Sharma Siddharth Durgaprasad
+
+Area of Research:
+CFD for Biological Flows
+
+
+
+
+
+Shuvranil Sanyal
+
+Area of Research:
+Computational Fluid Dynamics
+
+
+
+
+
+Soumitra Dutta
+
+Area of Research:
+Fluid Structure Interaction
+
+
+
+
+
+Souvik Guha
+
+Area of Research:
+Computational Fluid Dynamics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Patent
+
+A SYSTEM AND METHOD FOR FABRICATION OF AN ARRAY OF PERFORATIONS ON MICRO PIN-FIN HEAT SINK
+by
+Gupta D., Saha P. , Roy S.   - (2024)
+
+Journal
+
+Periodic flow features in a planar sudden expansion with pulsatile inflow velocity
+by
+Sarkar N., Roy S. Journal of Fluid Mechanics 980 - (2024)
+
+Multi-Objective Optimization of Air-Cooled Perforated Micro-Pin Fin Heat Sink Via an Artificial Neural Network Surrogate Model Coupled With NSGA-II
+by
+Gupta D., Saha P., Roy S. Journal of Thermal Science and Engineering Applications 16 - (2024)
+
+Hydrodynamics of pitching hydrofoil in a plane Poiseuille flow
+by
+Dutta S., Raj A., Lakkaraju R., Roy S. Physics of Fluids 36 - (2024)
+
+Effects of hematocrit levels on flow structures and stress levels in the healthy and diseased carotid arteries
+by
+Khan P.M., Sharma S.D., Chakraborty S., Roy S. Physics of Fluids 36 - (2024)
+
+Accelerated CFD computations on multi-GPU using OpenMP and OpenACC
+by
+Bhusare H., Sarkar N., Kumar D., Roy S. Sadhana - Academy Proceedings in Engineering Sciences 49 - (2024)
+
+Stenosis severity and heart rate effects on left coronary artery hemodynamics and myocardial oxygen balance: A comprehensive assessment using pressure gradient
+by
+Kumar P., Roy S., Das P.K. Physics of Fluids 36 - (2024)
+
+Prediction of vortex structures in pulsatile flow through S-bend arterial geometry with different stenosis levels
+by
+Khan P.M., Raj A., Alam M.I., Chakraborty S., Roy S. Biocybernetics and Biomedical Engineering 43 298-312 (2023)
+
+Advances and Challenges in Predictive Modeling for Additive Manufacturing of Dissimilar Metals and Complex Alloys
+by
+Adak D., Sreeramagiri P., Roy S., Balasubramanian G. Materials 16 - (2023)
+
+A GPU-accelerated sharp interface immersed boundary method for versatile geometries
+by
+Raj A., Khan P.M., Alam M.I., Prakash A., Roy S. Journal of Computational Physics 478 - (2023)
+
+Multi-Objective Optimization of the Perforated Micro Pin-Fin Heat Sink Using Non-Dominated Sorting Genetic Algorithm-II Coupled With Computational Fluid Dynamics Simulation
+by
+Gupta D., Saha P., Roy S. Journal of Heat Transfer 144 - (2022)
+
+Computational analysis of perforation effect on the thermo-hydraulic performance of micro pin-fin heat sink
+by
+Gupta D., Saha P., Roy S. International Journal of Thermal Sciences 163 - (2021)
+
+Numerical simulation of flow of a shear-thinning Carreau fluid over a transversely oscillating cylinder
+by
+Alam M.I., Raj A., Khan P.M., Kumar S., Roy S. Journal of Fluid Mechanics 921 - (2021)
+
+Computational model of stent-based delivery from a half-embedded two-layered coating
+by
+Sarifuddin, Roy S., Mandal P.K. Computer Methods in Biomechanics and Biomedical Engineering 23 815-831 (2020)
+
+Behavior of wall shear stress near carotid artery bifurcation at elevated pulse rates
+by
+Uttam S., Khan P.M., Alam M.I., Roy S. Journal of Flow Visualization and Image Processing 27 249-267 (2020)
+
+Numerical prediction of solidified shell thicknesses obtained in continuous casting with different billet shapes
+by
+Bhole S.A., Kumar M., Roy S., Panda S.S. Numerical Heat Transfer; Part A: Applications 77 302-316 (2020)
+
+Effect of pulse rate variation on blood flow through axisymmetric and asymmetric stenotic artery models
+by
+Sood T., Roy S., Pathak M. Mathematical Biosciences 298 1-18 (2018)
+
+Immersed boundary simulation of flow through arterial junctions
+by
+Sarkar D., Upadhyay N. , Roy S. , Rana S.  C. Sadhana 42 533-541 (2017)
+
+An Efficient Immersed Boundary Algorithm for Simulation of Flows in Curved and Moving Geometries
+by
+Kumar, M., and Roy, S., Computers and Fluids 129 159-178 (2016)
+
+Immersed Boundary Method Simulation of Natural Convection over Fixed and Oscillating Cylinders in Square Enclosure
+by
+Kumar, M., and Roy, S., International Journal of Heat and Fluid Flow In press - (2016)
+
+A Sharp Interface Immersed Boundary Method for Moving Geometries with Mass Conservation and Smooth Pressure Variation
+by
+Kumar, M., and Roy, S., Computers and Fluids 137 15-35 (2016)
+
+Numerical Simulation of Continuous Casting of Steel Alloy for Different Cooling Ambiences and Casting Speeds using Immersed Boundary Method
+by
+Kumar, M., Roy, S., and Panda, SS Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture 0954405415596140 - (2015)
+
+Effect of Impeller Speed Perturbation in a Rushton Impeller Stirred Tank
+by
+Roy S., Acharya S. Journal of Fluids Engineering 134 - (2012)
+
+Scalar Mixing in a Turbulent Stirred Tank with Pitched Blade Turbine:  Role of Impeller Speed Perturbation
+by
+Roy, S., and Achary, S. Chemical Engineering Research and Deisgn 19 884-898 (2012)
+
+Evolving Perturbed Stirred Tank Flows with Amplitude and Mode-Shape Variations
+by
+Roy, S., and Achary, S. Chemical Engineering Science 66 5703-5722 (2011)
+
+Evolving time surfaces in a virtual stirred tank
+by
+Bohara B., Harhad F. , Benger W. , Brener N. , Ritter M. , Ullmer B. , Roy S. , Acharya S. , Ayengar S.  S., Karki B.  B. Journal of WSCG 18 121-128 (2010)
+
+Flow Structure and the Effect of Macro-instabilities in a Pitched-blade Stirred Tank
+by
+Roy, S., Acharya, S., and Cloeter, M. Chemical Engineering Science 65 3009-3024 (2010)
+
+Simulation of Laminar and Turbulent Impeller Stirred Tanks using Immersed Boundary Method and Large Eddy Simulation Technique in Multi-block Curvilinear Geometries
+by
+Tyagi, M., Roy, S., Acharya, S., and Hervey, A.D Chemical Engineering Science 62 1351-1363 (2007)
+
+Conferences
+
+Numerical Study on the Effect of Exercise on Various Configurations of Stenosis in Coronary Artery
+by
+Sharma S.D., Khan P.M., Chakraborty S., Roy S. Lecture Notes in Mechanical Engineering  809-821 (2024)
+
+Effect of Stenosis Severity on the Hemodynamics of an Idealized Straight Arterial Tube
+by
+Kumar P., Roy S., Das P.K. Lecture Notes in Mechanical Engineering  723-733 (2024)
+
+Accelerated CFD Computations on Multi-GPU Using OpenMP and OpenACC
+by
+Bhusare H., Roy S. Lecture Notes in Mechanical Engineering  263-276 (2024)
+
+A Comparative Assessment of the Effects of Single and Multiple Stenoses on Hemodynamics of an Idealised Artery Model
+by
+Kumar P., Roy S., Das P.K. 2023 IEEE 20th India Council International Conference, INDICON 2023  1155-1160 (2023)
+
+low Features and Wall Shear Stress Distribution in Bend-tube  Artery Model with Variations in Stenosis
+by
+Khan P. M., Kumar P. , Roy S. , Das P.  K. 46th National Conference on Fluid Mechanics and Fluid Power  - (2019)
+
+Natural convection in an enclosure with a heated element for power law fluids
+by
+Dey D., Alam M. , Bhattacharya A. , Roy S. 25th National and 3rd International ISHMT-ASTFE Heat and Mass Transfer Conference  - (2019)
+
+Numerical investigation on heat transfer enhancement with perforated square micro-pin fin heat sink for electronic cooling application
+by
+Gupta D., Saha P., Roy S. 2019 IEEE 21st Electronics Packaging Technology Conference, EPTC 2019  241-246 (2019)
+
+Acceleration of a 3D immersed boundary solver using OpenACC
+by
+Raj A., Roy S., Vydyanathar N., Sharma B. Proceedings - 25th IEEE International Conference on High Performance Computing Workshops, HiPCW 2018  65-73 (2019)
+
+Book Chapter/Section
+
+Immersed Boundary Method -Development and Applications
+by
+Kumar M., Roy S. , Raj A. Mass Conservation in Sharp Interface Immersed Boundary Method A GPGPU Accelerated Implementation  81-106 (2020)
+
+LES and DNS of Multiphase Flows in Industrial Devices: Application of High-Performance Computing
+by
+Roy S. Two-Phase Flow for Automotive and Power Generation Sectors  223-247 (2018)
+
+Demonstration of GPGPU Accelerated Computational Fluid Dynamics Calculations
+by
+Agarwal S., Kumar M. , Roy S. Intelligent Computing and Applications  519-525 (2015)
+
+Book
+
+Immersed Boundary Method -  Development and Applications
+by
+Roy S., De A. , Balaras E.   3-442 (2020)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Numerical Investigation or Dynamics of Blood Clots in Diseased Carotid Artery
+CFD based Design of Mechanical Heart Valves
+High-Performance GPU based Immersed Boundary Methods for Simulations of Biological Flows
+Development of a Hybrid Continuum to Atomistic Scale Solver for Multiscale Flow Problems
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Hydroelasticity of a Large and High Speed Ships Considering the Slamming and Green Water Impact on Regular and Ir-regular Waves
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Apurva Raj (2023)
+
+Area of Research:
+Fluid Dynamics
+
+Thesis Title:
+A GPU Accelerated Immersed Boundary Method and its Application to Aerodynamic Flows
+
+
+
+
+
+Debajyoti Adak (2025)
+
+Area of Research:
+Multi-scale modeling of engineering processes
+
+Thesis Title:
+Metal Additive Manufacturing by Laser Powder Bed Fusion: Computation and Data-enabled Melt-pool and Process Parameter Optimization
+
+
+
+
+
+Debajyoti Kumar (2025)
+
+Area of Research:
+High performance methods in linear solvers
+
+Thesis Title:
+A Multi-block Multi-mesh Immersed Boundary Method with GPU Optimization
+
+
+
+
+
+Debashis Dey (2024)
+
+Area of Research:
+Heat Transfer
+
+Thesis Title:
+Experimental Study on Alumina and Iron Oxide Nano Fluids in Natural Convection Cavity with and without Rotary Magnetic Field
+
+
+
+
+
+Naman Bartwal (2024)
+
+Area of Research:
+Computational Fluid Dynamics
+
+Thesis Title:
+Development and Application of a High-Order Accurate Meshless Method to Thermo-Fluid Problems in Complex Geometries
+
+
+
+
+
+Nandan Sarkar (2024)
+
+Area of Research:
+Computational Fluid Dynamics
+
+Thesis Title:
+Pulsatile Flow Features in Model Aortic Conduits in  Presence of Mechanical Heart Valves
+
+
+
+
+
+Pawan Kumar (2025)
+
+Area of Research:
+fluid dynamics
+
+Thesis Title:
+Comprehensive Hemodynamic Assessment of Coronary Stenoses through Immersed Boundary based Computational Methods
+
+
+
+
+
+Piru Mohan Khan (2023)
+
+Area of Research:
+Numerical study of arterial flows
+
+Thesis Title:
+Numerical Study of Hemodynamics in Healthy and Diseased Arteries under Different Physiological Conditions
+
+
+
+MS
+Students
+
+
+
+Asmita Basu (2025)
+
+Area of Research:
+Machine Learning and HPC
+
+Thesis Title:
+Deep Learning for Solving the Laplace Equation and 2D Flow Prediction
+
+
+
+
+
+Sayantan Dawn (2024)
+
+Area of Research:
+Biological Flows
+
+Thesis Title:
+Lubrication Theory-Inspired Hybrid Immersed Boundary Based Approach for Computationally-Efficient Modelling of Deformable Microfluidic Systems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+1
+5
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

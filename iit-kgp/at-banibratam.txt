@@ -1,0 +1,873 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Advanced Technology Development Centre
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Arnab Sarkar
+
+
+
+
+
+Ayantika Chatterjee
+
+
+
+
+
+Banibrata Mukherjee
+
+
+
+
+
+Kaushal Kumar Bhagat
+
+
+
+
+
+Prasun Mishra
+
+
+
+
+
+Shyamal Kumar Das Mandal
+
+
+
+
+
+Somnath Sengupta
+
+
+
+
+
+Syamsundar De
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Banibrata Mukherjee
+
+
+
+Assistant Professor Grade-I
+
+Advanced Technology Development Centre
+
+
++91-3222-281940
+
+
+banibratam@atdc.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+Looking for motivated candidates for a Junior Research Fellow position in an ISRO sponsored exciting project in the area of navigation system. Interested and potential candidates are encouraged to apply through the institute portal as per following link. Last date for application: 23rd February 2023.
+
+https://erp.iitkgp.ac.in/SRICStaffRecruitment/Login.jsp?ref_no=IIT/SRIC/R/HGI/2023/101 |
+
+Looking for motivated candidate for Summer Internship 2022. Interested students may fill the following form link and send the updated CVs on or before 8th June 2022. https://docs.google.com/forms/d/e/1FAIpQLSdhIv4W_Bso0ehZ2lutkrVcixFY6vgnZmsogtFBtCaLz3bsAQ/viewform?usp=sf_link |
+
+Looking for motivated students for a Junior Research Fellow position in a SERB sponsored project in the area of Energy Harvester. Interested and potential candidates are encouraged to apply through the institute portal as per following link. Last date for application: 28th March 2022.
+
+https://erp.iitkgp.ac.in/SRICStaffRecruitment/Login.jsp?ref_no=IIT/SRIC/R/EHH/2022/101
+
+http://www.iitkgp.ac.in/temporary-jobs |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+MEMS and Microsystems
+
+Energy Harvesting for Powering Microsys
+
+Sensors and its interfacing circuits
+
+Embedded Systems
+
+Sensor fusion
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Research Interests: Energy Harvesting, Piezoelectric and Triboelectric, Sensors and Interfacing Circuits, Sensor Fusion and its Applications, MEMS & Microsystem, Biomedical Instrumentation, Robotics, Electrostatically actuated micro and nano structures, Modeling, Design and Fabrication of Microstructures.
+
+
+All Publications
+
+
+SSHI and Analog MPPT Integration based Self-Powered Interfacing Circuit for Piezoelectric Vibration Energy Harvester
+by
+Kumrawat A., Khan S. , Mukherjee B. , N H S.  IEEE Transactions on Circuits and Systems I: Regular Papers  1-11 (2025)
+
+Performance improvement of low frequency piezoelectric energy harvester incorporating holes with an in-house experimental set-up
+by
+Biswal P., Kar S. , Mukherjee B.  Meccanica 56 59-72 (2021)
+
+Self-powered pressure monitoring system with novel switching techniques using piezoelectric energy harvester
+by
+Biswal P., Mukherjee B. , Kar S.  K.  Measurement 257 118926-118926 (2025)
+
+An Integrated Dual Control Framework for Self-Sustained Single-Stage Solar Energy Harvesting System in Intelligent Air Ventilation Application
+by
+Mahato M., Mukherjee B.  Energy & Buildings 344 1-16 (2025)
+
+Performance Improvement of a Self-powered P-SSHI based Piezoelectric Energy Harvester by Tuning the Switching Delay and Inversion Factor
+by
+Khan S., Kumrawat A. , Mukherjee B.  Sustainable Energy Technologies and Assessments 75 1-8 (2025)
+
+A Self-powered Accelerometer using Circular hole Piezo Energy Harvester for Acceleration and Vibration Analysis
+by
+Biswal P., Mukherjee B. , Kar S.  K.  IEEE Sensors Letters 8 1-4 (2024)
+
+Design and analysis of triboelectric energy harvester with an application in self-powered smart mask
+by
+Khan S., Mukherjee B.  Journal of Electrostatics 129 1-13 (2024)
+
+High sensitivity and low volume based piezoelectric MEMS acceleration sensor using PiezoMUMPs
+by
+Biswal P., Kumar M. ,  Kar S.   ., Mukherjee B.  Journal of Materials Science: Materials in Electronics 34 1-17 (2023)
+
+Analysis of Static Charge Induced Pull-in of an Electrostatic MEMS
+by
+Kumar M., Mukherjee B. , Sen S.  Communications in Nonlinear Science and Numerical Simulation 96 1-14 (2021)
+
+Design and Optimization of High-Performance Through Hole Based MEMS Energy Harvester Using PiezoMUMPs
+by
+Biswal P., Kar S.  K., Mukherjee B.  Journal of Electronic Materials 50 375-388 (2021)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Mukunda Mahato
+
+Area of Research:
+Interfacing circuit for Hybrid Energy Harvester
+
+
+
+
+
+Souvik Khan
+
+Area of Research:
+Energy Harvesting
+
+
+
+
+
+Udit Narayan Bera
+
+Area of Research:
+Sensor and interfacing circuit design
+
+
+
+MS
+Students
+
+
+
+R.C.Ajaykrishna
+
+Area of Research:
+Sensor fusion based navigation system in embedded platform
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Winner of Hackathon
+
+Best Paper Award in IEEE TechSym
+
+IEEE Senior Member
+
+Early Career Research Award
+
+CSIR RA
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Looking for motivated candidates for a Junior Research Fellow position in an ISRO sponsored exciting project in the area of navigation system. Interested and potential candidates are encouraged to apply through the institute portal as per following link. Last date for application: 23rd February 2023.
+
+https://erp.iitkgp.ac.in/SRICStaffRecruitment/Login.jsp?ref_no=IIT/SRIC/R/HGI/2023/101 |
+
+Looking for motivated candidate for Summer Internship 2022. Interested students may fill the following form link and send the updated CVs on or before 8th June 2022. https://docs.google.com/forms/d/e/1FAIpQLSdhIv4W_Bso0ehZ2lutkrVcixFY6vgnZmsogtFBtCaLz3bsAQ/viewform?usp=sf_link |
+
+Looking for motivated students for a Junior Research Fellow position in a SERB sponsored project in the area of Energy Harvester. Interested and potential candidates are encouraged to apply through the institute portal as per following link. Last date for application: 28th March 2022.
+
+https://erp.iitkgp.ac.in/SRICStaffRecruitment/Login.jsp?ref_no=IIT/SRIC/R/EHH/2022/101
+
+http://www.iitkgp.ac.in/temporary-jobs |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Self-powered pressure monitoring system with novel switching techniques using piezoelectric energy harvester
+by
+Biswal P., Mukherjee B. , Kar S.  K. Measurement 257 118926-118926 (2025)
+
+An Integrated Dual Control Framework for Self-Sustained Single-Stage Solar Energy Harvesting System in Intelligent Air Ventilation Application
+by
+Mahato M., Mukherjee B. Energy & Buildings 344 1-16 (2025)
+
+SSHI and Analog MPPT Integration based Self-Powered Interfacing Circuit for Piezoelectric Vibration Energy Harvester
+by
+Kumrawat A., Khan S. , Mukherjee B. , N H S. IEEE Transactions on Circuits and Systems I: Regular Papers  1-11 (2025)
+
+Performance Improvement of a Self-powered P-SSHI based Piezoelectric Energy Harvester by Tuning the Switching Delay and Inversion Factor
+by
+Khan S., Kumrawat A. , Mukherjee B. Sustainable Energy Technologies and Assessments 75 1-8 (2025)
+
+Design and analysis of triboelectric energy harvester with an application in self-powered smart mask
+by
+Khan S., Mukherjee B. Journal of Electrostatics 129 1-13 (2024)
+
+A Self-powered Accelerometer using Circular hole Piezo Energy Harvester for Acceleration and Vibration Analysis
+by
+Biswal P., Mukherjee B. , Kar S.  K. IEEE Sensors Letters 8 1-4 (2024)
+
+High sensitivity and low volume based piezoelectric MEMS acceleration sensor using PiezoMUMPs
+by
+Biswal P., Kumar M. ,  Kar S.   ., Mukherjee B. Journal of Materials Science: Materials in Electronics 34 1-17 (2023)
+
+Analysis of Static Charge Induced Pull-in of an Electrostatic MEMS
+by
+Kumar M., Mukherjee B. , Sen S. Communications in Nonlinear Science and Numerical Simulation 96 1-14 (2021)
+
+Design and Optimization of High-Performance Through Hole Based MEMS Energy Harvester Using PiezoMUMPs
+by
+Biswal P., Kar S.  K., Mukherjee B. Journal of Electronic Materials 50 375-388 (2021)
+
+Performance improvement of low frequency piezoelectric energy harvester incorporating holes with an in-house experimental set-up
+by
+Biswal P., Kar S. , Mukherjee B. Meccanica 56 59-72 (2021)
+
+Design of SOI MEMS-based Bennet's Doubler Kinetic Energy Harvester
+by
+Kumar M., Muralikrishna G. , Mukherjee B. , Sen S. Journal of Micro/Nanolithography, MEMS, and MOEMS 19 1-14 (2020)
+
+A New Analysis on Reduction of Undesired Beam Bending in Electrostatic Comb Drive MEMS Actuator
+by
+Mukherjee B., Swamy K. , Sen S. IEEE Transactions on Instrumentation and Measurement 69 488-500 (2020)
+
+Generalized closed form approximations for pull-in characteristics of fixed-fixed nano beam under the influences of van der Waals and Casimir forces
+by
+Mukherjee B., Sen S. Microelectronics Reliability 94 32-40 (2019)
+
+A Novel Design for Enhancing the Sensitivity of a Capacitive MEMS Device
+by
+Kumar M., Mukherjee B. , Swamy K. , Sen S. Journal of Microelectromechanical Systems 27 656-666 (2018)
+
+Study on dynamic actuation in double microcantilever-based electrostatic microactuators with an in-house experimental set-up
+by
+Mukherjee B., Swamy K. , Sen S. Journal of Micro/Nanolithography, MEMS, and MOEMS 17 015004-015004 (2018)
+
+A Differential Output Interfacing ASIC for Integrated Capacitive Sensors
+by
+Kar S. K., Chatterjee P. , Mukherjee B. , Swamy K. , Sen S. IEEE Transactions on Instrumentation and Measurement 67 196-203 (2018)
+
+Generalized closed form solutions for feasible dimension limit and pull-in characteristics of nanocantilever under the Influences of van Der Waals and Casimir forces
+by
+Mukherjee B., Sen S. Materials Research Express 5 045028-045028 (2018)
+
+Dynamic characteristics of voltage induced reciprocated bending in double cantilever configuration of asymmetric comb drive MEMS
+by
+Mukherjee B., Swamy K. , Sen S. Microsystem Technologies 22 1089-1103 (2016)
+
+Systematic Development of Integrated Capacitance Measurement System With Sensitivity Tuning
+by
+Kar S. K., Swamy K. , Mukherjee B. , Sen S. IEEE Transactions on Instrumentation and Measurement 64 2738-2746 (2015)
+
+A new analysis of reciprocated beam bending in electrostatic comb drives using a semi-analytical approach
+by
+Mukherjee B., Swamy K. , Sen S. Communications in Nonlinear Science and Numerical Simulation 19 2115-2130 (2014)
+
+Performance evaluation of perforated micro-cantilevers for MEMS applications
+by
+Swamy K., Mukherjee B. , Sen S. Journal of Micro/Nanolithography, MEMS, and MOEMS 13 023001- (2014)
+
+Testing of MEMS capacitive accelerometer structure through electro-static actuation
+by
+Kar S. K., Swamy K. , Mukherjee B. , Sen S. Microsystem technologies 19 79-87 (2013)
+
+Patent
+
+Intelligent Selective Mechanism for Efficient Energy Harvesting from Hybrid Multimodal Energy Sources
+by
+Raj A., Mukherjee B. , Sengupta S.   - (2024)
+
+Conferences
+
+A Modified Self-Powered S-SSHI Circuit with Dual Inductor for Piezoelectric Energy Harvesting
+by
+Roy S., Khan S. , Mukherjee B. 21st IEEE INDICON 2024  - (2024)
+
+An Efficient Synchronous Magnetic Flux Extraction Interface with Auxiliary Circuit for Electromagnetic Energy Harvesting
+by
+Mahato M., Sen S. , Mukherjee B. 21st IEEE INDICON 2024  - (2024)
+
+Design and Experimental Studies of Triboelectric Energy Harvester based Self-Powered System with LDDE Interface
+by
+Khan S., Raj A. , Mukherjee B. 21st IEEE INDICON 2024  - (2024)
+
+An Improved Self-powered Energy Extraction Circuit for Electromagnetic Energy Harvesting
+by
+Raj A., Khan S. , Mahato M. , Sengupta S. , Mukherjee B. 21st IEEE INDICON 2024  - (2024)
+
+Hybridized Piezoelectric and Electromagnetic Based Vibration Energy Harvester with Self-Powered SSHI Interface
+by
+Khan S., Mahato M., Kumrawat A., Mukherjee B. Conference Record - IEEE Instrumentation and Measurement Technology Conference I2MTC  - (2024)
+
+Static and Dynamic Calibration of 9-Axis IMU using UKF with Low Cost Setup
+by
+Ajaykrishna R., Mukherjee B. , Bhalla S. , De S. 21st IEEE INDICON 2024  - (2024)
+
+Design and Experimental Analysis of Triboelectric Energy Harvester with In-house Set-up
+by
+Khan S., Mukherjee B. APSCON 2023 - IEEE Applied Sensing Conference, Symposium Proceedings  - (2023)
+
+An Efficient Dual Control Scheme with Output Voltage Regulation and INC Based MPPT for a PV System with Three Level Boost Converter
+by
+Mahato M., Mukherjee B. IEEE International Power & Renewable Energy Conference  - (2022)
+
+Modelling and Control of Smart MicroGrid Integrated Renewable Energy Systems
+by
+Deb A., Nandhkishore B., Truong D., Mukherjee B., Chong J.J. ICMT 2022 - 25th International Conference on Mechatronics Technology  - (2022)
+
+Design and Analysis of Square Hole based MEMS Piezoelectric Energy Harvester using PiezoMUMPs Process
+by
+Biswal P., Kar S.K., Mukherjee B. Proceedings of 2020 IEEE-HYDCON International Conference on Engineering in the 4th Industrial Revolution, HYDCON 2020  - (2020)
+
+Analysis of Tilt-Able Inertial Mass with Asymmetric Springs for Inter-Digitated Electrodes
+by
+Kumar M., Sen S., Mukherjee B., Swamy K.B.M. Proceedings of IEEE Sensors 2018-October - (2018)
+
+Development and Performance Analysis of a Low Cost Experimental Set Up for Piezoelectric Based Energy Harvester Using Loudspeaker
+by
+Biswal P., Verma N. , Kar S. , Mukherjee B. 15th IEEE India Council International Conference (INDICON)  1-5 (2018)
+
+Implementation of an Arrhythmia detection scheme with cellular based alert framework
+by
+Muppalla V.,  Suraj N.  S., D S. , Mukherjee B. 2017 IEEE Calcutta Conference (CALCON)  438-442 (2017)
+
+Generalized Closed form Approximations for Pull-in Characteristics of Electrostatic Nanotweezers under the Influences of van der Waals and Casimir Forces
+by
+Mukherjee B., Sen S. 2015 IEEE 15th International Conference on Nanotechnology (IEEE-NANO)  - (2015)
+
+A simple low cost scheme for closed loop operation of MEMS capacitive accelerometer
+by
+Mukherjee B., M S.  K., T V D.  K., Sen S. 2014 IEEE Students' Technology Symposium  - (2014)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of Self-Powered MEMS Accelerometer using Piezoelectric Energy Harvester
+Development of a Low Frequency Triboelectric Energy Harvester and its Hybrid Integration with Piezoelectric Energy Harvester for Driving Low Power Sensor
+Development of High Performance GNSS-INS 
+Integration Scheme for Accurate Navigation and Its Implementation in Embedded Platform
+Development of High Performance Multimodal Hybrid Energy Harvester and its Utilization to Implement Self-Powered Sensor System
+Development of High Performance GNSS-INS Integration Scheme for Accurate Navigation and Its Implementation in Embedded Platform
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

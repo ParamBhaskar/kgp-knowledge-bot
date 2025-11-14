@@ -1,0 +1,124 @@
+EC21006Course name
+Electromagnetic EngineeringOffered by
+Electronics & Electrical Communication EngineeringCredits
+4L-T-P
+3-1-0Professor(s)
+Arijit De , Kapil DebnathVenue(s)
+NR323Previous Year Grade Distribution
+
+
+
+
+
+24
+
+
+
+
+
+
+
+
+
+26
+
+
+
+
+
+
+
+
+
+27
+
+
+
+
+
+
+
+
+
+13
+
+
+
+
+
+
+
+
+
+14
+
+
+
+
+
+
+
+
+
+5
+
+
+
+
+
+
+
+
+
+4
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Maxwell s equations: displacement current, equation of continuity, boundary
+conditions; propagation of uniform plane waves in unbounded medium: reflection,
+refraction, phase and group velocities; transmission lines and waveguides:
+modes, design, travelling waves, standing waves, pulse propagation,
+characteristic impedance, cut-off frequency, attenuation, dispersion, powerhandling capability; Smith chart and impedance matching techniques; radiation
+concept: elementary dipole, half-wave dipole, radiation patterns, gain, pattern
+multiplication, other basic antennas.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Attend classes(it counts in your final grade).
+Do the MATLAB assignement nicely.
+Properly do the derivations done in class (a handful will come in exam and expect them to be very lengthy)
+
+Classroom resources
+Vandit Sharma Notes (https://drive.google.com/drive/folders/13ZmFhMXwwLrNfW1Mu1PbphWxskugfQOp)
+https://easyengineering.net/elements-of-electromagnetics-by-sadiku/
+
+Additional Resources
+https://drive.google.com/drive/folders/1Xu7o9nbkRE326OhlaEPELcaUv7Mcw3OF
+https://www.youtube.com/playlist?list=PLuv3GM6-gsE3-hVNaw-YEb7EeY5XVPZdz
+https://www.youtube.com/playlist?list=PL0925FD10648D664E
+https://www.youtube.com/playlist?list=PLl6m4jcR_DbOx6s2toprJQx1MORqPa9rG
+
+
+
+

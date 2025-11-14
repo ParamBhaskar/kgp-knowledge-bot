@@ -1,0 +1,1096 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+Associate Professor
+
+Electrical Engineering
+
+
++91-3222-282368
+
+
+rajiv@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Kankana Roy and Rajiv R. Sahay, "Hand segmentation with dense dilated U-Net and structurally incoherent nonnegative matrix factorization-based gesture recognition", IEEE Transactions on Human-Machine Systems, vol. 54, no. 3, pp. 238-249, 2024. |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Image and Video Processing
+
+Pattern Recognition
+
+Machine learning
+
+Computer Vision
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Our research is centred around low-level vision problems such as shape-from-X, deblurring space-variantly blurred images, depth and image inpainting/disocclusion and super-resolution. We aim to propose new optimization-based algorithms to address these problems. In research work conducted earlier, we have demonstrated several improvements to the basic shape-from-focus technique. Significantly, we have proposed an approach to handle parallax as well as space-variant blur caused due to axial relative motion between the scene and the camera. This idea can be extended to perform super-resolution and reconstruct high-resolution image as well as depth map using a practical camera. This is the goal of one of the sponsored projects I am currently handling.
+We have several publications aiming to remove fences/occlusions from images captured by a smartphone camera with relatively arbitrary motion. This interesting problem has several challenges and we seek to propose machine learning and optimization based techniques to segment out fence pixels and remove them from the input image. Also, we have proposed a multi-modal approach to this problem by using the Microsoft Kinect sensor to obtain RGB-D data.
+Recently, we have shifted our attention to understanding multimedia data. Specifically, we seek to understand Indian classical dance from video data. We have used deep learning algorithms for body pose and gesture identification in such videos. Many approaches for hand detection in cluttered background and gesture recognition have been proposed
+More information about our latest research activities can be found at http://www.cvlab.iitkgp.ac.in/index.html
+
+
+
+All Publications
+
+
+A non-local superpatch-based algorithm exploiting low rank prior for restoration of hyperspectral images
+by
+Sarkar S., Sahay R.  R.  IEEE Transactions on Image Processing  - (Accepted/In-Press)
+
+Dealing With Parallax in Shape-From-Focus
+by
+Rajiv Ranjan Sahay, Ambasamudram N. Rajagopalan  IEEE Transactions on Image Processing  - (2011)
+
+Robust Depth Map Inpainting Using Superpixels and Non-local Gauss-Markov Random Field Prior
+by
+Satapathy S., Sahay R.  R.  Signal Processing: Image Communication  - (Accepted/In-Press)
+
+Rasabodha: Understanding Indian classical dance by recognizing emotions using deep learning
+by
+Mohanty A., Sahay R.  R.  Pattern Recognition 79 97-113 (2018)
+
+Super-resolution image de-fencing using a non-local non-convex prior
+by
+Jonna S., Satpathy S. , Sahay R.  R.  Applied Optics 57 322-333 (2018)
+
+Removal of Eye Blink Artifacts from EEG Signals using Sparsity
+by
+Sreeja S. R., Sahay R.  R., Samanta D. , Mitra P.  IEEE International Journal of Biomedical and Health Informatics  - (2017)
+
+Detection and removal of fence occlusions in an image using a video of the static/dynamic scene
+by
+Sankarganesh Jonna, Krishna K. Nakka, Vrushali Khasare, Rajiv R. Sahay and Mohan S. Kankanhalli  Journal of Optical Society of America A (JOSA A),  - (2016)
+
+Nrityabodha: Towards understanding Indian classical dance using a deep learning approach
+by
+Aparna Mohanty, P. Vaishnavi, P. Jana, A. Majumdar, Alfaz Ahmed, Trishita Goswami and Rajiv Ranjan Sahay  Signal Processing: Image Communication  - (2016)
+
+Shape extraction of low-textured objects in video microscopy
+by
+Rajiv Ranjan Sahay, Ambasamudram N. Rajagopalan  Journal of Microscopy  - (2012)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Moushumi Medhi
+
+Area of Research:
+Image Processing and Computer Vision
+
+
+
+
+
+Soham Giri
+
+Area of Research:
+Image Processing and Computer Vision
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Kankana Roy and Rajiv R. Sahay, "Hand segmentation with dense dilated U-Net and structurally incoherent nonnegative matrix factorization-based gesture recognition", IEEE Transactions on Human-Machine Systems, vol. 54, no. 3, pp. 238-249, 2024. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Robust Depth Map Inpainting Using Superpixels and Non-local Gauss-Markov Random Field Prior
+by
+Satapathy S., Sahay R.  R. Signal Processing: Image Communication  - (Accepted/In-Press)
+
+A non-local superpatch-based algorithm exploiting low rank prior for restoration of hyperspectral images
+by
+Sarkar S., Sahay R.  R. IEEE Transactions on Image Processing  - (Accepted/In-Press)
+
+Adversarial learning for unguided single depth map completion of indoor scenes
+by
+Medhi M., Ranjan Sahay R. Machine Vision and Applications 36 - (2025)
+
+Hand Segmentation With Dense Dilated U-Net and Structurally Incoherent Nonnegative Matrix Factorization-Based Gesture Recognition
+by
+Roy K., Sahay R.R. IEEE Transactions on Human-Machine Systems 54 238-249 (2024)
+
+Distill-dbdgan: Knowledge distillation and adversarial learning framework for defocus blur detection
+by
+Jonna S., Medhi M. , Sahay R.  R. ACM Transactions on Multimedia Computing, Communications and Applications 19 1-26 (2023)
+
+Robust static hand gesture recognition: harnessing sparsity of deeply learned features
+by
+Mohanty A., Roy K. , Sahay R.  R. The Visual Computer  1-25 (2023)
+
+A robust multi-scale deep learning approach for unconstrained hand detection aided by skin segmentation
+by
+Roy K., Sahay R.  R. The Visual Computer 38 2801-2825 (2022)
+
+Robust depth map inpainting using superpixels and non-local Gauss Markov random field prior
+by
+Satapathy S., Sahay R.R. Signal Processing: Image Communication 98 - (2021)
+
+A Non-Local Superpatch-Based Algorithm Exploiting Low Rank Prior for Restoration of Hyperspectral Images
+by
+Sarkar S., Sahay R.R. IEEE Transactions on Image Processing 30 6335-6348 (2021)
+
+Super-resolution image de-fencing using a non-local non-convex prior
+by
+Jonna S., Satpathy S. , Sahay R.  R. Applied Optics 57 322-333 (2018)
+
+Rasabodha: Understanding Indian classical dance by recognizing emotions using deep learning
+by
+Mohanty A., Sahay R.  R. Pattern Recognition 79 97-113 (2018)
+
+Removal of Eye Blink Artifacts from EEG Signals Using Sparsity
+by
+Sreeja S.R., Sahay R.R., Samanta D., Mitra P. IEEE Journal of Biomedical and Health Informatics 22 1362-1372 (2018)
+
+Removal of Eye Blink Artifacts from EEG Signals using Sparsity
+by
+Sreeja S. R., Sahay R.  R., Samanta D. , Mitra P. IEEE International Journal of Biomedical and Health Informatics  - (2017)
+
+Nrityabodha: Towards understanding Indian classical dance using a deep learning approach
+by
+Aparna Mohanty, P. Vaishnavi, P. Jana, A. Majumdar, Alfaz Ahmed, Trishita Goswami and Rajiv Ranjan Sahay Signal Processing: Image Communication  - (2016)
+
+Detection and removal of fence occlusions in an image using a video of the static/dynamic scene
+by
+Sankarganesh Jonna, Krishna K. Nakka, Vrushali Khasare, Rajiv R. Sahay and Mohan S. Kankanhalli Journal of Optical Society of America A (JOSA A),  - (2016)
+
+Shape extraction of low-textured objects in video microscopy
+by
+Rajiv Ranjan Sahay, Ambasamudram N. Rajagopalan Journal of Microscopy  - (2012)
+
+Dealing With Parallax in Shape-From-Focus
+by
+Rajiv Ranjan Sahay, Ambasamudram N. Rajagopalan IEEE Transactions on Image Processing  - (2011)
+
+Joint image and depth completion in shape-from-focus: Taking a cue from parallax
+by
+Rajiv R. Sahay and A. N. Rajagopalan Journal of the Optical Society of America A (JOSA A)  - (2010)
+
+Extension of the shape from focus method for reconstruction of high resolution images
+by
+Rajiv R. Sahay and A. N. Rajagopalan Journal of the Optical Society of America A (JOSA A)  - (2007)
+
+Conferences
+
+Hand over Face Gesture Classification with Feature Driven Vision Transformer and Supervised Contrastive Learning
+by
+Roy K., Mohanty A., Ranjan Sahay R. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15304 LNCS 400-417 (2025)
+
+Deep Two-Stage LiDAR Depth Completion
+by
+Medhi M., Sahay R.R. Communications in Computer and Information Science 1568 CCIS 504-515 (2022)
+
+Unguided depth map completion using weighted Schatten p-norm minimization
+by
+Satapathy S., Sahay R.  R. IEEE International Conference on Consumer Electronics (ICCE)  1-6 (2021)
+
+Unguided Depth Map Completion Using Weighted Schatten p-norm Minimization
+by
+Satapathy S., Sahay R.R. Digest of Technical Papers - IEEE International Conference on Consumer Electronics 2021-January - (2021)
+
+Deep two stage LiDAR depth completion
+by
+Medhi M., Sahay R.  R. International Conference on Computer Vision and Image Processing (CVIP)  - (2021)
+
+Joint Estimation of Depth Map and Focus Image in SFF: An Optimization Framework by Sparsity Approach
+by
+Latha H.N., Sahay R.R. Proceedings of the 2020 IEEE International Conference on Communication and Signal Processing, ICCSP 2020  656-660 (2020)
+
+LR-HyClassify: A Low Rank Based Framework for Classification of Degraded Hyperspectral Images
+by
+Sarkar S., Sahay R.R. Communications in Computer and Information Science 1249 375-384 (2020)
+
+Exploiting low rank prior for depth map completion
+by
+Satapathy S., Sahay R.  R. Twenty Sixth National Conference on Communications IIT Kharagpur, 21-23 February 2020  1-6 (2020)
+
+Low rank poisson denoising (LRPD): A low rank approach using split bregman algorithm for poisson noise removal from images
+by
+Prashanth Kumar G., Sahay R.R. IEEE Computer Society Conference on Computer Vision and Pattern Recognition Workshops 2019-June 1907-1916 (2019)
+
+LR-HyClassify: A low rank-based framework for classification of degraded hyperspectral images
+by
+Sarkar S., Sahay R.  R. National Conference on Vision, Pattern Recognition, Image Processing and graphics (NCVPRIPG)  - (2019)
+
+Dynamic Gesture Recognition with Pose - based CNN Features derived from videos using LSTM
+by
+Roy K., Sahay R.  R. Indian Conference on Vision, Graphics and Image Processing (ICVGIP 2018)  - (2018)
+
+Simultaneous blur map estimation and deblurring of a single space-variantly defocused image
+by
+Latha H., Parida K.  K., Sahay R.  R. National Conference on Communications (NCC)  - (2017)
+
+Workshop
+
+Low Rank Poisson Denoising (LRPD): A low rank approach using split Bregman algorithm for Poisson noise removal from images
+by
+Kumar G. P., Sahay R.  R. Workshop on New Trends in Image Restoration and Enhancement, IEEE Conference on Computer Vision and Pattern Recognition (CVPRW)  1-10 (2019)
+
+Accurate structure recovery via weighted nuclear norm: A low rank approach to shape-from-focus
+by
+G. P., Sahay R.  R. Tensor and Matrix Factorization Workshop, IEEE International Conference on Computer Vision (ICCV)  - (2017)
+
+Deep learning based hand detection in cluttered environment using skin segmentation
+by
+Roy K., Mohanty A. , Sahay R.  R. HANDS Workshop, IEEE International Conference on Computer Vision (ICCV)  - (2017)
+
+Book Chapter/Section
+
+Heritage Preservation: A Computational Approach
+by
+Mohanty A., Roy K., Sahay R.R. Nrityamanthan: Unravelling the intent of the dancer using deep learning  209-239 (2018)
+
+Nrityamanthan: Unravelling the Intent of the Dancer Using Deep Learning
+by
+Mohanty A., Roy K. , Sahay R.  R. Heritage Preservation  209-239 (2018)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Modeling the effects of blur and depth on visual saliency
+Joint super-resolution of image and structure using a practical camera
+Development of Evolutionary Algorithms for Hyperspectral Image Processing and Analysis
+A Deep Learning Framework for Restoration of Damaged Heritage Antiquities using Low-Cost, Hand-Held, Time-Of-Flight (TOF)/ Light Field Depth Sensors (IMPRINT-2)
+Text detection, text matching and image matching within GUI application screen images
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Aparna Mohanty (2021)
+
+Area of Research:
+Image Processing and Computer Vision
+
+Thesis Title:
+Nrityaparichay: A deep Learning based Framework for Recognition of Hand gestures, Body poses and Emotions in Indian Classical Dance
+
+
+
+
+
+Kankana Roy (2022)
+
+Area of Research:
+Image Processing and Computer Vision
+
+Thesis Title:
+The Hands Say It All: Some Novel Approaches for Locating Hands and Identifying Grasps and Gestures
+
+
+
+
+
+Latha H N (2023)
+
+Area of Research:
+Image Processing and Computer Vision
+
+Thesis Title:
+Restoration of a Space-Variantly Blurred Image using Non-Local Priors
+
+
+
+
+
+Sukla Satapathy (2024)
+
+Area of Research:
+Image Processing and Computer Vision
+
+Thesis Title:
+Depth Map Completion using Non-local and Low-Rank Priors
+
+
+
+MS
+Students
+
+
+
+Sourish Sarkar (2021)
+
+Area of Research:
+Image Processing and Computer Vision
+
+Thesis Title:
+Exploiting Non-Local and Low-Rank Priors for Restoration and Classification of Degraded Hyperspectral Images
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

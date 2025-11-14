@@ -1,0 +1,847 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Subhadip Mukherjee
+
+Ph.D., Indian Institute of Science, Bangalore
+
+Assistant Professor Grade-I
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-283544
+
+
+smukherjee@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Machine learning
+
+Numerical Optimization
+
+Inverse Problems
+
+Medical Image Analysis
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I am interested to solve problems at the interface of machine learning, optimization, and signal processing, with applications to imaging (in particular, medical imaging). I am working on data-driven regularization methods for imaging inverse problems, leading to efficient and provably convergent recovery algorithms, by combining ideas from optimization, machine learning, and Bayesian statistics, among other things.
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Efficient, robust, and provably convergent deep learning for imaging inverse problems
+SRIC, IIT KHARAGPUR
+Task-aware reconstruction and sensing for imaging inverse problems using bilevel learning
+Anusandhan National Research Foundation (ANRF)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Generative Artificial Intelligence Models for Medical Imaging Software As A Service
+RASHMI MIND TECHNOLOGIES PRIVATE LIMITED
+
+
+
+
+Alumni members
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+TCS Ph.D. research fellowship
+
+SPCOM best doctoral dissertation award -- Honorable Mention
+
+Prof. ISN Murthy medal
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Convergent regularization in inverse problems and linear plug-and-play denoisers
+by
+Mukherjee S., Hauptmann A. , Schonlieb C. , Sherry F. Foundations of Computational Mathematics (FoCM)  - (Accepted/In-Press)
+
+Unsupervised Training of Convex Regularizers using Maximum Likelihood Estimation
+by
+Tan H.Y., Cai Z., Pereyra M., Mukherjee S., Tang J., Schönlieb C.-B. Transactions on Machine Learning Research 2024 - (2024)
+
+Data-Driven Gradient Regularization for Quasi-Newton Optimization in Iterative Grating Interferometry CT Reconstruction
+by
+Van Gogh S., Mukherjee S., Rawlik M., Pereira A., Spindler S., Zdora M.-C., Stauber M., Varga Z., Stampanoni M. IEEE Transactions on Medical Imaging 43 1033-1044 (2024)
+
+Boosting Data-Driven Mirror Descent with Randomization, Equivariance, and Acceleration
+by
+Tan H.Y., Mukherjee S., Tang J., Schönlieb C.-B. Transactions on Machine Learning Research 2024 - (2024)
+
+NF-ULA: Normalizing Flow-Based Unadjusted Langevin Algorithm for Imaging Inverse Problems
+by
+Cai Z., Tang J., Mukherjee S., Li J., Schonlieb C.-B., Zhang X. SIAM Journal on Imaging Sciences 17 820-860 (2024)
+
+Implicit neural representations for unsupervised super-resolution and denoising of 4D flow MRI
+by
+Saitta S., Carioni M., Mukherjee S., Schönlieb C.-B., Redaelli A. Computer Methods and Programs in Biomedicine 246 - (2024)
+
+Provably Convergent Plug-and-Play Quasi-Newton Methods\ast
+by
+Tan H.Y., Mukherjee S., Tang J., Schönlieb C.-B. SIAM Journal on Imaging Sciences 17 785-819 (2024)
+
+Towards clinical-dose grating interferometry breast CT with fused intensity-based iterative reconstruction
+by
+Van Gogh S., Rawlik M. , Pereira A. , Spindler S. , Mukherjee S. , Zdora M. , Stauber M. , Alaifari R. , Varga Z. , Stampanoni M. Optics Express 31 9052-9071 (2023)
+
+Provably convergent plug-and-play quasi-Newton methods
+by
+Tan H., Mukherjee S. , Tang J. , Schonlieb C. SIAM Journal on Imaging Sciences (SIIMS) 17 785-819 (2023)
+
+NF-ULA: Langevin Monte Carlo with normalizing flow prior for imaging inverse problems
+by
+Cai Z., Tang J. , Mukherjee S. , Li J. , Schonlieb C. , Zhang X. SIAM Journal on Imaging Sciences (SIIMS) 17 820-860 (2023)
+
+Learned Reconstruction Methods With Convergence Guarantees: A survey of concepts and applications
+by
+Mukherjee S., Hauptmann A. , Oktem O. , Pereyra M. , Schonlieb C. IEEE Signal Processing Magazine 40 164-182 (2023)
+
+The rapid vegetation line shift in response to glacial dynamics and climate variability in Himalaya between 2000 and 2014
+by
+Bandyopadhyay D., Mukherjee S. , Singh G. , Coomes D. Environmental Monitoring and Assessment 195 - (2023)
+
+Data-driven mirror descent with input-convex neural networks
+by
+Tan H., Mukherjee S. , Tang J. , Schonlieb C. SIAM Journal on Mathematics of Data Science (SIMODS) 5 558-587 (2023)
+
+Book Chapter/Section
+
+Unsupervised approaches based on optimal transport and convex analysis for inverse problems in imaging
+by
+Carioni M., Mukherjee S. , Tan H. , Tang J. Data-driven Models in Inverse Problems  - (2024)
+
+Conferences
+
+Advancing the frontiers of deep learning for low-dose 3D cone-beam computed tomography (CT) reconstruction
+by
+Biguri A., Mukherjee S. International Conference on Acoustics, Speech, and Signal Processing (ICASSP)  - (2024)
+
+Advancing the Frontiers of Deep Learning for Low-Dose 3D Cone-Beam Computed Tomography (CT) Reconstruction
+by
+Biguri A., Mukherjee S. 2024 IEEE International Conference on Acoustics, Speech, and Signal Processing Workshops, ICASSPW 2024 - Proceedings  81-82 (2024)
+
+Weakly convex regularisers for inverse problems: Convergence of critical points and primal-dual optimisation
+by
+Shumaylov Z., Budd J. , Mukherjee S. , Schonlieb C. International Conference on Machine Learning (ICML)  - (2024)
+
+Weakly Convex Regularisers for Inverse Problems: Convergence of Critical Points and Primal-Dual Optimisation
+by
+Shumaylov Z., Budd J., Mukherjee S., Schönlieb C.-B. Proceedings of Machine Learning Research 235 45286-45314 (2024)
+
+Data-driven convex regularizers for inverse problems
+by
+Mukherjee S., Dittmer S. , Shumaylov Z. , Lunz S. , Oktem O. , Schonlieb C. IEEE International Conf. on Acoust., Speech, and Signal Processing  (ICASSP)  - (2024)
+
+DATA-DRIVEN CONVEX REGULARIZERS FOR INVERSE PROBLEMS
+by
+Mukherjee S., Dittmer S., Shumaylov Z., Lunz S., Öktem O., Schönlieb C.-B. ICASSP, IEEE International Conference on Acoustics, Speech and Signal Processing - Proceedings  13386-13390 (2024)
+
+Robust Data-Driven Accelerated Mirror Descent
+by
+Tan H., Mukherjee S. , Tang J. , Hauptmann A. , Schonlieb C. 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)  1-5 (2023)
+
+Fluctuation-based deconvolution in fluorescence microscopy using plug-and-play denoisers
+by
+Stergiopoulou V., Mukherjee S. , Calatroni L. , Blanc-féraud L. 9th International Conference on Scale Space and Variational Methods in Computer Vision (SSVM)  498-510 (2023)
+
+Workshop
+
+Provably convergent data-driven convex-nonconvex regularization
+by
+Shumaylov Z., Budd J. , Mukherjee S. , Schonlieb C. NeurIPS Workshop on Deep Learning and Inverse Problems  - (2023)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+7
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

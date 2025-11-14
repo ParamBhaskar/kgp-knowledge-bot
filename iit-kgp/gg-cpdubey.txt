@@ -1,0 +1,900 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Geology and Geophysics
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Mukherjee
+
+
+
+
+
+Anil Kumar Gupta
+
+
+
+
+
+Anindya Sarkar
+
+
+
+
+
+Arindam Basu
+
+
+
+
+
+Arun Singh
+
+
+
+
+
+Chandra Prakash Dubey
+
+
+
+
+
+Chandrani Singh
+
+
+
+
+
+Dewashish Upadhyay
+
+
+
+
+
+Dip Kumar Singha
+
+
+
+
+
+Kamal Lochan Pruseth
+
+
+
+
+
+Manish Atmaprakash Mamtani
+
+
+
+
+
+Melinda Kumar Bera
+
+
+
+
+
+Mruganka Kumar Panigrahi
+
+
+
+
+
+Paresh Nath Singha Roy
+
+
+
+
+
+Probal Sengupta
+
+
+
+
+
+Ravikant Vadlamani
+
+
+
+
+
+Sabyasachi Maiti
+
+
+
+
+
+Saibal Gupta
+
+
+
+
+
+Sanghamitra Ray
+
+
+
+
+
+Santanu Kumar Bhowmik
+
+
+
+
+
+Saptarshi Dey
+
+
+
+
+
+Shashi Prakash Sharma
+
+
+
+
+
+Shubhabrata Paul
+
+
+
+
+
+Subhasish Tripathy
+
+
+
+
+
+Sudha Agrahari
+
+
+
+
+
+Sujoy Kanti Ghosh
+
+
+
+
+
+William Kumar Mohanty
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Chandra Prakash Dubey
+
+
+
+Assistant Professor Grade-I
+
+Geology and Geophysics
+
+
+
+
+cpdubey@gg.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Any national fellowship holders are most welcome to join the group for PhD and Postdoc throughout the year. Looking forward to working with ignited young minds to solve global geodynamic puzzles! |
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Assistant Warden (Welfare), Vidyasagar Hall
+
+
+
+Research Areas
+
+
+
+AI/ML in Geoscience
+
+Natural Resourse Exploration
+
+Dynamics of Mantle and Crust
+
+Global Geodynamics and Indian Plate
+
+Gravity, Magnetic, and Gradiometry
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+My research activity is mainly focused on high-resolution joint modeling and inversion of potential field constrained with other data sets at various scales a few kilometers of depth scale to lithospheric mantle scale modeling. I mainly use in-house developed algorithms for inversion producing high-end geologically consistent results, and commercial Software like Oasis-Montaz, IGMAS+, LitMod2D, and Geomodeller for the geodynamic problems. My main focus has been on developing practical algorithms for inverting gravity, magnetic and full gravity gradient tensor data sets to reconstruct the three-dimensional distribution of physical properties using Machine Learning (ML) and Artificial Intelligence (AI) approaches. I have been actively working on individual inversion methods as well as joint and cooperative strategies for inverting multiple sets of geophysical and geological data. I have worked extensively on enhanced visualization of three-dimensional arrangements of complex geometries using an interdisciplinary geophysical approach and to understand the mechanism of deeper subsurface structures associated with lithosphere and the cause of mantle deformation using a density model.
+
+
+
+All Publications
+
+
+Lithospheric-mantle modification beneath the thick sedimentary fan of Bay of Bengal: Inference from the 3D gravity model
+by
+Dubey C. P., Tiwari V.  M.  Tectonophysics 826 1-14 (2022)
+
+Basement Relief of Sedimentary Basin Using Gravity Data from Deep  Neural Network Approach
+by
+Dubey C. P., Majhi M. , Pandey L.  Journal of Geology & Geophysics 12 1-14 (2023)
+
+Crustal Density and Susceptibility Structure beneath Achankovil Shear Zone, India
+by
+Prasad M., Dubey C.  P., Joshi K.  B., Tiwari V.  M.  Lithosphere 2021 1-15 (2021)
+
+Computation of the gravity field and its gradient: Some applications
+by
+Dubey C. P., Tiwari V.  M.  Computer and Geoscience 88 83-96 (2016)
+
+Interpretation of Isolated Magnetic Profile Using Simulated Annealing Approach
+by
+Sheenu S., Dubey C.  P.  Journal of Environmental and Engineering Geophysics 27 149-164 (2022)
+
+A 3D model of the Wathlingen salt dome in the Northwest German Basin from joint modeling of gravity, gravity gradient, and curvature
+by
+Dubey C. P., Götze H.  J., Schmidt S. , Tiwari V.  M.  Interpretation 2 103-115 (2014)
+
+Insights into the Lurking Structures and Related Intraplate Earthquakes in the Region of Bay of Bengal Using Gravity and Full Gravity Gradient Tensor
+by
+Dubey C. P., Tiwari V.  M., Rao P.  R.  Pure and Applied Geophysics 174 4357-4368 (2017)
+
+Tectonic and structural elements of Southern Granulite Terrane, South India: Inferences from gravity and magnetic studies
+by
+Prasad M., Dubey C.  P.  Journal of Asian Earth Sciences 256 1-15 (2023)
+
+Detrital Zircons in Crustal Evolution: A Perspective from the Indian Subcontinent
+by
+Joshi K.  ., Banerjee U.  S., Dubey C.  P., Oliveira E.  P.  Lithosphere 2022 1-15 (2022)
+
+Gravity Anomalies and Crustal Thickness Variations over the Western Ghats
+by
+Dubey C. P., Tiwari V.  M.  Journal of the Geological Society of India 92 517-522 (2018)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+3D Density Resolvability of the Crust and Mantle of IOGL Using Integrated Approach of Gravity, Gravity Gradients, Geoid Anomalies
+Anusandhan National Research Foundation (ANRF)
+Subsurface Architecture and Physical Characteristics of Magma Plumbing System in Deccan Volcanic Province: Joint Study from Gravity, and Magnetic Data
+SRIC, IIT KHARAGPUR
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Anike Majumdar
+
+Area of Research:
+Gravity and Magnetic
+
+
+
+
+
+Anish Mishra
+
+Area of Research:
+Gravity and Magnetic
+
+
+
+
+
+Ashutosh Srivastava
+
+Area of Research:
+Gravity and Magnetic
+
+
+
+
+
+Gayatri Ashok Mokashi
+
+Area of Research:
+Gravity and Magnetic
+
+
+
+
+
+Kapil Chhabra
+
+Area of Research:
+Gravity and Magnetic
+
+
+
+
+
+Narendra Bahadur
+
+Area of Research:
+Gravity and Magnetic
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+DAAD Sandwich Fellowship
+
+SEG Student Chapter Leadership Award
+
+SEG/Exxon Mobil Student Education Program
+
+Prof. D Lal Best Paper Award
+
+Visiting Scientist, University of Haifa, Israel
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Any national fellowship holders are most welcome to join the group for PhD and Postdoc throughout the year. Looking forward to working with ignited young minds to solve global geodynamic puzzles! |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Multimodal Deep Learning Based Prediction of Volumetric Deformation of Barren Island using InSAR Inferrograms
+by
+A G., Dubey C.  P., Ray J.  S. ESS Open Archive  1-12 (2025)
+
+Optimizing Dike Source Parameters via Supervised Learning: Insights into Remnant Magnetization and Ore Deposits
+by
+Dubey C. P., Vashishtha V. ESS Open Archive  1-61 (2025)
+
+Basement Relief of Sedimentary Basin Using Gravity Data from Deep  Neural Network Approach
+by
+Dubey C. P., Majhi M. , Pandey L. Journal of Geology & Geophysics 12 1-14 (2023)
+
+Tectonic and structural elements of Southern Granulite Terrane, South India: Inferences from gravity and magnetic studies
+by
+Prasad M., Dubey C.  P. Journal of Asian Earth Sciences 256 1-15 (2023)
+
+Interpretation of Isolated Magnetic Profile Using Simulated Annealing Approach
+by
+Sheenu S., Dubey C.  P. Journal of Environmental and Engineering Geophysics 27 149-164 (2022)
+
+Detrital Zircons in Crustal Evolution: A Perspective from the Indian Subcontinent
+by
+Joshi K.  ., Banerjee U.  S., Dubey C.  P., Oliveira E.  P. Lithosphere 2022 1-15 (2022)
+
+Lithospheric-mantle modification beneath the thick sedimentary fan of Bay of Bengal: Inference from the 3D gravity model
+by
+Dubey C. P., Tiwari V.  M. Tectonophysics 826 1-14 (2022)
+
+Crustal Density and Susceptibility Structure beneath Achankovil Shear Zone, India
+by
+Prasad M., Dubey C.  P., Joshi K.  B., Tiwari V.  M. Lithosphere 2021 1-15 (2021)
+
+Gravity Anomalies and Crustal Thickness Variations over the Western Ghats
+by
+Dubey C. P., Tiwari V.  M. Journal of the Geological Society of India 92 517-522 (2018)
+
+Insights into the Lurking Structures and Related Intraplate Earthquakes in the Region of Bay of Bengal Using Gravity and Full Gravity Gradient Tensor
+by
+Dubey C. P., Tiwari V.  M., Rao P.  R. Pure and Applied Geophysics 174 4357-4368 (2017)
+
+Computation of the gravity field and its gradient: Some applications
+by
+Dubey C. P., Tiwari V.  M. Computer and Geoscience 88 83-96 (2016)
+
+A 3D model of the Wathlingen salt dome in the Northwest German Basin from joint modeling of gravity, gravity gradient, and curvature
+by
+Dubey C. P., Götze H.  J., Schmidt S. , Tiwari V.  M. Interpretation 2 103-115 (2014)
+
+Edited Volume
+
+AI/ML in Earth System Science
+by
+Sain K., Dubey C.  P., Banerjee U.  S., Mukherjee B. AI/ML in Earth System Science  - (2024)
+
+Book Chapter/Section
+
+An outline of geochemical proxies used on marine sediments deposited during the Quaternary Period
+by
+Banerjee U. S., Joshi K.  B., Pandey L. , Dubey C.  P. Stratigraphy & Timescales  1-35 (2022)
+
+Geochemical Indicators in Provenance Estimation
+by
+Banerjee U. S., Dubey C.  P., Goswami V. , Joshi K.  B. Geochemical Treasures and Petrogenetic Processes  95-121 (2022)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+5
+4
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

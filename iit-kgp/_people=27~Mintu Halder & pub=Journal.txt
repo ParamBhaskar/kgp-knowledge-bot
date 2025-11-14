@@ -1,0 +1,1978 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Mintu Halder
+
+
+Ratiometric Luminescence Sensing of Bio-Macromolecules via Highly Sensitive Templated Pyrene-Based nanoGUMBOS
+
+Authors :
+Rajkumar Sahoo, Prabal Pramanik, Sudhir Kumar Das, Mintu Halder
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Analyst, 2025,150, 2074-2086,
+Year :
+2025,
+Post On :
+11-02-2025
+
+
+
+
+Methotrexate-loaded manganese nitrogen dual-doped carbon quantum dots as targeted nano drug delivery system for potential use in cancer theranostics
+
+Authors :
+Harish Singh, Dhruba Dhar, Soumen Das, and Mintu Halder
+
+Volumn :
+455,
+Pages :
+115692
+
+Journal :
+Journal of Photochemistry    Photobiology, A: Chemistry,2024, 455,115692,
+Year :
+2024,
+Post On :
+16-04-2024
+
+
+
+
+Refolding SDS-mediated partially unfolded proteins: a distinguishing role of tetraalkylammonium ionic liquids via mixed micellar aggregation
+
+Authors :
+Rajkumar Sahoo,Prabal Pramanik,Mintu Halder
+
+Volumn :
+454,
+Pages :
+115661
+
+Journal :
+Journal of Photochemistry    Photobiology, A: Chemistry,2024,454,115661,
+Year :
+2024,
+Post On :
+07-04-2024
+
+
+
+
+Selective detection of folate and analogues employing highly luminescent manganese-nitrogen co-doped carbon quantum dots: A fluorimetric turn-off strategy.
+
+Authors :
+Harish Singh and Mintu Halder
+
+Volumn :
+25(92),
+Pages :
+1-15
+
+Journal :
+Journal of Nanoparticle Research.2023,25(92),1-15,
+Year :
+2023,
+Post On :
+23-03-2023
+
+
+
+
+Fabrication of a GUMBOS-based acid-base indicator: smart probe for sensing acids and bases in any solvent,
+
+Authors :
+Pramanik P., Sahoo R., Das S.K., Halder M.
+
+Volumn :
+22,
+Pages :
+28045
+
+Journal :
+Phys. Chem. Chem. Phys,2020,22,28045,
+Year :
+2020,
+Post On :
+23-03-2023
+
+
+
+
+FRET-Selective and Ion-Exchange Responsive Smart Nano-GUMBOS from Functionalized Pyrene: First Observation of Excited State Aggregation (Exciaggremer) Inside Crystalline Nanoball,
+
+Authors :
+Prabal Pramanik,Sudhir Kumar Das,Mintu Halder
+
+Volumn :
+8,
+Pages :
+4791
+
+Journal :
+J. Phys. Chem. C,2020,8,4791,
+Year :
+2020,
+Post On :
+23-01-2020
+
+
+
+
+Distinctively complete inhibition of fibrillation of serum albumins by methotrexate in vitro: Experimental and modelling studies to understand the tuning of protein misfolding-related aggregations.
+
+Authors :
+Deb Kumar Khatua and Mintu Halder
+
+Volumn :
+43,
+Pages :
+18983--18987
+
+Journal :
+New Journal of Chemistry,43,18983--18987,
+Year :
+2019,
+Post On :
+21-11-2019
+
+
+
+
+A ZnS quantum dot-based super selective fluorescent chemosensor for soluble ppb-level total arsenic [As(III) + As(V)] in aqueous media: direct assay utilizing aggregation-enhanced emission (AEE) for analytical application
+
+Authors :
+Kayal S, Halder M
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Analyst,144, 3710-3715,
+Year :
+2019,
+Post On :
+09-09-2019
+
+
+
+
+Effect of casein on pure lecithin liposome: Mixed biomacromolecular system for providing superior stabilization to hydrophobic molecules
+
+Authors :
+Panja S, Khatua D, Halder M
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Colloids and Surfaces B: Biointerfaces, 180, 298–305,
+Year :
+2019,
+Post On :
+09-09-2019
+
+
+
+
+Interaction of Fluoroquinolones in Their Different Prototropic States with DNA: Diversity in the Nature of Binding and the Role of External Chemical Stimulus on Drug Displacement
+
+Authors :
+Das I, Halder M
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemistry Select , 4, 892 –905,
+Year :
+2019,
+Post On :
+09-09-2019
+
+
+
+
+Hypothesizing the applicability of the principle of linear combination in predicting sensing behaviors of quantum dots: A deeper understanding of the precise tuning of quantum dot properties with capping composition
+
+Authors :
+Kayal S, Mandal A, Pramanik P, Halder M
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry    Photobiology A: Chemistry, 373, 182-190,
+Year :
+2019,
+Post On :
+07-09-2019
+
+
+
+
+Investigations on the Effect of Fatty Acid Additives on Casein Micelles: Role of Ethylenic Unsaturation on the Interaction and Structural Diversity
+
+Authors :
+Panja S., Khatua D., Halder M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Omega 3 821-830 (2018),
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Simultaneous Binding of Folic Acid and Methotrexate to Human Serum Albumin: Insights into the Structural Changes of Protein and the Location and Competitive Displacement of Drugs
+
+Authors :
+Panja S., Khatua D. , Halder M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Omega 3 246-253 (2018),
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Insights on the Effect of Different Reverse Micellar Confinements on the Photo-Induced Acidity of Soluble Naphthols: A Detailed Spectroscopic Account
+
+Authors :
+Panja S., Khatua D., Pramanik P., Halder M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemical Physics (Manuscript accepted) 2018,
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+A global scenario on the dynamics of excited state proton transfer of pyranine in the mixed micellar assemblies: Role of water accessibility in the probe location
+
+Authors :
+Das I., Halder M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemistry Select 0-0 (2018),
+Year :
+2018,
+Post On :
+22-12-2018
+
+
+
+
+Optical Spectroscopic and Morphological Characterizations of Curcuminized Silk Biomaterials: A Perspective from Drug Stabilization
+
+Authors :
+Panja S., Behera S., Kundu S. C., Halder M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Omega 2 6755-6767 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Counterpointing Scenarios on the Fate of Different Prototropic Forms of Norfloxacin Housed in the Pocket of Lysozyme: The Nonelectrostatic Interactions in the Protein Interior Are in the Controlling Role on the Prototropic Equilibria of the Guest
+
+Authors :
+Das I., Halder M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Omega 2 5504-5517 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Modulation and Salt-induced Reverse-Modulation of the Excited State Proton Transfer Process of Lysozymized Pyranine : The Contrasting Scenario of the Ground State Acid-Base Equilibrium of the Photoacid
+
+Authors :
+I. Das, S. Panja, Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Physical Chemistry B, Vol-120, p.7076-7087 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Emergence of the Selective Ultra-sensing of Ag (I): Thiolactic Acid as Efficient Capping Agent for Cadmium Chalcogenide Quantum Dots in Modulating Photoluminescence and Metal Reception
+
+Authors :
+N. Mahapatra, A. Mandal, S. Panja, Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Sensors    Actuators: B. Chemical, Vol-240, p. 543-552 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Reorganization Energy and Stokes Shift Calculations from Spectral Data as New Efficient Approaches in Distinguishing the End Point of Micellization/Aggregation
+
+Authors :
+Mintu Halder, S. Datta, P. Bolel, N. Mahapatra, S. Panja, H. Vardhan, S. Kayal, D. Khatua, I. Das,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Analytical Methods, Vol-8, p. 2805-2811 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Exploration of Electrostatic Interaction in the Hydrophobic Pocket of Lysozyme: Importance of Ligand-Induced Perturbation of the Secondary Structure on the Mode of Binding of Exogenous Ligand and Possible Consequences
+
+Authors :
+S. Panja, Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry and Photobiology B: Biology, Vol-161, p. 253-265 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Distilbene Derivative as New Environment Sensitive Bifunctional Ligand for Possible Induction of Serum Protein Aggregation: A Spectroscopic Investigation and Potential Consequences
+
+Authors :
+S. Datta, S. Panja, P. Mitra, Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir (Highlighted in Nature-India), Vol-31, p. 10781-90 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of a new class of furo[3,2-c]coumarins and its anticancer activity
+
+Authors :
+M. Rajabi, Z. Hossaini, M. A. Khalilzadeh, Shubhashis Datta, Mintu Halder, S. A. Mousa
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry and Photobiology B: Biology, Vol-148, p. 66-72 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Detailed Scrutiny of the Anion Receptor Pocket in Subdomain IIA of Serum Proteins toward Individual Response to Specific Ligands: HSA-Pocket Resembles Flexible Biological Slide-Wrench Unlike BSA
+
+Authors :
+Shubhashis Datta and Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Physical Chemistry: B, Vol. 118, p. 6071-85 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Single source-precursor route for the one-pot synthesis of highly luminescent CdS QDs for ultra-sensitive and selective photoluminescence sensor for Co2+ and Ni2+ ions
+
+Authors :
+Niharendu Mahapatra, Sudipta Panja, Abhijit Mandal, and Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Materials Chemistry: C, Vol. 2, p. 7373-7384 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Detailed Scenario of the Acid-Base Behavior of Prototropic Molecules in the Subdomain-IIA Pocket of Serum Albumin: Results and Prospects in Drug Delivery
+
+Authors :
+Shubhashis Datta, Sudipta Panja, and Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Physical Chemistry: B, V-118, p.12153-67 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Facile reversible LSPR tuning through additive-induced self-aggregation and dissemination of Ag NPs: Role of cyclodextrins and surfactants
+
+Authors :
+Niharendu Mahapatra and Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, Vol-4, p.18724-18730 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Exploration of pH-Dependent Behavior of the Anion Receptor Pocket of Subdomain IIA of HSA: Determination of Effective Pocket Charge Using the Debye-Huckel Limiting Law
+
+Authors :
+Priyanka Bolel, Shubhashis Datta, Niharendu Mahapatra, Mintu Halder,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Physical Chemistry: B, Vol-118, p. 26-36 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Effect of encapsulation in the anion receptor pocket of sub-domain IIA of human serum albumin on the modulation of pKa of warfarin and structurally similar acidic guests: A possible implication on biological activity
+
+Authors :
+Shubhashis Datta, Mintu Halder*,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry and Photobiology B: Biology (Highlighted in Nature-India), Vol-130, p. 76-85 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+pH-insensitive Electrostatic Interaction of .....Industry
+
+Authors :
+Shubhashis Datta, Niharendu Mahapatra, Mintu Halder*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry Photobiology B: Biology, Vol. 124, p. 50-62 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Modulation of Accessibility of Subdomain-IB in the pH-dependent Interaction......Simulations
+
+Authors :
+Priyanka Bolel, Niharendu Mahapatra, Shubhashis Datta, Mintu Halder*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Agricultural and Food Chemistry, ACS, Vol. 61, p 4606-4613 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+A new spectroscopic protocol for selective detection of water soluble sulfides and cyanides: Use of Ag-nanoparticles synthesized by Ag(I) reduction via photo-degradation of azo-food-colorants
+
+Authors :
+Niharendu Mahapatra, Shubhashis Datta, Mintu Halder*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry and Photobiology A: Chemistry, Vol-275, p. 72-80 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Spectroscopic Investigation of the Effects of Salt on Binding of Tartrazine with Two Homologous Serum Albumins: Quantification by Applying the Debye-Huckel Limiting Law and Observation of Enthalpy-Entropy Compensation.
+
+Authors :
+Priyanka Bolel, Shubhashis Datta, Niharendu Mahapatra, Mintu Halder*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Physical Chemistry B, vol.116,p10195-10204 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Optical Spectroscopic Exploration of Binding of Cochineal Red A
+
+Authors :
+Priyanka Bolel, Niharendu Mahapatra, and Mintu Halder*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal Agricultural and Food Chemistry, ACS, Vol-60, p. 3727-37 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Fluorescence quenching of carmoisine by viologens in neat methanol: Observation of inversion in quenching
+
+Authors :
+Priyanka Bolel, Mintu Halder*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemical Physics Letters, Vol-507, p. 234-239 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Inversion of Fluorescence Quenching in Neat Solvent...
+
+Authors :
+Priyanka Bolel, Mintu Halder*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Submitted, (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Application of the Reorganization energy in the Determination of Critical Micellar concentration of a Micelle
+
+Authors :
+P. Bolel, M. Halder
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ISRAPS Bolletin, Vol-20, p. 8-14 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Determination of the Critical Micellar Concentration (CMC) of a Cationic Micelle from Stokes Shift Data
+
+Authors :
+Mintu Halder
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Chemical Educator, 12, 33-36 (2007),
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

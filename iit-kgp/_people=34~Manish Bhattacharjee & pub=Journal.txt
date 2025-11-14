@@ -1,0 +1,2392 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Manish Bhattacharjee
+
+
+A Self Healing Metal Organic Hydrogel for All Solid Flexible Supercapacitor
+
+Authors :
+C. K. Karan, S. Mallick, C. R. Raj, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+In Press
+
+Journal :
+Chem. Eur. J,
+Year :
+2019,
+Post On :
+26-09-2019
+
+
+
+
+A Copper Metal–Organic Hydrogel as a Catalyst for SO2 and CO2 Fixation under Ambient Conditions
+
+Authors :
+C. K. Karan,  M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+3605-3611
+
+Journal :
+Eur. J. Inorg. Chem,
+Year :
+2019,
+Post On :
+13-09-2019
+
+
+
+
+Two Iron Complexes as Homogeneous and Heterogeneous Catalysts for the Chemical Fixation of Carbon Dioxide
+
+Authors :
+C. K. Karanm M. Bhattacharjee
+
+Volumn :
+57,
+Pages :
+4649=3656
+
+Journal :
+Inorg. Chem.,
+Year :
+2018,
+Post On :
+24-06-2019
+
+
+
+
+Copper Catalyzed Regioselective N-?Alkynylation of Pyrazoles and Evaluation of the Anticancer Activity of Ethynyl-?Pyrazoles
+
+Authors :
+M. C. Sau, Y. Rajesh, M. Mandal, Bhattacharjee
+
+Volumn :
+3,
+Pages :
+3511-4515
+
+Journal :
+ChemistrySelect,
+Year :
+2018,
+Post On :
+24-06-2019
+
+
+
+
+Heterotrimetallic coordination polymers for dye adsorption and desorption
+
+Authors :
+Das D., Karan C. K., Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polyhedron 124 51-61 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+A copper(II) metal- organic hydrogel as a multifunctional precatalyst for CuAAC reactions and chemical fixation of CO2 under solvent free conditions
+
+Authors :
+Karan C. K., Sau M. C., Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun. 53 1526-1529 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+[(para-cymene)Ru(dppp)Cl][PF6] Catalyzed Stereospecific Synthesis of ODienyl
+Esters and Evaluation of the Anti-cancer Activity of a Long Chain Fatty
+Acid O-Dienyl Ester
+
+Authors :
+R. K. Jena, Y. Rajesh, M. Mandal, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur.J. Org.Chem. 2017(11) 1514-1519,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, Structure and Magnetic Properties of Trimetallic Coordination
+Polymers of Cobalt and Copper
+
+Authors :
+D. Das, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Euro.J. Inorg.Chem 2017(21) 2828-2836,
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Self- Healing and Moldable Metallogels as the Recyclable Materials for Selective Dye Adsorption and Separation
+
+Authors :
+Karan C. K., Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Applied Materials    Interfaces 8 5526-5535 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Ruthenium- Catalyzed Addition of Carboxylic Acids to Propargylic Alcohols: An Easy Route to O- Dienyl Esters and Their Tandem Atom- Transfer Radical Polymerization
+
+Authors :
+Jena R. K., Das U. K., Ghorai A. , Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Org. Chem. 2016(36) 6015-6021,
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Induction of chirality from ligand to the supramolecular helical packing in Mo(VI) - Ln(III) heterobimetallic complexes: Synthesis, structure and photoluminescence properties
+
+Authors :
+Das D., Deb D. , Sadhukhan D. , Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polyhedron 105 222-227 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Three- dimensional networks containing rectangular Sr4 and Ba4 units: Synthesis, structure, bonding, and potential application for Ne gas separation
+
+Authors :
+Mandal S., Pan S. , Deb D. , Giri S. , Duley S. , Radenkovic S. , Cooper D. L., Bultinck P. , Ayyappan A. , Bhattacharjee M. , Chattaraj P. K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Int. J. Quantum Chem. 115 1501-1510 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and structure of heterobimetallic Mo- M [M = Na, Co, Ni and Zn] compounds and synthesis of nanostructured mixed metal oxides MMoO4 and MoO3 [M = Co, Ni and Zn] from the heterobimetallic complexes
+
+Authors :
+Das D., Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polyhedron 99 122-131 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Ruthenium- Catalyzed Atom- Economical Stereo- and Regioselective Synthesis of Long- Chain Fatty Acid Enol Esters
+
+Authors :
+Jena R. K., Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Euro. J. Org. Chem - 6734-6738 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, Structure and Catalytic Property of [Ru(dppp)2(CH3CN)Cl][BPh4] and Isolation of Catalytically Active [Ru(dppp)2Cl][BPh4]: Ruthenium Catalysed Alkyne Homocoupling and Tandem Alkyne Azide Cycloaddition
+
+Authors :
+U. K. Das, R. K. Jena, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 4, 21964 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and structure of [Ru(PPh3) 2(bipy) (MeCN) Cl] [BPh4] and it`s catalytic property towards regioselective and stereoselective allylation of phenols
+
+Authors :
+Sinha A., Khatua S. , Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Organomet. Chem 770 116-120 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and Structure of [Et3NH][Fe(HL)2] { H3L = L-2-(3, 5 di tert-butyl-2- hydroxybenzylamino)-succinic acid} and its Catalytic Activity Towards Efficient Photodegradation of dyes in presence of H2O2
+
+Authors :
+Dasgupta S., Atta S. , Singh N. P., Deb D. , Kassel W. S., Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Inorg. Chem. 5125-5134 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Structure Selectivity Relationship in Ruthenium Catalyzed Regio- and Stereoselective Addition of Alkynes to Pyrazoles: An Experimental and Theoretical Investigation
+
+Authors :
+U. K. Das, S. Mandal, A. Anoop, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Org. Chem. 2014, 79, 9979.,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+SnCl2 insertion into Ir- Cl and Rh- Cl bonds: Synthesis, characterization and catalytic activity of three- legged piano- stool trichlorostannyl iridium and rhodium complexes
+
+Authors :
+Maity A. K., Bhattacharjee M. , Roy S.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Organomet. Chem. 768 42-49 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Titanium(IV) nonmetallocene complex catalyzed aqueous homopolymerization and copolymerization of styrene and methyl methacrylate: An environment friendly approach to ultrahigh molecular weight polymer nanoparticles
+
+Authors :
+De S. K., Bhattacharjee M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Poly. Sci. A 51 1540-1549 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and Structure of [Ru(dppe)2(CH3CN)Cl][BPh4] and its Catalytic
+Application to Anti-Markovnikov Addition of Carboxylic Acids to Terminal
+Alkynes
+
+Authors :
+U. K. Das, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Organomet. Chem. 2012, 700, 78.,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+A Moisture and Air Stable Cationic Ruthenium Complex as Catalyst for Highly
+Atom - Economical Stereo- and Regioselective Vinylation of Azoles
+
+Authors :
+U. K. Das, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur. J. 2012, 18, 5180,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Heterotrimetallic Compounds Containing Mo â€“ Li â€“ M [M = K, Rb, and Cs]
+Clusters: Synthesis, Structure, Bonding, Aromaticity and Theoretical
+Investigations of Li2M2 [M = K and Rb] and Cs4 Rings
+
+Authors :
+D. Deb, S. Duley, S. Radenkovic, P. Bultinck, P. K. Chattaraj, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys. 2012, 14, 15579,
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and Structure of Heterobimetallic Helical Polymeric Mo â€“ M(II) (M =
+Mn, Co, Zn, Cd or Ni) Complexes using a Flexidentate Metalloligand
+
+Authors :
+D. Deb, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chim Acta. 2011, 372, 286.,
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of High Molecular Weight Polymer Nanoparticles by [Cp2ZrCl2]
+Catalyzed Emulsion Polymerization
+
+Authors :
+S. K De, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Polymn. Sci. Part A: Polymer Chemistry, 2011, 49, 3920.,
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+â€œSynthesis and Structure of Aromatic Alkali metal Clusters Supported by
+Molybdenum Metalloligandsâ€ in â€œAromaticity and Metal Clustersâ€ Ed.
+
+Authors :
+P. K. Chattaraj, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Taylor    Francis/CRC Press, Florida, 2010, pp 333,
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and Structure of a 3D Porous Network Containing Aromatic 1D Chains
+of Li6 Rings: Experimental and Computational Studies
+
+Authors :
+D. Deb, S. Giri, P. K. Chattaraj, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. A 2010, 114, 10871.,
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Control Over C â€“ O and C â€“ C Bond Formation: Ruthenium Catalyzed
+Regiospecific Addition of Carboxylic Acid and Stereoselective Dimerization of
+Alkyne
+
+Authors :
+J. Tripathy, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron Letters, 2009, 50, 4863.,
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+An Environmentally Benign Room Temperature Aqueous Homo- and
+Copolymerization of Styrene and Methylmethacrylate Catalyzed by
+[Cp2TiCl2]/NaBPh4
+
+Authors :
+S. K De, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Polymn. Sci. Part A: Polymer Chemistry, 2009, 47, 6496.,
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Aromaticity in Alkali Metal Clusters: Role of the Metalloligand and the Size of
+the Metal Ion
+
+Authors :
+S. Khatua, D. R. Roy, M. Bhattacharjee, P. K. Chattaraj
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Comp. Meth. Sci. Eng. 2008, 7, 395.,
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Possible Aromaticity in Alkali Cluster Chains
+
+Authors :
+S. Khatua, D. R. Roy, P. Bultinck, M. Bhattacharjee and P. K. Chattaraj
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys. 2008, 10, 2421 (Cover Article).,
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Early Transition metal Catalyzed Polymerization in Aqueous Medium: A Short
+Account of our Recent Endeavour.
+
+Authors :
+M. Bhattacharjee, B. N. Patra
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Synthesis and Reactivity in Inorganic, Metal-Organic, and Nano-Metal Chemistry (Special issue), 2007, 37, 749,
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Regiospecific Solvent-Free Transfer Hydrogenation of alpha,beta-Unsaturated Carbonyl
+Compounds Catalyzed by a Cationic Ruthenium(II) Compound
+
+Authors :
+S. Naskar, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron Letters, 2007, 48, 465.,
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and Structure of 1 D Na6 Cluster Chain with Short Na-Na Distance:
+Organic Like Aromaticity in Inorganic Metal Cluster
+
+Authors :
+S. Khatua, D. R. Roy, P. K. Chattaraj, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun. 2007, 135.,
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and Characterization of Copper(II) Complexes Containing Tridentate
+Modified Amino Acid Ligands, [CuL(H2O)(Pyz)] [L = {(3,5 â€“ Di â€“ tert â€“butyl - 2
+â€“ hydroxybenzyl)amino}acetic acid and S(-)2-(3,5-Di-tert-butyl-2-hydroxybenzylamino)-
+3-methyl-butyric acid; Pyz = Pyrazole] and Their Oxidation to
+Copper(III) Coordinated Phenoxyl Radical
+
+Authors :
+S. Dasgupta, S. Khatua, V. Bertolasi, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polyhedron, 2007, 26, 2574.,
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Selective N-Monoalkylation of Aniline Catalyzed by a Cationic Ruthenium (II)
+Compound
+
+Authors :
+S. Naskar, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron Letters, 2007, 48, 3367.,
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Solvent Dependent Assembly and Disassembly of a Hydrogen Bonded Helical
+Structure in a Co-Mo Bimetallic Complex
+
+Authors :
+S. Khatua, T. Harada, R. Kuroda, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun. 2007, 3927.,
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and Reactivity of Cyclam-Based Enediynes
+
+Authors :
+M. Kar, A. Basak, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron Letters, 2006, 47, 117.,
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Cp2VCl2-Catalyzed Aqueous Polymerization Using Oxygen as a Cocatalyst: The
+Remarkable Effect of Oxygen on the Molecular Weights and Yields of the
+Polymers
+
+Authors :
+B. N. Patra, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Polymn. Sci. Part A: Polymer Chemistry, 2006, 44, 2749.,
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Metal Catalyzed Organic Transformations in Water: From Bromination to
+Polymerization
+
+Authors :
+M. Bhattacharjee, B. N. Patra
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Chem. Sci. 2006, 118, 583 (Special Issue).,
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Helicity Induction Through Hydrogen Bonding and Spontaneous Resolution of a
+Bimetallic Nickel Complex Coordinated to an Octahedral Metalloligand
+
+Authors :
+S. Khatua, H. Stoeckli-Evans, T. Harada, R. Kuroda, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem. 2006, 45, 9619.,
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Photoisomerization as a trigger for Bergman cyclization: Synthesis and reactivity
+of azoenediynes
+
+Authors :
+M. Kar, A. Basak, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Bioorg. Med. Chem. Lett. 2005, 15, 5392.,
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of High Molecular Weight Polystyrene and Poly(Methyl Methacrylate)
+with Low Polydispersity by [Cp2ZrCl2] Catalyzed Aqueous Polymerization
+
+Authors :
+B. N. Patra, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Polymn. Sci. Part A: Polymer Chemistry, 2005, 43, 3797.,
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+Early Transition Metal Catalyzed Aqueous Emulsion Copolymerization:
+Copolymerization of Styrene and Methyl Methacrylate by Cp2TiCl2 in
+Aqueous Medium
+
+Authors :
+B.N. Patra, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Polymn. Sci. Part A: Polymer Chemistry, 2005, 43, 3707.,
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+Self-Assembly of an Alkali Metal Cluster Stabilized by a New Flexidentate
+Metalloligand: Formation and Structure of Heterobimetallic Na-Mo and Cs-Mo
+2D Networks
+
+Authors :
+S. Khatua, S. Dasgupta, K. Biradha, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Inorg. Chem. 2005, 5005.,
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+Ruthenium Cationic Species for Transfer Hydrogenation of Aldehydes: Synthesis
+and Catalytic Properties of [(PPh3)2Ru(CH3CN)3Cl]+[A]- {A = BPh4 or ClO4} and
+Structure of [(PPh3)2Ru(CH3CN)3Cl]+[BPh4]-
+
+Authors :
+S. Naskar, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Organomet. Chem. 2005, 690, 5006.,
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+[Cp2TiCl2] as Polymerization Catalyst in Aqueous Medium: Polymerization of
+Styrene in Water
+
+Authors :
+M. Bhattacharjee, Braja N. Patra
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Organomet.Chem. 2004, 689, 1091.,
+Year :
+2004,
+Post On :
+22-12-2018
+
+
+
+
+[Cp2TiCl2] Catalyzed Polymerization in Water: Polymerization of
+Methylmethacrylate to a High Molecular Weight Polymer
+
+Authors :
+M. Bhattacharjee, B. N. Patra
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer, 2004, 45, 3111.,
+Year :
+2004,
+Post On :
+22-12-2018
+
+
+
+
+A green Hunsdiecker Reaction: Synthesis of beta - Bromo Styrenes form the
+Reaction of alpha, beta - Unsaturated Aromatic Carboxylic Acids with KBr and H2O2
+Catalysed by Na2MoO4 . 2H2O in Aqueous Medium
+
+Authors :
+J. Sinha, S. Layek, G. C. Mandal, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun., 2001, 1916.,
+Year :
+2001,
+Post On :
+22-12-2018
+
+
+
+
+Metal Alkoxide as Versatile Precursors for Group 4 Phosphonates: Synthesis and
+X-ray Structure of a Novel Organosoluble Zirconium Phosphonate
+
+Authors :
+D. Chakraborty, V. Chandrasekhar, M. Bhattacharjee, R. Kraetzner, H. W.
+Roesky, M. Noltemeyer, H. D. Schmidt
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorg. Chem., 2000, 39, 23.,
+Year :
+2000,
+Post On :
+22-12-2018
+
+
+
+
+Organo Silanetriols: Model Compounds and Potential Precursors for
+MetalContaining Silicate Assemblies. A Review.
+
+Authors :
+R. Murugavel, M. Bhattacharjee, H. W. Roesky
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Appl. Organomet. Chem. 1999, 13, 227.,
+Year :
+1999,
+Post On :
+22-12-2018
+
+
+
+
+First Structurally Characterized Organometallic Chloro Oxo-Peroxo Compounds
+of Molybdenum and Tungsten.
+
+Authors :
+D. Chakraborty, M. Bhattacharjee, R. Kraetzner, H. W. Roesky, I. Uson, H.
+G. Schimdt
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Organometallics, 1999, 18, 106.,
+Year :
+1999,
+Post On :
+22-12-2018
+
+
+
+
+Formation of Very Weakly Interacting Organometallic Cation-Anion Systems
+Using Pearsonâ€™s HSAB Concept: Synthesis and Structures of [Ag(Toluene)3]+
+[{((SiMe3)3C)2Al2F5}2Li]- and [AlF2(THF)4]+ [{(SiMe3)3C}2Al2F5]-.
+
+Authors :
+H. Hatop, H. W. Roesky, T. Labahn, C. Rupken, G. M. Sheldrick, M.
+Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Oragnometallics, 1998, 17, 4326.,
+Year :
+1998,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, Characterisation, and Copper(II)-Assisted P-N Bond Cleavage of
+Bis(3,5-dimethylpyrazolyl)chlorophosphine Oxide and Isolation and
+Characterisation of 3,5-Dimethylpyrazole Complexes of Copper(II).
+
+Authors :
+M. Bhattacharjee, R. Datta
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Ind. J. Chem. 1997, 36A, 593.,
+Year :
+1997,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, Characterisation, and Reactivity of Vanadium(V) Complexes
+Containing Coordinated Peroxide and Histidine- A Model for the Active Site of
+the Enzyme Bromoperoxidase.
+
+Authors :
+J. Mukherjee, S. Ganguly, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Ind. J. Chem. 1996, 35A, 471.,
+Year :
+1996,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of a New Macrocyclic Ligand With Six Amide Receptor Sites.
+
+Authors :
+M. Bhattacharjee, R. Datta
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron Letters, 1996, 37, 3579.,
+Year :
+1996,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

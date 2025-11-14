@@ -1,0 +1,1293 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aritra Hazra
+
+
+
+Assistant Professor Grade-I
+
+Computer Science and Engineering
+
+
++91-3222-284640
+
+
+aritrah@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Laboratory and Research Coordinator in the Centre for Artificial Intelligence
+
+
+
+Research Areas
+
+
+
+System Security
+
+Formal Methods
+
+CAD for VLSI & Embedded Systems
+
+Design Verification
+
+AI, ML, Cognitive Science
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+Formal Methods for Safety-Critical System Design and Validation:
+Formal methods specify rigorous theoretical and mathematical models to design software and hardware systems and use formal techniques to validate and certify the design behaviors, ensuring its correctness, power management, reliability, security, quality and robustness attributes. We primarily aim to design automated frameworks for the following aspects:
+(a) Functional correctness of integrated circuit designs during various phases (both in pre-silicon as well as post-silicon) leveraging simulation, formal as well as semi-formal techniques
+(b) Comprehensive verification of the power management strategy for integrated circuits involving the digital power manager orchestrating the analog power control circuitry
+(c) Reliability and robustness analysis of safety-critical systems from formal specifications of spatial and temporal redundancy artefacts, properties of the error-free system, error probabilities of the control components, and reliability targets
+Computer-Aided Design (CAD) for Security:
+VLSI designs and integrated circuits are manufactured using several CAD frameworks where many challenging algorithmic problems need to be solved, including design synthesis, floor-planning, placement and routing, to deliver a final chip. We primarily focus on the following aspects:
+(a) Vulnerability assessment of cryptographic primitives in secure cipher designs with respect to fault attacks and synthesis of automatic countermeasures to mitigate security flaws in cipher algorithms as well as their hardware or software implementations
+(b) Developing strong physically unclonable function (PUF) designs and its compositions which are resilient to machine learning attacks, leveraging CAD based testability and formal learnability analysis frameworks, justifying the responsiveness, unclonability, reliability, correlation and learnability factors of PUFs
+Robust Explainability of Machine Learning Models:
+Explainability is becoming one of the key needs for widespread adoption of ML approaches in safety-critical applications. We primarily target to explore and devise approaches for comprehensive interpretability as well as ensure robustness of trained ML models so that it cannot be fooled or manipulated by adversarial/malicious perturbations.
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+An Integrated Hierarchical Debugging Framework for XLS Tool-suite
+Google Asia Pacific Pte Ltd.
+Automation and Setting Up of a Reference Lab for Validating Cryptographic Algorithms/Modules as per ISO/IEC Standards
+Ministry of Electronics and Information Technology
+Integrating Verification and Coverage Management Framework with XLS Tool-suite
+Google Asia Pacific Pte Ltd.
+Tackling Uncertainties on Multi-Agent RL through Integration of Agent Termination Dynamics
+Google Asia Pacific Pte Ltd.
+The Qualcomm Faculty Award (QFA) 2021
+Qualcomm Technologies, INC.
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Exploring Human and Machine Cognition: Building a Learning Analytics Portal
+of AI Assisted Problem Solving Models for Visuo-Spatial Tasks (1817_ZBSA)
+Department of Science and  Technology (DST)
+Information Security Education and Awareness (ISEA) Project Phase III
+Ministry of Electronics and Information Technology
+ML and RL based Predictive Modeling Tool for Spatio-Temporal Temperature map on a Multi-core CPU under Dynamic Workloads
+Google Asia Pacific Pte Ltd.
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Das Adhikary Debjyoti Tushar
+
+Area of Research:
+Artificial Intelligence
+
+
+
+
+
+Madhumanti Bhattacharyya
+
+Area of Research:
+Cognitive Neuropsychology
+
+
+
+
+
+Mithun Kumar Mahto
+
+Area of Research:
+Verification of ML Systems
+
+
+
+
+
+Sourav Das
+
+Area of Research:
+Design Verification
+
+
+
+
+
+Subhankar Jana
+
+Area of Research:
+Formal Methods in Machine Learning
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Associate of the IASc.
+
+Associate of the IASc
+
+INAE Young Engineer Award
+
+INAE Young Engineer Award
+
+Best Student Paper in VLSID
+
+ACM India Best Doctoral Dissertation 2015
+
+IESA Technovation (PhD) Award
+
+ACM Best Doctoral Dissertation
+
+Institute Faculty Excellence Award (Assistant Professor) 2021
+
+IEI Young Engineers Award
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+MIRAGE: Microarchitectural Footprints for Detecting Adversarial Attacks in One-Shot Inference
+by
+Chatterjee S., Talapatra D. , Mishra N. , Hazra A. , Mukhopadhyay D. 44th International Conference on Computer-Aided Design (ICCAD)  - (Accepted/In-Press)
+
+ReCap: Comprehensive Video Captioning via Rectification and Object-Grounded Frame Summarization
+by
+Das Adhikary D., Hazra A. , Chakrabarti P.  P. 8th Asian Conference on Pattern Recognition (ACPR)  - (Accepted/In-Press)
+
+DuDAB: A Dual-Staged, Lightweight Detection Methodology for Adversarial Attacks in a Black-Box Setting (Poster)
+by
+Chatterjee S., Mishra N. , Hazra A. , Mukhopadhyay D. , Chakrabarti P.  P. International Conference on Intelligent Computing and Systems at the Edge (ICEdge)  - (Accepted/In-Press)
+
+PrOFraC: Property Ordering and Frame Clause Reuse for Multi-Property Verification
+by
+Das S., Hazra A. , Dasgupta P. , Jain H. , Kundu S. 38th International Conference on VLSI Design (VLSID)  7-12 (2025)
+
+SISCO: Selective Invariant Sharing, Clustering and Ordering for Effective Multi-Property Formal Verification
+by
+Das S., Hazra A. , Dasgupta P. , Jain H. , Kundu S. 30th Asia and South Pacific Design Automation Conference (ASP-DAC)  1343-1349 (2025)
+
+ReFrame: Rectification Framework for Image Explaining Architectures
+by
+Das Adhikary D., Hazra A. , Chakrabarti P.  P. 8th International Conference on Data Science and Management of Data (CODS-COMAD)  52-60 (2024)
+
+Transient Thermal Modeling of a Multi-core CPU under Constant Load using R-equivalent Model (Poster)
+by
+Kumar A., Mandal S. , Hazra A. , Dasgupta P. , Bhattacharya A. 8th Electron Devices Technology and Manufacturing Conference (EDTM)  - (2024)
+
+PURSE: Property Ordering Using Runtime Statistics for Efficient Multi-Property Verification
+by
+Das S., Hazra A. , Dasgupta P. , Kundu S. , Jain H. 27th Design, Automation and Test in Europe Conference (DATE)  - (2024)
+
+Explainable Decision Tree-based Screening of Cognitive Impairment Leveraging Minimal Neuropsychological Tests
+by
+Poonam K., Prasad A. , Guha R. , Hazra A. , Chakrabarti P.  P. International Conference on Pattern Recognition and Machine Intelligence (PReMI)  241-251 (2023)
+
+Analog Coverage-driven Selection of Simulation Corners for AMS Integrated Circuits
+by
+Sanyal S., Hazra A. , Dasgupta P. , Morrison S. , Surendran S. , Balasubramanian L. 26th Design, Automation and Test in Europe Conference (DATE)  1-6 (2023)
+
+Tracking Coverage Artefacts for Periodic Signals using Sequence-based Abstractions
+by
+Chakraborty A., Sanyal S. , Dasgupta P. , Hazra A. , Morrison S. , Surendran S. , Balasubramanian L. 35th International Conference on VLSI Design (VLSID)  132-137 (2022)
+
+An RL based Approach for Thermal-Aware Power Optimized Task Scheduling in Multi-core Processors
+by
+Mandal S., Gaurkar K. , Dasgupta P. , Hazra A. 34th International Conference on VLSI Design (VLSID)  181-186 (2021)
+
+Formal Analysis of Physically Unclonable Functions (Poster)
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A. 29th International Conference on Very Large Scale Integration (VLSI-SoC)  - (2021)
+
+Glitch and Level Detection Algorithms for Analog Mixed-Signal Verification Coverage Management (Poster)
+by
+Sanyal S., Hazra A. , Dasgupta P. , Morisson S. , Surendran S. , Balasubramanian L. 58th Design Automation Conference (DAC)  - (2021)
+
+SACReD: An Attack Framework on SAC Resistant Delay-PUFs leveraging Bias and Reliability Factors
+by
+Chatterjee D., Chatterjee U. , Mukhopadhyay D. , Hazra A. 58th Design Automation Conference (DAC)  85-90 (2021)
+
+CoveRT: A Coverage Reporting Tool for Analog Mixed-Signal Designs
+by
+Sanyal S., Hazra A. , Dasgupta P. , Morrison S. , Surendran S. , Balasubramanian L. 33rd International Conference on VLSI Design (VLSID)  119-124 (2020)
+
+SOLOMON: An Automated Framework for Detecting Fault Attack Vulnerabilities in Hardware
+by
+Srivastava M., Patanjali S. , Roy I. , Rebeiro C. , Hazra A. , Bhunia S. 23rd Design, Automation and Test in Europe Conference (DATE)  310-313 (2020)
+
+The Notion of Cross Coverage in AMS Design Verification
+by
+Sanyal S., Hazra A. , Dasgupta P. , Morrison S. , Surendran S. , Balasubramanian L. 25th Asia and South Pacific Design Automation Conference (ASP-DAC)  217-222 (2020)
+
+PUF-G: A CAD Framework for Automated Assessment of Provable Learnability from Formal PUF Representations
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A. 39th IEEE/ACM International Conference on Computer-Aided Design (ICCAD)  1-9 (2020)
+
+An Algorithmic Approach to Formaly Verify an ECC Library (Poster)
+by
+Keerthi K., Rebeiro C. , Hazra A. International Conference on Security and Privacy (ISAP)  - (2019)
+
+Formal Analysis of PUF Instances Leveraging Correlation-Spectra in Boolean Functions
+by
+Chatterjee D., Hazra A. , Mukhopadhyay D. 9th International Conference on Security, Privacy and Applied Cryptographic Engineering (SPACE)  142-158 (2019)
+
+SAFARI: Automatic Synthesis of Fault-Attack Resistant Block Cipher Implementations (Poster)
+by
+Roy I., Rebeiro C. , Hazra A. , Bhunia S. International Conference on Security and Privacy (ISAP)  - (2019)
+
+Formal Methods for Coverage Analysis of Power Management Logic for Mixed-Signal Designs
+by
+Mandal S., Hazra A. , Dasgupta P. , Mohan C.  R. 31st International Conference on VLSI Design (VLSID)  37-42 (2018)
+
+Formal Verification of Power Management Logic with Mixed-Signal Domains
+by
+Mandal S., Bruto Da Costa A.  A., Hazra A. , Dasgupta P. , Naware B. , Mohan C.  R., Basu S. 30th International Conference on VLSI Designs (VLSID)  239-244 (2017)
+
+XFC: A Framework for Exploitable Fault Characterization in Block Ciphers
+by
+Khanna P., Rebeiro C. , Hazra A. 54th Design Automation Conference (DAC), Article No. 8  1-6 (2017)
+
+Synthesis of Scheduler Automata Guaranteeing Stability and Reliability of Embedded Control Systems
+by
+Ghosh S. K., Mondal A. , Dutta S. , Hazra A. , Dey S. 20th International Symposium on VLSI Design and Testing (VDAT)  - (2016)
+
+RELSPEC: A Framework for Early Reliability Refinement of Embedded Applications
+by
+Ghosh S. K., Hazra A. , Dey S. 28th IEEE International Conference on VLSI Designs (VLSID)  41-46 (2015)
+
+Synthesis of Sampling Modes for Adaptive Control
+by
+Raha R., Hazra A. , Mondal A. , Dey S. , Chakrabarti P.  P., Dasgupta P. 4th IEEE International Conference on Control System, Computing and Engineering (ICCSCE)  294-299 (2014)
+
+Handling Fault Detection Latencies in Automata-based Scheduling for Embedded Control Software
+by
+Prabhu M S., Hazra A. , Dasgupta P. , Chakrabarti P.  P. IEEE International Symposium on Computer-Aided Control System Design (CACSD) under IEEE Multi-Conference on Systems and Control (MSC)  1-6 (2013)
+
+Formal Methods for Coverage Analysis of Architectural Power States in Power-Managed Designs
+by
+Hazra A., Dasgupta P. , Banerjee A. , Harer K. 17th Asia and South Pacific Design Automation Conference (ASP-DAC)  585-590 (2012)
+
+Reliability Annotations to Formal Specifications of Context-Sensitive Safety Properties in Embedded Systems
+by
+Hazra A., Ghosh P. , Dasgupta P. Forum on Specification and Design Languages (FDL)  36-43 (2012)
+
+POWER-SIM : An SOC Simulator for Estimating Power Profiles of Mobile Workloads
+by
+Ghosh P., Hazra A. , Gonnabhaktula R. , Bhilegaonkar N. , Dasgupta P. , Mandal C. , Paul K. International Symposium on Electronic System Design (ISED)  273-278 (2011)
+
+Coverage Management with Inline Assertions and Formal Test Points
+by
+Hazra A., Ghosh P. , Dasgupta P. , Chakrabarti P.  P. 23rd International Conference on VLSI Designs (VLSID)  140-145 (2010)
+
+Leveraging UPF-Extracted Assertions for Modeling and Formal Verification of Architectural Power Intent
+by
+Hazra A., Mitra S. , Dasgupta P. , Pal A. , Bagchi D. , Guha K. 47th Design Automation Conference (DAC)  773-776 (2010)
+
+Inline Assertions -- Embedding Formal Properties in a Test Bench
+by
+Hazra A., Ghosh P. , Dasgupta P. , Chakrabarti P.  P. 22nd International Conference on VLSI Designs (VLSID)  71-76 (2009)
+
+Cohesive Coverage Management for Simulation and Formal Property Verification
+by
+Hazra A., Banerjee A. , Mitra S. , Dasgupta P. , Chakrabarti P.  P., Mohan C.  R. IEEE Computer Society Annual Symposium on VLSI (ISVLSI)  251-256 (2008)
+
+Article in Periodical
+
+Can we Provably Learn Physically Unclonable Functions (PUFs)?
+by
+Hazra A. INAE (Indian National Academy of Engineering) TechFrontier Magazine  16-18 (2025)
+
+Journal
+
+PLAnCo: Provable Learnability Analysis of Generic APUF Compositions using Finite Automata Models
+by
+Chatterjee S., Chatterjee D. , Hazra A. , Mukhopadhyay D. IEEE Transactions on Information Forensics and Security (TIFS)  - (Accepted/In-Press)
+
+PARLE-G : Provable Automated Representation and Analysis Framework for Learnability Evaluation of Generic PUF Compositions
+by
+Chatterjee D., Hazra A. , Mukhopadhyay D. IEEE Transactions on Computers (TC) 74 820-834 (2025)
+
+Formal Methods for Characterization and Analysis of Quality Specifications in Component-based Systems
+by
+Hazra A. International Journal of Reliability, Quality and Safety Engineering (IJRQSE) 32 2450044- (2025)
+
+Systematically Quantifying Cryptanalytic Nonlinearities in Strong PUFs
+by
+Chatterjee D., Pratihar K. , Hazra A. , Ruehrmair U. , Mukhopadhyay D. IEEE Transactions on Information Forensics and Security (TIFS) 19 1126-1141 (2023)
+
+CoVerPlan: A Comprehensive Verification Planning Framework leveraging PSS Specifications
+by
+Das S., Sanyal S. , Hazra A. , Dasgupta P. ACM Transactions on Design Automation of Electronic Systems (TODAES) 28 1-32 (2023)
+
+Physically Related Functions: Exploiting Related Inputs of PUFs for Authenticated-Key Exchange
+by
+Chatterjee D., Boyapally H. , Patranabis S. , Chatterjee U. , Hazra A. , Mukhopadhyay D. IEEE Transactions on Information Forensics and Security (TIFS) 17 3847-3862 (2022)
+
+The CoveRT Approach for Coverage Management in Analog and Mixed Signal Integrated Circuits
+by
+Sanyal S., Dasgupta P. , Hazra A. , Das S. , Morrison S. , Surendran S. , Balasubramanian L. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) 41 5695-5708 (2022)
+
+Usage-driven Personalization of Power Management Logic
+by
+Mandal S., Hazra A. , Dasgupta P. IEEE Embedded System Letters (ESL) 13 106-109 (2021)
+
+SMT-based Verification of Safety-Critical Embedded Control Software
+by
+Adhikary S., Gurung A. , Thakkar J. , Bruto Da Costa A.  A., Dey S. , Hazra A. , Dasgupta P. IEEE Embedded System Letters (ESL) 13 138-141 (2021)
+
+Assertions for Protecting Mixed-signal Latency Contracts in Power Management
+by
+Mandal S., Dasgupta P. , Hazra A. , Mohan C.  R. IEEE Transactions on Very Large Scale Integration Systems (TVLSI) 28 1745-1756 (2020)
+
+FaultDroid : An Algorithmic Approach for Fault-Induced Information Leakage Analysis
+by
+Roy I., Rebeiro C. , Hazra A. , Bhunia S. ACM Transactions on Design Automation of Electronic Systems (TODAES) 26 1-27 (2020)
+
+FEDS: Comprehensive Fault Attack Exploitability Detection for Software Implementations of Block Ciphers
+by
+Keerthi K., Roy I. , Rebeiro C. , Hazra A. , Bhunia S. IACR Transactions on Cryptographic Hardware and Embedded Systems (TCHES) 2020 272-299 (2020)
+
+SAFARI: Automatic Synthesis of Fault-Attack Resistant Block Cipher Implementations
+by
+Roy I., Rebeiro C. , Hazra A. , Bhunia S. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) 39 752-765 (2020)
+
+An Algorithmic Approach to Formally Verify an ECC Library
+by
+Keerthi K., Rebeiro C. , Hazra A. ACM Transactions on Design Automation of Electronic Systems (TODAES), Article No. 63 23 1-26 (2018)
+
+RELSPEC: A Framework for Reliability Aware Design of Component based Embedded Systems
+by
+Ghosh S. K., P V. , Vadlamudi S.  G., Hazra A. , Dey S. , Chakrabarti P.  P. Design Automation for Embedded Systems (DAES) Journal 21 37-87 (2017)
+
+Formal Assessment of Reliability Specifications in Embedded Cyber-Physical Systems
+by
+Hazra A., Dasgupta P. , Chakrabarti P.  P. Journal of Applied Logic (JAL) 18 71-104 (2016)
+
+Reliability Guarantees in Automata Based Scheduling for Embedded Control Software
+by
+Prabhu M S., Hazra A. , Dasgupta P. IEEE Embedded Systems Letters (ESL) 5 17-20 (2013)
+
+Formal Methods for Early Analysis of Functional Reliability in Component-Based Embedded Applications
+by
+Hazra A., Ghosh P. , Vadlamudi S.  G., Chakrabarti P.  P., Dasgupta P. IEEE Embedded Systems Letters (ESL) 5 8-11 (2013)
+
+Formal Verification of Architectural Power Intent
+by
+Hazra A., Goyal S. , Dasgupta P. , Pal A. IEEE Transactions on Very Large Scale Integration Systems (TVLSI) 21 78-91 (2013)
+
+POWER-TRUCTOR: An Integrated Tool Flow for Formal Verification and Coverage of Architectural Power Intent
+by
+Hazra A., Mukherjee R. , Dasgupta P. , Pal A. , Harer K. , Banerjee A. , Mukherjee S. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD) 32 1801-1813 (2013)
+
+POWER-SIM : An SOC Simulator for Estimating Power Profiles of Mobile Workloads
+by
+Ghosh P., Hazra A. , Gonnabhaktula R. , Bhilegaonkar N. , Dasgupta P. , Mandal C. , Paul K. Journal of Low-Power Electronics (JOLPE) 8 293-303 (2012)
+
+Cohesive Coverage Management: Simulation Meets Formal Methods
+by
+Hazra A., Ghosh P. , Dasgupta P. , Chakrabarti P.  P. Journal of Electronic Testing: Theory and Applications (JETTA) 28 449-468 (2012)
+
+Symposium
+
+MADelO : A Modelling and Assessment Framework for Delay PUFs leveraging Gradient-based Optimization Technique
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A. IEEE Computer Society Annual Symposium on VLSI (ISVLSI)  1-7 (2025)
+
+Patent
+
+Tracking Coverage Artifacts for Periodic Signals using Sequence-based Abstractions
+by
+Chakraborty A., Sanyal S. , Dasgupta P. , Hazra A. , Morrison S. , Surendran S. , Balasubramanian L. , Rahman M.   - (2024)
+
+Identifying Glitches and Levels in Mixed-Signal Waveforms
+by
+Sanyal S., Dasgupta P. , Hazra A. , Morrison S. , Surendran S. , Balasubramanian L.   - (2023)
+
+Report
+
+DiffClone: Enhanced Behaviour Cloning in Robotics with Diffusion-Driven Policy Learning
+by
+Mani S., Chandra A. , Venkataraman S. , Rizvi A. , Sirvi Y. , Bhattacharya S. , Hazra A.   - (2024)
+
+Formal Methods for Characterization and Analysis of Quality Specifications in Component-based Systems
+by
+Hazra A.   - (2022)
+
+Optimal Multi-Agent Path Finding for Precedence Constrained Planning Tasks
+by
+Kedia K., Jenamani R.  K., Hazra A. , Chakrabarti P.  P.   - (2022)
+
+PAC Learnability of iPUF Variants
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A.   - (2022)
+
+Systematically Quantifying Cryptanalytic Non-Linearities in Strong PUFs
+by
+Chatterjee D., Pratihar K. , Hazra A. , Rührmair U. , Mukhopadhyay D.   - (2022)
+
+Learnability of Multiplexer PUF and S_N -PUF : A Fourier-based Approach
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A.   - (2021)
+
+Methodology for Biasing Random Simulation for Rapid Coverage of Corner Cases in AMS Designs
+by
+Sanyal S., Chakraborty A. , Dasgupta P. , Hazra A.   - (2021)
+
+Physically Related Functions: A New Paradigm for Light-weight Key-Exchange
+by
+Chatterjee D., Boyapally H. , Patranabis S. , Chatterjee U. , Mukhopadhyay D. , Hazra A.   - (2021)
+
+Early-Stage Resource Estimation from Functional Reliability Specification in Embedded Cyber-Physical Systems
+by
+George G. V., Hazra A. , Dasgupta P. , Chakrabarti P.  P.   - (2020)
+
+Interpose PUF can be PAC Learned
+by
+Chatterjee D., Mukhopadhyay D. , Hazra A.   - (2020)
+
+Testability Analysis of PUFs Leveraging Correlation-Spectra in Boolean Functions
+by
+Chatterjee D., Hazra A. , Mukhopadhyay D.   - (2018)
+
+Workshop
+
+Towards Adversarial Purification using Denoising AutoEncoders
+by
+Kalaria D., Hazra A. , Chakrabarti P.  P. NeurIPS ML Safety Workshop  - (2022)
+
+Physically Related Functions: A New Hardware Security Primitive for Lightweight Cryptographic Protocols
+by
+Chatterjee D., Harishma B. , Patranabis S. , Chatterjee U. , Hazra A. , Mukhopadhyay D. Workshop on Sustainability in Security, Security for Sustainability (SUSSEC) at DATE 2022  - (2022)
+
+Detecting Adversaries, yet Faltering to Noise? Leveraging Conditional Variational AutoEncoders for Adversary Detection in the Presence of Noisy Images
+by
+Kalaria D., Hazra A. , Chakrabarti P.  P. Workshop on Adversarial Machine Learning and Beyond (AdvML) at AAAI 2022  - (2022)
+
+Physically Related Functions: A New Paradigm for Light-weight Key-Exchange
+by
+Chatterjee D., Boyapally H. , Patranabis S. , Chatterjee U. , Mukhopadhyay D. , Hazra A. Workshop on SecURity, REliAbiLity, test, prIvacy, Safety and Trust of Future Devices (SURREALIST)  - (2021)
+
+Book Chapter/Section
+
+Formal Verification for Security in IoT Devices
+by
+Keerthi K., Roy I. , Hazra A. , Rebeiro C. Security and Fault Tolerance in Internet of Things  179-200 (2019)
+
+Monograph
+
+Cohesive Coverage Management Leveraging Formal Test Plans: A Design Intent Verification Perspective
+by
+Hazra A., Dasgupta P. , Chakrabarti P.  P.   - (2012)
+
+Others
+
+Cohesive Coverage Management for Design Intent Verification (Poster)
+by
+Hazra A., Dasgupta P. , Chakrabarti P.  P.   - (2011)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Formal Methods for Verification and Synthesis of Secure Designs
+A Framework for Automatic Detection of Fault Attack Vulnerabilities
+A Formal Coverage Management Framework for AMS Design Verification (GRC Proposal ID: P32524)
+Synopsys CAD Laboratory Phase III
+Machine Learning at the Digital-Analog Boundary - A Contract Assurance Framework based on AMS Assertions
+Scalable Formal Property Verification Leveraging Property Grouping and Ordering
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AWS:NAIRP:Creating a Collateral for Supporting Popular ML Applications on AWS Infrastructure through National AI Resource Platform
+Centre of Excellence in Artificial Intelligence
+Developing A Computing and Storage Framework around National Digital Library of India (NDLI) Resources
+Developing Explainable Artificial Intelligence for Connected and Autonomous Vehicles
+FMSAFE: A Networked Centre for Formal Methods in Validation and Certification Procededures for Safety - Critical ICT Systems at IIT Kharagpur
+Formal Methods for Verification of Power Management in Mixed Signal Designs
+Secure Resource-Constrained Communication Framework for Tactical Networks Using Physically Unclonable Functions (SeRFPUF)
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Durba Chatterjee (2024)
+
+Area of Research:
+Cryptography
+
+Thesis Title:
+Formal Methods for Design and Analysis of Physically Unclonable Functions
+
+
+
+
+
+Sudipa Mandal (2022)
+
+Area of Research:
+Formal Verification
+
+Thesis Title:
+Management and Verification of Power and Thermal Contracts in Integrated Circuits
+
+
+
+MS
+Students
+
+
+
+Sunandan Adhikary (2021)
+
+Area of Research:
+Formal Verification
+
+Thesis Title:
+Exploring Platform Aware Formal Methods for Safe and Secure Cyber-Physical Systems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+0
+6
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

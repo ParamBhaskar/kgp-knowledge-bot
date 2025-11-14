@@ -1,0 +1,875 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Aniket Singha
+
+
+
+Assistant Professor Grade-I
+
+Electronics and Electrical Communication Engg.
+
+
++91-3222-284702
+
+
+aniket@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Urgent opening for Junior Research Fellow under the project "Atomistic to circuit modeling of spin logic gates based on 2D channels". Visit my website "https://sites.google.com/view/aniketiitkgp" for details. |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Thermoelectric materials
+
+Spintronic nanomaterials and devices
+
+Sensor materials and device
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interests lie in the domain of emerging and exploratory devices and technologies. I mainly work in theory and simulations. While the theory of any new or unique device consists of generating an idea blueprint and rigorous mathematical derivations to establish a proof-of-concept, simulation on the other hand, encompasses a numerical calculation to validate a theoretical proposal. Our simulations are mainly based on Density matrix of Fock space approach, non-equilibrium Green's function approach, Boltzmann transport approach and the drift-diffusion approach. Some initial level simulation may also consist of the first-principles or Ab-Initio calculations. In addition, some circuit level simulations would also be involved, if one aims to analyze the performance of proposed devices in circuit-level systems.
+My current research interests include 2D field effect transistors and spintronics in 2D channels. Apart from these I am interested in devices that may be employed for quantum computation, quantum biology, etc.
+
+
+All Publications
+
+
+A realistic non-local heat engine based on Coulomb-coupled systems.
+by
+Singha A.  Journal of Applied Physics  - (2020)
+
+Non-local triple quantum dot thermometer based on Coulomb-coupled systems
+by
+Dhongade S.G., Haque A.A., Roy S.S., Singha A.  Scientific Reports 12 - (2022)
+
+Density matrix to quantum master equation (QME) model for arrays of Coulomb coupled quantum dots in the sequential tunneling regime.
+by
+Singha A.  IOP SciNotes 1 - (2020)
+
+Enhanced thermoelectric performance actuated by inelastic processes in the channel region
+by
+Singha A.  Physica E 117 - (2019)
+
+VLSI and Post-CMOS Electronics: Design, modelling and simulation
+by
+Singha A.  Theory and modelling of spin-transfer-torque based electronic devices  - (2019)
+
+Performance analysis of nanostructured Peltier coolers
+by
+Singha A., Muralidharan B.  Journal of Applied Physics 124 - (2018)
+
+Optimized Peltier refrigeration via an array of quantum dots with stair-like ground state energy configuration
+by
+Singha A.  Physics Letters A 382 3029-3030 (2018)
+
+Predictive Analysis of Gas Sensing Properties in a Novel 2D Gallium Oxide Phase
+by
+Haque A. A., Dhongade S. , Singha A.  IEEE Sensors Journal  - (2025)
+
+A first principles study on vacancy-defected and transition metal-doped novel Ga2O2 Monolayers
+by
+Dhongade S., Singha A.  Journal of Magnetism and Magnetic Materials 617 - (2025)
+
+Thermometry in dual quantum dot setup with staircase ground state configuration
+by
+Barman A., Dhongade S.G., Haque A.A., Banerjee S., Varshney S.K., Singha A.  Physica E: Low-Dimensional Systems and Nanostructures 142 - (2022)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Afreen Anamul Haque
+
+Area of Research:
+First principles simulation and study of materials
+
+
+
+
+
+Suraj Ghanshyam Dhongade
+
+Area of Research:
+2D materials based spintronics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+Urgent opening for Junior Research Fellow under the project "Atomistic to circuit modeling of spin logic gates based on 2D channels". Visit my website "https://sites.google.com/view/aniketiitkgp" for details. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+A first principles study on vacancy-defected and transition metal-doped novel Ga2O2 Monolayers
+by
+Dhongade S., Singha A. Journal of Magnetism and Magnetic Materials 617 - (2025)
+
+Predictive Analysis of Gas Sensing Properties in a Novel 2D Gallium Oxide Phase
+by
+Haque A. A., Dhongade S. , Singha A. IEEE Sensors Journal  - (2025)
+
+Thermometry in dual quantum dot setup with staircase ground state configuration
+by
+Barman A., Dhongade S.G., Haque A.A., Banerjee S., Varshney S.K., Singha A. Physica E: Low-Dimensional Systems and Nanostructures 142 - (2022)
+
+Non-local triple quantum dot thermometer based on Coulomb-coupled systems
+by
+Dhongade S.G., Haque A.A., Roy S.S., Singha A. Scientific Reports 12 - (2022)
+
+Sub-10-nm Scalability of Emerging Nanowire Junctionless FETs Using a Schottky Metallic Core
+by
+Jain A.K., Singha A. Journal of Electronic Materials 50 1110-1118 (2021)
+
+A non-local cryogenic thermometer based on Coulomb-coupled systems
+by
+Banerjee S., Singha A. Journal of Applied Physics 129 - (2021)
+
+Realistic nonlocal refrigeration engine based on Coulomb-coupled systems
+by
+Barman A., Halder S., Varshney S.K., Dutta G., Singha A. Physical Review E 103 - (2021)
+
+A realistic non-local heat engine based on Coulomb-coupled systems.
+by
+Singha A. Journal of Applied Physics  - (2020)
+
+Density matrix to quantum master equation (QME) model for arrays of Coulomb coupled quantum dots in the sequential tunneling regime.
+by
+Singha A. IOP SciNotes 1 - (2020)
+
+Enhanced thermoelectric performance actuated by inelastic processes in the channel region
+by
+Singha A. Physica E 117 - (2019)
+
+Optimized Peltier refrigeration via an array of quantum dots with stair-like ground state energy configuration
+by
+Singha A. Physics Letters A 382 3029-3030 (2018)
+
+Performance analysis of nanostructured Peltier coolers
+by
+Singha A., Muralidharan B. Journal of Applied Physics 124 - (2018)
+
+Book Chapter/Section
+
+VLSI and Post-CMOS Electronics: Design, modelling and simulation
+by
+Singha A. Theory and modelling of spin-transfer-torque based electronic devices  - (2019)
+
+Workshop
+
+Effect of Field-Plates on Trap induced Current Collapse in AlGaN/GaN High Electron Mobility Transistors
+by
+Das S., Dey K. , Singha A. , Dutta G. 20th International Workshop on Physics of Semiconductor Devices: IWPSD 2019  - (2019)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Modeling and Optimization of Spin-transport and Waste Heat Harvesting in Spin-transfer-torque based Switching Devices
+Hybrid Quantum-classical Predictive Simulation Platform for Nanomagnetic Logic with Mn-doped GaAs Channel
+Atomistic to Circuit Modelling of 2D Channel based Spin Logic Gates
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Anamika Barman (2024)
+
+Area of Research:
+Thermoelectrics & Topological materials
+
+Thesis Title:
+Realistic Proposals towards Nanoscale Refrigeration and Thermometry Engines
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

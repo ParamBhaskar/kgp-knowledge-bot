@@ -1,0 +1,621 @@
+html
+
+
+
+
+menu
+
+
+Top Navigation
+
+
+
+
+Logo White Version
+
+
+Logo Dark Version
+
+
+
+
+
+
+
+
+Services
+
+
+Tele-Consultation
+
+Individual Consultation
+
+Crisis Intervention
+
+Group Counselling
+
+Psychiatric Services
+
+Outreach
+
+
+Gatekeepers' Training
+
+Help a Friend
+
+
+
+li><a href="?cciit=workshops">Workshop</a></li
+
+After Hour Services
+
+
+
+li><a href="?cciit=reach" style="color:#80FF00;font-weight:550;letter-spacing: 0.1em; text-shadow: -1px -1px 0 #008000, 1px -1px 0 #008000, -1px 1px 0 #008000, 1px 1px 0 #008000;">Reach Us</a></li
+
+li><a href="?cciit=freq" style="color:#00FFFF;font-weight:550;letter-spacing: 0.1em; Text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;">F.A.Q</a></li
+
+Reach Us
+
+F A Q
+
+Events
+
+
+Upcomimg
+
+li><a href="?cciit=register">Register</a></li
+
+Happenings
+
+
+
+Insta-Links
+
+
+
+<li><a href="http://www.swgiitkgp.in/" target="_blank"><img src="img/insta_swg.png" alt="Student Welfare Group"></a></li>
+
+
+
+<li><a href="http://www.mbhs.in/" target="_blank"><img src="img/insta_medall.png" alt="MEDALL"></a></li>
+
+
+
+
+
+
+Self Help
+
+Anecdotes
+
+
+Contemporary
+
+Theme of the Month
+
+Rejoice
+
+Get Involved
+
+Think Globally
+
+li><a href="?cciit=gallery">Gallery</a></li
+
+
+
+People
+
+Archives
+
+Gallery
+
+<li><a href="archives/ut_anxiety.pdf" target="_blank"><b><strong>Uncovering the Anxiety</a></li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+left side menu
+
+
+
+
+
+
+
+
+
+
+<li><a href="#" ><img src="img/Instalinks.png" alt="Insta- Links"></a></li>
+
+
+
+
+
+
+
+
+
+left menu trial
+
+left menu trial ends here
+
+
+
+<tr>
+		<td style="padding:0;width:35px;align:right"><img src="img/float_ToM.png" style="margin-left:3px"  alt="Theme of the Month"></td>
+	<td style="padding:0;align:left"><a href="?cciit=theme-of-the-month"><img src="img/monthly_theme/sep_2022.jpg?1763036214" width="50%" height="auto" alt="" ></a></td>
+</tr>
+
+
+
+Content *** REACH US
+
+
+
+
+
+Reach Us
+
+How to Reach SARTH
+
+
+
+
+
+
+
+
+<h1 class="margin-bottom-10 text-white"><i class="icon-sli-paper-clip text-white margin-right"></i>Announcement during CORONA lockdown period</h1>
+
+COUNSELLING SERVICES ARE NOW BEING CARRIED OUT ON OFFLINE MODE ONLY
+i class="icon-arrow_down icon3x text-dark"></i
+
+<div style="background:rgba(255, 221, 55, 0.9);paddng:20px;" class="padding margin-top-bottom-60">
+<p style="text-align:justify;color:#810303;background:#fff" class="padding text-size-18">SARTH is functioning in person with one-third of its strength. Not ignoring the importance of this humane profession during these stressing times, the Centre will try and provide the best of its services in whichever way that is feasible with our restricted strength, maintaining all safety measures. For people visiting the centre also need to follow the safety guidelines as issued by the Government of India (like social distancing, using masks, sanitiser and wearing gloves).<br>For the time being Dr. Debabrata Majumder (Psychiatrist) will be available at the Counselling Centre on Mondays and Thursdays, 3-30 P.M. onwards. <br>Students willing to consult him may book an appointment through the office of Counselling Centre. As this is a novel situation, co-operation from all is kindly expected.</p>
+
+<ul class="text-size-16 text-dark" style="font-size:18px">
+	<li class="text-size-16 text-dark">Any student of IIT Kharagpur, in need of psychological support, please contact any/respective counsellor on below given numbers :
+	<ul>
+				<li class="text-size-16 text-dark">Dr. Mohammad Abeer: <b>8345984243</b></li>
+				<li class="text-size-16 text-dark">Debarati Acharya: <b>9433113413</b></li>
+				<li class="text-size-16 text-dark">Rajasee Das: <b>03222 281174</b></li>
+				<li class="text-size-16 text-dark">Shamseer: <b>9744891812</b></li>
+				<li class="text-size-16 text-dark">Vikash Ranjan Jha: <b>8724944875</b></li>
+				<li class="text-size-16 text-dark">Juliet Karmakar Mondol: <b> 9874665797</b></li>
+	</ul>
+	
+	</li>
+	<li class="text-size-16 text-dark">If you are a student of IIT Kharagpur, still on campus and in need of prescribed psychiatric medication refilling, then kindly communicate the same to your respective counsellor over telephone. You will be guided accordingly.</li>
+ 
+</ul> 
+<p style="font-size:30px;font-weight:600;text-align:center;color:green;margin-top:20px">STAY INSIDE, STAY SAFE.</p>
+ </div>
+
+
+
+
+
+
+
+
+
+
+REACH
+
+
+Being a student of IIT Kharagpur, you are entitled to come and seek help from SARTH. We offer professional services to help the students cope with stress.
+
+Students anticipating crisis or extreme distress are served on an emergency basis.
+
+A student can visit the Counseling Centre from
+Monday
+to
+Friday
+from
+10:00 am to 01:00 pm
+and
+04:00 pm to 08:00 pm.
+
+The students requiring emergency services during weekends may please contact BCRTH. Required help will be provided at the earliest.
+
+Appointment is scheduled according to the availability of the counselor and student. The student needs to inform SARTH if he/she cannot meet the scheduled appointment. This is done so that the other students can be given an appointment instead.
+<p class="margin-bottom-10 text-size-16 text-dark text-justify" style="text-indent:30px;">The Centre remains closed on Sunday.</p>
+
+
+
+
+
+Appointment can be made:
+
+
+
+Via Email
+
+cc@adm.iitkgp.ac.in
+sarth@iitkgp.ac.in
+
+<li><i class="icon-sli-envelope text-white margin-right"></i>sarth@iitkgp.ac.in</li>
+
+
+
+Via Phone
+
++91 3222 281173
+
+<li><i class="icon-sli-phone text-white margin-right"></i>03222- 281174</li>
+			<li><i class="icon-sli-phone text-white margin-right"></i>03222- 281175</li>
+			<li><i class="icon-sli-phone text-white margin-right"></i>03222- 281108</li>
+			<li><i class="icon-sli-phone text-white margin-right"></i>03222- 281109</li>
+
+
+
+Visit SARTH and take an Appointment
+
+Information will be provided from the Frontdesk of SARTH. We are located opposite to Technology Students' Gymkhana.
+
+
+
+
+
+
+
+
+
+
+
+hr class="break margin-top-bottom-0"
+
+
+
+
+
+Contact Form
+
+
+Telephone Directory
+
+<div class="s-7" style="border:solid 0px #ff0000">
+                  <p class="text-size-16">
+                  Office<br>
+                  <a href="?cciit=ppl_debarati" style="color:#005BB7">Debarati Acharya<br>
+                 <a href="?cciit=ppl_juliet"> Juliet K Mondol<br>
+                 <a href="?cciit=ppl_abeer" style="color:#005BB7"> Mohammad Abeer<br>
+                 <a href="?cciit=ppl_rajasee"> Rajasee Das<br>
+                  <a href="?cciit=ppl_vikash" style="color:#005BB7">Vikash Ranjan Jha<br>
+                  <a href="?cciit=ppl_ankita">Ankita Chatterjee<br>
+                  <a href="?cciit=ppl_bijoyini" style="color:#005BB7">Bijoyini Roy</a>
+                  </p>
+                </div>
+                <div class="s-5"  style="border:solid 0px #ff0000">
+                  <p class="text-size-16">
+                  03222 - 281173<br>
+                  <span class="diff-color">03222 - 281108</span><br>
+                  03222 - 281175<br>
+                 <span class="diff-color"> 03222 - 281109</span><br>
+                  03222 - 281174<br>
+                  <span class="diff-color">03222 - 281098</span><br>
+                  03222 - 281208<br>
+                 <span class="diff-color"> 03222 - 281206</span>
+                  </p>
+                </div>
+
+
+
+Office
+
++91 3222 281173
+
+
+
+Debarati Acharya
+
++91 3222 281108
+
+
+
+Juliet K Mondol
+
++91 3222 281175
+
+
+
+Mohammad Abeer
+
++91 3222 281109
+
+
+
+Rajasee Das
+
++91 3222 281174
+
+
+
+Vikash Ranjan Jha
+
++91 3222 281198
+
+
+
+Simran Soni
+
++91 3222 281212
+
+
+
+Navnita Bose
+
++91 3222 281208
+
+
+
+Hrit Kaushik
+
++91 3222 281218
+
+
+
+Gyanendra Rai
+
++91 3222 281202
+
+
+
+Gagandeep Kaur Makkar
+
++91 3222 281216
+
+
+
+Doyel Ghosh
+
++91 3222 281230
+
+
+
+Anjali Bhatia
+
++91 3222 281214
+
+
+tr>
+	<td><a href="?cciit=ppl_ankita" style="color:#000">Ankita Chatterjee</a></td>
+	<td>03222 - 281208</td>
+</tr
+
+tr>
+	<td><a href="?cciit=ppl_bijoyini" style="color:#000">Bijoyini Roy</a></td>
+	<td>03222 - 281206</td>
+</tr
+
+
+
+
+Leave a Message
+
+
+
+Name
+
+
+
+
+
+Email
+
+
+
+Contact No.
+
+
+
+
+
+Message
+
+
+
+SEND
+
+
+
+
+
+
+
+
+
+FOOTER
+
+
+
+Contact Us
+
+
+Contact Us: +91 3222 281173
+
+
+Main Footer
+
+
+
+hr class="break-small background-primary break-center"
+
+
+
+Image - 1
+
+
+<table width="90%" cellspacing="0" cellpadding="0" class="my-table-reach1" border="0">
+<tr>
+	<td width="50px" align="right"><a href="https://www.google.com/maps?q=22.319605317437055,87.30316296130752" target="_blank" ><i class="text-size-20 icon-sli-location-pin text-primary"></i></a></td><td><b>Counselling Centre</b> <br>IIT Kharagpur<br>Kharagpur-721302<br>India</td>
+</tr>
+<tr>
+	<td align="right"><i class="icon-sli-envelope text-size-20 text-primary"></i></td><td>cc@adm.iitkgp.ac.in<br>counsellingcentreiitkgp@gmail.com</td>
+</tr>
+<tr>
+	<td align="right"><i class="icon-sli-phone text-size-20 text-primary"></i></td><td>+91 3222 281173</td>
+</tr>
+</table>
+
+i class="icon-sli-location-pin text-size-20 text-primary"></i
+SARTH
+IIT Kharagpur
+Kharagpur-721302
+India
+
+i class="icon-sli-envelope text-size-20 text-primary"></i
+E-MAIL
+cc@adm.iitkgp.ac.in
+sarth@iitkgp.ac.in
+
+i class="icon-sli-phone text-size-20 text-primary"></i
+PHONE NO.
++91 3222 281173
+
+
+
+
+<a><i class="icon-sli-social-twitter icon2x myTextHover" style="color:#1DA1F2"></i></a>&nbsp;
+
+
+<a><i class="icon-sli-social-linkedin icon2x myTextHover" style="color:#0077B5"></i></a>
+
+
+
+Image - 2 test
+
+
+Scan the Code or Click the Link – We're Here to Listen
+
+
+
+SARTH Website:
+
+
+
+
+
+Google map Location:
+
+
+
+
+
+
+
+
+
+Image - 2
+
+
+REACH US
+
+SERVICES
+
+
+Individual Consultation
+
+Crisis Intervention
+
+Group Counselling
+
+Psychiatric Services
+
+Gatekeepers’ Training
+
+Help a Friend
+
+li><a href="?cciit=workshops">Workshop</a></li
+
+After Hour Services
+
+
+HAPPENINGS
+
+
+Image - 3
+
+
+INSTA-LINKS
+
+
+
+
+
+<li><a href="https://medall.in/mbhs.html" target="_blank"><center><img src="img/insta_medall.png" alt="MEDALL"></center></a></li>
+
+
+
+
+
+
+
+Image - 4
+
+
+PEOPLE
+|
+F A Q
+
+THEME OF THE MONTH
+
+p class="foot-p margin-bottom-10  text-primary"><a href="?cciit=after-hour-services"><img src="img/24x7.png" alt="24X7 Service"></a></p
+
+
+
+
+Quick Response Team
+Call
+: +91 3222 281002 / 281003
+
+
+
+Medical Emergency / Mental Health Emergency: B. C. Roy Tech. Hospital Help Desk
+Call:
++91 3222 281008 / 282632
+
+
+
+Fire Emergency
+Call:
++91 3222 255709
+
+
+
+Security Control Room
+Call:
++91 3222 282751 / 281001 / 281004
+
+
+
+
+
+Image - 5 
+                <div class="s-12 m-6 l-3" style="border:solid 0px #ff0000">
+
+
+              <div id="fb-root"></div>
+              <p class="foot-p text-primary" style="text-align:right;margin-right:20px"><b>FACEBOOK</b></p>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v3.3"></script>
+                <div style="text-align:right;margin-right:20px"><div class="fb-page margin-bottom-10" data-href="https://www.facebook.com/CounsellingCentreIITKharagpur2016/?ref=aymt_homepage_panel" data-tabs="timeline" data-width="320" data-height="240" data-small-header="true" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="false"><blockquote cite="https://www.facebook.com/CounsellingCentreIITKharagpur2016/?ref=aymt_homepage_panel" class="fb-xfbml-parse-ignore"><a href="https://www.facebook.com/CounsellingCentreIITKharagpur2016/?ref=aymt_homepage_panel">SARTH, IIT Kharagpur</a></blockquote></div></div>
+            Image - 5
+
+4197

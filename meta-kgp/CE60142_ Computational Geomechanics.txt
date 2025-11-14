@@ -1,0 +1,31 @@
+CE60142Course name
+Computational GeomechanicsOffered by
+Civil EngineeringCredits
+3L-T-P
+3-0-0Previous Year Grade Distribution
+{{{grades}}}Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Introduction (Methods of computation and computing systems, instability of
+algorithms and sensitivity of solution techniques); Approximation methods classical and modern; Numerical quadrature and integration methods; Stability
+and convergence; Least square approximation; Initial and boundary value
+problems; Finite differences and solution of PDE, classifications, field
+problems in geomechanics, seepage, two and three dimensional consolidation;
+Wave propagation in elastic half space etc.); System of linear algebraic
+equations, direct and iterative solution techniques; Nonlinear equations stability and convergence; Introduction to FEM and its application to
+construction and excavation, problems of soil structure interaction, steady and
+transient seepage, propagation problems, use of developed softwares in PC labs.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

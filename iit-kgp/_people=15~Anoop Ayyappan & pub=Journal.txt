@@ -1,0 +1,1578 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Anoop Ayyappan
+
+
+The pyrrole ring eta-2-hapticity bridged binuclear tricarbonyl Mo(0) and W(0) complexes: catalysis of regioselective hydroamination reactions and DFT calculations
+
+Authors :
+Jha V. K., Mani G. , Rao D. Y., Anoop A.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Dalton Transactions 46 1840-1847 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Viability of Aromatic All-Pnictogen Anions
+
+Authors :
+Mandal S., Nandi S. , Ayyappan A. , Chattaraj P. K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys. 18 11738-11745 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Shifting the Reactivity of Bis-propargyl Ethers from Garratt Braverman Cyclization Mode to 1,5-H Shift Pathway To Yield 3,4-Disubstituted Furans: A Combined Experimental and Computational Study
+
+Authors :
+Das J., Das E. , Jana S. , Addy P. S., Anoop A. , Basak A.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Organic Chemistry 81 450-457 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Does the Mechanism of the Garratt-Braverman Cyclization Differ with Substrates? A Computational Study on Bispropargyl Sulfones, Sulfides, Ethers, Amines and Methanes
+
+Authors :
+Jana S., Anoop A.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Organic Chemistry 81 7411-7418 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Complexation Behavior of the Tri-n-butyl Phosphate Ligand with Pu(IV) and Zr(IV): A Computational Study
+
+Authors :
+Gopinadhanpillai Gopakumar, B. Sreenivasulu, A. Suresh, C. V. S. Brahmmananda Rao, N. Sivaraman, M. Joseph, and Anakuthil Anoop
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Physical Chemistry A 120 4201-4210 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+A p-HydroxyphenacylBenzothiazoleChlorambucil Conjugate as a Real-Time-Monitoring Drug-Delivery System Assisted by Excited-State Intramolecular Proton Transfer
+
+Authors :
+Barman S., Mukhopadhyay S. ., Biswas S. , Nandi S. , Gangopadhyay M. , Dey S. , Anoop A. , Pradeep Singh N. D.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Angewandte Chemie International Edition 55 4194-4198 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Unique bonding pattern and resulting bond stretch isomerism in Be3 2-
+
+Authors :
+Goswami, T., Paul, S., Mandal, S., Mishra, A., Anoop, A., Chattaraj, P.K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Journal of Quantum Chemistry, 115 (7), pp. 426-433 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Cooperativity in bimetallic glutathione complexes
+
+Authors :
+Kumbhar, S., Jana, S., Anoop, A., Waller, M.P.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Molecular Graphics and Modelling, 2015 62 (2), pp. 1-10,
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+A Rationally Designed Thymidine-Based Self-Assembled Monolayer on a Gold Electrode for Electroanalytical Applications
+
+Authors :
+Datta, D., Bera, R.K., Jana, S., Manna, B., Roy, D., Anoop, A., Raj, C.R., Pathak, T.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemistry - An Asian Journal, 10, 1554 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Three- dimensional networks containing rectangular Sr4 and Ba4 units: Synthesis, structure, bonding, and potential application for Ne gas separation
+
+Authors :
+Mandal S., Pan S. , Deb D. , Giri S. , Duley S. , Radenkovic S. , Cooper D. L., Bultinck P. , Ayyappan A. , Bhattacharjee M. , Chattaraj P. K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Int. J. Quantum Chem. 115 1501-1510 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Effect of    ? 960;-   ? 960; Interaction in Bergman cyclisation
+
+Authors :
+Jana S., Ayyappan A.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Physical Chemistry Chemical Physics, 17, 29793 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Synthetic and computational evaluation of regiodivergent epoxide opening for diol and polyol synthesis
+
+Authors :
+Gans?uer, A., Karbaum, P., Schmauch, D., Einig, M., Shi, L., Anoop, A., Neese, F.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemistry - An Asian Journal, 9 (8), 2289-2294 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Trienediynes on a 1,3,5-trisubstituted benzene template: A new approach for enhancement of reactivity
+
+Authors :
+Hatial, I., Jana, S., Bisai, S., Das, M., Ghosh, A.K., Anoop, A., Basak, A.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 4, (53), 28041-28045 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Asymmetric Garratt-Braverman cyclization: A route to axially chiral aryl naphthalene-amino acid hybrids
+
+Authors :
+Mitra, T., Jana, S., Pandey, S., Bhattacharya, P., Khamrai, U.K., Anoop, A., Basak, A
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Organic Chemistry, 79, (12), 5608-5616 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Structure-selectivity relationship in ruthenium-catalyzed regio- and stereoselective addition of alkynes to pyrazoles: An experimental and theoretical investigation
+
+Authors :
+Das, U.K., Mandal, S., Anoop, A., Bhattacharjee, M.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Organic Chemistry, 2014 79 (21), pp. 9979-99,
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Reactivity of conformationally constrained bispropargyl sulfones: complete preference for 6   ? 960;-electrocyclization process
+
+Authors :
+Debaki Ghosh, Saibal Jana, Arpita Panja, Anakuthil Anoop, Amit Basak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron, 2013, 69, 8724-8730,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+A coordination-assisted general approach to nickel- based nano metallogels
+
+Authors :
+Santu Dey, Dhrubajyoti Datta, Kaustav Chakraborty, Surajit Nandi, Anakuthil Anoop and Tanmaya Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances 2013 3 9163-9166,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Photochemical Steps in Prebiotic Synthesis of Purine Precursors from HCN
+
+Authors :
+Eliot Boulanger, Anakuthil Anoop, Dana Nachtigallova, Walter Thiel, Mario Barbatti
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Angewandte Chemie International Edition 2013 52 8000-8003,
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

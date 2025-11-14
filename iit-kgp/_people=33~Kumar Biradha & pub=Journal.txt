@@ -1,0 +1,3614 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Kumar Biradha
+
+
+Is the origin of green fluorescence in unsymmetrical four-ring bent-core liquid crystals single or double proton transfer?
+
+Authors :
+Gude V ,Karmakar M ,Dey A ,Datta P.K. ,Biradha K
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys https://doi.org/10.1039/c9cp06307b (Just accepted),
+Year :
+2020,
+Post On :
+23-02-2020
+
+Link
+
+Abstract
+
+
+
+
+Solid or Gel? Which one Works Better for [2+2] Photochemical Polymerization in Pyridine Appended Flexible Phenylene 1,4-bisolefins by Ag(I) Templation
+
+Authors :
+Rajorshi Mandal, Abhijit Garai and Kumar Biradha
+
+Volumn :
+48,
+Pages :
+17456-17460
+
+Journal :
+Dalton Trans., 2019, 48, 17456-17460,
+Year :
+2019,
+Post On :
+20-11-2019
+
+Link
+
+Abstract
+
+
+
+
+Proton Conducting Hydrogen-Bonded 3D-Frameworks of Imidazo-Pyridine-Based Coordination Complexes Containing Naphthalene Disulfonates in Rhomboid Channels
+
+Authors :
+Abhijit Garai, Anaparthi Ganesh Kumar, Susanta Banerjee and Kumar Biradha
+
+Volumn :
+14,
+Pages :
+4389 – 4394
+
+Journal :
+Chem. Asian J. 2019, 14, 4389 – 4394,
+Year :
+2019,
+Post On :
+02-11-2019
+
+Link
+
+Abstract
+
+
+
+
+Photoinduced Bending of Single Crystals of a Linear Bis-Olefin viaWater-templated Solid-State [2+2] Photopolymerization Reaction
+
+Authors :
+Rajorshi Mandal, Abhijit Garai, Simone Peli, Prasanta K. Datta and Kumar Biradha
+
+Volumn :
+26,
+Pages :
+396 – 400
+
+Journal :
+Chem. Eur. J. 2020, 26, 396 – 400,
+Year :
+2019,
+Post On :
+09-10-2019
+
+Link
+
+Abstract
+
+
+
+
+MOFs and MOF Derived N-doped Porous Carbon Materials as Heterogeneous Catalysts: Chemical Fixation of Carbon Dioxide under Mild Conditions and Electrochemical Hydrogen Evolution
+
+Authors :
+Karabi Nath, Chandan Kumar Karan and Kumar Biradha
+
+Volumn :
+19,
+Pages :
+6672-6681
+
+Journal :
+Cryst. Growth Des. 2019, 19, 6672-6681,
+Year :
+2019,
+Post On :
+09-10-2019
+
+Link
+
+Abstract
+
+
+
+
+Cocrystals and Salts of 3,5-Bis(pyridinylmethylene)- piperidin-4-one with Aromatic Poly-Carboxylates and Resorcinols: Influence of Stacking Interactions on Solid-State Luminescence Properties
+
+Authors :
+Debarati Das and Kumar Biradha
+
+Volumn :
+72,
+Pages :
+742-750
+
+Journal :
+Australian Journal of Chemistry 72, 742-750,
+Year :
+2019,
+Post On :
+20-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Tailoring Coordination Polymers by Substituent Effect: A Bi-functional Co(II) Doped 1D-Coordination Network with Electrochemical Water Oxidation and Nitro Aromatics Sensing
+
+Authors :
+Rajib Moi, Karabi Nath and Kumar Biradha
+
+Volumn :
+14,
+Pages :
+3742-3747
+
+Journal :
+Chem. Asian J. 2019, 14,3742 –3747,
+Year :
+2019,
+Post On :
+19-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Isoreticular Expansion of Metal–Organic Frameworks via Pillaring of Metal Templated  Tunable  Building  Layers:Hydrogen  Storage and Selective CO2 Capture
+
+Authors :
+Kartik Maity, Karabi Nath, Michael A. Sinnwell, Radha Kishan Motkuri, Praveen K. Thallapally and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem.Eur.J, https://doi.org/10.1002/chem.201902491 (Just accepted),
+Year :
+2019,
+Post On :
+19-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Isostructural NiIIMetal–Organic Frameworks (MOFs) for EfficientElectrocatalysis of Oxygen Evolution Reaction and for GasSorption Properties
+
+Authors :
+Satyanarayana K. Konavarapu, Debanjali Ghosh, Avishek Dey, Debabrata Pradhan and Kumar Biradha
+
+Volumn :
+25,
+Pages :
+11141 –11146
+
+Journal :
+Chem.Eur.J.2019,25,11141 –11146,
+Year :
+2019,
+Post On :
+15-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Binary and Ternary Salts and Cocrystals of 2-(2-(Pyridine-4- yl)vinyl)-1H-benzimidazole with Aromatic Carboxylic Acids: SolidState [2 + 2] Reactions, Photoluminescence, and Ammonia-Sensing Properties
+
+Authors :
+Abhijit Garai and Kumar Biradha
+
+Volumn :
+19,
+Pages :
+4602-4612
+
+Journal :
+Cryst. Growth Des. 2019, 19, 4602-4612,
+Year :
+2019,
+Post On :
+15-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Organic Polymers of an Angular Diene via Solid State [2 + 2] Polymerization: Coordination Polymers with Dicarboxylates as Templates
+
+Authors :
+Rajorshi Mandal and Kumar Biradha
+
+Volumn :
+19,
+Pages :
+3445-3452
+
+Journal :
+Cryst. Growth Des. 2019, 19, 3445-3452,
+Year :
+2019,
+Post On :
+15-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Fluorescent Dye-Based Metal–Organic Framework Piezochromic and Multicolor-Emitting Two-Dimensional Materials for Light-Emitting Devices
+
+Authors :
+Kartik Maity, Devdeep Mukherjee, Mainak Sen and Kumar Biradha
+
+Volumn :
+2,
+Pages :
+1614-1620
+
+Journal :
+ACS Appl. Nano Mater. 2019, 2, 1614-1620,
+Year :
+2019,
+Post On :
+15-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Photochemical Reactions in Supramolecular Assemblies of Gels: Dimerizations and Polymerizations via Pericyclic Reactions
+
+Authors :
+Avishek Dey and Kumar Biradha
+
+Volumn :
+58,
+Pages :
+1 – 14
+
+Journal :
+Isr. J. Chem. 2018, 58, 1 – 14,
+Year :
+2019,
+Post On :
+15-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Interplay of Halogen Bonding and Hydrogen Bonding in the Cocrystals and Salts of Dihalogens and Trihalides with N,N'-Bis(3-pyridylacrylamido) Derivatives: Phosphorescent Organic Salts
+
+Authors :
+Anindita Goswami, Mousumi Garai, and Kumar Biradha
+
+Volumn :
+19,
+Pages :
+2175-2188
+
+Journal :
+Cryst. Growth Des. 2019, 19, 2175-2188,
+Year :
+2019,
+Post On :
+10-09-2019
+
+Link
+
+Abstract
+
+
+
+
+MOF-templated cobalt nanoparticles embedded in nitrogen-doped porous carbon: a bifunctional electrocatalyst for overall water splitting
+
+Authors :
+Karabi Nath, Kousik Bhunia, Debabrata Pradhan and Kumar Biradha
+
+Volumn :
+1,
+Pages :
+2293–2302
+
+Journal :
+Nanoscale Adv., 2019, 1, 2293–2302,
+Year :
+2019,
+Post On :
+10-09-2019
+
+Link
+
+Abstract
+
+
+
+
+MOFs containing a linear bis-pyridyl-tris-amide and angular carboxylates: exploration of proton conductivity, water vapor and dye sorptions
+
+Authors :
+Satyanarayana K. Konavarapu, Anindita Goswami, Anaparthi Ganesh Kumar, Susanta Banerjee and Kumar Biradha
+
+Volumn :
+6,
+Pages :
+184–191
+
+Journal :
+Inorg. Chem. Front., 2019, 6, 184–191,
+Year :
+2019,
+Post On :
+10-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Thermochromic, Solvatochromic, and Piezochromic Cd(II) and Zn(II) Coordination Polymers: Detection of Small Molecules by Luminescence Switching from Blue to Green
+
+Authors :
+Avishek Dey, Abhijit Garai, Venkatesh Gude, and Kumar Biradha
+
+Volumn :
+18,
+Pages :
+6070?6077
+
+Journal :
+Cryst. Growth Des. 2018, 18, 6070?6077,
+Year :
+2018,
+Post On :
+10-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Luminescent Triazene-Based Covalent Organic Frameworks Functionalized with Imine and Azine: N2 and H2 Sorption and Efficient Removal of Organic Dye Pollutants
+
+Authors :
+Satyanarayana K. Konavarapu and Kumar Biradha
+
+Volumn :
+19,
+Pages :
+
+
+Journal :
+Cryst. Growth Des. 2019, 19, 362?368,
+Year :
+2018,
+Post On :
+10-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Supramolecular Organic Photocatalyst Containing a Cubanelike Water Cluster and Donor–Acceptor Stacks: Hydrogen Evolution and Dye Degradation under Visible Light
+
+Authors :
+Nath K,. Chandra M,. Pradhan D., Biradha K.
+
+Volumn :
+10,
+Pages :
+29417?29424
+
+Journal :
+ACS Appl. Mater. Interfaces 2018, 10, 29417?29424,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Porous Metal-Organic Polyhedral Framework containing Cuboctahedron Cages as SBUs with High Affinity for H2 and CO2 Sorption: A Heterogeneous Catalyst for Chemical Fixation of CO2
+
+Authors :
+Maity K., Karan C.K., Biradha K.
+
+Volumn :
+24,
+Pages :
+10988 – 10993
+
+Journal :
+Chem. Eur. J. 2018, 24, 10988 – 10993,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Luminescent Coordination Polymers of Naphthalene Based Diamide with Rigid and Flexible Dicarboxylates: Sensing of Nitro Explosives, Fe(III) Ion, and Dyes
+
+Authors :
+Das D., Biradha K.
+
+Volumn :
+18,
+Pages :
+3683?3692
+
+Journal :
+Cryst. Growth Des. 2018, 18, 3683?3692,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Self-Sorting of Metal–Organic Polymeric Assemblies in Gels: Selective Templation and Catalysis of Homodimers
+
+Authors :
+Konavarapu S.K., Dey A.,Garai A., Biradha K.
+
+Volumn :
+24,
+Pages :
+5760 – 5764
+
+Journal :
+Chem. Eur. J. 2018, 24, 5760 – 5764,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Tuning Emission Properties via Aromatic Guest Inclusion in Organic Salts Composed of 4,4?-Dinitro-2,2?,6,6?-tetracarboxybiphenyl and Acridine
+
+Authors :
+Garai A., Mukherjee S., Ray S.K., Biradha K.,
+
+Volumn :
+18,
+Pages :
+581-586
+
+Journal :
+Cryst. Growth Des. 2018, 18, 581-586,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Crystal engineering with isosteric triether and triamine linked aromatic tri-carboxylic acids: iso-structurality and synthon interplay in their co-crystals and salts with bis(pyridyl) derivatives
+
+Authors :
+Das D., Roy S., Biradha K.
+
+Volumn :
+42,
+Pages :
+19953-19962
+
+Journal :
+New J. Chem., 2018, 42, 19953-19962,
+Year :
+2018,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Origin of green photoluminescence in four-ring bent-core molecules with ESIPT, selective sensing of zinc ions by turn-on emission and their liquid crystal properties
+
+Authors :
+Gude V ,Rout D ,Panigrahi M.K. ,Biradha K
+
+Volumn :
+17,
+Pages :
+1386-1395
+
+Journal :
+Photochem. Photobiol. Sci., 2018, 17, 1386–1395,
+Year :
+2018,
+Post On :
+26-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Water Resisting and Transparent Plastic Films from Functionalizable Organic Polymers: Coordination Polymers as Templates for the Solid State [2+2] Photopolymerization Reactions
+
+Authors :
+Garai M., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur J. 23 273-277 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+One-dimensional Coordination Polymers of Bis-(3-pyridyl-acrylamido)ethane: Influence of Anions and Metal Ions on Their Solid State [2+2] Photochemical Polymerization and Dimerization Reactions
+
+Authors :
+Garai M., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design 16 925-932 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+MOFs with PCU Topology for the Inclusion of One-dimensional Water Cages: Selective Sorption of Water Vapour, CO2 and Dyes and Luminescence Properties
+
+Authors :
+Dey A., Bairagi D. , Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design 17 3885-3892 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Metal-Organic Gels of Silver Salts with a , -Unsaturated Ketone: Influence of Anions and Solvents on Gelation
+
+Authors :
+Das D., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorganic Chemistry Frontiers 4 1365-1373 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Hydrogen bonded 2-fold interpenetrated diamondoid networks for the solid state [2+2] polymerizations of crisscrossed olefins: Molecular connections vs Supramolecular connections
+
+Authors :
+Mandal R., Garai M. , Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design 17 5061-5064 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Co(II) Doped Cd-MOF as an Efficient Water Oxidation Catalyst: Doubly Interpenetrated Boron Nitride Network with the Encapsulation of Free Ligand Containing Pyridine Moieties
+
+Authors :
+Maity K., Bhunia K. , Pradhan D. , Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Appl. Mater. Interfaces 9 37548-37553 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Anion and Guest Directed Tetracyclic Macrocycles of Ag5L4 and Ag6L4with an Arc-shaped Ligand Containing Pyridine and Benzimidazole Units: Reversal of Anion Selectivity by Guest
+
+Authors :
+Dey A., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design 17 5629-5633 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+2D-Coordination Polymers with X Shaped Cavities as Adsorbents of Oxoanion Pollutants and Toxic Dyes
+
+Authors :
+Nath K., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design 17 4437-4444 (2017),
+Year :
+2017,
+Post On :
+22-12-2018
+
+
+
+
+Role of Anions in the Formation of Multidimensional Coordination Polymers: Selective Separation of Anionic Toxic Dyes by 3D-Cationic Framework and Luminescent Properties
+
+Authors :
+Maiti K., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal growth    Design163002-3013 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Two-dimensional coordination polymers and metal?organic gels of symmetrical and unsymmetrical dipyridyl ?-diketones: luminescence, dye absorption and mechanical properties
+
+Authors :
+Banerjee K., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New Journal of Chemistry 40 1997-2006 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Separation of xylene isomers through selective inclusion: 1D-->2D, 1D-->3D and 2D-->3D assembled coordination polymers via beta-sheets
+
+Authors :
+Nath K., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design 16 5601-5611 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Porous Coordination Polymers Containing Pyridine 3,5 bis (5- azabenzimidazole): Exploration of Water Sorption, Selective Dye Adsorption and Luminescent Properties
+
+Authors :
+Dey A., Konavarapu S. K., Samal H. S., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design 16 5976-5984 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Interplay of Pyridine Substitution and Ag(I)...Ag(I) and Ag(I)...Pi Interactions in Templating Photochemical Solid State [2 + 2] Reactions of Unsymmetrical Olefins Containing Amides: Single-Crystal-to-Single-Crystal Transformations of Coordination
+
+Authors :
+Garai M., Maji K. , Chernyshev V. V., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design 16 550-554 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Diversity in the Coordination Polymers of 2-(2-(pyridin-4/3- yl)vinyl)-1H-benzimidazole and Dicarboxylates/Disulfonates: Photochemical Reactivity and Luminescence Studies
+
+Authors :
+Garai A., Samal S. , Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal growth    Design 16 4457-4466 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Coordination Polymers of M2L2 Macrocycles and M3L2 Podands Containing Tris (pyridyl) Tripodal Amide: Anion Bridging, Ag...Ag Interactions and Solid State Luminescence
+
+Authors :
+Konavarapu K. S., Biradha K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ChemistrySelect 1 2299-2306 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Cocrystals and Salts of Pyridine-3,5-bis(1-methyl-benzimidazole-2-yl) with Pyromellitic Acid: Aromatic Guest Inclusion and Separation via Benzimidazole-Carboxylic Acid Heterosynthon
+
+Authors :
+Avishek Dey, Saibal Bera and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 15, 318. (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+China-India-Singapore Expanded to South and East Asia (EDITORIAL)
+
+Authors :
+Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 15, 1. (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Structural Adaptation of Ni4O4 Units to Form Cubane, Open Dicubane, Dimeric Cubane and One-dimensional Polymeric Cubanes: Magnetostructural Correlation of Ni4 Clusters
+
+Authors :
+D. Das, G. Mahata, A. Adhikary, S. Konar and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst. Growth Des., 15, 4132   ? 8722;4141 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+One-dimensional Water Cages with Repeat unit of (H2O)24 Resembling Pagodane in 3D Coordination Polymer: Proton Conducting and Tunable Luminescence Emission by Absorption of Anionic Dyes
+
+Authors :
+Kartik Maity,Tanay Kundu, Rahul Banerjee, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+CrystEngCom, 17, 4439?444 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Exploration and exploitation of homologous series of bis-(acrylamido)alkanes containing pyridyl and phenyl groups:    ? 946;-sheet versus two-dimensional-layers in solid-state photochemical [2 + 2] reactions
+
+Authors :
+M. Garai and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+IUCrJ, 2, 523-533. (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Coordination Polymers Containing Tubular, Layered, and Diamondoid Networks: Redox, Luminescence, and Electron Paramagnetic Resonance Activities
+
+Authors :
+K. Banerjee, S. Roy, M. Kotal and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst. Growth Des., 15, 5604-5613. (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Regiodivergent and short total synthesis of calothrixins
+
+Authors :
+D. R. Mal, J. Roy and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Org. Biomol. Chem., 12, 8196-8203. (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+3D, 2D and 1D networks via N-H. . .O and N-H. . .N hydrogen bonding by the bis-amide analogues: Effect of chain lengths and odd-even spacers
+
+Authors :
+G. Mukherjee, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Chem. Sci.,, 126, 1285-1290. (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Design, synthesis and Photoluminescence Properties of 1D, 2D and 3D Coordination Polymers: Anion Assisted Argentophillic Interactions as Building Blocks
+
+Authors :
+K. Banerjee, S. Roy, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst. Growth    Design., 14, 5164-5170. (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+1D, 2D and 3D coordination polymers of 1,3-phenylene diisonicotinate with Cu(I)/Cu(II): Cu2I2 building block, anion influence and guest inclusions
+
+Authors :
+G. Mukherjee, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+CrystEngComm, 16, 4701-4705. (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Dynamic Layered Coordination Polymer: Adsorption and Separation of Aromatics and I2 by Single Crystals
+
+Authors :
+G. Mukherjee, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst. Growth    Design., 14, 3696-3699. (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Multifunctional White Light-Emitting Metal-Organic Gels with a Sensing Ability of Nitrobenzene
+
+Authors :
+S. Roy, A. Katiyar, S. Mondal, S. Ray, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+ACS Applied Materials    Interfaces 6 11493-11501 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Modulation of breathing behavior of layered coordination polymers via a solid solution approach: the influence of metal ions on sorption behavior
+
+Authors :
+G. Mukherjee, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun. 50 670-672 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Coordination Polymers of Organic Polymers via Photopolymerization in Single Crystals: Two-dimensional Hydrogen Bonding Layers with Amazing Shock Absorbing Nature
+
+Authors :
+M. Garai, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem Commun. 50 3568-3570 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Tunable Plastic Films of Crystalline Polymer by Single Crystal-to-Single Crystal Photopolymerization of a Diene: Self Templating and Shock Absorbing Two-dimensional Hydrogen Bonding Layers
+
+Authors :
+M. Garai, R. Santra, Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Angew. Chem. Int. Ed. 52 5548-5551 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Does crystal or gel matter to stereochemistry of a reaction? Silver complexation-promoted solid-state [2+2] reaction of an unsymmetrical olefin
+
+Authors :
+S. Samai, P. Ghosh and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun 49 4181-4183 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Crystal Engineering of Topochemical Solid State Reactions
+
+Authors :
+Kumar Biradha and R. Santra
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Soc. Rev 42 950-967 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Anion Influence in Directing and Altering the Stereo Chemistry of the Double [2+2] Reaction of bis-pyridyl Dienes in their Silver Complexes: A Green Synthetic Route
+
+Authors :
+R. Santra, M. Garai, D. Mondal and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur. J. 19 489-493. (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Book Review of The Importance of Pi-Interactions in Crystal Engineering
+
+Authors :
+Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst. Growth    Design,, 12, 5834 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Polymorphs, Salts and Cocrystals: Whatâ€™s in a Name?
+
+Authors :
+S. Aitipamula, R. Banerjee, A. K. Bansal, K. Biradha et al
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst. Growth.    Design, 12, 2147-2152 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Design and Synthesis of Mixed Valent Coordination Networks Containing Pyridine Appended Terpyridyl, Halide, and Dicarboxylates
+
+Authors :
+K. Banerjee and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 12, 4264-4274 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Influence of Solvents in Assembling Tris(4-halophenyl)benzene-1,3,5-tricarboxamides: Interplay of Nâ€“Hâ€¢â€¢â€¢O and Halogenâ€¢â€¢â€¢Halogen Interactions
+
+Authors :
+L. Rajput, G. Mukherjee and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst. Growth    Design,, 12, 5773-5782. (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Post-synthetic modification of isomorphic coordination layers: exchange dynamics of metal ions in single crystal to single crystal fashion
+
+Authors :
+G. Mukherjee and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemical Communications, 48,4293-45 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Chemical and Mechano Responsive Metal Organic Gels of bis(benzimidazole) Based Ligands with Cd(II) and Cu(II) Halide Salts: Self Sustainability, Gas and Dye Sorptions
+
+Authors :
+S. Samai and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemistry of Materials, 24, 1165-1173 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+A Photoswitchable and Photoluminescent Organic Semiconductor Based On Cationâ€“pi and Carboxylateâ€“Pyridinium Interactions: A Supramolecular Approach
+
+Authors :
+S. Roy, S. P. Mondal, S. K. Ray and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Angew. Chem. Int. Ed., 51, 12012-12015 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Crystalline forms of 1,3,5-benzene-tri(pyridinyl)carboxamides: Isolated site hydrates as polymorphs and solvates
+
+Authors :
+L. Rajput and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Molecular Structure, 991, 97-102 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Amino acid based low-molecular-weight tris(bis-amido) organogelators
+
+Authors :
+Suman Samai, Joykrishna Dey and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Soft Matter, 7, 2121-2126 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Solid state double [2 + 2] photochemical reactions in the co-crystal forms of 1,5-bis(4-pyridyl)-1,4-pentadiene-3-one: establishing mechanism using single crystal X-ray, UV and 1H NMR
+
+Authors :
+R. Santra and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+CrystEngComm, 13, 3246-3257 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Coordination Polymers of Flexible Bis(benzimidazole) Ligand: Halogen Bridging and Metalâ€¢â€¢â€¢Arene Interactions
+
+Authors :
+S. Samai and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst.Growth    Design., 47, 10740-10742 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Crystal Engineering Studies with Monocarboxamidoalkanes Having C- or N-Terminal Pyridine and Their Coordination Complexes
+
+Authors :
+G. Mukherjee and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst.Growth    Design., 11, 5649-5658 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Two-component Supramolecular Organic Hosts as Colorimetric Indicators for Aromatic Guests: Visual Molecular Recognition via Cation-pi Interactions
+
+Authors :
+S. Roy and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst.Growth    Design., 11, 4120-4128 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis of Angularly Fused Aromatic Compounds from Alkenyl Enediynes by a Tandem Radical Cyclization Process
+
+Authors :
+S. Roy, A. Anoop, Kumar Biradha, and A. Basak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Angew. Chem. Int. Ed. Engl, 50,8316-8319 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Odd-Even Effects: Diamondoid and Quartz Networks by Bis(pyridylcarboxamido)alkanes Containing Alkyl Chains with an Odd Number of -(CH2)- Groups as Spacers
+
+Authors :
+G. Mukherjee and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design., 11,924-929 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Recent Developments in Crystal Engineering
+
+Authors :
+Kumar Biradha, C.-Y. Su and J. J. Vittal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst.Growth    Design, 11, 875-886 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Weak Ag...Ag and Ag...pi Interactions in Templating Regio Selective Single and Double [2+2] Reactions of N,N`-bis(3-(4-pyridyl)acryloyl)-hydrazine: Synthesis of Unprecidented Tricyclohexadecane Ring System
+
+Authors :
+R. Santra, K. Banerjee and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem.Commun., 47, 10740-10742 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Separation of isomers of sulfophthalic acid by guest induced host framework formation with 4,4â€™-bipyridine
+
+Authors :
+G. Mahata, S. Roy and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem.Commun., 47, 6614-6616 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Supramolecular assembly of protonated Xanthine alkaloids in their perchlorate salts
+
+Authors :
+Kumar Biradha; S. Samai, A. Maity, S. Goswami
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 10,937-942 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Assembling Triple Helical Amide-to-Amide Hydrogen Bonded Columns of tris(4-halophenyl)Benzene-1,3,5-tricarboxamides into Porous Materials via Halogen...Halogen interactions
+
+Authors :
+L. Rajput, V. V. Chernyshev and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun., 46, 6530 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Introduction to the Themed Issue â€œCoordination Polymers: Structure and Function
+
+Authors :
+Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New Journal of Chemistry, 34, 2353-2354 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Nitrate Ion Assisted Argentophilic Interactions as a template for Solid State [2+2] Photo Dimerization of pyridyl acrylic acid, its methyl ester and acrylamide
+
+Authors :
+R. Santra and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 10, 3315-3320 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Assembling Coordination Networks of Bis-amido Pyridines via Hydrogen Bonds: Isostructurality and Large Hydrophobic Cavities for Guest Inclusion
+
+Authors :
+L. Rajput and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New Journal of Chemistry, 34, 2415-2428 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Assembling One-Dimensional Coordination Polymers into three-dimensional architectures via hydrogen bonds
+
+Authors :
+L. Rajput, M. Sarkar and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Chem. Sci., 122,707-720 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Carboxylic Acid and Phenolic Hydroxyl Interactions in the Crystal Structures of Co-crystals/Clathrates of Trimesic Acid and Pyromellitic Acid with Phenolic Derivatives
+
+Authors :
+L. Rajput, N. Jana and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 10, 4565-4570 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Crystal Engineering Studies on Ionic Crystals of Pyridine and Carboxylic Acid Derivatives Containing Amide Functional Groups
+
+Authors :
+L. Rajput, R. Santra and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Aust. J. Chem., 63,578-588 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Halogen...Halogen interactions in assembling beta-sheets into two-dimensional layers in the Bis-(4-halo-phenylamido)alkanes and their co-crystals via inter-halogen interactions
+
+Authors :
+S. Samai and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst.Eng.Comm, 11, 482 (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Design of Co-crystals via New and Robust Supramolecular Synthon between Carboxylic-Acid and Secondary Amide: Honeycomb Network with Jailed Aromatics
+
+Authors :
+L. Rajput and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 9, 41 (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Cocrystal and Salts of 2,2â€™,6,6â€™-Tetracarboxybiphenyl with Bis(pyridyl)Derivatives: Eight-fold Interpenetrated Diamondoid and Layered Networks
+
+Authors :
+S. Roy, G. Mahata and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 9,5006-5008 (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Two-dimensional Organic Brick-wall Layers as Hosts for the Inclusion and Study of Aromatics Ensembles: Acid-pyridine and Acid-carbonyl synthons for multi-component materials
+
+Authors :
+R. Santra and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 9, 4969-4978 (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Reliable formation of an unusual and chiral 2D-network containing entanglement of the ligand in the presence of different Anion
+
+Authors :
+L. Rajput and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 9, 3848-3851. (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Coordination Polymers versus Metal Organic Frameworks
+
+Authors :
+Kumar Biradha, A. Ramanan and J. J. Vittal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 9, 2969-2970 (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Robust Hydrogen Bonding Synthon in One-dimensional and Two-dimensional Coordination Polymers of Pyridine Appended Reverse Amides and Amides
+
+Authors :
+L. Rajput and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+CrystEngComm, 11, 1220-1222. (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Three crystalline forms of 1,3,5-benzene-tri(3-pyridinyl)carboxamide from the same solvent system
+
+Authors :
+L. Rajput and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mol. Str., 876, 339-343 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Design and synthesis of coordination networks containing amide, pyridine and carboxylate functionalities
+
+Authors :
+L. Rajput and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polyhedron, 27, 1248-1255 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Crystal Engineering with Acid and Pyridine Heteromeric Synthon: Neutral and Ionic Co-crystals
+
+Authors :
+R. Santra, N. Ghosh and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New Jounal of Chemistry, 1673-1676 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Stepwise Dimerization of Double [2+2] reaction in the Co-crystals of 1,5-bis(4-pyridyl)-1,4-pentadiene-3-one and Phloroglucinol: A Single Crystal to Single Crystal Transformation
+
+Authors :
+R. Santra and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst.Eng.Comm, 10,1526-1526. (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Hydrogen Bonding Adducts of Octamolybdate Anions Containing Coordinately Bound Pyrdiniumoxides
+
+Authors :
+G. Mahata and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Inorganica Chem. Acta., 360, 281-285 (2007),
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Are "Secondary Building Units" the true building blocks in the crystal engineering of coordination polymers?
+
+Authors :
+Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Current Science, 19, 587 (2007),
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Crystal engineering of metal-organic frameworks containing amide functionalities: Studies on network recognitions, transformations and exchange dynamics of guests and anions
+
+Authors :
+M. Sarkar and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth and Design, 7, 1318-1331 (2007),
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Effect of Substituents on Molecular Geometry and Self Aggregation in the Crystal Structures of Ethylenediamine-N,N,N`,N`-tetraamides
+
+Authors :
+L. Rajput, S. Palash and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 7, 1872-1880 (2007),
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Bimetallic Clusters of Pyridine Appended EDTA-amides in Designing 1D and 2D Coordination Frameworks
+
+Authors :
+L. Rajput and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 7, 2376-2379 (2007),
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Comparative structural studies on Homologues of Amides and Reverse Amides: Unprecedented 4-fold Interpenetrated Quartz Network, new beta-sheet and 2D-layers
+
+Authors :
+L. Rajput, S. Singha and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 7, 2788-2795 (2007),
+Year :
+2007,
+Post On :
+22-12-2018
+
+
+
+
+Interplay of Hydrogen Bonds in Assembling (4,4)-coordination Networks: Transformations From Open to Interpenetrated Networks via Anion Exchange
+
+Authors :
+M. Sarkar and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 6, 1742-1745 (2006),
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Entrapment of hexamer of nitrobenzene molecules between the layers of (4,4)-coordination networks containing intra-beta-sheet hydrogen bonds,
+
+Authors :
+M. Sarkar and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Inorg. Chem., 531-534 (2006),
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Amide-to-amide hydrogen bonds in the presence of pyridine functionality: Crystal structures of bis(pyridinecarboxamido) alkanes
+
+Authors :
+M. Sarkar and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst. Growth    Des., 6, 202-208 (2006),
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Dynamic self-assembly of an M3L6 molecular triangle and an M4L8 tetrahedron from naked PdII ions and bis(3-pyridyl)-substituted arene
+
+Authors :
+D. K. Chand, Kumar Biradha, M. Kawano, S. Sakamoto, K. Yamaguchi, and M. Fujita
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemistry--An Asian Journal, 1, 82-90 (2006),
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+Crystal engineering of coordination polymers using 4,4â€™-bipyridine as a bond between transition metal atoms
+
+Authors :
+Kumar Biradha, L. Rajput and M. Sarkar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commun., 4169-4179 (2006),
+Year :
+2006,
+Post On :
+22-12-2018
+
+
+
+
+A 3D-Honeycomb Network with Unique Encapsulation of Dimers of 1D-chains
+
+Authors :
+Kumar Biradha and G. Mahata
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 5 (2005),
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+Encapsulation of aromatic molecules by the O-H...N supramolecular adducts of racemic-bis-beta-naphthol and 4,4`-bipyridine
+
+Authors :
+Kumar Biradha and G. Mahata
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth    Design, 5 (2005),
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+beta- sheet recognition in the non-interpenetrated and interpenetrated two-dimensional coordination networks containing cavities
+
+Authors :
+M. Sarkar and Kumar Biradha
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Commm., 2229 (2005),
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+Self-assembly of an alkali metal cluster stabilized by a new flexidentate metalloligand: Formation and structure of heterobimetallic Na-Mo and Cs-Mo 2D networks
+
+Authors :
+S. Khatua, S. Dasgupta, Kumar Biradha, M. Bhattacharjee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Eur. J. Inorg. Chem., 24 (2005),
+Year :
+2005,
+Post On :
+22-12-2018
+
+
+
+
+Photochemical Reactions in Supramolecular Assemblies of Gels: Dimerizations and Polymerizations via Pericyclic Reactions
+
+Authors :
+Avishek Dey and Kumar Biradha
+
+Volumn :
+58,
+Pages :
+1 – 14
+
+Journal :
+Isr. J. Chem. 2018, 58, 1 – 14,
+Year :
+,
+Post On :
+10-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Photochemical Reactions in Supramolecular Assemblies of Gels: Dimerizations and Polymerizations via Pericyclic Reactions
+
+Authors :
+Avishek Dey and Kumar Biradha
+
+Volumn :
+58,
+Pages :
+1 – 14
+
+Journal :
+Isr. J. Chem. 2018, 58, 1 – 14,
+Year :
+,
+Post On :
+10-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Interplay of Halogen Bonding and Hydrogen Bonding in the Cocrystals and Salts of Dihalogens and Trihalides with N,N??Bis(3-pyridylacrylamido) Derivatives: Phosphorescent Organic Salts
+
+Authors :
+Anindita Goswami, Mousumi Garai, and Kumar Biradha
+
+Volumn :
+19,
+Pages :
+2175?2188
+
+Journal :
+Cryst. Growth Des. 2019, 19, 2175?2188,
+Year :
+,
+Post On :
+10-09-2019
+
+Link
+
+Abstract
+
+
+
+
+Luminescent Coordination Polymers of Naphthalene Based Diamide with Rigid and Flexible Dicarboxylates: Sensing of Nitro Explosives, Fe(III) Ion, and Dyes
+
+Authors :
+Das D., Biradha K.
+
+Volumn :
+18,
+Pages :
+3683?3692
+
+Journal :
+Cryst. Growth Des. 2018, 18, 3683?3692,
+Year :
+,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

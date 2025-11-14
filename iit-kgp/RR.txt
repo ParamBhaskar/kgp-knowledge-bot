@@ -1,0 +1,377 @@
+html
+
+
+
+
+<div class="color-palette">
+      <div class="color-option" data-theme="default-theme">Default</div>
+      <div class="color-option" data-theme="dark-theme">Dark</div>
+      <div class="color-option" data-theme="ocean-theme">Ocean</div>
+      <div class="color-option" data-theme="sunset-theme">Sunset</div>
+    </div>
+
+
+
+
+
+
+Apna
+IIT Kharagpur
+
+
++91 3222 282186
+contact.iic@iitkgp.ac.in
+
+<form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success" type="submit">Search</button>
+              </form>
+
+
+
+
+
+
+
+<svg viewBox="0 0 1962 178" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path fill="#3D405B" d="M 0 114 C 118.5 114 118.5 167 237 167 L 237 167 L 237 0 L 0 0 Z" stroke-width="0"></path> <path fill="#3D405B" d="M 236 167 C 373 167 373 128 510 128 L 510 128 L 510 0 L 236 0 Z" stroke-width="0"></path> <path fill="#3D405B" d="M 509 128 C 607 128 607 153 705 153 L 705 153 L 705 0 L 509 0 Z" stroke-width="0"></path><path fill="#3D405B" d="M 704 153 C 812 153 812 113 920 113 L 920 113 L 920 0 L 704 0 Z" stroke-width="0"></path><path fill="#3D405B" d="M 919 113 C 1048.5 113 1048.5 148 1178 148 L 1178 148 L 1178 0 L 919 0 Z" stroke-width="0"></path><path fill="#3D405B" d="M 1177 148 C 1359.5 148 1359.5 129 1542 129 L 1542 129 L 1542 0 L 1177 0 Z" stroke-width="0"></path><path fill="#3D405B" d="M 1541 129 C 1751.5 129 1751.5 138 1962 138 L 1962 138 L 1962 0 L 1541 0 Z" stroke-width="0"></path></svg>
+
+
+
+
+<h1 class="text-white mb-4 pb-2">Apna</h1>
+
+<h3 class="text-white mb-4 pb-2">Indian Institute of Technology Kharagpur</h3>
+
+<p style="color: white;">The motto of IIT Kharagpur is "योगः कर्मसु कौशलम्". This literally translates to "Excellence in action is Yoga", essentially implying that doing your work well is (true) yoga. This can be traced to Sri Krishna's discourse with Arjuna in the Bhagavad Gita. The quote, in the larger context of the Gita, urges man to acquire equanimity because a mind of equanimity allows a man to shed distracting thoughts of the effects of his deeds and concentrate on the task before him. Equanimity is the source of perfection in Karmic endeavours that leads to Salvation.</p>
+
+<a href="#section_2" class="btn custom-btn smoothscroll me-3">Learn more</a>
+
+
+
+
+
+
+
+
+
+start banner
+
+start navigation bar
+
+
+
+
+
+
+
+<a class="navbar-brand" href="#">Hidden brand</a>
+
+
+
+Notices
+
+
+
+Academic
+
+
+
+Administrative
+
+
+
+Hospital
+
+
+
+
+
+<a class="nav-link" href="https://apna.iitkgp.ac.in/web/comp/home">Internal Complaints</a>
+
+<a class="nav-link" href="http://noticeboard.iitkgp.ac.in/complaints" target="_blank">Internal Complaints</a>
+
+Internal Complaints
+
+
+
+
+
+
+end navigation bar
+
+start content section
+
+
+
+
+
+
+Today's Events
+
+
+
+
+Annual General Meeting (A.G.M.) 2025 of Staff Club
+AGM Notice of Staff Club (Reminder cum Corrigendum)
+Amendments to the Academic Calendar 2025-2026
+Notice for Extension  Seminar (ES)
+Notice for Extension  Seminar (ES)
+International Conference Seminar
+
+
+
+
+
+
+
+
+
+
+tabs start
+
+Rules and Regulations
+
+
+
+<li><a href="https://www.iitkgp.ac.in/assets/pdf/HospitalMoUs.pdf" target="_blank">MOU with Hospitals at Kolkata and Bhubaneswar</a></li>
+		<li><a href="http://apna.iitkgp.ac.in/pdfs/MoU_Durgapur.pdf" target="_blank">MOU with Hospitals at Durgapur</a></li>
+		<li><a href="http://apna.iitkgp.ac.in/pdfs/MoU_Hospital_KGP.pdf" target="_blank">MOU with Hospitals at Kharagpur</a></li>
+		<li><a href="pdfs/Empanelment_PathkindDiagnosticsPvtLtd_Kolkata.pdf" target="_blank">Empanelment of Pathkind Diagnostics Private Limited, Kolkata<a></li>
+		<li><a href="pdfs/Apna IIT KGP.pdf" target="_blank">Neighbourhood Medical Facilities</a></li>
+
+
+
+
+
+
+Institute Rules & Regulations
+
+
+Acts and Statutes
+
+Revised Leave Rules
+
+Maternity & Paternity Leave Rules
+
+Child Care Leave Rules
+
+Leave Rules
+
+House Allotment Rules
+
+
+
+
+Right to Information (RTI)
+
+
+RTI Act Clarification PRaj CIC
+
+RTI Act
+
+Guidelines for implementing RTI
+
+
+
+
+Academic Regulations
+
+
+UG Rules & Regulations
+(B.tech.(Hons.)/B.Arch.(Hons.)/Integrated M. Sc./Dual Degrees/2-year M.Sc. of the Joint M.Sc.-Ph.D Programme)
+PG Diploma
+
+M.Tech.
+
+MCP
+
+MMST
+
+MBM
+
+MS
+
+
+Ph.D. Regulation
+
+D.Sc.
+
+PDF
+
+
+Regulations relating to Accomodation and Halls of Residence
+
+Note: Some of the clauses mentioned in this
+Rules & Regulations
+are under revision. Check with the
+Academic Section
+of the Institute for the latest status.
+
+
+
+
+tabs end
+
+
+
+Events start
+
+<div class="col-12">
+
+
+
+Upcoming Events
+
+
+
+
+Physics Colloquium, Prof. Ajay Soni, on 18th nov on 18-11-2025 00:00:00
+
+
+CP&NMC Meeting Scheduled on 17th November 2025 at 11 AM on 17-11-2025 11:00:00
+
+
+Certificate Course in Sanskrit by CoE-IKS & CSU on 15-11-2025 09:00:00
+
+
+SYNOPSIS SEMINAR OF MS. JYOTHIRMAI BALLA on 18-11-2025 12:00:00
+
+
+TFS Movie for This Weekend on 14-11-2025 20:00:00
+
+
+ADVERTISEMENT FOR TEMPORARY POSITIONS AT TFS on 25-11-2025 06:00:00
+
+
+
+</div>
+
+Events end
+
+
+
+
+
+
+end content section
+
+start footer section
+
+
+
+
+
+<div class="col-lg-4 col-md-6 footer-about">
+                    <div class="d-flex flex-column align-items-center justify-content-center  h-100 bg-secondary p-4">
+                        <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                                <h3 class="text-light mb-0">Quick Links</h3>
+                        </div>
+                        <div class="link-animated d-flex flex-column justify-content-start">
+                            <a class="text-light mb-2" href="https://www.iitkgp.ac.in" target="_blank"><i class="bi bi-arrow-right  me-2"></i>IIT KGP</a>
+                            <a class="text-light mb-2" href="https://erp.iitkgp.ac.in" target="_blank"><i class="bi bi-arrow-right me-2"></i>ERP</a>
+                            <a class="text-light mb-2" href="http://www.cdc.iitkgp.ac.in" target="_blank"><i class="bi bi-arrow-right  me-2"></i>Career Development Center</a>
+                            <a class="text-light mb-2" href="https://www.iitkgp.ac.in/academic-calendar-ug" target="_blank"><i class="bi bi-arrow-right  me-2"></i>Academic Calendar</a>
+                            <a class="text-light mb-2" href="https://www.iitkgp.ac.in/holidays" target="_blank"><i class="bi bi-arrow-right  me-2"></i>Institute Holidays</a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+Quick Links
+
+
+
+IIT KGP
+
+ERP
+
+Career Development Center
+
+Academic Calendar
+
+Institute Holidays
+
+
+
+
+
+Service Sections
+
+
+
+Civil Construction & Maintenance
+
+Estate (E&M) Works Section
+
+Water Works & Sanitory Section
+
+Horticulture
+
+
+
+
+
+Useful Links
+
+
+
+Manual for Updating Institute Website
+
+Documents & Forms
+
+Rules & Regulations
+
+Electricity Tariff
+
+Guesthouse Tariff
+
+iMedix
+
+
+
+
+
+Miscelleneous Links
+
+
+
+Technology Co-operative Credit Society
+
+Gymkhana
+
+Technology Aquatic Society
+
+NPTEL Video Courses
+
+Technology Club
+
+Employees Union
+
+SC/ST Employees Association
+
+Day Care Center
+
+Campus Shops : Pay Electricity and Water Charges
+
+
+
+
+
+
+
+
+
+end footer section
+
+<script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+
+Optional JavaScript; choose one of the two!
+
+Option 1: Bootstrap Bundle with Popper
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+<script src="https://apna.iitkgp.ac.in/web/assets/owlcarousel/owl.carousel.min.js"></script>

@@ -1,0 +1,157 @@
+PH11001Course name
+PhysicsOffered by
+PhysicsCredits
+4L-T-P
+3-1-0Previous Year Grade Distribution
+
+
+
+
+
+123
+
+
+
+
+
+
+
+
+
+231
+
+
+
+
+
+
+
+
+
+208
+
+
+
+
+
+
+
+
+
+208
+
+
+
+
+
+
+
+
+
+205
+
+
+
+
+
+
+
+
+
+193
+
+
+
+
+
+
+
+
+
+113
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus mentioned in ERP
+Course Contents
+Theory Component :
+Overview of vibrations with emphasis on damped and forced oscillations, resonance, coupled oscillations, normal modes.
+
+Wave Motion: longitudinal and transverse waves, wave equation, plane waves, phase velocity, superposition wave packets and group velocity, two and three dimensional waves, polarization.
+Electromagnetic Waves: Maxwell’s equations, wave equation, plane electromagnetic waves, energy-momentum, Poynting’s theorem, electromagnetic boundary conditions, reflection and refraction, interference, Young’s experiment, interferometers, diffraction, Fraunhofer diffraction (single slit), dispersion, radiation.
+Wave Mechanics: failure of classical physics, qualitative review of relevant experiments, de Broglie waves, uncertainty principle, wave function and Schrodinger equation, probability interpretation, particle on a chain, potential barrier and quantum tunneling, potential well, qualitative summary of simple harmonic oscillator and Hydrogen atom. Occupation probability and examples.
+Laboratory Component: Suggested Experiments
+
+Oscillation in potential well
+Normal modes of coupled oscillators
+Measurement of velocity of acoustic waves
+Newton’s rings
+Specific rotation of an optically active source
+Diffraction with laser
+Dispersive power of a prism
+Fresnel biprism
+Franck Hertz experiment
+Photoelectric effect
+Measurement of band gap in semiconductors
+Measurement of Hall effect
+Concepts taught in class
+This is a one semester course on Waves, Oscillations and Basic Quantum Mechanics. The course structure is as follows:
+1. Basic equation of SHM without damping
+2. Oscillations with damping, their parameters and analysis
+3. Resonance and forced oscillations with and without damping
+4. Coupled Oscillations with and without damping
+5. Wave equation, Group and Phase Velocity
+6. Interference and various interferometers and resolving power
+7. Diffraction- Fraunhoffer (and Fresnel-It was last taught on 2010 and once again introduced in Spring 2017-18)
+8. Polarisation
+9. Basic Quantum Mechanics upto 1D Potential WEll and Quantum Tunneling
+
+Main study material- Slides(Do follow them carefully as that's the actual syllabus)(http://www.cts.iitkgp.ac.in/home/pratik/teaching.html)
+Books- Saraswat and Sastry, Physics-1 (by Somnath Bharadwaj and Saraswat Sastry)  
+Be ready for class tests (total 2) in your tutorial class. You will be informed about the dates from before. Moreover, each section will have a different paper set up by the TAs. So be ready to see a complete level of difference in all the sections' papers. Some will be damn easy and some will be a hard nut to crack.
+Attendance in tutorials is counted in TA marks (it depends on the group of professors teaching the subject in a particular semester)
+
+Student Opinion
+Physics WAS(special emphasis) considered to be one of the subjects which could get you good grades if you are thorough with the slides and practised the problems of Somnath BHaradwaj book (till Autmun 2017). Several students could get EX grades and most of the questions were simply formula based and involved very little concept.
+It was the Spring Semester in 2018 that turned the table around. The grading scheme was changed from relative to absolute.
+Till 2017 Autumn it was-
+BOOKLET TYPE QUESTION CUM ANSWER SCRIPT: Enough space is provided so don't be worried except if you have the habit of cutting the entire answer and doing it again and again.
+But in Spring Sem it changed backed to full length answer script giving you scope for extra pages.
+The standard of the paper went very high. The questions were abstract and conceptual and required you to think very deep and apply concept at each and every point from scratch.
+Almost 121 students received F in Spring semester compared to only 8 in the Autumn Semester. 
+Here are some tips to crack the paper:
+1. Be thorough with your concepts such that you can start things right from the scratch.
+
+2. Don't rely fully on slides, read good study material like  Saraswat and Sastry and Physics-1 by Somnath Bharadwaj to get hold of the basic concepts.
+
+3. Do solve all the sums in Somnath and SAraswat Sastry (They are directly copied from IE Irodov except some problems of Polarisation and Entire QM). Get hold of the solutions of Irodov [1] .
+4. If you want to really do good, read AP French book [2] for oscillations and waves portion and it would be awesome to read Ajoy Ghatak's book on Optics [3]. They will safeguard you from losing marks. Also solve sums from both the books.
+
+5. If you have time, you can go through MIT OCW lecture[4]  (but make sure you don't sacrifice other subjects as well).
+
+How to Crack the Paper
+Classroom resources
+Additional Resources
+Instiinfo Repository
+
+Time Table
+
+
+

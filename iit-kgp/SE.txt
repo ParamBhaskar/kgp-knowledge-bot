@@ -1,0 +1,832 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Announcements
+
+
+
+CoE-SEA is looking for young bright individuals for temporary job positions as follows: (i) Project manager (01), (ii) SRF (05), (iii) Research Scientists (02) and (iv) Software Engineer (02). Visit http://www.iitkgp.ac.in/temporary-jobs;jsessionid=7B5CD2D770ABB3DF1FA659DB4940E467 (scroll for CoE-SEA positions). Last date of application: July 16, 2021.
+CoE-SEA is planning to hold online Training program on "Prevention through Design and Redesign" before December 31, 2021. Interested participants may send their request to Prof J Maiti, Chairman (CoE-SEA) at coesea@iiitkgp.ac.in and jhareswar.maiti@gmail.com.
+
+
+
+
+
+
+
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+Industries and organizations across the world are facing stiff challenges in meeting the safety and health requirements of the stakeholders. Some of the important reasons are (i) poor preparedness, (ii) absence of trained personnel due to low or no safety education at university level, (iii) lack of scientific research, and (iv) weak industry institute partnership. Upon assessing the present statu
+...
+Read More
+
+
+Industries and organizations across the world are facing stiff challenges in meeting the safety and health requirements of the stakeholders. Some of the important reasons are (i) poor preparedness, (ii) absence of trained personnel due to low or no safety education at university level, (iii) lack of scientific research, and (iv) weak industry institute partnership. Upon assessing the present status of safety engineering, management and analytics, and to cater the stakeholders’ needs & requirements, IIT Kharagpur, being an internationally recognized technical institution of India having a number of experts with proven knowledge, expertise, and consulting & research experiences in relevant areas, has established the Centre of Excellence on Safety Engineering and Analytics (CoE-SEA) in July 2020.VISION: The CoE-SEA embodies to act as the hub for learning & practice, knowledge creation, standardization, repository, and dissemination of knowledge and information covering the broad domain of safety engineering & management, occupational and environmental health, human factors & industrial ergonomics, disaster management, and related analytics.MISSION:  (i) To become global benchmark for education, training, consulting and research, (ii) To create national level repository of safety and related data, (iii) To be a continuous source of support to industries and service organizations, (iv) To develop highly qualified human resources through post graduate and PhD programs for strategic level positions in industries, (v) To build in competencies in working professionals through outreach programs, (vi) To develop and implement industry 4.0/5.0 technologies like artificial intelligence, machine learning, virtual and augmented reality, and internet of things (IOT) based solutions for accident prevention, (vii) To develop model organizations as the world benchmark, (viii) To develop industry consortium of major, medium and small scale industries for effective industry-academia interactions and providing sustainable solutions. WHAT DO WE OFFER?: Education, Research, Consultancy, Training, Product, Software & Services, Internship, etc.
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/SE?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Jhareswar Maiti
+Chairperson of the Centre
+
+
+jmaiti@iem.iitkgp.ac.in
+
+
++91-3222-283750									  |
++91-3222-255303, 277190
+
+
+
+
+
+Greetings from IIT Kharagpur and welcome to the
+Centre of Excellence on Safety Engineering and Analytics (CoE-SEA).
+The CoE-SEA is one of the important centers of IIT Kharagpur under the Institute of Eminence (IoE) Scheme. It aims to become the world leader in education, research, outreach, and technology tran
+...
+Read More
+
+
+Greetings from IIT Kharagpur and welcome to the
+Centre of Excellence on Safety Engineering and Analytics (CoE-SEA).
+The CoE-SEA is one of the important centers of IIT Kharagpur under the Institute of Eminence (IoE) Scheme. It aims to become the world leader in education, research, outreach, and technology transfer in the areas of safety engineering, management and analytics, and the destination for the world reputed professors, researchers, scientists, technocrats, management consultants, industry giants, and socially relevant entrepreneurs.
+The CoE-SEA is looking for bright young PDF, student interns, academic leaders and industry professionals (world-wide) for conducting cutting edge research and outreach programs in all domains of safety engineering & management, occupational health, safety analytics, risk assessment, ergonomics and human factors
+.
+The CoE invites industry and service organizations to join the industry consortium and help the CoE in achieving the objectives. The modes of help could be through partnership, sponsorship, or associateship. The guiding principle for deciding on the partnership, sponsorship, or associateship will be based on the industry type & brand, and the extent of support (e.g., funding, expertise sharing, etc.). In return, the CoE will support the member companies in developing the knowledge base and services through research, consultancy, training, and other outreach programs. The CoE also will help the MSMEs towards improving their competency in enhancing the safety and occupational health of employees at the workplaces.
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Areas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+AI, ML, Cognitive Science
+Ergonomics & Industrial Safety
+Fire Safety Engineering
+Process Safety
+Road Resilience & Sustainability
+Road Safety
+Safety & Health Analytics
+Safety Engg, Management, & Analytics
+Smart Firefighting Systems
+Spatial Informatics
+Transport Resilience & Sustainability
+Universal Mobility
+Urban Transport Planning and Mgmt
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

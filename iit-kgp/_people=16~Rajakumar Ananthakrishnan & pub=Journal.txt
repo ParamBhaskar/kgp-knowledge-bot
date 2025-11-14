@@ -1,0 +1,1698 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Rajakumar Ananthakrishnan
+
+
+A novel Ag deposited nanocoordination polymer derived porous SnO2/NiO heteronanostructure for the enhanced photocatalytic reduction of Cr(VI) under visible light
+
+Authors :
+Md. Rakibuddin and Rajakumar Ananthakrishnan
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New Journal of Chemistry, DOI: 10.1039/c5nj027 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Design of dual stimuli responsive polymer modified magnetic nanoparticles for targeted anti-cancer drug delivery and enhanced MR imaging
+
+Authors :
+D. Bhattacharya, B. Behera, S. K.Sahu, R. Ananthakrishnan, T. K. Maiti and P. Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+New Journal of Chemistry, 40, 545 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Novel nano coordination polymer based synthesis of porous ZnO hexagonal nanodisk for higher gas sorption and photocatalytic activities
+
+Authors :
+M. Rakibuddin and Rajakumar Ananthakrishnan*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Applied Surface Science, 362, 265 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Effective photocatalytic dechlorination of 2,4-dichlorophenol by a novel graphene encapsulated ZnO/Co3O4 coreâ€“shell hybrid under visible light
+
+Authors :
+Md. Rakibuddina and Rajakumar Ananthakrishnan*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Photochemical    Photobiological Sciences, 15, 86-98 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Iron(II) phenanthroline-resin hybrid as a visible light-driven heterogeneous catalyst for green oxidative degradation of organic dye
+
+Authors :
+Md. Rakibuddin and Rajakumar Ananthakrishnan*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Catalysis Communications, 58, 53â€“58 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Utilization of Ru(II)-complex immobilized ZnO hybrid in presence of Pt(II) co-catalyst for photocatalytic reduction of 4-nitrophenol under visible light
+
+Authors :
+S. Bhar and A. Rajakumar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 5, 20704-20711 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Porous ZnO/Co3O4 heteronanostructures derived from nano coordination polymers for enhanced gas sorption and visible light photocatalytic applications
+
+Authors :
+Md. Rakibuddin and R. Ananthakrishnan*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 5, 68117-68127 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+A facile preparation of superhydrophobic and oleophilic precipitated calcium carbonate sorbent powder for oil spill clean-ups from water and land surfaces
+
+Authors :
+M. Patowary, K. Pathak, R. Ananthakrishnan*
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, 5, 79852-79859 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Superhydrophobic and oleophilic barium sulfate material for oil spill clean-ups: Fabrication of surface modified sorbent by a one-step interaction approach
+
+Authors :
+Manoj Patowary, Rajakumar Ananthakrishnan*, Khanindra Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Environmental Chemical Engineering, 2 (4), 2078â€“2084 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Efficacy of titanium doped-indium tin oxide (Ti/TiO2â€“ITO) films in rapid oxygen generation under photocatalysis and their suitability for bio-medical application
+
+Authors :
+A. Subrahmanyam, A. Rajakumar*, Md. Rakibuddin, T. Paul Ramesh, M. Raveendra Kiran, D. Shankari and K. Chandrasekhar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Chem. Chem. Phys., 16(45), 24790-24799 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Chemical modification of hygroscopic magnesium carbonate into superhydrophobic and oleophilic sorbent suitable for removal of oil spill in water
+
+Authors :
+Manoj Patowary, A. Rajakumar and K. Pathak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Applied Surface Science, 320, 294-300 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Effectiveness of amine as demulsifier in crude oil emulsion treatment
+
+Authors :
+M. Patowary, K. Pathak and A. Rajakumar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Geominetech, 123-124 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Semi-Quantitative Determination of Hydroxyl Radicals by Benzoic Acid Hydroxylation: An Analytical Methodology for Photo-Fenton Systems
+
+Authors :
+Sarifuddin Gazi and Rajakumar Ananthakrishnan
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Current Analytical Chemistry, 8 (1), 143-149 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Bromodimethylsulfonium bromide as a potential candidate for photocatalytic selective oxidation of benzylic alcohols using oxygen and visible light
+
+Authors :
+Sarifuddin Gazi and Rajakumar Ananthakrishnan
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, (2) 7781 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+[Ru(bpy)3]2+ aided photocatalytic synthesis of 2-arylpyridines via Hantzsch reaction under visible irradiation and oxygen atmosphere
+
+Authors :
+Rajakumar Ananthakrishnan and Sarifuddin Gazi
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Catal. Sci. Technol., (2) 1463-1471 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Preparation and Characterization of Exfoliated Layered Double Hydroxide/Silicone Rubber Nanocomposite
+
+Authors :
+Bratati Pradhan, Suneel Kumar Srivastava, A. Rajakumar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Applied Polymer Science, 119(1), 343-35 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Development of phosphonate modified Fe(1-x)MnxFe2O4 mixed ferrite nanoparticles: novel peroxidase mimetics in enzyme linked immunosorbent assay.
+
+Authors :
+D. Bhattacharya, A. Baksi, I. Banerjee, Rajakumar Ananthakrishnan, Tapas K Maiti, P.Pramanik
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Talanta, 86, 337-348 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Metal-free-photocatalytic reduction of 4-nitrophenol by resin-supported dye under the visible irradiation
+
+Authors :
+Sarifuddin Gazi and Rajakumar Ananthakrishnan,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Applied Catalysis B: Environmental, 105(3-4), 317- (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Influence of climatic teleconnections on the temporal isotopic variability as recorded in a firn core from the coastal Dronning Maud Land, East Antarctica
+
+Authors :
+Sushant S Naik, Meloth Thamban, A Rajakumar, Witty D-Souza, C M Laluraj and Arun Chaturvedi
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Earth System Science, 119 (1), 41-49 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Fluorescent Caged Compounds of 2,4-Dichlorophenoxyacetic Acid (2,4-D): Photorelease Technology for Controlled Release of 2,4-D, Sanghamitra
+
+Authors :
+Sanghamitra, A, Avijit Jana, Rajakumar Ananthakrishnan, and Pradeep Singh N.D
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Agricultural Food Chemistry, 58(22),11844-11851 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Photodegradation of Organic Dyes in the Presence of [Fe(III)-salen]Cl Complex and H2O2 Under Visible Light Irradiation
+
+Authors :
+Sarifuddin Gazi, Rajakumar Ananthakrishnan, N.D. Pradeep Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Hazardous Materials, 183, 894-901 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Studies on the removal of metal ions by adsorption onto coconut shell and commercial activated carbons
+
+Authors :
+N. Kannan and A. Rajakumar
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Indian Journal of Environmental Protection, 29(6), 533-538 (2009),
+Year :
+2009,
+Post On :
+22-12-2018
+
+
+
+
+Studies on the nutrient distribution in the Southern Ocean waters along the 45Â° E transect
+
+Authors :
+A. Rajakumar, R. Alagarsamy, N. Khare, R. Saraswat and M. M. Subramaniam
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Indian Journal of Marine Science, 37, 424 - 429 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+
+Coccolithophore production during the austral summer
+
+Authors :
+Rahul Mohan, Lina P. Mergulhao, M. V. S. Guptha, A. Rajakumar, M. Thamban
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Marine Micropalentology, 67, 30-45 (2008),
+Year :
+2008,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

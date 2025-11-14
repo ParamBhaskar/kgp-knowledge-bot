@@ -1,0 +1,3568 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Narayan Dhuleep Pradeep Singh
+
+
+Single-Component Fluorescent Organic Nanoparticles with Four-Armed Phototriggers for Chemo-Photodynamic Therapy and Cellular Imaging
+
+Authors :
+C. Parthiban, Pavithra. M, Vinod Kumar Reddy. L, Dwaipayan Sen and N. D. Pradeep Singh
+
+Volumn :
+2,
+Pages :
+3728-3734
+
+Journal :
+ACS Appl. Nano Mater.,
+Year :
+2019,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Push-Pull Stilbene: Visible Light Activated Photoremovable Protecting Group for Alcohols and Carboxylic Acids with Fluorescence Reporting Employed for Drug Delivery
+
+Authors :
+Amrita Paul, Angana Biswas, Sreyashi Sinha, Sk. Sheriff Shah, Manoranjan Bera, Mahitosh Mandal and N. D. Pradeep Singh
+
+Volumn :
+21,
+Pages :
+2968-2972
+
+Journal :
+Org. Lett.,
+Year :
+2019,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+One- and two-photon responsive sulfur dioxide (SO2) donors: a combinatorial drug delivery for improved antibiotic therapy
+
+Authors :
+Yarra Venkatesh, Kumari Shanti Kiran, Sk. Sheriff Shah, Amrita Chaudhuri, Satyahari Dey and N. D. Pradeep Singh
+
+Volumn :
+17,
+Pages :
+2640-2645
+
+Journal :
+Org. Biomol. Chem.,
+Year :
+2019,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Efficient removal of Chromium(VI) from aqueous solution using chitosangrafted graphene oxide (CS-GO) nanocomposite
+
+Authors :
+Melvin S.Samuel, Jayanta Bhattacharya, Sankalp Raj, Needhidasan Santhanam, Hemant Singh, N. D. Pradeep Singh
+
+Volumn :
+121,
+Pages :
+285-292
+
+Journal :
+International Journal of Biological Macromolecules,
+Year :
+2019,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Squaric Acid-Coumarin-Chlorambucil: Photoresponsive Single-Component Fluorescent Organic Nanoconjugates for Self-Monitored Therapeutics
+
+Authors :
+Amrita Chaudhuri, Yarra Venkatesh, Joyjyoti Das, Krishna Kalyani Behara, Smita Mandal, Tapas K. Maiti, and N. D. Pradeep Singh
+
+Volumn :
+1,
+Pages :
+6312-6319
+
+Journal :
+ACS Appl. Nano Mater.,
+Year :
+2018,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Visible Light Triggered Fluorescent Organic Nanoparticles for Chemo-Photodynamic Therapy with Real Time Cellular Imaging
+
+Authors :
+C. Parthiban, Pavithra. M, Vinod Kumar Reddy. L, Dwaipayan Sen, Melvin Samuel. S and N. D. Pradeep Singh
+
+Volumn :
+1,
+Pages :
+6281-6288
+
+Journal :
+ACS Appl. Nano Mater.,
+Year :
+2018,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Ultrasound-assisted synthesis of metal organic framework for thephotocatalytic reduction of 4-nitrophenol under direct sunlight
+
+Authors :
+Melvin S.Samuel, Jayanta Bhattacharya, C. Parthiban, Gayathri Viswanathan, N. D. Pradeep Singhh,
+
+Volumn :
+49,
+Pages :
+215-221
+
+Journal :
+Ultrasonics - Sonochemistry,
+Year :
+2018,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Tetraphenylethylene conjugated p-Hydroxyphenacyl: Fluorescent Organic Nanoparticles for the Release of Hydrogen Sulfide under Visible light with Real-time Cellular Imaging
+
+Authors :
+C. Parthiban, M. Pavithra, L. Vinod Kumar Reddy, Dwaipayan Sen, S. Melvin Samuel and N. D. Pradeep Singh
+
+Volumn :
+16,
+Pages :
+7903-7909
+
+Journal :
+Org. Biomol. Chem.,
+Year :
+2018,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Metallaphotoredox Mediated Csp2-H Hydroxylation of Arenes under Aerobic Condition
+
+Authors :
+Sk. Sheriff Shah, Amrita Paul, Manoranjan Bera, Yarra Venkatesh and N. D. Pradeep Singh
+
+Volumn :
+20,
+Pages :
+5533–5536.
+
+Journal :
+Org. Lett.,
+Year :
+2018,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+NIR fluorescent organic nanoparticles for photoinduced nitric oxide delivery with self monitoring and real time reporting ability
+
+Authors :
+Krishna Kalyani Behara, Y Rajesh, Amrita Chaudhuri, Moumita Gangopadhyay, Mahitosh Mandal and N. D. Pradeep Singh
+
+Volumn :
+6,
+Pages :
+6042-6046
+
+Journal :
+J. Mater. Chem. B,
+Year :
+2018,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+A dual-analyte probe: hypoxia activated nitric oxide detection with phototriggered drug release ability
+
+Authors :
+Sandipan Biswas, Y. Rajesh, Shrabani Barman, Manoranjan Bera, Amrita Paul, Mahitosh Mandal and N. D. Pradeep Singh
+
+Volumn :
+54,
+Pages :
+7940-7943
+
+Journal :
+Chem. Commun.,
+Year :
+2018,
+Post On :
+11-07-2019
+
+Link
+
+Abstract
+
+
+
+
+One and Two-Photon Uncaging: Carbazole Fused o-Hydroxycinnamate Platform for Dual Release of Alcohols (Same or Different) with Real-Time Monitoring
+
+Authors :
+Yarra Venkatesh, Hemant Kumar Srivastava, S. Bhattacharya, Muneshwar Mehra, P. K. Datta, S. Bandyopadhyay, and N. D. Pradeep Singh
+
+Volumn :
+20,
+Pages :
+2241-2244.
+
+Journal :
+Org. Lett.,
+Year :
+2018,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Light Triggered Uncaging of Hydrogen Sulfide (H2S) with Real-Time Monitoring
+
+Authors :
+Yarra Venkatesh, Joyjyoti Das, Amrita Chaudhuri, Anupam Karmakar, Tapas K. Maiti, and N. D. Pradeep Singh
+
+Volumn :
+54,
+Pages :
+3106-3109.
+
+Journal :
+Chem. Commun.,
+Year :
+2018,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Ultrasonic-assisted synthesis of graphene oxide–fungal hyphae: An efficientand reclaimable adsorbent for chromium(VI) removal from aqueous solution
+
+Authors :
+Melvin S.Samuel, Vasudevan Subramaniyan, Jayanta Bhattacharya, Ramalingam Chidambaram, Tanvir Qureshi, N. D. Pradeep Singh
+
+Volumn :
+48,
+Pages :
+412–417.
+
+Journal :
+Ultrasonics - Sonochemistry,
+Year :
+2018,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Preparation of graphene oxide/chitosan/ferrite nanocomposite for Chromium(VI) removal from aqueous solution
+
+Authors :
+Melvin S.Samuel, Sk. Sheriff Shah, Vasudevan Subramaniyan, Tanvir Qureshi, Jayanta Bhattacharya, N. D. Pradeep Singh
+
+Volumn :
+119,
+Pages :
+540–547
+
+Journal :
+International Journal of Biological Macromolecules,
+Year :
+2018,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+A GO-CS@MOF [Zn(BDC)(DMF)] material for the adsorption of chromium(VI) ions from aqueous solution
+
+Authors :
+Melvin S.Samuel, Vasudevan Subramaniyan, Jayant Bhattacharya, C.Parthiban, Santanu Chand, N. D. Pradeep Singh
+
+Volumn :
+152,
+Pages :
+116-125
+
+Journal :
+Composites Part B,
+Year :
+2018,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+AIE + ESIPT’ Assisted Photorelease: Fluorescent Organic Nanoparticles for Dual Anticancer Drug Delivery with Real- Time Monitoring Ability,
+
+Authors :
+Sandipan Biswas, Rakesh Mengji, Shrabani Barman, Venugopal Vangala, Avijit Jana and N. D. Pradeep Singh
+
+Volumn :
+54,
+Pages :
+168-171
+
+Journal :
+, Chem. Commun,
+Year :
+2018,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Pseudohalide Assisted Aerobic Oxidation of Alcohols in the Presence of Visible-Light
+
+Authors :
+Sk. Sheriff Shah and N. D. Pradeep Singh ,
+
+Volumn :
+59,
+Pages :
+247-251
+
+Journal :
+Tetrahedron Letters,
+Year :
+2018,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Cascade photocaging of diazeniumdiolate: A novel strategy for one and two photon triggered uncaging with real time reporting
+
+Authors :
+Krishna Kalyani Behara, Y Rajesh, Yarra Venkatesh, Bhaskar Rao Pinninti, Mahitosh Mandal, N. D. Pradeep Singh
+
+Volumn :
+53,
+Pages :
+9470 - 9473
+
+Journal :
+Chem. Commun,
+Year :
+2017,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Redox-responsive Xanthene-coumarin-chlorambucil-based FRET-guided theranostics for “activatable” combination therapy with real-time monitoring
+
+Authors :
+Moumita Gangopadhyay, Rakesh Mengji, Amrita Paul, Yarra Venkatesh, Venugopal Vangala, Avijit Jana, N. D. Pradeep Singh
+
+Volumn :
+53,
+Pages :
+9109 - 9112
+
+Journal :
+Chem. Commun,
+Year :
+2017,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+An Environment Activatable Nanoprodrug: Two-Step Surveillance in the Anticancer Drug Release,
+
+Authors :
+Sandipan Biswas, Joyjyoti Das, Shrabani Barman, Bhaskara Rao Pinninti, Tapas K. Maiti, and N. D. Pradeep Singh
+
+Volumn :
+9,
+Pages :
+28180–28184
+
+Journal :
+ACS Appl. Mater. Interfaces,
+Year :
+2017,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Bimane: A Visible Light Induced Fluorescent Photoremovable Protecting Group for the Single and Dual Release of Carboxylic and Amino Acids
+
+Authors :
+Amrita Chaudhuri, Yarra Venkatesh, Krishna Kalyani Behara, and N. D. Pradeep Singh
+
+Volumn :
+19,
+Pages :
+1598-1601
+
+Journal :
+Org. Lett.,
+Year :
+2017,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Soft Ultraviolet (UV) Photopatterning and Metallization of Self-Assembled Monolayers (SAMs) Formed from the Lipoic Acid Ester of 2-Hydroxy-1-acetylpyrene: The Generality of Acid-Catalyzed Removal of Thiol-on-Gold SAMs using Soft UV Light
+
+Authors :
+. Laurynas Pukenas, Panida Prompinit, B. Nishitha, Daniel J. Tate, N. D. Pradeep Singh, Richard J. Bushby, Christoph Wälti, and Stephen D. Evans
+
+Volumn :
+9,
+Pages :
+18388-18397
+
+Journal :
+ACS Appl. Mater. Interfaces,
+Year :
+2017,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+ESIPT-Induced Fluorescent o-Hydroxycinnamate: Self-Monitoring Phototrigger for Prompt Image-Guided Uncaging of Alcohols, Org
+
+Authors :
+Amrita Paul, Rakesh Mengji, Olive Abraham Chandy, Surajit Nandi, Manoranjan Bera, Avijit Jana, Anakuthil Anoop and N. D. Pradeep
+
+Volumn :
+15,
+Pages :
+8544–8552
+
+Journal :
+Org. Biomol. Chem.,
+Year :
+2017,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Bis-Acetyl Carbazole: Photoremovable Protecting Group for Sequential Release of Two Different Functional Groups and its Application for Therapeutic Release
+
+Authors :
+arra Venkatesh, Surajit Nandi, Maniklal Shee, Biswajit Saha, Anakuthil Anoop and N. D. Pradeep Singh
+
+Volumn :
+,
+Pages :
+6121-6130
+
+Journal :
+Eur. J. Org. Chem.,
+Year :
+2017,
+Post On :
+07-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Wavelength Dependent, Sequentially Activated, Dual Anticancer Drug Delivery System with Photoinduced Fluorescence off-on for Real Time Imaging,
+
+Authors :
+Krishna Kalyani Behara, Y Rajesh, Amrita Chaudhuri, Sandipan Biswas, Mahitosh Mandal, N. D. Pradeep Singh
+
+Volumn :
+2,
+Pages :
+4033-4038
+
+Journal :
+Chemistry Select,
+Year :
+2017,
+Post On :
+06-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Spiropyran-Coumarin Platform: An Environment Sensitive Photoresponsive Drug Delivery System for efficient cancer therapy
+
+Authors :
+Shrabani Barman, Joyjyoti Das, Sandipan Biswas, T. K. Maiti, and N. D. Pradeep Singh
+
+Volumn :
+5,
+Pages :
+3940-3944
+
+Journal :
+Journal of Materials Chemistry B,
+Year :
+2017,
+Post On :
+06-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Coumarin Polycaprolactone Polymeric Nanoparticles: Light and Tumor microenvironment activated Cocktail Drug Delivery
+
+Authors :
+S. Karthik, Avijit Jana, M. Selvakumar, Yarra Venkatesh, Amrita Paul, Sk. Sheriff Shah, and N. D. Pradeep Singh
+
+Volumn :
+5,
+Pages :
+1734-1741
+
+Journal :
+Journal of Materials Chemistry B,
+Year :
+2017,
+Post On :
+06-07-2019
+
+Link
+
+Abstract
+
+
+
+
+A p-Hydroxyphenacyl–Benzothiazole–Chlorambucil Conjugate as a Real-Time-Monitoring Drug-Delivery System Assisted by Excited-State Intramolecular Proton Transfer
+
+Authors :
+Shrabani Barman, Sourav K. Mukhopadhyay, Sandipan Biswas, Surajit Nandi, Moumita Gangopadhyay, Satyahari Dey, Anakuthil Anoop, N. D. Pradeep Singh
+
+Volumn :
+55,
+Pages :
+1-6
+
+Journal :
+Angew. Chem. Intd. Ed.,
+Year :
+2016,
+Post On :
+06-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Photocaging of Single and Dual (Similar or Different) Carboxylic and Amino Acids by Acetyl Carbazole and its Application as Dual Drug Delivery in Cancer Therapy
+
+Authors :
+Yarra Venkatesh, Y. Rajesh, S. Karthik, A C Chetan, Mahitosh Mandal, Avijit Jana, and N. D. Pradeep Singh
+
+Volumn :
+81,
+Pages :
+11168-11175
+
+Journal :
+J. Org. Chem,
+Year :
+2016,
+Post On :
+06-07-2019
+
+Link
+
+Abstract
+
+
+
+
+hree Arm, Biotin-tagged Carbazole-Dicyanovinyl-Chlorambucil Conjugate: Simultaneous Tumor Targetting, Sensing and Photoresponsive Anticancer Drug Delivery
+
+Authors :
+Yarra Venkatesh, S. Karthik, Y. Rajesh, Mahitosh Mandal, Avijit Jana, and N. D. Pradeep Singh
+
+Volumn :
+11,
+Pages :
+3482-3486
+
+Journal :
+Yarra Venkatesh, S. Karthik, Y. Rajesh, Mahitosh Mandal, Avijit Jana, and N. D. Pradeep Singh,
+Year :
+2016,
+Post On :
+06-07-2019
+
+
+
+
+Photocaging of Single and Dual (Similar or Different) Carboxylic and Amino Acids by Acetyl Carbazole and its Application as Dual Drug Delivery in Cancer Therapy
+
+Authors :
+Yarra Venkatesh, Y. Rajesh, S. Karthik, A C Chetan, Mahitosh Mandal, Avijit Jana, and N. D. Pradeep Singh
+
+Volumn :
+81,
+Pages :
+11168-11175
+
+Journal :
+J. Org. Chem.,
+Year :
+2016,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Three Arm, Biotin-tagged Carbazole-Dicyanovinyl-Chlorambucil Conjugate: Simultaneous Tumor Targetting, Sensing and Photoresponsive Anticancer Drug Delivery
+
+Authors :
+Yarra Venkatesh, S. Karthik, Y. Rajesh, Mahitosh Mandal, Avijit Jana, and N. D. Pradeep Singh
+
+Volumn :
+11,
+Pages :
+3482 – 3486
+
+Journal :
+Chem. Asian J.,
+Year :
+2016,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Single Component Image Guided 'On-demand' Drug Delivery System for Early Stage Prostate Cancer
+
+Authors :
+Sandipan Biswas, Joyjyoti Das, Shrabani Barman, Sk. Sheriff Shah, Moumita Gangopadhyay,Tapas K. Maity, N. D. Pradeep Singh
+
+Volumn :
+244,
+Pages :
+327-333
+
+Journal :
+Sensors    Actuators: B. Chemical.,
+Year :
+2016,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Organic Nanoparticle-Based Fluorescent Chemosensor forSelective Switching ON and OFF of Photodynamic Therapy (PDT)
+
+Authors :
+Moumita Gangopadhyay, Avijit Jana, Y. Rajesh, Manoranjan Bera, Sandipan Biswas, Nilanjana Chowdhury, Yanli Zhao, Mahitosh Mandal, and N. D. Pradeep Singh
+
+Volumn :
+1,
+Pages :
+6523 – 6531
+
+Journal :
+ChemistrySelect,
+Year :
+2016,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Smart and Reusable Biopolymer Nanocomposite for Simultaneous Microalgal Biomass Harvesting and Disruption: Integrated Downstream Processing for a Sustainable Biorefinery
+
+Authors :
+Ramalingam Dineshkumar, Amrita Paul, Moumita Gangopadhyay, N. D. Pradeep Singh, and Ramkrishna Sen
+
+Volumn :
+5,
+Pages :
+852?861
+
+Journal :
+ACS Sustainable Chem. Eng.,
+Year :
+2016,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Fluorene–morpholine-based organic nanoparticles: lysosome-targeted pH-triggered two-photon photodynamic therapy with fluorescence switch on–off
+
+Authors :
+Moumita Gangopadhyay, Sourav K. Mukhopadhyay, Sree Gayathri, Sandipan Biswas, Shrabani Barman, Satyahari Dey and N. D. Pradeep Singh
+
+Volumn :
+4,
+Pages :
+1862--1868
+
+Journal :
+J. Mater. Chem. B,
+Year :
+2016,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Photoresponsive real time monitoring silicon quantum dots for regulated delivery of anticancer drugs
+
+Authors :
+Amrita Paul, Avijit Jana, S. Karthik, Manoranjan Bera, Yanli Zhao and N. D. Pradeep Singh
+
+Volumn :
+4,
+Pages :
+521-528
+
+Journal :
+J. Mater. Chem. B,
+Year :
+2016,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Photoresponsive polymers based on a coumarin moiety for the controlled release of pesticide
+
+Authors :
+Sanghamitra Atta, Amrita Paul, Rakesh Banerjee, Manoranjan Bera, Mohammed Ikbal, Dibakar Dhara and N. D. Pradeep Singh
+
+Volumn :
+5,
+Pages :
+99968-99975
+
+Journal :
+RSC Adv.,
+Year :
+2015,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Nano-pesticide formulation based on fluorescent organic photoresponsive nanoparticles: for controlled release of 2,4-D and real time monitoring of morphological changes induced by 2,4-D in plant systems
+
+Authors :
+Sanghamitra Atta, Manoranjan Bera, Tirthartha Chattopadhyay, Amrita Paul, Mohammed Ikbal, Mrinal K. Maiti, N. D. Pradeep Singh
+
+Volumn :
+5,
+Pages :
+86990-86996
+
+Journal :
+RSC Adv.,
+Year :
+2015,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Coumarin-containing-star-shaped 4-armpolyethylene glycol: targeted fluorescent organic nanoparticles for dual treatment of photodynamic therapy and chemotherapy
+
+Authors :
+Moumita Gangopadhyay, Tanya Singh, Krishna Kalyani Behara, S. Karwa,S. K. Ghosh and N. D. Pradeep Singh
+
+Volumn :
+14,
+Pages :
+1329
+
+Journal :
+Photochem. Photobiol. Sci.,
+Year :
+2015,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Coumarin–benzothiazole–chlorambucil (Cou–Benz–Cbl) conjugate: an ESIPT based pH sensitive photoresponsive drug delivery system
+
+Authors :
+Shrabani Barman, Sourav K. Mukhopadhyay, Moumita Gangopadhyay,Sandipan Biswas, Satyahari Dey and N. D. Pradeep Singh
+
+Volumn :
+3,
+Pages :
+3490
+
+Journal :
+J. Mater. Chem. B,
+Year :
+2015,
+Post On :
+02-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Vis/NIR light driven mild and clean synthesis of disulfides in the presence of Cu2(OH)PO4 under aerobic conditions
+
+Authors :
+Sk. Sheriff Shah, S. Karthik and N. D. Pradeep Singh
+
+Volumn :
+5,
+Pages :
+45416
+
+Journal :
+RSC Adv.,
+Year :
+2015,
+Post On :
+02-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Targeted Photoresponsive TiO2-Coumarin nanoconjugate for efficient Combination therapy in MDA-MB-231 breast cancer cells: Synergic effect of Photodynamic Therapy (PDT) and Anticancer drug Chlorambucil
+
+Authors :
+Moumita Ganguly, Sourav K. Mukhopadhyay,   Karthik S,   Sharabani Barman and    Pradeep N.D. Singh
+
+Volumn :
+6,
+Pages :
+769–777
+
+Journal :
+Med.Chem.Commun.,
+Year :
+2015,
+Post On :
+02-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Targeted, Image Guided Dually Locked Photoresponsive Drug Delivery System
+
+Authors :
+Karthik S, Prashanth Kumar B N, Moumita Gangopadhyay, Mandal Mahitosh,Pradeep N.D. Singh
+
+Volumn :
+3,
+Pages :
+728-732
+
+Journal :
+J. Mater. Chem. B,
+Year :
+2015,
+Post On :
+02-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Triplet Sensitized Photolysis of a Vinyl Azide: Direct Detection of a Triplet Vinyl Azide and Nitrene
+
+Authors :
+Sridhar Rajam, Abhijit V. Jadhav, Qian Li, Sujan K. Sarkar, Pradeep N. D. Singh, Ahleah Rohr, Tamara C. S. Pace, Rui Li, Jeanette A. Krause, Cornelia Bohne, Bruce S. Ault, and Anna D. Gudmundsdottir
+
+Volumn :
+79 (19),
+Pages :
+9325–9334
+
+Journal :
+J. Org. Chem.,
+Year :
+2014,
+Post On :
+02-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Synthesis and in vitro evaluation of charge reversal photoresponsive quinoline tethered mesoporous silica for targeted drug delivery
+
+Authors :
+S. Karthik,   Avijit Jana,  Biswajit Saha,   B. Krishna Kalyani,   Sudip Kumar Ghosh,   Yanli Zhao and   N. D. Pradeep Singh
+
+Volumn :
+3,
+Pages :
+728-732
+
+Journal :
+J. Mater. Chem. B,
+Year :
+2014,
+Post On :
+02-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Synthesis and Structure of [Et3NH][Fe(HL)2], {H3L = L-2-(3,5–ditert-butyl-2- hydroxyl benzyl amino)-succinic acid} and its Catalytic Activity Towards Efficient Photodegradation of dyes in presence of H2O2
+
+Authors :
+S. Dasgupta, S. Atta, N. D. Pradeep Singh, D. Deb, W. S. Kassel, M. Bhattacharjee
+
+Volumn :
+30,
+Pages :
+5125-5134
+
+Journal :
+Eur.J. Inorg. Chem.,
+Year :
+2014,
+Post On :
+02-07-2019
+
+Link
+
+Abstract
+
+
+
+
+Influence of functional derivatives of an amino-coumarin/ MWCNT composite organic hetero-junction on the photovoltaic characteristics
+
+Authors :
+R. K. Sahoo, S. Atta, N.D.P Singh, C. Jacob
+
+Volumn :
+25,
+Pages :
+279–285
+
+Journal :
+Materials Science in Semiconductor Processing,
+Year :
+2014,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Acetylpyrene-Salicylic Acid: Photoresponsive Fluorescent Organic Nanoparticles for the Regulated Release of a Natural Antimicrobial Compound, Salicylic Acid
+
+Authors :
+Shrabani Barman , Sourav K. Mukhopadhyay , Krishna Kalyani Behara , Satyahari Dey , and N. D. Pradeep Singh
+
+Volumn :
+6,
+Pages :
+7045?7054
+
+Journal :
+ACS Applied Materials    Interfaces,
+Year :
+2014,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+1-Acetylferroceneoxime-based photoacid generators: application towards sol–gel transformation and development of photoresponsive polymer for controlled wettability and patterned surfaces
+
+Authors :
+Mohammed Ikbal, Rakesh Banerjee, Shrabani Barman, Sanghamitra Atta, DibakarDhara, N. D. Pradeep Singh
+
+Volumn :
+2,
+Pages :
+4622–4630
+
+Journal :
+Journal of Materials Chemistry C,
+Year :
+2014,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Benzo[a]acridinylmethyl esters as pH sensitive fluorescent photoactive precursors: synthesis, photophysical, photochemical and biological applications
+
+Authors :
+Mohammed Ikbal,Biswajit Saha,Sharabani Barman,Sanghamitra Atta,Debranjan Banerjee,Sudip Ghosh, N.D.Pradeep Singh
+
+Volumn :
+12,
+Pages :
+3459–3469
+
+Journal :
+Organic    Biomolecular Chemistry,
+Year :
+2014,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Synthesis, photochemistry, DNA cleavage/binding and cytotoxic properties of fluorescent quinoxaline and quinoline hydroperoxides
+
+Authors :
+Nilanjana Chowdhury, Moumita Gangopadhyay, S. Karthik, Mithu Baidya, S.K. Ghosh,N.D. Pradeep Singh
+
+Volumn :
+130,
+Pages :
+188–198
+
+Journal :
+Journal of Photochemistry and Photobiology B: Biology,
+Year :
+2014,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Photoresponsive polymer based on coumarin moiety for the controlled release of pesticide 2,4-D
+
+Authors :
+Sanghamitra Atta, Rakesh Banerjee, Mohammed Ikbal, Dibakar Dhara, N. D. Pradeep Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Patent : granted (Ref : 867/Kol/2013 ),
+Year :
+2013,
+Post On :
+28-06-2019
+
+
+
+
+Nano-pesticide formulation based on fluorecsent organic photoresponsive nanoperticles: for controlled release of 2,4-D and real time monitoring of morphological changes induced by 2,4-D in plant system
+
+Authors :
+Sanghamitra Atta, Tirthartha Chattopadhyay, Mohammed Ikbal, Mrinal, K. Maiti, N. D. Pradeep Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Patent : granted (Ref : 555/Kol/2013 ),
+Year :
+2013,
+Post On :
+28-06-2019
+
+
+
+
+Photocontrolled Nuclear-Targeted Drug Delivery by Single Component Photoresponsive Fluorescent Organic Nanoparticles of Acridin-9-Methanol
+
+Authors :
+Avijit Jana, Biswajit Saha, Deb Ranjan Banerjee, Sudip Kumar Ghosh, Kim Truc Nguyen, Xing Ma , Qu Qiuyud Yanli Zhao and N. D. Pradeep Singh
+
+Volumn :
+24(11),
+Pages :
+1828?1839
+
+Journal :
+Bioconjugate Chemistry,
+Year :
+2013,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Photoresponsive quinoline tethered fluorescent carbon dots for regulated anticancer drug delivery
+
+Authors :
+S. Karthik, Biswajit Saha, Sudip Kumar Ghosh and N. D. Pradeep Singh
+
+Volumn :
+49,
+Pages :
+10471--10473
+
+Journal :
+ChemComm,
+Year :
+2013,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Photoresponsive Coumarin-Tethered Multifunctional Magnetic Nanoparticles for Release of Anticancer Drug
+
+Authors :
+S. Karthik, Nagaprasad Puvvada, B. N. Prashanth Kumar, Shashi Rajput, Amita Pathak, Mahitosh Mandal,and N. D. Pradeep Singh
+
+Volumn :
+5,
+Pages :
+5232?5238
+
+Journal :
+ACS Applied Materials    Interfaces,
+Year :
+2013,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Fluorescent photoremovable precursor (acridin-9-ylmethyl)ester: synthesis, photophysical, photochemical and biological applications.
+
+Authors :
+Avijit Jana , Biswajit Saha , Karthik S , Sharabani Barman , Mohammed Ikbal , Sudip Ghosh and Pradeep N.D. Singh
+
+Volumn :
+12(6),
+Pages :
+1041-52
+
+Journal :
+Photochemical    Photobiological Sciences,
+Year :
+2013,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+1,3,5-Trisubstituted benzenes as fluorescent photoaffinity probes for human carbonic anhydrase II capture
+
+Authors :
+Partha Sarathi Addy , Baisakhee Saha , N. D. Pradeep Singh , Amit K. Das , Jacob T. Bush , Clarisse Lejeune , Christopher J. Schofield and Amit Basak
+
+Volumn :
+49,
+Pages :
+1930-1932
+
+Journal :
+Chem Comm,
+Year :
+2013,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Photoremovable protecting groups as controlled-release device for sex pheromone
+
+Authors :
+Sanghamitra Atta, Mohammed Ikbal, Nishitha Boda, Samiran S. Gaurib and N. D. Pradeep Singh
+
+Volumn :
+12,
+Pages :
+393–403
+
+Journal :
+Photochemical    Photobiological Sciences,
+Year :
+2013,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Synthesis, Photophysical and Photochemical Properties of Photoacid Generators Based on N-Hydroxyanthracene-1,9-dicarboxyimide and Their Application toward Modification of Silicon Surfaces
+
+Authors :
+Mohammed Ikbal, Rakesh Banerjee, Dibakar Dhara, Anakuthil Anoop, N. D. Pradeep Singh
+
+Volumn :
+77,
+Pages :
+10557?10567
+
+Journal :
+The Journal of Organic Chemistry (JOC),
+Year :
+2012,
+Post On :
+28-06-2019
+
+Abstract
+
+
+
+
+1-(Hydroxyacetyl)pyrene a new fluorescent phototrigger for cell imaging and caging of alcohols, phenol and adenosine
+
+Authors :
+Avijit Jana,a Biswajit Saha,b Mohammed Ikbal,a Sudip Kumar Ghoshb and N. D. Pradeep Singh*
+
+Volumn :
+11,
+Pages :
+1558–1566
+
+Journal :
+Photochemical    Photobiological Sciences,
+Year :
+2012,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Synthesis, photophysical, photochemical, DNA cleavage/binding and cytotoxic properties of pyrene oxime ester conjugates
+
+Authors :
+Nilanjana Chowdhury, Sansa Dutta, Swagata Dasgupta, N. D. Pradeep Singh,  Mithu Baidyaa and S. K. Ghosh
+
+Volumn :
+115,
+Pages :
+1239–1250
+
+Journal :
+Photochemical    Photobiological Sciences,
+Year :
+2012,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Development of 1?Hydroxy?2(1H)?quinolone?Based Photoacid Generators and Photoresponsive Polymer Surfaces
+
+Authors :
+Mohammed Ikbal
+
+Volumn :
+18(38),
+Pages :
+11968 – 11975
+
+Journal :
+Chemistry- A European Journal,
+Year :
+2012,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Photoinduced DNA cleavage by anthracene based hydroxamic acids
+
+Authors :
+Nilanjana Chowdhury, Swagata Dasgupta, N.D. Pradeep Singh
+
+Volumn :
+22,
+Pages :
+4668–4671
+
+Journal :
+Bioorganic    Medicinal Chemistry Letters,
+Year :
+2012,
+Post On :
+28-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Perylene-3-ylmethanol: Fluorescent Organic Nanoparticles as a Single-Component Photoresponsive Nanocarrier with Real-Time Monitoring of Anticancer Drug Release
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Am. Chem. Soc,
+Year :
+2012,
+Post On :
+28-06-2019
+
+
+
+
+Synthesis, photophysical, photochemical, DNA cleavage/binding and cytotoxic properties of pyrene oxime ester conjugate
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+SYNTHESIS,
+Year :
+2012,
+Post On :
+28-06-2019
+
+
+
+
+Application of photoremovable protecting group for controlled release of plant growth regulators by sunlight
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Photochemistry and Photobiology B: Biology,
+Year :
+2012,
+Post On :
+28-06-2019
+
+
+
+
+erylen-3-ylmethyl: fluorescent photoremovable protecting group (FPRPG) for carboxylic acids and alcohols
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron,
+Year :
+2012,
+Post On :
+28-06-2019
+
+
+
+
+Photoacid generators (PAGs) based on N-acyl-N-phenylhydroxylamines for carboxylic and sulfonic acids
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron,
+Year :
+2011,
+Post On :
+28-06-2019
+
+
+
+
+1-acetylpyrene with dual functions as an environment-sensitive fluorophore and fluorescent photoremovable protecting group
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Tetrahedron,
+Year :
+2010,
+Post On :
+28-06-2019
+
+
+
+
+Fluorescent Caged Compounds of 2,4-Dichlorophenoxyacetic Acid (2,4-D): Photorelease Technology for Controlled Release of 2,4-D
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Agric. Food Chem,
+Year :
+2010,
+Post On :
+28-06-2019
+
+
+
+
+Photodegradation of organic dyes in the presence of [Fe(III)-salen]Cl complex and H2O2 under visible light irradiation
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Hazardous Materials,
+Year :
+2010,
+Post On :
+28-06-2019
+
+
+
+
+N,O-Diacyl-4-benzoyl-N-phenylhydroxylamines as photoinduced DNAcleaving agents
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Bioorganic    Medicinal Chemistry Letters,
+Year :
+2010,
+Post On :
+28-06-2019
+
+
+
+
+Site-selective synthesis of in situ Ni-filled multi-walled carbon nanotubes using Ni(salen) as a catalyst source
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Nanotechnology,
+Year :
+2010,
+Post On :
+28-06-2019
+
+
+
+
+Effect of growth temperature on the CVD grown Fe filled multi-walled carbon nanotubes using a modified photoresist
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Materials Research Bulletin,
+Year :
+2010,
+Post On :
+28-06-2019
+
+
+
+
+Lithographically defined site-selective growth of Fe filled multi-walled carbon nanotubes using a modified photoresist
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Carbon,
+Year :
+2010,
+Post On :
+28-06-2019
+
+
+
+
+Photochemical Functionalization of Polymer Surfaces for Microfabricated Devices
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir,
+Year :
+2008,
+Post On :
+28-06-2019
+
+
+
+
+Selective Formation of Triplet Alkyl Nitrenes from Photolysis of ß-Azido-Propiophenone and Their Reactivity
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Am. Chem. Soc,
+Year :
+2007,
+Post On :
+28-06-2019
+
+
+
+
+Supported Bilayer Lipid Membrane Arrays on Photopatterned Self-Assembled Monolayers
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chem. Eur. J.,
+Year :
+2007,
+Post On :
+28-06-2019
+
+
+
+
+A novel method to fabricate tethered bilayer lipid membrane on patterned SAMs substrate
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Langmuir,
+Year :
+2007,
+Post On :
+28-06-2019
+
+
+
+
+Photoinduced C-N Bond Cleavage in 2-Azido-1,3-diphenyl-propan-1-one Derivatives: Photorelease of Hydrazoic Acid
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Org. Chem.,
+Year :
+2007,
+Post On :
+28-06-2019
+
+
+
+
+Competition between a-Cleavage and Energy Transfer in a-Azidoacetophenones.
+
+Authors :
+Muthukrishnan,S.;Mandel,S.M.;Hackett,J.C.; Singh,Pradeep.N.D.; Hadad,C.M.; Krause, J.A.; Gudmundsdottir, A. D.
+
+Volumn :
+72,
+Pages :
+2757-2768
+
+Journal :
+Tetrahedron Letter,
+Year :
+2007,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Solid-State Photolysis of a-Azidoacetophenones”
+
+Authors :
+Mandel, S. M.; Singh, Pradeep. N. D.; Muthukrishnan, S.; Chang, M.; Krause, J. A.; Gudmundsdottir, A. D.
+
+Volumn :
+8,
+Pages :
+4207-4210
+
+Journal :
+Organic Letter,
+Year :
+2006,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+An efficient one-pot synthesis of pyrrolines and tetrahydropyridines from their chloro-precursors via in situ aza-Wittig reaction.
+
+Authors :
+Singh, Pradeep N. D.; Klima, Rodney F.; Muthukrishnan, Sivaramakrishnan; Murthy, Rajesh S.; Sankaranarayanan, Jagadis; Stahlecker, Heidi M.; Patel, Bhavika; Gudmundsdottir, Anna D.
+
+Volumn :
+46,
+Pages :
+4213-4217
+
+Journal :
+Tetrahedron Letter,
+Year :
+2005,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+3'-Isopropyl-8',8'-dimethyl-2-benzofuran-1-spiro-7'-bicyclo[4.2.0]octa-1'(6'),2',4'-trien-3-one.
+
+Authors :
+Singh, Pradeep N. D.; Pika, Jana; Krause Bauer, Jeanette A.; Gudmundsdottir, Anna D.
+
+Volumn :
+12,
+Pages :
+2390-2392
+
+Journal :
+Acta Crystallograpgica Section E : Structure Reports Online,
+Year :
+2004,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Photolysis of a-Azidoacetophenones: Direct Detection of Triplet Alkyl Nitrenes in Solution.
+
+Authors :
+Singh, Pradeep. N. D.; Mandel, S. M.; Zhu, Z.; Franz, R.; Ault, B. S.; Gudmundsdottir, A. D.
+
+Volumn :
+68,
+Pages :
+7951-7960
+
+Journal :
+The Journal of Organic Chemistry,
+Year :
+2003,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Designing Esters Which Release Alcohols Upon Exposure To Light.
+
+Authors :
+Pika, J.; Konosonoks, A.; Singh, Pradeep. N. D.; Gudmundsdottir, A. D.
+
+Volumn :
+16,
+Pages :
+12-17
+
+Journal :
+The Spectrum,
+Year :
+2003,
+Post On :
+27-06-2019
+
+
+
+
+A Simple and Fast Procedure for Efficient Synthesis of ß-and ?-Azidoarylketones.
+
+Authors :
+Singh, Pradeep. N. D.;  Muthukrishnan, S.; Murthy, R. S.; Klima, R. F.; Mandel, S. M.; Hawk, M.; Yarbrough, N.; Gudmundsdóttir. A. D.
+
+Volumn :
+44,
+Pages :
+9169-9171
+
+Journal :
+Tetrahedron Letter,
+Year :
+2003,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+A Simple Green Procedure for the Synthesis of 2H-Azirines.
+
+Authors :
+Singh, Pradeep. N. D.; Carter, C. L.; Gudmundsdóttir, A. D.
+
+Volumn :
+44,
+Pages :
+6763-6765
+
+Journal :
+Tetrahedron Letter,
+Year :
+2003,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+"Photoenolization as a Means to Release Alcohols"
+
+Authors :
+Pika, J.; Konosonoks, A.; Robinson, R. M.; Singh, Pradeep. N. D.; Gudmundsdottir, A. D
+
+Volumn :
+68,
+Pages :
+1964-1972
+
+Journal :
+The Journal of Organic Chemistry,
+Year :
+2003,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Microwave-Assisted Ketone-Ketone Rearrangement: An Improved Synthesis of 3-(4-Alkoxyphenyl)-3- methylbutan-2-ones.
+
+Authors :
+Gopalakrishnan, G.; Kasinath, V.; Pradeep Singh, N. D
+
+Volumn :
+4,
+Pages :
+781-782
+
+Journal :
+Org. Lett,
+Year :
+2002,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Photooxygenation of Nimonol, a Tetranortriterpenoid from Azadirachta indica.
+
+Authors :
+Geetha Gopalakrishnan.; N. D. Pradeep Singh.; V. Kasinath.
+
+Volumn :
+7,
+Pages :
+112-118
+
+Journal :
+A. Juss.Molecules,
+Year :
+2002,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Microwave Assisted Regioselective Bromomethoxylation of Alkenes Using Polymer Supported Bromine Resins.
+
+Authors :
+Geetha Gopalakrishnan.; Viswanathan Kasinath.; N.D.Pradeep Singh.;V.P.Santhana Krishnan.; K.Anand Solomon.; S.S.Rajan.
+
+Volumn :
+7,
+Pages :
+412-419
+
+Journal :
+Molecules.,
+Year :
+2002,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+"Insect Antifeedant Activity of Tetranortriterpenoids from the Rutales. A Perusal of Structural Relations"
+
+Authors :
+Gopalakrishnan, G.; Pradeep Singh, N. D.; Kasinath, V.; Siva Rama Krishnan, M.; Malathi, R.; Rajan, S. S.
+
+Volumn :
+50,
+Pages :
+4484-4490
+
+Journal :
+journal of agriculture and food chemistry,
+Year :
+2002,
+Post On :
+27-06-2019
+
+Link
+
+Abstract
+
+
+
+
+Microwave- and ultrasound-assisted oxidation of bio-active limonoids.
+
+Authors :
+
+
+Volumn :
+42,
+Pages :
+6429-6619
+
+Journal :
+Tetrahedron Letter,
+Year :
+2001,
+Post On :
+27-06-2019
+
+Link
+
+
+
+
+Photomediated oxidation of Salannin,a Tetranortriterpenoid from Azadiracta indica A.Juss”
+
+Authors :
+
+
+Volumn :
+6,
+Pages :
+551-556
+
+Journal :
+Molecules,
+Year :
+2001,
+Post On :
+27-06-2019
+
+Link
+
+
+
+
+Photooxidation of cedrelone, a tetranortriterpenoid from Toona ciliate.
+
+Authors :
+
+
+Volumn :
+4,
+Pages :
+464-466
+
+Journal :
+Photochem. Photobio.,
+Year :
+2000,
+Post On :
+27-06-2019
+
+Link
+
+
+
+
+A new synthetic route to dihydrobbenzopyran via Tandem demethylation cyclisation
+
+Authors :
+
+
+Volumn :
+5,
+Pages :
+
+
+Journal :
+Molecules,
+Year :
+2000,
+Post On :
+27-06-2019
+
+Link
+
+
+
+
+A process for neem formulation with stable active ingredient - the terpenoid Azadirachtin was developed using novel, cost-effective and natural-based ultraviolet stabilizer.
+
+Authors :
+
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Natural Product Lett,
+Year :
+1999,
+Post On :
+27-06-2019
+
+
+
+
+Simple and efficient coumarin-based colorimetric and fluorescent chemosensor for F- detection: An ON1-OFF-ON2 fluorescent assay
+
+Authors :
+Sandipan Biswas, Moumita Gangopadhyay, Shrabani Barman, Jit Sarkar, N.D. Pradeep Singh
+
+Volumn :
+222,
+Pages :
+823-828
+
+Journal :
+Sensors and Actuators B: Chemical,
+Year :
+,
+Post On :
+03-07-2019
+
+Link
+
+Abstract
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

@@ -1,0 +1,688 @@
+html
+
+
+
+
+
+
+
+
+
+Indian Institute of Technology Kharagpur
+High-Performance Computing Facility
+https://hpc.iitkgp.ac.in
+
+
+
+
+
+
+
+
+PARAM SHAKTI ACCOUNT REQUEST FORM
+
+(internal users other than IIT Kharagpur faculty)
+
+
+
+
+
+1. User Details
+
+
+
+
+
+Name(Full)
+
+
+
+
+
+
+Name of the Project Guide/Advisor
+
+
+
+Please type few characters of the first name of Faculty Advisor and select from available list. Manual Entry is invalid *
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Department/School/Center
+
+
+
+Select Department/School/Center
+
+Aditya Choubey Center For Re-Water Research (RW)
+
+Advanced Technology Development Centre (AT)
+
+Aerospace Engineering (AE)
+
+Agricultural And Food Engineering (AG)
+
+Architecture And Regional Planning (AR)
+
+Bio Science (BS)
+
+Biotechnology (BT)
+
+Center For Excellence In Robotics (RO)
+
+Center Of Excellence On Safety Engineering And Analytics (SEA)
+
+Centre For Computational And Data Sciences (CD)
+
+Centre For Educational Technology (ET)
+
+Centre For Oceans, Rivers, Atmosphere And Land Sciences (CORAL) (CL)
+
+Centre For Theoretical Studies (TS)
+
+Centre of Excellence for Indian Knowledge Systems (IK)
+
+Centre Of Excellence In Advanced Manufacturing Technology (DH)
+
+Centre Of Excellence In Artificial Intelligence (AI) (AI)
+
+Chemical Engineering (CH)
+
+Chemistry (CY)
+
+Civil Engineering (CE)
+
+Computer Science And Engineering (CS)
+
+Cryogenic Engineering (CR)
+
+Department of Education (SD) (DE)
+
+Deysarkar Centre Of Excellence In Petroleum Engineering (DE)
+
+Electrical Engineering (EE)
+
+Electronics And Electrical Communication Engg. (EC)
+
+Energy Science And Engineering (ES)
+
+Environmental Science And Engineering (EF)
+
+G.S Sanyal School Of Telecommunication (GS)
+
+Geology And Geophysics (GG)
+
+Humanities And Social Sciences (HS)
+
+Industrial And Systems Engineering (IM)
+
+Materials Science Centre (MS)
+
+Mathematics (MA)
+
+Mechanical Engineering (ME)
+
+Metallurgical And Materials Engineering (MT)
+
+Mining Engineering (MI)
+
+Nano Science And Technology (NT)
+
+Ocean Engg And Naval Architecture (NA)
+
+P.K. Sinha Centre For Bioenergy And Renewables (BE)
+
+Physics (PH)
+
+Rajendra Mishra School Of Engg Entrepreneurship (RJ)
+
+Rajiv Gandhi School Of Intellectual Property Law (IP)
+
+Ranbir And Chitra Gupta School Of Infrastructure Design And Mngt. (ID)
+
+Rekhi Centre Of Excellence For The Science Of Happiness (RX)
+
+Rubber Technology (RT)
+
+Rural Development (RD)
+
+School Of Information Technology (IT)
+
+School Of Medical Science And Technology (MM)
+
+School Of Water Resources (WM)
+
+Steel Technology Centre (SL)
+
+Subir Chowdhury School Of Quality And Reliability (RE)
+
+Vinod Gupta School Of Management (BM)
+
+
+
+
+
+Degree Registered/Designation
+
+
+
+-- Select Degree/Designation --
+
+BTech/BSc
+
+MTech/MSc/MBA
+
+JRF/Project
+
+PhD/Postdoc
+
+
+
+
+
+Roll No. / Institute ID
+
+
+
+
+
+
+Date of joining the Institute
+
+
+
+
+
+
+Phone/Mobile
+
+
+
+
+
+
+Email
+
+
+
+
+
+
+
+
+
+2. Title of the proposed work
+
+
+
+
+
+3. Brief justification for using HPC facility (maximum 100 words).
+
+
+
+
+
+
+4. Have you used any HPC server/ facility: Yes / No
+
+
+If yes, briefly mention the infrastructure
+
+
+
+
+5. List of softwares/libraries going to be used in your project
+
+
+
+
+
+
+
+
+
+
+
+Select a type
+
+Open source
+
+Commercial
+
+
+
+
+
+Select Parallel/Serial
+
+Parallel
+
+Serial
+
+
+
+
+
+
+
+
+
+
+
+6. Declaration:
+
+
+
+
+I have read, understood and agree to abide by the Usage Policy and all other applicable policies as decided by Param Shakti Administration, which are listed at
+https://hpc.iitkgp.ac.in/HPCF/userpol
+.
+
+
+
+
+
+Reset
+
+Preview

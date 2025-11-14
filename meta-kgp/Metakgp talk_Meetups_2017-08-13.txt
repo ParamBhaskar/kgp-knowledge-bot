@@ -1,0 +1,6 @@
+Hey, on the last point, regarding Pranit's suggestion, I have done that with first years and they get really bored because they don't as yet get why PEP8 or tools like Git exist in the first place. So, asking them to work on conventions / version control confuses them more. We should rethink that one.
+An addition to the project list, can be a small self-contained project that we have been talking about for a quite a while now (Like the archiving of our Slack at periodic intervals. metakgp/opsa exists but someone might be interested to work on bootstrapping it so that it runs every week / every month, etc) - Icyflame (talk) 08:59, 14 August 2017 (IST)
+
+
+
+

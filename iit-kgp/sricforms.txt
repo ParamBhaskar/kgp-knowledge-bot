@@ -1,0 +1,523 @@
+html
+
+
+
+
+
+======= Header =======
+
+
+
+SRIC
+, IIT Kharagpur
+
+Uncomment below if you prefer to use an image logo
+
+<a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>
+
+
+
+Home
+
+About
+
+
+Deans Message
+
+Administration
+
+Rules
+
+
+SRIC Rules
+
+Institute Overhead (Amendment) Rules
+
+
+
+Staff
+
+Project: Snapshot
+
+Committees
+
+
+
+News
+
+
+New Outcome
+
+Call for Proposal
+
+
+
+Projects
+
+
+Major Projects
+
+Research Projects
+
+Consultancy Projects
+
+All Projects
+
+
+
+Patent and IP
+
+
+IPR&IR
+
+Register a Patent
+
+
+
+<li><a class="nav-link scrollto" href="https://sric.iitkgp.ac.in/web4/tech">Patent and IP</a></li>
+
+Lab to Market
+
+
+Industry Tech Transfer Details
+
+Research Activities
+
+Available Technology & TRL
+
+
+
+li><a class="nav-link scrollto" href="#team">Downloads</a></li
+
+Career
+
+
+Project Positions
+
+Project Staff
+
+
+
+Contact us
+
+Others
+
+
+Gallery
+
+SRIC Forms
+
+
+
+li><a class="getstarted scrollto" href="#about">Contact</a></li
+
+
+
+
+
+End Header
+
+
+
+
+SRIC FORMS
+
+
+
+
+
+Registration of Projects
+
+<ul class="list-unstyled">        
+                              <li><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/SRIC_Project_Acceptance_form.pdf?1763038691" target=_blank>Research Project Acceptance Form <i class="fas fa-file-pdf" aria-hidden="true"></i></a>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/doc/rs_form.docx?1763038691" target=_blank><i class="fas fa-file-word" aria-hidden="true"></i></a></li>
+                              <br>
+                              <li><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/doc/aca_appr_form_R.docx?1763038691" target=_blank>Approval Form for Projects Sponsored by Academic Institutes/in Advisory Capacity (Additional)</a></li>
+                              <br>
+                              <li><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/con_form-revised.pdf?1763038691" target=_blank>Consultancy Project Acceptance Form &nbsp;&nbsp;<i class="fas fa-file-pdf" aria-hidden="true"></i></a>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/doc/con_form-revised.docx?1763038691" target=_blank><i class="fas fa-file-word" aria-hidden="true"></i></a></li>
+                              <li><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/doc/con_appr_form-R.docx?1763038691" target=_blank>Consultancy Project Approval Form (Additional)</a></li>
+                            </ul>
+Project Initiation link available in ERP:
+
+SRIC ==>  PI/Co-PI ==> Project Creation Form
+
+
+
+
+Recruitment
+
+
+
+Agreement Form
+
+
+
+Form S-2
+
+
+
+Form S-3
+
+
+
+Form S-4
+
+
+
+Form S-5
+
+
+
+
+
+
+Assessment of Fellow & Staff
+
+
+
+Assessment for fellowship Extension & Increment Form
+
+
+
+Project Staff Assessment for Extension & Increment Form
+
+
+
+//page-content
+
+//page-row
+
+
+
+
+Purchase related
+
+GeM
+
+
+
+GeM Training Modules
+
+
+Flow Diagram for GeM purchase (Slide 1)
+
+
+Flow Diagram for GeM purchase (Slide 2)
+
+-li><a href="#"><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/SRIC GRN Manual for PIs.pdf?1763038691" target=_blank>GRN for SRIC Purchase</a></li
+
+
+User Manual for Generation of GRN Certificate
+
+
+User Manual for Mini Purchase
+
+
+Indent for Purchase (GeM)
+
+
+Template for Tender (Purchase) Committee Formation
+
+
+Template for (Technical) Recommendation of the Tender Committee
+
+
+Template for (Price) Recommendation of the Tender Committee
+
+
+Template for Recommendation of the Tender Committee for Single Bid
+
+
+Self Declaration for Local Content
+
+
+Land & Border Certificate
+
+
+Original Equipment Manufacturer (OEM)
+
+
+Performance Security Guarantee Bond
+
+
+HOD approval Format as per New GFR amendment rule
+
+
+Notice Special Provision GFR
+
+
+
+MoF-DoE Procurement Manuals
+
+
+
+Manual for Procurement of Goods
+
+
+Manual for Procurement of Works with corrigendum
+
+
+Procurement of Consultancy & Other Services
+
+
+
+Tender
+
+
+li><a href="#"><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/NIT.docx?1763038691" target=_blank>Notice Inviting Tender Template (NIT) &nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/NIT.docx?1763038691" target=_blank><i class="fas fa-file-word" aria-hidden="true"></i></a></li
+
+li><a href="#"><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/NIT.pdf?1763038691" target=_blank>Notice Inviting Tender Template (NIT) <i class="fas fa-file-pdf" aria-hidden="true"></i></a>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/NIT.docx?1763038691" target=_blank><i class="fas fa-file-word" aria-hidden="true"></i></a></li
+
+
+Global Tender (GTE)
+
+
+
+
+Audit (Purchase)
+
+
+
+Template for Tender (Purchase) Committee Formation
+
+
+Template for (Technical) Recommendation of the Tender Committee
+
+
+Template for (Price) Recommendation of the Tender Committee
+
+
+Template for Recommendation of the Tender Committee for Technical and Price Evaluation for Single Offer or Resultant Single Tender
+
+
+Illustrative Check Points for Procurement
+
+
+
+List of Documents for Local Purchases
+
+
+Self Declaration for Local Content
+
+
+Land & Border Certificate
+
+
+
+Forms
+
+
+
+Purchase Requisition Form (Indigenous)
+
+
+Purchase Requisition Form (Foreign)
+
+
+Enquiry Inviting Quotations
+
+
+Local Purchase Committee Certificate (Template)
+
+
+
+Proprietary Nature Certificate (Department)
+
+
+Proprietary Nature Certificate (Indigenous Vendor)
+
+
+Proprietary Nature Certificate (Foreign Vendor)
+
+
+
+GST Exemption Certificate (Departmental Purchase)
+
+
+CGST & IGST Exemption Notifications
+
+
+DSIR Certificate
+
+
+
+Rate Contract for supply of Laboratory Chemicals & Glasswares (2019-2020)
+
+li<a href="#"><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://sric.iitkgp.ac.in/web4/public/docss/NEW INDENT other than GeM.docx?1763038691" target=_blank>Purchase Indent other than (GeM)</a></li-- REMOVED AS INSTRUCTED BY COMPETENT AUTHORITY
+
+
+
+
+
+
+Miscellaneous forms
+
+
+
+Fellowship Claim Form
+
+
+
+No Demand Certificate
+
+
+
+TA Form
+
+
+
+Request for Advance (through ERP link)
+
+
+Enrollment to PhD (through ERP link)
+
+li><a href="#"><i class="fas fa-book"></i>&nbsp;&nbsp;<a href="https://erp.iitkgp.ac.in?1763038691" target=_blank>VSRC Accomodation Request (through ERP login only)</a></li
+
+
+
+//page-row
+
+
+//page-content
+
+
+======= Footer =======
+
+
+
+
+
+
+
+SRIC
+
+Indian Institute of Technology
+
+Kharagpur, WB
+721302, INDIA
+
+Phone:
++91 03222 282192
+
+Email:
+sricoffice@sric.iitkgp.ac.in
+
+
+
+
+
+
+a href="#" class="google-plus"><i class="bx bxl-skype"></i></a
+
+
+
+
+
+
+Useful Links
+
+
+
+Home
+
+
+Administration
+
+
+Staff
+
+
+Career
+
+
+Contact Us
+
+
+
+
+Our Services
+
+
+
+Research Projects
+
+
+Consultancy Projects
+
+
+Patent & IP
+
+
+Lab to Market
+
+
+Career
+
+
+
+
+Our Newsletter
+
+Coming Soon!!
+
+
+
+
+
+
+
+
+
+© Copyright
+SRIC, IIT Kharagpur
+. All Rights Reserved
+
+
+All the links in the footer should remain intact.
+
+You can delete the links only if you purchased the pro version.
+
+Licensing information: https://bootstrapmade.com/license/
+
+Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/multi-responsive-bootstrap-template/
+Designed by
+BootstrapMade
+
+
+
+End Footer
+
+
+
+
+
+
+Vendor JS Files
+
+
+
+
+
+
+
+
+<script type="text/javascript" src='https://sric.iitkgp.ac.in/web4/public/assets/vendor/pretty-photo/js/jquery.prettyPhoto.js' async></script>
+
+Template Main JS File
+
+
+
+
+
+
+
+Include DataTables Buttons library
+
+DataTables CSS
+
+
+
+jQuery and DataTables JS
+
+
+
+DataTables Buttons

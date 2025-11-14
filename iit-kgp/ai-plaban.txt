@@ -1,0 +1,1085 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Artificial Intelligence
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Adway Mitra
+
+
+
+
+
+Jiaul Hoque Paik
+
+
+
+
+
+Koustav Rudra
+
+
+
+
+
+Mahesh Mohan M R
+
+
+
+
+
+Plaban Kumar Bhowmick
+
+
+
+
+
+Prabhat Kumar Mishra
+
+
+
+
+
+Somdyuti Paul
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Plaban Kumar Bhowmick
+
+
+
+Associate Professor
+
+Artificial Intelligence
+
+
++91-3222-282114
+
+
+plaban@cai.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Program Officer (Instrumental Music), National Cultural Appreciation (NCA) coursess
+
+
+
+Research Areas
+
+
+
+Artificial Intelligence
+
+Natural Language Pocessing
+
+Digital Library
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+1)
+Automated answer grading:
+Objective of this work is to explore textual features and machine learning models to automatically grade the student provided free text answers. This work makes use of semantic similarity, contrast/negation detection and argumentative text analysis to predict grade with help of regression models.
+2)
+Augmenting Learner Experience:
+This work aims at augmenting learner experience by augmenting learning materials with additional information. Categories of augmentations include automated assessment item generation for text and video based learning materials, video lecture navigation through automated topic map generation, linking important parts of learning materials with external resources (e.g., Wikipedia, animation, games etc.)
+3)
+Graph Machine Learning:
+Deep learning over network or graph data is gaining importance as it can model domains where the information does not have regular structure (e.g. social networks, knowledge graphs, biological information networks). We focus on theoretical and practical problems in this domain.
+
+
+All Publications
+
+
+Augmenting Video Lectures: Identifying Off-topic Concepts and Linking to Relevant Video Lecture Segments
+by
+Ghosh K., Nangi S.R., Kanchugantla Y., Rayapati P.G., Bhowmick P.K., Goyal P.  International Journal of Artificial Intelligence in Education  - (2021)
+
+Feature Engineering and Ensemble-based Approach for Improving Automatic Short-answer Grading Performance
+by
+Bhowmick P. K., Sahu A.  IEEE Transactions on Learning Technologies 13 77-90 (2020)
+
+Enhancing access to scholarly publications with surrogate resources
+by
+Sanyal D. K., Bhowmick P.  K., Das P.  P., Chattopadhyay S. , Santosh T.  Scientometrics 121 - (2019)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+An open-source Datathon platform (Datahub Creation)
+IIT ALUMNI & OTHER DONOURS
+National Digital Library of India (NDLI) Phase-III
+Ministry of Education
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of National Digital Library of India as a Digital Knowledge Asset of the Nation
+Ministry of Human Resource Development, Department of Higher Education, Government of India
+Malaviya Mission Capacity Building Teaching Learning Programme on Holistic and Multidisciplinary Education
+UNIVERSITY GRANTS COMMISSION
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Animesh
+
+Area of Research:
+Graph Machine Learning
+
+
+
+
+
+Debarshi Dey
+
+Area of Research:
+Graph Machine Learning
+
+
+
+
+
+Rekha Regar
+
+Area of Research:
+Natural Language Processing
+
+
+
+
+
+Trishita Mukherjee
+
+Area of Research:
+Graph Machine Learning
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+IBM Shared University Research
+
+Best Technical Design, ICCE
+
+Shared University Research
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Semantics-Aware Query Expansion using Pseudo-Relevance Feedback
+by
+Singh P. K., Bhowmick P.  K. Journal of Information Science  1-1 (Accepted/In-Press)
+
+On the Banks of Shodhganga: Analysis of the Academic Genealogy Graph of an Indian ETD Repository
+by
+Singh D. K., Bhowmick P.  K., Sanyal D.  K. Scientometrics  - (Accepted/In-Press)
+
+Knowledge graph based entity selection framework for ad-hoc retrieval
+by
+Singh P. K., Bhowmick P.  K. Journal of Web Semantics 84 0-0 (2025)
+
+Investigating the effect of multiple try-feedback on students computational thinking skills through online inquiry-based learning platform
+by
+Jha N. K., Bhowmick P.  K., Bhagat K.  K. Educational technology research and development 72 3295-3347 (2024)
+
+Online Inquiry-based Learning Systems for Argumentation: A Systematic Review
+by
+Jha N. K., Bhagat K.  K., Bhowmick P.  K. Educational Technology and Society 27 1-28 (2024)
+
+Researcher Influence Prediction (ResIP) using Academic Genealogy Network
+by
+Singh D. K., Bhowmick P.  K., Paik J.  H. Journal of Informetrics  0-0 (2023)
+
+Selective Identification and Quantification of VOCs using Metal Nanoparticles Decorated SnO2 Hollow-Spheres based Sensor Array and Machine Learning
+by
+Acharyya S., Bhowmick P.  K., Guha P.  K. Journal of Alloys and Compounds 968 0-0 (2023)
+
+National digital library of India: democratizing education in India
+by
+Bhowmick P. K., Das P.  P., Chakrabarti P.  P., Sanyal D.  K. Communications of the ACM 65 58-61 (2022)
+
+Neural Network Guided Fast and Efficient Query-Based Stemming by Predicting Term Co-occurrence Statistics
+by
+Singh P., Bhowmick P.K. SN Computer Science 3 - (2022)
+
+Augmenting Video Lectures: Identifying Off-topic Concepts and Linking to Relevant Video Lecture Segments
+by
+Ghosh K., Nangi S.R., Kanchugantla Y., Rayapati P.G., Bhowmick P.K., Goyal P. International Journal of Artificial Intelligence in Education  - (2021)
+
+A Review of Author Name Disambiguation Techniques for the PubMed Bibliographic Database
+by
+Sanyal D. K., Bhowmick P.  K., Das P.  P. Journal of Information Science 47 227-254 (2021)
+
+Feature Engineering and Ensemble-based Approach for Improving Automatic Short-answer Grading Performance
+by
+Bhowmick P. K., Sahu A. IEEE Transactions on Learning Technologies 13 77-90 (2020)
+
+Enhancing access to scholarly publications with surrogate resources
+by
+Sanyal D. K., Bhowmick P.  K., Das P.  P., Chattopadhyay S. , Santosh T. Scientometrics 121 - (2019)
+
+National  Digital  Library:  A  Platform  for  Paradigm Shift in Education & Research in India
+by
+Das P. P., Bhowmick P.  K., Sarkar S. , Sutradhar B. , Chattopadhyay S. , Basu A. , Ghosh S.  K., Chattopadhyay N.  G., Chakrabarti P.  P. Science and Culture 82 4-11 (2016)
+
+National Digital Library: Building a National Asset,
+by
+Das P. P., Chakrabarti P.  P., Bhowmick P.  K., Sarkar S. Yojana 60 19-23 (2016)
+
+Sentence level news emotion analysis in fuzzy multi-label classification framework
+by
+P. K. Bhowmick, A. Basu, P. Mitra and A. Prasad Special issue on Natural Language Processing and its Applications: Research in Computing Science 46 143 - 154 (2010)
+
+Do we agree? Measuring agreement on the human judgements in emotion annotation of news sentences
+by
+P. K. Bhowmick, A. Basu and P. Mitra Journal of Cybernetics and Systems 41 469 - 488 (2010)
+
+A Framework for Manual Ontology Engineering for Management of Learning Material Repository
+by
+Bhowmick P. K., Roy D. , Sarkar S. , Basu A. International Journal of computer Science & Applications 7 (2) 30-52 (2010)
+
+A framework for the automatic generation of Indian Sign Language
+by
+T. Dasgupta, A. basu, P. K. Bhowmick and P. Mitra Journal Of Intelligent Systems 19 - (2010)
+
+Copyright
+
+CT-ONLINQ (Online Inquiry-based Platform for Computational Thinking) [Computer software].
+by
+Jha N. K., Bhagat K.  K., Bhowmick P.  K.   0-0 (2024)
+
+Conferences
+
+Usability Evaluation of an Online Inquiry-based Learning Platform for Computational Thinking (CT-ONLINQ)
+by
+Jha N. K., Bhowmick P.  K., Bhagat K.  K. The 23rd IEEE International Conference on Advanced Learning Technologies  - (2023)
+
+Usability Evaluation of an Online Inquiry-Based Learning Platform for Computational Thinking (CT-ONLINQ)
+by
+Jha N.K., Bhowmik P.K., Bhagat K.K. Proceedings - 2023 IEEE International Conference on Advanced Learning Technologies, ICALT 2023  182-186 (2023)
+
+Immediate Feedback in Computational Thinking: Generating hints using a Knowledge Graph
+by
+Jha N.K., Bhowmik P.K., Bhagat K.K. 31st International Conference on Computers in Education, ICCE 2023 - Proceedings 1 55-57 (2023)
+
+Automatic Generation of Research Highlights from Scientific Abstracts
+by
+Rehman T., Sanyal D.K., Chattopadhyay S., Bhowmick P.K., Das P.P. CEUR Workshop Proceedings 3004 69-70 (2021)
+
+Automatic Recognition of Learning Resource Category in a Digital Library
+by
+Banerjee S., Sanyal D.K., Chattopadhyay S., Bhowmick P.K., Das P.P. Proceedings of the ACM/IEEE Joint Conference on Digital Libraries 2021-September 289-290 (2021)
+
+Gazetteer-Guided Keyphrase Generation from Research Papers
+by
+Santosh T.Y.S.S., Sanyal D.K., Bhowmick P.K., Das P.P. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12712 LNAI 655-667 (2021)
+
+Gazetteer-Guided Keyphrase Generation from Research Papers
+by
+S. T., Sanyal D.  K., Bhowmick P.  K., Das P.  P. 25th Pacific-Asia Conference Advances in Knowledge Discovery and Data Mining (PAKDD) 2021  655-667 (2021)
+
+SaSAKE: Syntax and Semantics Aware Keyphrase Extraction from Research Papers
+by
+Santosh T., Sanyal D.  K., Bhowmick P.  K., Das P.  P. 28th International Conference on Computational Linguistics, COLING 2020  5372-5383 (2020)
+
+Segmenting scientific abstracts into discourse categories: A deep learning-based approach for sparse labeled data
+by
+Banerjee S., Sanyal D.K., Chattopadhyay S., Bhowmick P.K., Das P.P. Proceedings of the ACM/IEEE Joint Conference on Digital Libraries  429-432 (2020)
+
+Segmenting Scientific Abstracts into Discourse Categories: A Deep Learning-Based Approach for Sparse Labeled Data
+by
+Bhowmick P. K., Banerjee S. , Sanyal D.  K., Chattopadhyay S. , Das P.  P. Joint Conference on Digital Libraries (JCDL 2020)  429-432 (2020)
+
+Segmenting Scientific Abstracts into Discourse Categories: A Deep Learning-Based Approach for Sparse Labeled Data
+by
+Banerjee S., Sanyal D.  K., Chattopadhyay S. , Bhowmick P.  K., Das P.  P. ACM/IEEE Joint Conference on Digital Libraries (JCDL 2020)  429-432 (2020)
+
+DAKE: Document-Level Attention for Keyphrase Extraction
+by
+Santosh T., Sanyal D.  K., Bhowmick P.  K., Das P.  P. European Conference on Information Retrieval (ECIR 2020)  392-401 (2020)
+
+DAKE: Document-Level Attention for Keyphrase Extraction
+by
+Bhowmick P. K., Das P.  P., Santosh T.  S., Sanyal D.  K. European Conference on Information Retrieval (ECIR 2020)  392-401 (2020)
+
+Analysis of the Academic Genealogy of Education
+by
+Bhowmick P. K., Halder K. , Chattopadhyay A. , Sanyal D.  K., Das P.  P. Joint Conference on Digital Libraries  525-526 (2020)
+
+Analysis of the Academic Genealogy of Education
+by
+Halder K., Chattopadhyay A. , Sanyal D.  K., Bhowmick P.  K., Das P.  P. ACM/IEEE Joint Conference on Digital Libraries (JCDL 2020)  525-526 (2020)
+
+Author name disambiguation in pubmed using ensemble-based classification algorithms
+by
+Jhawar K., Sanyal D., Chattopadhyay S., Bhowmick P.K., Das P.P. Proceedings of the ACM/IEEE Joint Conference on Digital Libraries  469-470 (2020)
+
+Author Name Disambiguation in PubMed using Ensemble-Based Classification Algorithms
+by
+Bhowmick P. K., Jhawar K. , Sanyal D.  K., Das P.  P. Joint Conference on Digital Libraries (JCDL 2020)  469-470 (2020)
+
+Author Name Disambiguation in PubMed using Ensemble-Based Classification Algorithms
+by
+Jhawar  K., Sanyal D.  K., Chattopadhyay S. , Bhowmick P.  K., Das P.  P. ACM/IEEE Joint Conference on Digital Libraries (JCDL 2020)  469-470 (2020)
+
+Learning to retrieve related resources in a bibliographic information network
+by
+Anthony P., Bhowmick P.K. Proceedings of the ACM/IEEE Joint Conference on Digital Libraries 2019-June 283-286 (2019)
+
+Learning to Retrieve Related Resources in a Bibliographic Information Network
+by
+Anthony P., Bhowmick P.  K. ACM/IEEE-CS Joint Conference on Digital Libraries (JCDL 2019)  283-286 (2019)
+
+llumine: A tool to Augment the National Digital Library of India with Full Texts of Research Papers
+by
+Sanyal D. K., Banerjee S. , Agarwal  . , Chattopadhyay  . , Bhowmick P.  K., Das P.  P. 16th IEEE India Council International Conference (INDICON)  - (2019)
+
+Metadata-based Automatic Query Suggestion in Digital Library using Pattern Mining
+by
+Sadhu S., Bhowmick P.  K. 21st International Conference on Asia-Pacific Digital Libraries (ICADL 2019)  - (2019)
+
+Metadata-Based Automatic Query Suggestion in Digital Library Using Pattern Mining
+by
+Bhowmick P. K., Sadhu S. 21st International Conference on Asia-Pacific Digital Libraries, ICADL 2019  213-226 (2019)
+
+Illumine: A tool to augment the national digital library of India with full texts of research papers
+by
+Sanyal D.K., Banetjee S., Agarwal G., Chattopadhyay S., Bhowmick P.K., Pratim Das P. 2019 IEEE 16th India Council International Conference, INDICON 2019 - Symposium Proceedings  - (2019)
+
+OffVid: A System for Linking Off-Topic Concepts to Topically Relevant Video Lecture Segments
+by
+Nangi S. R., Kanchugantla Y. , Rayapati P.  G., Bhowmick P.  K. IEEE International Conference on Advanced Learning Technologies (ICALT 2019)  37-41 (2019)
+
+A metadata extractor for books in a digital library
+by
+Akhtar S.S., Sanyal D.K., Chattopadhyay S., Bhowmick P.K., Das P.P. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11279 LNCS 323-327 (2018)
+
+A Metadata Extractor for Books in a Digital Library
+by
+Akhtar S., Sanyal D.  K., Chattopadhy S. , Bhowmick P.  K., Das P.  P. The 20th International Conference On Asia-Pacific Digital Libraries  323-327 (2018)
+
+Surrogator: A Tool to Enrich a Digital Library with Open Access Surrogate Resources
+by
+Santosh T.Y.S.S., Sanyal D.K., Bhowmick P.K., Das P.P. Proceedings of the ACM/IEEE Joint Conference on Digital Libraries  379-380 (2018)
+
+Surrogator: Enriching a Digital Library with Open Access Surrogates
+by
+T S., Sanyal D. , Bhowmick P.  K. The ACM India Joint International Conference on Data Science & Management of Data CoDS-COMAD 2018  - (2018)
+
+Learning to Extract Comparison Points of Entity Pairs from Wikipedia Articles
+by
+Pani S. K., R N. , Goyal P. , Bhowmick P.  K. JCDL  - (2018)
+
+Learning to Extract Comparison Points of Entity Pairs from Wikipedia Articles
+by
+Pani S.K., Naresh R., Goyal P., Bhowmick P.K. Proceedings of the ACM/IEEE Joint Conference on Digital Libraries  373-374 (2018)
+
+Automatic segmentation and semantic annotation of verbose queries in digital library
+by
+Sadhu S., Bhowmick P.K. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 11057 LNCS 270-276 (2018)
+
+Automatic Segmentation and Semantic Annotation of Verbose Queries in Digital Library
+by
+Sadhu S., Bhowmick P.  K. 22nd International Conference  on Theory and Practice  of Digital Libraries  270-276 (2018)
+
+Using re-ranking to boost deep learning based community question retrieval
+by
+Ghosh K., Bhowmick P.  K., Goyal P. International Conference on Web Intelligence  807-814 (2017)
+
+Augmenting Online Video Lectures with Topically Relevant Assessment Items
+by
+Bhowmick P. K., Roy S. 24th International Conference on Computers in Education  202-211 (2016)
+
+Graph-Alignment Approach towards Identifying Gaps in Student Answer
+by
+Bhowmick P. K., Lambodara A.  S. 24th International Conference on Computers in Education  222-231 (2016)
+
+Architecture for User Experience Tracking and Analytics in National Digital Library (NDL)
+by
+Bhowmick P. K., Aggarwal K. , Anthony P. IEEE Eighth International Conference on Technology for Education (T4E)  176-179 (2016)
+
+Book Chapter/Section
+
+Contextualizing the Pedagogy of Argument Driven Inquiry for Teaching Science in the Open and Distance Learning System
+by
+Mukherjee A., Bhowmick P.  K., Khan S. , Ghosh C.  K. Innovations in Open and Distance Learning for Quality Education  19-25 (2021)
+
+Patent
+
+Internet of things (IoT) application development  (US10628136B2)
+by
+Ghose A., Pal A. , Dutta Choudhury A. , Chattopadhyay T. , Bhowmick P.  K., Chattopadhyay D.   - (2020)
+
+System and method for generating a plan to complete a task in computing environment
+by
+Maiti S., Mukherjee D. , Bhowmick P.  K.   - (2015)
+
+Article in Periodical
+
+Stringing together Technology, Pedagogy and New Age Skills
+by
+Bhowmick P. K. Higher Education Review  18-19 (2018)
+
+Workshop
+
+A Two-Phase Approach Towards Identifying Argument Structure in Natural Language
+by
+Pathak A., Goyal P. , Bhowmick P.  K. Natural Language Processing Techniques for Educational Applications (NLP-TEA)  - (2016)
+
+
+Automatic Generation and Insertion of Assessment Items in Online Video Courses
+by
+A. Krishna, P. K. Bhowmick, A. Sahu, K. Ghosh, S. Roy 20th International Conference on Intelligent User Interfaces  - (2014)
+
+Sahayika: A framework for participatory authoring of knowledge structures for education domain
+by
+P. K. Bhowmick, S. Bhowmick, D. Roy, S. Sarkar and A. Basu IEEE/ACM International Conference on Information and Communication Technologies and Development, ICTD  - (2007)
+
+Samvidha: A ICT system for personalized offline Internet access for rural schools
+by
+P. K. Bhowmick, S. Sarkar, S. Chakraborty, S. Sarkar and A. Basu IEEE/ACM International Conference on Information and Communication Technologies and Development, ICTD  - (2007)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+LTEL: Language Technology for e-learning applications
+Fourth Regional Workshop (Eastern Region) under Pandit Madan Mohan Malavya National Mission on Teachers and Teaching (PMMMNMTT)
+Adaptive Interaction with Learning Material Repository Through Analysis of Access Pattern
+National Digital Library of India Club-School
+Setting up of Teaching Learning Centre for Pedagogy Design & Research
+Enhancing User Experience in Digital Library with Metadata Knowledge Graph
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AWS:NAIRP:Creating a Collateral for Supporting Popular ML Applications on AWS Infrastructure through National AI Resource Platform
+Behavior Modeling in Multi-sensor Environments - Integrating Environment Sensing, Human Sensing & Social Sensing for Rich Insights - Smart Classroom
+Development of national digital library (NDL) of India - towards building a national asset
+Development of National Digital Library of India Knowledge Portal as a National Asset
+Indian Languages Requirement for W3C SSML & SGRS Standard: Study and Evaluation - Bengali
+Integrated Information System and Knowledge Discovery Platform for ONGC
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Dhananjay Kumar Vijay Singh Antarvaso Devi (2025)
+
+Area of Research:
+Text and Network Mining
+
+Thesis Title:
+Trend Analysis and Predictive Modelling in Academic Genealogy Networks
+
+
+
+
+
+Krishnendu Ghosh (2022)
+
+Area of Research:
+Artificial Intelligence in Education
+
+Thesis Title:
+Augmenting Learning Materials to Support Integrated and Multimodal Learning
+
+
+
+
+
+Nitesh Kumar Jha (2024)
+
+Area of Research:
+Computer Supported Collaborative Learning
+
+Thesis Title:
+Online Inquiry-based Learning Platform for Computational Thinking
+
+
+
+
+
+Pankaj Singh (2024)
+
+Area of Research:
+Artificial Intelligence in Education
+
+Thesis Title:
+Semantics and Coherence-based Efficient Query Expansion Techniques for Ad-hoc Retrieval
+
+
+
+
+
+Sahu Archana Lambodara (2020)
+
+Area of Research:
+NLP for E-learning
+
+Thesis Title:
+Computational Models of Summative and Formative Assessment of Short Text Answers
+
+
+
+MS
+Students
+
+
+
+Anisha Kumari Nehra (2024)
+
+Area of Research:
+Learner Behavior Modelling
+
+Thesis Title:
+Analyzing Student Behavior on Video Lectures: An Eye Tracking-Based Study
+
+
+
+
+
+Atif Hassan (2020)
+
+Area of Research:
+Biological information mining
+
+Thesis Title:
+Learning Dense Representations of Medical Subject Headings (MeSH) for Biological Information Mining
+
+
+
+
+
+Poonam Anthony (2020)
+
+Area of Research:
+Learning Analytics
+
+Thesis Title:
+Analytics and Recommendation Framework for Digital Library
+
+
+
+
+
+Subhayan Roy (2020)
+
+Area of Research:
+Language processing for e-learning
+
+Thesis Title:
+Augmenting Online Video Lectures with Automatically Generated Questions
+
+
+
+
+
+Susmita Sadhu (2021)
+
+Area of Research:
+Semantic Web in e-learning
+
+Thesis Title:
+Automatic Semantic Analysis of Queries to Facilitate Digital Library Search
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+2
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

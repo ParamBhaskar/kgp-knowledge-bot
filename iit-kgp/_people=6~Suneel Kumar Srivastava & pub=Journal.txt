@@ -1,0 +1,3320 @@
+html
+
+[if IE 8]>			<html class="ie ie8"> <![endif]
+
+[if IE 9]>			<html class="ie ie9"> <![endif]
+
+[if gt IE 9]><!
+
+
+<![endif]
+
+
+AVAILABLE BODY CLASSES:
+		
+		smoothscroll 			= create a browser smooth scroll
+		enable-animation		= enable WOW animations
+
+		bg-grey					= grey background
+		grain-grey				= grey grain background
+		grain-blue				= blue grain background
+		grain-green				= green grain background
+		grain-blue				= blue grain background
+		grain-orange			= orange grain background
+		grain-yellow			= yellow grain background
+		
+		boxed 					= boxed layout
+		pattern1 ... patern11	= pattern background
+		menu-vertical-hide		= hidden, open on click
+		
+		BACKGROUND IMAGE [together with .boxed class]
+		data-background="assets/images/boxed_background/1.jpg"
+
+
+wrapper
+
+
+Top Bar
+
+
+
+right
+
+
+
+Search
+
+
+
+Achievements
+
+
+
+WHY IIT KGP?
+
+
+
+PROSPECTIVE FACULTY
+
+
+
+GALLERY
+
+
+PAGES
+
+Students
+
+
+Placement
+
+Research Scholars Day
+
+Admission
+
+Festivals
+
+Activity
+
+
+
+PAGES
+
+Essentials
+
+
+IIT Kharagpur
+
+<li><a href="http://www.iitkgp.ac.in/"><i class="et-grid"></i> Email</a></li>
+
+ERP
+
+Apna IIT KGP
+
+Library
+
+CRF
+
+Web Mail
+
+
+
+
+left
+
+
+IIT Kharagpur
+
+
+
+
+/Top Bar
+
+AVAILABLE HEADER CLASSES
+
+				Default nav height: 96px
+				.header-md 		= 70px nav height
+				.header-sm 		= 60px nav height
+
+				.noborder 		= remove bottom border (only with transparent use)
+				.transparent	= transparent header
+				.translucent	= translucent header
+				.sticky			= sticky header
+				.static			= static header
+				.dark			= dark header
+				.bottom			= header on bottom
+				
+				shadow-before-1 = shadow 1 header top
+				shadow-after-1 	= shadow 1 header bottom
+				shadow-before-2 = shadow 2 header top
+				shadow-after-2 	= shadow 2 header bottom
+				shadow-before-3 = shadow 3 header top
+				shadow-after-3 	= shadow 3 header bottom
+
+				.clearfix		= required for mobile menu, do not remove!
+
+				Example Usage:  class="clearfix sticky header-sm transparent noborder"
+
+
+TOP NAV
+
+
+
+Mobile Menu Button
+
+
+
+
+Logo
+
+
+
+
+Top Nav 
+							
+							AVAILABLE CLASSES:
+							submenu-dark = dark sub menu
+
+
+
+NOTE
+									
+									For a regular link, remove "dropdown" class from LI tag and "dropdown-toggle" class from the href.
+									Direct Link Example: 
+
+									<li>
+										<a href="#">HOME</a>
+									</li>
+
+
+FEATURES
+
+Academic
+
+
+ADMISSION
+
+PROGRAMME
+
+<li><a href="laboratory"><i class="et-grid"></i>LABORATORIES</a></li>
+
+LIBRARY
+
+SEMINARS
+
+
+
+PAGES
+
+Research
+
+
+RESEARCH AREAS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/resgroup"><i class="et-grid"></i> RESEARCH groups</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/resact"><i class="et-grid"></i> RESEARCH ACTIVITIES</a></li>
+
+RESEARCH PROJECTS
+
+CONSULTANCY PROJECTS
+
+SPONSORED PROJECTS
+
+
+
+PAGES
+
+Publications
+
+
+Publications in Journal
+
+Publications in Conference
+
+Books and Edited Chapters
+
+Patents
+
+Students Thesis
+
+
+
+PAGES
+
+People
+
+
+FACULTY MEMBERS
+
+RESEARCH SCHOLARS
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/students"><i class="et-grid"></i> MASTERS STUDENTS</a></li>
+											<li><a href="http://www.chemistry.iitkgp.ac.in/student1"><i class="et-grid"></i> BTECH STUDENTS</a></li>
+
+STAFFS
+
+
+
+PAGES
+
+
+Lab
+
+
+ACADEMIC LABORATORY
+
+RESEARCH LABORATORY
+
+LAB BOOKING LIST
+
+
+
+
+PAGES
+
+Department
+
+
+ABOUT the Department
+
+<li><a href="http://www.chemistry.iitkgp.ac.in/achievements"><i class="et-grid"></i> Achivements</a></li>
+
+About IIT Kharagpur
+
+From the Desk of the Head
+
+CONTACT US
+
+
+
+
+
+
+
+
+/Top Nav
+
+
+
+
+
+Journal Publications
+
+
+
+Journal
+
+Conference
+
+Books
+
+
+
+
+
+
+
+
+
+
+LEFT
+
+
+
+Search by Faculty: Suneel Kumar Srivastava
+
+
+Ru-Doped CuO/MoS2 Nanostructures as Bifunctional Water-Splitting Electrocatalysts in Alkaline Media
+
+Authors :
+A Maiti, S. K Srivastava
+
+Volumn :
+4 (8),
+Pages :
+7675-7685
+
+Journal :
+ACS Applied Nano Materials,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Hollow Polyaniline Microsphere/MnO2/Fe3O4 Nanocomposites in Adsorptive Removal of Toxic Dyes from Contaminated Water
+
+Authors :
+S Dutta, SK Srivastava, B Gupta, AK Gupta
+
+Volumn :
+13, 45,
+Pages :
+54324–54338
+
+Journal :
+ACS Applied Materials    Interfaces,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Fabrication of N-Doped Reduced Graphite oxide/MnCo2O4 Nanocomposites for Enhanced Microwave Absorption Performance
+
+Authors :
+K Ghosh, SK Srivastava
+
+Volumn :
+37, 6,
+Pages :
+2213–2226
+
+Journal :
+Langmuir,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Functionalized Graphene/Nickel/Polyaniline Ternary Nanocomposites: Fabrication and Application as Electromagnetic Wave Absorber
+
+Authors :
+Manna, R.; Ghosh, k.; Srivastava, S. K.
+
+Volumn :
+37, 24,
+Pages :
+7430–7441
+
+Journal :
+Langmuir,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+?-MnO2 Nanoflowers and Their Reduced Graphene Oxide Nanocomposites for Electromagnetic Interference Shielding
+
+Authors :
+J Mondal, SK Srivastava
+
+Volumn :
+3,
+Pages :
+11048-11059
+
+Journal :
+ACS Applied Nano Materials,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Room-Temperature One-Step Synthesis of Silver/Reduced Graphene Oxide Nanocomposites as an Excellent Microwave Absorber
+
+Authors :
+J Mondal, SK Srivastava
+
+Volumn :
+37, 45,
+Pages :
+13409–13419
+
+Journal :
+Langmuir,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Reduced Graphene Oxide/Fe3O4/Polyaniline Ternary Composites as a Superior Microwave Absorber in the Shielding of Electromagnetic Pollution
+
+Authors :
+R. Manna, S.K.Srivastava
+
+Volumn :
+6,
+Pages :
+9164-9175
+
+Journal :
+ACS Omega,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Fabrication of High Dielectric Materials Through Selective Insertion of Functionalized Reduced Graphene Oxide on Hard Segment of Thermoplastic Polyurethane
+
+Authors :
+R. Manna, K. Ghosh, S.K. Srivastava
+
+Volumn :
+21,
+Pages :
+5569-5582
+
+Journal :
+Journal of Nanoscience and Nanotechnology,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Enhanced Supercapacitor Performance and Electromagnetic Interference Shielding Effectiveness of CuS Quantum Dots Grown on Reduced Graphene Oxide Sheets
+
+Authors :
+K Ghosh, SK Srivastava
+
+Volumn :
+7,
+Pages :
+4582–4596
+
+Journal :
+ACS Omega,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Recent advances on the removal of dyes from wastewater using various adsorbents: A critical review
+
+Authors :
+Soumi Dutta, Bramha Gupta, Suneel Kumar Srivastava, Ashok Kumar Gupta
+
+Volumn :
+2,
+Pages :
+4497– 4531
+
+Journal :
+Materials Advances,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Exfoliated Graphite Nanoplatelet (xGnP) Filled EVA/EOC Blends Nanocomposites for Efficient Microwave Absorption in the S-band (2-4GHz)
+
+Authors :
+Parida, S.; Parida, R.; Parida, B.; Srivastava, S. K.; Nayak, N. C.
+
+Volumn :
+207,
+Pages :
+108716
+
+Journal :
+Compos. Sci. and Technol.,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Polypyrrole–polyaniline copolymer coated green rice husk ash as an effective adsorbent for the removal of hexavalent chromium from contaminated water
+
+Authors :
+S Dutta, SK Srivastava, AK Gupta
+
+Volumn :
+2 (7),
+Pages :
+2431-2443
+
+Journal :
+Materials Advances,
+Year :
+2021,
+Post On :
+01-12-2021
+
+
+
+
+Superior Supercapacitor Performance of Bi2S3 Nanorod/Reduced Graphene Oxide Composites
+
+Authors :
+K. Ghosh, S.K. Srivastava
+
+Volumn :
+49,
+Pages :
+16993-17004
+
+Journal :
+Dalton Trans,
+Year :
+2020,
+Post On :
+01-12-2021
+
+
+
+
+?-MnO2 Nanoflowers and Their Reduced Graphene Oxide Nanocomposites for Electromagnetic Interference Shielding
+
+Authors :
+J. Mondal, S.K. Srivastava
+
+Volumn :
+3,
+Pages :
+11048-11059
+
+Journal :
+ACS Appl. Nano Mater,
+Year :
+2020,
+Post On :
+01-12-2021
+
+
+
+
+Transition-Metal-Substituted Cobalt Carbonate Hydroxide Nanostructures as Electrocatalysts in Alkaline Oxygen Evolution Reaction
+
+Authors :
+A Karmakar, SK Srivastava
+
+Volumn :
+3,
+Pages :
+7335-7344
+
+Journal :
+ACS Applied Energy Materials,
+Year :
+2020,
+Post On :
+01-12-2021
+
+
+
+
+Hollow Polyaniline Microsphere/Fe3 O4 Nanocomposite as an Effective Adsorbent for Removal of Arsenic from Water
+
+Authors :
+S Dutta, K Manna, SK Srivastava, AK Gupta, MK Yadav
+
+Volumn :
+10,
+Pages :
+1-14
+
+Journal :
+Scientific reports,
+Year :
+2020,
+Post On :
+01-12-2021
+
+
+
+
+N, Ru Codoped Pellet Drum Bundle-Like Sb2S3: An Efficient Hydrogen Evolution Reaction and Hydrogen Oxidation Reaction Electrocatalyst in Alkaline Medium
+
+Authors :
+A Maiti, SK Srivastava
+
+Volumn :
+12,
+Pages :
+7057-7070
+
+Journal :
+ACS Applied Materials    interfaces,
+Year :
+2020,
+Post On :
+01-12-2021
+
+
+
+
+Tuning of Shells in Trilaminar Core@ Shell Nanocomposites in Controlling Electromagnetic Interference through Switching of the Shielding Mechanism
+
+Authors :
+K Manna, SK Srivastava
+
+Volumn :
+36,
+Pages :
+4519-4531
+
+Journal :
+Langmuir,
+Year :
+2020,
+Post On :
+01-12-2021
+
+
+
+
+Hierarchical Assembly of Nanodimensional Silver–Silver Oxide Physical Gels Controlling Nosocomial Infections
+
+Authors :
+A Roy, SK Srivastava, SL Shrivastava, AK Mandal
+
+Volumn :
+50,
+Pages :
+32617–32631
+
+Journal :
+ACS Omega,
+Year :
+2020,
+Post On :
+01-12-2021
+
+
+
+
+Electromagnetic interference shielding effectiveness of amorphous and nanocomposite soft magnetic ribbons
+
+Authors :
+P Murugaiyan, A Mitra, AK Panda, AS Kumar, RK Roy, K Manna
+
+Volumn :
+568,
+Pages :
+13-17
+
+Journal :
+Physica B: Condensed Matter,
+Year :
+2019,
+Post On :
+01-12-2021
+
+
+
+
+Nanostructured ZrO2/MWCNT Hybrid Materials: Fabrication, Characterization and Applications in Shielding of Electromagnetic Pollution
+
+Authors :
+K. Ghosh, SK Srivastava, S Puravankara
+
+Volumn :
+19 (6),
+Pages :
+3367-3375
+
+Journal :
+Journal of nanoscience and nanotechnology,
+Year :
+2019,
+Post On :
+01-12-2021
+
+
+
+
+Synergistic effect of Fe3O4 anchored N-doped rGO hybrid on mechanical, thermal and electromagnetic shielding properties of epoxy composites
+
+Authors :
+S Chhetri, NC Adak, P Samanta, NC Murmu, SK Srivastava, T Kuila
+
+Volumn :
+166,
+Pages :
+371-3813
+
+Journal :
+Composites Part B: Engineering,
+Year :
+2019,
+Post On :
+01-12-2021
+
+
+
+
+In situ growth of Co3O4 nanoflakes on reduced graphene oxide-wrapped Ni-foam as high performance asymmetric supercapacitor
+
+Authors :
+S Raj, SK Srivastava, P Kar, P Roy
+
+Volumn :
+302,
+Pages :
+327-337
+
+Journal :
+ElectrochimicaActa,
+Year :
+2019,
+Post On :
+01-12-2021
+
+
+
+
+Multiwalled carbon nanotubes/Hectorite hybrid reinforced styrene butadiene rubber nanocomposite: Preparation and properties
+
+Authors :
+B Bhuyan, SK Srivastava, J Pionteck
+
+Volumn :
+58 (5),
+Pages :
+537-546
+
+Journal :
+Polymer-Plastics Technology and Materials,
+Year :
+2019,
+Post On :
+01-12-2021
+
+
+
+
+Nanostructured ZrO?/MWCNT Hybrid Materials: Fabrication, Characterization and Applications in Shielding of Electromagnetic Pollution
+
+Authors :
+K Ghosh, S K Srivastava, S. Puravankara
+
+Volumn :
+19(6),
+Pages :
+3367-3375
+
+Journal :
+J Nanosci. Nanotechnol,
+Year :
+2019,
+Post On :
+01-12-2021
+
+
+
+
+Nanocarbon reinforced rubber nanocomposites: Detailed insights about mechanical, dynamical mechanical properties, Payne, and Mullin effects
+
+Authors :
+S.K. Srivastava, Y.K. Mishra
+
+Volumn :
+8 (11),
+Pages :
+945
+
+Journal :
+Nanomaterials,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Hollow nanostructures of metal oxides as efficient absorbers for electromagnetic interference shielding
+
+Authors :
+V. Sharma, K. Manna, S.K. Srivastava, A. Chandra
+
+Volumn :
+52 (1),
+Pages :
+015301
+
+Journal :
+Journal of Physics D: Applied Physics,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Sulphur edge and vacancy assisted nitrogen-phosphorus co-doped exfoliated tungsten disulfide: a superior electrocatalyst in hydrogen evolution reaction
+
+Authors :
+Anurupa Maiti, Suneel Kumar Srivastava
+
+Volumn :
+10,
+Pages :
+1039/c8ta06918b
+
+Journal :
+J. Mater. Chem,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Contrasting Role of Defect-Induced Carbon Nanotubes in Electromagnetic Interference Shielding
+
+Authors :
+K Manna, SK Srivastava
+
+Volumn :
+122,
+Pages :
+19913-19920
+
+Journal :
+The Journal of Physical Chemistry C,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Magnesium Aluminium Layered Double Hydroxide Assisted Dispersion of Multiwalled Carbon Nanotubes for Enhanced Reinforcement of Ethylene-co-Vinyl Acetate Matrix
+
+Authors :
+
+
+Volumn :
+26,
+Pages :
+868-871
+
+Journal :
+Macromolecular Research,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Green Synthesis of Carbon Dot Weak Gel from Pear Juice: Optical Properties and Sensing Application
+
+Authors :
+J Mondal, SK Srivastava
+
+Volumn :
+3,
+Pages :
+8444-8457
+
+Journal :
+ChemistrySelect,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Multiwalled Carbon Nanotubes/Hectorite Hybrid Reinforced Styrene Butadiene Rubber Nanocomposite: Preparation and Properties
+
+Authors :
+B Bhuyan, SK Srivastava, J Pionteck
+
+Volumn :
+2018,
+Pages :
+1493117
+
+Journal :
+Polymer-Plastics Technology and Engineering,
+Year :
+2018,
+Post On :
+01-12-2021
+
+Link
+
+
+
+
+Multiwalled carbon nanotube/montmorillonite hybrid filled ethylene?co?vinyl acetate nanocomposites with enhanced mechanical properties, thermal stability, and dielectric response
+
+Authors :
+B Bhuyan, A  Roy, SK Srivastava, V Mittal
+
+Volumn :
+58,
+Pages :
+1155-1165
+
+Journal :
+Polymer Engineering    Science,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Ethylene-co-Vinyl Acetate/MWCNTs/Hectorite Elastomeric Nanocomposites: Characterization and Electrical Properties
+
+Authors :
+B Bhuyan, SK Srivastava, V Mittal
+
+Volumn :
+18,
+Pages :
+4057-4064
+
+Journal :
+Journal of Nanoscience and Nanotechnology,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Deposition of Tin Oxide Thin Films by Successive Ionic Layer Adsorption Reaction Method and Its Characterization
+
+Authors :
+S Raj, S Kumar, SK Srivastava, P Kar, P Roy
+
+Volumn :
+18,
+Pages :
+2569-2575
+
+Journal :
+Journal of Nanoscience and Nanotechnology,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Fabrication of Elastomer Blends Involving Core (Polystyrene)@Shell (Polyaniline) Approach, their Characterization and Applications in Electromagnetic    Shielding
+
+Authors :
+Ritwik Panigrahi, Suneel Kumar Srivastava, Jürgen Pionteck
+
+Volumn :
+91 (1),
+Pages :
+97–119
+
+Journal :
+Rubber Chemistry and Technology,
+Year :
+2018,
+Post On :
+01-12-2021
+
+
+
+
+Fabrication of functionalized graphene filled carboxylated nitrile rubber nanocomposites as flexible dielectric materials
+
+Authors :
+R Manna, SK Srivastava
+
+Volumn :
+1,
+Pages :
+780-788
+
+Journal :
+Materials Chemistry Frontiers,
+Year :
+2017,
+Post On :
+01-12-2021
+
+
+
+
+2MWCNT/Hectorite hybrid filled acrylonitrile butadiene rubber/ethylene-co-vinyl acetate blend nanocomposites preparation and properties
+
+Authors :
+B. Bhuyan and S. K. Srivastava, J. Pionteck
+
+Volumn :
+24,
+Pages :
+150
+
+Journal :
+J Polym Res,
+Year :
+2017,
+Post On :
+01-12-2021
+
+
+
+
+Polarity directed expulsion of polystyrene from polystyrene@polyaniline in fabrication of conducting blends of diverse rubbers
+
+Authors :
+R. Pannigrahi, S.K. Srivastava and J. Pionteck
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Rubber Chemistry and Technology,
+Year :
+2016,
+Post On :
+01-12-2021
+
+
+
+
+Modeling and Optimization of Defluoridation by Calcined Ca-Al-(NO 3)-LDH Using Response Surface Methodology and Artificial Neural Network Combined with Experimental Design
+
+Authors :
+A.K Gupta, PS Ghosal, SK Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Hazardous, Toxic, and Radioactive Waste,
+Year :
+2016,
+Post On :
+01-12-2021
+
+
+
+
+Effect of Dodecyal Amine Functionalized Graphene on the Mechanical and Thermal Properties of Epoxy-Based Composites
+
+Authors :
+S Chhetri, P Samanta, NC Murmu, SK Srivastava, T Kuila
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer Engineering    Science, DOI: 10.1002/pen.243 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Role of Enhanced Hydrogen Bonding of Selectively Reduced Graphite Oxide in Fabrication of Poly (vinyl alcohol) Nanocomposites in Water as EMI Shielding Material
+
+Authors :
+K Manna, SK Srivastava, V Mittal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+The Journal of Physical Chemistry C, 120, 17011-1702 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Thermally fabricated MoS 2-graphene hybrids as high performance anode in lithium ion battery
+
+Authors :
+SK Srivastava, B Kartick, S Choudhury, M Stamm
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Materials Chemistry and Physics, 183, 383â€“391 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Spinel-Structured NiCo2O4 Nanorods as Energy Efficient Electrode for Supercapacitor and Lithium Ion Battery Application
+
+Authors :
+Shalini Divya, Remith Pongilat, Tapas Kuila, Kalaiselvi Nallathamby, Suneel Kumar Srivastava, Poulomi Roy
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoscience and Nanotechnology,, 24, 342-349 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Three-dimensional NiCo2O4/NiCo2S4 Hybrid Nanostructures on Ni-foam as High-performance Supercapacitor Electrode
+
+Authors :
+Shipra Raj , Suneel Kumar Srivastava , Pradip Kar and Poulomi Roy
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Microstructure and sintering behavior of nanostructured W-10-20wt.% Ti alloys synthesized by a soft chemical approach
+
+Authors :
+PK Sahoo, SK Srivastava, SSK Kamal, L Durai
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Journal of Refractory Metals and Hard Materials, 51, 282-288 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Mechanical, thermo-mechanical, thermal, and swelling properties of EPDM-organically modified mesoporous silica nanocomposites
+
+Authors :
+H Acharya, SK Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer Composites, (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Graphene Nickel Nanofiber Hybrids for Catalytic and Microbial Fuel Cell Applications
+
+Authors :
+B Kartick, SK Srivastava, A Chandra
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoscience and Nanotechnology, 16, 303-311 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Assembly of layered double hydroxide on multi-walled carbon nanotubes as reinforcing hybrid nanofiller in thermoplastic polyurethane/nitrile butadiene rubber blends
+
+Authors :
+S Roy, SK Srivastava, J Pionteck, V Mittal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer International 65 (1), 93-101,93-101 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Facile noncovalent assembly of MWCNT-LDH and CNF-LDH as reinforcing hybrid fillers in thermoplastic polyurethane/nitrile butadiene rubber blends
+
+Authors :
+Saheli Roy, Suneel Kumar Srivastava, Vikas Mittal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Polymer Research 23 (2), 1-11 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Noncovalent assembly of carbon nanofiber-layered double hydroxide as a reinforcing hybrid filler in thermoplastic polyurethaneâ€“nitrile butadiene rubber blends
+
+Authors :
+S Roy, SK Srivastava, V Mittal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Applied Polymer Science, 133 (2016),
+Year :
+2016,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and characterization of poly (N-vinyl carbazole)/graphene nanocomposites
+
+Authors :
+B. Kartick, S.Roy, S. K. Srivastava and B.,B. Nayak
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J Nanosci Nanotechnol, 15, 3733-3742. (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Nanostructured anode materials for lithium ion batteries
+
+Authors :
+Poulomi Roy and Suneel Kumar Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem. A,, (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Hollow polyaniline microsphere/Ag nanocomposite in sugar sensing and electromagnetic shielding
+
+Authors :
+Ritwik Panigrahi, Suneel Kumar Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Materilas Research Bulletin, 64, 33-41 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Quantam phase transition and Fermi liquid behavior in Pd1-xNix nanoalloys
+
+Authors :
+P. Swain, Suneel K. Srivastava and Sanjeev K. Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Phys. Rev. B, 91, 045401 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Trapping of microwave radiation in hollow polypyrrole microsphere through enhanced internal reflection: A novel approach
+
+Authors :
+Ritwik Panigrahi, Suneel Kumar Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Scientific Reports (Nature Publication), 5, 7638 5 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Nanostructured copper sulfides: synthesis, properties and applications
+
+Authors :
+P Roy, SK Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Cryst Eng Comm, 17 (41), 7801-7815 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Controlled Growth of PbSe Nanorods to Flower-Like Structures and Their Optical Properties
+
+Authors :
+R Panigrahi, P Roy, SK Srivastav
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Advanced Science, Engineering and Medicine, 7, 190-194 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Green Synthesized 3 Hexyne Conjugated Coreâ€“Shell Silver Nanoparticles Interferes Peptidoglycan in Inhibiting Multidrug Resistant Pathogens
+
+Authors :
+A Roy, SL Shrivastava, SM Mandal, SK Roy, SK Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Advanced Science, Engineering and Medicine, 7, 465-472 (2015),
+Year :
+2015,
+Post On :
+22-12-2018
+
+
+
+
+Fire Retardancy of Elastomers and Elastomer Nanocomposites
+
+Authors :
+Suneel Kumar Srivastava and Tapas Kuila
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer Green Flame Retardants: A Comprehensive Guide to Additives and their ApplicationsEdited by C, (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Layered double hydroxide/Multiwalled carbon nanotube hybrids as reinforcing filler in silicone rubber,
+
+Authors :
+B. Pradhan and S.K. Srivastava,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Composite Part A, 56,290-299 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Metal oxide filled micro and nanotatural rubber composites
+
+Authors :
+Suneel Kumar Srivastava Natural rubber materials,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Polymer Chemistry Series No. 8, 504-542 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Developments and Properties of Reinforced Silicone Rubber Nanocomposites
+
+Authors :
+Suneel Kumar Srivastava and B. Pradhan
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Concise Encyclopedia of High Performance Silicones, 85-109 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Microstructural and Sintering Behavior of W-Ag Nanocomposites Prepared by Simultaneous Thermal Decomposition and Polyol Process
+
+Authors :
+Prasanta Kumar Sahoo, Suneel Kumar Srivastava, Sarika Srinivas Kalyan Kamal, and Loganathan Durai
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Adv. Sci. Eng. Med. ,, 6, 1218-1224 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Graphene nanocomposites of CdS and ZnS in effective water purification
+
+Authors :
+A.K. Sahoo, S.K. Srivastava, P.K. Raul, A.K. Gupta, R. Shrivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoparticle Research, 16, 1-17. (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Bio-reduction of graphene oxide using drained water from soaked mung beans (Phaseolus aureus L.) and its application as energy storage electrode material
+
+Authors :
+by Jana, Milan Saha, Sanjit Khanra, Partha Murmu, Naresh Chandra Suneel Kumar Srivastava Kuila, Tapas Lee, Joong Hee
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Materials Science    Engineering, B: Advanced Functional Solid-State Materials, 186, 33-40. (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Tungsten disulfide-multiwalled carbon nanotube hybrid anode for lithium-ion battery.
+
+Authors :
+B. Kartick, S.K. Srivastava, and S. Mahanty
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Nanosci. Nanotechnol, 14, 3758-3764 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Synergistic effect of carbon nanotubes and clay platelets in reinforcing properties of silicone rubber nanocomposite.
+
+Authors :
+B. Pradhan, S. Roy, S. K. Srivastava, and A. Saxena,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Applied Polymer Science, DOI: 10.1002/app.418 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Mechanically and Thermally Enhanced Multiwalled Carbon Nanotube-Graphene Hybrid filled Thermoplastic Polyurethane Nanocomposites
+
+Authors :
+Saheli Roy, Suneel Kumar Srivastava, JÃ¼rgen Pionteck and Vikas Mittal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Macromole Mater. Engg, DOI: 10.1002/mame.20 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+MMT-MWCNT Nanoarchitecture Reinforced Thermoplastic Polyurethane
+
+Authors :
+Saheli Roy, Suneel Kumar Srivastava, JÃ¼rgen Pionteck and Vikas Mittal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer Composites, DOI: 10.1002/pc.233 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Recent advances on preparation, structure, properties and application of graphite oxide
+
+Authors :
+Suneel Kumar Srivastava and J. Pionteck,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Nanosci. Nanotechnol., 15, 1984-2000 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Selective reduction of graphite oxide: A novel approach
+
+Authors :
+Ritwik Panigrahi, Suneel Kumar Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, DOI:10.1039/C4RA1134 (2014),
+Year :
+2014,
+Post On :
+22-12-2018
+
+
+
+
+Novel silicone rubber/layered double hydroxide nanocomposite:preparation and characterization
+
+Authors :
+Pradhan, B. Srivastava, S. K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+, (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Mechanical and thermal properties of silane grafted organomodified montmorillonite reinforced silicone rubber nanocomposites
+
+Authors :
+Pradhan, B. Srivastava, S. K. Saxena, A
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoscience and Nanotechnology, 2013 (0),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Green Synthesis of Graphene
+
+Authors :
+S. K. Srivastava and I. Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoscience and Nanotechnology, 2013 (0),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Controllable architecture of CdS and CuS by single-source precursor-mediated approach and their photocatalytic activity
+
+Authors :
+Ashish K. Sahoo and Suneel K. Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoparticle Research, 15, 1591-1606, (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Ultrasound assisted synthesis of polyaniline hollow microsphere/Ag core/shell structure for sensing and catalytic application
+
+Authors :
+Ritwik Panigrahi and Suneel Kumar Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+RSC Advances, DOI:10.1039/C3RA2300 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+MoS2â€“MWCNT hybrids as a superior anode in lithium-ion batteries
+
+Authors :
+B. Kartick, S. K. Srivastava and S. Mahanty
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Chemical Communication, 49, 1823-1825 (2013), 49, 1823-1825 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Recent Advances on Preparation, Properties and Applications of Polyurethane Nanocomposites,
+
+Authors :
+S. K. Srivastava, and M. Kotal
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Nanocomposites Series: Advanced Composites â€“ Materials, Manufacturing and Engineering, 33-93, (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Synergistic effect of three dimensional multi-walled carbon nanotube/graphene nanofiller in enhancing the mechanical and thermal properties of high performance silicone rubber
+
+Authors :
+Bratati Pradhan and Suneel Kumar Srivastava,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer International,, DOI: 10.1002/pi.4627 (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+TiS2-MWCNT Hybrid as High Performance Anode in Lithium-Ion Battery.
+
+Authors :
+B. Kartick, S. K. Srivastava and S. Mahanty,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Nanopart. Res., 15, 1950-1955, (2013),
+Year :
+2013,
+Post On :
+22-12-2018
+
+
+
+
+Effect of bilayered stearate ion-modified MgAl layered double hydroxide on the thermal and mechanical properties of silicone rubber nanocomposites
+
+Authors :
+Bratati Pradhan, Suneel Kumar Srivastava, Anil Kumar Bhowmick, Anubhav Saxena
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer International, 61, 458-465 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Magnetic Ni/Ag core-shell nanostructure from prickly Ni nanowire precursor and its catalytic and antibacterial activity
+
+Authors :
+Samarpita Senapati, Suneel K. Srivastava, Shiv B. Singh and Hari N. Mishra
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem., 22, 6899-6906 (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, Magnetic Properties and Catalytic Activity of Hierarchical Cobalt Microflowers
+
+Authors :
+Samarpita Senapati, Suneel Kumar Srivastava, Shiv Brat Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoscience and Nanotechnology, 12, 3048-58. (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, characterization and photocatalytic activity of magnetically separable hexagonal Ni/ZnO nanostructure
+
+Authors :
+Samarpita Senapati, Suneel K. Srivastava, Shiv B. Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Nanoscale, 4, 6604, (2012),
+Year :
+2012,
+Post On :
+22-12-2018
+
+
+
+
+Preparation and characterization of exfoliated layered double hydroxide/silicone rubber nanocomposites
+
+Authors :
+by B. Pradhan, S.K. Srivastava, A. Rajakumar and A. Saxena
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Applied Polymer Science, 119, 343-351 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Facile Chemical Synthesis of W-Ag and W-Cu
+
+Authors :
+by Prasant Kumar Sahoo, Sarika Srinivas Kalyan Kamal, Ashok Kumar Singh, Bojja Sreedhar, Loganathan Durai, and Suneel Kumar Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Nanoscience and Nanotechnology, 9, 2518-2524 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Simple Facile Route for the Preparation of Graphite Oxide and Graphene
+
+Authors :
+by B. Kartick and S. K. Srivastava
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Nanoscience and Nanotechnology, ,, (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Enhancements in Conductivity and Thermal Stabilities of Polypyrrole Polyurethane Nanoblends,
+
+Authors :
+by M. Kotal, S.K. Srivastava and B. Pramanik,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Physical Chemistry C, 115, 1496-105 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Morpholine-4-Carbodithioate Se and Te Complex as Single Source Precursor for Synthesis of Se and Te with diverse morphologies
+
+Authors :
+A.K. Sahoo and S.K. Srivastava,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth and Design, (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis, characterization and densification of W-Cu nanocomposite powders
+
+Authors :
+Prasanta Kumar Sahoo, Sarika Srinivas Kalyan Kamal, M. Premkumar, Bojja Sreedhar, Suneel Kumar Srivastava, Loganathan Durai
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+International Journal of Refractory Metals and Hard Materials, 29, 547-554. (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Structure-Property Relationship of Polyurethane/Modified Magnesium- Aluminium Layered Double Hydroxide Nanocomposites
+
+Authors :
+Kotal, M. and Srivastava, S. K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Int. J. Plast. Technol, DOI: 10.1007/s12588- (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Fabrication of Gold Nanoparticles Assembled Polyurethane Microsphere Template in Trypsin Immobilization
+
+Authors :
+Kotal, M. Srivastava, S. K. Maiti, T. K
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Nano. Sci. Nanotechnol., 11, 10149-10157 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Synergistic Effect of Organomodification and Isocyanate Grafting of Layered Double Hydroxide in Reinforcing Properties of Polyurethane Nanocomposites
+
+Authors :
+Kotal, M. and Srivastava, S. K.
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Mater. Chem., 21, 18540-18 (2011),
+Year :
+2011,
+Post On :
+22-12-2018
+
+
+
+
+Hydrothermal synthesis of PbTe nanorods using different templates
+
+Authors :
+by A.K. Sahoo and S.K. Srivastava,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoscience and Nanotechnology, (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+A new chemical approach to the low-temperature growth of single crystalline trigonal selenium scrolled nanotubes and nanowires
+
+Authors :
+by K. Mandal and S.K. Srivastava,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Journal of Nanoscience and Nanotechnology, 10, 555-560 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Electronic properties and Compton profiles of molybdenum dichalcogenides,
+
+Authors :
+by N.L. Heda, Alpa Dashora, Ambica Marwal, Yamini Sharma, S.K. Srivastava, Gulzar Ahmed, Rajesh Jain and B.L. Ahuja,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Phys. Chem. Solids, 71, 187-193 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Ageing and Degradation Behaviour of Rubber Nanocomposites, in Barrier Properties of Polymer nanocomposites,(Vikas Mittal,Ed.)
+
+Authors :
+by S.K. Srivastava, H. Acharya ,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+(2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Growth of Cu2SnS3 thin films by solid reaction under sulphur atmosphere
+
+Authors :
+by M. Bouaziz, J. Ouerfelli, S.K. Srivastava, J.C. BernÃ¨de, M. Amlouk,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Vacuum, 85, 783-786 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Synthesis and optical properties of Sb2Se3 nanorods,
+
+Authors :
+by Jyotiranjan Ota and Suneel Kumar Srivastava,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Optical Materials, 32,1488-1492 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Reinforcement of ball shaped MoS2 nanoparticles in epoxy resin
+
+Authors :
+by Suneel Kumar Srivastava, Ashish Kumar Sahoo, Kartick Bindumadhavan, Saraswathi Kesavapillai Manu, Bijan Bihari Nayak, Koushik Biswas, Arvind Kumar Saxena and Rajendra Singh
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+J. Nanoscience and Nanotechnology, 10, 8171-79 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+A New Hydrothermal Route to Nano- and Microstructures of Trigonal Seleniun Exhibiting Diverse Morphologies,
+
+Authors :
+Kamalesh Mondal and Suneel Kumar Srivastava,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Materials Chemistry and Physics, 124, 535-540 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Capping Agent Assisted and Ag-Catalyzed Growth of Ni Nanoflowers
+
+Authors :
+S. Senapati, S.K. Srivastava, S.B. Singh and K. Biswas,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Crystal Growth and Design, 10, 4068-75 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Barrier Properties of Poly(Ethylene co-vinylacetate) Nanocomposites, in Barrier Properties of Polymer nanocomposites,(Vikas Mittal,Ed.)
+
+Authors :
+by S.K. Srivastava, H. Acharya ,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+189-212 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+
+Morphology and properties of stearate intercalated layered double hydroxide nanoplatelets reinforced thermoplastic polyurethane
+
+Authors :
+by M.Kotal, S.K. Srivastava, A.K. Bhowmick,
+
+Volumn :
+,
+Pages :
+
+
+Journal :
+Polymer International,, 60, 772-780 (2010),
+Year :
+2010,
+Post On :
+22-12-2018
+
+
+
+divider
+
+
+
+RIGHT
+
+
+JUSTIFIED TAB
+
+
+tabs
+
+
+
+Faculty
+
+
+
+Year(s)
+
+
+
+tabs content
+
+
+POPULAR
+
+
+post
+
+
+
+
+
+
+
+Ahindra Nag
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amit Basak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Amita (Pathak) Mahanty
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Anoop Ayyappan
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Avik Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Biswarup Jash
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+C Retna Raj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Debashis Ray
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Dibakar Dhara
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesan Mani
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Ganesh Venkataraman
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Joykrishna Dey
+
+Professor and Head
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kiran Ramakant Gore
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Kumar Biradha
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Madhab C. Das
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Manish Bhattacharjee
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Mintu Halder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Modhu Sudan Maji
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Narayan Dhuleep Pradeep Singh
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nilmoni Sarkar
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Nirmalya Bag
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Partha Pratim Jana
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Piyush Mishra
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pradip Kumar Chakraborty
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Pratim Kumar Chattaraj
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajakumar Ananthakrishnan
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rajarshi Samanta
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Rambabu Reddi
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sabyashachi Mishra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Samik  Nanda
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjib Kumar Patra
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sanjoy  Bandyopadhyay
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Santanu  Panda
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Shubhendu Palei
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Srabani Taraphder
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Sukanta Mandal
+
+Associate Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suman Kalyan Samanta
+
+Assistant Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Suneel Kumar Srivastava
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Swagata Dasgupta
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tanmaya Pathak
+
+Professor
+
+
+/post
+
+post
+
+
+
+
+
+
+
+Tapas Debsharma
+
+Assistant Professor
+
+
+/post
+
+
+/POPULAR
+
+RECENT
+
+
+/RECENT
+
+SIDE NAV
+
+
+
+NOTE: "active" to be open on page load
+
+Year(s) of Publications
+
+NOTE: "collapse in" to be open on page load
+
+All Publications
+
+2025
+
+
+2024
+
+
+2023
+
+
+2022
+
+
+2021
+
+
+2020
+
+
+2019
+
+
+2018
+
+
+2017
+
+
+2016
+
+
+2015
+
+
+2014
+
+
+2013
+
+
+2012
+
+
+2011
+
+
+2010
+
+
+2009
+
+
+2008
+
+
+2007
+
+
+2006
+
+
+2005
+
+
+2004
+
+
+2003
+
+
+2002
+
+
+2001
+
+
+2000
+
+
+1999
+
+
+1998
+
+
+1997
+
+
+1996
+
+
+1994
+
+
+1993
+
+
+1992
+
+
+1991
+
+
+1990
+
+
+
+
+
+/SIDE NAV
+
+
+
+
+
+
+
+
+
+
+×
+
+Abstract
+
+
+
+
+
+Close
+
+
+
+
+
+
+FOOTER
+
+
+
+
+
+Footer Logo
+
+Department of Chemistry
+
+Small Description
+
+Indian Institute of Technology Kharagpur
+
+West Bengal, India - 721302
+
+Phone No. +91-3222-82252
+
+Fax No. +91-3222-282252/255303
+
+hodchem@chem.iitkgp.ac.in
+
+Contact Address
+
+/Contact Address
+
+
+
+FROM THE DESK OF THE HEAD
+
+
+Prof. Joykrishna Dey
+
+View More
+
+
+
+Latest Blog Post
+
+Follow Us
+
+/Latest Blog Post
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Terms & Conditions
+
+•
+
+Privacy
+
+© All Rights Reserved, Dept. of Chemistry, IIT Kharagpur
+
+
+
+/FOOTER
+
+
+/wrapper
+
+SIDE PANEL 
+			
+				sidepanel-dark 			= dark color
+				sidepanel-light			= light color (white)
+				sidepanel-theme-color		= theme color
+				
+				sidepanel-inverse		= By default, sidepanel is placed on right (left for RTL)
+								If you add "sidepanel-inverse", will be placed on left side (right on RTL).
+
+SCROLL TO TOP
+
+
+PRELOADER
+
+
+
+
+
+/PRELOADER
+
+JAVASCRIPT FILES
+
+
+
+
+
+STYLESWITCHER - REMOVE 
+		<script async type="text/javascript" src="assets/plugins/styleswitcher/styleswitcher.js"></script>
+
+REVOLUTION SLIDER

@@ -1,0 +1,76 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Thanks! , The Captcha Is
+                                            Correct!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Forgot Password
+
+
+
+
+
+
+
+
+
+"col-sm-6"
+
+
+"row"
+
+
+
+
+Adapted from Open-Source Telemedicine System
+iMediXcare
+
+to integrate with the Hospital Management Information System (HMIS) operating at the B C Roy
+                Technology
+                Hospital for the purpose of
+(i) telemedicine,
+                (ii) online appointment booking, and (iii) viewing prescriptions stored in the HMIS database.
+All other
+                operations of the hospital except the above three are done through the HMIS
+                software.
+Developed and designed at the Department of Computer Science and Engineering, IIT Kharagpur.
+For any query related to maintenance and operation, contact the Enterprise Resource Planning (ERP) Section (ERP), IIT Kharagpur
+
+
+
+
+
+"container-fluid"

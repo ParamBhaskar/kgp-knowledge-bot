@@ -1,0 +1,1984 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Computer Science and Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhijit Das
+
+
+
+
+
+Abhijnan Chakraborty
+
+
+
+
+
+Abir Das
+
+
+
+
+
+Animesh Mukherjee
+
+
+
+
+
+Aritra Hazra
+
+
+
+
+
+Arobinda Gupta
+
+
+
+
+
+Ayan Chaudhury
+
+
+
+
+
+Bivas Mitra
+
+
+
+
+
+Chittaranjan Mandal
+
+
+
+
+
+Debaditya Roy
+
+
+
+
+
+Debasis Samanta
+
+
+
+
+
+Debdeep Mukhopadhyay
+
+
+
+
+
+Dipanwita Roy Chowdhury
+
+
+
+
+
+Indranil Sengupta
+
+
+
+
+
+Jayanta Mukhopadhyay
+
+
+
+
+
+Jibesh Patra
+
+
+
+
+
+Krothapalli Sreenivasa Rao
+
+
+
+
+
+Mainack Mondal
+
+
+
+
+
+Monosij Maitra
+
+
+
+
+
+Niloy Ganguly
+
+
+
+
+
+Pabitra Mitra
+
+
+
+
+
+Palash Dey
+
+
+
+
+
+Partha Bhowmick
+
+
+
+
+
+Partha Pratim Chakrabarti
+
+
+
+
+
+Pawan Goyal
+
+
+
+
+
+Pralay Mitra
+
+
+
+
+
+Rajat Subhra Chakraborty
+
+
+
+
+
+Sandip Chakraborty
+
+
+
+
+
+Saptarshi Ghosh
+
+
+
+
+
+Sarani Bhattacharya
+
+
+
+
+
+Satrajit Ghosh
+
+
+
+
+
+Shamik Sural
+
+
+
+
+
+Somak Aditya
+
+
+
+
+
+Somindu Chaya Ramanna
+
+
+
+
+
+Soumya Kanti Ghosh
+
+
+
+
+
+Soumyajit Dey
+
+
+
+
+
+Sourangshu Bhattacharya
+
+
+
+
+
+Sudebkumar Prasant Pal
+
+
+
+
+
+Sudeshna Kolay
+
+
+
+
+
+Sudeshna Sarkar
+
+
+
+
+
+Sudip Misra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Sandip Chakraborty
+
+Ph.D., Indian Institute of Technology Guwahati
+
+Associate Professor
+
+Computer Science and Engineering
+
+
++91-3222-282898
+
+
+sandipc@cse.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Computer Networks
+
+Human Computer Interaction
+
+Pervasive and Ubiquitous Computing
+
+Computer Systems
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+I am working as an Associate Professor in the Department of Computer Science and Engineering at the Indian Institute of Technology (IIT) Kharagpur. I obtained my Bachelor of Engineering (BE) degree from Jadavpur University, Kolkata in 2009 and Master of Technology (M Tech) and Doctor of Philosophy (Ph.D.), both from IIT Guwahati, in 2011 and 2014, respectively. As a system researcher, my primary research interests is in the intersection of computer systems, human computer interaction and machine learning. More specifically, I work on various aspects of computer systems and networks, the development of assistive technologies for societal well-being, and the design of distributed, pervasive, and ubiquitous technologies over mobile devices and smartphones.
+I am coordinating the
+Ubiquitous and Networked Systems Lab (UbiNET)
+at IIT Kharagpur, focusing on various aspects of computer systems along with the design and development of ubiquitous and pervasive sensing systems. I am an active member of the COMSNETS Association, India, IEEE COMSOC, ACM SIGCOMM, and ACM SIGMOBILE. I am one of the founding members of ACM IMOBILE, the ACM SIGMOBILE chapter in India. Currently, I am also working as an Area Editor of Elsevier Ad Hoc Networks and Elsevier Pervasive and Mobile Computing journals.
+
+
+
+All Publications
+
+
+Continuous Multi-user Activity Tracking via Room-Scale mmWave Sensing
+by
+Sen A., Das A. , Pradhan S. , Chakraborty S.  The ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN 2024)  - (2024)
+
+Private Certifier Interaction
+by
+Ghosh B., Patranabis S. , Vinayagamurthy D. , Ramakrishna V. , Narayanam K. , Chakraborty S.  Network and Distributed System Security (NDSS) Symposium  - (2023)
+
+Early Detection of Driving Maneuvers for Proactive Congestion Prevention
+by
+Das D., Bhattacharjee S. , Chakraborty S. , Mitra B. , Das S.  K.  2024 IEEE International Conference on Pervasive Computing and Communications (PerCom)  - (2024)
+
+AQuaMoHo: Localized Low-Cost Outdoor Air Quality Sensing over a Thermo-Hygrometer
+by
+Pramanik P., Karmakar P. , Sharma P.  K., Chatterjee S. , Roy A. , Mondal S. , Nandi S. , Chakraborty S. , Saha M. , Saha S.  ACM Transactions on Sensor Networks 19 - (2023)
+
+Exploiting Multi-modal Contextual Sensing for City-bus s Stay Location Characterization: Towards Sub-60 Seconds Accurate Arrival Time Prediction
+by
+Mandal R., Karmakar P. , Chatterjee S. , Spandan D.  D., Pradhan S. , Saha S. , Chakraborty S. , Nandi S.  ACM Transactions on Internet of Things 4 1-24 (2023)
+
+Improving UE Energy Efficiency through Network-aware Video Streaming over 5G
+by
+Palit B., Sen A. , Mondal A. , Zunaid A. , Jayatheerthan J. , Chakraborty S.  IEEE Transactions on Network and Service Management 20 3487-3500 (2023)
+
+DisProTrack: Distributed Provenance Tracking over Serverless Applications
+by
+Satpathy U., Thakur R. , Chattopadhyay S. , Chakraborty S.  IEEE INFOCOM 2023  - (2023)
+
+DriCon: On-device Just-in-Time Context Characterization for Unexpected Driving Events
+by
+Das D., Chakraborty S. , Mitra B.  The 21st International Conference on Pervasive Computing and Communications (PerCom 2023)  - (2023)
+
+ExpresSense: Exploring a Standalone Smartphone to Sense Engagement of Users from Facial Expressions Using Acoustic Sensing
+by
+Kar P., Singh S. , Mandal A. , Chattopadhyay S. , Chakraborty S.  The ACM CHI Conference on Human Factors in Computing Systems  - (2023)
+
+mmDrive: mmWave Sensing for Live Monitoring and On-Device Inference of Dangerous Driving
+by
+Sen A., Mandal A. , Karmakar P. , Das A. , Chakraborty S.  The 21st International Conference on Pervasive Computing and Communications (PerCom 2023)  - (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+AI-assisted Distributed Collaborative Indoor Pollution Meters: A Case Study, Requirement Analysis, and Low-cost Healthy Home Solution for Indian Slums
+Google Asia Pacific Pte Ltd.
+BlockSpatial: A Blockchain-enabled Spatial Cloud Infrastructure for Secured Data Access over NSDI Spatial Cloud and NSDI National Data Registry (NDR)
+Department of Science and  Technology (DST)
+Compute on Demand in 6G Network
+ERICSSON INDIA PRIVATE LIMITED
+Design and Development of a Sustainable Video Streaming Framework over Low and Very Low Bandwidth Networks
+Anusandhan National Research Foundation (ANRF)
+Design and Development of a Sustainable Video Streaming Framework over Low and Very Low Bandwidth Networks
+Science and Engineering Research Board (SERB)
+From DALTON to Living Labs: Scalable, Inclusive and Explainable AI for Indoor Air Quality and Behavioral Change
+Google Asia Pacific Pte Ltd.
+IBM OSCP Award for Research in eBPF DevSecOps
+IBM International Business Machines Corporation
+Internet of Blockchains (IoBC): Towards Standardizing Interconnecting Architecture for Siloed Blockchain Applications
+Science and Engineering Research Board (SERB)
+Internet of Blockchains (IoBC): Towards Standardizing Interconnecting Architecture for Siloed Blockchain Applications
+Anusandhan National Research Foundation (ANRF)
+Joint Networking, Sensing, and Compute on Demand over 6G: A Use-case for Ubiquitous Landslide Detection and Prevention (LandSense)
+Telecom Centres of Excellence
+mmMap: Indoor Multi-user Localization, Navigation and Mapping using Millimeter Wave Sensing
+Department of Science and Technology
+NeTS Small NSF-DST Modernizing Underground Mining Operations with Millimeter-Wave Imaging and Networking
+Department of Science and Technology (DST)
+Pervasive and Personalized Aid for Continuous Monitoring of Behavioral Disorders and Timely Intervention Toward Addressing Special Needs in Child Education
+Google Asia Pacific Pte Ltd.
+PoWear A Wearable Pollution Meter
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of a Predictive Analytics Cloud Platform for EV Batteries Connected over AI Enabled 5G Wireless Telecom Network (EV_WiNet)
+IIT KHARAGPUR AI4ICPS I HUB FOUNDATION
+Google Unrestricted Fund for Social Computing
+GOOGLE INDIA PRIVATE LIMTED
+Unrestricted Travel Grant
+Various Institutes/Organisations
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Argha Sen
+
+Area of Research:
+Computer Networks
+
+
+
+
+
+Aritra Hota
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Arup Sau
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Dibyanshu Jaiswal
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Lalan Kumar Ram
+
+Area of Research:
+Operating System Supports for Networking
+
+
+
+
+
+Prasenjit Karmakar
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Raj Kumar
+
+Area of Research:
+Computer Systems
+
+
+
+
+
+Sagnik Ghosh
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Somnath Karmakar
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Tirthankar Sengupta
+
+Area of Research:
+Computer Security
+
+
+
+
+
+Utkalika Satapathy
+
+Area of Research:
+Operating Systems
+
+
+
+MS
+Students
+
+
+
+Debjit Chatterjee
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Rajib Sarkar
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Sayantan Kuila
+
+Area of Research:
+Ubiquitous Computing
+
+
+
+
+
+Shailesh Kumar Sharma
+
+Area of Research:
+Security and Privacy
+
+
+
+
+
+Sumitava Biswas
+
+Area of Research:
+Blockchain Security
+
+
+
+
+
+Tirthankar Halder
+
+Area of Research:
+AI based Millimeter Wave UAV Network
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Google Award for Inclusion Research
+
+DAAD Bilateral Exchange 2016
+
+Best Poster Award
+
+Elsevier Pervasive and Mobile Computing Journal Best Associate Editor Award 2022
+
+NIXI Fellowship 2014
+
+INAE Student Project 2014
+
+Hounarable Mention, EICS 2020
+
+Best Paper ICDCN 15
+
+INAE Young Engineers Award
+
+Honorable Mention COMSNETS
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Trustless Collaborative Cloud Federation
+by
+Ghosh B. C., Chakraborty S. IEEE Transactions on Cloud Computing  - (Accepted/In-Press)
+
+Improving UE Energy Efficiency through Network-aware Video Streaming over 5G
+by
+Palit B., Sen A. , Mondal A. , Zunaid A. , Jayatheerthan J. , Chakraborty S. IEEE Transactions on Network and Service Management  - (Accepted/In-Press)
+
+Evaluating Large Language Models as Virtual Annotators for Time-series Physical Sensing Data
+by
+Hota A., Chatterjee S. , Chakraborty S. ACM Transactions on Intelligent Systems and Technology  - (Accepted/In-Press)
+
+Pervasive Sensing to Correlate Vehicle Driving Behavior with City-Scale Traffic Dynamics
+by
+Das D., Bhattacharjee S. , Chakraborty S. , Mitra B. , Das S.  K. IEEE Pervasive Computing  - (Accepted/In-Press)
+
+FAMCroNA: Fault Analysis in Memristive Crossbars for Neuromorphic Applications
+by
+Yadav D. N., Thangkhiew P.  L., Datta K. , Chakraborty S. , Drechsler R. , Sengupta I. Journal of Electronic Testing  - (Accepted/In-Press)
+
+Managing Connections by QUIC-TCP Racing: A First Look of Streaming Media Performance over Popular HTTP/3 Browsers
+by
+Choudhury S., Shukla N.  K., Sachdeva P. , Chakraborty S. , Maity M. IEEE Transactions on Network and Service Management  - (Accepted/In-Press)
+
+GRIDS: Personalized Guideline Recommendations while Driving Through a New City
+by
+Pargal S., Das D. , Sahoo B. , Mitra B. , Chakraborty S. ACM Transactions on Recommender Systems  - (Accepted/In-Press)
+
+Blockchain based Secure Federated Learning with Local Differential Privacy and Incentivization
+by
+Chowdhury S. D., Reddy L. , Varun M. , Sengupta T. , Chakraborty S. , Sural S. IEEE Transactions on Privacy  - (Accepted/In-Press)
+
+assive Monitoring of Dangerous Driving Behaviors Using mmWave Radar
+by
+Sen A., Mondal A. , Karmakar P. , Das A. , Chakraborty S. Pervasive and Mobile Computing 103 - (2024)
+
+Exploring Indoor Air Quality Dynamics in Developing Nations: A Perspective from India
+by
+Karmakar P., Pradhan S. , Chakraborty S. ACM Journal on Computing and Sustainable Societies 2 1-40 (2024)
+
+Zero-configuration Alarms: Towards Reducing Distracting Smartphone Interactions while Driving
+by
+Pargal S., Dalmia N. , Borse H. , Mitra B. , Chakraborty S. ACM Journal on Computing and Sustainable Societies 2 - (2024)
+
+On-the-Go Automated Break Recommendation for Stress Avoidance during Highway Driving
+by
+Verma R., Mitra B. , Chakraborty S. ACM Journal on Autonomous Transportation Systems 2 - (2024)
+
+Trustless Collaborative Cloud Federation
+by
+Ghosh B., Chakraborty S. IEEE Transactions on Cloud Computing 12 - (2024)
+
+Geo-distributed Multi-tier Workload Migration over Multi-timescale Electricity Markets
+by
+Addya S. K., Satpathy A. , Ghosh B.  C., Chakraborty S. , Ghosh S.  K., Das S.  K. IEEE Transactions on Services Computing 16 3385-3396 (2023)
+
+CoMCLOUD: Virtual Machine Coalition for Multi-Tier Applications over Multi-Cloud Environments
+by
+Addya S. K., Satpathy A. , Ghosh B.  C., Chakraborty S. , Ghosh S.  K., Das S. IEEE Transactions on Cloud Computing 11 956-970 (2023)
+
+AQuaMoHo: Localized Low-Cost Outdoor Air Quality Sensing over a Thermo-Hygrometer
+by
+Pramanik P., Karmakar P. , Sharma P.  K., Chatterjee S. , Roy A. , Mondal S. , Nandi S. , Chakraborty S. , Saha M. , Saha S. ACM Transactions on Sensor Networks 19 - (2023)
+
+Exploiting Multi-modal Contextual Sensing for City-bus s Stay Location Characterization: Towards Sub-60 Seconds Accurate Arrival Time Prediction
+by
+Mandal R., Karmakar P. , Chatterjee S. , Spandan D.  D., Pradhan S. , Saha S. , Chakraborty S. , Nandi S. ACM Transactions on Internet of Things 4 1-24 (2023)
+
+Improving UE Energy Efficiency through Network-aware Video Streaming over 5G
+by
+Palit B., Sen A. , Mondal A. , Zunaid A. , Jayatheerthan J. , Chakraborty S. IEEE Transactions on Network and Service Management 20 3487-3500 (2023)
+
+A survey of longitudinal changes in cellular network architecture: The good, the bad, and the ugly
+by
+Dwivedi B., Sen D. , Chakraborty S. Elsevier Journal of Network and Computer Applications 207 (103496) 1-14 (2022)
+
+Bifurcating Cognitive Attention from Visual Concentration: Utilizing Cooperative Audiovisual Sensing for Demarcating Inattentive Online Meeting Participants
+by
+Kar P., Chattopadhyay S. , Chakraborty S. Proceedings of the ACM on Human-Computer Interaction 6 1-34 (2022)
+
+NetStor: Network and Storage Traffic Management for Ensuring Application QoS in a Hyperconverged Data-center
+by
+Bhaumik S., Bansal R. , Karmakar R. , Mopur S.  K., Mukherjee S. , Chitale M.  J., Chakraborty S. IEEE Transactions on Cloud Computing 10 1287-1300 (2022)
+
+CoMIC: Complementary Memristor based In-memory Computing in 3D Architecture
+by
+Fanchun L., Datta K. , Chakraborty S. , Dresler R. , Sengupta I. Journal of Systems Architecture 126 - (2022)
+
+Impact of Driving Behavior on Commuter s Comfort during Cab Rides: Towards a New Perspective of Driver Rating
+by
+Verma R., Pargal S. , Das D. , Parbat T. , Sankar S. , Mitra B. , Chakraborty S. ACM Transactions on Intelligent Systems and Technology 23 1-25 (2022)
+
+Containerized Deployment of Micro-services in Fog Devices: A Reinforcement Learning-based Approach
+by
+Nath S. B., Chattopadhyay S. , Karmakar R. , Addya S.  K., Chakraborty S. , Ghosh S.  K. The Journal of Supercomputing 78 - (2022)
+
+Load-Balanced User Associations in Dense LTE Networks", Computer Networks, Elsevier
+by
+Biswas S., Gupta A. , Chakraborty S. Computer Networks 189 - (2021)
+
+CoMCLOUD: Virtual Machine Coalition for Multi-Tier Applications over Multi-Cloud Environments
+by
+Addya S. K., Sapathy A. , Ghosh B.  C., Chakraborty S. , Ghosh S.  K., Das S.  K. IEEE Transactions on Cloud Computing  - (2021)
+
+Gestatten: Estimation of User's Attention in Mobile MOOCs From Eye Gaze and Gaze Gesture Tracking"
+by
+Kar P., Chattopadhyay S. , Chakraborty S. Proceedings of the ACM in Human Computer Interaction 4 - (2020)
+
+A Deep Probabilistic Control Machinery for Auto-Configuration of WiFi Link Parameters
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. IEEE Transactions on Wireless Communication 19 - (2020)
+
+A diffusion protocol for detection of link failure and utilization of resources in multi-agent systems
+by
+Pandey P. K., Adhikari B. , Chakraborty S. IEEE Transactions on Network Science and Engineering 7 1493-1507 (2020)
+
+Aloe: Fault-Tolerant Network Management and Orchestration Framework for IoT Applications
+by
+Chattopadhyay S., Chatterjee S. , Nandi S. , Chakraborty S. IEEE Transactions on Network and Service Management 17 - (2020)
+
+Does QUIC Suit Well with Modern Adaptive Bitrate Streaming Techniques?
+by
+Mondal A., Chakraborty S. IEEE Networking Letters 2 85-89 (2020)
+
+A Smartphone-Based Passenger Assistant for Public Bus Commute in Developing Countries
+by
+Verma R., Shrivastava A. , De K. , Mitra B. , Saha S. , Ganguly N. , Nandi S. , Chakraborty S. IEEE Transactions on Computational Social Systems 7 465-476 (2020)
+
+Novel AP association and fair channel access in high throughput WLAN for energy efficiency
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. Ad Hoc Networks 103 - (2020)
+
+Crowdsourcing from the True crowd: Device, vehicle, road-surface and driving independent road profiling from smartphone sensors
+by
+Alam M. Y., Nandi A. , Kumar A. , Saha S. , Saha M. , Nandi S. , Chakraborty S. Pervasive and Mobile Computing 61 - (2020)
+
+An Online Learning Approach for Auto Link-Configuration in IEEE 802.11ac Wireless Networks
+by
+Karnakar R., Chattopadhyay S. , Chakraborty S. Computer Networks 181 - (2020)
+
+CRIMP: Here crisis mapping goes offline
+by
+Paul P. S., Ghosh B.  C., Dutta H.  S., De K. , Basu A.  P., Pramanik P. , Saha S. , Chakraborty S. , Ganguly N. , Nandi S. Journal of Network and Computer Applications 146 1-11 (2019)
+
+ntelligent MU-MIMO User Selection With Dynamic Link Adaptation in IEEE 802.11ax
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. IEEE Transactions on Wireless Communication 18 1155-1165 (2019)
+
+Intelligent MU-MIMO User Selection with Dynamic Link Adaptation in IEEE 802.11ax
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. IEEE Transaction on Wireless Communication 18 1155-1165 (2019)
+
+GroupSense: A Lightweight Framework for Group Identification
+by
+Das S., Chatterjee S. , Chakraborty S. , Mitra B. IEEE Transactions on Mobile Computing 18 - (2019)
+
+MATEM: A unified framework based on trust and MCDM for assuring security, reliability and QoS in DTN routing
+by
+Paul A. B., Biswas S. , Nandi S. , Chakraborty S. Journal of Network and Computer Applications, Elsevier 104 1-20 (2018)
+
+Impact of IEEE 802.11n/ac PHY/MAC High Throughput Enhancements on Transport and Application Protocols - A Survey
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. IEEE Communication Surveys and Tutorials 19 2050-2091 (2017)
+
+SmartLA: Reinforcement Learning-based Link Adaptation for High Throughput Wireless Access Networks
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. Computer Communication 110 1-25 (2017)
+
+Analyzing Peer Specific Power Saving in IEEE 802.11s through Queuing Petri Nets: Some Insights and Future Research Directions
+by
+Chakraborty S. IEEE Transactions on Wireless Communications 15 3746-3754 (2016)
+
+Impact of Redundant Sensor Deployment over Data Gathering Performance: A Model Based Approach
+by
+Chakraborty S., Chakraborty S. , Karmakar S. , Nandi S. Journal of Network and Computer Applications 67 26-42 (2016)
+
+Deciding Handover Points based on Context Aware Load Balancing in a WiFi-WiMAX Heterogeneous Network Environment
+by
+Abhijit Sarma, Sandip Chakraborty, Sukumar Nandi IEEE Transactions on Vehicular Technology Volume 65, Issue 1 348-357 (2016)
+
+Alleviating Hidden and Exposed Nodes in High-Throughput Wireless Mesh Networks
+by
+Chakraborty S., Nandi S. , Chattopadhyay S. IEEE Transactions on Wireless Communications 15 928-937 (2016)
+
+Alleviating Hidden and Exposed Nodes in High-Throughput Wireless Mesh Networks
+by
+Sandip Chakraborty, Sukumar Nandi and Subhrendu Chattopadhyay IEEE Transactions on Wireless Communications Volume 15, Issue 2 928-937 (2016)
+
+Distributed Service Level Flow Control and Fairness in Wireless Mesh Networks
+by
+Sandip Chakraborty, Sukumar Nandi IEEE Transactions on Mobile Computing Volume 14, Issue 11 2229-2243 (2015)
+
+Performance Modeling and Analysis of IEEE 802.11 IBSS PSM in Different Traffic Conditions
+by
+Pravati Swain, Sandip Chakraborty, Sukumar Nandi, Purandar Bhaduri IEEE Transactions on Mobile Computing Volume 14, Issue 8 1644-1658 (2015)
+
+Patent
+
+A FRAMEWORK FOR MONITORING AND VENTILATING PERSONAL CO2 BUBBLES THROUGH A WRIST WEARABLE AND VIRTUAL REALITY APPLICATION
+by
+Karmakar P., Chakraborty S.   - (2025)
+
+A SYSTEM WITH FRAMEWORK ARCHITECTURE FOR DISTRIBUTED AIR QUALITY MONITORING IN INDOOR SPACES
+by
+Chakraborty S., Karmakar P.   - (2025)
+
+System and Method for Joint Communication and Illumination through Unmanned Aerial Vehicles, (US Patent Application # 18/651,313, April 30, 2024)
+by
+Das A., Panda K. , Kumar M. , Sen D. , Chakraborty S.   - (2024)
+
+POWER SAVING MEDIA STREAMING IN A MOBILE DEVICE WITH CELLULAR LINK CONDITION AWARENESS (Patent Filed)
+by
+Paul K., Bhasin S. , Jayatheerthan V. , Chakraborty S. , Palit B. , Ganguly N.   - (2022)
+
+Conferences
+
+AutoPAC: Exploring LLMs for Automating Policy to Code Conversion in Business Organizations
+by
+Chowdhary N., Dutta T. , Chattopadhyay S. , Chakraborty S. COMSNETS 2025  - (2025)
+
+BeeGuard: Explainability-based Policy Enforcement of eBPF Codes for Cloud-native Environments
+by
+Chowdhury N., Satapathy U. , Benson T. , Chattopadhyay S. , Kodeswaran P. , Sen S. , Chakraborty S. COMSNETS 2025  - (2025)
+
+BiteSense: Earable-Based Inertial Sensing for Eating Behaviour Assessment
+by
+Chugh G., Ghosh I. , Chakraborty S. , Chakraborty S. IEEE PerCom 2025  - (2025)
+
+CarVision: Vehicle Ranging and Tracking Using mmWave Radar for Enhanced Driver Safety
+by
+Sarkar R., Sen A. , Chakraborty S. IEEE PerCom 2025  - (2025)
+
+Generation of Optimized Solidity Code for Machine Learning Models using LLMs
+by
+Nikumbh S., Chakraborty S. , Sural S. IEEE ICBC 2025  - (2025)
+
+Towards Generating a Robust, Scalable and Dynamic Provenance Graph for Attack Investigation over Distributed Microservice Architecture
+by
+Satpathy U., Borse H. , Chakraborty S. COMSNETS 2025  - (2025)
+
+Indoor Air Quality Dataset with Activities of Daily Living in Low to Middle-income Communities
+by
+Karmakar P., Pradhan S. , Chakraborty S. NeurIPS 2024 (Datasets and Benchmarks)  - (2025)
+
+InterAcct: Access Control for Permissioned Blockchain Interoperation
+by
+Sengupta T., Ghosh B.  C., Chakraborty S. , Sural S. IEEE International Conference on Blockchain and Cryptocurrency (ICBC)  - (2025)
+
+vBeats: A Framework for Converting Gestures into Bass Strokes from Indian Tabla using Smartphones
+by
+Saxena A., Chatterjee S. , Chakraborty S. 2024 16th International Conference on COMmunication Systems & NETworkS (COMSNETS)  - (2024)
+
+Continuous Multi-user Activity Tracking via Room-Scale mmWave Sensing
+by
+Sen A., Das A. , Pradhan S. , Chakraborty S. The ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN 2024)  - (2024)
+
+LiSTA: Non-invasive Sensing of Liquid States through Smartphone LiDAR
+by
+Hota A., Saha S. , Chakraborty S. 2024 IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)  - (2024)
+
+Mobility Adapted Coverage Probability Analysis in Heterogeneous Cellular Networks
+by
+Palit B., Chakraborty S. 2024 16th International Conference on COMmunication Systems & NETworkS (COMSNETS)  - (2024)
+
+Detecting Cognitive Driving without Physiological Sensors: Do Vehicular Parameters Help?
+by
+Jaishwal D., Chakraborty S. 2024 IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)  - (2024)
+
+Multimodal Sensing for Predicting Real-time Biking Behavior based on Contextual Information
+by
+Karmakar P., Meena A.  K., Natani K. , Chakraborty S. 2024 IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)  - (2024)
+
+ncentivized Federated Learning with Local Differential Privacy using Permissioned Blockchains
+by
+Chowdhury S. D., Reddy L. , Varun M. , Sengupta T. , Chakraborty S. , Sural S. 38th Annual IFIP WG 11.3 Conference on Data and Applications Security and Privacy (DBSec 2024)  - (2024)
+
+Domain Invariant Driving Behaviour Prediction based on Autoencoder Anomaly Detection
+by
+Pargal S., Chakraborty S. , Deldari S. , Kanhere S. 2024 IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)  - (2024)
+
+DriveR: Towards Generating a Dynamic Road Safety Map with Causal Contexts
+by
+Das D., Chakraborty S. , Mitra B. ACM MobileHCI 2024  - (2024)
+
+Early Detection of Driving Maneuvers for Proactive Congestion Prevention
+by
+Das D., Bhattacharjee S. , Chakraborty S. , Mitra B. , Das S.  K. 2024 IEEE International Conference on Pervasive Computing and Communications (PerCom)  - (2024)
+
+Performance Analysis of Disruptive Instances in Cloud Environment
+by
+Nandy P., Saha R. , Satpathy A. , Chakraborty S. , Addya S.  K. 2024 16th International Conference on COMmunication Systems & NETworkS (COMSNETS)  - (2024)
+
+Private Certifier Interaction
+by
+Ghosh B., Patranabis S. , Vinayagamurthy D. , Ramakrishna V. , Narayanam K. , Chakraborty S. Network and Distributed System Security (NDSS) Symposium  - (2023)
+
+WiFiTuned: Monitoring Engagement in Online Participation by Harmonizing WiFi and Audio
+by
+Singh V. K., Kar P. , Sohini A.  M., Rangaiah M. , Chakraborty S. , Maity M. 25th ACM International Conference on Multimodal Interaction  - (2023)
+
+Acconotate: Exploiting Acoustic Changes for Automatic Annotation of Inertial Data
+by
+Chatterjee S., Singh A. , Mitra B. , Chakraborty S. 19th Annual International Conference on Distributed Computing in Smart Systems and the Internet of Things (DCOSS-IoT 2023)  - (2023)
+
+Revisiting Cellular Throughput Prediction over the Edge: Collaborative Multi-device, Multi-network in-situ Learning
+by
+Sen A., Zunaid A. , Chatterjee S. , Palit B. , Chakraborty S. The International Conference on Embedded Wireless Systems and Networks (EWSN 2023)  - (2023)
+
+A Dataset for Analyzing Streaming Media Performance over HTTP/3 Browsers
+by
+Chaudhary S., Maity M. , Chakraborty S. , Shukla N.  K. NeurIPS 2023, the Thirty-seventh Annual Conference on Neural Information Processing Systems  - (2023)
+
+Exploring Earables to Monitor Temporal Lack of Focus during Online Meetings to Identify Onset of Neurological Disorders
+by
+Chugh G., Chakraborty S. , Bhandari R. , Chakraborty S. The IEEE/ACM international conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE)  - (2023)
+
+ExpresSense: Exploring a Standalone Smartphone to Sense Engagement of Users from Facial Expressions Using Acoustic Sensing
+by
+Kar P., Singh S. , Mandal A. , Chattopadhyay S. , Chakraborty S. The ACM CHI Conference on Human Factors in Computing Systems  - (2023)
+
+mmAssist: Passive Monitoring of Driver's Attentiveness Using mmWave Sensors
+by
+Sen A., Das A. , Karmakar P. , Chakraborty S. 15th International Conference on COMmunication Systems & NETworkS  - (2023)
+
+mmDrive: mmWave Sensing for Live Monitoring and On-Device Inference of Dangerous Driving
+by
+Sen A., Mandal A. , Karmakar P. , Das A. , Chakraborty S. The 21st International Conference on Pervasive Computing and Communications (PerCom 2023)  - (2023)
+
+DisProTrack: Distributed Provenance Tracking over Serverless Applications
+by
+Satpathy U., Thakur R. , Chattopadhyay S. , Chakraborty S. IEEE INFOCOM 2023  - (2023)
+
+DriCon: On-device Just-in-Time Context Characterization for Unexpected Driving Events
+by
+Das D., Chakraborty S. , Mitra B. The 21st International Conference on Pervasive Computing and Communications (PerCom 2023)  - (2023)
+
+CogAx: Early Assessment of Cognitive and Functional Impairment from Accelerometry
+by
+Rammamurthy S. R., Chatterjee S. , Galik E. , Gangopadhyay A. , Roy N. , Mitra B. , Chakraborty S. IEEE PerCom 2022  - (2022)
+
+OCEAN: Towards Developing an Opportunistic Continuous Emotion Annotation Framework
+by
+Aditya A., Tiwari S. , Sen S. , Chakraborty S. , Ghosh S. IEEE PerCom 2022 (Work in Progress)  - (2022)
+
+3-D Placement Strategy for VLC Enabled UAV Network with Guaranteed QoS
+by
+Das A., Panda K. , Kumar M. , Sen D. , Chakraborty S. IEEE VTC Fall, 2022, London, UK  1-6 (2022)
+
+GPS Crowdsensing for Public Stoppage Planning of City Buses: A Perspective of Developing Economies
+by
+Mandal R., Agarwal N. , Dey S.  K., Saha S. , Nandi S. , Chakraborty S. COMSNETS 2022  - (2022)
+
+I Cannot See Students Focusing on My Presentation; Are They Following Me? Continuous Monitoring of Student Engagement through ``Stungage''
+by
+Das S., Chakraborty S. , Mitra B. 30th ACM Conference on User Modeling, Adaptation and Personalization (ACM UMAP 2022)  - (2022)
+
+Demo Abstract: Understanding Internal Structure Of Hollow Objects Using Acoustics
+by
+Agarwal D., Chatterjee S. , Chakraborty S. ACM/IEEE IPSN 2022  - (2022)
+
+AmicroN: Framework for Generating Micro-Activity Annotations for Human Activity Recognition
+by
+Chatterjee S., Mitra B. , Chakraborty S. IEEE SmartComp  - (2022)
+
+Privacy-Preserving Negotiation of Common Trust Anchors Across Blockchain Networks
+by
+Ghosh B. C., Vinayagamurthy D. , Ramakrishna V. , Narayanan K. , Chakraborty S. IEEE International Conference on Blockchain and Cryptocurrency (IEEE ICBC 2022)  - (2022)
+
+Proof of Federated Training: Accountable Cross-Network Model Training and Inference
+by
+Chakraborty S., Chakraborty S. IEEE International Conference on Blockchain and Cryptocurrency (IEEE ICBC 2022)  - (2022)
+
+An ns3-based Energy Module for 5G mmWave Base Stations
+by
+Sen A., Bonda S. , Jayathreerthan J. , Chakraborty S. IEEE INFOCOM 2022 (Posters)  - (2022)
+
+Realistic Multiuser, Multimodal (IMU, Acoustic) HAR Data Generation through Single User Data Augmentation
+by
+Chatterjee S., Singh A. , Mitra B. , Chakraborty S. IEEE/ACM IPSN 2022  - (2022)
+
+DriBe: On-road Mobile Telemetry for Locality-neutral Driving Behavior Annotation
+by
+Das D., Pargal S. , Chakraborty S. , Mitra B. IEEE MDM  - (2022)
+
+SmartWatch for Wall Writing: Real-time Transcription of Wall Writing from Inertial Sensing
+by
+Das S., Awasthi S. , Shamnar A. , De P. , Chakraborty S. , Mitra B. COMSNETS 2022  - (2022)
+
+Unsupervised Topology Assessment in Smart Homes
+by
+Mukherjee A., Mallick M. , Chakraborty S. , Ganguly N. 5th Joint International Conference on Data Science & Management of Data (CODS/COMAD) 2021  - (2021)
+
+Urban Safety as a Service During Bike Navigation: My Smartphone Can Monitor My Street-Lights
+by
+Alam M. Y., Anurag H. , Imam S. , Saha S. , Saha M. , Nandi S. , Chakraborty S. 6th IEEE International Conference on Smart Computing (SmartComp 2021)  - (2021)
+
+PARIMA: Viewport Adaptive 360-Degree Video Streaming
+by
+Chopra L., Chakraborty S. , Mondal A. , Chakraborty S. The Web Conference (Erstwhile WWW) 2021  - (2021)
+
+Work In Progress: Exploratory analysis of nose-gesture for smartphone aided typing for users with clinical conditions
+by
+Kar P., Misra K. , Ghosh S. , Chakraborty S. , Chattopadhyay S. The 19th International Conference on Pervasive Computing and Communications (PerCom 2021)  - (2021)
+
+Poster: An ns3-based Energy Module of 5G NR User Equipments for Millimeter wave Networks
+by
+Sen A., Mondal A. , Palit B. , Jayathreethan J. , Paul K. , Chakraborty S. IEEE International Conference on Computer Communications (IEEE INFOCOM 2021)  - (2021)
+
+Can I Go for a Roof Walk Today? Know Your Housing's Air Quality from a Thermo-Hygrometer
+by
+Sharma P. K., Karmakar P. , Chatterjee S. , Roy A. , Mandal S. , Nandi S. , Chakraborty S. , Saha S. ACM BuildSys 2021  - (2021)
+
+Quantifying Students' Involvement during Virtual Classrooms: A Meeting Wrapper for the Teachers
+by
+Das S., Chakraborty S. , Mitra B. ACM India-HCI 2021  - (2021)
+
+Decentralized Cross-Network Identity Management for Blockchain Interoperation
+by
+Ghosh B. C., Ramakrishna V. , Govindrajan C. , Behl D. , Karunamoorthy D. , Abebe E. , Chakraborty S. IEEE International Conference on Blockchain and Cryptocurrency (IEEE ICBC 2021)  - (2021)
+
+Leveraging Public-Private Blockchain Interoperability for Closed Consortium Interfacing
+by
+Ghosh B. C., Bhartia T. , Addya S.  K., Chakraborty S. IEEE International Conference on Computer Communications (IEEE INFOCOM 2021)  - (2021)
+
+Managing Container QoS with Network and Storage Workloads over a Hyperconverged Platform
+by
+Bhaumik S., Chakraborty S. The 45th IEEE Conference on Local Computer Networks (LCN) 2021  - (2021)
+
+Non-intrusive Continuous User Identification from Activity Acoustic Signatures (Work in Progress)
+by
+Chatterjee S., Mitra B. , Chakraborty S. IEEE PerCom 2021  - (2021)
+
+Nosype: A Novel Nose-tip Tracking-based Text Entry System for Smartphone Users with Clinical Disabilities for Touch-based Typing
+by
+Kar P., Misra K. , Ghosh S. , Chakraborty S. , Chattopadhyay S. The ACM International Conference on Mobile Human-Computer Interaction (MobileHCI 2021)  - (2021)
+
+LASO: Exploiting Locomotive and Acoustic Signatures over the Edge to Annotate IMU Data for Human Activity Recognition
+by
+Chatterjee S., Chakma A. , Gangopadhyay A. , Roy N. , Mitra B. , Chakraborty S. ACM International Conference on Multimodal Interaction (ICMI) 2020  - (2020)
+
+Detecting Mobility Context over Smartphones using Typing and Smartphone Engagement Patterns
+by
+Chatterjee S., Bhowmik A. , Singh A. , Ghosh S. , Mitra B. , Chakraborty S. PerCom 2020  1-8 (2020)
+
+martBond: A Deep Probabilistic Machinery for Smart Channel Bonding in IEEE 802.11ac
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. IEEE INFOCOM  - (2020)
+
+Amalgam: Distributed Network Control With Scalable Service Chaining
+by
+Chattopadhyay S., Nandi S. , Chakraborty S. , Prasad A.  S. IFIP Networking 2020  - (2020)
+
+Disaster Strikes! Internet Blackout! What s the Fate of Crisis Mapping?
+by
+Paul P. S., Ghosh B.  C., Ghosh A. , Saha S. , Nandi S. , Chakraborty S. ACM MobileHCI 2020  - (2020)
+
+System Call Interception for Serverless Isolation
+by
+Somy N. B., Mondal A. , Ghosh B.  C., Chakraborty S. ACM SIGCOMM 2020 Posters  - (2020)
+
+Note-on-Watch: Live Scribing from Board-works to Class-notes (Late-Breaking Work)
+by
+Das S., Singh R. , De P. , Chakraborty S. , Mitra B. MobileHCI 2020  - (2020)
+
+EnDASH - A Mobility Adapted Energy Efficient ABR Video Streaming for Cellular Networks
+by
+Mondal A., Palit B. , Khandelia S. , Pal N. , Jayatheerthan J. , Paul K. , Ganguly N. , Chakraborty S. IFIP Networking  127-135 (2020)
+
+oster: Controlling Quality of Service of Container Networks in a Hyperconverged Platform
+by
+Bhaumik S., Chanda K. , Chakraborty S. IFIP Networking 2020  - (2020)
+
+BusPOI:Context Aware Stay Location Characterization from Intra-city Bus Mobility Data and Smartphone Crowdsensing
+by
+Mondal R., Karmakar P. , Roy A. , Saha A. , Chatterjee S. , Saha S. , Chakraborty S. , Nandi S. ACM SIGSPATIAL 2020 Posters  - (2020)
+
+Green Containerized Service Consolidation in Cloud
+by
+Nath S. B., Addya S.  K., Chakraborty S. , Ghosh S.  K. IEEE International Conference on Communications (ICC)  - (2020)
+
+Green Containerized Service Consolidation in Cloud
+by
+Nath S. B., Addya S.  K., Chakraborty S. , Ghosh S.  K. ICC 2020-IEEE International Conference on Communications  1-6 (2020)
+
+A Framework for Load Balanced UE Association in Dense LTE Networks
+by
+Biswas S., Gupta A. , Chakraborty S. IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)  - (2019)
+
+Learning Network Traffic Dynamics Using Temporal Point Process
+by
+Saha A., Ganguly N. , Chakraborty S. , De A. IEEE INFOCOM  1927-1935 (2019)
+
+Aloe: An Elastic Auto-Scaled and Self-stabilized Orchestration Framework for IoT Applications
+by
+Chattopadhyay S., Chatterjee S. , Nandi S. , Chakraborty S. IEEE INFOCOM  - (2019)
+
+Power and Time Aware VM Migration for Multi-Tier Applications over Geo-Distributed Clouds
+by
+Adday S. K., Satpathy A. , Ghosh B.  C., Chakraborty S. , Ghosh S.  K. IEEE 12th International Conference on Cloud Computing (CLOUD) 2019  339-343 (2019)
+
+Exploiting Diversity in Android TLS Implementations for Mobile App Traffic Classification
+by
+Sengupta S., Ganguly N. , De P. , Chakraborty S. The Web Conference (WWW)  1657-1668 (2019)
+
+Towards a Democratic Federation for Infrastructure Service Provisioning
+by
+Ghosh B. C., Addya S.  K., Satpathy A. , Ghosh S.  K., Chakraborty S. IEEE International Conference on Services Computing (SCC) 2019  162-166 (2019)
+
+An Experimental Study of C-RAN Fronthaul Workload Characteristics: Protocol Choice and Impact on Network Performance
+by
+Vinnakota V. B., Manne N. , Mondal A. , Sen D. , Chakraborty S. IEEE VTC 19-spring, April 28-May 01, Kuala Lumpur, Malaysia,  1-6 (2019)
+
+Visual Content based Video Retrieval on Natural Language Queries
+by
+Bansal R., Chakraborty S. ACM Symposium on Applied Computing  - (2019)
+
+Edge-based transcoding for adaptive live video streaming
+by
+Dogga P., Chakraborty S., Mitra S., Netravali R. 2nd USENIX Workshop on Hot Topics in Edge Computing, HotEdge 2019, co-located with USENIX ATC 2019  - (2019)
+
+Avoiding Stress Driving: Online Trip Recommendation from Driving Behavior Prediction
+by
+Verma R., Mitra B. , Chakraborty S. IEEE Percom 2019  - (2019)
+
+Avoiding Stress Driving: Online Trip Recommendation from Driving Behavior Prediction
+by
+Verma R., Mitra B. , Chakraborty S. IEEE International Conference on Pervasive Computing and Communications (IEEE Percom 2019)  - (2019)
+
+Optimal VM Coalition for Multi-Tier Applications Over Multi-Cloud Broker Environments
+by
+Addya S. K., Satpathy A. , Chakraborty S. , Ghosh S.  K. 11th International Conference on Communication Systems & Networks (COMSNETS) 2019  141-148 (2019)
+
+HotDASH: Hotspot Aware Adaptive Video Streaming using Deep Reinforcement Learning
+by
+Sengupta S., Ganguly N. , Chakraborty S. , De P. 26th IEEE International Conference on Network Protocols (IEEE ICNP 2018)  165-175 (2018)
+
+Shared Storage Software Defined Data Centers: Analyzing VM Migration based on Application Workloads
+by
+Bhaumik S., Bishnu S. , Dhangar R. , Murari G. , Chakraborty S. IEEE Global Communication Conference (IEEE Globecom 2018)  - (2018)
+
+ComfRide: A Smartphone based System for Comfortable Public Transport Recommendation
+by
+Verma R., Ghosh S. , Mahankali S. , Ganguly N. , Mitra B. , Chakraborty S. ACM RecSys  181-189 (2018)
+
+Improving MPTCP Performance by Enabling Sub-Flow Selection over a SDN Supported Network
+by
+Chattopadhyay S., Sailendra S. , Nandi S. , Chakraborty S. IEEE 14th International Conference on Wireless and Mobile Computing, Networking and Communications (IEEE WiMob 2018)  - (2018)
+
+An Unsupervised Model for Detecting Passively Encountering Groups from WiFi Signals
+by
+Das S., Chatterjee S. , Chakraborty S. , Mitra B. IEEE GLOBECOM 2018  - (2018)
+
+poster: Type2Motion: Detecting Mobility Context from Smartphone Typing
+by
+Chatterjee S., Mitra B. , Chakraborty S. ACM MobiCom 2018  - (2018)
+
+Reducing Spurious Handovers in Dense LTE Networks based on Signal Strength Look-ahead
+by
+Gupta A., Chakraborty S. WiMob 2018  - (2018)
+
+Mining Spatio-temporal Data for Computing Driver Stress and Observing Its Effects on Driving Behavior
+by
+Verma R., Prajjwal G. , Mitra B. , Chakraborty S. ACM SIGSPATIAL 2018  - (2018)
+
+UDAT: User Discrimination using Activity-Time Information (Poster)
+by
+Das S., Roy D.  J., Nandi S. , Chakraborty S. , Mitra B. 18th IEEE International Conference on Mobile Data Management (IEEE MDM 2017)  - (2017)
+
+IEEE 802.11ac DBCA: A Tug of War Between Channel Utilization and Fairness
+by
+Mahankali S., Reddy S.  K., Karmakar R. , Chattopadhyay S. , Chakraborty S. IEEE Global Communication Conference (GLOBECOM)  - (2017)
+
+Viscous: An End to End Protocol for Ubiquitous Communication over Internet of Everything
+by
+Mondal A., Bhattacherjee S. , Chakraborty S. 42nd Annual IEEE Conference on Local Computer Networks (IEEE LCN 2017)  - (2017)
+
+Primary Path Effect in Multi-Path TCP: How Serious Is It for Deployment Consideration? (Poster)
+by
+Chattopadhyay S., Nandi S. , Sailendra S. , Chakraborty S. Eighteenth ACM International Symposium on Mobile Ad Hoc Networking and Computing (ACM MobiHoc 2017)  - (2017)
+
+Smart-phone based Spatio-temporal Sensing for Annotated Transit Map Generation
+by
+Verma R., Ghosh S. , Ganguly N. , Mitra B. , Chakraborty S. ACM SIGSPATIAL 2017  1-10 (2017)
+
+Candid with YouTube: Adaptive Streaming Behavior and Implications on Data Consumption
+by
+Mondal A., Sengupta S. , Reddy B.  R., Viswanath K.  M., Govindarajan C. , De P. , Ganguly N. , Chakraborty S. NOSDAV  19-24 (2017)
+
+MoViDiff: Enabling service differentiation for mobile video apps
+by
+Sengupta S., Yadav V.  K., Saraf Y. , Gupta H. , Ganguly N. , Chakraborty S. , De P. IM  537-543 (2017)
+
+Supporting Throughput Fairness in IEEE 802.11ac Dynamic Bandwidth Channel Access: A Hybrid Approach
+by
+Kumar A., Rawal V. , Bishoyi P.  K., Karmakar R. , Chattopadhyay S. , Chakraborty S. 42nd Annual IEEE Conference on Local Computer Networks (IEEE LCN 2017)  - (2017)
+
+FLIPPER: Fault-Tolerant Distributed Network Management and Control
+by
+Chattopadhyay S., Nandi S. , Chakraborty S. 2017 IFIP/IEEE International Symposium on Integrated Network Management (IM 2017)  - (2017)
+
+Channel Access Fairness in IEEE 802.11ac: A Retrospective Analysis and Protocol Enhancement
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. 14th ACM International Symposium on Mobility Management and Wireless Access (ACM MOBIWAC 2016)  - (2016)
+
+Understanding data traffic behaviour for smartphone video and audio apps
+by
+Sengupta S., Gupta H. , De P. , Mitra B. , Chakraborty S. , Ganguly N. COMSNETS  1-2 (2016)
+
+Unsupervised Annotated City Traffic Map Generation
+by
+Verma R., Ghosh S. , Shrivastaba A. , Ganguly N. , Mitra B. , Chakraborty S. 24th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL GIS 2016)  1-4 (2016)
+
+UrbanEye: An Outdoor Localization System for Public Transport
+by
+Verma R., Shrivastava A. , Mitra B. , Saha S. , Ganguly N. , Nandi S. , Chakraborty S. IEEE INFOCOM 2016  1-9 (2016)
+
+Dynamic Link Adaptation in IEEE 802.11ac: A Distributed Learning Based Approach
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. 41st Annual IEEE Conference on Local Computer Networks (IEEE LCN 2016)  - (2016)
+
+Workshop
+
+My Mobile Knows that I am Driving! In-Vehicle (Relative) Blind Localization of a Smartphone
+by
+Pargal S., Chatterjee S. , Sinha U. , Mitra B. , Chakraborty S. IEEE MUST (In Conjunction with IEEE MDM)  - (2022)
+
+Who is Using the Phone within the Car? Blind Device Localization in a Car with Unimodal Acoustic Signature
+by
+Pargal S., Chatterjee S. , Mitra B. , Chakraborty S. ACM HotMobile 2022 (Posters)  - (2022)
+
+Why Slammed the Brakes On? Auto-annotating Driving Behaviors from Adaptive Causal Modeling
+by
+Das D., Pargal S. , Chakraborty S. , Mitra B. IEEE PerVehicle 2022 (In Conjunction with IEEE PerCom 2022)  - (2022)
+
+Beyond Uber and Lyft: A Decentralized Cab Consortium over Blockchains
+by
+Tripathy S., Agarwal M. , Chakraborty S. 3rd ACM International Symposium on Blockchain and Secure Critical Infrastructure  - (2021)
+
+Federated Adaptive Bitrate Live Streaming over Locality Sensitive Playback Coalitions.
+by
+Mondal A., Chakraborty S. ACM SIGCOMM Workshop on Network Application Integration  - (2020)
+
+Poster Abstract: Balanced User Association in Dense LTE Networks
+by
+Biswas S., Chakraborty S. , Gupta A. INFOCOM Workshops  1041-1042 (2019)
+
+Linkcon: Adaptive Link Configuration over SDN Controlled Wireless Access Networks
+by
+Karmakar R., Chattopadhyay S. , Chakraborty S. ACM Mobihoc 2017 Workshop on Distributed Information Processing in Wireless Networks (ACM Mobihoc DIPWN 2017)  - (2017)
+
+Offline Crisis Mapping by Opportunistic Dissemination of Crisis Data after Large-scale Disasters
+by
+Paul P. S., Dutta H.  S., Ghosh B.  C., Hazra K. , Chakraborty S. , Saha S. , Nandi S. 2nd ACM SIGSPATIAL Workshop on Emergency Management using GIS (ACM SIGSPATIAL Workshop - EM-GIS 2016)  - (2016)
+
+Margdarshak: A Mobile Data Analytics based Commute Time Estimator cum Route Recommender
+by
+Verma R., Shrivastava A. , Chakraborty S. , Mitra B. ACM MobiSys 3rd International Workshop on Physical Analytics (WPA 2016)  - (2016)
+
+Smart Navigation and Dynamic Path Planning of a Micro-Jet in a Post Disaster Scenario
+by
+Mondal T., Roy J. , Bhattachraya I. , Chakraborty S. , Saha A. , Saha S. 2nd ACM SIGSPATIAL Workshop on Emergency Management using GIS (ACM SIGSPATIAL Workshop - EM-GIS 2016)  - (2016)
+
+Report
+
+Fronthaul Design in Cloud Radio Access Network : A Survey; in Advanced Computing and Communications, Publication of the ACCS Society, 3(4) Dec. 2020, Bangalore, India
+by
+Vinnakota V. B., Panda K.  G., Sen D. , Chakraborty S.   - (2020)
+
+Book Chapter/Section
+
+Fog computing in 5G networks: an application perspective
+by
+Gupta H., Chakraborty S. , Ghosh S.  K., Buyya R. Cloud and Fog Computing in 5G Mobile Networks: Emerging Advances and Applications  23-56 (2017)
+
+
+CrowdAP: Crowdsourcing Driven AP Coordination for Improving Energy Efficiency in Wireless Access Networks
+by
+Gurman Bhalla, Raja Karmakar, Sandip Chakraborty, and Samiran Chattopadhyay proc. of the IEEE International Conference on Communications (IEEE ICC 2016) - Green Communications Systems and Networks  - (2016)
+
+UrbanEye: An Outdoor Localization System for Public Transport
+by
+Rohit Verma, Aviral Shrivastava, Bivas Mitra, Sujoy Saha, Niloy Ganguly, Subrata Nandi and Sandip Chakraborty proc. of the 35th Annual IEEE International Conference on Computer Communications (IEEE INFOCOM 2016)  - (2016)
+
+Dynamic Link Adaptation in IEEE 802.11ac: A Distributed Learning Based Approach
+by
+Raja Karmakar, Samiran Chattopadhyay, and Sandip Chakraborty proc. of the 41st Annual IEEE Conference on Local Computer Networks (IEEE LCN 2016)  - (2016)
+
+Margdarshak: A Mobile Data Analytics based Commute Time Estimator cum Route Recommender
+by
+Rohit Verma, Aviral Shrivastava, Sandip Chakraborty, and Bivas Mitra proc. of the ACM MobiSys 3rd International Workshop on Physical Analytics (WPA 2016)  - (2016)
+
+ES2: Managing Link Level Parameters for Elevating Data Rate and Stability in High Throughput WLAN
+by
+Sandip Chakraborty and Subhrendu Chattopadhyay proc. of the Eighth International Conference on Communication Systems and Networks (COMSNETS 2016)  - (2016)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Design and Development of Security Module to Prevent Information Leakage from Android Systems
+WiHi: High speed wireless backbones with network resilience and improved user experience
+IoTDiff: Service Differentiation for Personal IoT Hubs
+CityProbe: A City-Scale Pervasive Sensing System for Monitoring Road Conditions, Air and Sound Pollution (ID: 6720)
+QoS Based Network Resource Management to Cater to Dynamic Workload Mobility in Hyperconverged Architecture
+Traffic Engineering for Enabling Energy-aware Design in Next Generation Cellular Networks
+Exploring Smartphone Operating Systems with a Focus on iOS Kernel Internals
+Detecting behavioral health disorders of older adults using self-supervised learning and casual reasoning
+Industry Honour Certification- Blockchain in Fintech
+mm-Vision- A navigation Aid for the Visually Impaired (CHANAKYA FELLOWSHIP PROGRAM)
+Development of Algorithms and Tools for Log Analytics and Vulnerability Assessment
+CDR Analysis Software Development
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Behavior Modeling in Multi-sensor Environments - Integrating Environment Sensing, Human Sensing and Social Sensing for Rich Insights
+Cyber Security Research in CPS
+Design and Development of Activity/Event Based Authentication Framework
+Development of a Laboratory on Novel Electronics Control and Software for Transport by EV (NECST-EV)
+DRoNA: Development and Prototype Implementation of a Distributed Radio Access Network Architecture for Ubiquitous IoT Communication
+Efficiently Managing Storage Space in IOT (Internet of Things)
+Information Security Education and Awareness (ISEA) Project Phase-II
+Post disaster situation analysis and resource management using delay tolerant peer to peer wireless networks (DISARM)
+Predicting Root Cause for Failures in Large Scale Networked Systems
+RTOS Validation and Development Support
+Security Course Development for Intel (R) Unnati Program
+StressSense: Developing a Framework for Early Detection of Stress and Depression from Smartphone Engagements
+Teaching Learing Centre for Internet-of-things
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhijit Mondal (2021)
+
+Area of Research:
+Wireless Networks
+
+Thesis Title:
+Adaptive Bitrate Streaming: Performance over Today''s Internet and Optimizations for the Future
+
+
+
+
+
+Bishakh Chandra Ghosh (2023)
+
+Area of Research:
+Distributed System
+
+Thesis Title:
+Methods and Apparatus for Blockchain Interoperability and Identity Management
+
+
+
+
+
+Debasree Das (2024)
+
+Area of Research:
+Developing Smart Transportation system
+
+Thesis Title:
+Exploring Spatiotemporal Data for Contextual Analysis of Driving Behavior: Towards Developing Ubiquitous Platforms for Road Safety
+
+
+
+
+
+Dev Narayan Yadav (2023)
+
+Area of Research:
+Memristor based architecture for machine learning
+
+Thesis Title:
+Realization of Neural Network Applications in Memristor Crossbar: Technological Challenges and Solutions
+
+
+
+
+
+F Lalchhandama (2022)
+
+Area of Research:
+Memristor based logic design
+
+Thesis Title:
+Scalable Synthesis of Logic Functions using Memristor Crossbar Array
+
+
+
+
+
+Rohit Verma (2020)
+
+Area of Research:
+Smartphone Computing
+
+Thesis Title:
+Spatio-Temporal Data Collection and Analysis for Developing Transport Related Services
+
+
+
+
+
+Shubha Brata Nath (2023)
+
+Area of Research:
+Cloud Computing
+
+Thesis Title:
+Methods and Apparatus for Container Resource Management in Fog-Cloud Orchestration
+
+
+
+
+
+Snigdha Das (2023)
+
+Area of Research:
+Activity Sensing
+
+Thesis Title:
+Pervasive Education: From Physical to Virtual Smart Classroom
+
+
+
+
+
+Soumadip Biswas (2023)
+
+Area of Research:
+Networking
+
+Thesis Title:
+Algorithms for Handover Management in Dense LTE Networks under Vehicular Mobility
+
+
+
+
+
+Soumyajit Chatterjee (2022)
+
+Area of Research:
+Ubiquitous Computing
+
+Thesis Title:
+Annotating and Predicting Human Activities in a Smart Environment: A Longitudinal Study
+
+
+
+
+
+Sugandh Pargal (2025)
+
+Area of Research:
+Ubiquitous Computing
+
+Thesis Title:
+Driving Behavior Under Diverse Micro-cultures: Developing Ubiquitous Systems for Safe Driving
+
+
+
+
+
+Sumitro Bhaumik (2022)
+
+Area of Research:
+Distributed and Mobile Computing
+
+Thesis Title:
+Network Resource Management over Shared Storage Hyperconverged Data Centers
+
+
+
+MS
+Students
+
+
+
+Ankana Das (2024)
+
+Area of Research:
+Performance Analysis of CRAN
+
+Thesis Title:
+VLC-Enabled Flying Communication Networks
+
+
+
+
+
+Avirup Mukherjee (2022)
+
+Area of Research:
+Human Computer Interaction
+
+Thesis Title:
+Systematic Generation of Memorable and Secure Passphrases
+
+
+
+
+
+Bharat Dwivedi (2024)
+
+Area of Research:
+Distributed Radio Network
+
+Thesis Title:
+Performance Analysis and Implementation of Distributed RAN Testbed
+
+
+
+
+
+Neha Chowdhary (2025)
+
+Area of Research:
+Operating Systems
+
+Thesis Title:
+Automated Policy Translation and Enforcement for Cloud-Native Deployments
+
+
+
+
+
+Satadal Sengupta (2019)
+
+Area of Research:
+
+
+Thesis Title:
+Network Traffic Regulation Techniques for Enabling Experience Differentiation
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+1
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,920 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Advanced Technology Development Centre
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Arnab Sarkar
+
+
+
+
+
+Ayantika Chatterjee
+
+
+
+
+
+Banibrata Mukherjee
+
+
+
+
+
+Kaushal Kumar Bhagat
+
+
+
+
+
+Prasun Mishra
+
+
+
+
+
+Shyamal Kumar Das Mandal
+
+
+
+
+
+Somnath Sengupta
+
+
+
+
+
+Syamsundar De
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Syamsundar De
+
+
+
+Assistant Professor Grade-I
+
+Advanced Technology Development Centre
+
+
++91-3222-281972
+
+
+syamsundarde@atdc.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Quantum photonics
+
+Quantum Information Technologies
+
+Nonlinear Photonics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+I am predominantly an experimentalist with research interest on photonic quantum technologies (generation, manipulation, detection, and characterization of single-photon, squeezed, and entangled lgiht), quantum optics (coherence, entanglement, hybrid discrete- and continuous-variable techniques, ...), ultrafast nonlinear optics (frequency conversion, parametric down-conversion, ...), optical quantum information technologies (simulation, computation, and metrology), laser physics (noise, dynamics, applications, ...), and microwave photonics (optical frequency combs, dual-frequency lasers, interferometric delay lines, ...).
+
+
+All Publications
+
+
+Local Versus Global Two-Photon Interference in Quantum Networks
+by
+Nitsche T., De S. , Barkhofen S. , Meyer-scott E. , Tiedau J. , Sperling J. , Gabris A. , Jex I. , Silberhorn C.  Physical Review Letters 125 213604- (2020)
+
+Theoretical and experimental analysis of intensity noise correlations in an optically pumped, dual-frequency Nd:YAG laser
+by
+De S., El Amili A. , Alouini M. , Bretenaker F.  Journal of the Optical Society of America B 30 2830-2839 (2013)
+
+Effects of coherence on temporal resolution
+by
+De S., Gil-lopez J. , Brecht B. , Silberhorn C. , Sanchez-soto L.  L., Hradil Z. , Rehacek J.  Physical Review Research 3 033082- (2021)
+
+Transient subdiffusion via disordered quantum walks
+by
+Geraldi* A., De* S. , Laneve A. , Barkhofen S. , Sperling J. , Mataloni P. , Silberhorn C.  Physical Review Research 3 023052- (2021)
+
+Spatiotemporal entanglement in a noncollinear optical parametric amplifier
+by
+La Volpe* L., De* S. , Kolobov M.  I., Fabre C. , Treps N. , Horoshko D.  B.  Physical Review Applied 15 024016- (2021)
+
+Experimental entanglement characterization of two-rebit states
+by
+Prasannan N., De S. , Barkhofen S. , Brecht B. , Silberhorn C. , Sperling J.  Physical Review A 103 L0404-02 (2021)
+
+Universal compressive tomography in the time-frequency domain
+by
+Gil-lopez J., Teo Y.  S., De S. , Brecht B. , Jeong H. , Silberhorn C. , Sanchez-soto L.  L.  Optica 8 1296-1305 (2021)
+
+Multimode single-pass spatio-temporal squeezing
+by
+La Volpe* L., De* S. , Kouadou T. , Horoshko D. , Kolobov M.  I., Fabre C. , Parigi V. , Treps N.  Optics Express 28 12385-12394 (2020)
+
+Modal analysis for noise characterization and propagation in a femtosecond oscillator
+by
+De S., Thiel V. , Roslund J. , Fabre C. , Treps N.  Optics Letters 44 3992-3995 (2019)
+
+Intensity- and phase-noise correlations in a dual-frequency vertical-external-cavity surface-emitting laser operating at telecom wavelength
+by
+De S., Baili G. , Bouchoule S. , Alouini M. , Bretenaker F.  Physical Review A 91 053828- (2015)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+ATDC Cost Centre for External Users
+Various Organisations/Users
+ATDC Cost Centre for Internal Users
+VARIOUS DEPARTMENTS/CENTRES OF IIT KHARAGPUR
+Development of a novel photonic platform for high-dimensional quantum-key-distribution
+KCSTC
+National Centre for Quantum Accelerator Chip using Lithium Niobate (NCQAC) at IIT Kharagpur
+Ministry of Electronics and Information Technology
+Towards the development of a photonic quantum computer
+Sponsored Research and Industrial Consultancy (SRIC)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Mijanur Rahaman
+
+Area of Research:
+Multimode lasers
+
+
+
+
+
+R Hemant Kumar
+
+Area of Research:
+Active Integrated Photonic Devices on Lithum Niobate
+
+
+
+
+
+Ria Sen
+
+Area of Research:
+Electro-optic devices using LNOI
+
+
+
+
+
+Sonu Jana
+
+Area of Research:
+Quantum sensing and metrology
+
+
+
+
+
+Swagatam Bag
+
+Area of Research:
+Quantum photonic devices using LNOI
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+Thales-MEEA Scholarship
+
+EDOM Fellowship
+
+Prix de These
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Experimental Observation of Topological Quantum Criticality
+by
+Barkhofen S., De S. , Sperling J. , Silberhorn C. , Altland  . , Bagrets D. , Kim K.  W., Micklitz T. Physical Review Research 6 033194- (2024)
+
+Realization of high-fidelity unitary operations on up to 64 frequency bins
+by
+De S., Ansari V. , Sperling J. , Barkhofen S. , Brecht B. , Silberhorn C. Physical Review Research 6 L0220- (2024)
+
+Driven Gaussian quantum walks
+by
+Held P., Engelkemeier M. , De S. , Barkhofen S. , Sperling J. , Silberhorn C. Physical Review A 105 042210- (2022)
+
+Transient subdiffusion via disordered quantum walks
+by
+Geraldi* A., De* S. , Laneve A. , Barkhofen S. , Sperling J. , Mataloni P. , Silberhorn C. Physical Review Research 3 023052- (2021)
+
+Experimental entanglement characterization of two-rebit states
+by
+Prasannan N., De S. , Barkhofen S. , Brecht B. , Silberhorn C. , Sperling J. Physical Review A 103 L0404-02 (2021)
+
+Universal compressive tomography in the time-frequency domain
+by
+Gil-lopez J., Teo Y.  S., De S. , Brecht B. , Jeong H. , Silberhorn C. , Sanchez-soto L.  L. Optica 8 1296-1305 (2021)
+
+Effects of coherence on temporal resolution
+by
+De S., Gil-lopez J. , Brecht B. , Silberhorn C. , Sanchez-soto L.  L., Hradil Z. , Rehacek J. Physical Review Research 3 033082- (2021)
+
+Unveiling the dynamics of optical frequency combs from phase-amplitude correlations
+by
+Ansquer M., Thiel V. , De S. , Argence B. , Gredat G. , Bretenaker F. , Treps N. Physical Review Research 3 033092- (2021)
+
+Probing the topological Anderson transition with quantum walks
+by
+Bagrets D., Kim K.  W., Barkhofen S. , De S. , Sperling J. , Silberhorn C. , Altland A. , Micklitz T. Physical Review Research 3 023183- (2021)
+
+Spatiotemporal entanglement in a noncollinear optical parametric amplifier
+by
+La Volpe* L., De* S. , Kolobov M.  I., Fabre C. , Treps N. , Horoshko D.  B. Physical Review Applied 15 024016- (2021)
+
+Quantum photonics with active feedback loops
+by
+Engelkemeier M., Lorz L. , De S. , Brecht B. , Dhand I. , Plenio M.  B., Silberhorn C. , Sperling J. Physical Review A 102 023712- (2020)
+
+Multimode single-pass spatio-temporal squeezing
+by
+La Volpe* L., De* S. , Kouadou T. , Horoshko D. , Kolobov M.  I., Fabre C. , Parigi V. , Treps N. Optics Express 28 12385-12394 (2020)
+
+Experimental control of the degree of non-classicality via quantum coherence
+by
+Smirne A., Nitsche T. , Egloff D. , Barkhofen S. , De S. , Dhand I. , Silberhorn C. , Huelga S.  F., Plenio M.  B. Quantum Science and Technology 5 04LT-01 (2020)
+
+Local Versus Global Two-Photon Interference in Quantum Networks
+by
+Nitsche T., De S. , Barkhofen S. , Meyer-scott E. , Tiedau J. , Sperling J. , Gabris A. , Jex I. , Silberhorn C. Physical Review Letters 125 213604- (2020)
+
+Modal analysis for noise characterization and propagation in a femtosecond oscillator
+by
+De S., Thiel V. , Roslund J. , Fabre C. , Treps N. Optics Letters 44 3992-3995 (2019)
+
+Ultra-low noise dual-frequency VECSEL at telecom wavelength using fully correlated pumping
+by
+Liu H., Gredat G. , De S. , Fsaifes I. , Ly A. , Vatre R. , Baili G. , Bouchoule S. , Goldfarb F. , Bretenaker F. Optics Letters 43 1794-1797 (2018)
+
+Intensity- and phase-noise correlations in a dual-frequency vertical-external-cavity surface-emitting laser operating at telecom wavelength
+by
+De S., Baili G. , Bouchoule S. , Alouini M. , Bretenaker F. Physical Review A 91 053828- (2015)
+
+Phase noise of the radio frequency (RF) beatnote generated by a dual-frequency VECSEL
+by
+De S., El Krim A. , Fsaifes I. , Pillet G. , Baili G. , Goldfarb F. , Alouini M. , Sagnes I. , Bretenaker F. Journal of Lightwave Technology 32 1307-1316 (2014)
+
+Influence of spin-dependent carrier dynamics on the properties of a dual-frequency vertical-external-cavity surface-emitting laser
+by
+De S., Potapchuk V. , Bretenaker F. Physical Review A 90 013841- (2014)
+
+Class-A dual-frequency VECSEL at telecom wavelength
+by
+De S., Baili G. , Alouini M. , Harmand J. , Bouchoule S. , Bretenaker F. Optics Letters 39 5586-5589 (2014)
+
+Theoretical and experimental analysis of intensity noise correlations in an optically pumped, dual-frequency Nd:YAG laser
+by
+De S., El Amili A. , Alouini M. , Bretenaker F. Journal of the Optical Society of America B 30 2830-2839 (2013)
+
+Intensity noise correlations in a two-frequency VECSEL
+by
+De S., Pal V. , El Amili A. , Pillet G. , Baili G. , Alouini M. , Sagnes I. , Ghosh R. , Bretenaker F. Optics Express 21 2538-2550 (2013)
+
+Experimental demonstration of a dual-frequency laser free from antiphase noise
+by
+El Amili A., Loas G. , De S. , Schwartz S. , Feugnet G. , Pocholle J. , Bretenaker F. , Alouini M. Optics Letters 37 4901-4903 (2012)
+
+Conferences
+
+Wet etching-based fabrication of waveguides in X-cut lithium niobate on insulator
+by
+Kumar R., Dey P. , Ganguly P. , De S. Photonics 2025  - (2024)
+
+Realizing Unitary Operations on High-Dimensional Graphs
+by
+De S. Photonics 2023  - (2023)
+
+Classical and quantum noise of ultrafast light
+by
+De S. National Laser Symposium  - (2022)
+
+Two-Rebit Entanglement: Theory and Experiment
+by
+Sperling J., Prasannan N. , De S. , Barkhofen S. , Brecht B. , Silberhorn C. Quantum Information and Measurement  M2A.- (2021)
+
+Randomized Compressive State Tomography in Time and Frequency Using a Quantum Pulse Gate
+by
+Gil-lopez J., De S. , Brecht B. , Teo Y.  S., Jeong H. , Sanchez-soto L.  L., Silberhorn C. Conference on Lasers and Electro-Optics (CLEO)  FTh2O.- (2021)
+
+Randomized Compressive State Tomography with No A-priori Information Using a Quantum Pulse Gate in Time and Frequency
+by
+Gil-lopez J., De S. , Brecht B. , Teo Y.  S., Jeong H. , Sanche-soto L.  L., Silberhorn C. Conference on Lasers and Electro-Optics Europe & European Quantum Electronics Conference (CLEO/Europe-EQEC)  1-1 (2021)
+
+Resolving partially coherent ultrafast pulses at the quantum limit
+by
+De S., Gil-lopez J. , Brecht B. , Silberhorn C. , Sanchez-soto L.  L., Hradil Z. , Rehacek J. Conference on Lasers and Electro-Optics (CLEO)  1-2 (2021)
+
+Temporal Resolution of Partially Coherent Sources
+by
+De S., Gil-lopez J. , Brecht B. , Silberhorn C. , Sanchez-soto L.  L., Hradil Z. , Rehacek J. Conference on Lasers and Electro-Optics Europe & European Quantum Electronics Conference (CLEO/Europe-EQEC)  1-1 (2021)
+
+Driving two-photon interference via classical control in quantum networks
+by
+De S., Nitsche T. , Barkhofen S. , Meyer-scott E. , Tiedau J. , Sperling J. , Gabris A. , Jex I. , Silberhorn C. Conference on Lasers and Electro-Optics (CLEO)  JM4E.- (2021)
+
+Time-Frequency Randomized Compressive Tomography Using a Quantum Pulse Gate
+by
+Brecht B., Gil-lopez J. , De S. , Teo Y.  S., Jeong H. , Sanchez-soto L.  L., Silberhorn C. Quantum Information and Measurement  Tu2A.- (2021)
+
+Topological Anderson Localization Transition in Time-Multiplexed Quantum Walks
+by
+De S., Bagrets D. , Kim K.  W., Barkhofen S. , Sperling J. , Brecht B. , Altland A. , Micklitz T. , Silberhorn C. European Quantum Electronics Conference  - (2021)
+
+Quantum Frequency Comb for Quantum Complex Networks
+by
+La Volpe L., De S. , Kouadou T. , Michel T. , Ra Y. , Walschaers M. , Fabre C. , Treps N. , Parigi V. Quantum Information and Measurement  S2B-.2 (2019)
+
+Single-Pass Generation of Spatial and Spectral Multimode Squeezed States of Light
+by
+Kouadou T., La Volpe L. , De S. , Fabre C. , Parigi V. , Treps N. Frontiers in Optics + Laser Science  FTh3B-.7 (2019)
+
+Noise reduction in a dual-frequency VECSEL at telecom wavelength using fully correlated pumping
+by
+Liu H., Gredat G. , De S. , Fsaifes I. , Ly A. , Vatre R. , Baili G. , Bouchoule S. , Goldfarb F. , Bretenaker F. International Topical Meeting on Microwave Photonics (MWP)  1-4 (2018)
+
+A Single-Pass Quantum Source of Multimode Squeezed States of Light
+by
+La Volpe L., De S. , Kouadou T. , Parigi V. , Fabre C. , Treps N. European Conference on Optical Communication (ECOC)  1-3 (2018)
+
+Phase-Amplitude Noise Correlations in an Optical Frequency Comb
+by
+De S., Thiel V. , Roslund J. , Fabre C. , Treps N. European Quantum Electronics Conference  - (2017)
+
+SINGLE-PASS QUANTUM SOURCE OF MULTIMODE SQUEEZED STATES
+by
+La Volpe L., De S. , Thiel V. , Parigi V. , Fabre C. , Treps N. Quantum Information and Measurement  QT5B-.6 (2017)
+
+Modal approach towards complete characterization of frequency comb noise
+by
+De S., Thiel V. , Roslund J. , Treps N. Conference on Lasers and Electro-Optics (CLEO)  1-2 (2017)
+
+Modal Analysis of an Ultrafast Frequency Comb: Application to Laser Dynamics and Quantum Metrology
+by
+Treps N., Thiel V. , Roslund J. , Schmeissner R. , De S. , Fabre C. Conference on Lasers and Electro-Optics (CLEO)  SM1H-.7 (2016)
+
+Full characterization of classical and quantum noise in optical frequency combs
+by
+Fabre C., Schmeissner R. , De S. , Treps N. , Roslund J. International Conference on Fibre Optics and Photonics  Tu3C-.1 (2016)
+
+Optical Phase Sensitive Amplification for Microwave Photonics Applications: intermodulation distortion analysis
+by
+Labidi T., Fsaifes I. , De S. , Goldfarb F. , Bretenaker F. International Conference on Fiber Optics and Photonics  S4A-.3 (2014)
+
+Relaxation Oscillation Free Tunable Dual-Frequency VECSEL at Telecom Wavelength
+by
+De S., Baili G. , Alouini M. , Harmand J. , Bouchoule S. , Bretenaker F. International Conference on Fiber Optics and Photonics  T2C-.4 (2014)
+
+Study of Intensity Noise Correlations in Dual-Frequency Nd:YAG Laser
+by
+De S., El Amili A. , Alouini M. , Bretenaker F. International Conference on Fiber Optics and Photonics  T3A.-.24 (2014)
+
+Dual-frequency VECSELs for Microwave Photonics Applications
+by
+Bretenaker F., De S. , Fsaifes I. , Goldfarb F. , Baili G. , Pillet G. , Morvan L. , Alouini M. , El Amili A. , Sagnes I. , Bouchoule S. International Conference on Fiber Optics and Photonics  M3A-.1 (2014)
+
+Experimental and theoretical study of noise in a dual-frequency VECSEL
+by
+De S., El Amili A. , Pillet G. , Baili G. , Goldfarb F. , Alouini M. , Sagnes I. , Bretenaker F. Vertical External Cavity Surface Emitting Lasers (VECSELs) IV  89660- (2014)
+
+Solid-state dual-frequency laser free from anti-phase noise
+by
+El Amili A., Loas G. , De S. , Schwartz S. , Feugnet G. , Pocholle J. , Bretenaker F. , Alouini M. Conference on Lasers & Electro-Optics Europe & International Quantum Electronics Conference CLEO EUROPE/IQEC  1-1 (2013)
+
+Intensity Noise Reduction of Dual-Frequency Nd:YAG Lasers
+by
+De S., El Amili A. , Loas G. , Schwartz S. , Feugnet G. , Pocholle J. , Bretenaker F. , Alouini M. International Conference on Fiber Optics and Photonics  T3B-.2 (2012)
+
+Noise Correlations in Dual Frequency VECSEL
+by
+De S., Pal V. , El Amili A. , Pillet G. , Baili G. , Alouini M. , Sagnes I. , Ghosh R. , Bretenaker F. International Conference on Fiber Optics and Photonics  MPo.-24 (2012)
+
+Symposium
+
+Inherently antiphase noise free dual-frequency solid-state laser
+by
+El Amili A., De S. , Schwartz S. , Bretenaker F. , Alouini M. International Symposium OPTRO  - (2014)
+
+Congress
+
+Experimental and theoretical studies of a dual-frequency laser free from anti-phase noise
+by
+El Amili A., De S. , Loas G. , Bretenaker F. , Alouini M. Advanced Solid-State Lasers Congress  ATu3A.-52 (2013)
+
+RF Phase Noise of a Dual-Frequency VECSEL
+by
+De S., El Amili A. , Pillet G. , Baili G. , Sagnes I. , Alouini M. , Bretenaker F. Advanced Solid-State Lasers Congress  ATu3A.-59 (2013)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of photonics toolbox for quantum information
+applications
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

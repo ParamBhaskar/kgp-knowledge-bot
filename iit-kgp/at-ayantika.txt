@@ -1,0 +1,817 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Advanced Technology Development Centre
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Arnab Sarkar
+
+
+
+
+
+Ayantika Chatterjee
+
+
+
+
+
+Banibrata Mukherjee
+
+
+
+
+
+Kaushal Kumar Bhagat
+
+
+
+
+
+Prasun Mishra
+
+
+
+
+
+Shyamal Kumar Das Mandal
+
+
+
+
+
+Somnath Sengupta
+
+
+
+
+
+Syamsundar De
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ayantika Chatterjee
+
+
+
+Assistant Professor Grade-I
+
+Advanced Technology Development Centre
+
+
+
+
+ayantika@atdc.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Assistant Warden, Savitribai Phule Hall  - 1
+
+
+
+Research Areas
+
+
+
+Information Security
+
+System Security
+
+Big Data Analytics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Security, Embedded System, Encrypted Computation
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Centre on Hardware Security Hardware-Security Entrepreneurship Research & Development
+Ministry of Electronics and Information Technology
+Centre on Hardware Security Hardware-Security Entrepreneurship Research & Development (HERD)
+Ministry of Electronics and Information Technology
+Design, Implementation and Evaluation of Encryption Decryption
+HINDUSTAN AERONAUTICS LIMITED
+IBM OSCP Award for Research in Quantum Safe MultiKey Homomorphic Encryption
+IBM International Business Machines Corporation
+Research and development of quantum secure private CA
+QCLAIRVOYANCE QUANTUM LABS PRIVATE LIMITED
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Designing Robust Homomorphic Encryption based
+Privacy Preserving LLMs
+MICROSOFT RESEARCH LAB INDIA PRIVATE LIMITED
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Ayan Ghosh
+
+Area of Research:
+Encrypted Analytics for Secure Cloud Computing
+
+
+
+
+
+Bhuvnesh Chaturvedi
+
+Area of Research:
+Cryptography
+
+
+
+
+
+Bukka Samudram Pradeep Kumar Reddy
+
+Area of Research:
+Encrypted Analytics
+
+
+
+
+
+Gulabi Mandal
+
+Area of Research:
+Safe and Secure Cyber Physical System Design
+
+
+
+
+
+Jyoti Kumari
+
+Area of Research:
+NLP and security
+
+
+
+
+
+Reeshav Chowdhury
+
+Area of Research:
+Privacy preserving AI
+
+
+
+
+
+Shiva Agarwal
+
+Area of Research:
+Secure Machine Learning
+
+
+
+
+
+Soumik Sinha
+
+Area of Research:
+Anomaly detection in large scale system
+
+
+
+
+
+Sumansmita Rout
+
+Area of Research:
+Embedded Machine Learning
+
+
+
+
+
+Tanusree Parbat
+
+Area of Research:
+Secure Big Data Framework Design for Medical IoT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Conferences
+
+On the Security of Privacy-Preserving Machine Learning Against Model Stealing Attacks
+by
+Chaturvedi B., Chakraborty A., Chatterjee A., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14906 LNCS 96-117 (2025)
+
+ESMDP: Encrypted ML Framework for Secure Medical Data Processing
+by
+Pradeep Kumar Reddy B., Chatterjee A. Lecture Notes in Networks and Systems 1158 LNNS 337-351 (2025)
+
+Transferability of Evasion Attacks Against FHE Encrypted Inference: Official Work-in-Progress Paper
+by
+Chowdhury R., Kumar A., Mohite V.D., Chatterjee A. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 15351 LNCS 40-68 (2025)
+
+IND-CPA: A New Security Notion for Conditional Decryption in Fully Homomorphic Encryption
+by
+Chaturvedi B., Chakraborty A. , Mishra N. , Chatterjee A. , Mukhopadhyay D. PQCrypto  351-383 (2025)
+
+FHEDA: Efficient Circuit Synthesis with Reduced Bootstrapping for Torus FHE
+by
+Singh A., Das S., Chakraborty A., Sadhukhan R., Chatterjee A., Mukhopadhyay D. Proceedings - 9th IEEE European Symposium on Security and Privacy, Euro S and P 2024  841-859 (2024)
+
+FHEDGE: Encrypted Inference on Lightweight Edge Devices
+by
+Sinha S., Saha S., Chatterjee A., Mukhopadhyay D. APCCAS and PrimeAsia 2024 - 2024 IEEE 20th Asia Pacific Conference on Circuits and Systems and IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics Electronics, Proceeding  452-456 (2024)
+
+Ask and Thou Shall Receive : Reaction-Based Full Key Recovery Attacks on FHE
+by
+Chaturvedi B., Chakraborty A., Chatterjee A., Mukhopadhyay D. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14985 LNCS 457-477 (2024)
+
+Encrypted KNN Implementation on Distributed Edge Device Network
+by
+Pradeep Kumar Reddy B., Meel R., Chatterjee A. Proceedings of the International Conference on Security and Cryptography  680-685 (2024)
+
+Democracy in Your Hands!: Practical Multi-key Homomorphic E-Voting
+by
+Parbat T., Banerjee A., Chatterjee A. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 14424 LNCS 259-271 (2023)
+
+Encrypted operator design with domain aware practical performance improvement
+by
+Ghosh A., Chatterjee A. International Conference on Mathematics and Computing : ICMC 2021  1-6 (2021)
+
+Encrypted SQL Arithmetic Functions Processing for Secure Cloud Database. SPACE 2021: 207-225
+by
+Chatterjee A., Parbat T. Eleventh International Conference on Security, Privacy and Applied Cryptographic Engineering, 2021  207-225 (2021)
+
+Encrypted Classification Using Secure K-Nearest Neighbour Computation
+by
+Reddy  . K., Chatterjee A. International Conference on Security, Privacy and Applied Cryptographic Engineering  176-194 (2019)
+
+Windowing technique for Lazy Sorting of Encrypted data
+by
+Chatterjee A., Sengupta I. IEEE CNS  - (2015)
+
+Accelerating Sorting of Fully Homomorphic Encrypted Data
+by
+Chatterjee A., Kaushal M. , Sengupta I. Indocrypt  - (2013)
+
+FPGA implementation of extended reconfigurable Binary Edwards Curve based processor
+by
+Chatterjee A., Sengupta I. ICNC  - (2012)
+
+High-Speed Unified Elliptic Curve Cryptosystem on FPGAs Using Binary Huff Curves
+by
+Chatterjee A., Sengupta I. VDAT  - (2012)
+
+FPGA implementation of binary edwards curve usingternary representation
+by
+Chatterjee A., Sengupta I. GLSVLSI, ACM Great Lakes Symposium on VLSI  - (2011)
+
+Journal
+
+Authorized Update in Multi-user Homomorphic Encrypted Cloud Database
+by
+Chatterjee A., Parbat T. IEEE Transactions on Knowledge and Data Engineering 22 - (2022)
+
+Exploring Bitslicing Architectures for Enabling FHE-Assisted Machine Learning
+by
+Chatterjee A., Sinha Et Al S. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 41 4004-4015 (2022)
+
+Exploring Bitslicing Architectures for Enabling FHE-Assisted Machine Learning
+by
+Sinha S., Saha S., Alam M., Agarwal V., Chatterjee A., Mishra A., Khazanchi D., Mukhopadhyay D. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems 41 4004-4015 (2022)
+
+Sorting of Fully Homomorphic Encrypted Cloud Data: Can Partitioning be effective?
+by
+Chatterjee A., Sengupta I. IEEE Transactions on Services Computing 13 545-558 (2020)
+
+Translating Algorithms to Handle Fully Homomorphic Encrypted Data on the Cloud
+by
+Chatterjee A., Sengupta I. IEEE Transactions on Cloud Computing 6 287-300 (2018)
+
+Performance modelling and acceleration of binary Edwards curve processor on FPGAs
+by
+Chatterjee A., Sengupta I. International Journal of Electronics and Information Engineering  80-93 (2015)
+
+Design of a high performance Binary Edwards Curve based processor secured against side channel analysis.
+by
+Chatterjee A., Sengupta I. Integration VLSI  331-340 (2012)
+
+Book
+
+Fully Homomorphic Encryption in Real World Applications, Spinger Singapore
+by
+Chatterjee A., Aung K.  M.   1-141 (2019)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Homomorphic Encryption Assisted Database Design (HEADD)
+Partnership 2020: Leveraging US-India Cooperation in Higher Education to Harness Opportunities and Innovation [Innovation Domain: Secure Analytics in Cloud Computing]
+Mission Impossible? Post-Quantum Secure Computation on Encrypted Data with Distributed Description
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+5
+3
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

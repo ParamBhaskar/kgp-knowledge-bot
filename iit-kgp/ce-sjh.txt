@@ -1,0 +1,873 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Civil Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Ghosh Dastider
+
+
+
+
+
+Amit Shaw
+
+
+
+
+
+Anirban Dhar
+
+
+
+
+
+Arghya Deb
+
+
+
+
+
+Aritra Chatterjee
+
+
+
+
+
+Ashok Kumar Gupta
+
+
+
+
+
+Bhargab Maitra
+
+
+
+
+
+Biswanath Banerjee
+
+
+
+
+
+Brajesh Kumar Dubey
+
+
+
+
+
+Damodar Maity
+
+
+
+
+
+Debarghya Chakraborty
+
+
+
+
+
+Debasis Roy
+
+
+
+
+
+Dhrubajyoti Sen
+
+
+
+
+
+Dilip Kumar Baidya
+
+
+
+
+
+Kousik Deb
+
+
+
+
+
+Kranthi Kumar Kuna
+
+
+
+
+
+Kusam Sudhakar Reddy
+
+
+
+
+
+Lingadahally S Ramachandra
+
+
+
+
+
+M Amaranatha Reddy
+
+
+
+
+
+Madhumita Paul
+
+
+
+
+
+Makarand Madhao Ghangrekar
+
+
+
+
+
+Manish Pandey
+
+
+
+
+
+Mohammad Saud Afzal
+
+
+
+
+
+Nirjhar Dhang
+
+
+
+
+
+Paramita Bhattacharya
+
+
+
+
+
+Prashanth Reddy Hanmaiahgari
+
+
+
+
+
+Puneet Kumar Patra
+
+
+
+
+
+Rajib Maity
+
+
+
+
+
+Shaikh Jahangir Hossain
+
+
+
+
+
+Shubha Verma
+
+
+
+
+
+Sudha Goel
+
+
+
+
+
+Sudhir Kumar Barai
+
+
+
+
+
+Sujit Kumar Dash
+
+
+
+
+
+Sushanta Chakraborty
+
+
+
+
+
+Troyee Tanu Dutta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shaikh Jahangir Hossain
+
+
+
+Assistant Professor Grade-I
+
+Civil Engineering
+
+
++91-3222-283404
+
+
+sjh@civil.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Mechanics of Composites
+
+Nonlinear Dynamics
+
+Smart and Composite Structures
+
+Advanced Finite Element Method
+
+Computational Continuum Mechanics
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My broad area of research is computational mechanics and finite element analysis.
+Currently my interest is focused on the followings:
+
+- Non-smooth shells
+- Finite deformation inelasticity problems involving energetic boundaries
+- Weak coupling methods in fluid-structure interaction problems
+- Application of phase-field methods
+- Isogeometric Finite Elements
+
+
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+
+Co-Principal Investigator details here
+
+Co-Principal Investigator
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Aamir Anwar Nezami
+
+Area of Research:
+computational mechanics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+J.T. Oden Faculty Fellow 2011
+
+Research Fellow ICES UT Austin
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Entangled network influenced by carbon black in solution SBR vulcanizates revealed by theory and experiment
+by
+Kumar A., Dalmiya M. , Goswami M. , Bansal V. , Goyel S. , Nair S. , Hossain S.  J., Chattopadhyay S. Rubber Chemistry and Technology  - (Accepted/In-Press)
+
+Weakly viscous two-dimensional incompressible fluid flows using efficient isogeometric finite element method
+by
+Mandal M., Hossain S.  J. Physics of Fluids 35 1036111-10361133 (2023)
+
+Hyper-viscoelastic characterization of highly filled rubber compound: Extending approach for geometrical defect analysis
+by
+Kumar A., Khanra S., Bansal V., Goyal S., Nair S., Hossain S.J., Chattopadhyay S. Polymer Engineering and Science 62 447-460 (2022)
+
+Entanglednetworkinfluencedbycarbonblackin solution sbr vulcanizates revealed by theoryand experiment
+by
+KUMAR A., DALMIYA M.S., GOSWAMI M., BANSAL V., GOYAL S., NAIR S., HOSSAIN S.J., CHATTOPADHYAY S. Rubber Chemistry and Technology 94 324-338 (2021)
+
+Influence of Dynamic Precipitation During Low Cycle Fatigue of Under-Aged AA6063 Alloy
+by
+Nandy S., Sekhar A.  P., Das D. , Hossain S.  J., Ray K.  K. Transactions of the Indian Institute of Metals 69 319-314 (2016)
+
+Reduced Bézier element quadrature rules for quadratic and cubic splines in isogeometric analysis
+by
+Schillinger D., Hossain S.  J., Hughes T.  J. Computer Methods in Applied Mechanics and Engineering 277 1-45 (2014)
+
+Newton's Method for Nonparallel Plane Proximal Classifier with Unity Norm Hyperplanes
+by
+S., Hossain S.  J., Mukherjee A. , Dutta P.  K. Signal Processing 90 93-104 (2010)
+
+On a variationally formulated higher order shear deformable C0 element for the analysis of laminated composite plates
+by
+Hossain S. J., Barman B. , Sk L. Computers and Structures 87 1331-1348 (2009)
+
+A finite element formulation for the analysis of laminated composite shells
+by
+Hossain S. J., Sinha P.  K., Sheikh A.  H. Computers and Structures 82 1623-1638 (2004)
+
+Book Chapter/Section
+
+Towards Finite Element Modelling of Electrical Activity in Cardiac Tissue Based on Greenstein Winslow Ventricular Myocyte Model
+by
+Mythri T., Hossain S.  J., Bhattacharya B. Recent Advances in Computational and Experimental Mechanics, Vol II  357-369 (2022)
+
+Lecture Notes in Civil Engineering
+by
+Mandal M., Hossain S.J. A simple nurbs finite element for 2D sloshing analysis 11 577-587 (2019)
+
+Conferences
+
+Towards Finite Element Modelling of Electrical Activity in Cardiac Tissue Based on Greenstein Winslow Ventricular Myocyte Model
+by
+Mythri T.G., Hossain S.J., Bhattacharya B. Lecture Notes in Mechanical Engineering  357-369 (2022)
+
+A Simple NURBS Finite Element for 2D Sloshing Analysis
+by
+Mandal M., Hossain S.  J. Recent Advances in Structural Engineering  577-587 (2019)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+THEORETICAL AND EXPERIMENTAL INVESTIGATIONS ON THE STABILITY AND CHAOTIC BEHAVIOUR OF NON-SMOOTH FLEXIBLE, CURVED AND TWISTED PIPE SUBJECTED TO THE FOLLOWER FORCE
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Efficiency study of Damodar left bank irrigation system and strategies for integrated command area water management
+Extension of Jawaharlal Nehru Bhawan of Ministry of External Affairs, New Delhi
+External Technical Auditor to assess the quality of work (PSC I Girder) regarding construction of ROB and its approachesapproaches in lieu oflevel crossing no. 39/A/3E at km 193.80 km of NH-60 (Bishnupur) in the state of West Bengal. Job no. NH-060-WB-2019-20 /472
+NON DESTRUCTIVE TESTING WORK AT BRBNML SALBONI
+Proof Checking of design, drawing, method, statement and sequence of work of ventilation adit by NATM tunnelling
+Vetting of Design and Drawings of Bridges 5 nos. Slab Culverts and 15 nos. RCC T Beam Bridges under CCL, Ranchi, Jharkhand
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhay Kumar (2023)
+
+Area of Research:
+Studies on viscoelastic behavior and fatigue of elastomers
+
+Thesis Title:
+Implication of Filled Elastomer Network on Elasticity, Viscoelasticity and Plasticity
+
+
+
+
+
+Mrityunjoy Mandal (2025)
+
+Area of Research:
+Computational Mechanics
+
+Thesis Title:
+Efficient Isogeometric Finite Element Methods for Solving Continuum Mechanics Problems
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+8
+0
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

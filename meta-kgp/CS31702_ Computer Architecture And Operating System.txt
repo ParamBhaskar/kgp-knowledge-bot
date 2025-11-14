@@ -1,0 +1,115 @@
+CS31702Course name
+Computer Architecture And Operating SystemOffered by
+Computer Science & EngineeringCredits
+4L-T-P
+4-0-0Previous Year Grade Distribution
+
+
+
+
+
+42
+
+
+
+
+
+
+
+
+
+46
+
+
+
+
+
+
+
+
+
+38
+
+
+
+
+
+
+
+
+
+25
+
+
+
+
+
+
+
+
+
+16
+
+
+
+
+
+
+
+
+
+12
+
+
+
+
+
+
+
+
+
+4
+
+
+
+
+
+
+
+EX
+A
+B
+C
+D
+P
+F
+
+Semester
+Spring
+
+
+
+Syllabus
+Syllabus mentioned in ERP
+Architecture: Basic organization, fetch-decode-execute cycle, data path and
+control path, instruction set architecture, I/O subsystems, interrupts, memory
+hierarchy, overview of pipelined architectureOperating systems: An overview,
+process management, user and supervisor modes, process synchronization,
+semaphores, memory management, virtual memory, file systems, I/O systems.Issues
+in multiprocessing environments.References1.David A. Patterson and John L.
+Hennessy, Computer Organization and Design: The Hardware/Software Interface,
+Elsevier.2.Carl Hamachar, Zvonco Vranesic and Safwat Zaky, Computer
+Organization, McGraw-Hill.3.John P. Hayes, Computer Architecture and
+Organization, McGraw-Hill.4.Avi Silberschatz, Peter Galvin, Greg Gagne,
+Operating System Concepts, Wiley Asia Student Edition.5.William Stallings,
+Operating Systems: Internals and Design Principles, Prentice Hall of India.
+
+
+Concepts taught in class
+Student Opinion
+How to Crack the Paper
+Classroom resources
+Additional Resources
+
+
+

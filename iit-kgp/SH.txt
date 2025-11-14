@@ -1,0 +1,869 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+
+
+
+
+
+
+
+Academics Units
+
+
+
+
+
+FACULTY
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Bioscience and Biotechnology
+
+Centre for Computational and Data Sciences
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Centre For Railway Research
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Affordable Healthcare
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Centre of Excellence in Public Policy, Law and Governance
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Chemical Engineering
+
+Chemistry
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Do It Yourself Laboratories
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Education
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+Geology and Geophysics
+
+Humanities and Social Sciences
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+M. N. Faruqi Centre for Innovation
+
+Materials Science Centre
+
+Mathematics
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Nano Science and Technology
+
+Ocean Engg and Naval Architecture
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+Partha Ghosh School of Leadership
+
+Physics
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+Rajiv Gandhi School of Intellectual Property Law
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+Rubber Technology
+
+School of Medical Science and Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+Faculty of Biosciences & Biotechnology
+
+
+
+
+
+Bioscience and Biotechnology
+
+Centre of Excellence in Affordable Healthcare
+
+Dr B C Roy Multi Speciality Medical Research Centre
+
+P.K. Sinha Centre for Bioenergy and Renewables
+
+School of Medical Science and Technology
+
+
+
+
+
+
+
+Faculty of Engineering and Architecture (FoE&A)
+
+
+
+
+
+Aerospace Engineering
+
+Agricultural and Food Engineering
+
+Architecture and Regional Planning
+
+Artificial Intelligence
+
+Centre for Computational and Data Sciences
+
+Centre For Railway Research
+
+Centre of Excellence in Advanced Manufacturing Technology
+
+Centre of Excellence in Advanced Transportation
+
+Centre of Excellence in Precision Agriculture & Food Nutrition
+
+Chemical Engineering
+
+Civil Engineering
+
+Computer Science and Engineering
+
+Do It Yourself Laboratories
+
+DRDO Industry Academia - Centre of Excellence (DIA-CoE)
+
+Electrical Engineering
+
+Electronics and Electrical Communication Engg.
+
+Energy Science and Engineering
+
+Environmental Science and Engineering
+
+G.S Sanyal School of Telecommunication
+
+M. N. Faruqi Centre for Innovation
+
+Mechanical Engineering
+
+Metallurgical and Materials Engineering
+
+Mining Engineering
+
+Ocean Engg and Naval Architecture
+
+Ranbir and Chitra Gupta School of Infrastructure Design and Mngt.
+
+Rubber Technology
+
+School of Water Resources
+
+Steel Technology Centre
+
+Subir Chowdhury School of Quality and Reliability
+
+
+
+
+
+
+
+Faculty of Humanities, Social & Economic Sciences
+
+
+
+
+
+Centre for Rural Development and Innovative Sustainable Technology
+
+Humanities and Social Sciences
+
+Rekhi Centre of Excellence for the Science of Happiness
+
+
+
+
+
+
+
+Faculty of Interdisciplinary Studies
+
+
+
+
+
+Academy of Classical and Folk Arts
+
+Advanced Technology Development Centre
+
+Centre For Theoretical Studies
+
+Centre of Excellence for Indian Knowledge Systems
+
+Centre of Excellence on Safety Engineering & Analytics (COE-SEA)
+
+Cryogenic  Engineering
+
+Deysarkar Centre of Excellence in Petroleum Engineering
+
+Industrial and Systems Engineering
+
+Kalpana Chawla Space Technology Cell
+
+Nano Science and Technology
+
+Partha Ghosh School of Leadership
+
+Rajendra Mishra School of Engg Entrepreneurship
+
+
+
+
+
+
+
+Faculty of Sciences (FoS)
+
+
+
+
+
+Centre for Ocean, River, Atmosphere and Land Sciences (CORAL)
+
+Chemistry
+
+Education
+
+Geology and Geophysics
+
+Materials Science Centre
+
+Mathematics
+
+Physics
+
+
+
+
+
+
+
+School of Law
+
+
+
+
+
+Rajiv Gandhi School of Intellectual Property Law
+
+
+
+
+
+
+
+School of Management
+
+
+
+
+
+Vinod Gupta School of Management
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="col-sm-3 col-md-4">
+							<img class="round04 img-fluid" src="https://www.iitkgp.ac.in/assets/pages/images/academic01.jpg" alt="faculty">
+						</div>
+
+
+
+
+About The Department
+
+
+
+Select People
+
+Faculty
+
+Former Faculty
+
+Staff
+
+Research Students
+
+PDF
+
+RA
+
+
+
+
+
+Equality in the provision of health care services is essential to a nation becoming self-sufficient. In order to achieve the goal of "Health for all," it is necessary to encourage healthcare facilities and services that are technologically enabled, combining the vital foundations of cutting-edge technology with human health. As a result of technology-driven medical education, it is hoped that labo
+...
+Read More
+
+
+Equality in the provision of health care services is essential to a nation becoming self-sufficient. In order to achieve the goal of "Health for all," it is necessary to encourage healthcare facilities and services that are technologically enabled, combining the vital foundations of cutting-edge technology with human health. As a result of technology-driven medical education, it is hoped that laboratory science will take a major leap forward in the future. The establishment of population health policies based on evidence and the promotion of medical education and health science research and development will both benefit from a research-driven environment. The greatest benefit will be for students to learn in an environment that is truly multidisciplinary!
+Read less
+
+
+
+View Department Portal
+
+&nbsp; | &nbsp;
+									<a class="anch02" href="https://www.iitkgp.ac.in/departments/faculties/SH?lang=en"> View Faculty </a>
+
+
+
+
+
+
+
+
+Message from the Head
+
+
+
+
+<img src="https://www.iitkgp.ac.in/assets/pr_images/<img class="round04" src="data:image/png;base64, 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"/>" alt="faculty">
+
+
+
+
+
+
+Prof. Soumen Das
+Chairperson of the Centre
+
+
+sou@smst.iitkgp.ac.in
+
+
++91-3222-85912
+
+
+
+
+
+The vision of the Medical education and research Centre in the Kharagpur-IIT system
+1.       "Health for all" would be made possible in Jangalmahal and the extensive coastal areas of West Bengal and Orissa by the construction a tertiary super speciality medical centre due to the strategical geopolitical
+...
+Read More
+
+
+The vision of the Medical education and research Centre in the Kharagpur-IIT system
+1.       "Health for all" would be made possible in Jangalmahal and the extensive coastal areas of West Bengal and Orissa by the construction a tertiary super speciality medical centre due to the strategical geopolitical location.
+2.      Developing a medical college within the already existing infrastructure of the IIT system will require less financial support than developing a de-novo medical institute of national importance (INI) providing undergraduate and post-graduate education to build future doctors.
+3.        An important part of the National Education Policy (NEP) was devoted to MERU-Multidisciplinary Higher Education (MERU). Single-discipline colleges and universities will be phased out and replaced with interdisciplinary institutions or lively clusters of multidisciplinary colleges and universities. The process will be aided by the inclusion of medical education and research within the IIT framework.
+4.       With the innovation of cutting-edge technologies like artificial intelligence, blockchain, virtual and augmented reality in the field of information technology and concepts like precision medicine and omics study in the medical science arena, information technology will soon disrupt the field of biotechnology. Medical school within the IIT system will provide a common platform for doctors and engineers to augment the “Make in India” initiative for groundbreaking inventions.
+
+Read less
+
+
+
+Tab variable declaration
+
+
+
+Research Areas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Ageing and neuro-degenerative disorders
+Antimicrobial Resistance
+Biological and Medical Sciences
+Biomedical Signal Processing
+Biosensors
+Biosensors for Point-of-Site Application
+Cardiovascular and Thoracic imaging
+Cardiovascular Physiology
+Clinical Haematology
+Clinical Research
+Cognitive Neuro-psychology
+Communicable diseases
+Cytogenetics
+Cytopathology & Immunohistochemistry
+Diabetic neuropathy
+Digital Health
+Effect of Indigenous plant products
+Evaluation of National Health Programs
+Evoked potentials
+Geriatric Well-being & End of Life Care
+Gross Anatomy
+Health Promotion and Health Behavior
+Healthcare and Higher Education
+Healthy workplace
+Histological Techniques
+Histopathology
+Internal Medicine
+Laboratory Haematology
+Medical Anthropology
+Medical Education
+Medical Imaging
+Mental health
+Metabolic Syndrome and Immunology
+Metabolomics
+Mitochondrial Bioenergetics
+Molecular Genetics
+Neuro-epigenetics
+Neuroanatomy
+Neurochemistry and signaling
+Neurodegenerative disorders
+Neuroimaging
+Neuroimaging and Neuro-electrophysiology
+Neurology and Clinical Neuroscience
+Neuroscience
+Neuroscience and Ageing
+Non Communicable Disease & Mental Health
+Non- Communicable Diseases
+Noncommunicable Diseases
+Nutrient management
+Nutritional Quality
+One Health
+Prognostic and Health Monitoring
+Qualitative research
+Research Methodology
+Risk communication
+Stress Management and Control
+Vascular depression
+Yoga
+
+
+
+
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+6
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,1733 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Industrial and Systems Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Sharma
+
+
+
+
+
+Akhilesh Kumar
+
+
+
+
+
+Anand Jacob Abraham
+
+
+
+
+
+Balagopal G Menon
+
+
+
+
+
+Biswajit Mahanty
+
+
+
+
+
+Goutam Sen
+
+
+
+
+
+Jhareswar Maiti
+
+
+
+
+
+Jitendra Kumar Jha
+
+
+
+
+
+Mamata Jenamani
+
+
+
+
+
+Manoj Kumar Tiwari
+
+
+
+
+
+Sarada Prasad Sarmah
+
+
+
+
+
+Sayak Roychowdhury
+
+
+
+
+
+Sri Krishna Kumar
+
+
+
+
+
+Subhajit Sidhanta
+
+
+
+
+
+V N Achutha Naikan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Mamata Jenamani
+
+
+
+Professor
+
+Industrial and Systems Engineering
+
+
++91-3222-283740
+
+
+mj@iem.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+E- Business, Information Systems
+
+Web data analytics
+
+Online auctions and e-procurement
+
+Supply chain management and automation
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My broad area of interest is E-Business. The specific focus areas include web data analytics and supply chain optimization in the context ICT applications. My interest in web data analytics started with my doctoral work, where I modeled user's behavior in a website and used it for personalization. During post-doctoral research I worked in the area of online auctions. After joining in the Department of Industrial and Systems Engineering at IIT, Kharagpur, I aligned my research with that of the department by contributing in the area of supply chain management along with my other interest areas. In summary, my past contributions include developing theories, corresponding implementation and experimental validating wherever possible in the area of 1) Models on human behavior in ecommerce site, 2) Decision support in auction and e-procurement, 3) Decision support in supply chain.
+
+Currently, I run a number of projects in the areas such as e-business in general, auction, ICT in supply chain and urban sustainability with a focus on e-governance. The prominent and most recent of them is E-Business Center of Excellence, sponsored by Ministry of Human Resource Development. Scholars in these projects are working on the topics such as website navigation redesign, evaluating the e-governance site quality, citizen opinion mining, optimal RFID equipment positioning, Multi-attribute reverse auction design, RFID & IoT adoption in suply chain and urban sustainability.
+
+My future work includes developing models for web data analysis. Design of recommender System, Web Log Analysis, User Generated Content analysis and Social Network Analysis are the four major pillars in this area. Another area that interests me is about developing models for data streams such as RFID data and sensor data. Both this data sources have become extremely important in tracking and tracing of the supply chain.
+
+
+All Publications
+
+
+A multistep priority-based ranking for top-N recommendation using social and tag information
+by
+Banerjee S., Banjare P., Pal B., Jenamani M.  Journal of Ambient Intelligence and Humanized Computing 12 2509-2525 (2021)
+
+The impact of RFID adoption on donor subsidy through for-profit and not-for-profit newsvendor: Implications for Indian Public Distribution system
+by
+Biswal A.K., Jenamani M., Kumar S.K.  Socio-Economic Planning Sciences 69 - (2020)
+
+Earned benefit maximization in social networks under budget constraint
+by
+Banerjee S., Jenamani M., Pratihar D.K.  Expert Systems with Applications 169 - (2021)
+
+Helpfulness of online consumer reviews: A multi-perspective approach
+by
+Mitra S., Jenamani M.  Information Processing and Management 58 - (2021)
+
+Propagation of online consumer perceived negativity: Quantifying the effect of supply chain underperformance on passenger car sales
+by
+Singh A., Jenamani M., Thakkar J.J., Rana N.P.  Journal of Business Research 132 102-114 (2021)
+
+A conceptual model for Indian public distribution system using consortium blockchain with on-chain and off-chain trusted data
+by
+Singh S.K., Jenamani M., Dasgupta D., Das S.  Information Technology for Development  - (2020)
+
+A survey on influence maximization in a social network
+by
+Banerjee S., Jenamani M., Pratihar D.K.  Knowledge and Information Systems 62 3417-3455 (2020)
+
+Cassandra-based data repository design for food supply chain traceability
+by
+Singh S.K., Jenamani M.  VINE Journal of Information and Knowledge Management Systems 51 193-217 (2020)
+
+Do online consumer reviews help to evaluate the performance of automobile manufacturers?
+by
+Singh A., Jenamani M., Thakkar J.  Journal of Enterprise Information Management 33 1153-1198 (2020)
+
+OBIM: A computational model to estimate brand image from online consumer review
+by
+Mitra S., Jenamani M.  Journal of Business Research 114 213-226 (2020)
+
+
+
+
+Completed Projects
+
+
+Principal Investigator details here
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+AI-Enabled Cloud Platform for Diagnostics, Prognostics, and Health Management of On-Site Industrial Drives
+GAIL (INDIA) LIMITED
+An AI Enabled Platfrom for Diagnosis Prognosis and Health Management of Mining Electrical Systems: A Case Study on the Drag Line
+CENTRAL MINE PLANNING AND DESIGN INSTITUTE LIMITED
+Design and Development of non-invasive interactive human monitoring systems.
+B.G.Shirke Construction Technology Pvt. Ltd.
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Amit Kumar Singh
+
+Area of Research:
+E-Business
+
+
+
+
+
+Ritwik Dash
+
+Area of Research:
+E-Business
+
+
+
+
+
+Tiash Ghosh
+
+Area of Research:
+Signal and Image Processing
+
+
+
+MS
+Students
+
+
+
+Anand Kumar
+
+Area of Research:
+Signal Processing, Data Analytics, Block Chain
+
+
+
+
+
+Ronit Dutta
+
+Area of Research:
+IoT and Signal Processing
+
+
+
+
+
+Sanket Smarak Panda
+
+Area of Research:
+Signal Processing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+DST Women Scientist
+
+Emerald/EFMD Outstanding PhD
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Modelling a capacitated location problem for designing multimodal vaccine distribution network using a novel Health Emergency Susceptibility Index
+by
+Kar B., Jenamani M. Computers and Operations Research 180 - (2025)
+
+Optimizing a multimodal hub and spoke network for vaccine distribution using regional vulnerability index during healthcare emergencies
+by
+Kar B., Jenamani M. Journal of Humanitarian Logistics and Supply Chain Management  - (2025)
+
+Unveiling the Subsurface Faults in Indian Krishna Godavari Basin: A Domain Adaptation Approach
+by
+Ghosh T., Parappan M.F., Jenamani M., Routray A., Singh S.K. IEEE Transactions on Geoscience and Remote Sensing 62 - (2024)
+
+Analyzing barriers of integrated RFID-blockchain adoption in the Indian public distribution systems
+by
+Kumar Singh S., Singh A., Jenamani M., Rana N.P. Journal of Enterprise Information Management 37 355-380 (2024)
+
+What determines financial inclusion? A household-level investigation in rural Odisha, India
+by
+Nayak N. C., Mahakud J. , Mahalik M.  K., Jenamani M. , Samal A. , Sen S. , Mohanty A.  R. Journal of Social and Economic Development (Springer) Online first 1-19 (2024)
+
+A Novel Data Transformation for Improving Predictive Accuracy of Online Missing Value Imputation During Reefer Container Monitoring
+by
+Bagchi S., Jenamani M., Routray A. IEEE Sensors Journal 24 38286-38297 (2024)
+
+ProcessChain: a blockchain-based framework for privacy preserving cross-organizational business process mining from distributed event logs
+by
+Singh S.K., Jenamani M. Business Process Management Journal 30 239-269 (2024)
+
+A novel Index-based quantification approach for port performance measurement: a case from Indian major ports
+by
+Nayak N., Pant P., Sarmah S.P., Jenamani M., Sinha D. Maritime Policy and Management 51 174-205 (2024)
+
+Numerical investigation of temperature heterogeneousness during cold chain export: A virtual cold chain approach
+by
+Pattanaik S., Jenamani M. Journal of Food Process Engineering 47 - (2024)
+
+A Probabilistic Framework for Missing Value Estimation in Multivariate IoT Data During Reefer Container Monitoring
+by
+Bagchi S., Jenamani M., Routray A. IEEE Transactions on Industrial Informatics 20 13169-13180 (2024)
+
+Optimal multimodal multi-echelon vaccine distribution network design for low and medium-income countries with manufacturing infrastructure during healthcare emergencies
+by
+Kar B., Jenamani M. International Journal of Production Economics 273 - (2024)
+
+A shippersâ   perspective multimodal freight transportation analysis considering shallow-draft inland waterways
+by
+Nayak N., Sarmah S.P., Jenamani M. Computers and Industrial Engineering 187 - (2024)
+
+Aspect based sentiment analysis of consumer reviews using unsupervised attention neural framework
+by
+Dey A., Jenamani M. Applied Soft Computing 167 - (2024)
+
+A framework for analyzing consumer satisfaction using deep learning and expectation confirmation theory: with illustration of refurbished laptops
+by
+Dey A., Jenamani M. International Journal of Data Science and Analytics  - (2024)
+
+Enhancing Lithofacies Interpretation in Well Logs with Graph-Based Feature Extraction
+by
+Datta D., Jenamani M., Routray A., Singh S.K. IEEE Geoscience and Remote Sensing Letters 21 - (2024)
+
+Outlier Resilient Online Multivariate Change Point Detection Using Subsequence Divergence Estimation in Sensor Data Streams
+by
+Dash R., Jenamani M. IEEE Sensors Journal 24 39218-39229 (2024)
+
+Analyzing barriers of integrated RFID-blockchain adoption in the Indian public distribution systems
+by
+Singh S. K., Singh A. , Jenamani M. , Rana N.  P. Journal of Enterprise Information Management  - (2023)
+
+LRSTV: A low-rank total variation-based seismic fault preserving denoising algorithm
+by
+Ghosh T., Saha R.K., Singh S.K., Jenamani M., Routray A. Journal of Applied Geophysics 210 - (2023)
+
+Identifying the cooling heterogeneity and quality decay of Indian mangoes during cold chain export by multiphysics modeling
+by
+Pattanaik S., Jenamani M. Journal of Food Process Engineering 46 - (2023)
+
+Application of multivariate change detection in automated lithofacies classification from well-log data in a nonstationary subsurface
+by
+Datta D.,  Singh G. , Singh S.  K., Jenamani M. , Routray A. Journal of Applied Geophysics 215 - (2023)
+
+An approximate marginal spread computation approach for the budgeted influence maximization with delay
+by
+Banerjee S., Jenamani M. , Pratihar D.  K. Computing 104 657-680 (2022)
+
+Quantifying the effect of eWOM embedded consumer perceptions on sales: An integrated aspect-level sentiment analysis and panel data modeling approach
+by
+Singh A., Jenamani M., Thakkar J.J., Rana N.P. Journal of Business Research 138 52-64 (2022)
+
+Earned benefit maximization in social networks under budget constraint
+by
+Banerjee S., Jenamani M., Pratihar D.K. Expert Systems with Applications 169 - (2021)
+
+A multistep priority-based ranking for top-N recommendation using social and tag information
+by
+Banerjee S., Banjare P., Pal B., Jenamani M. Journal of Ambient Intelligence and Humanized Computing 12 2509-2525 (2021)
+
+Product subsidy and expected consumption with inventory inaccuracy: Implications of RFID adoption in Indian public distribution system
+by
+Biswal A.K., Jenamani M., Kumar S.K. Computers and Industrial Engineering 159 - (2021)
+
+Determinants of sustainability and prosperity in Indian cities
+by
+Narayanan A., Jenamani M., Mahanty B. Habitat International 118 102456- (2021)
+
+Propagation of online consumer perceived negativity: Quantifying the effect of supply chain underperformance on passenger car sales
+by
+Singh A., Jenamani M., Thakkar J.J., Rana N.P. Journal of Business Research 132 102-114 (2021)
+
+Helpfulness of online consumer reviews: A multi-perspective approach
+by
+Mitra S., Jenamani M. Information Processing and Management 58 - (2021)
+
+Does Convergence of Rural Development Schemes Improve Household Welfare? An Investigation of Mahatma Gandhi National Rural Employment Guarantee Act in Odisha, India
+by
+Nayak N.C., Sahoo B.K., Jenamani M., Mohanty A.R., Chatterjee R.S. Indian Journal of Labour Economics 64 1023-1042 (2021)
+
+Iterative multi-attribute procurement auction with decision support for bid formulation
+by
+Chetan T.G., Jenamani M., Sarmah S.P. Asia-Pacific Journal of Operational Research  - (2021)
+
+A conceptual model for Indian public distribution system using consortium blockchain with on-chain and off-chain trusted data
+by
+Singh S.K., Jenamani M., Dasgupta D., Das S. Information Technology for Development  - (2020)
+
+Cassandra-based data repository design for food supply chain traceability
+by
+Singh S.K., Jenamani M. VINE Journal of Information and Knowledge Management Systems 51 193-217 (2020)
+
+The impact of RFID adoption on donor subsidy through for-profit and not-for-profit newsvendor: Implications for Indian Public Distribution system
+by
+Biswal A.K., Jenamani M., Kumar S.K. Socio-Economic Planning Sciences 69 - (2020)
+
+Do online consumer reviews help to evaluate the performance of automobile manufacturers?
+by
+Singh A., Jenamani M., Thakkar J. Journal of Enterprise Information Management 33 1153-1198 (2020)
+
+A survey on influence maximization in a social network
+by
+Banerjee S., Jenamani M., Pratihar D.K. Knowledge and Information Systems 62 3417-3455 (2020)
+
+OBIM: A computational model to estimate brand image from online consumer review
+by
+Mitra S., Jenamani M. Journal of Business Research 114 213-226 (2020)
+
+An integrated Grey-DEMATEL approach for evaluating ICT adoption barriers in manufacturing SMEs: Analysing Indian MSMEs
+by
+Singh A., Thakkar J., Jenamani M. Journal of Enterprise Information Management  - (2019)
+
+Cross-D-vectorizers: a set of feature-spaces for cross-domain sentiment analysis from consumer review
+by
+Dey A., Jenamani M., Thakkar J.J. Multimedia Tools and Applications 78 23141-23159 (2019)
+
+Trust inference using implicit influence and projected user network for item recommendation
+by
+Pal B., Jenamani M. Journal of Intelligent Information Systems 52 425-450 (2019)
+
+Maximizing the earned benefit in an incentivized social networking environment: community-based approach
+by
+Banerjee S., Jenamani M. , Pratihar D.  K. Journal of Ambient Intelligence and Humanized Computing  - (2019)
+
+ComBIM: A community-based solution approach for the Budgeted Influence Maximization Problem
+by
+Banerjee S., Jenamani M., Pratihar D.K. Expert Systems with Applications 125 1-13 (2019)
+
+Do online consumer reviews help to evaluate the performance of automobile manufacturers?
+by
+Singh A., Jenamani M. , Thakkar J.  J. Journal of Enterprise Information Management  - (2019)
+
+Q-TAM: A quality technology acceptance model for predicting organizational buyersâ   continuance intentions for e-procurement services
+by
+Ramkumar M., Schoenherr T., Wagner S.M., Jenamani M. International Journal of Production Economics 216 333-348 (2019)
+
+The impact of RFID adoption on donor subsidy through for-profit and not-for-profit newsvendor: Implications for Indian Public Distribution system
+by
+Biswal A. K., Jenamani M. , Kumar S.  K. Socio-Economic Planning Sciences  - (2019)
+
+Optimizing fortification plan of capacitated facilities with maximum distance limits
+by
+Dey G. C., Jenamani M. OPSEARCH 56 151-173 (2019)
+
+Two-Stage Multi-attribute Auction Mechanism for Price Discovery and Winner Determination
+by
+Chetan T., Jenamani M. , Sarmah S.  P. IEEE Transactions on Engineering Management  - (2018)
+
+Warehouse efficiency improvement using RFID in a humanitarian supply chain: Implications for Indian food security system
+by
+Biswal A. K., Jenamani M. , Kumar S.  K. Transportation Research Part E: Logistics and Transportation Review 109 205-224 (2018)
+
+Senti-N-Gram: An n-gram lexicon for sentiment analysis
+by
+Dey A., Jenamani M. , Thakkar J.  J. Expert Systems with Applications 103 92-105 (2018)
+
+Urban growth in Indian cities: Are the driving forces really changing?
+by
+Abhishek N., Jenamani M. , Mahanty B. Habitat International 69 48-57 (2017)
+
+Context Preserving Navigation Redesign Under Markovian Assumption for Responsive Websites
+by
+Kumar V., Jenamani M. Electronic Commerce Research and Applications 21 65-78 (2017)
+
+Risk assessment of outsourcing e-procurement services: integrating SWOT analysis with a modified ANP-based fuzzy inference system
+by
+M. Ramkumara, Tobias Schoenherrb & Mamata Jenamani Production Planning & Control: The Management of Operations Taylor & Francis, Volume 27, Issue 14 pp. 1171-1190 (2016)
+
+Mean-variance analysis of sourcing decision under disruption risk
+by
+Ray P., Jenamani M. European Journal of Operational Research 250 679-689 (2016)
+
+The strategic procurement of raw material: a case study
+by
+Jaipuria S., Jenamani M. International Journal of Procurement Management 9 524-547 (2016)
+
+Organizational Buyers Acceptance of Electronic Procurement ServicesAn Empirical Investigation in Indian Firms
+by
+M. Ramkumar, Mamata Jenamani Service Science Informs, Volume 7, Issue 4 pp. 272-293 (2015)
+
+Well tops guided prediction of reservoir properties using modular neural network concept: A case study from western onshore, India
+by
+Soumi Chaki, Akhilesh K. Verma, Aurobinda Routray, William K. Mohanty, Mamata Jenamani Journal of Petroleum Science and Engineering Elsevier, Volume 123 pp. 155-163 (2014)
+
+An integrated revenue sharing and quantity discounts contract for coordinating a supply chain dealing with short life-cycle products
+by
+Parthasarathi, G., Sarmah, S.P. and Jenamani, M. Applied Mathematical Modelling Elsevier, Volume 38, Issues 15-16 pp. 4120-4136 (2014)
+
+Sourcing decision under disruption risk with supply and demand uncertainty: A newsvendor approach
+by
+Ray, P., & Jenamani, M. Annals of Operations Research Springer, Volume 237, Issue 1 pp. 237-262 (2014)
+
+Sustainability in Supply Chain through E-Procurement  An Assessment Framework Based on DANP and Liberatore Score
+by
+Ramkumar, M., & Jenamani, M. IEEE Systems Journal IEEE, Volume 9, Issue 4 pp. 1554 - 1564 (2014)
+
+Quantification of sand fraction from seismic attributes using Neuro-Fuzzy approach
+by
+Akhilesh K. Verma, Soumi Chaki, Aurobinda Routray, William K. Mohanty, Mamata Jenamani Journal of Applied Geophysics Elsevier, Volume 111 pp. 141-155 (2014)
+
+Relationship preserving multi-attribute reverse auction: A web-based experimental analysis
+by
+Arun K. Ray, Mamata Jenamani, Pratap K.J. Mohapatra Computers & Industrial Engineering Elsevier, Volume 66, Issue 2 pp. 418-430 (2013)
+
+Combined contract for coordinating an RFID enabled supply chain
+by
+Parthasarathi, G., Sarmah, S.P. and Jenamani, M. Int. J. Services and Operations Management Inderscience, Vol. 15, No. 1 pp. 95-122 (2013)
+
+Sourcing under supply disruption with capacity-constrained suppliers
+by
+Pritee Ray, Mamata Jenamani Journal of Advances in Management Research Emerald, Vol. 10 Issue: 2 pp.192 - 205 (2013)
+
+E-Procurement service provider selection  an analytic network process (ANP) based group decision making approach
+by
+Ramkumar, M., and Jenamani, M. Service Science Informs, Volume 4, Issue 3 pp. 269-294 (2012)
+
+Supplier behavior modeling and winner determination using parallel MDP
+by
+Ray A. K., Jenamani M., and Mohapatra P. K. J. Expert Systems with Applications Elsevier, Volume 38, Issue 5 pp. 4689-4697 (2011)
+
+Supply Chain Coordination under Retail Competition using Stock Dependent Price-Setting Newsvendor Framework
+by
+Parthasarathi, G., Sarmah, S.P. and Jenamani, M. Operational Research: An International Journal Springer, Volume 11, Number 3 pp:259-279 (2011)
+
+A Procedure using Support Vector Data Description and Mutual Information for End Price Assessment in Online C2C Auction
+by
+Jenamani M., Routray A., Singh V.K. Electronic Commerce Research Journal Springer, Volume 11 Issue 3 pp: 321-340 (2011)
+
+Bidding decision in multi-attribute reverse auction
+by
+Ray A. K., Jenamani M., and Mohapatra P. K. J. International Journal of Applied Decision Sciences Inderscience, Volume 3, Number 3 pp. 280 - 295 (2010)
+
+Impact of price sensitive and stock dependent random demand on supply chain coordination
+by
+Parthasarathi, G., Sarmah, S.P. and Jenamani, M. International Journal of Management Science and Engineering Management Taylor & Francis, Volume 5, Issue 1 pp. 72-80 (2010)
+
+An efficient reverse auction mechanism for limited supplier base
+by
+Ray A. K., Jenamani M., and Mohapatra P. K. J. Electronic Commerce Research and Applications Elsevier, Volume 10, Issue 2 pp. 170-182 (2009)
+
+Make-or-buy: a case study at an Indian automobile company
+by
+Kulkarni S. V., Jenamani M. Strategic Outsourcing: An International Journal Emerald, Volume 1, Issue 3 pp. 268 - 287 (2008)
+
+Cheating in online auction - Towards explaining the popularity of English auction
+by
+Jenamani, M., Zhong Y., Bhargava B. Int. J. of Electronics Commerce Research and Applications Elsevier, Volume 6, Issue 1 pp. 53-62 (2007)
+
+Design benchmarking, user behavior analysis and link-structure personalization in commercial web sites
+by
+Jenamani, M., Mohapatra, P. K. J., and Ghose, S. Int. Journal Internet Research Emerald, Volume: 16   Issue: 3 pp. 248 - 266 (2006)
+
+Counteracting shill bidding in online English auction
+by
+Bhargava Bharat K., Jenamani M, Zhong Y Int. J. Cooperative Inf. Syst World Scientific, 14(2-3) pp. 245-263 (2005)
+
+A Stochastic model of E-Customer Behavior
+by
+Jenamani, M., Mohapatra, P. K. J., and Ghose, S. Int. J. of Electronics Commerce Research and Applications Elsevier,  Volume 2, Issue 1 pp. 81-94 (2003)
+
+Benchmarking for Design Evaluation of Corporate Web Sites: A study
+by
+Jenamani, M., Mohapatra, P. K .J., and Ghose, S. Quarterly Journal of Electronic Commerce Information Age Publishing Inc, USA, Vol-3, No 4 pp. 391-415 (2002)
+
+Online Customized Index Synthesis in Commercial Websites
+by
+Jenamani, M., Mohapatra, P. K. J., and Ghose, S. IEEE Intelligent Systems IEEE, Volume 17, Issue 6 pp. 20-26 (2002)
+
+Conferences
+
+Missing Value Imputation for IoT data: With Applications to Reefer Container Monitoring
+by
+Bagchi S., Jenamani M., Routray A. International Conference on Communication Systems and Networks, COMSNETS  805-807 (2025)
+
+A Robust Framework for Online Fault Detection in Environmental Monitoring Using Pretrained Probabilistic Models
+by
+Dash R., Sagar K.G., Jenamani M. International Conference on Communication Systems and Networks, COMSNETS  397-404 (2025)
+
+An Unsupervised Deep Learning Model for Aspect Retrieving Using Transformer Encoder
+by
+Dey A., Jenamani M., De A. Lecture Notes in Networks and Systems 1017 LNNS 303-317 (2024)
+
+HORIE: Helpfulness of Online Reviews with Improved Embedding
+by
+Mitra S., Jenamani M. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 13102 LNCS 607-616 (2024)
+
+Enhanced Data Acquisition System of Current Signature for Diagnosis of Variable Speed Induction Motor Drives with Full ADC Range Utilization and Noise Cancellation
+by
+Dutta R., Badajena H. , Chakraborty B. , Routray A. , Jenamani M. 2023 IEEE 2nd Industrial Electronics Society Annual On-Line Conference (ONCON)  1-6 (2023)
+
+Realizing On-Chip Digital Twin for Event Tracking in Squirrel Cage Induction Motors and Drives
+by
+Badajena H., Dutta R. , Chakraborty B. , Routray A. , Jenamani M. 11th National Power Electronics Conference (NPEC)  1-6 (2023)
+
+Mamata Jenamani A Machine Learning-based Approach for Automatic Grading and Quality Inspection of Indian Mangoes
+by
+Bagchi S., Janumpally  .   ., Kumari S. , Malla  D. , Jenamani M. 2023 IEEE 2nd Industrial Electronics Society Annual On-Line Conference (ONCON)  1-8 (2023)
+
+An Approach for Estimation of Temperature Profile Inside a Reefer Container During Transportation
+by
+Pattanaik S., Bagchi S. , Nayak A.  K., Katre P.  G., Jenamani M. IEEE 2nd Industrial Electronics Society Annual On-Line Conference (ONCON)  1-7 (2023)
+
+An Efficient Approach for Findings Document Similarity Using Optimized Word Mover s Distance
+by
+Dey A., Jenamani M. , Dey A. 10th International Conference on Pattern Recognition and Machine Intelligence (PReMI'23)  3-11 (2023)
+
+A Novel Optimized Tourism Itinerary Recommender System: A Modified Capacitated Vehicle Routing Problem Approach
+by
+Kar B., Akula N. , Jenamani M. 2023 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)  0733-0737 (2023)
+
+Fast and Parallel Semblance Algorithm for Detecting Faults in Large Seismic Volumes
+by
+Saha R.K., Ghosh T., Singh S.K., Jenamani M., Routray A., Mondal A. IECON Proceedings (Industrial Electronics Conference) 2022-October - (2022)
+
+Multivariate real-time Missing Value Imputation using Adaptive VAR with IoT data from a Refrigerated Container
+by
+Bagchi S., Jenamani M., Routray A. 2022 IEEE 7th International conference for Convergence in Technology, I2CT 2022  - (2022)
+
+Cluster analysis for identification of temperature breaks in a reefer container from IoT data
+by
+Swain S., Jenamani M. International Conference on Futuristic Technologies INCOFT  1-6 (2022)
+
+GPU Accelerated Parallel Implementation of Linear Programming Algorithms
+by
+Saha R.,  Pradhan A. ,  Ghosh T. , Jenamani M. , Singh S. , Routray A. The 24th International Conference on Information Integration and Web Intelligence  - (2022)
+
+Outlier Sensitive Online Change Detection using Convex Combination of Adaptive Filters in Sensor Data Streams
+by
+Dash R., Mawa S., Jenamani M. 2022 IEEE 7th International conference for Convergence in Technology, I2CT 2022  - (2022)
+
+Improving IoT Sensor Data Quality using Kalman Filter: The case of Cold Chain monitoring for Indian Mangoes
+by
+Bardhan S., Jenamani M., Routray A. 2022 IEEE 7th International conference for Convergence in Technology, I2CT 2022  - (2022)
+
+Divergence of covariance matrices as a discontinuity attribute for 2D seismic fault detection
+by
+Ghosh T., Saha R. , Singh S. , Jenamani M. , Routray A. 19th India Council International Conference, INDICON  1-6 (2022)
+
+An Approach to Identify Provocative and Problematic Content with Social Nociceptor
+by
+Mitra S., Jenamani M. ACM International Conference Proceeding Series  433- (2020)
+
+DySky: Dynamic Skyline Queries on Uncertain Graphs
+by
+Banerjee S., Pal B., Jenamani M. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12342 LNCS 242-254 (2020)
+
+Non-Invasive method using Contact-less Sensors and Embedded Platform for Monitoring Quality determining factors of Indian Mangoes
+by
+Bardhan S., Bagchi S., Jenamani M., Routray A. IECON Proceedings (Industrial Electronics Conference) 2020-October 2281-2285 (2020)
+
+Numerical Analysis of Cooling Characteristics of Indian mangoes using Digital Twin
+by
+Pattanaik S., Jenamani M. IECON Proceedings (Industrial Electronics Conference) 2020-October 3095-3101 (2020)
+
+A priority-based ranking approach for maximizing the earned benefit in an incentivized social network
+by
+Banerjee S., Jenamani M., Pratihar D.K., Sirohi A. Advances in Intelligent Systems and Computing 940 717-726 (2020)
+
+Personalized ranking in collaborative filtering: Exploiting l-th order transitive relations of social ties
+by
+Pal B., Jenamani M. ACM International Conference Proceeding Series  214-218 (2020)
+
+Budgeted Influence Maximization with Tags in Social Networks
+by
+Banerjee S., Pal B., Jenamani M. Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics) 12342 LNCS 141-152 (2020)
+
+Maximizing the earned benefit in an incentivized social networking environment: An integer programming-based approach
+by
+Banerjee S., Jenamani M., Pratihar D.K. ACM International Conference Proceeding Series  322-325 (2019)
+
+Maximizing the Earned Benefit in an Incentivized Social Networking Environment: An Integer Programming-Based Approach
+by
+Banerjee S., Jenamani M. , Pratihar D.  K. ACM India Joint International Conference on Data Science and Management of Data  - (2019)
+
+Multi-echelon Supply network Analysis with Interactive Visualization
+by
+Jenamani M., Singh S.  K., Garg C. , Alirajpurwala H. In 2019 International Conference on Machine Learning, Big Data, Cloud and Parallel Computing  481-484 (2019)
+
+Multi-echelon Supply network Analysis with Interactive Visualization
+by
+Singh S.K., Jenamani M., Garg C., Alirajpurwala H. Proceedings of the International Conference on Machine Learning, Big Data, Cloud and Parallel Computing: Trends, Prespectives and Prospects, COMITCon 2019  481-484 (2019)
+
+Identification and Prioritization of urban issues from Smart City data
+by
+V. K., Jenamani M. International Conference on Smart City and Emerging Technology  - (2018)
+
+Optimal equipment positioning and technology selection for RFID enabled warehouses
+by
+Singh S. K., Biswal A.  K., Jenamani M. 52nd annual convention of the CSI, Springer Nature Singapore  - (2018)
+
+Kernelized probabilistic matrix factorization for collaborative filtering: exploiting projected user and item graph
+by
+Pal B., Jenamani M. 12th ACM Conference on Recommender Systems  437-440 (2018)
+
+Leveraging ICT for Food Security: An Analysis in the Context of PDS in India
+by
+Biswal A. K., Jenamani M. Annual Convention of the Computer Society of India  - (2018)
+
+Threshold-Based Heuristics for Trust Inference in a Social Network
+by
+Pal B., Banerjee S. , Jenamani M. Eleventh International Conference on Contemporary Computing (IC3)  - (2018)
+
+Top-N recommendation using Bi-level collaborative filtering
+by
+Banerjee S., Banerjee P. , Jenamani M. , Pratihar D.  K. 9-th International Conference on Advanced Computing  - (2017)
+
+Properties of a projected network of a bipartite network
+by
+Banerjee S., Jenamani M. , Pratihar D.  K. 6th IEEE International Conference on Communication and Signal Processing  1-5 (2017)
+
+Sentiment wEight of N-grams in Datasets (SEND): A Feature-set for Cross-Domain Sentiment Classification
+by
+Dey A., Jenamani M. , Thakkar J.  J. 9th International Conference on Advances in Pattern Recognition (ICAPR 2017)  - (2017)
+
+Lexical TF-IDF: An n-gram Feature Space for Cross-Domain Classification of Sentiment Reviews
+by
+Dey A., Jenamani M. , Thakkar J.  J. International Conference on Pattern Recognition and Machine Intelligence  380-386 (2017)
+
+Symposium
+
+SeisLabel: An AI-Assisted Annotation Tool for Seismic Data Labeling
+by
+Ghosh T., Saha R.  K., Jenamani M. , Routray A. , Singh A.  K., Mondal A. IGARSS 2023-2023 IEEE International Geoscience and Remote Sensing Symposium  5081-5084 (2023)
+
+GPU-based Linear Programming: An Application to Seismic Sparse Layer Inversion
+by
+Saha R. K., Ghosh T. , Panda S.  S., Swain S. , Jenamani M. , Routray A. , Singh S.  K., Mondal A. The International Geoscience and Remote Sensing Symposium (IGARSS)  5093-5096 (2023)
+
+An information architecture for traceability and loss reduction in Public Distribution System (PDS) supply chain using EPCIS framework
+by
+Singh S. K., Jenamani M. Re-FOOD: The First Symposium Sustainable technologies for food processing and preservation.  - (2018)
+
+Patent
+
+Method for suppressing noise from 3d stacked time domain seismic cube
+by
+Ghosh T., Routray A. , Jenamani M. , Mohanty W.  K., Singh S.  K., Bahuguna C. , Tandon R.   - (2021)
+
+Book Chapter/Section
+
+A Method to Estimate Perceived Quality and Perceived Value of Brands to Make Purchase Decision Using Aspect-Based Sentiment Analysis
+by
+Jenamani M., Mitra S. Innovation in Computer Science and Engineering  447-454 (2020)
+
+Lecture Notes in Networks and Systems
+by
+Mitra S., Jenamani M. A Method to Estimate Perceived Quality and Perceived Value of Brands to Make Purchase Decision Using Aspect-Based Sentiment Analysis 103 447-454 (2020)
+
+In Recent Trends in Computer Networks and Distributed Systems Security
+by
+Sinha, S., & Jenamani, M. A Security Framework for Multi-authority Based e-Sealed Bid Auction System  pp. 32-44 (2014)
+
+
+Barriers for Cloud Computing Adoption in Indian SMEs: A Grey-DEMATEL Approach
+by
+Singh, A., Jenamani, M. and Thakkar, J. J. International Conference on E-Business and Supply Chain Competitiveness (EBSCC 2016  - (2016)
+
+Design to Mechanism to Maximize Social Welfare in Multi-attribute Procurement Auction
+by
+Chetan T G., Jenamani M., Sarmah S.P. E-Business and Supply Chain Competitiveness  - (2016)
+
+Impact of ICT implementation on Public Distribution System(PDS) of India
+by
+Biswal, A., Jenamani, M., and Kumar, K. International Conference on E-Business and Supply Chain Competitiveness (EBSCC 2016)  - (2016)
+
+Effect of wholesale price contract on supply chain coordination under disruption risk
+by
+Ray, P., & Jenamani, M. International conference on E-Business and Supply chain Competitiveness (EBSCC 2016)  - (2016)
+
+Development of a hybrid learning system based on SVM, ANFIS and domain knowledge: DKFIS
+by
+S. Chaki, A. Routray, W. K. Mohanty, and M. Jenamani 12th IEEE India International Conference, 2015  - (2015)
+
+Factors Affecting Growth of Large Indian Cities
+by
+Abhishek, N., Jenamani, M., and Mahanty, B. XIX Annual International Conference of the Society of Operations Management  - (2015)
+
+Analysing barriers for ICT adoption in Indian MSMEs using an integrated approach of Grey Decision Making Trial and Evaluation Laboratory (DEMATEL)
+by
+Singh, A., Jenamani, M., and Thakkar, J. J. XIX Annual International Conference of the Society of Operations Management  - (2015)
+
+A novel multiclass SVM based framework to classify lithology from well logs: a real-world application
+by
+S. Chaki, A. Routray, W. K. Mohanty, and M. Jenamani 12th IEEE India International Conference, 2015  - (2015)
+
+Relative Similarity based Approach for Improving Aggregate Recommendation Diversity
+by
+Bag Sujoy and Jenamani M. 12th IEEE India International Conference, 2015  - (2015)
+
+Scoring Functions in Multi-attribute Reverse Auctions - A Review
+by
+Chetan T G., Jenamani M., Sarmah S.P. XIX International Conference of Society of Operations Management  - (2015)
+
+Key Challenges in Implementing Sustainable Procurement though E-Procurement - A Grey-DEMATEL Approach
+by
+Ramkumar, M., and Jenamani M. 25th Annual Production and Operations Management Society (POMS) Conference  - (2014)
+
+Adoption of E-Procurement Systems in Indian Industries - A Bayesian Structural Equation Modelling Approach
+by
+Ramkumar, M., and Jenamani M. 25th Annual Production and Operations Management Society (POMS) Conference  - (2014)
+
+Predicting Intention to Adopt E-procurement - An Empirical Investigation in Indian context
+by
+Ramkumar, M., and Jenamani M. 25th Annual Production and Operations Management Society (POMS) Conference  - (2014)
+
+Reliable capacitated facility location design under the risks of disruptions
+by
+Dey Girish Ch., Jenamani M, The XVIII annual International conference of the Society of operations management (SOM)  pp. 991-995 (2014)
+
+A Novel Framework Based on SVDD to Classify Water Saturation from Seismic Attributes
+by
+S Chaki, AK Verma, A Routray, WK Mohanty, M Jenamani Fourth International Conference of Emerging Applications of Information Technology (EAIT)  pp. 64-69 (2014)
+
+A one-class classification framework using SVDD: Application to an imbalanced geological dataset
+by
+S Chaki, AK Verma, A Routray, WK Mohanty, M Jenamani Students' Technology Symposium (TechSym)  76-81 (2014)
+
+Sourcing decision under supply disruption with option contract and spot market
+by
+Ray, P. & Jenamani, M. POMS International Conference 2014  - (2014)
+
+Sourcing decision with correlated supplier disruption: An MV framework
+by
+Ray, P., & Jenamani, M. In Industrial Engineering and Engineering Management (IEEM), 2014 IEEE International Conference  pp. 868-871 (2014)
+
+Coordination under supply disruption: A game-theoretic approach
+by
+Ray, P. & Jenamani, M. POMS International Conference 2014, NITIE, India  - (2014)
+
+The Role of Perceived Complexity on E-procurement Continued Usage  An Empirical Investigation
+by
+Ramkumar, M., and Jenamani M. 25th Annual Production and Operations Management Society (POMS) Conference  - (2014)
+
+Developing a practical framework for assessing e-procurement post implementation success using DANP and Bayesian belief networks
+by
+Ramkumar, M., and Jenamani M. 2014 Annual Meeting of the Decision Sciences Institute  - (2014)
+
+Using Bayesian Structural Equation Modeling in Operations Management Research: A Practical Guideline
+by
+Ramkumar, M., and Jenamani M. 25th Annual Production and Operations Management Society (POMS) Conference  - (2014)
+
+Prediction of Porosity and Sand Fraction from Well Log Data using ANN and ANFIS: a comparative study
+by
+S Chaki, AK Verma, A Routray, M Jenamani, WK Mohanty, PK Chaudhuri 10th Biennial International Conference & Exposition of SPG  - (2013)
+
+Quantifying sand fraction from seismic attributes using modular artificial neural network
+by
+AK Verma, S Chaki, A Routray, WK Mohanty, M Jenamani, PK Chaudhuri 10th Biennial International Conference & Exposition of SPG  - (2013)
+
+Supplier selection and order allocation under supply disruption in multi-product setting
+by
+Ray, P., & Jenamani M. Seventeenth International conference of Society of Operations Management  - (2013)
+
+Sustainable supplier selection through e-procurement - A hybrid MCDM model based on DANP
+by
+Ramkumar, M., and Jenamani, M. Twenty second Annual IPSERA Conference, Nantes, France  - (2013)
+
+Sourcing decision under supply disruption and capacity constrained suppliers: a newsvendor approach
+by
+Ray, P. & Jenamani, M. Sixteenth International conference of Society of Operations Management, IIT Delhi  pp. 677-689 (2012)
+
+Risk assessment of e-procurement systems adoption - a fuzzy based approach
+by
+Ramkumar, M., and Jenamani, M. IIE Asian conference  - (2012)
+
+A new secure protocol for multi-attribute multi-round e-reverse auction
+by
+Srinath T.R., K. Samrat, Jenamani M. International Conference on Emerging Applications of Information Technology, EAIT 2011  - (2011)
+
+E-Procurement service provider selection An ANP based approach
+by
+M. Ramkumar, Jenamani M International conference on Supply Chain and Manufacturing Management  - (2011)
+
+GA Based Winner Determination In Combinatorial Reverse Auction
+by
+Patodi P., Ray A. K., Jenamani M. International Conference on Emerging Applications of Information Technology , EAIT 2011  - (2011)
+
+An Integrated Coordination Model for a Supply Chain dealing with Short Life-Cycle Products operating under Stock Dependent Demand
+by
+Parthasarathi, G., Sarmah, S.P. and Jenamani, M. International Conference on Operations Research applications in Engineering and Management (ICOREM)  - (2009)
+
+Combinatorial auction in Limited supplier base
+by
+Ray A. K., Jenamani M. , and Mohapatra P. K. J., India Conference (INDICON)  - (2009)
+
+Fuzzy bidding algorithm for iterative multi-attribute electronic auction
+by
+Ray A. K., Jenamani M. , and Mohapatra P. K. J. 12th International Conference on Information Technology (ICIT- 2009)  pp. 169-174 (2009)
+
+Retail Competition in a Supply Chain facing Stock Dependent Demand
+by
+Parthasarathi, G., Sarmah, S.P. and Jenamani, M. Apors2009, Jaipur India  - (2009)
+
+Learning supplier behavior for efficient selection in reverse auction
+by
+A. K. Ray, P. K. J. Mohapatra, and M. Jenamani International Conference of Issues and Challenges in Supply Chain Management (ICSCM-2008  pp. 205-210 (2008)
+
+Composite Web services for Implementing Vendor Managed Inventory
+by
+Singh V. K., Jenamani M. 5th IEEE International Conference on Industrial Informatics, INDIN  - (2007)
+
+Internet based multi-sourcing reverse auction mechanism
+by
+A K Ray, P K J Mohapatra, M Jenamani and K Puneet Web Engineering and Applications  pp. 207-215 (2007)
+
+Anonymizing Web Services through a Club Mechanism with Economic Incentives
+by
+Jenamani, M., Lilien L., Bhargava B. IEEE International Conference on Web Services, ICWS  pp. 792-795 (2004)
+
+Towards A Stochastic Model of E-Customer Behavior
+by
+Jenamani, M., Mohapatra, P. K. J., and Ghose, S. IEEE-ACE  - (2002)
+
+A Model of Customer Potentiality of A Web Visitor to A Commercial Web Site
+by
+Jenamani, M., Mohapatra, P. K. J., Ghose, S. and Mandal, P. The Second Annual Global Information Technology Management World Conference GITM  pp. 78-81 (2001)
+
+Design Features of Corporate Web Sites A Sample Study on Fortune 500 Companies
+by
+Jenamani, M., Mohapatra, P. K. J., and Ghose, S. International conference on Energy Automation and Information Technology EAIT  pp. 552-555 (2001)
+
+Book
+
+Modeling of Responsive Supply Chain
+by
+M.K. Tiwari; B. Mahanty; S. P. Sarmah; M. Jenamani Modeling of Responsive Supply Chain  - (2012)
+
+Report
+
+Understanding the Impact of shill bidding in online English Auctions, Technical Report Number
+by
+Jenamani M., B B.   3-36 (2003)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+AUTOMATED NEGOTIATION AND TRUST MANAGEMENT IN ELECTRONIC MARKETPLACES
+Implementation of Reverse Auction Software in NLC
+Intelligent decision support in online auctions
+ICT and waste control in logistics
+urban governance; sustainable policies and implementations
+E Business Center of Excellence
+Dynamic Distribution Planning under Risk During Epidemic Outbreak in Humanitarian Supply Chain
+Real Time Monitoring and Embedded Analytics for Quality Traceability on Cold Chains for Sea Export of Agricultural Produce (IMPRINT-2)
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+A Cloud based AI Enabled IOT Platform for Monitoring, Diagnosis and Prognosis of Faults in Electric Motors and Drives
+Application of Sparse Layer Inversion and Compressive Sensing for Thin Layer Reservoir Delineation using Seismic Data
+Assessment of the Convergence Activities Under Mahatma Gandhi NREGA in Odisha
+Communication through water in guided pipe
+Developing a Smart Yoga and Meditation bed with Complete Audio Visual Guidance Complemented with Unobtrusive Monitoring to ensure Complete Physiological and Psychological Wellbeing
+Evaluating Effectiveness of the Channels of Financial Inclusion: A Study of Rural Odisha
+Evaluation of Remote Village Electrification Programme, Roof Top Solar System and Bio Gas
+Fault Mapping and Facies Prediction using BIG Data Analytics
+Future of cities
+Requirement analysis and stock replenishment decisions for efficient distribution of food grain
+Sustainable food security through: Technological interventions for production, processing and logistics
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Abhishek N (2021)
+
+Area of Research:
+Urban Governance
+
+Thesis Title:
+Studies on Growth and Sustainability of Indian Cities
+
+
+
+
+
+Amit Singh (2020)
+
+Area of Research:
+E-Business
+
+Thesis Title:
+Performance Assessment Using Online Consumer Reviews: Cases from Indian Automobile Industry
+
+
+
+
+
+Arun Kumar Biswal (2020)
+
+Area of Research:
+Supply chain management
+
+Thesis Title:
+Models for Assessing the Impact of RFID Technology on Indian Public Distribution System
+
+
+
+
+
+Atanu Dey (2025)
+
+Area of Research:
+E-Business
+
+Thesis Title:
+Natural Language Processing Frameworks for Product and Service Insights from Online Reviews
+
+
+
+
+
+Biswajit Kar (2025)
+
+Area of Research:
+E-Business
+
+Thesis Title:
+Vaccine Distribution under Healthcare Emergencies: The Case of India
+
+
+
+
+
+Chetan T G (2022)
+
+Area of Research:
+Supply chain management
+
+Thesis Title:
+Winner Determination in Multi-Attribute Reverse Auctions with Bid Decision Support
+
+
+
+
+
+Deepan Datta (2025)
+
+Area of Research:
+Seismic Data Analysis
+
+Thesis Title:
+Enhancing Lithofacies Prediction in a Shale Predominant Subsurface Using Signal Processing and Machine Learning  Approaches
+
+
+
+
+
+Girish Chandra Dey (2020)
+
+Area of Research:
+Supply chain management
+
+Thesis Title:
+Modelling of Critical Infrastructure Protection under Intentional Disruptions
+
+
+
+
+
+M Ramkumar (2015)
+
+Area of Research:
+Supply Chain Management and EBusiness
+
+Thesis Title:
+Implementation Issues in Third Party e-Procurement Services
+
+
+
+
+
+Nikesh Nayak (2024)
+
+Area of Research:
+Supply Chain managment
+
+Thesis Title:
+Decision Optimization for Inland Waterways Transportation Network Design Problem
+
+
+
+
+
+Pritee Ray (2016)
+
+Area of Research:
+Supply chain management
+
+Thesis Title:
+Sourcing Decisions under Supply Disruption Risk with Stochastic Demand
+
+
+
+
+
+Sandeep Kumar Singh (2022)
+
+Area of Research:
+E-Business
+
+Thesis Title:
+A Design Science Approach to Supply Chain Traceability using RFID and Blockchain: The Case of Indian PDS
+
+
+
+
+
+Satanik Mitra (2021)
+
+Area of Research:
+
+
+Thesis Title:
+Towards Consumer Brand Perception from Online Reviews
+
+
+
+
+
+Sourav Bagchi (2025)
+
+Area of Research:
+Supply chain automation
+
+Thesis Title:
+Missing Value Imputation for IoT Data: with Applications to Reefer Container Monitoring
+
+
+
+
+
+Suman Banerjee (2020)
+
+Area of Research:
+E-Business
+
+Thesis Title:
+On the Budgeted Influence Maximization and Related Problems in Social Networks
+
+
+
+
+
+Swati Pattanaik (2025)
+
+Area of Research:
+E-Business
+
+Thesis Title:
+Modelling and Analysis of Cold Chain Export Process for Pre-export and In-transit Decision Making Based on Quality Decay: The Case of Indian Mangoes
+
+
+
+MS
+Students
+
+
+
+Atanu Dey (2018)
+
+Area of Research:
+
+
+Thesis Title:
+Sentiment Analysis using n-gram Lexicon and Cross-Domain Features
+
+
+
+
+
+Bithika Pal (2020)
+
+Area of Research:
+E-Business
+
+Thesis Title:
+Design of Recommender Systems: Exploiting Explicit and Implicit Networks
+
+
+
+
+
+Haraprasad Badajena (2025)
+
+Area of Research:
+Signal Processing and Machine Learning
+
+Thesis Title:
+A Digital Twin-Driven Framework for Real-time Fault Diagnosis in Induction Motors
+
+
+
+
+
+Satyajit Swain (2024)
+
+Area of Research:
+E-Business
+
+Thesis Title:
+Real-Time Temperature Break Detection during Reefer Container Monitoring
+
+
+
+
+
+Sourav Sinha (2014)
+
+Area of Research:
+Information System and Security
+
+Thesis Title:
+Design and Implementation of a Security Protocol for Multi-Authority Based e-Sealed Bid Procurement Auction
+
+
+
+
+
+Subhadeep Bardhan (2025)
+
+Area of Research:
+Supply chain automation
+
+Thesis Title:
+Development of a Smart IoT Device for Refrigerated Shipping Container Monitoring
+
+
+
+
+
+Tiash  Ghosh (2023)
+
+Area of Research:
+
+
+Thesis Title:
+Seismic Fault Detection and Interpretation: An Approach using Image Processing and Machine Learning
+
+
+
+
+
+Vinay Kumar (2017)
+
+Area of Research:
+Information System
+
+Thesis Title:
+Models for User Generated Log and Content Analysis in E-government Portals
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+3
+1
+9
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

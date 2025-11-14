@@ -1,0 +1,1421 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electrical Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Alok Kanti Deb
+
+
+
+
+
+Amit Patra
+
+
+
+
+
+Anirban Mukherjee
+
+
+
+
+
+Arijit Mondal
+
+
+
+
+
+Arpan Hota
+
+
+
+
+
+Arun Ghosh
+
+
+
+
+
+Ashis Maity
+
+
+
+
+
+Ashish Ranjan Hota
+
+
+
+
+
+Ashok Kumar Pradhan
+
+
+
+
+
+Atreyee Kundu
+
+
+
+
+
+Aurobinda Routray
+
+
+
+
+
+Avishek Chatterjee
+
+
+
+
+
+Bhargav Jha
+
+
+
+
+
+Chandan Chakraborty
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+
+
+Debapriya Das
+
+
+
+
+
+Debashis Mandal
+
+
+
+
+
+Debdoot Sheet
+
+
+
+
+
+Debranjan Mukherjee
+
+
+
+
+
+Deepak Reddy Pullaguram
+
+
+
+
+
+Dheeman Chatterjee
+
+
+
+
+
+Dipankar Debnath
+
+
+
+
+
+Gautam Poddar
+
+
+
+
+
+Karabi Biswas
+
+
+
+
+
+Kaustav Dey
+
+
+
+
+
+Mrinal Kumar Acharya
+
+
+
+
+
+Murali Mohan Bosukonda
+
+
+
+
+
+N K Kishore
+
+
+
+
+
+Nirmalya Ghosh
+
+
+
+
+
+Prabodh Bajpai
+
+
+
+
+
+Prajit Nandi
+
+
+
+
+
+Pranab Kumar Dutta
+
+
+
+
+
+Rajiv Ranjan Sahay
+
+
+
+
+
+Sanand Dilip Amita Athalye
+
+
+
+
+
+Sanjay Ghosh
+
+
+
+
+
+Santanu Kapat
+
+
+
+
+
+Saurav Pramanik
+
+
+
+
+
+Shambhu Sau
+
+
+
+
+
+Shimul Kumar Dam
+
+
+
+
+
+Siddhartha Mukhopadhyay
+
+
+
+
+
+Sourav Patra
+
+
+
+
+
+Souvik Chattopadhyay
+
+
+
+
+
+Suman Maiti
+
+
+
+
+
+Tanmoy Bhattacharya
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Debaprasad Kastha
+
+
+
+Professor
+
+Electrical Engineering
+
+
++91-3222-283058
+
+
+kastha@ee.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+Show Responsibilities if available
+
+Responsibilities
+
+
+
+Chairperson, School of Energy Science & Engineering
+
+
+
+Research Areas
+
+
+
+Wind Power Generation
+
+Switched Mode Power Converters
+
+Power Converters for DC micro grid
+
+Machine Drives
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My areas of research are
+
+1. Wind power Generation specially for stand alone mode of operation. The research goal is to optimize design and control of such systems in order to maximize 'availability' and minimize cost of electricity generation. To achieve this goal different designs of power electronic interfaces (B2B converters, Matrix converter etc.) have been used with different types of electrical machines (i.e, SCIG, DFIG, PMSG etc). Performance of Wind -Diesel hybrid systems have also been investigated.
+2. Switched mode power supplies for microprocessors. The objective is to propose and verify new designs of low output voltage (1V and less) and high output current (50-100A) on board regulated DC power supply suitable for powering the cores of present and future generation desktop and laptop computer processors. Several designs working from 12V input voltage have been proposed and at present, topologies suitable for higher input voltage (48 V and above)  operation are being investigated.
+3. Multiport DC-DC converters for distributed generation systems. The objective here is to propose the topology and control strategy for scalable DC-DC converters which can interconnect several DC power sources, loads and storage elements in a single unit and allow bidirectional power flow among them. This design is expected to improve power density and efficiency of DC-DC electrical power conversion required in DC microgrids and 'grid to vehicle' systems.
+
+
+All Publications
+
+
+Wind Electrical Systems
+by
+S. N. Bhadra, D. Kastha, S. Banerjee  Wind Electrical Systems  - (2005)
+
+Voltage Sensorless Control of The Three-Level Three-Switch Vienna Rectifier with Programmable Input Power Factor
+by
+Mukherjee D., Kastha D.  IET Power Electronics 8 1349-1357 (2015)
+
+A Minimum Switch Five Level Unidirectional Rectifier Without Voltage Balancing and Pre-charging Circuitry
+by
+Mukherjee D., Kastha D.  IEEE Transaction on Power Electronics 34 11605-11615 (2019)
+
+A Dual Active Bridge Derived Hybrid Switched Capacitor Converter Based Two-Stage 48 v VRM
+by
+Khatua S., Kastha D., Kapat S.  IEEE Transactions on Power Electronics 36 7986-7999 (2021)
+
+A Reduced Switch Hybrid Multilevel Unidirectional Rectifier
+by
+Mukherjee D., Kastha D.  IEEE Transactions on Power Electronics 34 2070-2081 (2019)
+
+Small Signal Modeling and Decoupled Controller Design for a Triple Active Bridge Multiport DC-DC Converter
+by
+Biswas I., Kastha D., Bajpai P.  IEEE Transactions on Power Electronics 36 1856-1869 (2021)
+
+Vienna Rectifier Fed Squirrel Cage Induction Generator based Stand-alone Wind Energy Conversion System
+by
+Satpathy A.S., Kastha D., Kishore N.K.  IEEE Transactions on Power Electronics 36 10186-10198 (2021)
+
+Voltage Sensorless Control of VIENNA Rectifier in the Input Current Oriented Reference Frame
+by
+Mukherjee D., Kastha D.  IEEE Transaction on Power Electronics 34 8079-8091 (2019)
+
+A High Gain Multiport DC-DC Converter for Integrating Energy Storage Devices to DC Microgrid
+by
+Chowdhury T., Kastha D.  IEEE Transaction on Power Electronics 35 10501-10514 (2020)
+
+Control of a STATCOM assisted Self excited Induction Generator based WECS feeding Nonlinear Three Phase and Single Phase Loads
+by
+Satpathy A. S., Kastha D. , Kishore N.  K.  IET Power Electronics 12 829-839 (2018)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of high-power Grid-friendly Conductive and Static Wireless Chargers for Electric Vehicles
+Anusandhan National Research Foundation (ANRF)
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Centre of Excellence on Energy Aware Urban Infrastructure
+Science and Engineering Research Board (SERB)
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Atanu Mondal
+
+Area of Research:
+Power electronics and renewable energy integration
+
+
+
+
+
+Bhavesh Nandan
+
+Area of Research:
+Power electronics and renewable energy integration
+
+
+
+
+
+Manas Makur
+
+Area of Research:
+Power Electronics and Machine Drives
+
+
+
+
+
+Prantik Majumder
+
+Area of Research:
+Digital control in high frequency AC/DC converters
+
+
+
+
+
+Srushti Dilip Sengarap
+
+Area of Research:
+Distributed generation system
+
+
+
+
+
+Triptendu Chaudhury
+
+Area of Research:
+Power Electronics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Hybrid Model Predictive Control Framework for Efficient Operation of a Five-port Converter Interfaced DC Microgrid
+by
+Mallick A., Mondal A. , Hota A.  R., Kastha D. , Bajpai P. IEEE Transactions on Industrial Electronics 72 6969-6979 (2025)
+
+Jellyfish search algorithm-based optimum-tuning of PI-controller for a front-end-converter in a DFIG-based wind-energy conversion system
+by
+Raut S. S., Kastha D. , Bajpai P. Soft Computing 28 1-21 (2024)
+
+A New Multilevel Converter Configuration for Medium-Voltage Open-Winding PMSG based Wind Energy Conversion Systems
+by
+Chatterjee S., Kastha D. IEEE Journal of Emerging and Selected Topics in Industrial Electronics 5 39-49 (2024)
+
+A Five-Level Six-Switch Hybrid FC-NPC-Based Unidirectional Power Converter Topology with Enhanced Reactive Power Capability
+by
+Chatterjee S., Kastha D. IEEE Journal of Emerging and Selected Topics in Power Electronics 12 4400-4412 (2024)
+
+H5-CFDAB: A Current-fed Dual-Active-Bridge Converter for Application in Modular DC Solid-State Transformer
+by
+Chaudhury T., Kastha D. IEEE Transactions on Power Electronics  1-14 (2023)
+
+A sensorless control strategy for automatic start-up and grid-synchronization of DFIG in wind energy conversion system
+by
+Raut S. S., Kastha D. , Bajpai P. International Journal of Circuit Theory & Applications 52 1-21 (2023)
+
+Vienna Rectifier Fed Squirrel Cage Induction Generator based Stand-alone Wind Energy Conversion System
+by
+Satpathy A.S., Kastha D., Kishore N.K. IEEE Transactions on Power Electronics 36 10186-10198 (2021)
+
+Small Signal Modeling and Decoupled Controller Design for a Triple Active Bridge Multiport DC-DC Converter
+by
+Biswas I., Kastha D., Bajpai P. IEEE Transactions on Power Electronics 36 1856-1869 (2021)
+
+A Dual Active Bridge Derived Hybrid Switched Capacitor Converter Based Two-Stage 48 v VRM
+by
+Khatua S., Kastha D., Kapat S. IEEE Transactions on Power Electronics 36 7986-7999 (2021)
+
+A Power Module for Grid Inverter with In-Built Short-Circuit Fault Current Capability
+by
+Shao W., Wu R., Ran L., Jiang H., Mawby P.A., Rogers D.J., Green T.C., Coombs T., Yardley K., Kastha D., Bajpai P., Zhou L. IEEE Transactions on Power Electronics 35 10567-10579 (2020)
+
+Carrier Based Discontinuous PWM for a Five-level Unidirectional Rectifier
+by
+Mukherjee D., Kastha D. IEEE Transaction on Power Electronics 35 5601-5614 (2020)
+
+Input Reactive Power Controller with a Novel Active Damping Strategy for a Matrix Converter Fed Direct Torque Controlled DFIG for Wind Power Generation
+by
+Mondal S., Kastha D. IEEE Journal of Emerging and Selected Topics in Power Electronics 8 3700-3711 (2020)
+
+A High Gain Multiport DC-DC Converter for Integrating Energy Storage Devices to DC Microgrid
+by
+Chowdhury T., Kastha D. IEEE Transaction on Power Electronics 35 10501-10514 (2020)
+
+Reconfigurable Control of the Quasi-Parallel Voltage Regulator for Powering Laptop Processors
+by
+Tilak B. G., Kastha D. IEEE Transaction on Power Electronics 35 5938-5951 (2020)
+
+A New Single-Stage 48 V - Input VRM Topology using an Isolated Stacked Half-Bridge Converter
+by
+Khatua S., Kastha D. , Kapat S. IEEE Transaction on Power Electronics 35 11976-11987 (2020)
+
+Power module with large short-term current capability by using phase change material
+by
+Bajpai P., Kastha D. , Shao W. , Ran L. , Wu R. , Zeng Z. IET, The Journal of Engineering 2019 3225-3229 (2019)
+
+A Reduced Switch Hybrid Multilevel Unidirectional Rectifier
+by
+Mukherjee D., Kastha D. IEEE Transactions on Power Electronics 34 2070-2081 (2019)
+
+Voltage Sensorless Control of VIENNA Rectifier in the Input Current Oriented Reference Frame
+by
+Mukherjee D., Kastha D. IEEE Transaction on Power Electronics 34 8079-8091 (2019)
+
+A Minimum Switch Five Level Unidirectional Rectifier Without Voltage Balancing and Pre-charging Circuitry
+by
+Mukherjee D., Kastha D. IEEE Transaction on Power Electronics 34 11605-11615 (2019)
+
+Control of a STATCOM assisted Self excited Induction Generator based WECS feeding Nonlinear Three Phase and Single Phase Loads
+by
+Satpathy A. S., Kastha D. , Kishore N.  K. IET Power Electronics 12 829-839 (2018)
+
+Quasi Parallel Voltage Regulator Topology for Powering Laptop Processors
+by
+Kastha D., Tilak B.  G. IEEE Transaction on Power Electronics 32 7805-7815 (2017)
+
+Maximum Active and Reactive Power Capability of a Matrix Converter Fed DFIG Based Wind Energy Conversion System
+by
+Kastha D., Mandal S. IEEE Journal of Emerging and Selected Topics in Power Electronics 5 1322-1333 (2017)
+
+A Cascade Point of Load DC-DC  Converter with a Novel Phase Shifted Switched Capacitor Converter Output Stage
+by
+Sutej Reddy Challa, D. Kastha, A. Patra IEEE Transaction on Power Electronics vol.. 31. No. 1 pp. 353-368 (2016)
+
+Improved Direct Torque and Reactive Power Control of a Matrix Converter Fed Grid Connected Doubly Fed Induction Generator
+by
+Sunam Mandal, D. Kastha IEEE Transaction on Industrial Electronics vol.. 62. No. 12 pp. 7590-7598 (2015)
+
+Voltage Sensorless Control of The Three-Level Three-Switch Vienna Rectifier with Programmable Input Power Factor
+by
+Mukherjee D., Kastha D. IET Power Electronics 8 1349-1357 (2015)
+
+Control Scheme for a Stand-alone Wind Energy Conversion System
+by
+A. S. Satpathy, N. K. Kishore, D. Kastha, N. C. Sahoo IEEE Transaction on Energy Conversion vol. 29, no. 2 pp.418-425 (2014)
+
+Harmonic Compensation with Zero Sequence Load Voltage Control in a Speed Sensorless DFIG Based Stand Alone VSCF Generating System
+by
+M. Pattnaik, D. Kastha IEEE Transaction on Industrial Electronics vol.. 60. No. 12 pp. 5506-5514 (2013)
+
+Unbalance and Harmonic Voltage Compensation for aStandalone Variable Speed Constant Frequency Double Output Induction Generator Supplying Nonlinear and Unbalanced Loads
+by
+M. Pattnaik, D. Kastha IET Electric Power Application Journal Vol. 7, Issue 1 pp.27-38 (2013)
+
+Reactive Power Allocation for Loss Minimization in a Stand alone Variable Speed Constant Frequency Double Output Induction Generator
+by
+Bgarty D. P., Kastha D. IET Power Electronics 6 851-861 (2013)
+
+Adaptive Speed Observer for a Stand-alone Doubly Fed Induction Generator Feeding Nonlinear and Unbalanced Loads
+by
+M. Pattnaik, D. Kastha IEEE Transaction on Energy Conversion vol. 27, no. 4 pp.1018-1026 (2012)
+
+Design Principles of a Symmetrically Coupled Inductor Structure for Multiphase Synchronous Buck Converters
+by
+H. N. Nagaraja , D. Kastha, A. Patra IEEE Transaction on Industrial Electronics Vol. 58, No. 3 pp. 988-997 (2011)
+
+Control scheme to improve the dynamic performance and energy efficiency of a hybrid voltage regulator
+by
+Panguloori R. B., Kastha D. , Patra A. IET Power Electronics 3 915-924 (2010)
+
+Design Optimization and Dynamic Performance Analysis of a Stand-Alone Hybrid Wind-Diesel Electrical Power Generation System
+by
+T. K. Saha, D. Kastha IEEE Transaction on Energy Conversion Vol. 25, No. 4 pp.1209-1217 (2010)
+
+An improved starting strategy for voltage source inverter fed three phase induction drives under inverter fault conditions
+by
+D. Kastha and Asim Kr. Majumdar IEEE Transaction on Power Electronics Vol. 15, No. 4 pp 726-732 (2000)
+
+Fault mode single phase operation of a variable frequency induction motor drive
+by
+D. Kastha and Bimal K. Bose IEEE Transaction on Industrial Electronics vol. 41. no.4 pp. 426-433 (1994)
+
+Investigation of fault modes of voltage-fed inverter system for induction motor drive
+by
+D. Kastha and Bimal K. Bose IEEE Trans. on Industry Applications vol. 30, no. 4 pp. 1028-1038 (1994)
+
+Conferences
+
+Event-based Constant On-Time Digital Current Mode Control Techniques in Series Capacitor Buck Converters for Enhanced Stability and Performance
+by
+Majumder P., Golla T., Kapat S., Kastha D. 2024 IEEE Energy Conversion Congress and Exposition, ECCE 2024 - Proceedings  3798-3803 (2024)
+
+Frequency Domain Design Techniques in Voltage Mode Controlled Series Capacitor Buck Converters for Fast Dynamic Performance
+by
+Majumder P., Nanda A., Kapat S., Kastha D. 2024 IEEE Energy Conversion Congress and Exposition, ECCE 2024 - Proceedings  4578-4583 (2024)
+
+Design to Improve Performance in Two-Stage 48-to-1V Architecture for Server Power Supply
+by
+Majumder P., Kapat S., Kastha D. INTELEC, International Telecommunications Energy Conference (Proceedings)  - (2024)
+
+On-Grid Operation of BESS assisted DFIG-WECS
+by
+Rauth S.S., Kastha D., Bajpai P. 2024 IEEE 4th International Conference on Sustainable Energy and Future Electric Transportation, SEFET 2024  - (2024)
+
+Fault Ride-Through Control of Open-Winding PMSG based High-Power Wind Turbines under Abnormal Grid Conditions
+by
+Chatterjee S., Kastha D. 2023 IEEE International Conference on Energy Technologies for Future Grids, ETFG 2023  - (2023)
+
+Modeling, Analysis, and Design of 48/12V Digitally Controlled Non-Isolated DAB-Type Converters for Automotive and Data Center Applications
+by
+Majumder P., Kapat S., Kastha D., Patel A. 2023 IEEE International Conference on Power Electronics, Smart Grid, and Renewable Energy: Power Electronics, Smart Grid, and Renewable Energy for Sustainable Development, PESGRE 2023  - (2023)
+
+Design and Analysis of A Novel Current-Fed Three level Three Limb TAB Converter with Auxilary Inductor for DC Micro-grid Application
+by
+Sengarap S., Kastha D., Bajpai P. Conference Proceedings - IEEE Applied Power Electronics Conference and Exposition - APEC 2023-March 2136-2143 (2023)
+
+Development of Parallel Charge Transfer Path Using Non-Isolated Active Half-Bridge Charge Balancing Architecture
+by
+Ramesh P., Sahoo J., Patra A., Kastha D. 2023 IEEE International Conference on Power Electronics, Smart Grid, and Renewable Energy: Power Electronics, Smart Grid, and Renewable Energy for Sustainable Development, PESGRE 2023  - (2023)
+
+Fast Transient State Feedback Digital Current Mode Control Design in Series Capacitor Buck Converters
+by
+Majumder P., Kapat S., Kastha D. Conference Proceedings - IEEE Applied Power Electronics Conference and Exposition - APEC  2080-2085 (2022)
+
+PID Controller Tuning in Scalable Multiphase Buck Converters under Constant On-Time Control for Ultra-Fast Transient with Phase Current Balancing
+by
+Majumdar P., Kapat S. , Kastha D. , Joharapurkar A. 2022 IEEE 1st Industrial Electronics Society Annual On-Line Conference (ONCON)  - (2022)
+
+A Modified MRAS based Sensorless Control of DFIG in Wind Energy Conversion System
+by
+Rauth S.S., Kastha D., Bajpai P. 2022 IEEE IAS Global Conference on Emerging Technologies, GlobConET 2022  863-868 (2022)
+
+Exact-order Discrete-Time Modeling of a DAB Derived Hybrid Switched-Capacitor Converter
+by
+Khatua S., Kastha D., Kapat S. Conference Proceedings - IEEE Applied Power Electronics Conference and Exposition - APEC  2051-2057 (2022)
+
+A Novel High Gain Switched Capacitor Topology for Fuel Cell Vehicles with Wide Voltage Gain
+by
+Biswas I., Kastha D., Bajpai P. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  1-6 (2021)
+
+A Novel Power Converter Configuration for Open-Winding PMSG based High-Power Wind Energy Conversion Systems
+by
+Chatterjee S., Kastha D. 9th IEEE International Conference on Power Systems (ICPS)  1-6 (2021)
+
+AC voltage sensorless predictive duty cycle control of a five-level unidirectional rectifier
+by
+Mukherjee D., Kastha D. Conference Proceedings - IEEE Applied Power Electronics Conference and Exposition - APEC  619-625 (2021)
+
+AC Voltage Sensorless Predictive Duty Cycle Control of a Five-level Unidirectional Rectifier
+by
+Mukherjee D., Kastha D. IEEE Applied Power Electronics Conference and Exposition (APEC)  619-625 (2021)
+
+A Low Voltage High Power Bidirectional Multi-Port DC-DC Converter for DC Microgrids
+by
+Mondal A., Kastha D., Bajpai P. ICPS 2021 - 9th IEEE International Conference on Power Systems: Developments towards Inclusive Growth for Sustainable and Resilient Grid  1-6 (2021)
+
+Comparative analysis of external configuration based DFIG-LVRT enhancement schemes
+by
+Rauth S.S., Kastha D., Bajpai P. 2020 21st National Power Systems Conference, NPSC 2020  - (2020)
+
+Loss comparison of various unidirectional rectifiers for medium voltage applications
+by
+Chatterjee S., Mukherjee D. , Kastha D. 2020 IEEE Calcutta Conference (CALCON)  166-170 (2020)
+
+Loss Comparison of Various Unidirectional Rectifiers for Medium Voltage Applications
+by
+Chatterjee S., Mukherjee D., Kastha D. 2020 IEEE Calcutta Conference, CALCON 2020 - Proceedings  166-170 (2020)
+
+A transformer coupled modular multi-active half bridge charge balancing architecture in a lithium-ion battery pack for electric vehicles
+by
+Ramesh P., Patra A., Kastha D. 9th IEEE International Conference on Power Electronics, Drives and Energy Systems, PEDES 2020  - (2020)
+
+TAB Based Multiport Converter with Optimized Transformer RMS Current and Improved ZVS Range for DC Microgrid Applications
+by
+Biswas I., Kastha D., Bajpai P. IECON Proceedings (Industrial Electronics Conference) 2019-October 2050-2055 (2019)
+
+Enhanced over-current capability and extended SOA of power modules utilizing phase change material
+by
+Shao W., Wu R., Ran L., Jiang H., Coombs T., Yardley K., Mawby P., Kastha D., Bajpai P. 2019 IEEE Energy Conversion Congress and Exposition, ECCE 2019  5315-5320 (2019)
+
+Enhanced Over Current Capability and Extended SOA of Power Modules Utilizing Phase Change Material
+by
+Bajpai P., Kastha D. , Shao W. , Wu R. , Ran L. , Jiang H. , Combs T. IEEE Energy Conversion Congress and Exposition (ECCE)  - (2019)
+
+Digital Current Mode Control Tuning in GaN-based Multiphase Boost Converters for Ultra-fast Transient
+by
+Majumder P., Hariharan K. , Kapat S. , Biswas I. , Kastha D. IECON  - (2019)
+
+Digital Current Mode Control Tuning in GaN-based Multiphase Boost Converters for Ultra-fast Transient
+by
+Majumder P., Hariharan K., Kapat S., Biswas I., Kastha D. IECON Proceedings (Industrial Electronics Conference) 2019-October 1690-1695 (2019)
+
+Multiport soft-switching bidirectional DC-DC converter for hybrid energy storage systems
+by
+Mukherjee S., Mukherjee D., Kastha D. Conference Proceedings - IEEE Applied Power Electronics Conference and Exposition - APEC 2019-March 2103-2109 (2019)
+
+Multiport soft-switching bidirectional DC-DC converter for hybrid energy storage systems
+by
+Mukherjee S., Mukherjee D. , Kastha D. IEEE Applied Power Electronics Conference and Exposition (APEC)  2103-2109 (2019)
+
+A transformer-less quadruple active half-bridge converter for the two-stage 48V VRM application
+by
+Khatua S., Kastha D., Kapat S. Conference Proceedings - IEEE Applied Power Electronics Conference and Exposition - APEC 2019-March 488-495 (2019)
+
+Choice of converter scheme and turbine specification for stand-alone wind energy conversion system
+by
+Satpathy A.S., Kastha D., Kishore N.K. Proceedings of the IEEE International Conference on Industrial Technology 2018-February 898-903 (2018)
+
+Choice of Coverter Scheme and Turbine Specification for Stand-alone Wind Energy Conversion System
+by
+Satpathy A. S., Kastha D. , Kishore N.  K. IEEE ICIT-2018  - (2018)
+
+Novel Transformer-Less DAB Converters for the Regulated First-Stage of a Two-Stage 48 v VRM
+by
+Khatua S., Kastha D., Kapat S. 2018 IEEE Energy Conversion Congress and Exposition, ECCE 2018  5258-5264 (2018)
+
+Comparison of carrier based PWM strategies for a five level unidirectional hybrid rectifier
+by
+Mukherjee D., Kastha D. Proceedings: IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  1091-1096 (2018)
+
+Comparison of carrier based PWM strategies for a five level unidirectional hybrid rectifier
+by
+Mukherjee D., Kastha D. IECON 2018-44th Annual Conference of the IEEE Industrial Electronics Society  1091-1096 (2018)
+
+Comparison of Carrier Based PWM Strategies for a Five Level Unidirectional Hybrid Rectifier
+by
+Mukherjee D., Kastha D. IEEE IECON  1091-1096 (2018)
+
+Optimization of the excitation capacitor of a STATCOM assisted self excited induction generator based wind energy conversion system
+by
+Satpathy A.S., Kastha D., Kishore N.K. Proceedings: IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  1904-1909 (2018)
+
+Optimization of the Excitation Capacitor of a STATCOM assisted Self Excited Induction Generator based Wind Energy Conversion System
+by
+Satpathy A. S., Kastha D. , Kishore N.  K. IEEE IECON  1904-1909 (2018)
+
+A Non-Isolated Single-Stage 48V-to-1V VRM with a Light Load Efficiency Improvement Technique
+by
+Khatua S., Kastha D., Kapat S. 2018 IEEE Energy Conversion Congress and Exposition, ECCE 2018  143-148 (2018)
+
+Isolated Multiport Converter for fuel Cell and Energy Storage systems for DC Microgrid
+by
+Biswas I., Kastha D., Bajpai P. 2017 14th IEEE India Council International Conference, INDICON 2017  - (2018)
+
+Isolated Multiport Converter for Solar PV Systems and Energy Storage Systems for DC Microgrid
+by
+Anees V.P., Biswas I., Chatterjee K., Kastha D., Bajpai P. INDICON 2018 - 15th IEEE India Council International Conference  - (2018)
+
+Isolated Multiport Converter for Solar PV Systems and Energy Storage Systems for DC Microgrid
+by
+Bajpai P., Kastha D. , Biswas I. , Chatterjee K. , P A.  V. IEEE India Council International Conference (INDICON)  - (2018)
+
+Power Modules for Pulsed Power Applications Using Phase Change Material
+by
+Shao W., Ran L., Zeng Z., Wu R., Mawby P., Huaping J., Kastha D., Bajpai P. 3D-PEIM 2018 - 2nd International Symposium on 3D Power Electronics Integration and Manufacturing  - (2018)
+
+Power Module with Large Short Term Current Capability by Using Phase Change Material
+by
+Shao W., Ran L., Zeng Z., Wu R., Mawby P., Jiang H., Kastha D., Bajpai P. 2018 1st Workshop on Wide Bandgap Power Devices and Applications in Asia, WiPDA Asia 2018  305-310 (2018)
+
+Design and simulation of an on-board integrated charger using cell bypass balancing circuit for electric vehicles
+by
+Ramesh P., Patra A., Kastha D. Proceedings: IECON 2018 - 44th Annual Conference of the IEEE Industrial Electronics Society  2032-2037 (2018)
+
+Design and Simulation of an On-Board Integrated Charger using Cell Bypass Balancing Circuit for Electric Vehicles
+by
+Ramesh P., Patra A. , Kastha D. Annual Conference of the IEEE Industrial Electronics Society  2032-2037 (2018)
+
+Design and Simulation of an On-Board Integrated Charger using Cell Bypass Balancing Circuit for Electric Vehicles
+by
+Ramesh P., Patra A. , Kastha D. IEEE IECON  2032-2037 (2018)
+
+Isolated Multiport Converter for fuel Cell and Energy Storage systems for DC Microgrid
+by
+Bajpai P., Biswas I. , Kastha D. International Conference on Power System  - (2017)
+
+Nonlinear Transient Modeling of a Diesel Engine
+by
+Chakrabarti A., Kastha D. , Bosukonda M.  M., Das B. , Kasari P.  R. International Conference on Advances in Power Electronics and Control System  134-139 (2012)
+
+Edited Volume
+
+Clean Generation and Power Grids
+by
+Kumar N., Guerrero J.  M., Kastha D. , Saha T.  K. Power Electronics for Next-Generation Drives and Energy Systems Volume 2  1-254 (2022)
+
+Converters and Control for Drives
+by
+Kumar N., Guerrero J.  M., Kastha D. , Saha T.  K. Power Electronics for Next Generation Drives  and Energy Systems Volume 1  1-254 (2022)
+
+Congress
+
+A Novel ZVT Switched Capacitor Converter for the Input-Stage of a Cascaded Two-Stage 48V VRM
+by
+Khatua S., Kastha D. , Kapat S. IEEE Energy Conversion Congress and Exposition  5276-5281 (2018)
+
+Book
+
+Wind Electrical Systems
+by
+S. N. Bhadra, D. Kastha, S. Banerjee Wind Electrical Systems  - (2005)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+DEVELOPMENT OF AUTONOMOUS UNDERWATER VEHICLE
+HIGH EFFICIENCY, HIGH FREQUENCY HYBRID DC-DC CONVERTER.
+Grid Complaint Direct Matrix Converter FED DFIG based Wind Power Generator
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+APPLICATION OF CHAOS IN DC DC CONVERTERS FOR REDUCTION OF EMI
+DESIGN OF ALGORITHM TARGETED FOR AN EMBEDDED REDUNDANCY MANAGEMENT SYSTEM FOR FAULT TOLERANCE OF AN ELECTRIC ACTUATOR
+Development and Integration of an Efficient Multi-port Converter in Intelligent Hibrid Microgrid Energy Systems (Imprint-2 / Industrial Part)
+Development and Integration of an Efficient Multi-port Converter in Intelligent Hibrid Microgrid Energy Systems (Imprint-2 / SERB Part)
+DEVELOPMENT OF VOLTAGE REGULATOR IC
+Reconfigurable distribution network
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+Ph. D.
+Students
+
+
+
+Aradhya Sambhu Satpathy (2020)
+
+Area of Research:
+Energy Systems
+
+Thesis Title:
+Squirrel Cage Induction Generator based Small Wind Energy Conversion Systems for Stand Alone Applications
+
+
+
+
+
+B G Tilak Vangalapudi (2019)
+
+Area of Research:
+Power Electronics
+
+Thesis Title:
+Quasi Parallel Voltage Regulator Topology for Powering Laptop Processors
+
+
+
+
+
+Debranjan Mukherjee (2020)
+
+Area of Research:
+Power Electronics and Machine Drives
+
+Thesis Title:
+Reduced-Switch Unidirectional AC to DC Converters: Topologies, Modulation, Control, and Applications
+
+
+
+
+
+Ishita Biswas (2023)
+
+Area of Research:
+reconfigurable distribution network
+
+Thesis Title:
+Multiport Converter Topologies for DC Microgrids: Analysis, Design and Control
+
+
+
+
+
+P Ramesh (2025)
+
+Area of Research:
+DC Power Conversion
+
+Thesis Title:
+Design and Control of Parallel Charge Transfer Active Balancing System for Lithium-ion Battery Applications
+
+
+
+
+
+Sayani Chatterjee (2024)
+
+Area of Research:
+Power Electronics and Machine Drives
+
+Thesis Title:
+Multilevel Unidirectional Converters for Medium-Voltage Open-Winding Permanent Magnet Synchronous Generator based Wind Energy Conversion Systems
+
+
+
+
+
+Sheshadri Shekhar Rauth (2025)
+
+Area of Research:
+Wind energy system
+
+Thesis Title:
+Doubly Fed Induction Generator Based Wind Power Integration into a Hybrid Microgrid
+
+
+
+
+
+Somnath Khatua (2024)
+
+Area of Research:
+Power Electronics and Machine Drives
+
+Thesis Title:
+High Step-Down Ratio Hybrid Switched-Capacitor DC-DC Converters: Topologies, Modeling, and Control
+
+
+
+
+
+Suman Mondal (2018)
+
+Area of Research:
+Machine Drives and Power Electronics
+
+Thesis Title:
+Application of Matrix Converters in Doubly Fed Induction Generator based Wind Energy Conversion Systems
+
+
+
+
+
+Sutej Reddy Challa (2016)
+
+Area of Research:
+Power Electronics
+
+Thesis Title:
+Hybrid Two Stage DC-DC Converter for Point of Load Applications
+
+
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+1
+8
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

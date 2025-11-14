@@ -1,0 +1,838 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Mining Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhiram Kumar Verma
+
+
+
+
+
+Aditya Kumar Patra
+
+
+
+
+
+Arun Kumar Majumder
+
+
+
+
+
+Basanta Kumar Prusty
+
+
+
+
+
+Bibhuti Bhusan Mandal
+
+
+
+
+
+Biswajit Samanta
+
+
+
+
+
+Debashish Chakravarty
+
+
+
+
+
+Debasis Deb
+
+
+
+
+
+Islavath Sreenivasa Rao
+
+
+
+
+
+Kaushik Dey
+
+
+
+
+
+Khanindra Pathak
+
+
+
+
+
+Paluchamy B
+
+
+
+
+
+Rakesh Kumar
+
+
+
+
+
+S Suryanarayana Bhamidipati
+
+
+
+
+
+Sankhaneel Sinha
+
+
+
+
+
+Shantanu Kumar Patel
+
+
+
+
+
+Sunita Mishra
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rakesh Kumar
+
+
+
+Assistant Professor Grade-I
+
+Mining Engineering
+
+
+
+
+rkumar@mining.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Coal Mining
+
+Experimental rock mechanics
+
+Fracture mechanics
+
+Rock slope and dump stability
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+Research interest includes:
+Experimental Rock Mechanics:
+The research is focused on shear behavior of rock joints or replicas to understand the shear mechanism and joint properties.
+Fracture mechanics:
+The aim is to determine fracture toughness of rocks in different modes and using it in field applications.
+Rock Slope and dump stability:
+The primary focus is to find material properties of rock/dump material by in-situ testing  and comparision of these properties with laboratory results. .
+Mining Methods:
+Development of new mining methods for sustainable mining.
+
+
+All Publications
+
+
+Anisotropic Shear Behavior of Rock Joint Replicas
+by
+Kumar R., Verma A.  K.  International Journal of Rock Mechanics and Mining Sciences 90 62-73 (2016)
+
+A Mathematical Model for Shear Stiffness and Dilation for Saw-Tooth Joints under CNL Conditions
+by
+Bharti S., Kumar R. , Deb D. , Maheshwar K.  U.  ISRM  - (2023)
+
+A IN-SITU DIRECT SHEAR TEST APPARATUS
+by
+Gunupuram P., Kumar R. , Deb D.    - (2024)
+
+Determination of shear strength parameters of in-situ soil rock mixtures using large scale shear apparatus and comparison with laboratory tested samples
+by
+Gunupuram J. P., Kumar R. , Deb D.  Engineering Geology 352 - (2025)
+
+Experimental and Numerical Simulation of Crack Propagation in Sandstone by Semi Circular Bend Test
+by
+Sarkar S., Kumar R. , Muthy V.  Geotech Geol Engg 37 3157-3169 (2019)
+
+Corrections applied to direct shear results and development of modified Barton s shear strength criterion for rock joints
+by
+Kumar R., Verma A.  K.  Arabian Journal of Geosciences 19 1-11 (2020)
+
+Experimental study of In-situ shear parameters of an overburden dump
+by
+Prasanth G. J., Kumar R.  New Challenges in Rock Mechanics and Rock Engineering  - (2024)
+
+Real-Time Shield Pressure Analysis for the Evaluation of Roof Behavior in Longwall Panels
+by
+Bhandari T., Kumar R. , Deb D. , M V.  S.  International Journal of Geomechanics 23 1532-3641 (2023)
+
+Behavior of Post-Yielding Parameters of Marble During Plastic Deformation
+by
+Sarkar S., Kumar R.  58th ARMA US Rock Mechanics / Geomechanics Symposium  - (2024)
+
+Characterization of mobilized cohesion, friction and dilation angles of brittle rock during plastic deformation
+by
+Sarkar  S., Kumar R.  15th ISRM International Congress on Rock Mechanics  - (2023)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Development of an Indigenous Ground Vibration Monitoring and analysis System using IoT Enabled Devices and AI-ML Techniques
+CENTRAL MINE PLANNING AND DESIGN INSTITUTE LIMITED
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of an IoT(Internet of Things) Enabled Online Monitoring and Data Analysis System for Rock Mechanics Instrumentations at Kolihan Copper Mine of Hindustan Copper Limited
+HINDUSTAN COPPER LTD
+Geotechnical instrumentation, monitoring and data analysis for Open Blast Hole stoping at Khetri Copper Mine(Khetri Block) and Kolihan Copper Mine of Hindustan Copper Limited.
+HINDUSTAN COPPER LTD
+Indigenous Development of IoT Enabled Technology for Monitoring, Analysis and Interpretation of Longwall Shield Pressures for Improving Safety and Productivity (Phase-II), TRL 5 to 8)
+CENTRAL MINE PLANNING AND DESIGN INSTITUTE LIMITED
+Stability Analysis of Mined out Stopes and Strata Monitoring Study at UCIL Tummalapalle Mine, YSR Kadapa, Andhra Pradesh-Phase-II
+URANIUM CORPORATION OF INDIA LTD.
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Gunupuram Janardhana Prasanth
+
+Area of Research:
+Rock Mechanics
+
+
+
+
+
+Md Shadab Khushtar
+
+Area of Research:
+Rock Mechanics
+
+
+
+
+
+Pradeep Kumar
+
+Area of Research:
+Design of stope with paste back filling in underground metal mining
+
+
+
+
+
+Sarbartha Sarkar
+
+Area of Research:
+Rock Mechanics
+
+
+
+MS
+Students
+
+
+
+Arra Ravi Kumar
+
+Area of Research:
+Longwall  Monitoring and Strata Control
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Determination of shear strength parameters of in-situ soil rock mixtures using large scale shear apparatus and comparison with laboratory tested samples
+by
+Gunupuram J. P., Kumar R. , Deb D. Engineering Geology 352 - (2025)
+
+Real-Time Shield Pressure Analysis for the Evaluation of Roof Behavior in Longwall Panels
+by
+Bhandari T., Kumar R. , Deb D. , M V.  S. International Journal of Geomechanics 23 1532-3641 (2023)
+
+Corrections applied to direct shear results and development of modified Barton s shear strength criterion for rock joints
+by
+Kumar R., Verma A.  K. Arabian Journal of Geosciences 19 1-11 (2020)
+
+Experimental and Numerical Simulation of Crack Propagation in Sandstone by Semi Circular Bend Test
+by
+Sarkar S., Kumar R. , Muthy V. Geotech Geol Engg 37 3157-3169 (2019)
+
+Shear Behavior of Joint Replicas
+by
+Kumar R., Verma A.  K. The Indian Mining and Engineering Journal 56 27-31 (2017)
+
+Anisotropic Shear Behavior of Rock Joint Replicas
+by
+Kumar R., Verma A.  K. International Journal of Rock Mechanics and Mining Sciences 90 62-73 (2016)
+
+Book Chapter/Section
+
+Experimental study of In-situ shear parameters of an overburden dump
+by
+Prasanth G. J., Kumar R. New Challenges in Rock Mechanics and Rock Engineering  - (2024)
+
+Patent
+
+A IN-SITU DIRECT SHEAR TEST APPARATUS
+by
+Gunupuram P., Kumar R. , Deb D.   - (2024)
+
+Symposium
+
+Behavior of Post-Yielding Parameters of Marble During Plastic Deformation
+by
+Sarkar S., Kumar R. 58th ARMA US Rock Mechanics / Geomechanics Symposium  - (2024)
+
+Conferences
+
+Characterization of mobilized cohesion, friction and dilation angles of brittle rock during plastic deformation
+by
+Sarkar  S., Kumar R. 15th ISRM International Congress on Rock Mechanics  - (2023)
+
+Experimental Investigations of Instrumental Fully Grouted Rock Bolts under Pull Load
+by
+Modi J. V., Deb D. , Kumar R. ISRM  - (2023)
+
+A Mathematical Model for Shear Stiffness and Dilation for Saw-Tooth Joints under CNL Conditions
+by
+Bharti S., Kumar R. , Deb D. , Maheshwar K.  U. ISRM  - (2023)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Geotechnical and Hydrogeological Studies for KLK and KVK Mines, Dalmiapuram, Tamil Nadu, India
+PIT and Dump Slope Stability Study of Khadsaliya Lignite Mines
+Scientific Study of Pit and Dump Slope Stability of Damlai Lignite Mine, GMDC Ltd.
+Scientific study at Amod (G-19 Extn.) for extraction of Lignite from Insitu barrier left against the mass of backfilled dump.
+Development of Large Scale Shear Box and Determination of In-Situ Shear Strength of Mine Waste Dump
+Development of sensor-based monitoring system for the analysis of water quality parameters
+Physico-mechanical tests of rock samples for
+Sindesar Khurd Mine, HZL
+GREAT STEP 2023
+Scientific Study for development of panels at seam- IV (Combined) for Dhankasu UG Mine at JMS HO project
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Assessment of Stability of Room and Pillar Stoping Method at a Depth of 350m of Kendadih Copper Mine, HCL/ICC, Ghatsila, Jharkhand
+Comprehensive Geo-Technical Study of South Kaliapani Chromite Mine,OMC Ltd.
+Indigenous Development of IoT Enabled Technology for Monitoring, Analysis and Interpretation of Longwall Shield Pressures for Improving Safety and Productivity
+Pit Slope and Dump Slope Stability Study of Kalipahari OC Patch - A
+Pit Slope Stability Analysis of North and South Blocks at Kasia Mine, JSPL
+Slope Stability Analysis of Dump-C of Pakri Barwadih Coal Mining Project
+Slope Stability Analysis to Finalize the Method of Working, Ultimate Pit Slope, Dump Slope and Monitoring of Amod G-19 (Extn.) Lignite Mine
+Stability Analysis and Support Plans of Stopes between 246 mRL & 184 mRL and between 184 mRL & 124 mRL in Chandmari Lease of Hindustan Copper Limited.
+Strata Monitoring Study of Longwall Panels at Jhanjra Project Colliery of Longwall Panel No.8
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+8
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

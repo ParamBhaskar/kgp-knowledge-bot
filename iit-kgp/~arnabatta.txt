@@ -1,0 +1,246 @@
+html
+
+
+
+
+Fixed navbar
+
+
+
+
+
+Toggle navigation
+
+
+
+
+
+Multiscale Computational Fluid Dynamics (mCFD) Lab
+
+
+
+
+Home
+
+Faculty
+
+Members
+
+Research
+
+Publications
+
+Gallery
+
+
+
+
+
+
+Carousel
+
+
+Indicators
+
+
+
+
+
+
+
+
+beginning of slides
+
+
+first
+
+
+
+
+<div class="row">
+                                <h2 class="white-header">
+								 Multiscale Computational Fluid Dynamics Laboratory
+								</h2>
+								<h3 class="white-header">
+								Department of Chemical Engineering
+								</h3>
+								<h3 class="white-header">
+								Indian Institute of Technology Kharagpur
+								</h3>
+                            </div>
+
+
+
+
+
+
+fourth
+
+
+
+
+
+
+
+
+
+second
+
+
+
+
+
+Announcements
+
+
+Arnab Atta received Faculty Excellence Award - 2022.
+
+Postdoc and Ph.D. openings in the areas of Microfluidics and Multiphase CFD are available for the 2022-23 Spring session.
+
+Link for the application for Post Doctoral Fellowship
+
+
+
+
+
+
+
+
+
+third
+
+
+
+
+Recent News
+
+
+Congratulations Chiranjeevi for publishing in Chemical Engineering Journal
+
+Congratulations Debdeep for publishing in Chemical Engineering and Processing - Process Intensification
+
+Congratulations Pooja for another publication in Chemical Engineering Research & Design
+
+Congratulations Pooja for the publication in Phyisics of Fluids
+
+
+
+
+
+
+end of slides
+
+
+
+Previous
+
+
+
+
+Next
+
+
+
+/.carousel
+
+
+
+×
+Please enable JavaScript to display the contents of this page properly!
+
+
+
+
+
+
+
+
+About
+
+
+Multiscale Computational Fluid Dynamics (mCFD) Laboratory provides opportunity to carry out fundamental computational research and proof-of-concept experimental investigations for a range of applications in multiphase and complex system/flow problems. Group members at mCFD lab are encouraged to pursue interdisciplinary research. The details of the mCFD Lab members and opportunities for the prospective students are regularly updated in this webpage.
+
+Read More
+
+
+
+Facilities and Funding
+
+
+mCFD Lab is equipped with adequate computational facilities that are regularly upgraded to meet ever demanding computationally intensive research on multiscale modelling of multiphase and complex flow/system problems. 
+Experimental research infrastructures are also procured on a regular basis through Institute and Sponsored research funding.
+
+
+Read Less
+
+
+
+
+
+
+News
+
+
+
+Chiranjeevi's work just published in Chemical Engineering Journal [August 30, 2022].
+
+Debdeep's work just accepted in Chemical Engineering and Processing - Process Intensification [August 26, 2022].
+
+Pooja's work just accepted in Chemical Engineering Research & Design [May 26, 2022].
+
+Pooja's work just published in Physics of Fluids [May 10, 2022].
+
+
+
+
+
+
+
+
+
+/container
+
+
+
+Contact
+
+
+
+
+Dr. Arnab Atta
+Department of Chemical Engineering
+Indian Institute of Technology Kharagpur
+Kharagpur, West Bengal — 721302, India
+
+
+Site last updated on August 31, 2022
+.
+
+
+
+
+arnab@che.iitkgp.ac.in
+
+
++91 3222 283910 (Office)
+
+
++91 3222 282250 (Fax)
+
+
+
+
+
+
+LinkedIn
+
+
+
+
+Google Scholar
+
+
+ORCiD
+
+
+Publons

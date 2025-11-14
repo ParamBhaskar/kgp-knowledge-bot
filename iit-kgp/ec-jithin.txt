@@ -1,0 +1,836 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Amitabha Bhattacharya
+
+
+
+
+
+Amitalok Jayant Budkuley
+
+
+
+
+
+Aniket Singha
+
+
+
+
+
+Anindya Sundar Dhar
+
+
+
+
+
+Arijit De
+
+
+
+
+
+Basudev Lahiri
+
+
+
+
+
+Bratin Ghosh
+
+
+
+
+
+Debashis Sen
+
+
+
+
+
+Gourab Dutta
+
+
+
+
+
+Goutam Das
+
+
+
+
+
+Goutam Saha
+
+
+
+
+
+Indrajit Chakrabarti
+
+
+
+
+
+Jithin R
+
+
+
+
+
+Mrinal Kanti Mandal
+
+
+
+
+
+Mrityunjoy Chakraborty
+
+
+
+
+
+Prabir Kumar Biswas
+
+
+
+
+
+Pradip Mandal
+
+
+
+
+
+Prasanta Kumar Guha
+
+
+
+
+
+Raja Datta
+
+
+
+
+
+Rajarshi Roy
+
+
+
+
+
+Ritwik Kumar Layek
+
+
+
+
+
+Santanu Chattopadhyay
+
+
+
+
+
+Sarang Pendharker
+
+
+
+
+
+Saumik Bhattacharya
+
+
+
+
+
+Shailendra Kumar Varshney
+
+
+
+
+
+Sharba Bandyopadhyay
+
+
+
+
+
+Subhadip Mukherjee
+
+
+
+
+
+Sudipta Mahapatra
+
+
+
+
+
+Sudipta Mukhopadhyay
+
+
+
+
+
+Tarun Kanti Bhattacharyya
+
+
+
+
+
+Vivek Dixit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Jithin R
+
+
+
+Assistant Professor Grade-I
+
+Electronics and Electrical Communication Engg.
+
+
+
+
+jithin@ece.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+
+
+
+
+Reaserch Preview
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Network Security
+
+Information Theory and Coding
+
+Wireless Communications
+
+5G/6G Communications
+
+Statistical Inference
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+My research interests are in the area of information theory with a particular focus on the fundamental limits of communication in massive networks such as the Internet of Things (IoT) and the security/privacy aspects of wireless communications.
+
+
+All Publications
+
+No Record Found.
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Fundamental Limits of Secure and Energy-Efficient Communication in 5G and Beyond
+Sponsored Research and Industrial Consultancy (SRIC)
+
+
+
+Co-Principal Investigator details here
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Gokulan V P
+
+Area of Research:
+Information Theory and Statistics
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Seminars
+
+Second-Order Asymptotics of Divergence Tests
+by
+Harsha K., R J. , Koch T. 2024 International Zurich Seminar on Information and Communication  53-57 (2024)
+
+Journal
+
+Fundamental Limits of Demand-Private Coded Caching
+by
+Gujarpadhye C., R J. , Kamath S. , Dey B. , Karamchandani N. IEEE Transactions on Information Theory 28 4106-4134 (2022)
+
+Scaling Laws for Gaussian Random Many-Access Channels
+by
+R J., Koch T. IEEE Transactions on Information Theory 68 2429-2459 (2022)
+
+Coded Caching with File and Demand Privacy
+by
+Qi C., R J. IEEE Communication Letters 26 1979-1983 (2022)
+
+Private Index Coding
+by
+Narayanan V., R J. , Mishra V. , Dey B. , Karamchandani N. , Prabhakaran V. IEEE Transactions on Information Theory 68 2020-2049 (2022)
+
+Interactive Secure Function Computation
+by
+Data D., Kuri G. , R J. , Prabhakaan V. IEEE Transactions on Information Theory 66 5492-5521 (2020)
+
+Function Computation through a bidirectional relay
+by
+R J., Dey B. IEEE Transactions on Information Theory 65 902-915 (2019)
+
+Oblivious Transfer over Wireless Channels
+by
+R J., Dey B. , Viterbi E. IEEE Transactions on Communications 64 893-905 (2016)
+
+Conferences
+
+Second-Order Asymptotics of Hoeffding-Like Hypothesis Tests
+by
+Harsha K., R J. , Koch T. Information Theory Workshop (ITW)  - (2022)
+
+Improved Memory-Rate Trade-off for Caching with Demand Privacy
+by
+Gujarpadhye C., R J. , Dey B. , Karamchandani N. IEEE Information Theory Workshop (ITW)  - (2021)
+
+Scaling Laws for Many-Access Channels and Unsourced Random Access
+by
+R J., Koch T. Asilomar Conference on Signals, Systems, and Computers  - (2021)
+
+Demand-Private Coded Caching and the Exact Trade-off for N=K=2
+by
+Kamath S., R J. , Dey B. National Conference on Communications (NCC)  - (2020)
+
+On the Per-User Probability of Error in Gaussian Many-Access Channels
+by
+R J., Koch T. International Zurich Seminar on Information and Communication (IZS)  - (2020)
+
+Capacity per Unit-Energy of Gaussian Random Many-Access Channels
+by
+R J., Koch T. International Symposium on Information Theory (ISIT)  - (2020)
+
+Capacity per Unit-Energy of Gaussian Many-Access Channels
+by
+R J., Koch T. International Symposium on Information Theory (ISIT)  - (2019)
+
+The Role of Interaction and Common Randomness in Two-User Secure Computation
+by
+Kurri G., R J. , Prabhakaran V. International Symposium on Information Theory (ISIT)  - (2018)
+
+Private Index Coding
+by
+Narayanan V., R J. , Mishra V. , Dey B. , Karamchandani N. , Prabhakaran V. International Symposium on Information Theory (ISIT)  - (2018)
+
+Broadcast Function Computation with Complementary Side Information
+by
+R J., Dey B. Globecom NetCod 2016  - (2016)
+
+Zero-error function computation through a bidirectional relay
+by
+R J., Dey B. Information Theory Workshop (ITW)  - (2015)
+
+Oblivious Transfer over OFDM and MIMO Channels
+by
+R J., Dey B. , Viterbo E. Information Theory Workshop (ITW)  - (2015)
+
+Exact Topology Inference for DAGs using Network Coding
+by
+R J., Dey B. International Symposium on Network Coding (NetCod)  - (2012)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Fundamental Limits of Energy-Efficient Short-Packet Communication in 5G and Beyond
+
+
+Co-Principal Investigator details here
+
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+4
+4
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,958 @@
+html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+About
+
+
+
+Administration
+
+
+
+Students
+
+
+
+Faculty and Staff
+
+
+
+Visitors
+
+
+
+Outreach and Alumni Affairs
+
+
+
+Platinum Jubilee
+
+
+
+Jobs
+
+
+<li title="Hospital">
+								<a title="Hospital"
+								   href="https://spmsh.iitkgp.ac.in"
+								   target="_blank">
+									<img src="assets/images/spmsh.png" width="50">
+								</a>
+							</li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+A-
+
+A
+
+A+
+
+
+
+
+English
+
+हिन्दी
+
+
+
+
+
+
+
+
+
+
+
+<span class="line line1"></span>
+
+Indian Institute of Technology Kharagpur
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Academics
+
+Admissions
+
+Research
+
+Industry
+
+
+
+
+G20 and Abhijnana Logos Start
+
+
+
+
+
+
+
+
+G20 and Abhijnana Logos End
+
+
+
+
+
+
+
+
+
+
+Back to Concern Department
+
+Civil Engineering
+
+
+
+
+
+
+
+
+Faculty
+
+
+
+
+
+
+Abhishek Ghosh Dastider
+
+
+
+
+
+Amit Shaw
+
+
+
+
+
+Anirban Dhar
+
+
+
+
+
+Arghya Deb
+
+
+
+
+
+Aritra Chatterjee
+
+
+
+
+
+Ashok Kumar Gupta
+
+
+
+
+
+Bhargab Maitra
+
+
+
+
+
+Biswanath Banerjee
+
+
+
+
+
+Brajesh Kumar Dubey
+
+
+
+
+
+Damodar Maity
+
+
+
+
+
+Debarghya Chakraborty
+
+
+
+
+
+Debasis Roy
+
+
+
+
+
+Dhrubajyoti Sen
+
+
+
+
+
+Dilip Kumar Baidya
+
+
+
+
+
+Kousik Deb
+
+
+
+
+
+Kranthi Kumar Kuna
+
+
+
+
+
+Kusam Sudhakar Reddy
+
+
+
+
+
+Lingadahally S Ramachandra
+
+
+
+
+
+M Amaranatha Reddy
+
+
+
+
+
+Madhumita Paul
+
+
+
+
+
+Makarand Madhao Ghangrekar
+
+
+
+
+
+Manish Pandey
+
+
+
+
+
+Mohammad Saud Afzal
+
+
+
+
+
+Nirjhar Dhang
+
+
+
+
+
+Paramita Bhattacharya
+
+
+
+
+
+Prashanth Reddy Hanmaiahgari
+
+
+
+
+
+Puneet Kumar Patra
+
+
+
+
+
+Rajib Maity
+
+
+
+
+
+Shaikh Jahangir Hossain
+
+
+
+
+
+Shubha Verma
+
+
+
+
+
+Sudha Goel
+
+
+
+
+
+Sudhir Kumar Barai
+
+
+
+
+
+Sujit Kumar Dash
+
+
+
+
+
+Sushanta Chakraborty
+
+
+
+
+
+Troyee Tanu Dutta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Madhumita Paul
+
+
+
+Assistant Professor Grade-I
+
+Civil Engineering
+
+
++91-3222-284626
+
+
+madhumita@civil.iitkgp.ac.in
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+Personal Webpage
+
+Bio Sketch
+
+
+
+
+
+Reaserch Preview
+
+
+
+
+I am looking for PhD Students who will be working on Road Traffic Safety Assessment. The prospective student(s) can send CVs and statements of interest through email. |
+
+I am looking for PhD Students who will be working on Road Traffic Safety Assessment in the following thematic areas i) Automated Crash Hotspot Detection, ii) Naturalistic Study on Driving Behaviour, iii) Electric Vehicles’ Operation and Safety, iv) Pedestrian Safety and v) Application of ML, AI and Simulation tools in Road safety.
+Interested candidates may email me with their CVs at my official email address madhumita@civil.iitkgp.ac.in for further information and discussion. |
+
+
+
+Show Responsibilities if available
+
+Research Areas
+
+
+
+Road Traffic Safety
+
+Traffic Conflict Technique
+
+Electric Vehicles Mobility and Safety
+
+Artificial Intelligence
+
+Machine learning
+
+
+
+
+
+Research Statement
+
+
+
+Selected Publications
+
+
+
+Current Projects
+
+
+
+Group Members
+
+
+
+
+
+
+My area of expertise has been in Traffic Operations and Road Traffic Safety from the year 2013. My research interests belong to
+i)
+Road Traffic Safety using Traffic Conflict Technique, ii) Safety Assessment at Intersections using Microsimulation tools: PTV VISSIM and SUMO, iii) Trajectory Based Automated Crash Hotspot Detection, iv) Naturalistic Study on Driving Behaviour, v) Operation and Safety of Electric Vehicles’  & Shared Autonomous using Microsimulation tools, vi) Pedestrians and Motorcyclists’ Behaviour and their Safety, vii) Connected Vehicle Environments & Intelligent Transportation Systems (ITS) and viii) Application of ML and AI, Extreme Value Theory, Network Screening
+Research Facilities:
+Video V-Box,  UAVs (drones), high-end video camera, Automated Vehicle Trajectory Assessment Tool, Microsimulation tools, Drivers' Health Monitoring Wearable Devices
+
+
+
+
+All Publications
+
+
+Safety Assessment at Unsignalized Intersections Using Post-Encroachment Time s Threshold A Sustainable Solution for Developing Countries
+by
+Paul M.  Advances in Transportation Engineering. Lecture Notes in Civil Engineering  117-131 (2019)
+
+The effects of green signal countdown timer and retiming of signal intervals on dilemma zone related crash risk at signalized intersections under heterogeneous traffic conditions
+by
+Paul M., Ghosh I. , Haque M.  Safety Science 154 105862-0 (2022)
+
+Development of Conflict Severity Index for Safety Evaluation of Severe Crash types at Unsignalized Intersections under Mixed Traffic
+by
+Paul M., Ghosh I.  Safety Science 144 105432-0 (2021)
+
+Influence of Green Signal Countdown Timer on Severe Crash Types at Signalized Intersections Due to Red Light Violations
+by
+Paul M., Ghosh I.  Transportation Letters: The International Journal of Transportation Research 12 528-539 (2020)
+
+Post Encroachment Time Threshold Identification for Right-Turn Related Crashes at Unsignalized Intersections on Intercity Highways Under Mixed Traffic
+by
+Paul M., Ghosh I.  International Journal of Injury Control and Safety Promotion 27 121-135 (2020)
+
+Analysis of Pedestrian Conflict with Right-Turning Vehicles at Signalized Intersections in India
+by
+Kumar A., Paul M. , Ghosh I.  Journal of Transportation Engineering, Part A: Systems, ASCE 145 04019018-0 (2019)
+
+Speed-Based Proximal Indicator for Right-Turn Crashes at Unsignalized Intersections in India
+by
+Paul M., Ghosh I.  Journal of Transportation Engineering, Part A: Systems, ASCE 144 04018024-0 (2018)
+
+A Novel Approach of Safety Assessment at Uncontrolled Intersections using Proximal Safety Indicators
+by
+Paul M., Ghosh I.  European Transport\Trasporti Europei 65 1-15 (2017)
+
+
+
+
+Completed Projects
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+Effects of Electric Vehicles Penetration on Traffic Mobility and Safety for Existing Road Networks in India using Microsimulation Approach
+IIT KHARAGPUR
+
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Development of Online Training Material on Safe Driving and Providing Knowledge Support and Assistance
+Transport Department
+Review and Update of the Master Plan for the IIT Kharagpur campus
+IIT KHARAGPUR
+Road Safety Audit of EM Bypass Kolkata from Ultadanga to Garia Dhalai Bridge (15.60 km) for
+the development of the Stretch as a Safe Corridor
+The Kolkata Municipal Corporation
+Safety Audit for Kharagpur, Jhargram, Purulia, Ramjibanpur, Tamralipta Municipal Roads
+, and
+Kolkata Metropolitan Development Authority
+Speed Management Policy at National and State Levels for Enhancing Road Safety in India: Development,
+Adoption, Capacity Building and Implementation
+International Federation of Red Cross and Red Crescent Societies (IFRC)
+Traffic Management of the Grand Trunk or GT Road from Bangabasi More to Pilkhana More
+WEST BENGAL GOVT. EXE. ENGG. (PWD) HOWRAH DIVN
+
+
+
+
+Alumni members
+
+
+Ph. D.
+Students
+
+
+
+Sayanton Mohanta
+
+Area of Research:
+Traffic Safety
+
+
+
+
+
+Shaikh Arham Akbar
+
+Area of Research:
+Traffic Safety
+
+
+
+
+
+Vullapu Sai Sesidhar
+
+Area of Research:
+Travel Behaviour and Shared Autonomous Mobility
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Awards and Accolades
+
+
+
+
+
+SERB International Travel Grant
+
+Conditional Research Fellow in Queensland University of Technology (QUT), Australia
+
+IIT Bombay Post-doctoral Fellowship
+
+CSIR Travel Grant
+
+Research Internship in University of New South Wales (UNSW), Sydney, Australia
+
+DST-SERB International Travel Grant (ITS)
+
+
+
+
+
+
+
+
+
+
+Research Preview
+
+
+
+
+
+
+I am looking for PhD Students who will be working on Road Traffic Safety Assessment. The prospective student(s) can send CVs and statements of interest through email. |
+
+I am looking for PhD Students who will be working on Road Traffic Safety Assessment in the following thematic areas i) Automated Crash Hotspot Detection, ii) Naturalistic Study on Driving Behaviour, iii) Electric Vehicles’ Operation and Safety, iv) Pedestrian Safety and v) Application of ML, AI and Simulation tools in Road safety.
+Interested candidates may email me with their CVs at my official email address madhumita@civil.iitkgp.ac.in for further information and discussion. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+All Publications
+
+
+
+
+
+Journal
+
+Development of a Rear-End Conflict Prediction Framework for Unsignalized Intersections along Intercity Highways Using Machine Learning
+by
+Das B., Paul M. Journal of Transportation Engineering, Part A: Systems 151 - (2025)
+
+The effects of green signal countdown timer and retiming of signal intervals on dilemma zone related crash risk at signalized intersections under heterogeneous traffic conditions
+by
+Paul M., Ghosh I. , Haque M. Safety Science 154 105862-0 (2022)
+
+Development of Conflict Severity Index for Safety Evaluation of Severe Crash types at Unsignalized Intersections under Mixed Traffic
+by
+Paul M., Ghosh I. Safety Science 144 105432-0 (2021)
+
+Influence of Green Signal Countdown Timer on Severe Crash Types at Signalized Intersections Due to Red Light Violations
+by
+Paul M., Ghosh I. Transportation Letters: The International Journal of Transportation Research 12 528-539 (2020)
+
+Post Encroachment Time Threshold Identification for Right-Turn Related Crashes at Unsignalized Intersections on Intercity Highways Under Mixed Traffic
+by
+Paul M., Ghosh I. International Journal of Injury Control and Safety Promotion 27 121-135 (2020)
+
+Analysis of Pedestrian Conflict with Right-Turning Vehicles at Signalized Intersections in India
+by
+Kumar A., Paul M. , Ghosh I. Journal of Transportation Engineering, Part A: Systems, ASCE 145 04019018-0 (2019)
+
+Speed-Based Proximal Indicator for Right-Turn Crashes at Unsignalized Intersections in India
+by
+Paul M., Ghosh I. Journal of Transportation Engineering, Part A: Systems, ASCE 144 04018024-0 (2018)
+
+A Novel Approach of Safety Assessment at Uncontrolled Intersections using Proximal Safety Indicators
+by
+Paul M., Ghosh I. European Transport\Trasporti Europei 65 1-15 (2017)
+
+Conferences
+
+Assessment of Motorized Two-Wheeler Riders' Perceptions of Road Safety and Infrastructure Demands in Mixed Traffic Conditions using Machine Learning Technique
+by
+Sharma T., Vijayvargiya S. , Verma A. , Mule B. , Paul M. 103rd Annual Meeting of Transportation Research Board (TRB)  - (2024)
+
+Evaluating Electric Cars  Penetration Impact on Traffic Operations at Multi-Lane Urban Roads under Mixed Traffic Conditions: A Micro-Simulation Based Approach
+by
+Paul M., Vedagiri P. 103rd Annual Meeting of Transportation Research Board (TRB), Washington, D.C  - (2024)
+
+A Conflict-based Rear-End Collision Prediction Model for Unsignalized Intersections under Mixed Traffic Using Machine Learning
+by
+Paul M. 102nd Annual Meeting of Transportation Research Board (TRB)  1-15 (2023)
+
+Identification of Factors Influencing the Adoption and Use of Electric Cars on Indian Roads Based on Public Perception
+by
+Paul M. ASCE ICTD 2023  1-15 (2023)
+
+Development of Conflict Severity Index for Safety Evaluation of Right-Turn Related Crashes at Unsignalized Intersections on Intercity Highways
+by
+Paul M., Chatterjee S. , Ghosh I. 99th Annual Meeting of Transportation Research Board (TRB), Washington, D.C., USA  1-22 (2020)
+
+An Efficient Calibration Methodology of Microsimulation Model for Signalized Intersections under Heterogeneous and Indiscipline Traffic Movement
+by
+Paul M., Verma R. , Ghosh I. 98th Annual Meeting of Transportation Research Board (TRB), Washington D.C., USA  1-15 (2019)
+
+A Novel Approach of Safety Evaluation for Rear-end Crashes at Unsignalized Intersections using Proximal Indicators
+by
+Paul M., Mukherjee S. , Ghosh I. 98th Annual Meeting of Transportation Research Board (TRB), Washington, D.C., USA  1-18 (2019)
+
+Development of Crash Prediction Model for Signalized Intersections in India Using Bayesian Inference
+by
+Paul M., Kundu D. , Ghosh I. 13th International Conference of the Eastern Asia Society for Transportation Studies (EASTS)  1-17 (2019)
+
+Identification of Post Encroachment Time Threshold for Safety Assessment at Unsignalized Intersection under Heterogeneous Traffic Conditions
+by
+Paul M., Ghosh I. 98th Annual Meeting of Transportation Research Board (TRB), Washington DC, USA  1-18 (2019)
+
+Book Chapter/Section
+
+Safety Assessment at Unsignalized Intersections Using Post-Encroachment Time s Threshold A Sustainable Solution for Developing Countries
+by
+Paul M. Advances in Transportation Engineering. Lecture Notes in Civil Engineering  117-131 (2019)
+
+
+
+
+
+
+
+
+
+
+Completed Projects
+
+
+
+
+Principal Investigator
+
+
+Principal Investigator details here
+
+International Travel Support Scheme
+
+Co-Principal Investigator
+
+
+Co-Principal Investigator details here
+
+Decongestion of Kona Expressway (Kolkata bound) through Development of Off-street Satellite Parking Plazas and Real Time Control of Goods Vehicle Movements
+Enhancing Road Safety and Traffic Mobility within the Premises of Urbana Residential Complex and around the Immediate adjoining areas of Main Entrance to the said Complex
+Evaluation of Unbound materials, aggregates, bitumen, bitumen emulsion, bituminous , mastic asphalt and cold mixes of different government and private agencies
+Performance evaluation of dense graded bituminous mixes for overlay at the Six Lane pavement section of Chandikhol -Jagatpur  fromKm 413 to Km 418 and Km 0 to Km 62 in the state of Odisha
+Specialized Traffic Study for Project Preparation of Major Bridge over River Bhagirathi Connecting Kalna of STKK Road and Gobindapur of NH 12 in the District of Purba Bardhaman and Nadia in West Bengal
+Updating Traffic Impact Study for the Proposed Commercial Development near BBD Bagh, Kolkata
+
+
+
+
+
+
+
+
+
+Alumni members
+
+
+
+
+
+No Record Found.
+
+
+
+
+
+
+
+Footer
+
+
+
+
+
+
+
+
+
+71st Convocation
+75th Foundation Day
+Academic Calendar
+Administrative Calendar
+Announcements
+Anti-Ragging Measures
+Apna IIT KGP
+BIS Corner
+Career Development Centre
+Central Library
+
+Communication Directory
+Contact Academic Section
+Degree Verification/ Transcripts/ Certificates
+ERP
+Fee Payment (passed-out students)
+For Parents/Guardians
+Former Employees
+Holidays
+Internal Complaints Committee
+KGP Directory
+
+Policy for Institute IT Infrastructure
+Prime Minister's Research Fellowship (PMRF)
+Rajbhasha Vibhag
+Right to Information
+SARTH
+Sustainability@IIT Kharagpur
+Tenders
+|
+VDP
+|
+Vendor
+Gmail for students
+|
+Zimbra Mail
+
+
+
+
+IIT Logo with full address details section
+
+
+
+
+
+
+Indian Institute of Technology
+Kharagpur, Kharagpur, India - 721302
+
+
+Phone:
++91-3222-255221
+
+
+
+Fax:
++91-3222-255303
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Visitors:
+7
+8
+1
+6
+2
+7
+8
+
+
+Last Update: 12 November 2025
+
+
+
+
+
+
+
+
+
+
+Legal Disclaimer
+
+Webmaster
+
+Sitemap
+
+Google Map
+
+Screen Reader Access
+
+
+
+© 2023 Indian Institute of Technology Kharagpur
+
+
+Footer Bottom Right Side Menus
+
+
+NTF
+
+
+
+
+
+
+NMEICT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+end Footer
+
+
+
+
+
+
+
+
+
+
+
+Modal for showing slider according to year for Institute Honor

@@ -1,0 +1,36 @@
+(this is a draft)
+
+
+Wiki
+See https://wiki.metakgp.org/index.php?title=Special:RecentChanges&days=120&from=&limit=1000
+
+Major New Articles
+How to get a smart card
+University of Alberta Research Experience Programme
+BT31014 : Immunology‎
+How to join gym
+How to clear CFA level 1‎‎
+How to SSH into a server that is outside the campus network
+Booking class rooms for events‎
+How to install Ubuntu as Dual Boot‎
+How to prepare for GRE
+Major Edits
+Institute proxies‎‎
+Ambar
+Fresher's Guide
+Central Library‎‎ https://wiki.metakgp.org/index.php?title=Central_Library&curid=343&diff=13180&oldid=10798
+Career Development Center https://wiki.metakgp.org/index.php?title=Career_Development_Centre&curid=1230&diff=13260&oldid=10746
+Important Contributors
+Meet Joshi, (contribs)
+Events
+Fist [Metakgp:Book Club| Book Club meetup]
+[Metakgp:Meetups/2016-08-07|Hackday on 7th August 2016], attended by 13 people
+[Metakgp:GNU Linux Install Fest 2016|Ubuntu Install Fest held on 4th September 2016], attended by around 15 to 20 people.
+Projects
+- Made significant progress on Naarad, it now has much cleaner UI, handle more types of posts and overall works very well now. Most of the work on it was done by Athitya Kumar and Ayush Goyal
+- Gyft: 
+
+Collaborations
+
+
+
